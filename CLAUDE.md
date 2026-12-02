@@ -1,0 +1,78 @@
+# CLAUDE.md — Robô VARzeiro
+
+## O que é este repositório
+Robô que produz **1 giro de futebol por dia** (publica 12h30) para o canal **VARzeiro**: um vídeo vertical de 30 a 75 s
+com 3 a 5 notícias e resultados, na ordem de impacto, narrado por IA, com imagens ilustrativas.
+Criado em 02/12/2026 a partir do motor do **Giro 60** (mesmo código, outra linha editorial).
+Fase 2 (ainda não feito, pedido do Igor): 1 vídeo de curiosidades por semana e 1 vídeo longo com o resumo da semana.
+Publica no Instagram e no Facebook (API da Meta) e no YouTube e no TikTok (Buffer). Quem aprova é o **editor**
+(agente revisor, `robo/revisor.js`); o Igor só recebe os avisos no Telegram.
+
+O **motor** (Telegram, cliques, Cloudflare, produção, voz, Meta, Buffer, editor automático) veio do Giro 60, que juntou o
+do **Sabia Não?** com a coleta e checagem do **Jararaca**. O que vale para todos leva **[motor]** no diário.
+
+Documentos: `docs/configurar.md` (contas e segredos), `docs/meta.md` (Meta e Cloudflare), `docs/custos.md` (cotas).
+
+## Quem é o dono
+Igor: pouca experiência com programação, constrói com IA. Portanto:
+- Explique em português simples o que vai fazer **antes** de fazer, e o que ele precisa clicar, passo a passo.
+- Código simples, com comentários em português. Prefira 1 arquivo claro a 5 abstrações.
+- Antes de adicionar **qualquer serviço, conta ou dependência nova**, pergunte e diga se tem custo ou limite grátis.
+
+## Regras que não se quebram
+1. **Custo zero.** Nada que exija cartão de crédito. Cotas em `docs/custos.md` (várias são somadas com os outros robôs).
+2. **Sem risco para as contas e grátis** (revisto em 28/11/2026). Publicar só pelas APIs oficiais (Meta, Buffer). Ler dado público
+   (RSS, Google News, página de matéria) pode, mesmo sem API. Nunca robô que imita gente para postar, seguir ou curtir.
+3. **IA da operação: qualquer uma, desde que grátis** (revisto em 28/11/2026). Hoje: Gemini (texto e voz), Cloudflare (imagem)
+   e **Groq de reserva** (01/12/2026): se o Gemini falhar de vez, a mesma pergunta vai para o Groq (`servicos.js → groq`).
+4. **Segredos só no GitHub Secrets.** Nunca em arquivo, log ou commit. Nunca imprima variáveis de ambiente.
+5. **Testes rodam sem chaves nem internet** (`npm test`). Todo workflow roda os testes antes; se falhar, o robô não roda.
+6. **Aprovação pelo agente revisor** (revisto em 30/11/2026; antes: "nada sem aprovação humana"). O `robo/revisor.js` aprova pauta
+   e vídeo (ele ASSISTE o vídeo pelo Gemini; reserva: Groq olha quadros) e agenda no horário da edição; quem decide é o código
+   (`decidirPauta`/`decidirVideo`), a IA só aponta problemas. Revisto em 01/12/2026: em `revisor: sozinho` **nunca espera o Igor**.
+   **Na dúvida, fica de fora**: notícia com problema de conteúdo que a correção não resolve é cortada; imagem que não
+   combina sai (fundo da editoria). **O giro tem que sair**: faltando notícia, o robô volta a procurar (rodadas extras,
+   repescagens, novo giro se o editor descartar); a checagem nunca afrouxa. Freio de emergência: `revisor: desligado`.
+7. **Notícia estraga.** Cada giro tem `vence_em` (config `validade_horas`); depois disso o robô não produz nem publica.
+
+## Linha editorial (checada por código, não só por prompt)
+- **Notícias e resultados do futebol, com humor de resenha e SEM TORCER** (02/12/2026). Pode vocabulário de futebol e
+  piada leve sobre o jogo; nunca deboche de torcida, clube, jogador ou árbitro, nem veredito em lance polêmico
+  (diz o que aconteceu e o que a arbitragem disse). Briga, lesão grave, racismo e morte: tom sério.
+- Abertura: 1 fato só, o mais forte, até 9 palavras (nunca lista). De 3 a 5 notícias na ordem de impacto, 30 a 75 s.
+  Série única: "Giro da bola". No máximo 1 notícia de violência por giro.
+- Especulação ("sonda", "interesse", "pode ser") não é notícia: contratação só quando anunciada ou acertada.
+- **Nunca imputar crime sem condenação**: "investigado", "suspeito", "acusado de".
+- Cada notícia: fato central (placar, autor do gol, contratação) confirmado por **2 veículos independentes** ou **1 fonte
+  oficial** (cbf.com.br, conmebol.com, site do clube…). Agência republicada conta como 1 veículo (`regras.js → aplicarRegras`).
+- **Imagens sem escudo, uniforme ou cores de clube real, sem logotipo, troféu oficial nem rosto de jogador**; nada de trecho
+  de jogo (direitos de transmissão). Imagem de IA marcada "Imagem gerada por IA" e com rótulo de IA ligado nas redes.
+- Memes de terceiros: não (direitos e risco para a conta). O humor vem do texto.
+- Legenda da narração palavra por palavra e telas animadas. Números por extenso na fala, em algarismos na tela.
+- Legenda da rede sempre com os veículos de cada notícia e o aviso de IA (montada por código em `legendaRede`).
+
+## Arquitetura
+- **GitHub Actions** faz tudo: `pautas.yml` (10h37 + repescagens 11h17 e 11h47), `cliques.yml`, `producao.yml`, `rotina.yml`,
+  `recepcao.yml`, e os testes manuais (`teste.yml`, `meta.yml`, `buffer.yml`, `amostra_voz.yml`).
+- **Telegram** é a interface; a **recepção na Cloudflare** (`cloudflare/`) acorda o robô na hora do clique e do agendamento.
+- **Estado em arquivos no repo**, gravados pelo workflow: `pautas/<id>.json` (um giro), `dados/temas.jsonl`
+  (cada manchete usada ou barrada, e por quê), `dados/noticias.jsonl` (o que foi ao ar, com fontes), `dados/videos.jsonl`.
+- **MP4 nunca no repo**: artefato do Actions (7 dias) + cópia no Telegram.
+- Node 22, `js-yaml` e `playwright-core` (Chrome do servidor). FFmpeg e Kokoro só na produção.
+
+## Fluxo de um giro
+`pautas.js`: RSS (rodízio entre feeds) → filtro de não-notícia e assunto repetido → triagem pela IA (nota, assunto,
+editoria) → checagem uma a uma (Tavily + Gemini + `aplicarRegras`) até juntar 5 → `escolherNoticias` (máx. 2 por
+editoria) → roteiro (1 cena por notícia) → travas + revisão → agente revisor (corrige até 2×, aprova sozinho) → produção → revisor assiste o vídeo → agenda 12h30.
+Com `revisor: desligado`, os botões do Telegram (`cliques.js`) voltam a esperar o Igor.
+
+## Convenções
+- Fuso `America/Sao_Paulo`. Cron em UTC e **fora da hora cheia**.
+- IDs: `V<AAMMDD>-<n>` (ex.: `V261203-1`).
+- Edições e horários em `config.yml → edicoes`; se mudar, mude também o cron do `pautas.yml`.
+- Erros: avisar no Telegram com o nome do passo. Nunca falhar em silêncio.
+- **Quem guarda é o código, não a IA.**
+
+## Diário de bordo (obrigatório)
+Ao terminar cada tarefa: acrescente em `docs/diario.md` data, o que foi feito, decisões e problemas (máximo 5 linhas).
+Mensagens de commit em português, explicando o porquê. Serviço novo → anotar em `docs/custos.md`.
