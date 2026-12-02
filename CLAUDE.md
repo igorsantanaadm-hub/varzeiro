@@ -4,7 +4,8 @@
 Robô que produz **1 giro de futebol por dia** (publica 12h30) para o canal **VARzeiro**: um vídeo vertical de 30 a 75 s
 com 3 a 5 notícias e resultados, na ordem de impacto, narrado por IA, com imagens ilustrativas.
 Criado em 02/12/2026 a partir do motor do **Giro 60** (mesmo código, outra linha editorial).
-Fase 2 (ainda não feito, pedido do Igor): 1 vídeo de curiosidades por semana e 1 vídeo longo com o resumo da semana.
+Fase 2 (ainda não feito, pedido do Igor): 1 vídeo de curiosidades por semana, 1 vídeo longo com o resumo da semana e
+foto real do jogador quando a notícia é sobre ele (só foto com licença livre, ex. Wikimedia Commons, com crédito na tela).
 Publica no Instagram e no Facebook (API da Meta) e no YouTube e no TikTok (Buffer). Quem aprova é o **editor**
 (agente revisor, `robo/revisor.js`); o Igor só recebe os avisos no Telegram.
 
