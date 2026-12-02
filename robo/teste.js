@@ -378,6 +378,7 @@ t('legenda por rede: lista as manchetes, veículos sem link no Instagram, link n
   assert.ok(!ig.includes('https://') && yt.includes('https://g1.globo.com/materia-1'));
   // g1 e ge são do mesmo grupo (globo.com): aparece uma vez só
   assert.strictEqual((ig.match(/\bg1\b/g) || []).length, 1);
+  assert.ok(ig.includes(r.AVISO_IA_META) && !yt.includes(r.AVISO_IA_META), 'aviso de IA só onde a rede não marca (02/12)');
   for (const l of [ig, yt]) assert.ok(l.includes(r.AVISO_IA) && l.includes('#varzeiro') && l.length <= 2200);
   assert.deepStrictEqual(r.hashtagsFinais(['#Futebol', 'brasileirao', 'VARzeiro']), ['#Futebol', '#brasileirao', '#VARzeiro']);
 });

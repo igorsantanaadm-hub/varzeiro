@@ -80,7 +80,7 @@ function htmlTela(tipo, dados) {
     h += logo(190, 560, 150);
     h += `<div class="manchete" data-caber style="top:860px;height:260px;justify-content:center;text-align:center"><div style="font-size:96px">${destacar(dados.tela || 'Siga o *VARzeiro*')}</div></div>`;
     h += `<div style="position:absolute;left:80px;right:80px;top:1170px;text-align:center;font-size:44px;font-weight:600;color:${COR.cinza};line-height:1.3">` +
-      `As notícias que importam, rápido.<br>Checadas em 2 veículos, ${esc(dados.rotulo || 'duas vezes por dia')}.</div>`;
+      `Notícias e resultados do futebol.<br>Checados em 2 veículos, todo dia ${esc(dados.rotulo || 'às 12h30')}.</div>`;
     if (dados.legenda) h += `<div class="legenda" data-caber style="top:1420px"><div>${destacar(dados.legenda)}</div></div>`;
     return h + AJUSTE;
   }
@@ -101,7 +101,7 @@ function htmlTela(tipo, dados) {
   const fonte = dados.fonte ? `<b>Fonte: ${esc(dados.fonte)}</b>` : '';
   h += '<div class="foto">' + (dados.imagem
     ? `<img src="${arq(dados.imagem)}"><div class="credito"><span>Imagem ilustrativa${dados.credito ? ' · ' + esc(dados.credito) : ''}</span>${fonte}</div>`
-    : `<div class="semfoto" style="color:${corEditoria(dados.editoria)}">${tipo === 'cena' ? dados.indice : '60'}</div>${fonte ? '<div class="credito"><span></span>' + fonte + '</div>' : ''}`) + destaque + '</div>';
+    : `<div class="semfoto" style="color:${corEditoria(dados.editoria)}">${tipo === 'cena' ? dados.indice : 'VAR'}</div>${fonte ? '<div class="credito"><span></span>' + fonte + '</div>' : ''}`) + destaque + '</div>';
   if (dados.legenda) h += `<div class="legenda" data-caber><div>${destacar(dados.legenda)}</div></div>`;
   return h + AJUSTE;
 }
@@ -230,7 +230,7 @@ function htmlAnimado(cena) {
     h += logo(190, 560, 150);
     h += `<div class="manchete" data-caber style="top:860px;height:260px;justify-content:center;text-align:center"><div style="font-size:96px">${manchete}</div></div>`;
     h += `<div id="sub" style="position:absolute;left:80px;right:80px;top:1170px;text-align:center;font-size:44px;font-weight:600;color:${COR.cinza};line-height:1.3;opacity:0">` +
-      `As notícias que importam, rápido.<br>Checadas em 2 veículos, ${esc(d.rotulo || 'duas vezes por dia')}.</div>`;
+      `Notícias e resultados do futebol.<br>Checados em 2 veículos, todo dia ${esc(d.rotulo || 'às 12h30')}.</div>`;
   } else {
     h += logo(60, 60, 64);
     h += `<div class="data">${esc(d.rotulo || '')}</div>`;
@@ -244,7 +244,7 @@ function htmlAnimado(cena) {
       ? `<video class="fx" src="${arq(f.arquivo)}" muted playsinline preload="auto"></video>`
       : `<img class="fx" src="${arq(f.arquivo)}">`).join('');
     h += `<div class="foto" style="opacity:0">` + (fotos ||
-      `<div class="semfoto" style="color:${corEditoria(d.editoria)}">${tipo === 'cena' ? d.indice : '60'}</div>`) + '</div>' +
+      `<div class="semfoto" style="color:${corEditoria(d.editoria)}">${tipo === 'cena' ? d.indice : 'VAR'}</div>`) + '</div>' +
       '<div class="sombra cima"></div><div class="sombra baixo"></div>' +
       `<div class="credito-ia" id="cred">${fotos ? 'Imagem ilustrativa' : ''}</div>` +
       (d.fonte ? `<div class="fonte" id="fonte">Fonte: ${esc(d.fonte)}</div>` : '') +
