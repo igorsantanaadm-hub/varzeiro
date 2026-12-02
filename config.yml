@@ -19,6 +19,9 @@ groq_raciocinio: medium                   # low = gasta menos cota; high = pensa
 edicoes:
   - nome: dia
     publica: "12:30"            # meio-dia e meia: com os jogos da noite anterior e as notícias da manhã
+# 🏁 Largada (02/12/2026): a recepção da Cloudflare começa as pautas no minuto certo (o horário do GitHub atrasa).
+# Hora de Brasília. Se mudar, mude também o cron do pautas.yml e rode de novo "Instalar a recepção (Cloudflare)".
+largadas: ["10:37"]
 validade_horas: 10                # giro não publicado X horas depois de criado vira notícia velha: o robô não publica
 
 # ---------------------------------------------------------------- agente revisor (30/11/2026)
