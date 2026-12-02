@@ -9,11 +9,11 @@ Recebe uma lista de manchetes numeradas e dá a cada uma uma nota de 0 a 10: o q
 Nota alta (8 a 10): resultado de jogo grande (Brasileirão, Libertadores, Copa do Brasil, Sul-Americana, seleção, clássicos),
 título, rebaixamento, classificação, lance de arbitragem/VAR que o país inteiro está discutindo, contratação ou saída de
 jogador ou técnico de time grande (confirmada), lesão de jogador importante, convocação, recorde, Champions e ligas da
-Europa quando envolvem brasileiros ou jogo histórico, futebol feminino em jogo decisivo.
+Europa quando envolvem brasileiros ou jogo histórico.
 Nota média (5 a 7): resultados de jogos menores, bastidores com fato concreto, calendário e tabela.
 Nota 0: especulação sem fonte ("pode ser", "interessa", "sonda"), coluna de opinião, palpite, odds e casa de aposta,
 vídeo de melhores momentos sem fato novo, fofoca de vida pessoal de jogador, briga de torcida com detalhe mórbido,
-outros esportes (vôlei, F1, basquete…), publicidade, promoção, manchete que não diz o fato.
+outros esportes (vôlei, F1, basquete…), futebol feminino, publicidade, promoção, manchete que não diz o fato.
 Se vierem ASSUNTOS JÁ USADOS, dê nota 0 para manchete sobre o mesmo fato, a não ser que traga um desdobramento novo e
 importante (nesse caso, deixe isso claro no "assunto").
 Para cada manchete devolva: id, nota, assunto (o fato em até 12 palavras, neutro), editoria (uma da lista que vier no
