@@ -56,7 +56,6 @@ editorias:
   - mercado da bola
   - futebol internacional
   - arbitragem
-  - futebol feminino
   - resultados
 
 # Fontes de notícia. "url" = feed RSS; "busca" = busca no Google News (últimas 24 h).
@@ -77,8 +76,6 @@ fontes:
     busca: 'arbitragem VAR pênalti'
   - nome: Google News – Futebol internacional
     busca: 'Champions League OR "Premier League" OR "La Liga"'
-  - nome: Google News – Futebol feminino
-    busca: '"futebol feminino"'
 
 # Veículos reconhecidos a mais (o robô já conhece a grande imprensa; veja RECONHECIDOS em robo/regras.js).
 # Uma notícia só é confirmada com pelo menos 1 veículo reconhecido ou fonte oficial. Escreva o endereço sem www.
