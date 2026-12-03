@@ -120,7 +120,8 @@ velocidade_voz: 1.08              # velocidade do Kokoro (1.0 = normal)
 # Buffer (YouTube e TikTok). Instagram e Facebook o robô publica direto, pela Meta.
 # buffer_auto: rede → NOME da conta como aparece no "Teste do Buffer". Vazio = não agenda sozinho.
 # ⚠️ Preencha só depois de rodar o "Teste do Buffer" e conferir o nome (proteção contra postar na conta errada).
-buffer_auto: {}                   # vazio até rodar o "Teste do Buffer" e conferir o nome das contas do VARzeiro
+buffer_auto:
+  youtube: "Varzeiro"             # confirmado no Teste do Buffer em 02/12/2026 (TikTok ainda não conectado no Buffer)
 # redes que vão no pacote manual (você sobe no Buffer e toca em "✅ Agendado no Buffer")
 youtube_categoria: "17"           # categoria do vídeo no YouTube (obrigatória no Buffer): 17 = Esportes
 buffer_manual: []                 # vazio: YouTube e TikTok vão no automático, no mesmo horário do Instagram
