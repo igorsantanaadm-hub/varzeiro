@@ -1,0 +1,631 @@
+{
+  "id": "V261203-1",
+  "criada_em": "2026-12-03T15:59:38.513Z",
+  "status": "aprovada",
+  "categoria": "giro",
+  "edicao": {
+    "nome": "dia",
+    "texto": "12:30",
+    "publicar_em": "2026-12-04T15:30:00.000Z"
+  },
+  "vence_em": "2026-12-04T16:30:00.000Z",
+  "tema": "Botafogo e Internacional são rebaixados no encerramento do Brasileirão 2026 · Palhinha, ídolo do São Paulo e ex-Seleção, morre em acidente de carro · Endrick pede para deixar o Real Madrid e manifesta desejo de jogar no Milan · CBF reúne Renato Gaúcho e Abel Ferreira em coletiva antes da final da Copa do Brasil",
+  "noticias": [
+    {
+      "manchete": "Brasileirão 2026 termina com Botafogo e Internacional rebaixados",
+      "veiculo": "Fan F1",
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPWnRrRmZYNmZTeHk4WDV5aTFCVW9YSEZ5UThudnQtOEpjVWI2eDM2UHgxUUo4NU9BOVlJV0JQRU5vZ3FFVGh2X2FUOW15Sy1QUGlqdVE3Q1RzUnpBWnRjeXJWQXhiT1BnM0tzMWxkaWNlTmdWOFoxQmk3OURMX2RIdDRtRnVBaUlOa2RxYjVON1hjamlkbnE0UHdUS0U5UQ?oc=5",
+      "assunto": "Botafogo e Internacional são rebaixados no encerramento do Brasileirão 2026",
+      "editoria": "Brasileirão",
+      "nota": 10,
+      "violencia": false,
+      "checagem": {
+        "afirmacoes": [
+          {
+            "texto": "Botafogo e Internacional foram rebaixados para a Série B ao término do Campeonato Brasileiro de 2026.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              3,
+              4,
+              5,
+              6
+            ],
+            "independentes": 5,
+            "oficial": false,
+            "veiculos": [
+              "ge",
+              "Agência Brasil",
+              "istoe.com.br",
+              "UOL",
+              "espn.com.br"
+            ],
+            "reconhecidos": 5
+          },
+          {
+            "texto": "O Campeonato Brasileiro de 2026 chegou ao fim na noite de quarta-feira.",
+            "status": "FONTE ÚNICA",
+            "fontes": [
+              1
+            ],
+            "independentes": 1,
+            "oficial": false,
+            "veiculos": [
+              "ge"
+            ],
+            "reconhecidos": 1
+          },
+          {
+            "texto": "O Internacional perdeu para o Cruzeiro e foi rebaixado.",
+            "status": "FONTE ÚNICA",
+            "fontes": [
+              1
+            ],
+            "independentes": 1,
+            "oficial": false,
+            "veiculos": [
+              "ge"
+            ],
+            "reconhecidos": 1
+          },
+          {
+            "texto": "O Botafogo foi derrotado pelo Santos na última rodada.",
+            "status": "FONTE ÚNICA",
+            "fontes": [
+              1
+            ],
+            "independentes": 1,
+            "oficial": false,
+            "veiculos": [
+              "ge"
+            ],
+            "reconhecidos": 1
+          }
+        ],
+        "fato_central": "Botafogo e Internacional foram rebaixados no encerramento do Brasileirão 2026, conforme divulgado pelas matérias.",
+        "ressalvas": "",
+        "lados": "",
+        "data_do_fato": "02/12/2026",
+        "veredito": "PASSA",
+        "motivo": "O fato central está totalmente confirmado pelas fontes e matérias recentes do encerramento do campeonato.",
+        "ajustes": [
+          "rebaixei \"O Campeonato Brasileiro de 2026 chegou ao fim na n…\" (só 1 veículo independente, sem fonte oficial)",
+          "rebaixei \"O Internacional perdeu para o Cruzeiro e foi rebai…\" (só 1 veículo independente, sem fonte oficial)",
+          "rebaixei \"O Botafogo foi derrotado pelo Santos na última rod…\" (só 1 veículo independente, sem fonte oficial)"
+        ]
+      },
+      "fontes": [
+        {
+          "n": 1,
+          "titulo": "Veja classificados para a Libertadores, Sul-Americana e rebaixados | Ge",
+          "url": "https://ge.globo.com/rs/futebol/brasileirao-serie-a/noticia/2026/12/02/brasileirao-2026-veja-todos-classificados-para-a-libertadores-sul-americana-e-rebaixados.ghtml",
+          "dominio": "ge.globo.com",
+          "data": "Thu, 03 Dec 2026 02:32:27 GMT",
+          "trecho": "- 8º) Red Bull Bragantino - 9º) Vasco - 10º) Atlético-MG - 11º) São Paulo - 12º) Coritiba - 13º) Corinthians Inter perde para o Cruzeiro e está rebaixado para a Sér Inter perde para o Cruzeiro e está rebaixado para a Sér Rebaixados para a Série B 2027 - 17º) Botafogo - 18º) Internacional - 19º) Remo - 20º) Chapecoense [...] Veja a expressão de Tite após o terceiro gol do Santos sobre o Botafogo Veja a expressão de Tite após o terceiro gol do Santos sobre o Botafogo Adicione o ge como Fonte Preferida no Google Adicionar O Campeonato Brasileiro chegou ao fim na noite desta quarta-feira com as definições que faltavam nas partes de cima e de baixo da tabela. O Flamengo foi o campeão com duas rodadas de antecedência e outras equipes comemoram a classificação à Libertadores. [...] O Tricolor decide o título contra o Palmeiras, domingo, no estádio Mané Garrincha. O G-7 no Brasileirão veio com o",
+          "completo": "Veja a expressão de Tite após o terceiro gol do Santos sobre o Botafogo Veja a expressão de Tite após o terceiro gol do Santos sobre o Botafogo Adicione o ge como Fonte Preferida no Google Adicionar O Campeonato Brasileiro chegou ao fim na noite desta quarta-feira com as definições que faltavam nas partes de cima e de baixo da tabela. O Flamengo foi o campeão com duas rodadas de antecedência e outras equipes comemoram a classificação à Libertadores. Grêmio 1 x 0 Mirassol melhores momentos 38ª rodada Brasileirão 2026 Grêmio 1 x 0 Mirassol melhores momentos 38ª rodada Brasileirão 2026 Entre elas, o Grêmio, que em 90 minutos venceu o Mirassol pelo placar mínimo, evitou o rebaixamento e confirmou a disputa da competição continental após duas temporadas, vaga garantida pela final da Copa do Brasil. O Tricolor decide o título contra o Palmeiras, domingo, no estádio Mané Garrincha. O G-7 no Brasileirão veio com o título da Libertadores pelo time paulista e a presença do Verdão na final da Copa do Brasil. Abaixo, o ge resume os principais resultados da Brasileirão 2026. Bahia venceu o Galo e se garantiu na fase de grupos da Libertadores Bahia venceu o Galo e se garantiu na fase de grupos da Libertadores Classificados para a Libertadores 2026 - 1º) Flamengo \\[campeão] - 2º) Palmeiras - 3°) Cruzeiro - 4º) Fluminense - 5º ) Bahia - 6º ) Athletico \\[fase prévia] - 7º ) Santos \\[fase prévia] \\ 16º colocado, o Grêmio está classificado à fase de grupos da Libertadores por ser finalista da Copa do Brasil, e seu adversário na decisão, o Palmeiras, já tem assegurada uma vaga direta no torneio continental Classificados para a Sul-Americana 2026 - 8º) Red Bull Bragantino - 9º) Vasco - 10º) Atlético-MG - 11º) São Paulo - 12º) Coritiba - 13º) Corinthians Inter perde para o Cruzeiro e está rebaixado para a Sér Inter perde para o Cruzeiro e está rebaixado para a Sér Rebaixados para a Série B 2027 - 17º) Botafogo - 18º) Internacional - 19º) Remo - 20º) Chapecoense Grêmio e Mirassol escaparam do rebaixamento na última rodada. Assim, o Tricolor gaúcho está na fase de grupos da Conmebol Libertadores, enquanto o Mirassol ficou no limbo, sem vaga para os torneios continentais em 2027.",
+          "manchete": false
+        },
+        {
+          "n": 2,
+          "titulo": "Presidente diz que Inter vive momento mais difícil da história e reclama de jogadores: \"Vão para o Caribe com muito dinheiro\"",
+          "url": "https://ge.globo.com/rs/futebol/times/internacional/noticia/2026/12/03/presidente-diz-que-inter-vive-momento-mais-dificil-da-historia-e-reclama-de-jogadores-vao-para-o-caribe-com-muito-dinheiro.ghtml",
+          "dominio": "ge.globo.com",
+          "data": "Thu, 03 Dec 2026 05:00:00 GMT",
+          "trecho": "O presidente Alessandro Barcellos se manifestou sobre o rebaixamento do Inter. O dirigente pediu desculpas pelo fracasso, admitiu os erros,",
+          "completo": "",
+          "manchete": false
+        },
+        {
+          "n": 3,
+          "titulo": "Brasileirão: Inter é rebaixado e Botafogo cai pela quarta vez",
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxONXZibkJQNVh3T0R2enZzQ0Q1MlQ5Uy1zWE5mX0NWSlkyMFg5ZGlRQjZmMk1aM2NyUllGdWZETzlHSmlBU3ozeFQwUXlsZjY2ODZ0bDlBMmZkNHZxZUdZd1FjMkV2TWZkMm5WSEZEWkhwSm56a255TzUtUW4xb3pPdGtBdFlzcVVQZmstX0xsVE40azByTzBLX1FYaG1HS29ROTRz?oc=5",
+          "dominio": "agenciabrasil.ebc.com.br",
+          "data": "2026-12-03",
+          "trecho": "Brasileirão: Inter é rebaixado e Botafogo cai pela quarta vez",
+          "completo": "",
+          "manchete": true
+        },
+        {
+          "n": 4,
+          "titulo": "Botafogo e Internacional são rebaixados à Série B em noite dramática",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5TbjdjVklZc0NjZVB0RDAwZjhYdno3RWVtQzhRMS13Qm5LZmlCdzZ0ZHVqT2g5LTJtMW5iRDVuNHhtQ2h1UHBsS2QxWFdIYkcwanZsTGFOR1FGeDgxY0VpbWpsbk9GVkRLNkNzVkZ1N09MVm9FSWc?oc=5",
+          "dominio": "istoe.com.br",
+          "data": "2026-12-03",
+          "trecho": "Botafogo e Internacional são rebaixados à Série B em noite dramática",
+          "completo": "",
+          "manchete": true
+        },
+        {
+          "n": 5,
+          "titulo": "Inter e Botafogo perdem na rodada, e Brasilerão tem dois grandes rebaixados",
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOT19VcDFQMHlSVjYxY1AtaUhwa29oeFNOODJYenYxM2Z5SFBEVFVnTFdOdHA2cW50T0swdDdmSFBCVWZZUDEyQ19fT3E3cEsxblJCV0ZOb2xmLUdFSzhkNW91QW9rZFpfZVg1R01Dc085RTBGUTYwQkhMWEsxbU9NSThmeWVRRzgyNmJJVDVla3FxcklaYkpvTlI2UUI?oc=5",
+          "dominio": "uol.com.br",
+          "data": "2026-12-03",
+          "trecho": "Inter e Botafogo perdem na rodada, e Brasilerão tem dois grandes rebaixados",
+          "completo": "",
+          "manchete": true
+        },
+        {
+          "n": 6,
+          "titulo": "Classificação do Brasileirão: como ficou a tabela final após rebaixamentos de Botafogo e Internacional",
+          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOaUgyVExIM0R6YmYyektFdUt5YzVWajFCN0puZll0N1VLNThVeE1uLTNCTlVWVW5TRkFPdXE4MHBKUHlGX0tzQV9SRGRBZjZEQTF2WnNKcmVLdmt5Y2hvTWZFM1E3RnhRUWRjNFY1am9lRTBXQk5PWGpNZWRNa3BWdEt4QjF5eWM3ZlRDaVF6OEpoVnRrYjZsOC1fM1FVNGFjeXp3ZEowNldHN1hWOGVGamtHT2NfREdfMWZaVDFoaE9RTnc?oc=5",
+          "dominio": "espn.com.br",
+          "data": "2026-12-03",
+          "trecho": "Classificação do Brasileirão: como ficou a tabela final após rebaixamentos de Botafogo e Internacional",
+          "completo": "",
+          "manchete": true
+        }
+      ],
+      "n": 1
+    },
+    {
+      "manchete": "Palhinha, ídolo do São Paulo e ex-Seleção Brasileira, morre em acidente de carro aos 58 anos",
+      "veiculo": "Portal Márcia Piovesan",
+      "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxORFc0eEtqbDZwZUd2Y1dDbHNPbHE0U0hDNUc4ZV9hMmdwTEVzOV90SGgtTHZzVlJwZlJTb2k4eGpJX0VSWk9za0VBLUZHNEpCTlBYZVZRSU5mc1A5dFBReEY3aVlxZTAxNGlJUDR3dGkzbzRwWmZXcWpLNTVVOGlGNXNLV0d2TE00UjB5OEtFSFZZc2RoVzBRaF9yYW8xNERlb3hkRzlUd0xUVG51ck9oa3VLYzFZNmRQLUZRZ3paRl9WRkVibnhKdk55d19GMlRK?oc=5",
+      "assunto": "Palhinha, ídolo do São Paulo e ex-Seleção, morre em acidente de carro",
+      "editoria": "seleção",
+      "nota": 8,
+      "violencia": true,
+      "checagem": {
+        "afirmacoes": [
+          {
+            "texto": "O ex-jogador Palhinha, ídolo do São Paulo e com passagem pela Seleção Brasileira, morreu aos 58 anos em um acidente de carro na manhã desta quarta-feira.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2,
+              3,
+              4,
+              5,
+              6
+            ],
+            "independentes": 4,
+            "oficial": false,
+            "veiculos": [
+              "ge",
+              "g1",
+              "Agência Brasil",
+              "espn.com.br",
+              "CNN Brasil",
+              "gazetaesportiva.com"
+            ],
+            "reconhecidos": 5
+          },
+          {
+            "texto": "O acidente ocorreu na Rodovia Dona Leonor Mendes de Barros (SP-333), em Guarantã, no interior de São Paulo.",
+            "status": "FONTE ÚNICA",
+            "fontes": [
+              1,
+              2
+            ],
+            "independentes": 1,
+            "oficial": false,
+            "veiculos": [
+              "ge",
+              "g1"
+            ],
+            "reconhecidos": 1
+          },
+          {
+            "texto": "Segundo a Artesp e a Polícia Militar Rodoviária, ele dirigia uma BMW X5, perdeu o controle da direção por motivos desconhecidos, saiu da pista e bateu contra um poste.",
+            "status": "FONTE ÚNICA",
+            "fontes": [
+              1,
+              2
+            ],
+            "independentes": 1,
+            "oficial": false,
+            "veiculos": [
+              "ge",
+              "g1"
+            ],
+            "reconhecidos": 1
+          }
+        ],
+        "fato_central": "O ex-jogador Palhinha, ídolo do São Paulo e com passagem pela Seleção Brasileira, morreu aos 58 anos em um acidente de carro na Rodovia SP-333, em Guarantã (SP), na manhã desta quarta-feira.",
+        "ressalvas": "",
+        "lados": "",
+        "data_do_fato": "02/12/2026",
+        "veredito": "PASSA",
+        "motivo": "A notícia é recente, amplamente confirmada por múltiplas fontes confiáveis e detalha corretamente as circunstâncias do fato.",
+        "ajustes": [
+          "rebaixei \"O acidente ocorreu na Rodovia Dona Leonor Mendes d…\" (só 1 veículo independente, sem fonte oficial)",
+          "rebaixei \"Segundo a Artesp e a Polícia Militar Rodoviária, e…\" (só 1 veículo independente, sem fonte oficial)"
+        ]
+      },
+      "fontes": [
+        {
+          "n": 1,
+          "titulo": "Palhinha, ídolo de São Paulo e Cruzeiro, morre em acidente em SP | Ge",
+          "url": "https://ge.globo.com/sp/tem-esporte/futebol/noticia/2026/12/02/palhinha-idolo-do-sao-paulo-morre-em-acidente-de-carro-em-sp.ghtml",
+          "dominio": "ge.globo.com",
+          "data": "Wed, 02 Dec 2026 17:32:36 GMT",
+          "trecho": "Morre Palhinha, ídolo do São Paulo e campeão mundial e da Libertadores, aos 58 anos Morre Palhinha, ídolo do São Paulo e campeão mundial e da Libertadores, aos 58 anos Adicione o ge como Fonte Preferida no Google Adicionar Palhinha, ídolo do São Paulo e do Cruzeiro, morreu aos 58 anos em um acidente de carro na manhã desta quarta-feira, na Rodovia SP 333 em Guarantã, no interior de São Paulo, a 400 quilômetros da capital. Ele deixa duas filhas e um filho. [...] Ele ficou preso às ferragens, mas não resistiu aos ferimentos e teve a morte confirmada por volta do meio-dia. O carro foi retirado do local por uma máquina retroescavadeira. Não havia nenhum passageiro com o empresário. Carro de Palhinha se chocou contra o poste na Rodovia Dona Leonor Mendes de Barros — Foto: Artesp [...] O ex-craque foi jogador profissional entre 1988 e 2006 e marcou época no São Paulo, onde fez 71 gols em 232 j",
+          "completo": "Morre Palhinha, ídolo do São Paulo e campeão mundial e da Libertadores, aos 58 anos Morre Palhinha, ídolo do São Paulo e campeão mundial e da Libertadores, aos 58 anos Adicione o ge como Fonte Preferida no Google Adicionar Palhinha, ídolo do São Paulo e do Cruzeiro, morreu aos 58 anos em um acidente de carro na manhã desta quarta-feira, na Rodovia SP 333 em Guarantã, no interior de São Paulo, a 400 quilômetros da capital. Ele deixa duas filhas e um filho. Com gol de Palhinha, São Paulo vence o Milan e é bicampeão do Mundial Interclubes 1993 Com gol de Palhinha, São Paulo vence o Milan e é bicampeão do Mundial Interclubes 1993 Segundo a Artesp (Agência Reguladora de Transporte), o ex-atacante Jorge Ferreira da Silva perdeu o controle da sua BMW X5 por motivos desconhecidos, o veículo dele capotou e se chocou contra o poste no canteiro lateral da pista, no km 279. Ele ficou preso às ferragens, mas não resistiu aos ferimentos e teve a morte confirmada por volta do meio-dia. O carro foi retirado do local por uma máquina retroescavadeira. Não havia nenhum passageiro com o empresário. Carro de Palhinha se chocou contra o poste na Rodovia Dona Leonor Mendes de Barros — Foto: Artesp O ex-craque foi jogador profissional entre 1988 e 2006 e marcou época no São Paulo, onde fez 71 gols em 232 jogos entre 1992 e 1995 no time de Telê Santana que foi bicampeão da Libertadores do Mundial, com ele sendo artilheiro da edição de 1992. Pela seleção brasileira, disputou a Copa América de 1993 e, ao todo com a amarelinha, fez cinco gols em 16 partidas. Palhinha foi ídolo do São Paulo nos anos 1990 — Foto: Divulgação/São Paulo FC Palhinha era um dos representantes da Duarte Sports, empresa que faz agenciamento de atletas, focada em jogadores de base. Nascido em Carangola, em Minas Gerais, o empresário participou de um evento nessa terça-feira em Franca, no lançamento do elenco da Francana para a Série A3 do Paulista e a Copinha. Ele estava voltando para Marília, cidade onde mora no interior paulista. No sábado, iria para Belo Horizonte para o aniversário da filha. Palhinha chegou a ser presidente e técnico do Boston City FC, dos Estados Unidos, onde ficou até 2018. No ano seguinte, comprou o União de Almeirim, de Portugal. Ele também foi dono de uma clínica de beleza na Zona Leste de São Paulo. Veja imagens de Palhinha em evento em Franca (SP) um dia antes de morrer um dia antes de morrer\") Veja imagens de Palhinha em evento em Franca (SP) um dia antes de morrer Veja fotos do local do acidente Carro de Palhinha saiu da pista e invadiu o canteiro lateral — Foto: Divulgação/Polícia Rodoviária de Lins Local do acidente do ex-jogador Palhinha, em rodovia no interior de SP — Foto: Divulgação/Polícia Rodoviária de Lins Números da carreira de Palhinha - América-MG (1988 a 1991, 2000 e 2002): 13 gols em 37 jogos - São Paulo (1992 a 1995): 71 gols em 232 jogos - Seleção brasileira (1992 e 1993): 5 gols em 16 jogos - Cruzeiro (1996 e 1997): 36 gols em 103 jogos - Mallorca, Espanha (1997 e 1998): nenhum gol em 11 jogos - Flamengo (1998): 1 gol em 18 jogos - Grêmio (1998 e 1999): 3 gols em 25 jogos - Botafogo-SP (1999): 2 gols em 11 jogos - Sporting Cristal, Peru (2000): 5 gols em 5 jogos - Alianza Lima, Peru (2001): 11 gols em 11 jogos - Gama (2001): 2 gols em 9 jogos - Marília (2002): 1 gol em 15 jogos - Comercial-SP (2003): 2 gols em 6 jogos - Uberaba (2003), Ipatinga (2004) e Farroupilha (2005): sem jogos oficiais - Bandeirante-SP (2004): 3 gols em 12 jogos - Chapecoense (2005): 1 gol em 1 jogo - Guarulhos (2006): nenhum gol em 1 jogo Relembre o bicampeonato da Libertadores do Cruzeiro de 1997, com Palhinha no time Relembre o bicampeonato da Libertadores do Cruzeiro de 1997, com Palhinha no time Veja gols e lances de Palhinha Duplas Espetaculares: Raí e Palhinha jogaram pouco tempo, mas ganharam muito com a camisa do São Paulo Duplas Espetaculares: Raí e Palhinha jogaram pouco tempo, mas ganharam muito com a camisa do São Paulo Em 1992, Flamengo vence São Paulo e Palhinha marca o primeiro do tricolor Em 1992, Flamengo vence São Paulo e Palhinha marca o primeiro do tricolor Em 1996, Cruzeiro vence o Atlético-MG e Palhinha marca o primeiro para a Raposa Em 1996, Cruzeiro vence o Atlético-MG e Palhinha marca o primeiro para a Raposa Em 1997, Cruzeiro vence o Grêmio por 1 a 0, e Palhinha marca para Raposa Em 1997, Cruzeiro vence o Grêmio por 1 a 0, e Palhinha marca para Raposa Retrô: Pelo Cruzeiro, Palhinha fica livre, tenta encobrir Velloso, mas o goleiro defende Retrô: Pelo Cruzeiro, Palhinha fica livre, tenta encobrir Velloso, mas o goleiro defende",
+          "manchete": false
+        },
+        {
+          "n": 2,
+          "titulo": "Palhinha, ídolo do São Paulo, morre em acidente na rodovia SP-333 | G1",
+          "url": "https://g1.globo.com/sp/bauru-marilia/noticia/2026/12/02/motorista-morre-em-acidente-na-sp-333-em-guaranta.ghtml",
+          "dominio": "g1.globo.com",
+          "data": "Wed, 02 Dec 2026 17:49:20 GMT",
+          "trecho": "Jorge Ferreira da Silva, de 58 anos, dirigia uma BMW X5 quando, por motivos ainda desconhecidos, perdeu o controle da direção, saiu pelo acostamento e bateu contra um poste no canteiro lateral da pista, parando cerca de 25 metros depois. Na noite de terça-feira (1º), véspera do acidente, Palhinha participou em Franca (SP) do lançamento do elenco da Francana, a convite do presidente do clube. Ele pernoitou na cidade e seguia viagem de volta para Marília (SP), onde residia. LEIA TAMBÉM [...] Adicionar O ex-jogador Palhinha, ídolo do São Paulo e com passagem pela Seleção Brasileira, morreu em um acidente de carro na manhã desta quarta-feira (2), na Rodovia Dona Leonor Mendes de Barros (SP-333), em Guarantã (SP), a cerca de 400 km da capital paulista. A identidade da vítima foi confirmada pela Polícia Militar Rodoviária. [...] Carreira Jogador profissional entre 1988 e 2006, Palhinha marcou ",
+          "completo": "Ídolo do São Paulo, Palhinha morre em acidente no interior de SP aos 58 anos Ídolo do São Paulo, Palhinha morre em acidente no interior de SP aos 58 anos Adicione o g1 como Fonte Preferida no Google Adicionar O ex-jogador Palhinha, ídolo do São Paulo e com passagem pela Seleção Brasileira, morreu em um acidente de carro na manhã desta quarta-feira (2), na Rodovia Dona Leonor Mendes de Barros (SP-333), em Guarantã (SP), a cerca de 400 km da capital paulista. A identidade da vítima foi confirmada pela Polícia Militar Rodoviária. De acordo com informações da concessionária Entrevias, repassadas à Agência de Transporte do Estado de São Paulo (Artesp), o acidente ocorreu por volta das 10h40, no km 279 da via, no sentido oeste. Palhinha, ídolo do São Paulo, morre em acidente no interior de São Paulo — Foto: Artesp/Divulgação Jorge Ferreira da Silva, de 58 anos, dirigia uma BMW X5 quando, por motivos ainda desconhecidos, perdeu o controle da direção, saiu pelo acostamento e bateu contra um poste no canteiro lateral da pista, parando cerca de 25 metros depois. Na noite de terça-feira (1º), véspera do acidente, Palhinha participou em Franca (SP) do lançamento do elenco da Francana, a convite do presidente do clube. Ele pernoitou na cidade e seguia viagem de volta para Marília (SP), onde residia. LEIA TAMBÉM Equipes de resgate e do Corpo de Bombeiros foram acionadas, mas a morte foi constatada no local. Palhinha, ídolo do São Paulo, morre em acidente no interior de São Paulo — Foto: Reprodução Carreira Jogador profissional entre 1988 e 2006, Palhinha marcou época no São Paulo, onde fez 71 gols em 232 jogos entre 1992 e 1995. Sob o comando do técnico Telê Santana, conquistou o bicampeonato da Copa Libertadores e do Mundial de Clubes, sendo o artilheiro da Libertadores na edição de 1992. Palhinha foi ídolo do São Paulo nos anos 1990 — Foto: Divulgação/São Paulo FC Ele também conquistou a Libertadores pelo Cruzeiro, em 1997, e defendeu Flamengo (1998), Grêmio (1998 e 1999) e Mallorca, da Espanha, entre outros clubes. Pela Seleção Brasileira, disputou a Copa América e marcou cinco gols em 16 partidas. Atualmente, era um dos representantes da Duarte Sports, empresa que atua no agenciamento de atletas com foco em jogadores de base. Palhinha, ídolo do São Paulo, morre em acidente no interior de São Paulo — Foto: Reprodução DESTAQUES G1 BAURU E MARÍLIA Veja mais notícias da região no g1 Bauru e Marília.",
+          "manchete": false
+        },
+        {
+          "n": 3,
+          "titulo": "Bicampeão mundial pelo São Paulo, Palhinha morre em acidente de carro",
+          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNaS1iLTdlNG1NbmZ3amU4R095SlRhdDNKbTJuNTNHYm5oMFZldkU5QlpYRjluMkRycWtvMlhFWERYTzY4U19hQTBHclA2YVpCeFNqVnNzTUhqOHNxNU54cV9WZzZhYzVRcFJrVVp2RGJGWFpfel84SXdfYkFUZm5fbFM2QUx4cEV5QXA3Z3lYSWhmNFRqTmdrSDhralRzSUJOaEJ6bHhDYTVlejE4ZDE0Mkt3TWhwZEc0YmdoaTllb2Y4X1Yy?oc=5",
+          "dominio": "agenciabrasil.ebc.com.br",
+          "data": "2026-12-02",
+          "trecho": "Bicampeão mundial pelo São Paulo, Palhinha morre em acidente de carro",
+          "completo": "",
+          "manchete": true
+        },
+        {
+          "n": 4,
+          "titulo": "Palhinha, ídolo do São Paulo, morre aos 58 anos em acidente de carro",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxObWxUTV92ZlotUnNNN1A0WGpRMDUxMkU0ZmJBTk8xVnhobFhCOFRHRC1hX3VuWkpZNmxpSENzeVJ4Q1pMZzhjeGVCdnpKc3djWl84QUh1SWdTaXkwakF6c3lzVEQyNzZ1QUlsdkR6MmJZenpMQkMycUVMbExHUXBCX2VKOU5sT2VQTGV5RjBSUm9CSHB5UktHV2pFQVZGS01EdWc?oc=5",
+          "dominio": "espn.com.br",
+          "data": "2026-12-02",
+          "trecho": "Palhinha, ídolo do São Paulo, morre aos 58 anos em acidente de carro",
+          "completo": "",
+          "manchete": true
+        },
+        {
+          "n": 5,
+          "titulo": "Morre Palhinha, ídolo do São Paulo, em acidente de carro aos 58 anos",
+          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQUXJDbTBSOEpEYkp3TDZfWWo5NkEzdDBFS2ctQmw5TlVWVVRSQXlCbHBNZnAwRGJhVnJrQVNmdkpfaWlaY2pRdFMwWS1PZldxem93dnlNaXlKWElmU3lLMGhYa0tyaDRTUEl4RUQtWGZVZzNyU0JGdC1wR1I1VlNzZUJ1dVMxWnp6UGtpOGItMlRYTXl1SUhNUFVXUnRoMEt1UDhHVzdXSGpKX0FoeVpUc1h1V1pJYXhUU214bXM5UmI?oc=5",
+          "dominio": "cnnbrasil.com.br",
+          "data": "2026-12-02",
+          "trecho": "Morre Palhinha, ídolo do São Paulo, em acidente de carro aos 58 anos",
+          "completo": "",
+          "manchete": true
+        },
+        {
+          "n": 6,
+          "titulo": "Palhinha, ídolo do São Paulo, morre aos 58 anos em acidente de carro no interior de SP",
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNLTdWbmhfS2pZRzFyQ09rUExCUUxzRDVvT1htLUd2d2RxcmRHbzVhSzRyZkFJcV9waFZ6VWxWODNYZG0yX1gya0c0RElia1JNcmRUWVBWZWwydXluaTdFQnFTZ2FaRTg1emc5aVNCNUJ6aWVmc1E5dVU0UVJDRFZLZUhxaEhYdDdYV1U5NWVFVElpcVZnRm9reDNn0gGfAUFVX3lxTE1QUmhzZjVhTHFIX2JLV3czVzVRYlBkOWJqdF9ycWJudnM2T3ZPNXR0RDBOckFpNElEcW9LQ0NudzNPdlpWRjFJQVUzeWNXUjVhM2Z3dFFOUkROMkpaeGpabk5mLXNvbTFrRVNxMV9OaEM3TGQyQXFxS1U3M0lRSEdSeDhhdzhVOHF2ejlwQWR1VEtFM1ByMnFhNkdGMUNHWQ?oc=5",
+          "dominio": "gazetaesportiva.com",
+          "data": "2026-12-02",
+          "trecho": "Palhinha, ídolo do São Paulo, morre aos 58 anos em acidente de carro no interior de SP",
+          "completo": "",
+          "manchete": true
+        }
+      ],
+      "n": 3
+    },
+    {
+      "manchete": "Endrick pede para deixar o Real Madrid e quer jogar no Milan",
+      "veiculo": "ge",
+      "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOWlpHQTY5VG1ENzZHOGcwQmI5dXIxSU9ZcjczY0tIaTVuYVQ0cC1HSlR2ZHVXdnJ1OGZPaWFWSmZhN213WFNIWHVweDJTeFk1aG8xZEt3eWN3clZwLUYyTWR1QVo4X0owa0RpM2pQY29WS3JCYWJ2di1aQTNldHlGRzFORVJpdG94ODFJUFJVU3htSGVDdldhNmxfZHJpdUo1V2ctVFNVQ0wwTWhtczZUdE5jUTJ3UEJvUHYxYlMxUzFTR1BVUDVleXFyV0gxZmhMS1HSAeABQVVfeXFMUFZzOHBMMjRvM1d1Q3YtaXowdm53R2RlRUN4dE9wYXRUS3VUaW9uZ2NGRjg2OVNDdVExZHZZNFhrVGp1S3Bza21aTGFXc0hib2tqbHBvcEFWSkNnMHhObm44M3pSR0hzUUh1ckFqbzZ0V3VKcEJ3ZGlJV3dxekNoUGdBX1R1czRuOHJiQ20tMzU4bXZ0OWlkYUl1NDRsVF8yMVJGMUlkbjZ5SkdjVFoxNzZmblRHV2o5QjVrZ0ZnZFJFa3pUbmFHcXBiUWdTYTJLaTdSNVpUMXFsVU9yV3JkZXo?oc=5",
+      "assunto": "Endrick pede para deixar o Real Madrid e manifesta desejo de jogar no Milan",
+      "editoria": "mercado da bola",
+      "nota": 9,
+      "violencia": false,
+      "checagem": {
+        "afirmacoes": [
+          {
+            "texto": "Endrick pede para deixar o Real Madrid e quer jogar no Milan.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2,
+              3,
+              5
+            ],
+            "independentes": 3,
+            "oficial": false,
+            "veiculos": [
+              "ge",
+              "UOL",
+              "Terra",
+              "virgula.me"
+            ],
+            "reconhecidos": 3
+          },
+          {
+            "texto": "O atacante quer se transferir para um clube em que passe a atuar com regularidade.",
+            "status": "FONTE ÚNICA",
+            "fontes": [
+              1
+            ],
+            "independentes": 1,
+            "oficial": false,
+            "veiculos": [
+              "ge"
+            ],
+            "reconhecidos": 1
+          },
+          {
+            "texto": "O gigante italiano é o principal foco.",
+            "status": "FONTE ÚNICA",
+            "fontes": [
+              1
+            ],
+            "independentes": 1,
+            "oficial": false,
+            "veiculos": [
+              "ge"
+            ],
+            "reconhecidos": 1
+          }
+        ],
+        "fato_central": "Endrick pede para deixar o Real Madrid e quer jogar no Milan, buscando atuar com regularidade.",
+        "ressalvas": "A transferência ainda não foi concretizada, trata-se de um pedido e desejo do jogador.",
+        "lados": "",
+        "data_do_fato": "03/12/2026",
+        "veredito": "PASSA",
+        "motivo": "O fato central está amplamente confirmado por múltiplas matérias recentes e a data é atual.",
+        "ajustes": [
+          "rebaixei \"O atacante quer se transferir para um clube em que…\" (só 1 veículo independente, sem fonte oficial)",
+          "rebaixei \"O gigante italiano é o principal foco.…\" (só 1 veículo independente, sem fonte oficial)"
+        ]
+      },
+      "fontes": [
+        {
+          "n": 1,
+          "titulo": "Endrick pede para deixar o Real Madrid e quer jogar no Milan",
+          "url": "https://ge.globo.com/futebol/futebol-internacional/noticia/2026/12/03/endrick-pede-para-deixar-o-real-madrid-e-quer-jogar-no-milan.ghtml",
+          "dominio": "ge.globo.com",
+          "data": "Thu, 03 Dec 2026 15:00:00 GMT",
+          "trecho": "Atacante quer se transferir para um clube em que passe a atuar com regularidade, e gigante italiano é o principal foco.",
+          "completo": "",
+          "manchete": false
+        },
+        {
+          "n": 2,
+          "titulo": "Endrick pede para deixar Real Madrid e Milan pode pagar até R$400 mi",
+          "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPUVNwVXVRXzI5bXBaQ3FoMWNUc1lvMzJ3TmVaTW85S3pQQmJOZGVnekk2MmZNRHJ4Qzk1TmJwaEE3cURPZEV5aERFRTBzYU0wSmp6UVZVN05TbWJKcnlYdzY1U1B5akdzellPNmg1RS1pcEFqNU5RZm9meVFWV09PN2o4c3YyWTVNY1dDQjA5NHYxTHZGRkJKZlE1Wldza0VqY0xZeFBKSmFtLVl1YjBpT2Y3T2VRMnJTcWlmNE9Ca1VlQ1A5bkNYVDBkWVhLbWRfODFibw?oc=5",
+          "dominio": "uol.com.br",
+          "data": "2026-12-03",
+          "trecho": "Endrick pede para deixar Real Madrid e Milan pode pagar até R$400 mi",
+          "completo": "",
+          "manchete": true
+        },
+        {
+          "n": 3,
+          "titulo": "Endrick pede para sair do Real Madrid e topa defender clube italiano, diz jornalista",
+          "url": "https://news.google.com/rss/articles/CBMikwJBVV95cUxONDlLaTlPNWdZUTBIWmx5TTJFaDliTVhDdHVRV25SNFJWZ2Z2RFNxNnFoWi1Ja3ZQamo4cmFGSDBQQ1pyMHNYNHFoei1JV2xWeE00ZDIzMEl3TmJ3eHpaRk9lQXFfM0M5Ui05bHBkU19HWHFFcW5ZRlNLYl9XR3NmY090aUdPeGppS0V3VXRMeU01b00xRTZ1U1lMQ2pLZUppMllvenJ2b0lkNk5UOGhEcFFXQ3c5R0JoN2tkZnltdWJMdzBzcV9udTIzNG4xaGU3Q3N0TndRb0c0aW56QjhnRzdCcHVEUGd1amt3NzdERHo4aTI5WVp2TzF0SDVpMWFQdU1YRmZUVTBQSEhja1ZIdTJmaw?oc=5",
+          "dominio": "terra.com.br",
+          "data": "2026-12-03",
+          "trecho": "Endrick pede para sair do Real Madrid e topa defender clube italiano, diz jornalista",
+          "completo": "",
+          "manchete": true
+        },
+        {
+          "n": 4,
+          "titulo": "Kakà ligou para Endrick: assim o Milan quer apostar tudo junto ao Real Madrid",
+          "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPQUFrRlJvUy1xTUI0YlBwbWk1VnBKVTBNYVpSWEp6QS1DcFgwbkptTnlVRDlqbjBjRTAwNlp0anNHRUs4T2JjTTgzMWNMcHhwRXJhSzZ0R0hWU2VVckhwTGNMSGZtZkhVT0d0YkJkTVJmaEJKX1ZNZzNveDFpeDRvY1phY1ZGc0VqQjI0TUw2YnZnMkZlandSZHE1OWhpMHpkWGU2bEZqOThVU1pzVGExd1R1S0k0NVlYaG9xSWNiX2pnMHRSOEFCVU5UNV8zd0U?oc=5",
+          "dominio": "goal.com",
+          "data": "2026-12-01",
+          "trecho": "Kakà ligou para Endrick: assim o Milan quer apostar tudo junto ao Real Madrid",
+          "completo": "",
+          "manchete": true
+        },
+        {
+          "n": 5,
+          "titulo": "Endrick pede para deixar o Real Madrid e quer jogar no Milan em janeiro",
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQcVVMSVhxbzE1ZTJNN3RyYUU1dlY5S3NtaElSTE9WVE5VNmZkRnhOTHFxcVR6dDJGVTJXR1R0ejlFbGxnLWdhRzdNNFlpUzgyU3VJZUlYR1M3MXBSU3ZqVXFUd2FUSUFSbkJNdjV0aUdMNG9ocGp5SkVNeXFXaWdqRGFyTDZZai1kcUpWUFNkdmlEYjRJSzRBX1hVN2cwRGdZ?oc=5",
+          "dominio": "virgula.me",
+          "data": "2026-12-03",
+          "trecho": "Endrick pede para deixar o Real Madrid e quer jogar no Milan em janeiro",
+          "completo": "",
+          "manchete": true
+        }
+      ],
+      "n": 2
+    },
+    {
+      "manchete": "CBF reúne Renato Gaúcho e Abel Ferreira em coletiva antes da final entre Grêmio e Palmeiras",
+      "veiculo": "CBF",
+      "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPcjY0TU1GdldDdnpvS2R5dXlVX0stUHY5XzlxN2NCUWRiUkppbk1KYTVtT25jTjZFMm5TMEsxQkdIODlMNXZqYlFWdUVrTVM0OEF0cF94REFuaEMzM1ZDcEwtRHpHemVlY2MwS1hXcGp4bkVGRU10TXhSQTN1dFZSWEhFSTA3bDJTN3dxMzZuR1VTUWZBLUNZN0ZYNlNZSmNybUhLbXJSVEw5RXpEMVZEWW5wT3c3SllJVkRDUll2aUVtamRIRHdSMGp3ci10YU03c19IQ1hVUEF0OVZJQXN2NVZ5VWNVZERTMHI3Zg?oc=5",
+      "assunto": "CBF reúne Renato Gaúcho e Abel Ferreira em coletiva antes da final da Copa do Brasil",
+      "editoria": "copas",
+      "nota": 7,
+      "violencia": false,
+      "checagem": {
+        "afirmacoes": [
+          {
+            "texto": "A CBF reúne os técnicos Renato Gaúcho e Abel Ferreira em coletiva antes da final entre Grêmio e Palmeiras.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2,
+              3
+            ],
+            "independentes": 2,
+            "oficial": true,
+            "veiculos": [
+              "cbf.com.br",
+              "oobservador.com",
+              "diariodesuzano.com.br"
+            ],
+            "reconhecidos": 1
+          },
+          {
+            "texto": "O encontro dos treinadores acontece no Mané Garrincha, palco da decisão, neste sábado (5), às 18h30.",
+            "status": "FONTE ÚNICA",
+            "fontes": [
+              1
+            ],
+            "independentes": 1,
+            "oficial": true,
+            "veiculos": [
+              "cbf.com.br"
+            ],
+            "reconhecidos": 1
+          }
+        ],
+        "fato_central": "A CBF reúne Renato Gaúcho e Abel Ferreira em coletiva antes da final entre Grêmio e Palmeiras.",
+        "ressalvas": "Detalhes sobre o horário e local foram confirmados por apenas uma fonte.",
+        "lados": "",
+        "data_do_fato": "03/12/2026",
+        "veredito": "PASSA",
+        "motivo": "O fato central está confirmado por múltiplas fontes e é recente.",
+        "ajustes": []
+      },
+      "fontes": [
+        {
+          "n": 1,
+          "titulo": "CBF reúne Renato Gaúcho e Abel Ferreira em coletiva antes da final entre Grêmio e Palmeiras",
+          "url": "https://www.cbf.com.br/futebol-brasileiro/noticias/copa-brasil/a/cbf-reune-renato-gaucho-e-abel-ferreira-em-coletiva-antes-da-final-entre-gremio-e-palmeiras",
+          "dominio": "cbf.com.br",
+          "data": "Thu, 03 Dec 2026 15:00:00 GMT",
+          "trecho": "Treinadores se encontram no Mané Garrincha, palco da decisão, neste sábado (5), às 18h30.",
+          "completo": "",
+          "manchete": false
+        },
+        {
+          "n": 2,
+          "titulo": "CBF fará coletiva com Renato Gaúcho e Abel Ferreira antes de Grêmio x Palmeiras",
+          "url": "https://www.oobservador.com/2026/12/cbf-fara-coletiva-com-renato-gaucho-e.html",
+          "dominio": "oobservador.com",
+          "data": "Thu, 03 Dec 2026 15:00:00 GMT",
+          "trecho": "O OBSERVADOR,notícias de Rondônia, Porto Velho, política, cidades, economia, Brasil e os principais acontecimentos do dia.",
+          "completo": "",
+          "manchete": false
+        },
+        {
+          "n": 3,
+          "titulo": "CBF reúne Renato Gaúcho e Abel Ferreira em coletiva antes da final entre Grêmio e Palmeiras",
+          "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQQk9CR210N3dlZFlNSHcyeTY3X2JRTS13X1RSNUo1YW11ZVFld1p6XzZvSzhTU2VOQ1BBeU5lU095NmoyUEJjbWN6QVZuQXNQSnczU2JEMmVDaFp4djVKeTlkRXVtMFUtd3pOV05BVVNUUUtMSmx6cHJ5SjlFSHF5OU1aS2dobWttYlBjZ3oxUG1EVXJBeWZuU05IeGVnYTN0YnN6YUtpd18tSXUydmNqQWFhMV9vOFY0cTh1eFI4bXJ4WE14LXR3UXE3cG9iWVhpNEFORVFPZER5a0kzdi1iQW01Z2M?oc=5",
+          "dominio": "diariodesuzano.com.br",
+          "data": "2026-12-03",
+          "trecho": "CBF reúne Renato Gaúcho e Abel Ferreira em coletiva antes da final entre Grêmio e Palmeiras",
+          "completo": "",
+          "manchete": true
+        }
+      ],
+      "n": 4
+    }
+  ],
+  "noticias_fora": [],
+  "roteiro": {
+    "gancho_fala": "Fim da linha para Botafogo e Internacional.",
+    "gancho_tela": "Rebaixados no Brasileirão",
+    "cenas": [
+      {
+        "noticia": 1,
+        "fala": "Botafogo e Internacional foram rebaixados para a Série B ao término do Campeonato Brasileiro de dois mil e vinte e seis. A rede balançou pela última vez na temporada com a definição da tabela.",
+        "tela": "Botafogo e Inter na Série B",
+        "editoria": "Brasileirão",
+        "destaque": "Série B",
+        "imagens": [
+          "sad soccer player pitch",
+          "empty stadium seats night",
+          "scoreboard off stadium"
+        ],
+        "imagem_ia": "A wide shot of a dark football stadium with empty stands and scoreboard turned off, moody atmosphere.",
+        "imagem_prompt": "sad soccer player pitch"
+      },
+      {
+        "noticia": 3,
+        "fala": "Luto no futebol. O ex-jogador Palhinha, ídolo do São Paulo e com passagem pela Seleção Brasileira, morreu aos cinquenta e oito anos em um acidente de carro na manhã de quarta-feira.",
+        "tela": "Adeus ao ídolo Palhinha",
+        "editoria": "seleção",
+        "destaque": "Luto no futebol",
+        "imagens": [
+          "black ribbon football",
+          "stadium lights dusk",
+          "flower on green grass"
+        ],
+        "imagem_ia": "A single white flower resting on the green grass of a football pitch with soft lighting.",
+        "imagem_prompt": "black ribbon football"
+      },
+      {
+        "noticia": 2,
+        "fala": "No mercado da bola, Endrick pediu para deixar o Real Madrid e tem o desejo de jogar no Milan para buscar mais regularidade em campo. A transferência ainda não foi concretizada, mas o atacante quer novos ares.",
+        "tela": "Endrick quer o Milan",
+        "editoria": "mercado da bola",
+        "destaque": "Pedido de saída",
+        "imagens": [
+          "football player boots",
+          "training pitch green",
+          "soccer ball on turf"
+        ],
+        "imagem_ia": "A close up of football boots resting on a lush green training pitch ready for action.",
+        "imagem_prompt": "football player boots"
+      },
+      {
+        "noticia": 4,
+        "fala": "E nas copas, a CBF reuniu os técnicos Renato Gaúcho e Abel Ferreira em entrevista coletiva antes da grande final entre Grêmio e Palmeiras.",
+        "tela": "Clima de final",
+        "editoria": "copas",
+        "destaque": "Coletiva decisiva",
+        "imagens": [
+          "microphones press conference",
+          "football stadium pitch",
+          "manager dugout seats"
+        ],
+        "imagem_ia": "A row of microphones on a desk in a press room with a blurred background.",
+        "imagem_prompt": "microphones press conference"
+      }
+    ],
+    "titulo": "Brasileirão: Botafogo e Inter rebaixados | VARzeiro",
+    "descricao": "O fim do Brasileirão com o rebaixamento de Botafogo e Internacional, o pedido de Endrick no Real Madrid, o adeus a Palhinha e a final entre Grêmio e Palmeiras.",
+    "pergunta": "Quem leva a final da Copa? 👇",
+    "hashtags": [
+      "brasileirao",
+      "futebol",
+      "mercadodabola"
+    ],
+    "fechamento_fala": "Esse foi o giro da bola do VARzeiro. Amanhã tem mais: segue o canal.",
+    "fechamento_tela": "Amanhã tem *mais*",
+    "serie": "Giro da bola"
+  },
+  "duracao_estimada": 60,
+  "alertas": [],
+  "historico": [
+    {
+      "ts": "2026-12-03T15:59:38.513Z",
+      "acao": "criada"
+    },
+    {
+      "ts": "2026-12-03T16:12:13.315Z",
+      "acao": "ajuste: O revisor do canal achou estes problemas. Corrija TODOS, mudando só o texto (os fatos e as fontes não mudam):\n- detalhe "
+    },
+    {
+      "ts": "2026-12-03T16:13:21.350Z",
+      "acao": "ajuste: O revisor do canal achou estes problemas. Corrija TODOS, mudando só o texto (os fatos e as fontes não mudam):\n- detalhe "
+    },
+    {
+      "ts": "2026-12-03T16:13:26.160Z",
+      "acao": "revisor: aprovar depois de 2 correção(ões)"
+    },
+    {
+      "ts": "2026-12-03T16:13:32.806Z",
+      "acao": "aprovada"
+    },
+    {
+      "ts": "2026-12-03T16:13:32.806Z",
+      "acao": "aprovada pelo agente revisor"
+    }
+  ],
+  "descartes_edicao": 0,
+  "revisor": {
+    "modo": "sozinho",
+    "problemas": [],
+    "decisao": "aprovar",
+    "motivos": [],
+    "avisos": [],
+    "tentativas": 2,
+    "passos": [
+      "ajustar (4 problemas)",
+      "ajustar (1 problema)",
+      "aprovar"
+    ],
+    "em": "2026-12-03T16:13:26.160Z"
+  },
+  "versao": 3,
+  "telegram_msg": 12,
+  "mensagens": [
+    10,
+    11,
+    12
+  ],
+  "aprovada_em": "2026-12-03T16:13:32.806Z",
+  "producao_pedida": "2026-12-03T16:13:32.806Z"
+}
