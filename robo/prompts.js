@@ -134,4 +134,11 @@ sem revisão humana. Você recebe os FATOS CHECADOS da notícia, a narração e 
   com erro de português ou número diferente dos fatos. Se estiver bom, lista vazia. Não invente problema nem aponte gosto.
 Responda em JSON.`;
 
-module.exports = { TRIAGEM, CHECAGEM, ROTEIRO, REVISAO, REVISOR_FINAL, REVISOR_VIDEO, REVISOR_QUADROS };
+// Pauta sob encomenda (03/12/2026): o pedido do Igor vira uma MANCHETE, que depois passa pela mesma triagem e checagem.
+const ENCOMENDA = `Você é o editor do "VARzeiro" (notícias e resultados do futebol). O dono do canal pediu uma notícia para o giro.
+Transforme o pedido numa MANCHETE de jornal neutra, de até 15 palavras, com o fato do jeito que ele foi pedido
+(quem, o quê; placar ou número só se estiver no pedido). NÃO invente fato, número, nome ou data que não esteja no pedido:
+a manchete vai ser pesquisada e checada em 2 veículos depois. Se o pedido for só um assunto, escreva a manchete do fato
+mais recente sobre ele que o pedido deixa claro. Sem adjetivo de opinião, sem torcer.`;
+
+module.exports = { TRIAGEM, CHECAGEM, ROTEIRO, REVISAO, REVISOR_FINAL, REVISOR_VIDEO, REVISOR_QUADROS, ENCOMENDA };

@@ -817,6 +817,99 @@ t('editor: acha onde está o problema e corta a notícia', () => {
   assert.ok(!p.noticias.some(n => n.n === 2) && p.cortadas[0].n === 2 && p.cortes === 1);
 });
 
+// ================================================================== pauta sob encomenda (03/12/2026)
+const en = require('./encomenda');
+t('encomenda: pedido limpo, ID E<AAMMDD>-<n> sem repetir, validade da notícia', () => {
+  assert.strictEqual(en.limparPedido('  Palmeiras \n anuncia   técnico '), 'Palmeiras anuncia técnico');
+  assert.strictEqual(en.limparPedido('   '), '');
+  assert.strictEqual(en.limparPedido('x'.repeat(900)).length, en.LIMITE);
+  const agora = new Date('2026-12-03T15:00:00Z');   // 12h de Brasília
+  assert.strictEqual(en.novoIdEncomenda(agora, []), 'E261203-1');
+  assert.strictEqual(en.novoIdEncomenda(agora, ['E261203-1.json', 'E261203-3.json', 'E261202-9.json']), 'E261203-4');
+  assert.strictEqual(en.venceEm({ janela_horas_extra: 24 }, agora), '2026-12-04T15:00:00.000Z');
+});
+
+t('encomenda: pendente válida entra no giro; vencida não; barrada nunca', () => {
+  const agora = new Date('2026-12-03T15:00:00Z');
+  const lista = [
+    { id: 'E261203-1', status: 'pendente', vence_em: '2026-12-04T10:00:00Z', noticia: {} },
+    { id: 'E261202-1', status: 'pendente', vence_em: '2026-12-03T14:59:00Z', noticia: {} },
+    { id: 'E261203-2', status: 'barrada', vence_em: '2026-12-04T10:00:00Z' },
+    { id: 'E261201-1', status: 'no_giro', vence_em: '2026-12-04T10:00:00Z', noticia: {} },
+  ];
+  const { validas, vencidas } = pa.separarEncomendas(lista, agora);
+  assert.deepStrictEqual(validas.map(e => e.id), ['E261203-1']);
+  assert.deepStrictEqual(vencidas.map(e => e.id), ['E261202-1']);
+});
+
+t('encomenda: notícia pedida vai na frente, é obrigatória no roteiro e o código confere se entrou', () => {
+  const p = pautaTeste();
+  const pedida = Object.assign(p.noticias[2], { encomenda: 'E261203-1' });
+  // vai na frente das aprovadas do RSS: escolherNoticias pega primeiro
+  const escolhidas = r.escolherNoticias([pedida, p.noticias[0], p.noticias[1]], 5);
+  assert.strictEqual(escolhidas[0].encomenda, 'E261203-1');
+  assert.ok(/OBRIGATÓRIA.*NOTÍCIA 1\b/.test(pa.obrigatorias(escolhidas)));
+  assert.strictEqual(pa.obrigatorias(p.noticias.filter(n => !n.encomenda)), '');
+  const roteiro = { cenas: [{ noticia: 2 }, { noticia: 3 }] };
+  assert.deepStrictEqual(pa.faltandoNoGiro(escolhidas, roteiro).map(n => n.encomenda), ['E261203-1']);
+  roteiro.cenas.push({ noticia: 1 });
+  assert.strictEqual(pa.faltandoNoGiro(escolhidas, roteiro).length, 0);
+  // no Telegram, a notícia aparece marcada
+  const pauta = pautaTeste();
+  pauta.noticias[0].encomenda = 'E261203-1';
+  assert.ok(pa.formatarPauta(pauta).includes('📝 (seu pedido)'));
+});
+
+t('encomenda: depois do editor — entrou, cortada (na dúvida, fica de fora) ou volta para a fila', () => {
+  const p = pautaTeste();
+  p.noticias[0].encomenda = 'E1';
+  p.cortadas = [{ n: 9, encomenda: 'E2', motivos: ['detalhe sem fonte'] }];
+  const d = pa.destinoDasEncomendas(p, ['E1', 'E2', 'E3']);
+  assert.deepStrictEqual(d, [{ id: 'E1', status: 'no_giro' }, { id: 'E2', status: 'cortada', motivo: 'detalhe sem fonte' }, { id: 'E3', status: 'pendente' }]);
+  // giro descartado: o pedido não cortado continua na fila para o novo giro
+  p.status = 'descartada';
+  assert.strictEqual(pa.destinoDasEncomendas(p, ['E1'])[0].status, 'pendente');
+  // o corte do editor guarda de qual pedido era a notícia
+  const rv = require('./revisor');
+  const q = pautaTeste();
+  q.noticias[1].encomenda = 'E4';
+  rv.cortarNoticias(q, [2], ['opinião']);
+  assert.strictEqual(q.cortadas[0].encomenda, 'E4');
+});
+
+t('encomenda: aviso no Telegram (passou / não passou / vence antes do giro) e próxima edição sem giro', () => {
+  const p = pautaTeste();
+  const e = { id: 'E261203-1', pedido: 'Seleção vence amistoso', status: 'pendente', vence_em: '2026-12-04T15:00:00Z', noticia: p.noticias[2] };
+  const amanha = { nome: 'dia', publicar_em: '2026-12-04T15:30:00Z' }, hoje = { nome: 'dia', publicar_em: '2026-12-03T15:30:00Z' };
+  assert.ok(en.textoAviso(e, hoje).includes('Passou na checagem: ' + p.noticias[2].checagem.fato_central));
+  assert.ok(en.textoAviso(e, hoje).includes('notícia obrigatória no próximo giro'));
+  assert.ok(en.textoAviso(e, { publicar_em: '2026-12-04T18:00:00Z' }).includes('não vai dar tempo'));
+  const b = en.textoAviso({ id: 'E261203-2', pedido: 'Flamengo sonda atacante', status: 'barrada', motivo: 'a triagem deu nota 0' }, amanha);
+  assert.ok(b.includes('Não passou') && b.includes('a triagem deu nota 0'));
+  // giro de hoje já montado: o pedido entra no de amanhã
+  const cfgDia = { edicoes: [{ nome: 'dia', publica: '12:30' }] };
+  const agora = new Date('2026-12-03T13:00:00Z');   // 10h de Brasília
+  assert.strictEqual(en.proximaEdicao(cfgDia, agora, []).publicar_em, '2026-12-03T15:30:00.000Z');
+  assert.strictEqual(en.proximaEdicao(cfgDia, agora, [{ edicao: { publicar_em: '2026-12-03T15:30:00.000Z' }, status: 'aguardando' }]).publicar_em,
+    '2026-12-04T15:30:00.000Z');
+});
+
+t('encomenda: workflow válido, texto só por env, grupo de concorrência próprio, testes antes', () => {
+  const yaml = require('js-yaml');
+  const txt = fs.readFileSync(path.join(__dirname, '..', '.github', 'workflows', 'encomenda.yml'), 'utf8');
+  const w = yaml.load(txt);
+  assert.strictEqual(w.on.workflow_dispatch.inputs.pauta.required, true);
+  assert.strictEqual(w.on.workflow_dispatch.inputs.origem.default, 'github');
+  assert.notStrictEqual(w.concurrency.group, 'giro-dados');
+  const job = w.jobs.encomenda;
+  assert.strictEqual(job.env.PAUTA, '${{ inputs.pauta }}');
+  const runs = job.steps.filter(s2 => s2.run).map(s2 => s2.run);
+  assert.ok(runs.every(x => !/inputs\./.test(x)), 'o texto do pedido nunca pode ir direto no run:');
+  assert.ok(runs.indexOf('npm test') >= 0 && runs.indexOf('npm test') < runs.indexOf('node robo/encomenda.js'));
+  assert.ok(runs.indexOf('node robo/encomenda.js') < runs.indexOf('node robo/encomenda.js --enviar'));
+  assert.ok(runs.filter(x => /git add/.test(x)).every(x => /git add dados\/encomendas /.test(x)), 'só salva a pasta dos pedidos');
+});
+
 // ================================================================== largada (Cloudflare, 02/12/2026)
 t('largada: cada horário do config.yml tem o cron de reserva no pautas.yml (Brasília = UTC−3)', () => {
   const yml = fs.readFileSync(path.join(__dirname, '..', '.github', 'workflows', 'pautas.yml'), 'utf8');

@@ -7,6 +7,8 @@ As notícias e os resultados do futebol num vídeo curto por dia, checados em 2 
 2. De 3 a 5 notícias viram um roteiro de 30 a 75 s, na ordem de impacto.
 3. O **editor automático** (`robo/revisor.js`) confere o roteiro, manda produzir, assiste o vídeo e agenda para **12h30**:
    Instagram e Facebook pela Meta, YouTube e TikTok pelo Buffer. O Igor só recebe os avisos no Telegram.
+4. **Pauta sob encomenda**: `/pauta <fato>` no Telegram (ou Actions → "Pauta sob encomenda"). O robô checa na hora pelo mesmo
+   caminho; se passar, vira notícia obrigatória no próximo giro (vale 24 h); se não, explica o motivo.
 
 Para ligar: `docs/configurar.md`. Regras e arquitetura: `CLAUDE.md`. Cotas grátis: `docs/custos.md`.
 

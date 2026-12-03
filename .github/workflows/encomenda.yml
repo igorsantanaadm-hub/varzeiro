@@ -1,0 +1,82 @@
+name: Pauta sob encomenda
+
+# Você manda um fato e o robô faz com ele o mesmo caminho das notícias do RSS: triagem, pesquisa e checagem em 2 veículos.
+# Se passar, ele vira notícia OBRIGATÓRIA no próximo giro (o editor automático revisa como as outras).
+# Se não passar, o robô explica o motivo no Telegram. Dois jeitos de pedir:
+#   - aqui: aba Actions → "Pauta sob encomenda" → "Run workflow" → escreva o fato → botão verde
+#   - no Telegram: /pauta <fato>   (o robô dos cliques chama este workflow)
+on:
+  workflow_dispatch:
+    inputs:
+      pauta:
+        description: 'Fato para o próximo giro (ex.: Palmeiras anuncia novo técnico)'
+        type: string
+        required: true
+      origem:
+        description: 'De onde veio o pedido (não precisa mexer)'
+        type: string
+        default: github
+
+permissions:
+  contents: write         # para salvar o pedido em dados/encomendas/
+
+# Grupo próprio: o pedido nunca é cancelado por um clique que chegue enquanto ele espera (no grupo "giro-dados",
+# um pedido na fila seria trocado pelo próximo). Ele só cria um arquivo novo por pedido, então não briga com os outros na hora de salvar.
+concurrency:
+  group: varzeiro-encomenda
+  cancel-in-progress: false
+
+jobs:
+  encomenda:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    env:
+      GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+      GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}              # reserva da IA (grátis): entra se o Gemini falhar
+      TAVILY_API_KEY: ${{ secrets.TAVILY_API_KEY }}
+      TELEGRAM_TOKEN: ${{ secrets.TELEGRAM_TOKEN }}
+      TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+      # o texto entra por variável (nunca colado direto no comando), para nenhum caractere virar comando
+      PAUTA: ${{ inputs.pauta }}
+      ORIGEM: ${{ inputs.origem }}
+    steps:
+      - name: Baixar o código (sempre a versão mais nova)
+        uses: actions/checkout@v4
+        with:
+          ref: ${{ github.ref_name }}
+
+      - name: Preparar o Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+          cache: npm
+
+      - name: Instalar dependências
+        run: npm ci --no-audit --no-fund || npm install --no-audit --no-fund
+
+      - name: Testar as regras (se falhar, o robô não roda)
+        run: npm test
+
+      - name: Checar o pedido
+        run: node robo/encomenda.js
+
+      - name: Salvar o pedido (antes de avisar, para o aviso nunca prometer o que não ficou gravado)
+        id: salvar
+        run: |
+          git config user.name "robo-varzeiro"
+          git config user.email "robo-varzeiro@users.noreply.github.com"
+          git add dados/encomendas 2>/dev/null || true
+          git diff --cached --quiet || (git commit -m "encomenda: pedido de $(TZ=America/Sao_Paulo date +%d/%m\ %Hh%M)" && git pull --rebase --autostash && git push)
+
+      - name: Avisar no Telegram
+        run: node robo/encomenda.js --enviar
+
+      - name: Salvar o aviso
+        id: salvar2
+        run: |
+          git add dados/encomendas 2>/dev/null || true
+          git diff --cached --quiet || (git commit -m "encomenda: aviso enviado" && git pull --rebase --autostash && git push)
+
+      - name: Avisar no Telegram se não conseguiu salvar
+        if: failure() && (steps.salvar.outcome == 'failure' || steps.salvar2.outcome == 'failure')
+        run: node robo/aviso.js "salvar no repositório (pauta sob encomenda)" "O robô checou o pedido, mas não conseguiu gravar o resultado no GitHub (git push). Abra a aba Actions e veja o passo 'Salvar'."

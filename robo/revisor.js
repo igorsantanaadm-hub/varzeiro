@@ -113,7 +113,7 @@ function cortarNoticias(pauta, numeros, motivos) {
   const sai = n => numeros.includes(n.n);
   const cortadas = (pauta.noticias || []).filter(sai).concat((pauta.noticias_fora || []).filter(sai));
   pauta.cortadas = (pauta.cortadas || []).concat(cortadas.map(n => ({ n: n.n, assunto: n.assunto, manchete: n.manchete, link: n.link,
-    veiculo: n.veiculo, editoria: n.editoria, motivos })));
+    veiculo: n.veiculo, editoria: n.editoria, encomenda: n.encomenda, motivos })));   // encomenda: pedido do Igor que foi cortado
   pauta.noticias = (pauta.noticias || []).filter(n => !sai(n));
   pauta.noticias_fora = (pauta.noticias_fora || []).filter(n => !sai(n));
   pauta.cortes = (pauta.cortes || 0) + 1;

@@ -17,3 +17,9 @@
   "largada": no horário de config.yml → largadas, chama a "Pautas da edição" na hora (repository_dispatch "largada").
 - O cron do pautas.yml fica de reserva; se o giro da edição já existe, a rodada só confere e para. Lógica em
   cloudflare/largada.mjs (testada); a instalação grava os horários no wrangler.toml. Precisa rodar "Instalar a recepção".
+
+## 03/12/2026 — pauta sob encomenda (/pauta)
+- `/pauta <fato>` no Telegram chama o workflow "Pauta sob encomenda" (`robo/encomenda.js`): o pedido vira manchete e passa pela
+  mesma triagem, pesquisa e checagem do RSS. Como o vídeo é um giro de 3 a 5 notícias, ele não vira vídeo à parte: vira notícia
+  OBRIGATÓRIA no próximo giro (`dados/encomendas/E<AAMMDD>-<n>.json`), e o editor revisa e pode cortar como as outras.
+- Vale `janela_horas_extra` (24 h). Ficou fora do roteiro ou giro descartado: volta para a fila. Grupo de concorrência próprio.

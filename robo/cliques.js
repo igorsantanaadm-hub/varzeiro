@@ -264,6 +264,7 @@ function resumoFila(pautas) {
 }
 
 const AJUDA = ['🤖 Comandos do Robô VARzeiro',
+  '/pauta <fato> — o robô checa esse fato agora e, se passar, ele entra no próximo giro (ex.: /pauta Palmeiras anuncia novo técnico)',
   '/fila — como estão os giros (esperando, em produção, agendados)',
   '/ajuda — esta lista',
   '',
@@ -584,6 +585,18 @@ async function principal() {
         await pacoteBuffer(pauta, pauta.agendado);
       } else if (cmd && cmd.comando === 'fila') {
         await c.telegram(resumoFila(todasPautas()));
+      } else if (cmd && cmd.comando === 'pauta') {
+        // pauta sob encomenda: chama o workflow "Pauta sob encomenda", que checa o fato agora (robo/encomenda.js)
+        const pedido = require('./encomenda').limparPedido(cmd.resto);
+        if (!pedido) { await c.telegram('Escreva o fato depois do comando. Ex.: /pauta Palmeiras anuncia novo técnico'); continue; }
+        if (await c.dispararWorkflow('encomenda.yml', { pauta: pedido, origem: 'telegram' })) {
+          await c.telegram('📝 Pedido recebido: "' + pedido.slice(0, 200) + '".\nO robô vai checar agora (uns 3 a 5 minutos). ' +
+            'Se passar, entra como notícia obrigatória no próximo giro; se não passar, ele explica o motivo.');
+        } else {
+          // o VARzeiro não tem lista de sugestões: avisa para o pedido não se perder em silêncio
+          await c.telegram('⚠️ Não consegui começar a checagem agora. Pedido NÃO guardado: "' + pedido.slice(0, 200) + '".\n' +
+            'Mande /pauta de novo daqui a pouco, ou na aba Actions → "Pauta sob encomenda" → "Run workflow".');
+        }
       } else if (m.reply_to_message) {
         const pauta = pautaDaMensagem(todasPautas(), m.reply_to_message.message_id);
         if (!pauta) await c.telegram('Não achei a pauta dessa mensagem. Responda a mensagem que tem os botões.');

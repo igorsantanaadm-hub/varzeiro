@@ -25,6 +25,55 @@ function lerPautas() {
   if (!fs.existsSync(c.ARQ.pautas)) return [];
   return fs.readdirSync(c.ARQ.pautas).filter(a => a.endsWith('.json')).map(a => c.lerJson(path.join(c.ARQ.pautas, a), null)).filter(Boolean);
 }
+// ------------------------------------------------------------------ pedidos do Igor (/pauta), já checados por robo/encomenda.js
+// Cada pedido é um arquivo em dados/encomendas/. "pendente" = passou na checagem e espera o próximo giro.
+function lerEncomendas() {
+  if (!fs.existsSync(c.ARQ.encomendas)) return [];
+  return fs.readdirSync(c.ARQ.encomendas).filter(a => a.endsWith('.json')).sort()
+    .map(a => c.lerJson(path.join(c.ARQ.encomendas, a), null)).filter(Boolean);
+}
+// Separa as pendentes em válidas e vencidas (notícia estraga: depois de vence_em não entra em giro). Puro, testável.
+function separarEncomendas(lista, agora = new Date()) {
+  const pend = lista.filter(e => e.status === 'pendente' && e.noticia);
+  return { validas: pend.filter(e => Date.parse(e.vence_em) > agora.getTime()), vencidas: pend.filter(e => !(Date.parse(e.vence_em) > agora.getTime())) };
+}
+const salvarEncomenda = e => c.salvarJson(path.join(c.ARQ.encomendas, e.id + '.json'), e);
+// aviso sobre um pedido: se o Telegram falhar, só anota no log (o giro não pode parar por causa do aviso)
+const avisarPedido = texto => c.telegram(texto).catch(e => c.log('aviso do pedido não saiu: ' + e.message));
+
+// O que aconteceu com cada pedido neste giro (puro, testável):
+//   cortada = o editor cortou (mesma regra das outras notícias: na dúvida, fica de fora)
+//   no_giro = entrou no giro (e o giro não foi descartado)
+//   pendente = ficou de fora por outro motivo (roteiro, trava de violência, giro descartado): tenta no próximo, enquanto valer
+function destinoDasEncomendas(pauta, ids) {
+  return ids.map(id => {
+    const cortada = (pauta.cortadas || []).find(n => n.encomenda === id);
+    if (cortada) return { id, status: 'cortada', motivo: (cortada.motivos || []).join(' · ') };
+    if (pauta.status !== 'descartada' && (pauta.noticias || []).some(n => n.encomenda === id)) return { id, status: 'no_giro' };
+    return { id, status: 'pendente' };
+  });
+}
+async function fecharEncomendas(encomendas, pauta) {
+  for (const d of destinoDasEncomendas(pauta, encomendas.map(e => e.id))) {
+    const e = encomendas.find(x => x.id === d.id);
+    const pedido = '"' + e.pedido.slice(0, 200) + '" (' + e.id + ')';
+    if (d.status === 'pendente') {
+      if (pauta.status !== 'descartada') await avisarPedido('📝 Seu pedido ' + pedido + ' ficou fora do giro ' + pauta.id +
+        '. Continua na fila para o próximo giro, enquanto valer (até ' + ag.diaHoraBR(e.vence_em) + ').');
+      continue;
+    }
+    Object.assign(e, { status: d.status, giro: pauta.id, fechada_em: new Date().toISOString() }, d.motivo ? { motivo: d.motivo } : {});
+    salvarEncomenda(e);
+    if (d.status === 'cortada') await avisarPedido('🗑 Seu pedido ' + pedido + ' foi cortado pelo editor (na dúvida, fica de fora): ' + (d.motivo || 'sem motivo registrado'));
+  }
+}
+
+// Uma notícia aprovada na checagem, no formato do giro (usada pela rodada normal e pela encomenda)
+function noticiaAprovada(x, checagem, fontes) {
+  return { manchete: x.titulo, veiculo: x.veiculo, link: x.link, assunto: x.assunto, editoria: x.editoria, nota: x.nota, violencia: !!x.violencia, checagem,
+    fontes: fontes.map(({ n, titulo, url, dominio, data, trecho, completo, manchete }) => ({ n, titulo, url, dominio, data, trecho, completo, manchete: !!manchete })) };
+}
+
 const jaTemGiro = (pautas, edicao) => pautas.some(p => p.edicao && p.edicao.publicar_em === edicao.publicar_em && p.status !== 'descartada');
 
 // Próximo número de pauta do dia
@@ -175,12 +224,23 @@ async function escrever(cfg, noticias, edicao, extra) {
   }, required: ['gancho_fala', 'gancho_tela', 'cenas', 'titulo', 'descricao', 'pergunta', 'hashtags'] };
   const serie = r.serieDaEdicao(edicao && edicao.nome);
   const pedido = 'SÉRIE: ' + serie.nome + ' de ' + c.dataBR(edicao ? new Date(edicao.publicar_em) : new Date()) +
-    '\nFECHAMENTO FIXO (já incluído pelo sistema, conte no tempo): "' + serie.fala + '"\n\n' + blocoNoticias(noticias) + (extra ? '\n\n' + extra : '');
+    '\nFECHAMENTO FIXO (já incluído pelo sistema, conte no tempo): "' + serie.fala + '"\n\n' + blocoNoticias(noticias) +
+    obrigatorias(noticias) + (extra ? '\n\n' + extra : '');
   const nmax = Math.min(noticias.length, cfg.noticias_por_giro || 5);
   const sistema = P.ROTEIRO.replace('{MIN}', cfg.duracao_min_seg || 30).replace('{MAX}', cfg.duracao_max_seg || 75)
     .replace('{NMIN}', Math.min(cfg.noticias_minimo || 3, nmax)).replace('{NMAX}', nmax);
   return arrumarRoteiro(await s.gemini(cfg, sistema, pedido, schema, 0.6, 'Roteiro'), noticias, serie, cfg.cenas_por_noticia || 1);
 }
+
+// Pedido do Igor (/pauta) que já passou na checagem: a IA é avisada de que a notícia TEM que entrar no giro.
+// Quem confere se entrou é o código (faltandoNoGiro); a ordem de impacto continua com a IA.
+function obrigatorias(noticias) {
+  const ns = noticias.filter(n => n.encomenda).map(n => n.n);
+  return ns.length ? '\n\nOBRIGATÓRIA(S) (pedido do dono do canal, já checada): NOTÍCIA ' + ns.join(', ') +
+    '. Tem que ter uma cena no roteiro, na posição que o impacto pedir.' : '';
+}
+// Notícias encomendadas que a IA deixou fora do roteiro (puro, testável)
+const faltandoNoGiro = (noticias, roteiro) => noticias.filter(n => n.encomenda && !(roteiro.cenas || []).some(x => x.noticia === n.n));
 
 // O código confere o que a IA devolveu (puro, testável): só notícias que existem, sem repetir, na ordem de impacto
 // que a IA escolheu; termos de foto em lista (1 a 3); fechamento da série; nome do canal.
@@ -257,7 +317,7 @@ function formatarPauta(p) {
   l.push('⏳ Vale até ' + ag.diaHoraBR(p.vence_em) + ' (depois disso vira notícia velha e o robô não publica)');
   for (const n of p.noticias) {
     l.push('');
-    l.push((NUM[n.n] || n.n + '.') + ' [' + n.editoria + '] ' + n.checagem.fato_central);
+    l.push((NUM[n.n] || n.n + '.') + ' [' + n.editoria + '] ' + n.checagem.fato_central + (n.encomenda ? '  📝 (seu pedido)' : ''));
     for (const a of n.checagem.afirmacoes) l.push('   ' + ICONE[a.status] + ' ' + a.texto + (a.veiculos && a.veiculos.length ? ' (' + a.veiculos.join(', ') + ')' : ''));
     if (n.checagem.ressalvas) l.push('   ⚖️ ' + n.checagem.ressalvas);
     if (n.checagem.lados) l.push('   ↔️ ' + n.checagem.lados);
@@ -286,21 +346,33 @@ async function principal() {
   // As rodadas de repescagem só trabalham se a principal não entregou o giro desta edição.
   // Rodando pelo botão (Run workflow), FORCAR=true e sempre gera.
   if (process.env.FORCAR !== 'true' && jaTemGiro(lerPautas(), edicao)) { c.log('já tem giro da edição ' + edicao.nome + '; nada a fazer'); return; }
-  let passo = 'coleta';
+  let passo = 'encomendas';
   try {
-    // 1 e 2. coleta e triagem
-    const usados = assuntosUsados(cfg);
+    // 0. pedidos do Igor (/pauta) que já passaram na checagem: entram no giro como notícia obrigatória
+    const { validas: encomendas, vencidas } = separarEncomendas(lerEncomendas(), agora);
+    for (const e of vencidas) {
+      e.status = 'vencida';
+      salvarEncomenda(e);
+      await avisarPedido('⌛ Seu pedido "' + e.pedido.slice(0, 200) + '" (' + e.id + ') venceu antes de entrar num giro (notícia estraga). ' +
+        'Se ainda valer, mande /pauta de novo.');
+    }
+    if (encomendas.length) c.log('pedidos do Igor para este giro: ' + encomendas.map(e => e.id).join(', '));
+
+    // 1 e 2. coleta e triagem (o assunto encomendado conta como "já usado": o RSS não traz a mesma notícia de novo)
+    passo = 'coleta';
+    const usados = assuntosUsados(cfg).concat(encomendas.map(e => e.noticia.assunto + ' ' + e.noticia.manchete));
     const { candidatos, falhas, lidas } = await coletar(cfg, usados);
     if (!candidatos.length) throw new Error('nenhuma manchete nova (' + lidas + ' lidas; feeds com falha: ' + (falhas.join(', ') || 'nenhum') + ')');
     passo = 'triagem';
     const escolhidas = await triagem(cfg, candidatos, usados);
 
     // 3. checagem, uma notícia por vez, até completar o giro
-    const aprovadas = [];
     let falhasIA = 0;   // checagens seguidas que falharam por causa da IA (Google sobrecarregado)
     const meta = cfg.noticias_por_giro || 5;
     const minimo = cfg.noticias_minimo || 3;
-    const checadas = new Set();   // manchetes já checadas nesta rodada (as rodadas extras não repetem)
+    // as encomendadas já foram checadas (pelo mesmo caminho) e vão na frente: escolherNoticias pega primeiro as primeiras
+    const aprovadas = encomendas.slice(0, meta).map(e => Object.assign({}, e.noticia, { encomenda: e.id }));
+    const checadas = new Set(aprovadas.map(x => r.norm(x.manchete).slice(0, 70)));   // manchetes já checadas (as rodadas extras não repetem)
     const checarLista = async lista => { for (const x of lista) {
       if (aprovadas.length >= meta) break;
       const chave = r.norm(x.titulo).slice(0, 70);
@@ -326,8 +398,7 @@ async function principal() {
         c.acrescentarJsonl(c.ARQ.temas, Object.assign(registro, { status: 'barrada', motivo: 'checagem: ' + String(checagem.motivo).slice(0, 200) }));
         continue;
       }
-      aprovadas.push({ manchete: x.titulo, veiculo: x.veiculo, link: x.link, assunto: x.assunto, editoria: x.editoria, nota: x.nota, violencia: !!x.violencia, checagem,
-        fontes: fontes.map(({ n, titulo, url, dominio, data, trecho, completo, manchete }) => ({ n, titulo, url, dominio, data, trecho, completo, manchete: !!manchete })) });
+      aprovadas.push(noticiaAprovada(x, checagem, fontes));
     } };
     const ordem = ordemDeChecagem(escolhidas, escolhidas.length);
     const limite = cfg.candidatas_checadas || 8, extras = cfg.candidatas_extras || 8;
@@ -358,7 +429,12 @@ async function principal() {
     // 4 e 5. roteiro e revisão
     passo = 'roteiro';
     const candidatas = r.escolherNoticias(aprovadas, meta);
-    const roteiro = await escrever(cfg, candidatas, edicao);
+    let roteiro = await escrever(cfg, candidatas, edicao);
+    // pedido do Igor fora do roteiro? o código manda escrever de novo uma vez (se ainda faltar, continua na fila)
+    if (faltandoNoGiro(candidatas, roteiro).length) {
+      c.log('a IA deixou de fora o pedido do Igor: escrevendo o roteiro de novo');
+      roteiro = await escrever(cfg, candidatas, edicao, 'ATENÇÃO: a versão anterior deixou de fora a notícia obrigatória. Inclua uma cena para ela.');
+    }
     // a IA escolhe de 3 a 5 e a ordem de impacto: o giro guarda as usadas (na ordem dela) e as que ficaram de fora
     const { usadas: noticias, fora: noticiasFora } = separarNoticias(candidatas, roteiro);
     const id = c.novoId(proximoNumero(agora), agora);
@@ -398,6 +474,7 @@ async function principal() {
       pauta.status = 'descartada';
       pauta.historico.push({ ts: new Date().toISOString(), acao: 'descartada pelo editor' });
       c.salvarJson(path.join(c.ARQ.pautas, id + '.json'), pauta);
+      await fecharEncomendas(encomendas, pauta);   // pedido não cortado continua na fila para o novo giro
       const buscou = await c.dispararWorkflow('pautas.yml', {});
       await c.telegram('🗑 ' + id + ' — ' + rv.textoDecisao(decisao, modoRev) + '\n' +
         (buscou ? '🔁 Buscando outro giro para a edição da ' + edicao.nome + ' agora.' : '🔁 O robô busca outro giro na próxima repescagem.'));
@@ -406,6 +483,7 @@ async function principal() {
 
     // 7. Telegram
     passo = 'Telegram';
+    await fecharEncomendas(encomendas, pauta);
     const k = require('./cliques');
     const ids = await c.telegram(formatarPauta(pauta) + (decisao ? '\n\n' + rv.textoDecisao(decisao, modoRev) : ''),
       aprovaSozinho ? undefined : k.BOTOES(id));   // aprovada pelo revisor: sem botões (não há o que decidir)
@@ -439,4 +517,5 @@ async function principal() {
 }
 
 if (require.main === module) principal();
-module.exports = { arrumarRoteiro, separarNoticias, principal, coletar, formatarPauta, escrever, revisar, refazerRoteiro, assuntosUsados, proximoNumero, ordemDeChecagem, jaTemGiro, blocoNoticias };
+module.exports = { arrumarRoteiro, separarNoticias, principal, coletar, formatarPauta, escrever, revisar, refazerRoteiro, assuntosUsados, proximoNumero, ordemDeChecagem, jaTemGiro, blocoNoticias,
+  lerPautas, triagem, pesquisarNoticia, checar, noticiaAprovada, lerEncomendas, separarEncomendas, salvarEncomenda, destinoDasEncomendas, obrigatorias, faltandoNoGiro };

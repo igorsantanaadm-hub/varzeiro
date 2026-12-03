@@ -81,6 +81,7 @@ const ARQ = {
   videos: path.join(RAIZ, 'dados', 'videos.jsonl'),
   offset: path.join(RAIZ, 'telegram_offset.json'),
   pautas: path.join(RAIZ, 'pautas'),
+  encomendas: path.join(RAIZ, 'dados', 'encomendas'),     // pedidos do Igor (/pauta), um arquivo por pedido: E<AAMMDD>-<n>.json
 };
 
 // ------------------------------------------------------------------ Telegram
