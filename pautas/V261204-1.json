@@ -1,0 +1,559 @@
+{
+  "id": "V261204-1",
+  "criada_em": "2026-12-04T15:23:05.742Z",
+  "status": "aprovada",
+  "categoria": "giro",
+  "edicao": {
+    "nome": "dia",
+    "texto": "12:30",
+    "publicar_em": "2026-12-05T15:30:00.000Z"
+  },
+  "vence_em": "2026-12-05T16:30:00.000Z",
+  "tema": "Samuel Lino e eleito craque e Flamengo domina selecao do Brasileiro · Santos garante retorno a Copa Libertadores apos seis anos · CBF e Nike lancam uniforme branco da Selecao Feminina",
+  "noticias": [
+    {
+      "manchete": "Samuel Lino é eleito o craque, e Flamengo e Palmeiras dominam seleção do Brasileiro",
+      "veiculo": "Jornal do Tocantins",
+      "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQeGItbmdrd19SMmNFbjFfZUsxQXBXcHVKMWRBZGVhVnBhc3dWMEdpZ0t0RkM3UGhCWFYwT3pId20tMkxDQjlLVE1pU3JzNnZpNDQzR1lHdkw3NXV1cUtsTk12aHV2V042X0pGRnR1cWVlMnNZNWNsdzF3RU96Q21scG92ZGs2RmYtT3VRSV8wWndDT0pENjlCRzVidEdlT2cxazhqYm1hc2NPb3dZeGlwX2pzTDNNSlNxUVpydHV5dTZnd3QyeFNTc2pxSHJWTEY4MzZn?oc=5",
+      "assunto": "Samuel Lino e eleito craque e Flamengo domina selecao do Brasileiro",
+      "editoria": "Brasileirão",
+      "nota": 8,
+      "violencia": false,
+      "checagem": {
+        "afirmacoes": [
+          {
+            "texto": "Samuel Lino foi eleito o craque do Campeonato Brasileiro de 2026 e Flamengo e Palmeiras dominaram a seleção do campeonato.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              3,
+              4,
+              5
+            ],
+            "independentes": 4,
+            "oficial": false,
+            "veiculos": [
+              "mancheterio.com.br",
+              "O Globo",
+              "Folha",
+              "Estadão"
+            ],
+            "reconhecidos": 3
+          },
+          {
+            "texto": "A premiação do Campeonato Brasileiro de 2026 ocorreu nesta quinta-feira (3), no Hotel Unique, em São Paulo.",
+            "status": "FONTE ÚNICA",
+            "fontes": [
+              1
+            ],
+            "independentes": 1,
+            "oficial": false,
+            "veiculos": [
+              "mancheterio.com.br"
+            ],
+            "reconhecidos": 0
+          }
+        ],
+        "fato_central": "Samuel Lino foi eleito o craque do Campeonato Brasileiro de 2026, e Flamengo e Palmeiras dominaram a seleção da competição, em cerimônia realizada no Hotel Unique, em São Paulo.",
+        "ressalvas": "",
+        "lados": "",
+        "data_do_fato": "03/12/2026",
+        "veredito": "PASSA",
+        "motivo": "O fato central está confirmado por múltiplas matérias e manchetes válidas, sendo recente e sem distorções.",
+        "ajustes": [
+          "rebaixei \"A premiação do Campeonato Brasileiro de 2026 ocorr…\" (só 1 veículo independente, sem fonte oficial)"
+        ]
+      },
+      "fontes": [
+        {
+          "n": 1,
+          "titulo": "Flamengo domina premiação do Brasileirão, e Samuel Lino é eleito craque de 2026",
+          "url": "https://mancheterio.com.br/flamengo-domina-premiacao-do-brasileirao-e-samuel-lino-e-eleito-craque-de-2026",
+          "dominio": "mancheterio.com.br",
+          "data": "Fri, 04 Dec 2026 13:00:00 GMT",
+          "trecho": "O Flamengo foi o grande destaque da noite de premiação do Campeonato Brasileiro de 2026, realizada nesta quinta-feira (3), no Hotel Unique, em São Paulo.",
+          "completo": "",
+          "manchete": false
+        },
+        {
+          "n": 2,
+          "titulo": "Nike Electronic Sneakers - NIKE s self lacing sneakers can be controlled from your smartphone - MT PLAY",
+          "url": "https://mtplay.com.br/product/340221231/",
+          "dominio": "mtplay.com.br",
+          "data": "Wed, 02 Dec 2026 04:01:30 GMT",
+          "trecho": "De Cuiabá para o mundo, especialista mato-grossense é a única no Centro-Oeste selecionada para ocupar duas posições internacionais na APTOS. Médico de MT ganha prêmio por atuação em longevidade articular. Empresa Cuiabana paga primeira parcela do 13º salário e injeta mais de R$ 2,2 milhões na economia. Matrículas para crianças a partir de 4 anos na rede municipal de Sinop seguem até sexta-feira (4). Polícia Civil lança protocolo para atendimento e investigação de crimes contra a pessoa idosa. MP recorre para aumentar pena de homem condenado a 42 anos por matar os próprios pais. Condenado por crimes patrimoniais é localizado e preso em Várzea Grande. Cmara aprova auxílio de R$ 5 mil para famílias atingidas por enchente no Aguaçu. Mais de 585 mil eleitores de MT faltaram às urnas e têm até quinta para justificar ausência. Internacional vence o Bragantino e leva decisão pela permanência par",
+          "completo": "Ir para o conteúdo publicidade WhatsAppFacebookTwitterMessengerLinkedInShare WhatsAppFacebookTwitterMessengerLinkedInShare Compartilhe essa Notícia publicidade publicidade ÚLTIMAS NOTÍCIAS MULHER De Cuiabá para o mundo, especialista mato-grossense é a única no Centro-Oeste selecionada para ocupar duas posições internacionais na APTOS CUIABÁ Médico de MT ganha prêmio por atuação em longevidade articular CUIABÁ Empresa Cuiabana paga primeira parcela do 13º salário e injeta mais de R$ 2,2 milhões na economia SINOP Matrículas para crianças a partir de 4 anos na rede municipal de Sinop seguem até sexta-feira (4) (ver mais) publicidade POLÍCIA POLÍCIA MP recorre para aumentar pena de homem condenado a 42 anos por matar os próprios pais POLÍCIA Condenado por crimes patrimoniais é localizado e preso em Várzea Grande POLÍCIA Polícia Civil lança protocolo para atendimento e investigação de crimes contra a pessoa idosa (ver mais) PODERES MATO GROSSO Falta de pessoal fecha duas bases do SAMU e deixa 245 mil moradores sem cobertura CUIABÁ Cmara aprova auxílio de R$ 5 mil para famílias atingidas por enchente no Aguaçu MATO GROSSO Max Russi apoia fórum que debate qualificação profissional e emprego para jovens em MT (ver mais) GERAL GERAL Mais de 585 mil eleitores de MT faltaram às urnas e têm até quinta para justificar ausência GERAL “Transporte Seguro para Elas” traz ações de enfrentamento à violência em Cuiabá GERAL Motorista de aplicativo é encontrada morta em quintal; suspeito é preso em Cáceres (ver mais) ESPORTES ESPORTES Vasco vence o Atlético-MG e mantém vivo o sonho da Libertadores ESPORTES Internacional vence o Bragantino e leva decisão pela permanência para a última rodada ESPORTES Corinthians atropela o Grêmio e fica a um empate da permanência (ver mais) AGRONEGÓCIO AGRONEGÓCIO Arroz e feijão encerram novembro em alta e favorecem renda do produtor AGRONEGÓCIO Centro de pesquisa agrícola prevê investimento de R$ 39 milhões AGRONEGÓCIO Pequenos e médios produtores brasileiros ganham espaço no mercado internacional (ver mais) RELACIONADAS MAIS LIDAS proteção às mulheres Governo de MT lança Protocolo “Não é Não” e certifica primeiras empresas com Selo Empresa Amiga da Mulher INVESTIGAÇÃO Operação Gota Fantasma apura suspeita de fraudes no DAE de Várzea Grande INVESTIGAÇÃO Motorista de aplicativo é encontrada morta em quintal; suspeito é preso em Cáceres interior do Estado MT Hemocentro divulga calendário de coletas de sangue de dezembro Polícia Militar Promotor de Justiça de Sinop recebe Medalha do Mérito Protetor Ambiental Facebook Twitter Instagram Youtube Whatsapp Desenvolvido e hospedado por: Facebook Twitter Instagram Youtube Whatsapp Desenvolvido e hospedado por: WhatsAppFacebookTwitterMessengerLinkedInShare WhatsAppFacebookTwitterMessengerLinkedInShare",
+          "manchete": false
+        },
+        {
+          "n": 3,
+          "titulo": "Flamengo e Palmeiras dominam seleção do Brasileirão; Samuel Lino é eleito craque",
+          "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPdWJMTTE2djNSYi0yc2tfaEFvUjFVOXQ0VFJvbGxHVGJIUVMxalEtMmxjeThkM2xtOTRXVEhhMG9ob0VkUHZyd28tczNRa2p0TlBlLWdzZUNHM20yNHNZNW9FUE5OeWlsYTFzQm4wTDlTeXFCSkZvWmZ3VVZnVEhwZzg4aWpiRXhZbGdDcU9hM21IVTgxcFFxWmtfMXFPY3FWS19IclRGemtONmpva01McDM2bHljcktDanczdUlXR0dBbFVWTFppdDExTC1JemRibDBTdkRXMUsyTUlocG9pZlk5SmYxcjRyNkdJcGNnWWTSAf8BQVVfeXFMTXhzSG9IM1N6WEwzLU95UFpJZnhqTVFEMGVSb3ktX2FTSXZGQnAwdTN3REU0bzB3YmxKb3lNNXE1SWJsV09OM0FzZzMtc0pTbG1rRzVQTGVXQUJNNjEwZVZ1R0g3SU9lOEpoaEdHRWxPSnJnM2tOZ0k4YWtlckZiRE5lUXJlbUhlRndHemM2QzNGXzRsRHpEcFFENVFEUGk0dnpYZVhhaC04SFo5eWVXUldlNnZWUFZjSzNTb05kODB1U1E0Y0lRaE9TMVZoS3N0NEhfa1JibUFHRFRCdWtLRWJBMjFaQ3dnbU41ZWtqT1BDdVVuU09ESjh1bVE0NmZN?oc=5",
+          "dominio": "oglobo.globo.com",
+          "data": "2026-12-04",
+          "trecho": "Flamengo e Palmeiras dominam seleção do Brasileirão; Samuel Lino é eleito craque",
+          "completo": "",
+          "manchete": true
+        },
+        {
+          "n": 4,
+          "titulo": "Samuel Lino é eleito o craque, e Flamengo e Palmeiras dominam seleção do Brasileiro",
+          "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxORW5yMjU3ejIwN0tpcjZpbHZnaGFGS0hfR1F6NXlSUGVzVVMxaVdIdW1vTVVkeHRFSm9PSFF0Nk1UQzUzcE5RN3RFR2Y3aDktaS1qTlhQbXJhcEFmZFBPUlhSc1Z6cHRFNl9ZcEdMTDdHZWVHMXRPOXV2WVphclFUMndZVGxBZHQ5dU5Oa1JmMmgzM19sVVpYQ2Q4NDFzcXFkdTYzLXh0NjEyaUI1UkFueGI4MGg0eThtWWxSeGhJRldxSFNwNXN0TVk1WlJTbk0?oc=5",
+          "dominio": "folha.uol.com.br",
+          "data": "2026-12-04",
+          "trecho": "Samuel Lino é eleito o craque, e Flamengo e Palmeiras dominam seleção do Brasileiro",
+          "completo": "",
+          "manchete": true
+        },
+        {
+          "n": 5,
+          "titulo": "Samuel Lino é eleito craque do Brasileirão pela CBF e Flamengo e Palmeiras dominam seleção",
+          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQVUpXUzY4Q1ZYQjEyMG5fVDVBd0hUVmRUd01DSGphMnVBTUtnNVVOSzQ4WHV0UUMtak5SUjlNYVBjRmh6U3Fyakc2VTljWFBnSmw5djJqZTVPVHk1Z1pNdlNtTVktMkhvRnNyTUxaeUE0d01BQ0hVcHFsZUhTMTR3enVDQy1Zd1V4Q3JlZy1RaFdQcXVvNFVFUUJtdlgzWHA1VXgyWjg1YURmLUkzekpmcWNLWUItbWUxOHM4Q9IBwgFBVV95cUxPeVlYVndKYklqeF9CWDY1UWE2d1F4WTV2S1BBZTZGdEZUQnNqLVVzTEFsTHozUWszdVpnZUNNWS0yTGw1V1AwUjBjVG5fdW00VEt2cWJsOUV0UHNSQ2NfalJTOHlGVkVtcGtXMkJCLU9vN1VxdEtaTTRsbkg5TVNRc2NvR2pzODJwVDJ1aDkzbEoxb3VWTTBNXzRWUWNsQVo5SlJQYlZocmNpV3UwM3pGU3g0TXBONEF0VXFXT2xDY0Vydw?oc=5",
+          "dominio": "estadao.com.br",
+          "data": "2026-12-04",
+          "trecho": "Samuel Lino é eleito craque do Brasileirão pela CBF e Flamengo e Palmeiras dominam seleção",
+          "completo": "",
+          "manchete": true
+        },
+        {
+          "n": 6,
+          "titulo": "Samuel Lino é eleito o Craque do Brasileirão 2026 pela redação do Lance!",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQWkVtS3U4V2pHVzhXVjE0MU5GcnBuUUxXMXF1eVh4UmRKdjB6Vk1FbkQzMzk5Wjd3V3NUeXl1ZUZvNWhFTVBtVGJ5Ny0xRW9KQTNLaFpoQ0oxX0NOaHpGdThyQkRBbUxQdFVTbmprc3FjOVViUXU2cWN2cWxnNXA0eGRFVnM2UUdEQ09WX3BFbkVFQm5aTXBmcVJTQXFhSWdneUFWSXRWUzhfRndjdk5z?oc=5",
+          "dominio": "lance.com.br",
+          "data": "2026-12-04",
+          "trecho": "Samuel Lino é eleito o Craque do Brasileirão 2026 pela redação do Lance!",
+          "completo": "",
+          "manchete": true
+        }
+      ],
+      "n": 2
+    },
+    {
+      "manchete": "Santos volta à Libertadores após seis anos; relembre última participação",
+      "veiculo": "Gazeta Esportiva",
+      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNNi1qY0FhVU9DTHF1cFVCSGkyRmJKN2lpV1NiQk9tc0s5dVdqRjE1QUp2TFBVbFJFOHR3VnlteXl1WnJuUnJKUU9leHVHX2JQcmN2eS02NnNUNGJpVjVjRDdKbFdyTXE2d1VFcF85RFhsMVJBanBVWWtlYXNTa0xha1E0RVh0alYxdDVZRXJ3czN0TmdpdGk2QTdWelctcUdYQWR5cEtTVmkzZ3JGZTd0NEtiLUVHX2gw0gG-AUFVX3lxTE1vVnlQbDhSc1ZaNWhqeDhDTjFDbVFWRUlhSUZrRzlIMjBaNW8ta0d2cDRxWTJSaGhxbW1FLWJLZ1JWeW9fYms1b0tHcnlyOFYtVlh6X1Z4VDJrNFE2dXc0X3p1VGVaeWx0Qm5oMjRTTHdEUktFVGZwT2dfWkJhZEpKS2xpeTMtTV9vS3dyZmlBb0RTOU1sZGtRM2VkYW1KOEJKeWlSeXFQTnY1NzZWdVJVbFk3YW1xVzJHUDdKMUE?oc=5",
+      "assunto": "Santos garante retorno a Copa Libertadores apos seis anos",
+      "editoria": "futebol internacional",
+      "nota": 8,
+      "violencia": false,
+      "checagem": {
+        "afirmacoes": [
+          {
+            "texto": "O Santos garantiu o retorno à Copa Libertadores após seis anos.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              4
+            ],
+            "independentes": 2,
+            "oficial": false,
+            "veiculos": [
+              "gazetaesportiva.com",
+              "abcdoabc.com.br"
+            ],
+            "reconhecidos": 1
+          },
+          {
+            "texto": "A última participação santista na Libertadores ocorreu em 2021.",
+            "status": "FONTE ÚNICA",
+            "fontes": [
+              1
+            ],
+            "independentes": 1,
+            "oficial": false,
+            "veiculos": [
+              "gazetaesportiva.com"
+            ],
+            "reconhecidos": 1
+          }
+        ],
+        "fato_central": "O Santos volta à Libertadores após seis anos, tendo sua última participação em 2021 segundo as matérias.",
+        "ressalvas": "",
+        "lados": "",
+        "data_do_fato": "04/12/2026",
+        "veredito": "PASSA",
+        "motivo": "O fato central e as informações secundárias estão confirmados pelas fontes fornecidas e são recentes.",
+        "ajustes": [
+          "rebaixei \"A última participação santista na Libertadores oco…\" (só 1 veículo independente, sem fonte oficial)"
+        ]
+      },
+      "fontes": [
+        {
+          "n": 1,
+          "titulo": "Santos volta à Libertadores após seis anos; relembre última participação",
+          "url": "https://www.gazetaesportiva.com/times/santos/santos-volta-a-libertadores-apos-seis-anos-relembre-ultima-participacao",
+          "dominio": "gazetaesportiva.com",
+          "data": "Fri, 04 Dec 2026 13:00:00 GMT",
+          "trecho": "última participação santista foi em 2021, quando a equipe chegou à fase de grupos após superar duas etapas preliminares, mas acabou eliminada antes das",
+          "completo": "",
+          "manchete": false
+        },
+        {
+          "n": 2,
+          "titulo": "Neymar lidera arrancada do Santos e participa de um terço dos gols na reta final do Brasileirão",
+          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOOWlMV1pUM1ZkQTRnVzBSYVVUTDJhMUkwdmpsWTBrN2k1bjViNjJFMGxKVURKWFFySF81NWJsSmQ1ZlBLc2w5SmtaSGx1S3RrOUxmcTJOUERTeWJXUVNLMl9MMjVfUXJvUzVPdGY2N0xLYTJlcWpMYWNWWnZUcy1FMERrdm1mblFHazZMYldhX1NiZHhpXzZiRXR6aXQ2V3ktYVNiWHRBRVo5TEpjaVE4Q3loWXhDdzdZYVRCYVBQaGtNa3hEV1JxaTJmNC0?oc=5",
+          "dominio": "lance.com.br",
+          "data": "2026-12-04",
+          "trecho": "Neymar lidera arrancada do Santos e participa de um terço dos gols na reta final do Brasileirão",
+          "completo": "",
+          "manchete": true
+        },
+        {
+          "n": 3,
+          "titulo": "Botafogo cai com oito jogadores que foram campeões da Libertadores de 2024; relembre quais",
+          "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxNMkp6R0M1MEtfbDVjX01pdVpRQTY1OG4tbHY5R1paUWU5eFQ3WVdkaGNVRlZnNjBZbHRXd0g4ZWg0UC1PdTFLdElhZHRxYXltTV9LZjFTUFhZUVJIcFhCUUNNYk8tb2Q2cERxYWVvSDlEMENCcUhkX2RuRDJhMFVsMVNKczBCUTBvbDl5RXBmQ0VpX2U1S3BRaXlpWFFCbHZnVmMtdTZhRGNweTZuOXBSUG5JQm03WVBpTkJoYmVtb3Zxem8wX0VyZ1FiYWdlRTNITHdhY3ZuV3V5YktQNHoxd0RYS1p6alRhZWc1Y1AtQVlZeEltSVFSU2VXbWJRdzQyc3FxYVN0V2lpUQ?oc=5",
+          "dominio": "terra.com.br",
+          "data": "2026-12-03",
+          "trecho": "Botafogo cai com oito jogadores que foram campeões da Libertadores de 2024; relembre quais",
+          "completo": "",
+          "manchete": true
+        },
+        {
+          "n": 4,
+          "titulo": "Santos retorna à Libertadores; relembre última campanha",
+          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPaDNVSVB5RmNFcVE5cUxjbGhiMUxPWl9xZ2RwZ2hNLVNOeTA2RWN6dHlsSDNtRzV4VWxCVVRad0FjOUJSWGdfYUJFSHFSS2g5akVFZFJVMkY5VmUxQkpwY1dBNHA5UzNUT21oY0ZiM054TC1xWEY3aHZSSXU1U0lfYXpR?oc=5",
+          "dominio": "abcdoabc.com.br",
+          "data": "2026-12-04",
+          "trecho": "Santos retorna à Libertadores; relembre última campanha",
+          "completo": "",
+          "manchete": true
+        },
+        {
+          "n": 5,
+          "titulo": "Rivais pela vaga na Libertadores, Vasco e Santos travaram disputa contra o rebaixamento em 2023; relembre",
+          "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPUS1PdlE1RklqZmZyS0RyWXpIRTJCMlVETlBkdlM1YXd2c216dy1CNFlZdTRFUjhEUkg5ZWFnZ1JwTTNOLXBNQVhTYVk1Mjh2N0xLVDJjMll1VEl4YzN6aXF1eGxMQmQwdW5IbGN6TEx1am00SU55Z0FDaDc2OTJRQ2Vpbm03WVM4WWJyejQzdFN4VVd1clFKZGdENURxVnMwLXNYWFF3ZkRiSndBX2FhZFVnQWYzaW9xY3lzZjJVb0hHQkxaTDVFMnM2UE80WFN0MlZZaXZ0UQ?oc=5",
+          "dominio": "netvasco.com.br",
+          "data": "2026-12-02",
+          "trecho": "Rivais pela vaga na Libertadores, Vasco e Santos travaram disputa contra o rebaixamento em 2023; relembre",
+          "completo": "",
+          "manchete": true
+        }
+      ],
+      "n": 3
+    },
+    {
+      "manchete": "CBF e Nike anunciam uniforme branco inédito da Seleção Brasileira Feminina; veja imagens",
+      "veiculo": "Bahia Notícias",
+      "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPS3dHNWdWQzNYU1Ewb1Vld0FwSEtFYVlLSk1SV3otci0zS1hXdkVWcEozVGdXd21MSmQwR0puRm9sbld1eWFOMVZXcElTVVJycm9wY3B4OGFFOFdYMTdRY3dJRVNZTVItUVRZY3Nhc05YUkZvYVlUNFRqUTZoSENkQVpNYlpXdDRaRE4xcmVmTmJ1V3R0Y0tTdXZ3SncxUEgxcnBGVE84SS1jUks4eG0yMHV6QkJPRjNSLUpuOVk1QkpNRVByWnVUTjhyZGRoVFRfSjBKRnZnaV95bmM1bU1Zdg?oc=5",
+      "assunto": "CBF e Nike lancam uniforme branco da Selecao Feminina",
+      "editoria": "seleção",
+      "nota": 6,
+      "violencia": false,
+      "checagem": {
+        "afirmacoes": [
+          {
+            "texto": "A CBF e a Nike anunciaram um uniforme branco inédito para a Seleção Brasileira Feminina em edição especial.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2,
+              3,
+              4,
+              5
+            ],
+            "independentes": 5,
+            "oficial": false,
+            "veiculos": [
+              "tmc.com.br",
+              "maquinadoesporte.com.br",
+              "lance.com.br",
+              "UOL",
+              "bahianoticias.com.br"
+            ],
+            "reconhecidos": 2
+          },
+          {
+            "texto": "A edição especial é criada rumo à Copa do Mundo Feminina.",
+            "status": "FONTE ÚNICA",
+            "fontes": [
+              1
+            ],
+            "independentes": 1,
+            "oficial": false,
+            "veiculos": [
+              "tmc.com.br"
+            ],
+            "reconhecidos": 0
+          }
+        ],
+        "fato_central": "A CBF e a Nike lançaram uma edição especial de camisa branca inédita para a seleção brasileira feminina.",
+        "ressalvas": "A matéria [1] menciona que é rumo à Copa do Mundo, mas as demais não trazem esse detalhe.",
+        "lados": "",
+        "data_do_fato": "04/12/2026",
+        "veredito": "PASSA",
+        "motivo": "O fato central está amplamente confirmado pelas matérias e fontes fornecidas, sendo um evento recente de hoje.",
+        "ajustes": []
+      },
+      "fontes": [
+        {
+          "n": 1,
+          "titulo": "Brasil lança camisa para Copa do Mundo Feminina; veja imagens",
+          "url": "https://tmc.com.br/esporte/selecao-brasileira-lanca-camisa-copa-do-mundo-feminina-veja-imagens",
+          "dominio": "tmc.com.br",
+          "data": "Fri, 04 Dec 2026 12:00:00 GMT",
+          "trecho": "A Seleção Brasileira Feminina terá um uniforme branco pela primeira vez na história, em edição especial criada pela Nike e pela CBF rumo à Copa do Mundo",
+          "completo": "",
+          "manchete": false
+        },
+        {
+          "n": 2,
+          "titulo": "Nike e CBF lançam camisa branca para seleção brasileira feminina",
+          "url": "https://maquinadoesporte.com.br/futebol-feminino/nike-e-cbf-lancam-camisa-branca-para-selecao-brasileira-feminina",
+          "dominio": "maquinadoesporte.com.br",
+          "data": "Fri, 04 Dec 2026 12:00:00 GMT",
+          "trecho": "A Nike e a CBF apresentaram uma edição especial de camisa para a seleção brasileira feminina. Pela primeira vez, a equipe entrará em campo vestindo um",
+          "completo": "",
+          "manchete": false
+        },
+        {
+          "n": 3,
+          "titulo": "Nike e CBF lançam camisa inédita para a Seleção Brasileira Feminina",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOdzhWcUlHX2w0SWdJSmZGZ3hWZ3F5MElTbzNTTWZsdXpfYjhjWUs0S1RicklCazd3eEZDYzRYTzRzT3BtLWNEQ0xubkRrVDRKdWw2VHZMa0stRDVzc1BoYjA3dmFTNFJJTlJ5eF9Hb0t5ZGVyNlRDXzdBMUxydTBDckxOTFlvTzdOX0d0NmJYUXNVV1RhQ2NLVzJBX1d2OUd0bENKMkVaaDYtaGdSSkZuWTVJWXg?oc=5",
+          "dominio": "lance.com.br",
+          "data": "2026-12-04",
+          "trecho": "Nike e CBF lançam camisa inédita para a Seleção Brasileira Feminina",
+          "completo": "",
+          "manchete": true
+        },
+        {
+          "n": 4,
+          "titulo": "CBF inova, e seleção brasileira feminina terá uniforme branco pela 1ª vez",
+          "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPT2Z3ODJNLVVyem1UdDdwd2Zwek5ac2ZyXy1iNG5aZzc4UlF1THpBMGpZQ0YwYTNFZ241Q2pJLXp0Mjh1VnpYRFpvRzVmZ1ZHZHhXcXg5bG9keVZ5N2dXUFZsRHRXREtiS0FLRWpMNnZDNndZMGRRSlk0aWZsd091LTVDQ3BQZkQyR0dfVnZFY2RmekpDZ2pyQno2WWlvSWdBVzZDSzJWcjNtci1lcEo3SFp0U1FjMXQ2REtoeVJSR0Y2VUVyTDFuRlIzM2o0UGhoMjlmOW9Fc3FidjZK?oc=5",
+          "dominio": "uol.com.br",
+          "data": "2026-12-04",
+          "trecho": "CBF inova, e seleção brasileira feminina terá uniforme branco pela 1ª vez",
+          "completo": "",
+          "manchete": true
+        },
+        {
+          "n": 5,
+          "titulo": "CBF e Nike anunciam uniforme branco inédito da Seleção Brasileira Feminina; veja imagens",
+          "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPS3dHNWdWQzNYU1Ewb1Vld0FwSEtFYVlLSk1SV3otci0zS1hXdkVWcEozVGdXd21MSmQwR0puRm9sbld1eWFOMVZXcElTVVJycm9wY3B4OGFFOFdYMTdRY3dJRVNZTVItUVRZY3Nhc05YUkZvYVlUNFRqUTZoSENkQVpNYlpXdDRaRE4xcmVmTmJ1V3R0Y0tTdXZ3SncxUEgxcnBGVE84SS1jUks4eG0yMHV6QkJPRjNSLUpuOVk1QkpNRVByWnVUTjhyZGRoVFRfSjBKRnZnaV95bmM1bU1Zdg?oc=5",
+          "dominio": "bahianoticias.com.br",
+          "data": "2026-12-04",
+          "trecho": "CBF e Nike anunciam uniforme branco inédito da Seleção Brasileira Feminina; veja imagens",
+          "completo": "",
+          "manchete": true
+        }
+      ],
+      "n": 4
+    }
+  ],
+  "noticias_fora": [
+    {
+      "manchete": "Seleção do Brasileirão 2026: veja os melhores do ano",
+      "veiculo": "40graus.com.br",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9rVFZ1VFhaMHdPRTlhV1dxN0hEbmpJbW5LT1VMZzVnVWVSX05La2JmYlZSMWNSR2JCYjdVTDJodXhpQjlfaC1YYkhZOFZLZHd0SFh6cWt3YUNiWWNxVVlWRXVYaDU5Y0NLZU5QUnMxcktEZw?oc=5",
+      "assunto": "Divulgada a selecao oficial do Campeonato Brasileiro 2026",
+      "editoria": "Brasileirão",
+      "nota": 8,
+      "violencia": false,
+      "checagem": {
+        "afirmacoes": [
+          {
+            "texto": "Foi divulgada a seleção e os melhores do Campeonato Brasileiro de 2026.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              2,
+              3,
+              4
+            ],
+            "independentes": 3,
+            "oficial": false,
+            "veiculos": [
+              "CNN Brasil",
+              "ge",
+              "espn.com.br"
+            ],
+            "reconhecidos": 3
+          },
+          {
+            "texto": "Flamengo e Palmeiras dominam a escalação da seleção do Brasileirão 2026.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              3,
+              4
+            ],
+            "independentes": 2,
+            "oficial": false,
+            "veiculos": [
+              "ge",
+              "espn.com.br"
+            ],
+            "reconhecidos": 2
+          },
+          {
+            "texto": "A cerimônia do prêmio Bola de Prata da ESPN ocorreu na quinta-feira.",
+            "status": "FONTE ÚNICA",
+            "fontes": [
+              1
+            ],
+            "independentes": 1,
+            "oficial": false,
+            "veiculos": [
+              "bandab.com.br"
+            ],
+            "reconhecidos": 0
+          }
+        ],
+        "fato_central": "Foi divulgada a seleção oficial e os melhores do Campeonato Brasileiro de 2026, com domínio de Flamengo e Palmeiras na escalação.",
+        "ressalvas": "A matéria [1] fala sobre o prêmio Bola de Prata da ESPN e não sobre a premiação oficial da CBF citada nas outras fontes.",
+        "lados": "",
+        "data_do_fato": "03/12/2026",
+        "veredito": "PASSA",
+        "motivo": "O fato central da divulgação dos melhores do Brasileirão 2026 é recente e está confirmado pelas manchetes e fontes.",
+        "ajustes": []
+      },
+      "fontes": [
+        {
+          "n": 1,
+          "titulo": "Colombianos representam o Athletico com três prêmios entre os melhores do Brasileirão 2026",
+          "url": "https://www.bandab.com.br/esporte/times/athletico/colombianos-representam-athletico-com-tres-premios-entre-melhores-brasileirao-2026",
+          "dominio": "bandab.com.br",
+          "data": "Thu, 03 Dec 2026 18:00:00 GMT",
+          "trecho": "Na quinta-feira (3) ocorreu a cerimônia de prêmio Bola de Prata, promovido pela ESPN, e o Athletico teve dois jogadores premiados; saiba mais.",
+          "completo": "",
+          "manchete": false
+        },
+        {
+          "n": 2,
+          "titulo": "CBF anuncia seleção do Brasileirão 2026; veja os melhores do ano",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNcWlvZTAxV05ONEVsRFB0QjJhWnc0ZGk2c3BYb2VFS2haZ0NQWDd4Rm5TWEExU3RjSS0wdXNBczI5ck5ObHJVc2llUFczRmtVT2N2cy1fSmpSOUpGR2ZWamdXb1oxcFJGekprOFBNRzFxemFseTAwN0w5T3JXVjlxOE5wb0pjRURBclZWNG0tbWJFejFNc0F1WERIVU90RVJsVFAtQndsR0tIWkZ3UUw5SDhIWUs?oc=5",
+          "dominio": "cnnbrasil.com.br",
+          "data": "2026-12-04",
+          "trecho": "CBF anuncia seleção do Brasileirão 2026; veja os melhores do ano",
+          "completo": "",
+          "manchete": true
+        },
+        {
+          "n": 3,
+          "titulo": "Seleção do Brasileirão 2026: Flamengo e Palmeiras dominam escalação; veja premiados",
+          "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQXzRWVHJLR0RnWjRXYmZZVGt5OWE3N2s2UldLc0t0bUd0bEtHcTBwTGdJWHdveE9QOUIwZFJVZEJvWFBSM1Jld2ZOU0w4aEUyRlFJNVU5UW0zSUdkNVpTNWliOWN2aDNhVzNEdlpfQlNMWXVIRDJnVVk0aExYSjVtMFJZRnRORC15ZjMtQng4cUVRLUFCY0NxTzdHeU5tOXI1djItSUVuUmRYQTNhSFpjT0Q2Uk8yTFVJX2Z5NDNheEdsYnV5dThsdTVseFM3cWNwdFN5UTlma2R1bndlVWZiRjhB0gHwAUFVX3lxTE9zZlAyNUxPVFkwSUxuc0RjczdWT2ZRdHdlc0tJcDhMeVBTUWoxSU92LXFlaDN2QWZXdGk1NlZaQzBuX19YNTRGZXpqbElRRnJ2OERDSGIxdGlrVkFOSW1EVUg4ZElqdks3S2NLdkVoMEltVU5SenY4MGdtTUhSWS15T1lER29lOWF3RHFORl8ySDF1d3BWUHgwZ0VjN3ktQVI1RzZMSE9xaVI4cG1DTDEtVEJlTzMtSE4yZ1laQk00Z29uY3hudldfa2I5RDAyNDNMSkpuWGdhQTVjZlJNY05PSTFVTkQtYWhxS1h3WEwtbg?oc=5",
+          "dominio": "ge.globo.com",
+          "data": "2026-12-03",
+          "trecho": "Seleção do Brasileirão 2026: Flamengo e Palmeiras dominam escalação; veja premiados",
+          "completo": "",
+          "manchete": true
+        },
+        {
+          "n": 4,
+          "titulo": "Com domínio de Flamengo e Palmeiras, CBF divulga seleção do Brasileirão; VEJA",
+          "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxPOXJmOXB6WDgxRmRnMG9fN0t2SWNnOE4teFVQYnViRXVPal90U1NmSkFZd1lHcHZYZHVpT09NcFZxQVhaSVdVNThIMUJSeUVxMm5FUkNLV0xQSFRrTEhaNG9MbWRxUTFhZ1dMOEJMV0tIb1R5NVdJUW5yYmxyQXU2OFlHMVhaTUtjVnBJd0FpeVpfenZhNFNyRHN6NWRnM0t1d2dPalduRlNtX2xXZHpROEJ4VUZXQ0RaQURRWlpOMEJhZGZiOXlhTzlBWlFRajljV0JQZFRsWnJKUHh2RTZkTVJNdThxWUQwaDdsRDJjeXJHUzlzaGlKa2FKdHNMU1hVLWhnODBtNDBWSFU?oc=5",
+          "dominio": "espn.com.br",
+          "data": "2026-12-04",
+          "trecho": "Com domínio de Flamengo e Palmeiras, CBF divulga seleção do Brasileirão; VEJA",
+          "completo": "",
+          "manchete": true
+        },
+        {
+          "n": 5,
+          "titulo": "Seleção do Brasileirão 2026 da redação do Lance!: veja",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQZEVPaElrVU50cVVWRnpLVnZhcTNDV293UHNkQ2U1LTFLX1RiR05KR2thLUJFNXNidVN0Uldfd3VleFcyR3FEZTBjSjBSWnNPSkg4Y3djVWNlYWxkTXlzSkM0UHV1OEpEdVJOQzhtR2NmRkdEcTE5cW9tckVuWUNJajZkOVNiMHVTQ0RnREhMUnhBOXpDVVpiczNteFdDWURZekxzV3M4SjFEM3ZzTjMzMGhR?oc=5",
+          "dominio": "lance.com.br",
+          "data": "2026-12-03",
+          "trecho": "Seleção do Brasileirão 2026 da redação do Lance!: veja",
+          "completo": "",
+          "manchete": true
+        }
+      ],
+      "n": 1
+    }
+  ],
+  "roteiro": {
+    "gancho_fala": "Samuel Lino é o craque do Brasileirão!",
+    "gancho_tela": "Craque 2026",
+    "cenas": [
+      {
+        "noticia": 2,
+        "fala": "Samuel Lino levou o prêmio de craque do Campeonato Brasileiro de dois mil e vinte e seis. Flamengo e Palmeiras mandaram na seleção da competição, em cerimônia realizada em São Paulo.",
+        "tela": "Samuel Lino é o craque",
+        "editoria": "Brasileirão",
+        "destaque": "Craque 2026",
+        "imagens": [
+          "soccer award trophy night",
+          "football player silhouette"
+        ],
+        "imagem_ia": "A football trophy on a glowing stage in a dark auditorium with bright spotlights.",
+        "imagem_prompt": "soccer award trophy night"
+      },
+      {
+        "noticia": 3,
+        "fala": "E tem mais: o Santos está de volta à Copa Libertadores após seis anos longe da competição continental!",
+        "tela": "Santos na Libertadores",
+        "editoria": "futebol internacional",
+        "destaque": "De volta",
+        "imagens": [
+          "soccer stadium crowd night",
+          "football pitch green grass"
+        ],
+        "imagem_ia": "A football stadium at night seen from the stands, floodlights on, ball resting on the penalty spot.",
+        "imagem_prompt": "soccer stadium crowd night"
+      },
+      {
+        "noticia": 4,
+        "fala": "No futebol feminino, a Confederação Brasileira de Futebol e a Nike lançaram um uniforme branco inédito para a Seleção em edição especial.",
+        "tela": "Camisa branca especial",
+        "editoria": "seleção",
+        "destaque": "Uniforme novo",
+        "imagens": [
+          "football jersey display",
+          "soccer training equipment"
+        ],
+        "imagem_ia": "A clean white sports jersey hanging in a modern locker room with soft lighting.",
+        "imagem_prompt": "football jersey display"
+      }
+    ],
+    "titulo": "Brasileirão: Samuel Lino é o craque do campeonato | VARzeiro",
+    "descricao": "Samuel Lino é eleito o craque do Brasileirão de 2026, Santos volta à Libertadores e a Seleção Feminina ganha camisa branca especial.",
+    "pergunta": "Quem foi o melhor jogador do Brasileirão este ano? 👇",
+    "hashtags": [
+      "brasileirao",
+      "futebol",
+      "santos",
+      "selecaobrasileira"
+    ],
+    "fechamento_fala": "Esse foi o giro da bola do VARzeiro. Amanhã tem mais: segue o canal.",
+    "fechamento_tela": "Amanhã tem *mais*",
+    "serie": "Giro da bola"
+  },
+  "duracao_estimada": 38,
+  "alertas": [],
+  "historico": [
+    {
+      "ts": "2026-12-04T15:23:05.742Z",
+      "acao": "criada"
+    },
+    {
+      "ts": "2026-12-04T15:30:08.679Z",
+      "acao": "revisor: aprovar"
+    },
+    {
+      "ts": "2026-12-04T15:30:10.910Z",
+      "acao": "aprovada"
+    },
+    {
+      "ts": "2026-12-04T15:30:10.910Z",
+      "acao": "aprovada pelo agente revisor"
+    }
+  ],
+  "descartes_edicao": 0,
+  "revisor": {
+    "modo": "sozinho",
+    "problemas": [],
+    "decisao": "aprovar",
+    "motivos": [],
+    "avisos": [],
+    "tentativas": 0,
+    "passos": [
+      "aprovar"
+    ],
+    "em": "2026-12-04T15:30:08.679Z"
+  },
+  "telegram_msg": 24,
+  "mensagens": [
+    23,
+    24
+  ],
+  "aprovada_em": "2026-12-04T15:30:10.910Z",
+  "producao_pedida": "2026-12-04T15:30:10.910Z"
+}
