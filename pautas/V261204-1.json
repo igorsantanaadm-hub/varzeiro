@@ -546,6 +546,14 @@
     {
       "ts": "2026-12-04T15:34:59.601Z",
       "acao": "vídeo aprovado pelo agente revisor"
+    },
+    {
+      "ts": "2026-12-04T15:35:18.829Z",
+      "acao": "agendado para 2026-12-05T15:30:00.000Z"
+    },
+    {
+      "ts": "2026-12-04T15:35:23.309Z",
+      "acao": "youtube agendado pelo Buffer"
     }
   ],
   "descartes_edicao": 0,
@@ -597,5 +605,13 @@
     "versao": 1,
     "aprovado_em": "2026-12-04T15:34:59.599Z"
   },
-  "revisor_agendar": "2026-12-04T15:34:59.601Z"
+  "agendado": "2026-12-05T15:30:00.000Z",
+  "buffer_auto": {
+    "youtube": {
+      "id": "6b12ddbb41f94409ba0bbac6",
+      "quando": "2026-12-05T15:30:00.000Z",
+      "conta": "Varzeiro",
+      "criado_em": "2026-12-04T15:35:23.309Z"
+    }
+  }
 }
