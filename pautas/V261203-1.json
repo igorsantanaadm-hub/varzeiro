@@ -1,7 +1,7 @@
 {
   "id": "V261203-1",
   "criada_em": "2026-12-03T15:59:38.513Z",
-  "status": "aprovada",
+  "status": "video_aprovado",
   "categoria": "giro",
   "edicao": {
     "nome": "dia",
@@ -602,6 +602,18 @@
     {
       "ts": "2026-12-03T16:13:32.806Z",
       "acao": "aprovada pelo agente revisor"
+    },
+    {
+      "ts": "2026-12-04T13:58:52.576Z",
+      "acao": "vídeo produzido"
+    },
+    {
+      "ts": "2026-12-04T13:58:52.579Z",
+      "acao": "vídeo aprovado"
+    },
+    {
+      "ts": "2026-12-04T13:58:52.581Z",
+      "acao": "vídeo aprovado pelo agente revisor"
     }
   ],
   "descartes_edicao": 0,
@@ -624,8 +636,43 @@
   "mensagens": [
     10,
     11,
-    12
+    12,
+    20
   ],
   "aprovada_em": "2026-12-03T16:13:32.806Z",
-  "producao_pedida": "2026-12-03T16:13:32.806Z"
+  "producao_pedida": "2026-12-03T16:13:32.806Z",
+  "video": {
+    "produzido_em": "2026-12-04T13:58:52.576Z",
+    "duracao": 59.916667,
+    "tamanho_mb": 16.5,
+    "file_id": "BAACAgEAAxkDAAMUaxLHHOifiIp1hSYpIboqwok-3UsAAkMMAALEP5hE6lgDv9euoOo9BA",
+    "telegram_msg": 20,
+    "prompts": [
+      "sad soccer player pitch",
+      "empty stadium seats night",
+      "scoreboard off stadium",
+      "black ribbon football",
+      "stadium lights dusk",
+      "football player boots",
+      "training pitch green",
+      "soccer ball on turf",
+      "microphones press conference",
+      "football stadium pitch"
+    ],
+    "minutos_producao": 6.8,
+    "voz": "Gemini (Puck)",
+    "trilha": {
+      "arquivo": "propria-documentario.mp3",
+      "id": "propria-documentario",
+      "titulo": "Documentário — piano de feltro e cordas, sem bateria forte (80 bpm)",
+      "autor": "Robô Jararaca (ferramentas/compor.py)",
+      "licenca": "própria",
+      "fonte": "composta por código, sem amostras de terceiros; copiada do Jararaca (mesmo dono)",
+      "adicionada_em": "2026-11-24T00:00:00.000Z"
+    },
+    "problemas": [],
+    "versao": 1,
+    "aprovado_em": "2026-12-04T13:58:52.579Z"
+  },
+  "revisor_agendar": "2026-12-04T13:58:52.581Z"
 }
