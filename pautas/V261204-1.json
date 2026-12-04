@@ -1,7 +1,7 @@
 {
   "id": "V261204-1",
   "criada_em": "2026-12-04T15:23:05.742Z",
-  "status": "aprovada",
+  "status": "video_aprovado",
   "categoria": "giro",
   "edicao": {
     "nome": "dia",
@@ -534,6 +534,18 @@
     {
       "ts": "2026-12-04T15:30:10.910Z",
       "acao": "aprovada pelo agente revisor"
+    },
+    {
+      "ts": "2026-12-04T15:34:59.595Z",
+      "acao": "vídeo produzido"
+    },
+    {
+      "ts": "2026-12-04T15:34:59.599Z",
+      "acao": "vídeo aprovado"
+    },
+    {
+      "ts": "2026-12-04T15:34:59.601Z",
+      "acao": "vídeo aprovado pelo agente revisor"
     }
   ],
   "descartes_edicao": 0,
@@ -552,8 +564,38 @@
   "telegram_msg": 24,
   "mensagens": [
     23,
-    24
+    24,
+    27
   ],
   "aprovada_em": "2026-12-04T15:30:10.910Z",
-  "producao_pedida": "2026-12-04T15:30:10.910Z"
+  "producao_pedida": "2026-12-04T15:30:10.910Z",
+  "video": {
+    "produzido_em": "2026-12-04T15:34:59.595Z",
+    "duracao": 34.083333,
+    "tamanho_mb": 6.6,
+    "file_id": "BAACAgEAAxkDAAMbaxLdos_rs7k_Fi8Ub-ME2gSiHGsAAlAMAALEP5hEn6Rp4Hnk9hA9BA",
+    "telegram_msg": 27,
+    "prompts": [
+      "soccer award trophy night",
+      "football player silhouette",
+      "soccer stadium crowd night",
+      "football jersey display",
+      "soccer training equipment"
+    ],
+    "minutos_producao": 3.8,
+    "voz": "Gemini (Puck)",
+    "trilha": {
+      "arquivo": "propria-pulso.mp3",
+      "id": "propria-pulso",
+      "titulo": "Pulso — eletrônico, baixo pulsando, bumbo reto (110 bpm)",
+      "autor": "Robô Jararaca (ferramentas/compor.py)",
+      "licenca": "própria",
+      "fonte": "composta por código, sem amostras de terceiros; copiada do Jararaca (mesmo dono)",
+      "adicionada_em": "2026-11-24T00:00:00.000Z"
+    },
+    "problemas": [],
+    "versao": 1,
+    "aprovado_em": "2026-12-04T15:34:59.599Z"
+  },
+  "revisor_agendar": "2026-12-04T15:34:59.601Z"
 }
