@@ -65,7 +65,8 @@ ESTRUTURA (flexível — siga o que as notícias pedem, não uma fórmula):
   tela (a manchete na tela, até 7 palavras; placar como "2 x 1", números em ALGARISMOS),
   destaque (o dado mais forte para aparecer GRANDE: placar "3 x 2", "45 pontos", "R$ 80 mi", "1º lugar", ou até 3
   palavras, ex. "Gol anulado"; vazio se não houver),
-  imagem_ia (DESCRIÇÃO EM INGLÊS, 1 ou 2 frases, de uma cena GENÉRICA de futebol que combine com a notícia: estádio,
+  imagem_ia (DESCRIÇÃO EM INGLÊS, 1 ou 2 frases, com UM sujeito principal dito pelo nome exato ("a goat", nunca
+  "an animal"; o gerador não lê a fala e inventa), sem dois bichos ou pessoas parecidos encostados (o gerador funde), de uma cena GENÉRICA de futebol que combine com a notícia: estádio,
   bola, rede, gramado, arquibancada vista de longe, placar eletrônico, banco de reservas vazio, apito, bandeirinha,
   monitor de VAR, chuteiras. PROIBIDO: rosto de pessoa, jogador reconhecível, escudo, uniforme ou cores de clube real,
   logotipo, patrocinador, troféu oficial, texto. Pessoas só de costas, ao longe ou desfocadas, com uniforme liso;
@@ -141,4 +142,17 @@ Transforme o pedido numa MANCHETE de jornal neutra, de até 15 palavras, com o f
 a manchete vai ser pesquisada e checada em 2 veículos depois. Se o pedido for só um assunto, escreva a manchete do fato
 mais recente sobre ele que o pedido deixa claro. Sem adjetivo de opinião, sem torcer.`;
 
-module.exports = { TRIAGEM, CHECAGEM, ROTEIRO, REVISAO, REVISOR_FINAL, REVISOR_VIDEO, REVISOR_QUADROS, ENCOMENDA };
+
+// Conferência de cada imagem gerada por IA (o Gemini olha a imagem), antes de entrar no vídeo (04/12/2026).
+const CONFERE_IMAGEM = `Você confere imagens geradas por IA para um vídeo de notícias. Vem a DESCRIÇÃO pedida e a IMAGEM.
+Reprove (aprovada = false) se acontecer qualquer um destes:
+- o sujeito principal da descrição (objeto, lugar, bicho) não aparece, ou aparece outro no lugar;
+- aparece um bicho de outra espécie que a descrição não cita (bichos pequenos e distantes no fundo não contam);
+- anatomia errada: pessoa ou bicho com duas cabeças, corpos grudados ou fundidos, braços, pernas, patas ou dedos a mais
+  ou a menos, cara deformada;
+- rosto de pessoa nítido e reconhecível (só valem pessoas de costas, ao longe ou desfocadas);
+- letras, palavras, números, logotipos, bandeiras ou cores de partido visíveis.
+Estilo, cores, enquadramento e pequenos detalhes que não mudam o sentido NÃO são motivo para reprovar.
+Em "problemas", escreva cada problema em português, curto (ex.: "pessoa com três braços"). Aprovada = lista vazia.`;
+
+module.exports = { TRIAGEM, CHECAGEM, ROTEIRO, REVISAO, REVISOR_FINAL, REVISOR_VIDEO, REVISOR_QUADROS, ENCOMENDA, CONFERE_IMAGEM };
