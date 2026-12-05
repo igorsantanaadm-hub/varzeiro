@@ -1,7 +1,7 @@
 {
   "id": "V261205-1",
   "criada_em": "2026-12-05T15:29:22.326Z",
-  "status": "aprovada",
+  "status": "video_aprovado",
   "categoria": "giro",
   "edicao": {
     "nome": "dia",
@@ -524,6 +524,18 @@
     {
       "ts": "2026-12-05T15:44:19.337Z",
       "acao": "revisor: refazer vídeo (no vídeo: No segundo 18, a imagem mostra um homem malhando com pesos, o que não combina com a notícia sobre a demissão do técnico Tite.)"
+    },
+    {
+      "ts": "2026-12-05T15:49:39.400Z",
+      "acao": "vídeo produzido"
+    },
+    {
+      "ts": "2026-12-05T15:49:39.403Z",
+      "acao": "vídeo aprovado"
+    },
+    {
+      "ts": "2026-12-05T15:49:39.405Z",
+      "acao": "vídeo aprovado pelo agente revisor"
     }
   ],
   "descartes_edicao": 0,
@@ -545,7 +557,8 @@
   "telegram_msg": 36,
   "mensagens": [
     35,
-    36
+    36,
+    41
   ],
   "aprovada_em": "2026-12-05T15:32:48.671Z",
   "producao_pedida": "2026-12-05T15:44:19.337Z",
@@ -558,5 +571,34 @@
     "sem_imagem": [
       2
     ]
-  }
+  },
+  "video": {
+    "produzido_em": "2026-12-05T15:49:39.400Z",
+    "duracao": 43.75,
+    "tamanho_mb": 8.2,
+    "file_id": "BAACAgEAAxkDAAMpaxQykjmWuefvF6mutUEOJ73mlP0AAm8HAAKkqKFEli_D0xEI5oc9BA",
+    "telegram_msg": 41,
+    "prompts": [
+      "stadium pitch goal nets",
+      "soccer stadium floodlights night",
+      "soccer trophy gold award podium",
+      "soccer trophy gold award podium",
+      "soccer trophy gold award podium"
+    ],
+    "minutos_producao": 4.2,
+    "voz": "Gemini (Puck)",
+    "trilha": {
+      "arquivo": "propria-documentario.mp3",
+      "id": "propria-documentario",
+      "titulo": "Documentário — piano de feltro e cordas, sem bateria forte (80 bpm)",
+      "autor": "Robô Jararaca (ferramentas/compor.py)",
+      "licenca": "própria",
+      "fonte": "composta por código, sem amostras de terceiros; copiada do Jararaca (mesmo dono)",
+      "adicionada_em": "2026-11-24T00:00:00.000Z"
+    },
+    "problemas": [],
+    "versao": 1,
+    "aprovado_em": "2026-12-05T15:49:39.403Z"
+  },
+  "revisor_agendar": "2026-12-05T15:49:39.405Z"
 }
