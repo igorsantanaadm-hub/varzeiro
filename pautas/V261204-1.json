@@ -554,6 +554,14 @@
     {
       "ts": "2026-12-04T15:35:23.309Z",
       "acao": "youtube agendado pelo Buffer"
+    },
+    {
+      "ts": "2026-12-05T15:52:23.173Z",
+      "acao": "publicado no instagram"
+    },
+    {
+      "ts": "2026-12-05T15:52:29.425Z",
+      "acao": "publicado no facebook"
     }
   ],
   "descartes_edicao": 0,
@@ -605,13 +613,24 @@
     "versao": 1,
     "aprovado_em": "2026-12-04T15:34:59.599Z"
   },
-  "agendado": "2026-12-05T15:30:00.000Z",
   "buffer_auto": {
     "youtube": {
       "id": "6b12ddbb41f94409ba0bbac6",
       "quando": "2026-12-05T15:30:00.000Z",
       "conta": "Varzeiro",
       "criado_em": "2026-12-04T15:35:23.309Z"
+    }
+  },
+  "redes": {
+    "instagram": {
+      "id": "18085149764437031",
+      "permalink": "https://www.instagram.com/reel/DgkpJN5v1mx/",
+      "quando": "2026-12-05T15:52:16+0000"
+    },
+    "facebook": {
+      "id": "1798538924590440",
+      "permalink": "https://www.facebook.com/reel/1798538924590440/",
+      "quando": "2026-12-05T15:52:29.425Z"
     }
   }
 }
