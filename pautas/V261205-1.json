@@ -1,0 +1,544 @@
+{
+  "id": "V261205-1",
+  "criada_em": "2026-12-05T15:29:22.326Z",
+  "status": "aprovada",
+  "categoria": "giro",
+  "edicao": {
+    "nome": "dia",
+    "texto": "12:30",
+    "publicar_em": "2026-12-06T15:30:00.000Z"
+  },
+  "vence_em": "2026-12-06T16:30:00.000Z",
+  "tema": "Palmeiras e Grêmio decidem o título da Copa do Brasil · Botafogo demite o técnico Tite após rebaixamento no Brasileirão · Premiação divulga os melhores jogadores da seleção do Brasileirão",
+  "noticias": [
+    {
+      "manchete": "Palmeiras e Grêmio decidem o título da Copa do Brasil",
+      "veiculo": "O Diário Interativo",
+      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxObmZSWG9LejJ6TWlIOUlHZ0dlVkN3Zl8yQjQwMjRSY1htXzNYelFQSzBYcXFnTmQzb1FGSXl6TldoaXo3V2xTS0R0cUNmeVhfMjNseHRhbnNjdEY4azU5RUJlR3E3RFozZWJSWnlQQ29xcVowOWQ2dEpiTDFNb00wY3A5U0hvU1RwRU9nNXVUNmVRcFpYckpCdXBn?oc=5",
+      "assunto": "Palmeiras e Grêmio decidem o título da Copa do Brasil",
+      "editoria": "copas",
+      "nota": 9,
+      "violencia": false,
+      "checagem": {
+        "afirmacoes": [
+          {
+            "texto": "Palmeiras e Grêmio decidem o título da Copa do Brasil neste domingo, 6 de dezembro de 2026, no Estádio Mané Garrincha, em Brasília.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2,
+              5
+            ],
+            "independentes": 3,
+            "oficial": false,
+            "veiculos": [
+              "acheiusa.com",
+              "InfoMoney",
+              "clicrbs.com.br"
+            ],
+            "reconhecidos": 2
+          },
+          {
+            "texto": "Esta será a primeira final da competição disputada em jogo único.",
+            "status": "FONTE ÚNICA",
+            "fontes": [
+              1
+            ],
+            "independentes": 1,
+            "oficial": false,
+            "veiculos": [
+              "acheiusa.com"
+            ],
+            "reconhecidos": 0
+          },
+          {
+            "texto": "O Palmeiras conquistou a Copa Libertadores no último sábado, 28 de novembro de 2026.",
+            "status": "FONTE ÚNICA",
+            "fontes": [
+              1
+            ],
+            "independentes": 1,
+            "oficial": false,
+            "veiculos": [
+              "acheiusa.com"
+            ],
+            "reconhecidos": 0
+          },
+          {
+            "texto": "O Palmeiras disputará a Copa Intercontinental da FIFA no Catar a partir de 9 de dezembro de 2026, enfrentando o Toluca na estreia.",
+            "status": "FONTE ÚNICA",
+            "fontes": [
+              1
+            ],
+            "independentes": 1,
+            "oficial": false,
+            "veiculos": [
+              "acheiusa.com"
+            ],
+            "reconhecidos": 0
+          }
+        ],
+        "fato_central": "Palmeiras e Grêmio decidem o título da Copa do Brasil neste domingo, 6 de dezembro de 2026, no Estádio Mané Garrincha, em Brasília.",
+        "ressalvas": "Detalhes sobre a logística da final em jogo único e a sequência do calendário do Palmeiras são mencionados apenas em uma fonte.",
+        "lados": "",
+        "data_do_fato": "06/12/2026",
+        "veredito": "PASSA",
+        "motivo": "O fato central sobre a decisão da Copa do Brasil entre Palmeiras e Grêmio está confirmado por múltiplas fontes de forma recente e consistente.",
+        "ajustes": []
+      },
+      "fontes": [
+        {
+          "n": 1,
+          "titulo": "Palmeiras e Grêmio decidem a Copa do Brasil - AcheiUSA",
+          "url": "https://www.acheiusa.com/Noticia/palmeiras-e-gremio-decidem-a-copa-do-brasil-178521",
+          "dominio": "acheiusa.com",
+          "data": "Fri, 04 Dec 2026 14:30:00 GMT",
+          "trecho": "O futebol brasileiro se prepara para o último grande capítulo da temporada 2026. Palmeiras e Grêmio entram em campo neste domingo (6 de dezembro), no Estádio Mané Garrincha, em Brasília, para decidir o título da Copa do Brasil. Esta será a primeira final da competição disputada em jogo único, justamente entre dois dos maiores vencedores deste troféu. [...] Do lado dos gaúchos, que flertaram com o rebaixamento à Segunda Divisão, a decisão representa a oportunidade de encerrar o ano com um título de expressão, coroando uma campanha de superação. Já os paulistas buscam outra conquista importante em um intervalo de oito dias: no último sábado (28 de novembro), o Palmeiras levantou a taça Libertadores. E, independentemente do resultado em Brasília, a temporada ainda não terá terminado para o técnico Abel Ferreira e seus comandados – o Verdão terá pela [...] é, finalmente, conquistar este títu",
+          "completo": "O futebol brasileiro se prepara para o último grande capítulo da temporada 2026. Palmeiras e Grêmio entram em campo neste domingo (6 de dezembro), no Estádio Mané Garrincha, em Brasília, para decidir o título da Copa do Brasil. Esta será a primeira final da competição disputada em jogo único, justamente entre dois dos maiores vencedores deste troféu. Do lado dos gaúchos, que flertaram com o rebaixamento à Segunda Divisão, a decisão representa a oportunidade de encerrar o ano com um título de expressão, coroando uma campanha de superação. Já os paulistas buscam outra conquista importante em um intervalo de oito dias: no último sábado (28 de novembro), o Palmeiras levantou a taça Libertadores. E, independentemente do resultado em Brasília, a temporada ainda não terá terminado para o técnico Abel Ferreira e seus comandados – o Verdão terá pela frente um novo desafio, que é a disputa da Copa Intercontinental da FIFA, no Catar, a partir de 9 de dezembro. O primeiro adversário no Oriente Médio será o Toluca, do México, campeão da Concacaf. Em caso de vitória, o Palmeiras enfrentará o Mamelodi Sundowns, da África do Sul, em busca de uma vaga na decisão contra o Paris Saint-Germain, da França, já garantido na final. Mais uma vez, o calendário apertado é o maior obstáculo para a equipe brasileira, que terá pouco tempo para recuperar os jogadores e preparar o elenco para uma competição de nível mundial. Mas a esperança da torcida é, finalmente, conquistar este título inédito, que os outros três clubes grandes de São Paulo já possuem. Mas, falando sobre o cenário nacional, Grêmio e Palmeiras tentam voltar ao lugar mais alto do pódio em uma competição bastante conhecida por ambos: o tricolor tem cinco conquistas, enquanto o “Porco” tem quatro. Um quer fechar o ano em grande estilo, enquanto o outro sonha em fazer uma despedida honrosa dos gramados brasileiros em 2026, antes de um último capítulo de grandes emoções. Arthur’s Channel Um feito que milhões de fãs do mundo da bola esperam tanto está prestes a acontecer. Cristiano Ronaldo se aproxima de uma marca histórica que nenhum jogador alcançou: o milésimo gol em jogos oficiais. Seja em atuações pela seleção Portuguesa ou pelos clubes onde passou (atualmente está no Al Nassr, da Arábia Saudita), o português mantém uma média de 0,73 gol por partida, consolidando sua posição de maior artilheiro de todos os tempos. Arthur Alonso é estudante da Cooper City High School, na Flórida, e quer ser jornalista esportivo no futuro (Foto: Arquivo pessoal) Ano após ano, o atacante vem escrevendo o seu nome em um capítulo especial na história do futebol. Para quem gosta e acompanha esta trajetória, a possibilidade de ver CR7 próximo do seu objetivo representa mais do que testemunhar um recorde – é o reconhecimento da disciplina, dedicação e mentalidade vencedora de um superatleta. Cristiano começou como profissional no Sporting, aos 17 anos, em agosto de 2002. Mas foi pelo Real Madrid que ele construiu a fase mais marcante da carreira, com títulos importantes e gols decisivos em nove temporadas. Passou também por times como Manchester United e Juventus, antes de chegar ao futebol árabe. É possível que a marca seja alcançada ainda este ano, pois o clube tem mais seis partidas em 2026. Hoje, a influência de CR7 ultrapassa os gramados e ele inspira pessoas de diferentes gerações por tudo que faz, dentro e fora dos campos.",
+          "manchete": false
+        },
+        {
+          "n": 2,
+          "titulo": "Grêmio e Palmeiras decidem título e bolada milionária neste domingo",
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxONjdDZ29pMEdWczhNai1FTE4tMHhBcVFrdGZBNzRRUVB6aHJJSWttNkRhTzZZZDJhNXZHaV93Rl9pUjFlMV9NanNLQjhFVmc1UWw1d2g1Skljb2lRSF9rZ0xmNDRDVWVFZm02U0xnSnJWX1dNUFpiRml5ZzI0SXVEQ3huSmRjYWZrVDRQSjBn0gGTAUFVX3lxTE80N0trZktvckk0TEtpRjk0YU9oRDNCNHV0eFRPVWctMjFNWVFnTVFJNVVnMVVIeWZ2Wm1DMWMtRXFtRlBMT2ZHdDh4bjBNSkJQcVV4TWtVT2dwZ0Y0SUhlbEZOOGlEb21IUWV6YmNZZDkyVjJQRElBcmEtckpyXzZyS3YyWVp4b1dKdkNoUkVCSy1rRQ?oc=5",
+          "dominio": "infomoney.com.br",
+          "data": "2026-12-05",
+          "trecho": "Grêmio e Palmeiras decidem título e bolada milionária neste domingo",
+          "completo": "",
+          "manchete": true
+        },
+        {
+          "n": 3,
+          "titulo": "O recorde histórico da Copa do Brasil que pode ser igualado na final entre Palmeiras e Grêmio",
+          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPRUdud0lpQlBvUXNKc3BzV0xrS1cwcGZqVUxaNkdFTTdkWnh3LVJndzBYVlotdjFfazFKMGJXM0xZMkdXWmxQZ0RNUUtvRUQ4M3h2SVF4aWhkYWtpelY2VFZMLTNPUVVVT2V2dVd5ekp6R2ZidTRzQ0FXWmxzMDEwLVFLM2pZZnd5ZUtLZDZrckNsUnZza3FzUW4tVGdEVmhBTzhIRE8tOEZuSThETWhiYU5xRWZncTFHTTY4OTdtdUpwZlpDM0Q4?oc=5",
+          "dominio": "veja.abril.com.br",
+          "data": "2026-12-05",
+          "trecho": "O recorde histórico da Copa do Brasil que pode ser igualado na final entre Palmeiras e Grêmio",
+          "completo": "",
+          "manchete": true
+        },
+        {
+          "n": 4,
+          "titulo": "Grêmio x Palmeiras: saiba onde assistir à final da Copa do Brasil",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPZHk5TVlHXzhZc1hNTTNRUTlVMkszUXoxRTA2anBsNVR0bU5PbnhETGtkOXlDZFJVUEdGUXFaYmRjU0VZWmc1RXNyR3JLbGhJRW9mU0JpNUNrY01PYTE4MHQyWmhJcFNxZnFtYWFoeU82UkRiMXhPLTBPcXZRRGw0anBTamFzZVBGQUxORlBOZ0VDd0JVa3p4cF8ta3VrWnBtMWl0U0o0Y3BWa3VEM3pzSHBaa9IBuAFBVV95cUxOSmQ0Y3RDbmlJU0xrSWhGVmRWN2dyaFA4X1IzaTY4RGFRR01oeUlwMGJ1YnNvTFBrQ0ZHbFJMd1ZIamlBZ1VqSkJmVC11cnRuYUMwUTVYS1JPR180M3J4cThraDVXVDhiZl9vOXY0RTdnYkdneWZoaU91NG85ZDB4VWJQMGZvc01YdmtwZlZsYm5aXzBtSTczQVpndWJDbktUMmFzYk1wWHc3MUJLbTd3RWw0TWVqZ2NH?oc=5",
+          "dominio": "gazetaesportiva.com",
+          "data": "2026-12-05",
+          "trecho": "Grêmio x Palmeiras: saiba onde assistir à final da Copa do Brasil",
+          "completo": "",
+          "manchete": true
+        },
+        {
+          "n": 5,
+          "titulo": "Grêmio x Palmeiras: horário, onde assistir ao vivo e escalações pela Copa do Brasil",
+          "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxPd01NWWw1bld5NGpmNlZKQnVoNzNMT1BTdjJLbHR4RTA0eUZYaEJUZVBNaG5KR0tiM3dpV1lpZ04zaHBfUzc5czNPOWpwSTBYNDRickk5M1dJVDd5XzBTMEx1TDlTRHU1NW9QOC1oQmgtZjBfQ0M1eFlzWUFCWk80bGRuSlRpeDVEMlFnbUJDUEF1ZmRwMHgyRm0zUGZTWEZDaEEtSU1FRTM2MDFWbnlqenhxai1WSlE2bEswdDR6Q0FhaXg5M3NmODE5UTBVSHlXTUdOdTZ5RGs4ZHhwUnNPREVzdHdlelVJa0RhMWZDZkgzRmJfN0NqYQ?oc=5",
+          "dominio": "gauchazh.clicrbs.com.br",
+          "data": "2026-12-04",
+          "trecho": "Grêmio x Palmeiras: horário, onde assistir ao vivo e escalações pela Copa do Brasil",
+          "completo": "",
+          "manchete": true
+        }
+      ],
+      "n": 1
+    },
+    {
+      "manchete": "Após a queda, Botafogo demite Tite",
+      "veiculo": "Blog do Gerson Nogueira",
+      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOeEh1YU5xdjNNZWsxeEc1NGJaNnRIelZ6NmduU2xWcE56WGs2Q0hORThTRlg5MlMwUlE1R2RZUzI0dzV6YkJBSmxadVFPWHlORjBzdmMwczlxVl80LXhEanlLT3ItcGdhaFhiOWpwT28yc2lUbVdNeEhZakpZRlZwSGRZVUU?oc=5",
+      "assunto": "Botafogo demite o técnico Tite após rebaixamento no Brasileirão",
+      "editoria": "mercado da bola",
+      "nota": 8,
+      "violencia": false,
+      "checagem": {
+        "afirmacoes": [
+          {
+            "texto": "O Botafogo demitiu o técnico Tite após o rebaixamento para a Série B do Campeonato Brasileiro.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2,
+              3,
+              4,
+              5,
+              6
+            ],
+            "independentes": 4,
+            "oficial": false,
+            "veiculos": [
+              "UOL",
+              "Terra",
+              "blogdogersonnogueira.com",
+              "paraibaonline.com.br",
+              "diariodocentrodomundo.com.br"
+            ],
+            "reconhecidos": 2
+          },
+          {
+            "texto": "Vanderlei Luxemburgo comentou que Tite está com o emocional prejudicado e cobrou mais respeito da imprensa.",
+            "status": "FONTE ÚNICA",
+            "fontes": [
+              1
+            ],
+            "independentes": 1,
+            "oficial": false,
+            "veiculos": [
+              "UOL"
+            ],
+            "reconhecidos": 1
+          }
+        ],
+        "fato_central": "O Botafogo demitiu o técnico Tite após o rebaixamento da equipe para a Série B.",
+        "ressalvas": "",
+        "lados": "",
+        "data_do_fato": "04/12/2026",
+        "veredito": "PASSA",
+        "motivo": "O fato central está amplamente confirmado por múltiplas matérias e manchetes recentes, com data compatível.",
+        "ajustes": [
+          "rebaixei \"Vanderlei Luxemburgo comentou que Tite está com o …\" (só 1 veículo independente, sem fonte oficial)"
+        ]
+      },
+      "fontes": [
+        {
+          "n": 1,
+          "titulo": "Luxa vê Tite com 'emocional prejudicado' e cobra imprensa: 'Mais respeito'",
+          "url": "https://www.uol.com.br/esporte/futebol/ultimas-noticias/2026/12/04/luxemburgo-tite.ghtm",
+          "dominio": "uol.com.br",
+          "data": "Sat, 05 Dec 2026 03:00:00 GMT",
+          "trecho": "O ex-técnico Vanderlei Luxemburgo comentou sobre a situção de Tite, demitido do comando do Botafogo após o rebaixamento para a Série B.",
+          "completo": "",
+          "manchete": false
+        },
+        {
+          "n": 2,
+          "titulo": "Botafogo demite Tite após rebaixamento para a Série B",
+          "url": "https://www.uol.com.br/esporte/futebol/ultimas-noticias/2026/12/04/botafogo-demite-tite-apos-rebaixamento-para-a-serie-b.ghtm",
+          "dominio": "uol.com.br",
+          "data": "Fri, 04 Dec 2026 21:00:00 GMT",
+          "trecho": "O técnico Tite foi demitido do Botafogo após o rebaixamento no Brasileirão 2026, segundo apurou o UOL. Ele não seguirá com o clube, portanto, na Série B do",
+          "completo": "",
+          "manchete": false
+        },
+        {
+          "n": 3,
+          "titulo": "Botafogo demite o técnico Tite após rebaixamento para Série B",
+          "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOWnBLQlVmblBiaEN6Nnk0SkZ1YkRjMG5sOTlFeUcxOEN5dVZrcXRRVUI4d0U2cHQyMEQyS3NIUm14dGg2c0xFS0xLUm1ZWnY4NlE1OFpleXpBbU1Ea3BLdkYtUWRhOEdwZWM3d25QR3UzLTFLa19UczU0bUFmQ3NnTF92VWZZRk1QdXhETUpXOC1FcVJHanJCbGw3emloc3YyZ0M2SmN3RklJWTZqbmd3UGs5anNsUGduMmNlbUs1cUNpM1R0QUJhby00OFJ4Sk1nWjdoRlVzdHVxZ2dFcEFUbDVSZzk?oc=5",
+          "dominio": "terra.com.br",
+          "data": "2026-12-04",
+          "trecho": "Botafogo demite o técnico Tite após rebaixamento para Série B",
+          "completo": "",
+          "manchete": true
+        },
+        {
+          "n": 4,
+          "titulo": "Após a queda, Botafogo demite Tite",
+          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOeEh1YU5xdjNNZWsxeEc1NGJaNnRIelZ6NmduU2xWcE56WGs2Q0hORThTRlg5MlMwUlE1R2RZUzI0dzV6YkJBSmxadVFPWHlORjBzdmMwczlxVl80LXhEanlLT3ItcGdhaFhiOWpwT28yc2lUbVdNeEhZakpZRlZwSGRZVUU?oc=5",
+          "dominio": "blogdogersonnogueira.com",
+          "data": "2026-12-05",
+          "trecho": "Após a queda, Botafogo demite Tite",
+          "completo": "",
+          "manchete": true
+        },
+        {
+          "n": 5,
+          "titulo": "Botafogo demite técnico Tite após rebaixamento no Brasileirão",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQamlBZHktcy0yS0VrOGIxeGU1c0lCMzNDM3RfdkttWUw0QzBXc0RkOFppTTBtN2k1VzN1WERxQ2U3QjgwQTlUZkRTV2l6b1QzZC1VVThIUDhQcmRsR3lveFEybmZOQWp0bGd2SnVVMF80eS1yZlNsS2NBWlVzanBsejJzM2lKT3R5amxRSEJuRGpvaE9CU1RBaFFRdV9XUHNlU05GbzRSRnk0eks4Nnc?oc=5",
+          "dominio": "paraibaonline.com.br",
+          "data": "2026-12-05",
+          "trecho": "Botafogo demite técnico Tite após rebaixamento no Brasileirão",
+          "completo": "",
+          "manchete": true
+        },
+        {
+          "n": 6,
+          "titulo": "Botafogo demite Tite após rebaixamento para a Série B",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNR2hDYWFRLVQzRU1saF9ZREhPeGR6WWxVVWxSQ2VnSHlHRHBXODlWYmpLVVA4NERsU1dzY3gtWXB2enZobUE4ZlVtQTFISWJWUm1CVjE5LTBobDBnMXdaUUVuMXZ5ZWNYRUpjTlRnaUxxd3F2UzhhUmZUWU51MDlxcnp3WlpxOUVSeHAzVGFjWUZvdzZjcEkyV2MybjRvN1k?oc=5",
+          "dominio": "diariodocentrodomundo.com.br",
+          "data": "2026-12-04",
+          "trecho": "Botafogo demite Tite após rebaixamento para a Série B",
+          "completo": "",
+          "manchete": true
+        }
+      ],
+      "n": 2
+    },
+    {
+      "manchete": "Prêmio Futebol do Brasil: conheça a Seleção do Brasileirão 2026",
+      "veiculo": "Jornal do Dia",
+      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNSXVyV2trZ2Q2bXA3NmJPeDVsYTZ2V3NMZUNuYXhpc0JQc1RiVW1DUEFJdU9PRGdiV1luTldKNjdGa1M3SXVHeEVGY0RKNkstd2wzWW9HT3F0ZWswdmZ6UkJVQTl1OFNDTlNxNE9YT3M2WEJrZFg0VnJfb2ZONGJsbEstUG1qd0Zralp0ZWpLTWlGbWFRZGZr?oc=5",
+      "assunto": "Premiação divulga os melhores jogadores da seleção do Brasileirão",
+      "editoria": "Brasileirão",
+      "nota": 8,
+      "violencia": false,
+      "checagem": {
+        "afirmacoes": [
+          {
+            "texto": "A CBF divulgou a seleção do Campeonato Brasileiro 2026 durante o Prêmio Futebol do Brasil na noite de quinta-feira.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2
+            ],
+            "independentes": 2,
+            "oficial": true,
+            "veiculos": [
+              "cbf.com.br",
+              "ge"
+            ],
+            "reconhecidos": 2
+          },
+          {
+            "texto": "A seleção masculina conta com os jogadores Weverton, Giay, Gustavo Gómez, Léo Pereira, Luciano Juba, Jorginho, Marlon Freitas, Arrascaeta, Matheus Pereira, Kevin Viveros e Samuel Lino.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2
+            ],
+            "independentes": 2,
+            "oficial": true,
+            "veiculos": [
+              "cbf.com.br",
+              "ge"
+            ],
+            "reconhecidos": 2
+          },
+          {
+            "texto": "Samuel Lino, do Flamengo, foi eleito o craque do Brasileirão Masculino.",
+            "status": "FONTE ÚNICA",
+            "fontes": [
+              2
+            ],
+            "independentes": 1,
+            "oficial": false,
+            "veiculos": [
+              "ge"
+            ],
+            "reconhecidos": 1
+          }
+        ],
+        "fato_central": "A CBF realizou o Prêmio Futebol do Brasil e divulgou a seleção oficial do Campeonato Brasileiro 2026 na noite de quinta-feira.",
+        "ressalvas": "",
+        "lados": "",
+        "data_do_fato": "03/12/2026",
+        "veredito": "PASSA",
+        "motivo": "A notícia é recente, oficial e amplamente sustentada pelas fontes da CBF e ge.",
+        "ajustes": []
+      },
+      "fontes": [
+        {
+          "n": 1,
+          "titulo": "Prêmio Futebol do Brasil: conheça a Seleção do Brasileirão 2026 - Confederação Brasileira de Futebol",
+          "url": "https://www.cbf.com.br/futebol-brasileiro/noticias/campeonato-brasileiro/a/premio-futebol-do-brasil-conheca-a-selecao-do-brasileirao-2026",
+          "dominio": "cbf.com.br",
+          "data": "Fri, 04 Dec 2026 00:38:13 GMT",
+          "trecho": "A escolha dos melhores jogadores foi realizada por um júri formado por treinadores e capitães dos clubes participantes do Campeonato Brasileiro, além de jornalistas esportivos convidados de todo o país. A votação reconhece o desempenho dos atletas ao longo da competição e reúne diferentes perspectivas do futebol brasileiro, com a participação de profissionais que acompanham de perto o campeonato dentro e fora de campo. [...] O Prêmio Futebol do Brasil 2026 vai reconhecer os 11 jogadores que mais se destacaram ao longo do Campeonato Brasileiro. A Seleção da competição reúne atletas de cinco clubes e contempla diferentes posições, valorizando o desempenho individual dos protagonistas da temporada. [...] Com representantes de seis clubes, a Seleção do Campeonato Brasileiro 2026 é um dos destaques do Prêmio Futebol do Brasil, iniciativa da Confederação Brasileira de Futebol (CBF) que celebra",
+          "completo": "O Prêmio Futebol do Brasil 2026 vai reconhecer os 11 jogadores que mais se destacaram ao longo do Campeonato Brasileiro. A Seleção da competição reúne atletas de cinco clubes e contempla diferentes posições, valorizando o desempenho individual dos protagonistas da temporada. O Flamengo é o clube com maior número de representantes, com quatro jogadores: o zagueiro Léo Pereira, o volante Jorginho, o meia Arrascaeta e o atacante Samuel Lino. O Palmeiras aparece na sequência, com três nomes: o lateral-direito Giay, o zagueiro Gustavo Gómez e o volante Marlon Freitas. Cruzeiro, Grêmio, Bahia e Athletico também estão representados na equipe ideal. O goleiro Weverton, do Grêmio, foi o escolhido para defender a meta. Na lateral esquerda, Luciano Juba, do Bahia, completa o sistema defensivo. O meia Matheus Pereira, do Cruzeiro, e o atacante Kevin Viveros, do Athletico, também integram a Seleção. A escolha dos melhores jogadores foi realizada por um júri formado por treinadores e capitães dos clubes participantes do Campeonato Brasileiro, além de jornalistas esportivos convidados de todo o país. A votação reconhece o desempenho dos atletas ao longo da competição e reúne diferentes perspectivas do futebol brasileiro, com a participação de profissionais que acompanham de perto o campeonato dentro e fora de campo. Com representantes de seis clubes, a Seleção do Campeonato Brasileiro 2026 é um dos destaques do Prêmio Futebol do Brasil, iniciativa da Confederação Brasileira de Futebol (CBF) que celebra os principais nomes da temporada nacional. Seleção do Campeonato Brasileiro 2026 \\- Goleiro: Weverton (Grêmio) \\- Lateral-direito: Giay (Palmeiras) \\- Zagueiros: Gustavo Gómez (Palmeiras) e Léo Pereira (Flamengo) \\- Lateral-esquerdo: Luciano Juba (Bahia) \\- Volantes: Jorginho (Flamengo) e Marlon Freitas (Palmeiras) \\- Meias: Arrascaeta (Flamengo) e Matheus Pereira (Cruzeiro) \\- Atacantes: Kevin Viveros (Athletico) e Samuel Lino (Flamengo",
+          "manchete": false
+        },
+        {
+          "n": 2,
+          "titulo": "Seleção do Brasileirão 2026: Flamengo e Palmeiras dominam escalação | Ge",
+          "url": "https://ge.globo.com/futebol/brasileirao-serie-a/noticia/2026/12/03/selecao-do-brasileirao-2026-veja-os-vencedores-do-premio-futebol-do-brasil.ghtml",
+          "dominio": "ge.globo.com",
+          "data": "Thu, 03 Dec 2026 23:40:52 GMT",
+          "trecho": "Seleção do Brasileirão Masculino 2026: - Goleiro: Weverton (Grêmio) - Zagueiros: Gustavo Gómez (Palmeiras) e Léo Pereira (Flamengo) - Lateral-direito: Giay (Palmeiras) - Lateral-esquerdo: Luciano Juba (Bahia) - Volantes: Marlon Freitas (Palmeiras) e Jorginho (Flamengo) - Meias: Arrascaeta (Flamengo) e Matheus Pereira (Cruzeiro) - Atacantes: Samuel Lino (Flamengo) e Kevin Viveros (Athletico-PR) - Técnico: Artur Jorge (Cruzeiro) [...] O técnico Artur Jorge, do Cruzeiro, foi o melhor do masculino. Já Thiago Viana, comandante do São Paulo, foi o escolhido no futebol feminino. Os primeiros ganhadores da noite foram na categoria revelação. Renê, do Vitória, ficou com o prêmio entre os homens. Já Kaylane, do Flamengo, foi a vencedora entre as mulheres. Renê, do Vitória, e Kaylane, do Flamengo, vencem o prêmio revelação do Brasileirão Renê, do Vitória, e Kaylane, do Flamengo, vencem o prêmio rev",
+          "completo": "Confira os 11 melhores do Campeonato Brasileiro de 2026 Confira os 11 melhores do Campeonato Brasileiro de 2026 Adicione o ge como Fonte Preferida no Google Adicionar Os melhores de 2026 no futebol nacional foram premiados na noite desta quinta-feira. No dia seguinte ao término do Brasileirão, a CBF realizou um evento de gala em São Paulo e divulgou as seleções dos campeonatos masculino e feminino. Samuel Lino , atacante do Flamengo, foi eleito o craque do Brasileirão Masculino. Já Yanne , goleira do Bahia, foi escolhida a melhor do Brasileirão Feminino. O campeão Flamengo dominou a seleção masculina, com quatro representantes. O Palmeiras , segundo colocado, teve três escolhidos. Entre as mulheres, o São Paulo teve maioria: quatro jogadoras. Veja a seleção do Campeonato Brasileiro Feminino de 2026 Veja a seleção do Campeonato Brasileiro Feminino de 2026 O técnico Artur Jorge , do Cruzeiro, foi o melhor do masculino. Já Thiago Viana, comandante do São Paulo, foi o escolhido no futebol feminino. Os primeiros ganhadores da noite foram na categoria revelação. Renê , do Vitória, ficou com o prêmio entre os homens. Já Kaylane , do Flamengo, foi a vencedora entre as mulheres. Renê, do Vitória, e Kaylane, do Flamengo, vencem o prêmio revelação do Brasileirão Renê, do Vitória, e Kaylane, do Flamengo, vencem o prêmio revelação do Brasileirão Seleção do Brasileirão Masculino 2026: - Goleiro: Weverton (Grêmio) - Zagueiros: Gustavo Gómez (Palmeiras) e Léo Pereira (Flamengo) - Lateral-direito: Giay (Palmeiras) - Lateral-esquerdo: Luciano Juba (Bahia) - Volantes: Marlon Freitas (Palmeiras) e Jorginho (Flamengo) - Meias: Arrascaeta (Flamengo) e Matheus Pereira (Cruzeiro) - Atacantes: Samuel Lino (Flamengo) e Kevin Viveros (Athletico-PR) - Técnico: Artur Jorge (Cruzeiro) Thiago Viana, do São Paulo, e Artur Jorge, do Cruzeiro, levam como melhores técnicos Thiago Viana, do São Paulo, e Artur Jorge, do Cruzeiro, levam como melhores técnicos Seleção do Brasileirão Feminino 2026: - Goleira : Yanne (Bahia) - Zagueiras: Tayla (São Paulo) e Thais Ferreira (Corinthians) - Lateral-direita: Bruna Calderan (São Paulo) - Lateral-esquerda: Bia Menezes (São Paulo) - Volantes: Duda Sampaio (Corinthians) e Robinha (São Paulo) - Meias: Gabi Zanotti (Corinthians) e Raquel (Bahia) - Atacantes: Marília (Cruzeiro) e Taina Maranhão (Palmeiras) - Técnico: Thiago Viana (São Paulo) Pri Back e Andrés Gómez são os autores dos gols mais bonitos do Brasileirão Pri Back e Andrés Gómez são os autores dos gols mais bonitos do Brasileirão Outras premiações - Craque do Brasileirão Masculino: Samuel Lino (Flamengo) - Craque do Brasileirão Feminino: Yanne (Bahia) - Artilheiro do Brasileirão Masculino: Pedro (Flamengo) e Kevin Viveros (Athletico-PR) - Artilheiro do Brasileirão Feminino: Marília (Cruzeiro) - Gol mais bonito do Brasileirão Masculino: Andrés Gómez (Vasco) - Gol mais bonito do Brasileirão Feminino: Pri Back (Cruzeiro) - Homenageado pela resiliência: Alan Ruschel (Chapecoense) - Melhor árbitro do Brasileirão Masculino: Wilton Pereira Sampaio - Melhores árbitros assistentes do Brasileirão Masculino: Bruno Raphael e Rodrigo Figueiredo - Melhor árbitro de vídeo do Brasileirão Masculino: Daiane Muniz - Melhor árbitro assistente de vídeo do Brasileirão Masculino: Clóvis Amaral - Melhor árbitra do Brasileirão Feminino: Edna Alves Batista - Melhores árbitras assistentes do Brasileirão Feminino: Isabele de Oliveira e Juliana Vicentin - Melhor árbitra de vídeo do Brasileirão Feminino: Hellen Aparecida Gonçalves - Melhor árbitra assistente de vídeo do Brasileirão Feminino: Adeli Mara Monteiro - Fair Play no Brasileirão Masculino: Atlético-MG Alan Ruschel é homenageado dez anos após a tragédia da Chapecoense Alan Ruschel é homenageado dez anos após a tragédia da Chapecoense",
+          "manchete": false
+        }
+      ],
+      "n": 3
+    }
+  ],
+  "noticias_fora": [
+    {
+      "manchete": "Abel Ferreira e Renato Gaúcho se reencontram em final da Copa do Brasil",
+      "veiculo": "www.oobservador.com",
+      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9ram1kVHhwanpBOGFPZENhUjltYkFsTXRNcVJ2V0NwdVQyeHExNFVVSWZlRG5hcXk4U1BCTExsMVQzVnF6R3h2dC1nd2RDSFVvR3prN1hEeV8wQUNWRDFVdEpjM0g0TnB2c1czSm14Y1pzYk5tejZnRlZ5R2ZWdw?oc=5",
+      "assunto": "Abel Ferreira e Renato Gaúcho se reencontram na final da Copa do Brasil",
+      "editoria": "copas",
+      "nota": 7,
+      "violencia": false,
+      "checagem": {
+        "afirmacoes": [
+          {
+            "texto": "Renato Gaúcho e Abel Ferreira participam de coletiva conjunta da CBF em Brasília antes da final da Copa do Brasil.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1
+            ],
+            "independentes": 1,
+            "oficial": true,
+            "veiculos": [
+              "cbf.com.br"
+            ],
+            "reconhecidos": 1
+          },
+          {
+            "texto": "Grêmio e Palmeiras se enfrentam no domingo (6), às 16h, no Estádio Mané Garrincha, pela final da Copa do Brasil.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1
+            ],
+            "independentes": 1,
+            "oficial": true,
+            "veiculos": [
+              "cbf.com.br"
+            ],
+            "reconhecidos": 1
+          },
+          {
+            "texto": "O goleiro Weverton comentou sobre a preparação e o clima do Grêmio para a decisão.",
+            "status": "FONTE ÚNICA",
+            "fontes": [
+              2
+            ],
+            "independentes": 1,
+            "oficial": false,
+            "veiculos": [
+              "placar.com.br"
+            ],
+            "reconhecidos": 1
+          }
+        ],
+        "fato_central": "Segundo a CBF, os técnicos Renato Gaúcho, do Grêmio, e Abel Ferreira, do Palmeiras, participam de coletiva antes da final da Copa do Brasil marcada para o dia 6 de dezembro de 2026 no Mané Garrincha.",
+        "ressalvas": "A partida final ocorrerá no dia seguinte à coletiva.",
+        "lados": "",
+        "data_do_fato": "03/12/2026",
+        "veredito": "PASSA",
+        "motivo": "O fato central sobre o encontro dos técnicos para a final da Copa do Brasil está devidamente confirmado pelas fontes oficiais.",
+        "ajustes": [
+          "rebaixei \"O goleiro Weverton comentou sobre a preparação e o…\" (só 1 veículo independente, sem fonte oficial)"
+        ]
+      },
+      "fontes": [
+        {
+          "n": 1,
+          "titulo": "CBF reúne Renato Gaúcho e Abel Ferreira em coletiva antes da final entre Grêmio e Palmeiras - Confederação Brasileira de Futebol",
+          "url": "https://www.cbf.com.br/futebol-brasileiro/noticias/copa-brasil/a/cbf-reune-renato-gaucho-e-abel-ferreira-em-coletiva-antes-da-final-entre-gremio-e-palmeiras",
+          "dominio": "cbf.com.br",
+          "data": "Thu, 03 Dec 2026 15:35:50 GMT",
+          "trecho": "A Confederação Brasileira de Futebol (CBF) promoverá neste sábado (5), às 18h30, no Estádio Mané Garrincha, em Brasília, a entrevista coletiva com os técnicos Renato Gaúcho, do Grêmio, e Abel Ferreira, do Palmeiras. O encontro, que faz parte do protocolo da decisão, reunirá os comandantes das duas equipes finalistas em um momento especial de expectativa para o confronto que promete encerrar em grande estilo a temporada 2026 do futebol brasileiro. [...] Os jornalistas devidamente credenciados para a partida poderão participar do encontro no Mané Garrincha. Grêmio e Palmeiras se enfrentam neste domingo (6), às 16h, no Estádio Mané Garrincha, em Brasília. O duelo colocará frente a frente duas camisas de grande tradição no futebol brasileiro e promete movimentar a capital federal em uma jornada especial para os torcedores e para o encerramento da temporada nacional. [...] Renato Gaúcho e Abe",
+          "completo": "A Confederação Brasileira de Futebol (CBF) promoverá neste sábado (5), às 18h30, no Estádio Mané Garrincha, em Brasília, a entrevista coletiva com os técnicos Renato Gaúcho, do Grêmio, e Abel Ferreira, do Palmeiras. O encontro, que faz parte do protocolo da decisão, reunirá os comandantes das duas equipes finalistas em um momento especial de expectativa para o confronto que promete encerrar em grande estilo a temporada 2026 do futebol brasileiro. Renato Gaúcho e Abel Ferreira frente à frente no Mané GarrinchaCréditos: CBF A coletiva será uma oportunidade para os profissionais de imprensa acompanharem as expectativas dos treinadores antes de um dos grandes jogos do calendário nacional. De um lado, Renato Gaúcho estará à frente do Grêmio. Do outro, Abel Ferreira comandará o Palmeiras. Os dois técnicos terão a oportunidade de falar sobre a preparação de suas equipes e a importância do duelo. Os jornalistas devidamente credenciados para a partida poderão participar do encontro no Mané Garrincha. Grêmio e Palmeiras se enfrentam neste domingo (6), às 16h, no Estádio Mané Garrincha, em Brasília. O duelo colocará frente a frente duas camisas de grande tradição no futebol brasileiro e promete movimentar a capital federal em uma jornada especial para os torcedores e para o encerramento da temporada nacional.",
+          "manchete": false
+        },
+        {
+          "n": 2,
+          "titulo": "Weverton vê Grêmio com ‘ânimo renovado’ para final contra o Palmeiras",
+          "url": "https://placar.com.br/copa-do-brasil/weverton-ve-gremio-com-animo-renovado-para-final-contra-o-palmeiras",
+          "dominio": "placar.com.br",
+          "data": "Fri, 04 Dec 2026 17:00:00 GMT",
+          "trecho": "Weverton falou sobre preparação do Grêmio para a Copa do Brasil e falou que o elenco chega 'mais leve' após escapar do rebaixamento; veja.",
+          "completo": "",
+          "manchete": false
+        }
+      ],
+      "n": 4
+    }
+  ],
+  "roteiro": {
+    "gancho_fala": "Palmeiras e Grêmio decidem o título neste domingo!",
+    "gancho_tela": "Final neste domingo",
+    "cenas": [
+      {
+        "noticia": 1,
+        "fala": "Palmeiras e Grêmio decidem o título da Copa do Brasil neste domingo, seis de dezembro de dois mil e vinte e seis, no Estádio Mané Garrincha, em Brasília.",
+        "tela": "Palmeiras e Grêmio na final",
+        "editoria": "copas",
+        "destaque": "Final domingo",
+        "imagens": [
+          "stadium pitch goal nets",
+          "soccer stadium floodlights night"
+        ],
+        "imagem_ia": "A wide view of a large football stadium with bright floodlights illuminating the pitch and empty stands.",
+        "imagem_prompt": "stadium pitch goal nets"
+      },
+      {
+        "noticia": 2,
+        "fala": "E no mercado da bola, o Botafogo demitiu o técnico Tite após o rebaixamento da equipe para a Série B do Campeonato Brasileiro.",
+        "tela": "Tite deixa o Botafogo",
+        "editoria": "mercado da bola",
+        "destaque": "Saída do técnico",
+        "imagens": [
+          "coach dugout stadium",
+          "soccer training pitch"
+        ],
+        "imagem_ia": "An empty coach dugout by the sideline of a green football pitch under a clear sky.",
+        "imagem_prompt": "coach dugout stadium"
+      },
+      {
+        "noticia": 3,
+        "fala": "A CBF divulgou a seleção oficial do Campeonato Brasileiro de dois mil e vinte e seis durante o Prêmio Futebol do Brasil. Entre os nomes da seleção masculina estão Weverton, Gustavo Gómez, Arrascaeta e Matheus Pereira.",
+        "tela": "Seleção do Brasileirão",
+        "editoria": "Brasileirão",
+        "destaque": "Seleção do campeonato",
+        "imagens": [
+          "golden trophy football",
+          "soccer awards stage"
+        ],
+        "imagem_ia": "A close up of a football resting on green grass with stadium lights blurred in the background.",
+        "imagem_prompt": "golden trophy football"
+      }
+    ],
+    "titulo": "Copa do Brasil: Palmeiras e Grêmio decidem o título | VARzeiro",
+    "descricao": "Palmeiras e Grêmio decidem a Copa do Brasil e o Botafogo anuncia saída de Tite. Confira as principais notícias do futebol.",
+    "pergunta": "Quem leva a taça da Copa do Brasil? 👇",
+    "hashtags": [
+      "copadobrasil",
+      "futebol",
+      "palmeiras",
+      "gremio"
+    ],
+    "fechamento_fala": "Esse foi o giro da bola do VARzeiro. Amanhã tem mais: segue o canal.",
+    "fechamento_tela": "Amanhã tem *mais*",
+    "serie": "Giro da bola"
+  },
+  "duracao_estimada": 45,
+  "alertas": [],
+  "historico": [
+    {
+      "ts": "2026-12-05T15:29:22.326Z",
+      "acao": "criada"
+    },
+    {
+      "ts": "2026-12-05T15:32:22.959Z",
+      "acao": "ajuste: O revisor do canal achou estes problemas. Corrija TODOS, mudando só o texto (os fatos e as fontes não mudam):\n- detalhe "
+    },
+    {
+      "ts": "2026-12-05T15:32:39.894Z",
+      "acao": "ajuste: O revisor do canal achou estes problemas. Corrija TODOS, mudando só o texto (os fatos e as fontes não mudam):\n- revisor:"
+    },
+    {
+      "ts": "2026-12-05T15:32:46.560Z",
+      "acao": "revisor: aprovar depois de 2 correção(ões)"
+    },
+    {
+      "ts": "2026-12-05T15:32:48.671Z",
+      "acao": "aprovada"
+    },
+    {
+      "ts": "2026-12-05T15:32:48.672Z",
+      "acao": "aprovada pelo agente revisor"
+    }
+  ],
+  "descartes_edicao": 0,
+  "revisor": {
+    "modo": "sozinho",
+    "problemas": [],
+    "decisao": "aprovar",
+    "motivos": [],
+    "avisos": [],
+    "tentativas": 2,
+    "passos": [
+      "ajustar (1 problema)",
+      "ajustar (1 problema)",
+      "aprovar"
+    ],
+    "em": "2026-12-05T15:32:46.560Z"
+  },
+  "versao": 3,
+  "telegram_msg": 36,
+  "mensagens": [
+    35,
+    36
+  ],
+  "aprovada_em": "2026-12-05T15:32:48.671Z",
+  "producao_pedida": "2026-12-05T15:32:48.671Z"
+}
