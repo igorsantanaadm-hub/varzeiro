@@ -470,11 +470,10 @@
         "editoria": "Brasileirão",
         "destaque": "Seleção do campeonato",
         "imagens": [
-          "golden trophy football",
-          "soccer awards stage"
+          "soccer trophy gold award podium"
         ],
-        "imagem_ia": "A close up of a football resting on green grass with stadium lights blurred in the background.",
-        "imagem_prompt": "golden trophy football"
+        "imagem_ia": "soccer trophy gold award podium",
+        "imagem_prompt": "soccer trophy gold award podium"
       }
     ],
     "titulo": "Copa do Brasil: Palmeiras e Grêmio decidem o título | VARzeiro",
@@ -516,6 +515,10 @@
     {
       "ts": "2026-12-05T15:32:48.672Z",
       "acao": "aprovada pelo agente revisor"
+    },
+    {
+      "ts": "2026-12-05T15:38:59.992Z",
+      "acao": "revisor: refazer vídeo (no vídeo: A imagem do troféu oficial da Copa do Mundo aos 30 segundos viola as diretrizes de direitos visuais.)"
     }
   ],
   "descartes_edicao": 0,
@@ -540,5 +543,18 @@
     36
   ],
   "aprovada_em": "2026-12-05T15:32:48.671Z",
-  "producao_pedida": "2026-12-05T15:32:48.671Z"
+  "producao_pedida": "2026-12-05T15:38:59.992Z",
+  "revisor_video": {
+    "refeitos": 1,
+    "motivos": [
+      "no vídeo: A imagem do troféu oficial da Copa do Mundo aos 30 segundos viola as diretrizes de direitos visuais."
+    ],
+    "trocas": [
+      {
+        "cena": 3,
+        "termos": "soccer trophy gold award podium"
+      }
+    ],
+    "sem_imagem": []
+  }
 }
