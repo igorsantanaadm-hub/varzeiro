@@ -1,0 +1,442 @@
+{
+  "id": "V261206-1",
+  "criada_em": "2026-12-06T15:30:03.146Z",
+  "status": "aprovada",
+  "categoria": "giro",
+  "edicao": {
+    "nome": "dia",
+    "texto": "12:30",
+    "publicar_em": "2026-12-07T15:30:00.000Z"
+  },
+  "vence_em": "2026-12-07T16:30:00.000Z",
+  "tema": "Horário e onde assistir à final da Copa do Brasil · Gabigol fala sobre conversas com o Cruzeiro e futuro · Seleção Sub-17 encerra preparação para enfrentar a Itália",
+  "noticias": [
+    {
+      "manchete": "Final da Copa do Brasil: Horário e Onde Assistir Ao Jogo Deste Domingo",
+      "veiculo": "Forbes Brasil",
+      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNTWgwWUZVSV9tRHRQMkRuM0RCeUR2d0NxRHBWYlR2OUp4V2hqVkFVd0xMV3ZYNk94ODBSZEZfSGNyT1dkNEw4ODctdGk3OTdsZTNxSW1NR1Zpd0M1VUlEY0ZGcjlCbWNDOVZCd2ZSQ0FFQWtjN3BvUHBsZXpDN2gydDFKcC1RWWF2WE03NDRLRFo4cDBHQ19sRjRuNnhTVkpORzJpMVFfRHRLam1Nd2dad2NyQ2JZLWtRY1FyWldETHMxbGs?oc=5",
+      "assunto": "Horário e onde assistir à final da Copa do Brasil",
+      "editoria": "copas",
+      "nota": 9,
+      "violencia": false,
+      "checagem": {
+        "afirmacoes": [
+          {
+            "texto": "Grêmio e Palmeiras disputam a final da Copa do Brasil neste domingo, 6 de dezembro de 2026.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2,
+              3,
+              4
+            ],
+            "independentes": 4,
+            "oficial": false,
+            "veiculos": [
+              "O Globo",
+              "Veja",
+              "Estadão",
+              "UOL"
+            ],
+            "reconhecidos": 4
+          }
+        ],
+        "fato_central": "Grêmio e Palmeiras disputam a final da Copa do Brasil neste domingo, 6 de dezembro de 2026.",
+        "ressalvas": "As matérias são apenas manchetes e não informam o horário exato ou o canal de transmissão no texto.",
+        "lados": "",
+        "data_do_fato": "06/12/2026",
+        "veredito": "PASSA",
+        "motivo": "O fato central sobre a realização da final da Copa do Brasil entre Grêmio e Palmeiras na data de hoje está confirmado pelas manchetes das fontes.",
+        "ajustes": []
+      },
+      "fontes": [
+        {
+          "n": 1,
+          "titulo": "Grêmio x Palmeiras: onde assistir ao vivo, horário e escalações para final da Copa do Brasil",
+          "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPZU5DRnNDbUtWTTJGdklRVDAyS0V5YUlyU3BWckZqMUNUX3FORVBTYWlKckt2WXdyRXQ1c3dKU041QTZuTGltQ1NZbmgzckRSN2hfTS1mUnBLQ04zZFJCMGR0dWl2N2RJYlJrbkVaSzU4NVdsRzQ0RmJxVjlVVnFKN2ZYOTViYnpFZjZCRE4yZk11MVEzT0VSaERuYUNiT2xmeGo5LWVFbzI5Ml9Md2tnVkJEX1pJZ2xIVktlTGV3UF9yVEd5U1o0ZjJfdU9paWlCQ3dKT0JRTTdxTTZBaF82eVE1QdIB8gFBVV95cUxNY0pyZW56alZsZnhjRzBqeVowY0JtQld3SDc2VVdUSDdhOE14bmhYaGhrTXhYQ2VBWXhsNzVHUHpqcnJSYkN1aU9ZaUROZFhUZmpONmVLZVVNeXNMbThIUld0Nkw4THpfOGVVaVI5RmFydDU3dHdUSDd2NDN3NGcxdzVmZFZyQUw2ZUsyRGk0cDZzN2ctT09oLTBxODFITkp4T3FjR2dsVmlzekRMZ0xPVHBxTDMyWi05TVFKbGgwY0dIeU52VGd5cVkwbjRTVmJTZnJkdF9aVm5VeVV3aFBsWTMtNG9sZ0hWcGxBZTU3cnNyZw?oc=5",
+          "dominio": "oglobo.globo.com",
+          "data": "2026-12-06",
+          "trecho": "Grêmio x Palmeiras: onde assistir ao vivo, horário e escalações para final da Copa do Brasil",
+          "completo": "",
+          "manchete": true
+        },
+        {
+          "n": 2,
+          "titulo": "Jogos de hoje, domingo, 6 de dezembro: onde assistir futebol ao vivo e horários",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOUU5yaW5mTklZenkyMjN4ZkRmSTYwVUtQNHpZY1JHS0d1QjM3R0w5X1hvZlZHUDRpYk9Nbm9LekpEUmhUaUIzUTdQRDBVMS1zQ1hCVHVVZmF0aVJuUFZsSUdublpEZXFrM0NTSFVaS0h5bmduNUNOMTdDSmUwWmZRRzJNLURpQ2Q2LWpfSEdadTVRbEV2ZXRaQk4zQ1hST2d0ZmJtWE9palN6THdMNkowZA?oc=5",
+          "dominio": "veja.abril.com.br",
+          "data": "2026-12-06",
+          "trecho": "Jogos de hoje, domingo, 6 de dezembro: onde assistir futebol ao vivo e horários",
+          "completo": "",
+          "manchete": true
+        },
+        {
+          "n": 3,
+          "titulo": "Grêmio x Palmeiras: tudo o que você precisa saber sobre a final da Copa do Brasil",
+          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNcFJWbWJjdlVBQkJ0clUyVGtyLWxXamE2ZmxrZS1HMFhnaVEwNXpxUzc4c3dtYm5ISnNpNERtLUg3UHBJV3J2Z0ZaWTVNSHlNRXZhZnp6NHRlelFxR2NhM1lVMWtOQ0J6TFFsSFBOWHRZR04xYnVENDJRczNoWTVZSjc3OXRsNzdNZDFKNHNteVNJVm1VTnZrSl9wREVkNUlnTEFwUE1meEZWRzc2aHprSDdTLU5IVzRtel8xN3Nhai1mMHPSAcgBQVVfeXFMT0djMXRtQXhzRjRsVFFTNGNHZExZYmt1SFY2YzFJc1lDUWl0M3BHTXc1RHplMjNaNVctcnlLWFJHTjZzUHhNeWtnLTZkUkdfVW43eGJNMDVjcjlJdkdPaEZYeXVwR0pJUGpNMkpiblZPV2xPZXdEMGtKOXVnR3hzZW5FYXhacHVjV0Q3akhIZUtROHFBZXJTY3J5MHItUEdCWkc4bzU3UFJEQXVSdFhiVmE2Z0VVODRIaUJTM001TEpVOUVXT1pMaEg?oc=5",
+          "dominio": "estadao.com.br",
+          "data": "2026-12-06",
+          "trecho": "Grêmio x Palmeiras: tudo o que você precisa saber sobre a final da Copa do Brasil",
+          "completo": "",
+          "manchete": true
+        },
+        {
+          "n": 4,
+          "titulo": "Jogo do Grêmio hoje pela Copa do Brasil: que horas começa e onde assistir",
+          "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNYnpNZGhBanRxQlJIVXk1V1dnQ2ZOMWZ3S1dEOFdiTEF5bEJodTJGTmRwSFR5WHVVbVFESFlCRDI0cU5ZWURxUEJndG50Z3piamljZHpfamN6aV9vU1F1UUxZazYzMFZhN3pFOVVWVkZSTEpqU2hsdlFVUEhIeTBBeld0UmNtakR6bWRjVlBFem9ZaURKUG84Qk80TDVUMUdnNmtGUnB4cFRWWDd5UG1OQXhPSEtRc3pEUUJNS3BLYU56Q0VvX1BRWFEtTW9FS2ZHNEE?oc=5",
+          "dominio": "uol.com.br",
+          "data": "2026-12-06",
+          "trecho": "Jogo do Grêmio hoje pela Copa do Brasil: que horas começa e onde assistir",
+          "completo": "",
+          "manchete": true
+        }
+      ],
+      "n": 1
+    },
+    {
+      "manchete": "Gabigol volta ao Cruzeiro? Atacante cita conversas entre os clubes e fala do futuro",
+      "veiculo": "ge",
+      "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQWDlOQl8wQXBvY2ktLWdlTFRhemVjb1pUbnY2aFdSNm04QU1Pblc4d05TY19NUTcwanJMU3BKUkxHWjVWZEI5c3o2Z0luaTBNNFJEU3hkM0QwVDZsak1IM1M3d3VScXNwZGZObzlLM2tPVHA3M1pUMm5JU1Ytd0piYVNzR0RrTWRhUFIydkJXZEpIam83WHp4NU5RZjlNQUF5TkwwN3BvcE1sd1VtekhjWDFfV3ptNUdQVTBPXzZ2bDBRbWZEOWtFWU9IekVhN1hiRU9WU0cxS292TjYyV2hZUkpnRUNYUdIB9AFBVV95cUxNS0ZzVFJrbFZVbTZyYlJSaTdoZ1JBeEt1blhvYzJjS0dHcVEtYlVtZEpNZFVzbzdscm1WbzVjZFZyYzEzdkN4UHhsTGNBaEEtNU1QOE5GS20tc1ZyUXpoQVdueWE1X3hHczhtNTlFRkFPVFdZcmkwUUlGXzJ5YzktTVFPSU5IVndNY3V3SHZDYVczVnpaUHFmX0NsdUt5Z3M0Y1BJRXZ5UGNIZFhyWG1TcWpCR1VGVE1YU0Uxd0xlemxPMzA0RUM1cTdHVG9FLVc0cXI3T3hWUy13U2FkUE9WTlprME10OS1HcFlVNkQ4ZExmSXVO?oc=5",
+      "assunto": "Gabigol fala sobre conversas com o Cruzeiro e futuro",
+      "editoria": "mercado da bola",
+      "nota": 8,
+      "violencia": false,
+      "checagem": {
+        "afirmacoes": [
+          {
+            "texto": "Gabigol afirmou em entrevista ao Podpah que os clubes estão conversando e que o status de hoje é que ele tem que se apresentar ao Cruzeiro no dia 2 à tarde.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2,
+              3
+            ],
+            "independentes": 3,
+            "oficial": false,
+            "veiculos": [
+              "ge",
+              "tvsimbrasil.com.br",
+              "placar.com.br"
+            ],
+            "reconhecidos": 2
+          },
+          {
+            "texto": "O atacante declarou que está muito feliz no Santos e destacou seu desempenho no clube.",
+            "status": "FONTE ÚNICA",
+            "fontes": [
+              1
+            ],
+            "independentes": 1,
+            "oficial": false,
+            "veiculos": [
+              "ge"
+            ],
+            "reconhecidos": 1
+          },
+          {
+            "texto": "O Cruzeiro tem contrato com o jogador até 2028 e não tem interesse em novo empréstimo no momento.",
+            "status": "FONTE ÚNICA",
+            "fontes": [
+              1
+            ],
+            "independentes": 1,
+            "oficial": false,
+            "veiculos": [
+              "ge"
+            ],
+            "reconhecidos": 1
+          }
+        ],
+        "fato_central": "Em entrevista, o atacante Gabigol afirmou que há conversas entre os clubes e que, pelo status atual, deve se apresentar ao Cruzeiro.",
+        "ressalvas": "A situação do futuro do jogador ainda está em negociação entre os clubes.",
+        "lados": "",
+        "data_do_fato": "06/12/2026",
+        "veredito": "PASSA",
+        "motivo": "A notícia principal sobre a declaração de Gabigol a respeito das conversas e da reapresentação ao Cruzeiro está confirmada pelas fontes recentes.",
+        "ajustes": [
+          "rebaixei \"O atacante declarou que está muito feliz no Santos…\" (só 1 veículo independente, sem fonte oficial)"
+        ]
+      },
+      "fontes": [
+        {
+          "n": 1,
+          "titulo": "Gabigol volta ao Cruzeiro? Atacante cita conversas entre os clubes | Ge",
+          "url": "https://ge.globo.com/futebol/times/cruzeiro/noticia/2026/12/06/gabigol-volta-ao-cruzeiro-atacante-cita-conversas-entre-os-clubes-e-fala-do-futuro.ghtml",
+          "dominio": "ge.globo.com",
+          "data": "Sun, 06 Dec 2026 13:17:07 GMT",
+          "trecho": "Gabigol foi emprestado ao Santos em janeiro deste ano. O atacante tem contrato com o Cruzeiro até 2028, e o time celeste não tem, neste momento, interesse em um novo empréstimo, já que arca com parte do salário mesmo ele atuanndo por outra equipe. Gabigol na chegada do Cruzeiro à Neo Química Arena — Foto: Marcos Ribolli [...] Adicionar - O que eu sei, o que me falaram até agora, estava conversando agora com o empresário, é que tenho que estar no Cruzeiro no dia 2, à tarde. A gente sabe que os clubes estão conversando, é claro que estou muito feliz no Santos, mas o status de hoje é que tenho que estar no Cruzeiro dia 2 à tarde - disse, em entrevista ao Podpah [...] O elenco do Cruzeiro se reapresenta no dia 28 de dezembro para exames de pré-temporada. Os jogadores foram liberados logo após a última rodada do Campeonato Brasileiro. A estreia em 2027 será no dia 06 de janeiro, contra o Vill",
+          "completo": "Dono da SAF do Cruzeiro diz que Gabigol deve ficar no Santos Dono da SAF do Cruzeiro diz que Gabigol deve ficar no Santos Adicione o ge como Fonte Preferida no Google Adicionar - O que eu sei, o que me falaram até agora, estava conversando agora com o empresário, é que tenho que estar no Cruzeiro no dia 2, à tarde. A gente sabe que os clubes estão conversando, é claro que estou muito feliz no Santos, mas o status de hoje é que tenho que estar no Cruzeiro dia 2 à tarde - disse, em entrevista ao Podpah Gabigol foi emprestado ao Santos em janeiro deste ano. O atacante tem contrato com o Cruzeiro até 2028, e o time celeste não tem, neste momento, interesse em um novo empréstimo, já que arca com parte do salário mesmo ele atuanndo por outra equipe. Gabigol na chegada do Cruzeiro à Neo Química Arena — Foto: Marcos Ribolli No Peixe, Gariel Barbosa atuou em 53 jogos, marcou 26 gols e deu 12 assistências. Conquistou, junto com os companheiros, a vaga na pré-Libertadores. Com núumeros expressivos, o atacamte destacou como se sente. \\- É nítido que estou muito feliz no Santos, é nítido que é o lugar que eu amo. Eu nunca fiz uma temporada ruim no Santos, é incrível isso. Toda vez que joguei com a camisa do Santos parece que, sei lá. Teve 2015, depois 18. É incrível isso. Fui campeão pelo Santos. O elenco do Cruzeiro se reapresenta no dia 28 de dezembro para exames de pré-temporada. Os jogadores foram liberados logo após a última rodada do Campeonato Brasileiro. A estreia em 2027 será no dia 06 de janeiro, contra o Villa Nova, no Castor Cifuentes.",
+          "manchete": false
+        },
+        {
+          "n": 2,
+          "titulo": "Gabigol fala em voltar ao Cruzeiro e cita futuro no Flamengo",
+          "url": "https://tvsimbrasil.com.br/brasil/esportes/noticia/2026/12/06/gabigol-fala-voltar-cruzeiro-futuro-flamengo",
+          "dominio": "tvsimbrasil.com.br",
+          "data": "Sun, 06 Dec 2026 14:00:00 GMT",
+          "trecho": "Gabigol disse que Cruzeiro e Santos negociam seu futuro e que, pelo que sabe hoje, precisa se apresentar ao clube mineiro, mas revelou o desejo de um dia",
+          "completo": "",
+          "manchete": false
+        },
+        {
+          "n": 3,
+          "titulo": "Gabigol confirma reapresentação ao Cruzeiro em meio a negociação",
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOUk9RUV9leVFCQjhrb3BNeXRpblE1UFpxcnVPdUlZcFdxSTBzQ1BmZVVsOWF0NExZZ0hpOWdaYjZSc2RMUll2Q2FzaWVtbDhLc1Q3a2RlVWUySHlPSnk4WjNMWWJuQW50bUg2QXZJZFRSZnF2d29Md1plS0gzS2FlWUZ2NmxIRWNZNk9jZ0RRQXFjRnNEdy1FbUJZX0JwOFRyU0doMFpn?oc=5",
+          "dominio": "placar.com.br",
+          "data": "2026-12-06",
+          "trecho": "Gabigol confirma reapresentação ao Cruzeiro em meio a negociação",
+          "completo": "",
+          "manchete": true
+        }
+      ],
+      "n": 3
+    },
+    {
+      "manchete": "Seleção Brasileira Sub-17 encerra preparação para enfrentar a Itália nas quartas de final",
+      "veiculo": "CBF",
+      "link": "https://news.google.com/rss/articles/CBMijAJBVV95cUxPVkMtSVB6cE1Vam4tQ011OUcwVk1vVE9kdXotRmYxNXhHeVBNVWxXOG1QczVLWVJmV1lHelRRTkt2Z28xTE1JbVBrTWo3d1FIRjJGMXRKcnFMUGpDNDlMRzdCNzBndFFSamJDajlwMXR1LVlleEJyMVFWWC1XbG9fenZBNEVyTVlPSzhQVW0wWnFHOGpXVGh2NWdFMkJMZHpxX19xeUxHSU9QRUttbHhXWXRMejdMWUt5MVU4VS1pR3h0M0NpMTA1QXBkTDlUWlJFUU1sUnYxdXN0aDFGSHgyZE9xZFJaekI5SHZGS2JkQ2Vwb1NKYmU0Z0laS3MxVC05TnduSW44aURDTkgy?oc=5",
+      "assunto": "Seleção Sub-17 encerra preparação para enfrentar a Itália",
+      "editoria": "seleção",
+      "nota": 8,
+      "violencia": false,
+      "checagem": {
+        "afirmacoes": [
+          {
+            "texto": "A Seleção Brasileira Sub-17 encerrou a preparação para enfrentar a Itália nas quartas de final da Copa do Mundo da categoria.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2
+            ],
+            "independentes": 2,
+            "oficial": true,
+            "veiculos": [
+              "cbf.com.br",
+              "supervasco.com"
+            ],
+            "reconhecidos": 1
+          },
+          {
+            "texto": "A equipe realizou os últimos ajustes neste domingo, no Al Thumama, antes do confronto desta segunda-feira.",
+            "status": "FONTE ÚNICA",
+            "fontes": [
+              1
+            ],
+            "independentes": 1,
+            "oficial": true,
+            "veiculos": [
+              "cbf.com.br"
+            ],
+            "reconhecidos": 1
+          }
+        ],
+        "fato_central": "A Seleção Brasileira Sub-17 encerrou a preparação para enfrentar a Itália nas quartas de final da Copa do Mundo da categoria, segundo a CBF.",
+        "ressalvas": "",
+        "lados": "",
+        "data_do_fato": "06/12/2026",
+        "veredito": "PASSA",
+        "motivo": "O fato central está confirmado pelas fontes oficiais e recentes para a data de hoje.",
+        "ajustes": []
+      },
+      "fontes": [
+        {
+          "n": 1,
+          "titulo": "Seleção Brasileira Sub-17 encerra preparação para enfrentar a Itália nas quartas de final",
+          "url": "https://www.cbf.com.br/selecao-brasileira/noticias/selecao-base-masculina/copa-mundo-sub17/selecao-brasileira-sub-17-encerra-preparacao-para-enfrentar-a-italia-nas-quartas-de-final",
+          "dominio": "cbf.com.br",
+          "data": "Sun, 06 Dec 2026 15:00:00 GMT",
+          "trecho": "Equipe realizou neste domingo (6), no Al Thumama, os últimos ajustes antes do confronto desta segunda-feira (7), pela Copa do Mundo da categoria.",
+          "completo": "",
+          "manchete": false
+        },
+        {
+          "n": 2,
+          "titulo": "Sub-17: Cria do Vasco, Breno Sales fala sobre duelo contra a Itália",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNdUdkSDh4NENfbDBWNmtLdVBiU09wRjFYbXR6YVFpc1VTNmZvWG1OdTBGdFBSMmZaTjNxRmhQcU5PRFBjWmJqdWZtLTNZeVVreTFzNXhoU19DM08zYmdwWFk3UE1qaXBiS3Nya3VwTU9pS0ZjUE1MOVZYZUhvTUtFakc4QnJhaWZiMklmVEhGaDNtUVhubjNZelA1SmVfMklyVWd1cnlVN3JvUHd2WUx2WWJPSdIBtgFBVV95cUxONFlKTjdzUUdEZ05Xb0Y1Sk93LXNTdmRMNlRsZFI2QzNTWFJVZktCNEk1WHpua3E3SVdOek1MV0xEd2NOUjRZbVNIclFDY3NjMFVQRHJETFR3ZDVEQ0JrT1hKLWVvSVdSN0QxUlJXY0FYNWxDRkRSSjg2RHAyZnBtWGZFU2ZkVE1TVl9BTUJ0aTZvM3gwdExrRk1rSkpiVTdJeV9iWmU5djE4dHF2dDVnQU5WSkdtZw?oc=5",
+          "dominio": "supervasco.com",
+          "data": "2026-12-06",
+          "trecho": "Sub-17: Cria do Vasco, Breno Sales fala sobre duelo contra a Itália",
+          "completo": "",
+          "manchete": true
+        }
+      ],
+      "n": 2
+    }
+  ],
+  "noticias_fora": [
+    {
+      "manchete": "Mesmo sem unanimidade, Abel e Renato fazem 3ª final",
+      "veiculo": "LANCE!",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPZnVrN09vR09kR0Mwc3Z4ZTdQNzRsX1lSUTVvMTJ5emlZZ2YxZGNIZmdlTXp0M29hMUVTck1LajFid1dxeFczeFdNWDVOWFRMZlVTcWJrWEIxb2FWQkstSEJwS1VBMEdjTXVjNElkYnVLYnVPSWt2N2VPMXpUOHRzc01PNk90SS01Z2tjckhWTi1kbWh5WTRWX09QSEtwVmdMcXR6YlU1OXVlX0k?oc=5",
+      "assunto": "Abel Ferreira e Renato Portaluppi fazem terceira final",
+      "editoria": "copas",
+      "nota": 7,
+      "violencia": false,
+      "checagem": {
+        "afirmacoes": [
+          {
+            "texto": "Abel Ferreira e Renato Portaluppi fazem a terceira final entre si na Copa do Brasil.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2
+            ],
+            "independentes": 2,
+            "oficial": false,
+            "veiculos": [
+              "Terra",
+              "lance.com.br"
+            ],
+            "reconhecidos": 2
+          },
+          {
+            "texto": "A decisão ocorre em Brasília.",
+            "status": "FONTE ÚNICA",
+            "fontes": [
+              1
+            ],
+            "independentes": 1,
+            "oficial": false,
+            "veiculos": [
+              "Terra"
+            ],
+            "reconhecidos": 1
+          }
+        ],
+        "fato_central": "Abel Ferreira e Renato Portaluppi disputam a terceira final entre si na Copa do Brasil.",
+        "ressalvas": "Detalhes sobre a unanimidade não são detalhados no corpo das fontes.",
+        "lados": "",
+        "data_do_fato": "06/12/2026",
+        "veredito": "PASSA",
+        "motivo": "O fato central está confirmado por múltiplas fontes e é recente.",
+        "ajustes": []
+      },
+      "fontes": [
+        {
+          "n": 1,
+          "titulo": "Trilogia em Brasília: o duelo 'mágico' entre Abel e Renato na final da Copa do Brasil",
+          "url": "https://www.terra.com.br/esportes/futebol/copa-do-brasil/trilogia-em-brasilia-o-duelo-magico-entre-abel-e-renato-na-final-da-copa-do-brasil,02d1603c24a991f1fc608512b3146579epym2fie.html",
+          "dominio": "terra.com.br",
+          "data": "Sun, 06 Dec 2026 11:00:00 GMT",
+          "trecho": "Decisão do torneio opõe pela terceira vez em uma decisão o 'super-herói' gremista e o 'profeta' palmeirense.",
+          "completo": "",
+          "manchete": false
+        },
+        {
+          "n": 2,
+          "titulo": "Mesmo sem unanimidade, Abel e Renato fazem 3ª final",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPZnVrN09vR09kR0Mwc3Z4ZTdQNzRsX1lSUTVvMTJ5emlZZ2YxZGNIZmdlTXp0M29hMUVTck1LajFid1dxeFczeFdNWDVOWFRMZlVTcWJrWEIxb2FWQkstSEJwS1VBMEdjTXVjNElkYnVLYnVPSWt2N2VPMXpUOHRzc01PNk90SS01Z2tjckhWTi1kbWh5WTRWX09QSEtwVmdMcXR6YlU1OXVlX0k?oc=5",
+          "dominio": "lance.com.br",
+          "data": "2026-12-06",
+          "trecho": "Mesmo sem unanimidade, Abel e Renato fazem 3ª final",
+          "completo": "",
+          "manchete": true
+        }
+      ],
+      "n": 4
+    }
+  ],
+  "roteiro": {
+    "gancho_fala": "Grêmio e Palmeiras decidem a Copa do Brasil.",
+    "gancho_tela": "Final da Copa do Brasil",
+    "cenas": [
+      {
+        "noticia": 1,
+        "fala": "Grêmio e Palmeiras disputam a grande final da Copa do Brasil neste domingo.",
+        "tela": "Grêmio e Palmeiras na final",
+        "editoria": "copas",
+        "destaque": "Grande Final",
+        "imagens": [
+          "stadium floodlights night",
+          "soccer pitch green grass"
+        ],
+        "imagem_ia": "A football stadium at night seen from the stands with bright floodlights and green grass on the pitch.",
+        "imagem_prompt": "stadium floodlights night"
+      },
+      {
+        "noticia": 3,
+        "fala": "No mercado da bola, Gabigol afirmou em entrevista que os clubes estão conversando e que o status atual é de se apresentar ao Cruzeiro.",
+        "tela": "Gabigol fala sobre o Cruzeiro",
+        "editoria": "mercado da bola",
+        "destaque": "Conversas em andamento",
+        "imagens": [
+          "soccer player walking pitch",
+          "football training ground"
+        ],
+        "imagem_ia": "A player in a plain jersey walking on a green football training ground under sunlight.",
+        "imagem_prompt": "soccer player walking pitch"
+      },
+      {
+        "noticia": 2,
+        "fala": "Na base, a Seleção Brasileira Sub-dezessete encerrou a preparação para enfrentar a Itália pelas quartas de final da Copa do Mundo da categoria, segundo a CBF.",
+        "tela": "Brasil enfrenta a Itália",
+        "editoria": "selecao",
+        "destaque": "Quartas de final",
+        "imagens": [
+          "brazil soccer team training",
+          "football match stadium"
+        ],
+        "imagem_ia": "A football field viewed from the corner flag with goalposts and a ball resting on the turf.",
+        "imagem_prompt": "brazil soccer team training"
+      }
+    ],
+    "titulo": "Copa do Brasil: Grêmio e Palmeiras disputam a final | VARzeiro",
+    "descricao": "Grêmio e Palmeiras decidem a Copa do Brasil, Gabigol fala sobre o Cruzeiro e o Brasil Sub-17 pega a Itália.",
+    "pergunta": "Quem leva o título da Copa do Brasil? 👇",
+    "hashtags": [
+      "copadobrasil",
+      "gremio",
+      "palmeiras",
+      "futebol"
+    ],
+    "fechamento_fala": "Esse foi o giro da bola do VARzeiro. Amanhã tem mais: segue o canal.",
+    "fechamento_tela": "Amanhã tem *mais*",
+    "serie": "Giro da bola"
+  },
+  "duracao_estimada": 36,
+  "alertas": [],
+  "historico": [
+    {
+      "ts": "2026-12-06T15:30:03.146Z",
+      "acao": "criada"
+    },
+    {
+      "ts": "2026-12-06T15:33:07.862Z",
+      "acao": "ajuste: O revisor do canal achou estes problemas. Corrija TODOS, mudando só o texto (os fatos e as fontes não mudam):\n- número e"
+    },
+    {
+      "ts": "2026-12-06T15:33:12.834Z",
+      "acao": "revisor: aprovar depois de 1 correção(ões)"
+    },
+    {
+      "ts": "2026-12-06T15:33:14.676Z",
+      "acao": "aprovada"
+    },
+    {
+      "ts": "2026-12-06T15:33:14.676Z",
+      "acao": "aprovada pelo agente revisor"
+    }
+  ],
+  "descartes_edicao": 0,
+  "revisor": {
+    "modo": "sozinho",
+    "problemas": [],
+    "decisao": "aprovar",
+    "motivos": [],
+    "avisos": [],
+    "tentativas": 1,
+    "passos": [
+      "ajustar (2 problemas)",
+      "aprovar"
+    ],
+    "em": "2026-12-06T15:33:12.834Z"
+  },
+  "versao": 2,
+  "telegram_msg": 47,
+  "mensagens": [
+    46,
+    47
+  ],
+  "aprovada_em": "2026-12-06T15:33:14.676Z",
+  "producao_pedida": "2026-12-06T15:33:14.676Z"
+}
