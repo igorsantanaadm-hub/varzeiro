@@ -1,7 +1,7 @@
 {
   "id": "V261206-1",
   "criada_em": "2026-12-06T15:30:03.146Z",
-  "status": "aprovada",
+  "status": "video_aprovado",
   "categoria": "giro",
   "edicao": {
     "nome": "dia",
@@ -415,6 +415,18 @@
     {
       "ts": "2026-12-06T15:33:14.676Z",
       "acao": "aprovada pelo agente revisor"
+    },
+    {
+      "ts": "2026-12-06T15:37:50.982Z",
+      "acao": "vídeo produzido"
+    },
+    {
+      "ts": "2026-12-06T15:37:50.985Z",
+      "acao": "vídeo aprovado"
+    },
+    {
+      "ts": "2026-12-06T15:37:50.987Z",
+      "acao": "vídeo aprovado pelo agente revisor"
     }
   ],
   "descartes_edicao": 0,
@@ -435,8 +447,38 @@
   "telegram_msg": 47,
   "mensagens": [
     46,
-    47
+    47,
+    50
   ],
   "aprovada_em": "2026-12-06T15:33:14.676Z",
-  "producao_pedida": "2026-12-06T15:33:14.676Z"
+  "producao_pedida": "2026-12-06T15:33:14.676Z",
+  "video": {
+    "produzido_em": "2026-12-06T15:37:50.982Z",
+    "duracao": 33.041667,
+    "tamanho_mb": 9.4,
+    "file_id": "BAACAgEAAxkDAAMyaxWBTgbaTt81jKeZ6b97xoqko0EAAo0OAAKkqLFEml2mRyQ0RBQ9BA",
+    "telegram_msg": 50,
+    "prompts": [
+      "stadium floodlights night",
+      "soccer player walking pitch",
+      "football training ground",
+      "brazil soccer team training",
+      "football match stadium"
+    ],
+    "minutos_producao": 3.7,
+    "voz": "Gemini (Puck)",
+    "trilha": {
+      "arquivo": "propria-pulso.mp3",
+      "id": "propria-pulso",
+      "titulo": "Pulso — eletrônico, baixo pulsando, bumbo reto (110 bpm)",
+      "autor": "Robô Jararaca (ferramentas/compor.py)",
+      "licenca": "própria",
+      "fonte": "composta por código, sem amostras de terceiros; copiada do Jararaca (mesmo dono)",
+      "adicionada_em": "2026-11-24T00:00:00.000Z"
+    },
+    "problemas": [],
+    "versao": 1,
+    "aprovado_em": "2026-12-06T15:37:50.985Z"
+  },
+  "revisor_agendar": "2026-12-06T15:37:50.987Z"
 }
