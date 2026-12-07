@@ -31,8 +31,10 @@ async function geminiSo(cfg, sistema, pedido, schema, rotulo, anexos) {
   };
   const modelos = [cfg.modelo, cfg.modelo_reserva].filter(Boolean);
   let ultimo = '';
+  const max = Math.max(1, Number(cfg.tentativas_ia) || 3);
   for (const modelo of modelos) {
-    for (let t = 1; t <= 3; t++) {
+    // tentativas por modelo (config tentativas_ia; padrão 3). A conferência das imagens usa 1: com a cota no fim, passa logo para o Groq.
+    for (let t = 1; t <= max; t++) {
       await c.dormir((cfg.pausa_ia_seg || 4) * 1000);   // respeita o limite por minuto da cota grátis
       USO.gemini++;
       let resp;
@@ -59,7 +61,7 @@ async function geminiSo(cfg, sistema, pedido, schema, rotulo, anexos) {
         break;   // pedido recusado por este modelo: tenta o reserva
       }
       if (resp.status === 404) { ultimo += ' → o modelo "' + modelo + '" do config.yml não existe mais; troque por um atual'; break; }
-      if ([429, 500, 502, 503, 504].includes(resp.status) && t < 3) { c.log(rotulo, modelo, 'tentativa', t, 'falhou (' + resp.status + '), esperando'); await c.dormir(30000 * t); continue; }
+      if ([429, 500, 502, 503, 504].includes(resp.status) && t < max) { c.log(rotulo, modelo, 'tentativa', t, 'falhou (' + resp.status + '), esperando'); await c.dormir(30000 * t); continue; }
       break;
     }
     if (modelos.length > 1 && modelo === cfg.modelo) c.log(rotulo + ': passando para o modelo reserva ' + cfg.modelo_reserva);
@@ -88,15 +90,24 @@ function paraJsonSchema(s) {
   return o;
 }
 
-// imagens (opcional): caminhos de arquivos JPG; aí usa o modelo que enxerga (groq_modelo_visao, no máximo 3 imagens)
+// Tipo da imagem pelos primeiros bytes (as fotos da Agência Brasil vêm em WebP; os bancos, em JPG ou PNG). Puro, testável.
+function mimeDaImagem(buf) {
+  const b = Buffer.from(buf || []);
+  if (b.length > 11 && b.toString('ascii', 0, 4) === 'RIFF' && b.toString('ascii', 8, 12) === 'WEBP') return 'image/webp';
+  if (b.length > 3 && b[0] === 0x89 && b.toString('ascii', 1, 4) === 'PNG') return 'image/png';
+  if (b.length > 2 && b.toString('ascii', 0, 3) === 'GIF') return 'image/gif';
+  return 'image/jpeg';
+}
+
+// imagens (opcional): caminhos de arquivos de imagem; aí usa o modelo que enxerga (groq_modelo_visao, no máximo 3 imagens)
 async function groq(cfg, sistema, pedido, schema, rotulo, imagens = []) {
   const fs = require('fs');
   const visao = imagens.length > 0;
   const modelo = visao ? cfg.groq_modelo_visao : cfg.groq_modelo;
   if (!modelo) throw new Error(rotulo + ': falta ' + (visao ? 'groq_modelo_visao' : 'groq_modelo') + ' no config.yml');
+  const dataUrl = a => { const b = fs.readFileSync(a); return 'data:' + mimeDaImagem(b) + ';base64,' + b.toString('base64'); };
   const conteudo = visao
-    ? [{ type: 'text', text: pedido }].concat(imagens.slice(0, 3).map(a => ({ type: 'image_url',
-      image_url: { url: 'data:image/jpeg;base64,' + fs.readFileSync(a).toString('base64') } })))
+    ? [{ type: 'text', text: pedido }].concat(imagens.slice(0, 3).map(a => ({ type: 'image_url', image_url: { url: dataUrl(a) } })))
     : pedido;
   const body = {
     model: modelo,
@@ -233,4 +244,4 @@ async function buscarManchetes(consulta) {
   }));
 }
 
-module.exports = { USO, gemini, groq, groqPronto, paraJsonSchema, enviarArquivo, apagarArquivo, pesquisar, lerFeed, buscarManchetes };
+module.exports = { USO, gemini, groq, groqPronto, paraJsonSchema, mimeDaImagem, enviarArquivo, apagarArquivo, pesquisar, lerFeed, buscarManchetes };

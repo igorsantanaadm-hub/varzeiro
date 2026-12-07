@@ -76,10 +76,13 @@ const CANCELAR = id => ({ inline_keyboard: [
   [{ text: '✅ Sim, cancelar', callback_data: 'cs|' + id }, { text: '↩️ Voltar', callback_data: 'pv|' + id }]] });
 // pacote do Buffer (YouTube e TikTok): confirmar que agendou
 const BUFFER = id => ({ inline_keyboard: [[{ text: '✅ Agendado no Buffer', callback_data: 'bf|' + id }]] });
-// rotuloEdicao: o horário da edição deste giro (ex.: "ter., 24/11, 07:30"); edicoes: as 2 do config.yml
+// rotuloEdicao: o horário da edição deste giro (ex.: "ter., 24/11, 07:30"); edicoes: as do config.yml (até 3:
+// placar 8h, giro 12h30, fechamento 23h50 — 07/12/2026). Botões a1, a2 e a4 (o a3 já é "horário da edição").
+const BOTAO_EDICAO = ['a1', 'a2', 'a4'];
+const iconeDoHorario = e => (e.hora < 11 ? '🌅 ' : e.hora < 18 ? '☀️ ' : '🌙 ');
 const AGENDA = (id, rotuloEdicao, edicoes = []) => ({ inline_keyboard: [
   [{ text: '📅 ' + (rotuloEdicao || 'horário da edição'), callback_data: 'a3|' + id }],
-  edicoes.slice(0, 2).map((e, i) => ({ text: (i ? '🌆 ' : '🌅 ') + e.texto, callback_data: 'a' + (i + 1) + '|' + id }))
+  edicoes.slice(0, BOTAO_EDICAO.length).map((e, i) => ({ text: iconeDoHorario(e) + e.texto, callback_data: BOTAO_EDICAO[i] + '|' + id }))
     .concat([{ text: '⌨️ Outro', callback_data: 'ah|' + id }]),
   [{ text: '✖️ Cancelar agendamento', callback_data: 'a0|' + id }, { text: '↩️ Voltar', callback_data: 'pv|' + id }]] });
 
@@ -143,8 +146,8 @@ function acaoPublicar(pauta, acao, agora, ctx = {}) {
     delete pauta.agendado; (pauta.historico = pauta.historico || []).push({ ts: agora, acao: 'agendamento cancelado' });
     return { salvar: true, botoes: 'pronta', agenda: null, mensagem: '✖️ Agendamento de ' + pauta.id + ' cancelado.' };
   }
-  if (acao === 'a1' || acao === 'a2') {
-    const e = ag.edicoes(ctx.cfg || {})[acao === 'a1' ? 0 : 1];
+  if (BOTAO_EDICAO.includes(acao)) {
+    const e = ag.edicoes(ctx.cfg || {})[BOTAO_EDICAO.indexOf(acao)];
     if (!e) return { aviso: 'o config.yml não tem essa edição' };
     return agendar(pauta, ag.quandoHora(e.hora, quando, e.minuto), agora);
   }
@@ -197,7 +200,7 @@ function horarioDaEdicao(pauta, cfg, ocupados, agora = new Date()) {
 
 // ------------------------------------------------------------------ regras puras (testáveis sem internet)
 function lerCallback(data) {
-  const m = String(data || '').match(/^(ap|aj|de|gc|en|li|vo|va|vr|vd|pb|ag|pv|ah|a0|a1|a2|a3|bf|cx|cs)\|(V\d{6}-\d+)$/);
+  const m = String(data || '').match(/^(ap|aj|de|gc|en|li|vo|va|vr|vd|pb|ag|pv|ah|a0|a1|a2|a3|a4|bf|cx|cs)\|(V\d{6}-\d+)$/);
   return m ? { acao: m[1], id: m[2] } : null;
 }
 const fechada = p => p.status === 'descartada' || p.status === 'publicado' || p.status === 'agendada' ||
@@ -212,7 +215,7 @@ function lerComando(texto) {
 // { salvar, botoes: 'principal'|'submenu'|'nenhum'|null, aviso (balãozinho), mensagem (mensagem nova), reescrever, registros }
 function aplicarAcao(pauta, acao, hora, agora = new Date().toISOString(), ctx = {}) {
   if (!pauta) return { aviso: 'pauta não encontrada no repositório' };
-  if (['pb', 'ag', 'pv', 'ah', 'a0', 'a1', 'a2', 'a3'].includes(acao)) return acaoPublicar(pauta, acao, agora, ctx);
+  if (['pb', 'ag', 'pv', 'ah', 'a0', 'a1', 'a2', 'a3', 'a4'].includes(acao)) return acaoPublicar(pauta, acao, agora, ctx);
   if (acao === 'bf') return acaoBuffer(pauta, agora);
   if (acao === 'cx' || acao === 'cs') return acaoCancelar(pauta, acao, agora);
   if (fechada(pauta) && acao !== 'vo') return { aviso: 'já ' + pauta.status + ': clique sem efeito', botoes: 'nenhum' };

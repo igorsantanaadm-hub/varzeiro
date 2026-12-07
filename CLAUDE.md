@@ -50,6 +50,9 @@ Igor: pouca experiência com programação, constrói com IA. Portanto:
   oficial** (cbf.com.br, conmebol.com, site do clube…). Agência republicada conta como 1 veículo (`regras.js → aplicarRegras`).
 - **Imagens sem escudo, uniforme ou cores de clube real, sem logotipo, troféu oficial nem rosto de jogador**; nada de trecho
   de jogo (direitos de transmissão). Imagem de IA marcada "Imagem gerada por IA" e com rótulo de IA ligado nas redes.
+  Fontes de imagem na ordem de `ordem_imagens` (fotos livres do Openverse/Wikimedia só com as licenças de `licencas_imagem`,
+  Pixabay, IA), todas conferidas por IA contra a notícia; crédito (autor/licença) na tela e na legenda das redes.
+  Arbitragem usa cartão de texto+número com apito (`cartoes` no config.yml), sem foto. Acervo: `robo/acervo.js`.
 - Memes de terceiros: não (direitos e risco para a conta). O humor vem do texto.
 - Legenda da narração palavra por palavra e telas animadas. Números por extenso na fala, em algarismos na tela.
 - Legenda da rede sempre com os veículos de cada notícia e o aviso de IA (montada por código em `legendaRede`).

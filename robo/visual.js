@@ -16,6 +16,54 @@ const norm = s => String(s || '').toLowerCase().normalize('NFD').replace(/[̀-ͯ
 const corEditoria = ed => COR_EDITORIA[norm(ed)] || COR.vermelho;
 const arq = p => 'file://' + path.resolve(p);
 
+// ------------------------------------------------------------------ CARTÕES de texto e números (07/12/2026)
+// Editorias do config.yml → cartoes (no VARzeiro: arbitragem, ícone apito; no Giro 60: política e economia) não usam foto: foto de árbitro quase sempre é de
+// alguém reconhecível ou de outro jogo, e era o que mais voltava do revisor. A tela vira um CARTÃO tipográfico:
+// o número/dado principal (destaque) bem grande, a frase-chave (contexto), a manchete e um ícone simples. Sem foto,
+// sem gastar cota de imagem. Ícones desenhados aqui mesmo (SVG), sem biblioteca nem arquivo.
+const ICONES = {
+  colunas: '<svg viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="5" stroke-linejoin="round"><path d="M10 34 L50 12 L90 34 Z"/><path d="M18 40v38M34 40v38M50 40v38M66 40v38M82 40v38"/><path d="M8 86h84"/></svg>',
+  grafico: '<svg viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 88h78"/><path d="M22 88V62M42 88V48M62 88V56M82 88V30"/><path d="M18 46 L40 30 L58 38 L84 14"/><path d="M70 14h14v14"/></svg>',
+  moeda: '<svg viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="5"><circle cx="50" cy="50" r="38"/><text x="50" y="62" text-anchor="middle" font-size="32" font-weight="900" fill="currentColor" stroke="none" font-family="Archivo,Arial">R$</text></svg>',
+  balanca: '<svg viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"><path d="M50 12v74M30 86h40M16 26h68"/><path d="M24 26 L12 54 h24 Z"/><path d="M76 26 L64 54 h24 Z"/></svg>',
+  apito: '<svg viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="5" stroke-linejoin="round"><circle cx="38" cy="58" r="24"/><path d="M50 36 h38 v16 h-24"/><circle cx="38" cy="58" r="6" fill="currentColor"/></svg>',
+  cartoes: '<svg viewBox="0 0 100 100"><rect x="18" y="20" width="36" height="54" rx="5" fill="#FFD166" transform="rotate(-12 36 47)"/><rect x="46" y="26" width="36" height="54" rx="5" fill="#E63946" transform="rotate(10 64 53)"/></svg>',
+};
+// O ícone do cartão: pelo assunto, ou o padrão da editoria no config (puro, testável)
+function iconeDoCartao(padrao, texto) {
+  const t = norm(texto);
+  if (/cartao (amarelo|vermelho)|cartoes|expuls/.test(t)) return 'cartoes';
+  // ("juiz" fica de fora: no Varzeiro, juiz é o árbitro)
+  if (/\b(stf|stj|tse|justica|julga\w*|tribunal|condena\w*)\b/.test(t)) return 'balanca';
+  if (/r\$|\breais\b|salario|preco|imposto|tarifa|conta de luz/.test(t)) return 'moeda';
+  if (/%|juros|inflacao|\bpib\b|selic|dolar|bolsa|\balta\b|queda|cresc/.test(t)) return 'grafico';
+  return ICONES[padrao] ? padrao : 'grafico';
+}
+// A cena vira cartão? config.yml → cartoes: { editoria: ícone padrão } (ou lista de editorias). Devolve { icone } ou null.
+function cartaoDaCena(cfg, cena) {
+  if (!cena) return null;
+  const mapa = Array.isArray((cfg || {}).cartoes) ? Object.fromEntries(cfg.cartoes.map(e => [e, 'grafico'])) : ((cfg || {}).cartoes || {});
+  const ed = Object.keys(mapa).find(k => norm(k) === norm(cena.editoria));
+  if (!ed) return null;
+  return { icone: iconeDoCartao(mapa[ed], [cena.destaque, cena.contexto, cena.tela].join(' ')) };
+}
+// tamanho do número grande do cartão: quanto mais longo o texto, menor (nunca estoura a largura)
+const tamCartao = d => { const n = String(d || '').length; return n <= 8 ? 190 : n <= 12 ? 150 : n <= 18 ? 112 : 88; };
+const CSS_CARTAO = `
+body.cartao{background:radial-gradient(circle at 50% 28%, var(--cor) 0%, rgba(0,0,0,0) 62%), linear-gradient(160deg, ${COR.noite2} 0%, ${COR.noite} 55%, #071428 100%)}
+.icone{position:absolute;left:50%;top:330px;width:240px;height:240px;margin-left:-120px;color:#fff;z-index:1}
+.icone svg{width:100%;height:100%;display:block}
+body.cartao .destaque{left:60px;right:60px;top:610px;max-width:none;text-align:center;background:none;color:${COR.amarelo};box-shadow:none;
+  padding:0;line-height:1;transform-origin:center center;text-shadow:0 10px 40px rgba(0,0,0,.45)}
+.contexto{position:absolute;left:80px;right:80px;top:840px;height:130px;display:flex;align-items:flex-start;justify-content:center;
+  text-align:center;font-size:48px;font-weight:700;line-height:1.15;color:${COR.cinza};z-index:2}
+body.cartao .manchete{top:990px;height:320px}
+`;
+
+// Frase de baixo da tela final. Giro: "checados em 2 veículos"; placar: de onde vêm os resultados ("Fonte: ESPN").
+const subFechamento = d => d.fonteFinal
+  ? `Placares do futebol.<br>${esc(d.fonteFinal)}.`
+  : `Notícias e resultados do futebol.<br>Checados em 2 veículos, todo dia ${esc(d.rotulo || 'às 12h30')}.`;
 const esc = s => String(s == null ? '' : s).replace(/[&<>"]/g, x => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[x]));
 // Números e a palavra entre *asteriscos* ficam em amarelo (o "60" do nome do canal não é dado: fica como está)
 const destacar = s => esc(s).replace(/\*([^*]+)\*/g, '<b class="am">$1</b>').replace(/\b(\d+(?:[.,]\d+)*(?:\s?%)?)/gi, '<b class="am">$1</b>');
@@ -80,7 +128,7 @@ function htmlTela(tipo, dados) {
     h += logo(190, 560, 150);
     h += `<div class="manchete" data-caber style="top:860px;height:260px;justify-content:center;text-align:center"><div style="font-size:96px">${destacar(dados.tela || 'Siga o *VARzeiro*')}</div></div>`;
     h += `<div style="position:absolute;left:80px;right:80px;top:1170px;text-align:center;font-size:44px;font-weight:600;color:${COR.cinza};line-height:1.3">` +
-      `Notícias e resultados do futebol.<br>Checados em 2 veículos, todo dia ${esc(dados.rotulo || 'às 12h30')}.</div>`;
+      subFechamento(dados) + '</div>';
     if (dados.legenda) h += `<div class="legenda" data-caber style="top:1420px"><div>${destacar(dados.legenda)}</div></div>`;
     return h + AJUSTE;
   }
@@ -99,6 +147,16 @@ function htmlTela(tipo, dados) {
   const tamDestaque = String(dados.destaque || '').length <= 12 ? '' : String(dados.destaque).length <= 20 ? ' style="font-size:70px"' : ' style="font-size:54px"';
   const destaque = dados.destaque ? `<div class="destaque"${tamDestaque}>${esc(dados.destaque)}</div>` : '';
   const fonte = dados.fonte ? `<b>Fonte: ${esc(dados.fonte)}</b>` : '';
+  // cartão de texto e números (07/12/2026, do Giro 60): no lugar da foto, ícone + número grande + frase-chave, na cor da editoria
+  if (dados.cartao) {
+    h += `<div class="foto" style="background:${corEditoria(dados.editoria)};display:flex;flex-direction:column;align-items:center;justify-content:center;gap:28px;text-align:center;padding:40px">` +
+      `<div style="color:#fff">${(ICONES[dados.cartao.icone] || ICONES.grafico).replace('<svg ', '<svg width="200" height="200" ')}</div>` +
+      (dados.destaque ? `<div style="font-size:${Math.min(150, tamCartao(dados.destaque))}px;font-weight:900;line-height:1;color:${COR.amarelo}">${esc(dados.destaque)}</div>` : '') +
+      (dados.contexto ? `<div style="font-size:44px;font-weight:700;line-height:1.15">${esc(dados.contexto)}</div>` : '') +
+      (fonte ? '<div class="credito"><span></span>' + fonte + '</div>' : '') + '</div>';
+    if (dados.legenda) h += `<div class="legenda" data-caber><div>${destacar(dados.legenda)}</div></div>`;
+    return h + AJUSTE;
+  }
   h += '<div class="foto">' + (dados.imagem
     ? `<img src="${arq(dados.imagem)}"><div class="credito"><span>Imagem ilustrativa${dados.credito ? ' · ' + esc(dados.credito) : ''}</span>${fonte}</div>`
     : `<div class="semfoto" style="color:${corEditoria(dados.editoria)}">${tipo === 'cena' ? dados.indice : 'VAR'}</div>${fonte ? '<div class="credito"><span></span>' + fonte + '</div>' : ''}`) + destaque + '</div>';
@@ -205,6 +263,8 @@ window.setT=function(t){
     dt.style.opacity=clamp((t-t0)/.12); dt.style.transform='scale('+(.6+.4*p)+') rotate('+((1-clamp((t-t0)/.35))*-4)+'deg)';
     dt.textContent=contagem(C.destaque,(t-t0)/.9); }
   const fo=$('#fonte'); if(fo) fo.style.opacity=clamp((t-.6)/.3);
+  const ic=$('.icone'); if(ic){ const p=easeBack((t-.1)/.4); ic.style.opacity=clamp((t-.1)/.2)*.92; ic.style.transform='scale('+(.5+.5*p)+')'; }
+  entra($('#ctx'),.9,t,30);
   const bar=$('.pontos i.agora b'); if(bar) bar.style.width=(clamp(t/C.duracao)*100)+'%';
   legenda(t);
   return videos(t);
@@ -230,7 +290,7 @@ function htmlAnimado(cena) {
     h += logo(190, 560, 150);
     h += `<div class="manchete" data-caber style="top:860px;height:260px;justify-content:center;text-align:center"><div style="font-size:96px">${manchete}</div></div>`;
     h += `<div id="sub" style="position:absolute;left:80px;right:80px;top:1170px;text-align:center;font-size:44px;font-weight:600;color:${COR.cinza};line-height:1.3;opacity:0">` +
-      `Notícias e resultados do futebol.<br>Checados em 2 veículos, todo dia ${esc(d.rotulo || 'às 12h30')}.</div>`;
+      subFechamento(d) + '</div>';
   } else {
     h += logo(60, 60, 64);
     h += `<div class="data">${esc(d.rotulo || '')}</div>`;
@@ -239,6 +299,14 @@ function htmlAnimado(cena) {
     const etiqueta = tipo === 'gancho' ? (d.serie || '') : d.editoria;
     if (etiqueta) h += `<div class="etiqueta" style="opacity:0;background:${tipo === 'gancho' ? COR.vermelho : corEditoria(d.editoria)}">${esc(etiqueta)}</div>`;
     h += `<div class="manchete" data-caber><div>${manchete}</div></div>`;
+    if (d.cartao) {
+      // CARTÃO (07/12/2026, do Giro 60): ícone, número grande, frase-chave e manchete, sem foto
+      h = h.replace('</style>', CSS_CARTAO + '</style>').replace('<body>', `<body class="cartao" style="--cor:${corEditoria(d.editoria)}aa">`);
+      h += `<div class="icone" style="opacity:0">${ICONES[d.cartao.icone] || ICONES.grafico}</div>` +
+        (d.contexto ? `<div class="contexto" id="ctx" style="opacity:0">${esc(d.contexto)}</div>` : '') +
+        (d.fonte ? `<div class="fonte" id="fonte">Fonte: ${esc(d.fonte)}</div>` : '') +
+        (d.destaque ? `<div class="destaque" style="font-size:${tamCartao(d.destaque)}px">${esc(d.destaque)}</div>` : '');
+    } else {
     const tamDestaque = String(d.destaque || '').length <= 12 ? '' : String(d.destaque).length <= 20 ? ' style="font-size:70px"' : ' style="font-size:54px"';
     const fotos = (cena.fotos || []).map(f => f.video
       ? `<video class="fx" src="${arq(f.arquivo)}" muted playsinline preload="auto"></video>`
@@ -249,6 +317,7 @@ function htmlAnimado(cena) {
       `<div class="credito-ia" id="cred">${fotos ? 'Imagem ilustrativa' : ''}</div>` +
       (d.fonte ? `<div class="fonte" id="fonte">Fonte: ${esc(d.fonte)}</div>` : '') +
       (d.destaque ? `<div class="destaque"${tamDestaque}>${esc(d.destaque)}</div>` : '');
+    }
   }
   h += `<div class="legenda" id="leg"${tipo === 'fechamento' ? ' style="top:1420px"' : ''}><div id="legt"></div></div>`;
   const dados = { tipo, duracao: cena.duracao, destaque: d.destaque || '',
@@ -371,4 +440,5 @@ window.addEventListener('load',()=>{
 });</script></body></html>`;
 }
 
-module.exports = { LARGURA, ALTURA, COR, htmlTela, htmlAnimado, htmlPlacar, paginasDoPlacar, palavrasDaManchete, renderizar, abrirNavegador, destacar, corEditoria };
+module.exports = { LARGURA, ALTURA, COR, htmlTela, htmlAnimado, htmlPlacar, paginasDoPlacar, palavrasDaManchete, renderizar, abrirNavegador, destacar, corEditoria,
+  cartaoDaCena, iconeDoCartao, ICONES, subFechamento };

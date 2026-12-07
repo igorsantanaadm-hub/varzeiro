@@ -19,6 +19,12 @@ com o Jararaca e o Sabia Não? tudo o que usa a mesma conta ou a mesma chave. Es
 | Cloudflare Workers (recepção) | grátis, mesma conta | 100 mil chamadas/dia | algumas dezenas | 24/11/2026 |
 | Buffer (YouTube e TikTok) | Free | 3 canais por organização; 10 posts na fila por canal | 2 posts por dia por rede | 24/11/2026 |
 | **ESPN** (placares, API pública não oficial) | grátis, sem chave nem conta | não publicado (é a API do site deles; pode mudar ou sair do ar sem aviso: aí o robô usa as manchetes) | ~17 ligas × 3 dias = ~51 pedidos por edição de placar, 2 por dia (+ até 5 releituras no fechamento) | 07/12/2026 |
+| **Openverse** (fotos livres) | grátis, sem chave | anônimo: 100 pedidos/min e 1.000/dia (por IP; no Actions o IP muda) | 1 a 2 buscas por cena ≈ 10 a 20 por vídeo | 07/12/2026 |
+| **Wikimedia Commons** (fotos livres) | grátis, sem chave | sem cota fixa (pede User-Agent e uso moderado) | 1 a 2 buscas por cena | 07/12/2026 |
+| Agência Brasil, Agência Senado, Agência Câmara (foto da matéria) | grátis, sem chave | citar a agência e o autor | quase nunca no futebol (só quando a agência é fonte da notícia) | 07/12/2026 |
+| Conferência das imagens (Gemini, reserva Groq) | mesma chave do Gemini | mesma cota do Gemini | 1 chamada por candidata, no máximo `conferencias_max` (40) por vídeo | 07/12/2026 |
+| GitHub Actions cache (acervo de imagens aprovadas) | grátis | 10 GB por repositório (cache sem uso some em 7 dias) | poucos MB por vídeo, 2 dias guardados (`acervo_dias`) | 07/12/2026 |
+| Cloudflare Workers AI (imagens FLUX) | grátis | 10 mil neurônios/dia por conta; conta própria opcional em `CF_IMAGENS_*` | até ~5 imagens por vídeo (placar: nenhuma); acabou a cota, pausa a IA por `pausa_cota_imagens_horas` (4 h) | 07/12/2026 |
 | YouTube Data API v3 (inscritos do canal) | grátis, sem cartão (chave YOUTUBE_API_KEY) | 10.000 unidades/dia | 1 consulta por dia | 04/12/2026 |
 
 ## Os dois limites que apertam

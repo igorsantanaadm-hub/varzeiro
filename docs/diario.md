@@ -59,3 +59,11 @@
 - Cancelar (🚫): giro cancelado segura a edição (não sai outro no mesmo dia), avisa se YouTube/TikTok já saíram e só diz "cancelado no Buffer" para o que deu certo. Rede de segurança contra a fila do grupo `giro-dados` (produção/cliques cancelados).
 - Avisos removidos (pedido do Igor): "🚀 no ar", "📊 Uso desta rodada", resumo noturno (fica só o alerta do token da Meta) e relatório de segunda (a coleta continua). Alertas de erro mantidos.
 - Falta fazer à mão: rodar "Instalar a recepção (Cloudflare)" para o Worker conhecer as largadas 7h20 e 23h20.
+
+## 07/12/2026 — [motor] imagens conferidas, fotos livres, acervo e cartões (trazido do Giro 60)
+- Copiados do Giro 60: `robo/imagens.js`, `fotos.js`, `acervo.js` (novo). Juntados à mão com o placar: `producao.js`, `visual.js`, `revisor.js`, `prompts.js`, `pautas.js`, `regras.js`, `servicos.js`.
+- Cada imagem segue `ordem_imagens` (agências, vídeo do Pixabay, Openverse, Wikimedia, Pixabay, IA) e só entra se a IA disser que combina com a NOTÍCIA (prompt CONFERE_IMAGEM com exemplos de futebol: outro esporte, escudo, rosto de jogador = reprova). Licenças aceitas em `licencas_imagem` (hoje cc0, pdm, by, by-sa; o Igor ainda decide sobre o BY-SA). Créditos vão na legenda das redes ("Imagens: …").
+- Acervo (cache do GitHub, `.acervo/`, 2 dias): o "refazer vídeo" reaproveita as imagens aprovadas e só troca as reclamadas; imagem recusada não volta. Cota da Cloudflare acabou: IA em pausa por 4 h. `tentativas_imagem`: 3 → 2.
+- Cartões: arbitragem vira tela sem foto (apito, número grande e frase-chave; roteiro ganhou o campo `contexto`). Cena de placar continua com o cartão de placar (não vira cartão de editoria). Revisor: numeração única pela posição no vídeo e não pede imagem para cartão.
+- Placar: a tela final diz "Fonte: ESPN" (ou "manchetes de 2 veículos"), não mais "checados em 2 veículos". 🕗 Agendar: botões das 3 edições (8h, 12h30, 23h50; novo callback `a4`).
+- Falta fazer à mão (opcional): segredos `CF_IMAGENS_ACCOUNT_ID` e `CF_IMAGENS_TOKEN` para separar a cota de imagens.

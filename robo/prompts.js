@@ -64,7 +64,10 @@ ESTRUTURA (flexível — siga o que as notícias pedem, não uma fórmula):
   fala (1 a 4 frases curtas; a principal pode ir a ~45 palavras, as rápidas ~15 a 25),
   tela (a manchete na tela, até 7 palavras; placar como "2 x 1", números em ALGARISMOS),
   destaque (o dado mais forte para aparecer GRANDE: placar "3 x 2", "45 pontos", "R$ 80 mi", "1º lugar", ou até 3
-  palavras, ex. "Gol anulado"; vazio se não houver),
+  palavras, ex. "Gol anulado"; vazio se não houver. Nas editorias que aparecem como CARTÃO no pedido, a tela não tem foto e
+  o destaque é o centro dela: é OBRIGATÓRIO e tem que estar nos fatos checados),
+  contexto (a frase-chave que explica o destaque, até 8 palavras, sem repetir o número, ex. "pênalti marcado após revisão do VAR",
+  "pontos na liderança do Brasileirão"; vazio se o destaque estiver vazio),
   imagem_ia (DESCRIÇÃO EM INGLÊS, 1 ou 2 frases, com UM sujeito principal dito pelo nome exato ("a goat", nunca
   "an animal"; o gerador não lê a fala e inventa), sem dois bichos ou pessoas parecidos encostados (o gerador funde), de uma cena GENÉRICA de futebol que combine com a notícia: estádio,
   bola, rede, gramado, arquibancada vista de longe, placar eletrônico, banco de reservas vazio, apito, bandeirinha,
@@ -122,6 +125,9 @@ Liste em "problemas" só o que um editor cuidadoso barraria, cada um em uma fras
 - música alta que cobre a voz; tela preta ou travada; final cortado.
 Em "trocar_imagem", para cada imagem ruim, diga a parte (número da notícia: 1 é a primeira; a abertura usa a imagem da notícia 1)
 e novos termos de busca EM INGLÊS, concretos e genéricos de futebol (ex.: "empty stadium night", "soccer ball goal net").
+Numeração: "notícia N" é SEMPRE a N-ésima parte do vídeo, na ordem da LINHA DO TEMPO (os fatos vêm na mesma ordem).
+Partes em CARTÃO (fundo colorido com ícone, número grande e frase, sem foto) e CARTÕES DE PLACAR (nomes dos times e placar,
+sem escudo) são assim de propósito: não reclame da falta de imagem nelas; confira só o texto e os números.
 Se o vídeo estiver bom para ir ao ar, devolva as duas listas vazias. Não invente problema nem aponte questão de gosto.`;
 
 // Reserva do "assistir" (01/12/2026): quando o Gemini não consegue ver o vídeo, o Groq olha 3 quadros de cada notícia.
@@ -143,16 +149,24 @@ a manchete vai ser pesquisada e checada em 2 veículos depois. Se o pedido for s
 mais recente sobre ele que o pedido deixa claro. Sem adjetivo de opinião, sem torcer.`;
 
 
-// Conferência de cada imagem gerada por IA (o Gemini olha a imagem), antes de entrar no vídeo (04/12/2026).
-const CONFERE_IMAGEM = `Você confere imagens geradas por IA para um vídeo de notícias. Vem a DESCRIÇÃO pedida e a IMAGEM.
-Reprove (aprovada = false) se acontecer qualquer um destes:
+// Conferência de CADA imagem antes de entrar no vídeo (04/12/2026 só IA; 07/12/2026, do Giro 60: também foto de banco,
+// foto do acervo e quadro de vídeo de banco, comparando com a NOTÍCIA). [motor] Exemplos de futebol aqui.
+const CONFERE_IMAGEM = `Você confere imagens para um vídeo curto de notícias de futebol. Vem o TIPO da imagem, a NOTÍCIA (manchete e
+fato checado), a descrição ou a busca usada e a IMAGEM. Pergunta central: quem vê esta imagem enquanto ouve a notícia entende a
+mesma coisa, sem ser enganado? Reprove (aprovada = false) se acontecer qualquer um destes:
+- a imagem mostra outro assunto ou outro esporte que contradiz a notícia (ex.: basquete ou futebol americano numa notícia de
+  futebol, praia numa notícia de arbitragem); imagem genérica mas coerente com a notícia (ex.: estádio, bola na rede, gramado,
+  apito, monitor de VAR) PODE;
 - o sujeito principal da descrição (objeto, lugar, bicho) não aparece, ou aparece outro no lugar;
 - aparece um bicho de outra espécie que a descrição não cita (bichos pequenos e distantes no fundo não contam);
-- anatomia errada: pessoa ou bicho com duas cabeças, corpos grudados ou fundidos, braços, pernas, patas ou dedos a mais
-  ou a menos, cara deformada;
-- rosto de pessoa nítido e reconhecível (só valem pessoas de costas, ao longe ou desfocadas);
-- letras, palavras, números, logotipos, bandeiras ou cores de partido visíveis.
+- escudo, uniforme ou cores de clube real reconhecíveis, logotipo, patrocinador, troféu oficial, marca d'água;
+- imagem chocante (sangue, ferido), constrangedora ou sensual; mapa, gráfico, tabela, print de tela ou montagem com texto;
+- rosto de jogador ou de pessoa nítido e reconhecível em primeiro plano;
+- SÓ para TIPO "imagem GERADA POR IA": anatomia errada (duas cabeças, corpos grudados ou fundidos, braços, pernas, patas ou
+  dedos a mais ou a menos, cara deformada); letras, palavras, números ou bandeiras visíveis.
 Estilo, cores, enquadramento e pequenos detalhes que não mudam o sentido NÃO são motivo para reprovar.
-Em "problemas", escreva cada problema em português, curto (ex.: "pessoa com três braços"). Aprovada = lista vazia.`;
+Quadro de vídeo: julgue a cena, não a qualidade do quadro.
+Em "problemas", escreva cada problema em português, curto (ex.: "basquete em notícia de futebol", "pessoa com três braços").
+Aprovada = lista vazia.`;
 
 module.exports = { TRIAGEM, CHECAGEM, ROTEIRO, REVISAO, REVISOR_FINAL, REVISOR_VIDEO, REVISOR_QUADROS, ENCOMENDA, CONFERE_IMAGEM };

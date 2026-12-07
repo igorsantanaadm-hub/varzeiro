@@ -123,6 +123,14 @@ function cortarNoticias(pauta, numeros, motivos) {
 
 // ------------------------------------------------------------------ decisão do vídeo (pura, testável)
 // res = resultado da produção ({ checagem: { problemas, duracao }, falhaAnimacao, semFoto })
+// Quais partes do vídeo (1 = 1ª notícia) têm imagem reclamada: as trocas pedidas + os motivos que falam de imagem,
+// foto, rosto ou cena chocante (a abertura conta como a 1ª notícia). Puro, testável.
+function cenasComImagemRuim(roteiro, motivos, posicoes = []) {
+  const k = roteiro || {};
+  return unicos(posicoes.concat(...(motivos || []).filter(m => /imagem|foto|rosto|chocante|v[íi]deo de fundo/i.test(m)).map(m => localizar(m, k).noticias
+    .map(n => (k.cenas || []).findIndex(x => x.noticia === n) + 1).filter(i => i > 0))));
+}
+
 // visao = o que o revisor viu assistindo ({ problemas, trocas, avisos }); null = não assistiu (só no teste sem internet)
 // Devolve { acao, motivos, ... }: aprovar (avisos) · refazer (trocas | semImagem) · falhou (vídeo quebrado) · descartar · chamar (sombra)
 function decidirVideo(pauta, res, cfg, agora = new Date(), visao = null) {
@@ -142,13 +150,14 @@ function decidirVideo(pauta, res, cfg, agora = new Date(), visao = null) {
     if (quebrado.length) return { acao: 'falhou', motivos: quebrado };
     return { acao: 'aprovar', motivos: [], avisos: avisos.concat(motivos.map(m => 'ficou assim: ' + m)) };
   }
-  if (refeitos === 0) return { acao: 'refazer', motivos, trocas: (visao && visao.trocas) || [] };
-  // 2ª vez: na dúvida, a imagem fica de fora (a cena usa o fundo da cor da editoria)
+  // cena em CARTÃO (sem foto de propósito, 07/12/2026, do Giro 60) não tem imagem para trocar
+  const cartao = i => !!require('./visual').cartaoDaCena(cfg, ((pauta.roteiro || {}).cenas || [])[i - 1]);
+  const trocas = ((visao && visao.trocas) || []).filter(x => !cartao(x.cena));
+  if (refeitos === 0) return { acao: 'refazer', motivos, trocas };
+  // 2ª vez: na dúvida, a imagem fica de fora (a cena usa a foto genérica da editoria)
   const k = pauta.roteiro || {};
-  const ruins = unicos(((visao && visao.trocas) || []).map(x => x.cena)
-    .concat(...vistos.filter(m => /imagem|foto|rosto|chocante/i.test(m)).map(m => localizar(m, k).noticias
-      .map(n => (k.cenas || []).findIndex(x => x.noticia === n) + 1).filter(i => i > 0))))
-    .filter(i => !((k.cenas || [])[i - 1] || {}).sem_imagem);
+  const ruins = cenasComImagemRuim(k, vistos, trocas.map(x => x.cena))
+    .filter(i => !((k.cenas || [])[i - 1] || {}).sem_imagem && !cartao(i));
   if (refeitos === 1 && ruins.length) return { acao: 'refazer', motivos, semImagem: ruins };
   // vídeo quebrado não vai ao ar; o resto vai (o que ficou vai nos avisos)
   const quebrado = ((res.checagem && res.checagem.problemas) || []).filter(m => /sem áudio|sem imagem|tamanho/i.test(m));
@@ -161,7 +170,8 @@ function linhaDoTempo(segs, roteiro) {
   const partes = [];
   let t = 0;
   for (const s of segs || []) {
-    const rotulo = s.tipo === 'gancho' ? 'ABERTURA (imagem da notícia ' + (((roteiro.cenas || [])[0] || {}).noticia || 1) + ')'
+    // a abertura mostra a imagem da 1ª notícia do vídeo (07/12/2026: antes dizia o número da lista, ex. "notícia 4")
+    const rotulo = s.tipo === 'gancho' ? 'ABERTURA (mesma imagem da NOTÍCIA 1)'
       : s.tipo === 'fechamento' ? 'FECHAMENTO' : 'NOTÍCIA ' + (s.cena + 1);
     const ultima = partes[partes.length - 1];
     if (ultima && ultima.rotulo === rotulo) ultima.fim = t + s.duracao;
@@ -182,13 +192,28 @@ function faixasDasCenas(segs) {
   return faixa;
 }
 
+// Numeração ÚNICA para o revisor do vídeo (correção de 07/12/2026, "abertura usa imagem da notícia errada"):
+// NOTÍCIA 1 = 1ª parte do vídeo, na ordem do roteiro. Antes os FATOS vinham com o número da lista da pauta (a 1ª do
+// vídeo podia ser a "NOTÍCIA 4"), o roteiro com a posição e a abertura dizia "imagem da notícia 4". O revisor via
+// "notícia 4" na abertura, achava que devia ser a 1 e mandava refazer (G261202-1, G261204-1, G261205-1); na 2ª vez,
+// o editor tirava a imagem CERTA da 1ª notícia. Puro, testável.
+function fatosPorPosicao(pauta) {
+  const k = pauta.roteiro || {};
+  return (k.cenas || []).map((x, i) => {
+    const n = (pauta.noticias || []).find(y => y.n === x.noticia);
+    return n && Object.assign({}, n, { n: i + 1 });
+  }).filter(Boolean);
+}
+// O que o revisor do vídeo escreve com "notícia N" (posição) vira "cena N", que localizar() entende como posição.
+const comoCena = texto => String(texto).replace(/not[íi]cia\s*(\d+)/gi, 'cena $1');
+
 // ------------------------------------------------------------------ o revisor ASSISTE o vídeo (IA)
 // Sobe o MP4 para o Gemini (grátis, mesma chave), pede a opinião de editor e apaga o arquivo.
 // Falhou? Reserva: o Groq olha 3 quadros de cada notícia (sem som). Nada funcionou? Devolve um aviso "não conseguiu assistir".
 async function assistirVideo(cfg, pauta, mp4, segs) {
   const { blocoNoticias } = require('./pautas');
   const k = pauta.roteiro || {};
-  const pedido = ['FATOS CHECADOS:', blocoNoticias(pauta.noticias), '', 'ROTEIRO:',
+  const pedido = ['FATOS CHECADOS (na ordem do vídeo):', blocoNoticias(fatosPorPosicao(pauta)), '', 'ROTEIRO:',
     'ABERTURA: "' + k.gancho_fala + '" | tela "' + k.gancho_tela + '"']
     .concat((k.cenas || []).map((x, i) => 'NOTÍCIA ' + (i + 1) + ': "' + x.fala + '" | tela "' + x.tela + '"' + (x.destaque ? ' | destaque "' + x.destaque + '"' : '')))
     .concat(['', 'LINHA DO TEMPO:'], linhaDoTempo(segs, k)).join('\n');
@@ -201,7 +226,7 @@ async function assistirVideo(cfg, pauta, mp4, segs) {
     arquivo = await s.enviarArquivo(mp4, 'video/mp4', pauta.id + '.mp4');
     const v = await s.gemini(cfg, P.REVISOR_VIDEO, pedido, schema, 0, 'Revisor do vídeo', [arquivo]);
     const total = (k.cenas || []).length;
-    return { problemas: (v.problemas || []).map(p => 'no vídeo: ' + String(p).slice(0, 200)), avisos: [],
+    return { problemas: (v.problemas || []).map(p => 'no vídeo: ' + comoCena(String(p).slice(0, 200))), avisos: [],
       trocas: (v.trocar_imagem || []).filter(x => x.noticia >= 1 && x.noticia <= total && String(x.termos || '').trim())
         .map(x => ({ cena: x.noticia, termos: String(x.termos).trim().slice(0, 120) })) };
   } catch (e) {
@@ -241,7 +266,7 @@ async function olharQuadros(cfg, pauta, mp4, segs) {
       (cena.destaque ? '\nDESTAQUE: "' + cena.destaque + '"' : '') + '\n\nAs 3 imagens são quadros desta parte do vídeo, em ordem.';
     const v = await s.groq(cfg, P.REVISOR_QUADROS, pedido, schema, 'Revisor (quadros da notícia ' + (i + 1) + ')', quadros);
     olhadas++;
-    for (const p of v.problemas || []) problemas.push('no vídeo (notícia ' + (i + 1) + '): ' + String(p).slice(0, 200));
+    for (const p of v.problemas || []) problemas.push('no vídeo (cena ' + (i + 1) + '): ' + String(p).slice(0, 200));
     if (v.imagem_combina === false) trocas.push({ cena: i + 1, termos: String(v.termos || cena.imagem_prompt || '').trim().slice(0, 120) });
   }
   if (!olhadas) throw new Error('não deu para tirar quadros do vídeo');
@@ -393,4 +418,4 @@ function textoDecisao(d, m) {
 }
 
 module.exports = { MODOS, modo, GRAVE, localizar, decidirPauta, decidirSemRevisor, aplicarTextoSeguro, cortarNoticias, decidirVideo,
-  linhaDoTempo, faixasDasCenas, assistirVideo, olharQuadros, leituraFinal, revisarPauta, textoDecisao, decidirPlacar, revisarPlacar, blocosDaPauta };
+  linhaDoTempo, faixasDasCenas, fatosPorPosicao, comoCena, cenasComImagemRuim, assistirVideo, olharQuadros, leituraFinal, revisarPauta, textoDecisao, decidirPlacar, revisarPlacar, blocosDaPauta };

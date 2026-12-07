@@ -223,14 +223,18 @@ async function escrever(cfg, noticias, edicao, extra) {
     gancho_fala: { type: 'STRING' }, gancho_tela: { type: 'STRING' },
     cenas: { type: 'ARRAY', items: { type: 'OBJECT', properties: {
       noticia: { type: 'INTEGER' }, fala: { type: 'STRING' }, tela: { type: 'STRING' }, editoria: { type: 'STRING' },
-      destaque: { type: 'STRING' }, imagens: { type: 'ARRAY', items: { type: 'STRING' } }, imagem_ia: { type: 'STRING' },
+      destaque: { type: 'STRING' }, contexto: { type: 'STRING' }, imagens: { type: 'ARRAY', items: { type: 'STRING' } }, imagem_ia: { type: 'STRING' },
     }, required: ['noticia', 'fala', 'tela', 'editoria', 'destaque', 'imagens', 'imagem_ia'] } },
     titulo: { type: 'STRING' }, descricao: { type: 'STRING' }, pergunta: { type: 'STRING' }, hashtags: { type: 'ARRAY', items: { type: 'STRING' } },
   }, required: ['gancho_fala', 'gancho_tela', 'cenas', 'titulo', 'descricao', 'pergunta', 'hashtags'] };
   const serie = r.serieDaEdicao(edicao && edicao.nome);
+  const edsCartao = Array.isArray(cfg.cartoes) ? cfg.cartoes : Object.keys(cfg.cartoes || {});
   const pedido = 'SÉRIE: ' + serie.nome + ' de ' + c.dataBR(edicao ? new Date(edicao.publicar_em) : new Date()) +
     '\nFECHAMENTO FIXO (já incluído pelo sistema, conte no tempo): "' + serie.fala + '"\n\n' + blocoNoticias(noticias) +
-    obrigatorias(noticias) + (extra ? '\n\n' + extra : '');
+    obrigatorias(noticias) +
+    // cartões (07/12/2026, do Giro 60): nessas editorias a tela não tem foto; o destaque é obrigatório
+    (edsCartao.length ? '\n\nCARTÃO (tela sem foto, com o destaque grande): editorias ' + edsCartao.join(', ') +
+      '. Nessas cenas, destaque e contexto são obrigatórios.' : '') + (extra ? '\n\n' + extra : '');
   const nmax = Math.min(noticias.length, cfg.noticias_por_giro || 5);
   const sistema = P.ROTEIRO.replace('{MIN}', cfg.duracao_min_seg || 30).replace('{MAX}', cfg.duracao_max_seg || 75)
     .replace('{NMIN}', Math.min(cfg.noticias_minimo || 3, nmax)).replace('{NMAX}', nmax);
@@ -262,6 +266,7 @@ function arrumarRoteiro(k, noticias, serie, porNoticia = 1) {
     x.imagens = (Array.isArray(x.imagens) ? x.imagens : [x.imagem_prompt]).map(s2 => String(s2 || '').trim()).filter(Boolean).slice(0, 3);
     x.imagem_prompt = x.imagens[0] || '';   // compatível com o resto do robô ("cena 2: ..." troca esta)
     x.destaque = String(x.destaque || '').trim().slice(0, 30);
+    x.contexto = x.destaque ? String(x.contexto || '').trim().slice(0, 60) : '';   // frase-chave do cartão (07/12/2026)
     x.imagem_ia = String(x.imagem_ia || '').trim().slice(0, 600) || x.imagem_prompt;   // descrição para a imagem gerada por IA
   }
   k.fechamento_fala = serie.fala;

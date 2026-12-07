@@ -150,13 +150,36 @@ duracao_max_seg: 75
 # Vídeo animado (28/11/2026): legenda palavra por palavra, manchete entrando, número contando, fotos trocando.
 # false = volta às telas paradas com zoom (o robô também volta sozinho se a animação falhar).
 animacao: true
-# Imagens (28/11/2026): "ia" = gerada por IA para cada notícia (Cloudflare, grátis; marcada "Imagem gerada por IA"), com foto de
-# banco de reserva se falhar; "banco" = só fotos de banco (Pexels/Pixabay). A de IA precisa do segredo CF_API_TOKEN.
-imagens: ia
-fundo_video: true                 # 1ª parte de cada notícia com vídeo de banco no fundo (Pixabay/Pexels), quando houver um que combine
+# Imagens (revisto em 07/12/2026). Para cada imagem, o robô tenta as fontes NESTA ORDEM; a 1ª que passar na conferência
+# da IA (a imagem combina com a NOTÍCIA?) fica. Mude a ordem à vontade; tire uma fonte da lista para não usar.
+#   agencias  = foto da própria matéria (Agência Brasil, Agência Senado, Agência Câmara), quando ela é fonte da notícia
+#               (no futebol quase nunca acontece; fica na lista porque não custa nada: só olha quando a agência é fonte)
+#   video     = vídeo de fundo do Pixabay (só na 1ª parte de cada notícia; precisa de fundo_video: true)
+#   openverse = banco Openverse (grátis, sem chave), só as licenças de licencas_imagem (abaixo)
+#   wikimedia = Wikimedia Commons (grátis, sem chave), mesmas licenças
+#   pixabay   = Pixabay (segredo PIXABAY_API_KEY)
+#   ia        = imagem gerada por IA (Cloudflare; marcada "Imagem gerada por IA")
+# Nada passou: foto genérica da editoria. O crédito (autor e licença) aparece na tela e na legenda das redes.
+# Escudos, logotipos e uniformes de clube: a conferência da IA reprova (direito de marca); o roteiro pede cena genérica.
+ordem_imagens: [agencias, video, openverse, wikimedia, pixabay, ia]
+# Licenças aceitas no Openverse e no Wikimedia: cc0, pdm (domínio público), by (CC BY), by-sa (CC BY-SA).
+# NC (não comercial) e ND (sem modificação) nunca entram. Para recusar o BY-SA, tire "by-sa" da lista.
+licencas_imagem: [cc0, pdm, by, by-sa]
+imagens: ia                       # "ia" = pode usar imagem de IA (na posição da ordem acima); "banco" = nunca usa IA
+fundo_video: true                 # 1ª parte de cada notícia com vídeo de banco no fundo (Pixabay), quando houver um que passe na conferência
 passos_imagem: 4                  # qualidade da imagem de IA (4 = padrão; 8 = máximo, gasta o dobro da cota)
-conferir_imagens: true            # a IA olha cada imagem de IA e manda refazer se vier deformada ou com o sujeito errado (false = não confere)
-tentativas_imagem: 3              # quantas vezes no máximo cada imagem é gerada até passar; não passou = foto de banco (1 a 8)
+conferir_imagens: true            # a IA confere TODA imagem (IA, foto, quadro do vídeo) contra a notícia (false = não confere)
+conferencias_por_imagem: 6        # quantas candidatas a IA olha, no máximo, para cada imagem (cada uma = 1 pedido ao Gemini; reserva Groq)
+conferencias_max: 40              # teto de conferências por vídeo; depois disso, o resto entra sem conferir (protege a cota)
+tentativas_imagem: 2              # quantas vezes cada imagem de IA é gerada até passar (07/12/2026: 3 → 2, poupa a cota da Cloudflare)
+pausa_cota_imagens_horas: 4       # acabou a cota da Cloudflare: fica X horas sem tentar a IA (vai direto para as fotos de banco)
+acervo_dias: 2                    # imagens aprovadas ficam guardadas X dias: o "refazer vídeo" reaproveita e só troca as reclamadas
+# Cartões (07/12/2026): estas editorias NÃO usam foto. A tela vira um cartão com o número principal grande, a frase-chave
+# e um ícone (colunas, grafico, moeda, balanca, apito, cartoes). O ícone muda sozinho pelo assunto (ex.: cartão vermelho →
+# cartões). Arbitragem: foto de árbitro quase sempre é de alguém reconhecível ou de outro jogo. Para voltar a usar foto
+# numa editoria, apague a linha dela. (Cartão de PLACAR é outra coisa: é a tela das edições de placar.)
+cartoes:
+  arbitragem: apito
 video_fps: 24                     # quadros por segundo do vídeo animado (24 = cinema; mais = mais minutos do GitHub)
 # Voz: "gemini" (mais natural; 1 pedido por vídeo na cota grátis) ou "kokoro" (roda no servidor).
 # Se o Gemini falhar, o vídeo sai com o Kokoro (avisa no Telegram). Rode "Amostras de voz" para ouvir as opções.
