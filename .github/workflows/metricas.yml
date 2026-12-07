@@ -4,14 +4,15 @@ name: Métricas dos giros
 on:
   schedule:
     - cron: '17 1 * * *'     # todo dia 22h17 de Brasília: coleta os números (guarda em dados/metricas.jsonl)
-    - cron: '17 12 * * 1'    # segunda 9h17: coleta e manda o relatório da semana no Telegram
+    # 07/12/2026: o relatório semanal de segunda no Telegram foi desligado (pedido do Igor). Os números continuam
+    # sendo coletados; para ver o relatório, rode este workflow à mão com "relatorio".
   workflow_dispatch:
     inputs:
       tarefa:
         description: 'coletar (só guarda) · relatorio (só manda) · tudo (coleta e manda)'
         type: choice
         options: [tudo, coletar, relatorio]
-        default: tudo
+        default: coletar
 
 permissions:
   contents: write            # para salvar dados/metricas.jsonl
@@ -43,8 +44,8 @@ jobs:
           YOUTUBE_API_KEY: ${{ secrets.YOUTUBE_API_KEY }}   # seguidores do YouTube (chave grátis; sem ela, só pula)
           TELEGRAM_TOKEN: ${{ secrets.TELEGRAM_TOKEN }}
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
-          # agenda diária só coleta; a de segunda e o botão (padrão "tudo") também mandam o relatório
-          TAREFA: ${{ inputs.tarefa || (github.event.schedule == '17 12 * * 1' && 'tudo') || 'coletar' }}
+          # a agenda diária só coleta; o relatório só sai quando você pede pelo botão
+          TAREFA: ${{ inputs.tarefa || 'coletar' }}
         run: node robo/metricas.js "$TAREFA"
 
       - name: Salvar os números

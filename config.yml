@@ -12,17 +12,66 @@ groq_modelo: openai/gpt-oss-120b          # texto (triagem, checagem, roteiro, r
 groq_modelo_visao: qwen/qwen3.8-27b       # olha quadros do vídeo quando o Gemini não consegue assistir
 groq_raciocinio: medium                   # low = gasta menos cota; high = pensa mais
 
-# ---------------------------------------------------------------- edições (2 giros por dia)
+# ---------------------------------------------------------------- edições (07/12/2026: 3 por dia)
 # "publica": horário da edição no Instagram, Facebook, YouTube e TikTok (botão 📅 do agendamento).
-# As pautas chegam no Telegram umas 2 horas antes (horários fixos nos workflows: 5h37 e 15h37).
-# Se mudar o horário aqui, mude também o cron do .github/workflows/pautas.yml.
+# "largada": hora em que o robô começa a montar a edição (a recepção da Cloudflare chama no minuto certo).
+# "tipo": giro (notícias do dia) · placar (resultados de ontem, da ESPN) · fechamento (jogos de hoje que já terminaram).
+# "atraso_max_min": se a rodada atrasar, até quantos minutos DEPOIS do horário da edição ela ainda sai (publica na hora).
+#   Nunca pula para o dia seguinte (bug corrigido em 07/12/2026).
+# Se mudar um horário aqui: mude o cron de reserva do .github/workflows/pautas.yml e rode de novo
+# "Instalar a recepção (Cloudflare)" (ela lê as largadas daqui).
 edicoes:
+  - nome: placar
+    tipo: placar
+    publica: "08:00"            # "Placar de ontem": todos os resultados do dia anterior (só sai se houve jogo)
+    largada: "07:20"
+    atraso_max_min: 120         # atrasou mais que isso (10h), não sai: o giro do meio-dia já vem
+    validade_horas: 4
+    duracao_min_seg: 10         # placar com 1 jogo só é curto, e tudo bem
+    duracao_max_seg: 90
   - nome: dia
-    publica: "12:30"            # meio-dia e meia: com os jogos da noite anterior e as notícias da manhã
-# 🏁 Largada (02/12/2026): a recepção da Cloudflare começa as pautas no minuto certo (o horário do GitHub atrasa).
-# Hora de Brasília. Se mudar, mude também o cron do pautas.yml e rode de novo "Instalar a recepção (Cloudflare)".
-largadas: ["10:37"]
-validade_horas: 10                # giro não publicado X horas depois de criado vira notícia velha: o robô não publica
+    tipo: giro
+    publica: "12:30"            # meio-dia e meia: as notícias do dia
+    largada: "10:37"
+  - nome: fechamento
+    tipo: fechamento
+    publica: "23:50"            # só em noite com jogo: os jogos de hoje que JÁ terminaram (os outros ficam para o placar)
+    largada: "23:20"
+    atraso_max_min: 40
+    validade_horas: 3
+    duracao_min_seg: 10
+    duracao_max_seg: 90
+validade_horas: 10                # giro não publicado X horas depois de criado vira notícia velha: o robô não publica (a edição pode ter a sua)
+
+# ---------------------------------------------------------------- placar (07/12/2026)
+# Resultados da API pública da ESPN (grátis, sem chave, não oficial). Um bloco por competição, na ordem desta lista.
+# "codigo": o código da liga na ESPN · "nome": como aparece no vídeo · "times": só jogos destes times (ex.: seleção).
+# Liga sem jogo no dia (estadual fora de época) é pulada sem aviso.
+placar:
+  max_jogos: 24                   # no máximo X jogos por vídeo (cabe em 90 s); passou disso, as últimas ligas da lista ficam de fora
+  espera_fechamento_min: 15       # fechamento: se há jogo nos acréscimos, espera até X minutos para ele terminar
+  ligas:
+    - { codigo: bra.1, nome: Brasileirão }
+    - { codigo: bra.copa_do_brazil, nome: Copa do Brasil }
+    - { codigo: conmebol.libertadores, nome: Libertadores }
+    - { codigo: conmebol.sudamericana, nome: Sul-Americana }
+    - { codigo: fifa.friendly, nome: Amistoso da Seleção, times: [Brasil] }
+    - { codigo: fifa.worldq.conmebol, nome: Eliminatórias }
+    - { codigo: bra.2, nome: Série B }
+    - { codigo: bra.camp.paulista, nome: Paulistão }
+    - { codigo: bra.camp.carioca, nome: Carioca }
+    - { codigo: bra.camp.mineiro, nome: Mineiro }
+    - { codigo: bra.camp.gaucho, nome: Gauchão }
+    - { codigo: uefa.champions, nome: Champions League }
+    - { codigo: eng.1, nome: Premier League }
+    - { codigo: esp.1, nome: LaLiga }
+    - { codigo: ita.1, nome: Italiano }
+    - { codigo: ger.1, nome: Alemão }
+    - { codigo: fra.1, nome: Francês }
+  # Nome do time no vídeo (o canal é neutro: sempre o nome oficial, nunca apelido). Esquerda = como vem da ESPN.
+  nomes:
+    Athletico Paranaense: Athletico-PR
+    Red Bull Bragantino: Bragantino
 
 # ---------------------------------------------------------------- agente revisor (30/11/2026)
 # Faz a revisão no seu lugar: aprova a pauta, confere e aprova o vídeo e agenda no horário da edição (as 4 redes).

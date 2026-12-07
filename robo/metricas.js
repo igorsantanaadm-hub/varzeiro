@@ -275,7 +275,7 @@ async function coletar() {
 }
 
 async function principal() {
-  const tarefa = process.argv[2] || 'tudo';
+  const tarefa = process.argv[2] || 'coletar';   // 07/12/2026: o relatório só sai quando pedido
   try {
     if (tarefa === 'coletar' || tarefa === 'tudo') await coletar();
     if (tarefa === 'relatorio' || tarefa === 'tudo') await c.telegram(relatorio(c.lerJsonl(ARQ)));

@@ -15,8 +15,9 @@
 //   GET  /desinstalar?chave=…      → desliga o webhook (o robô volta a buscar de 2 em 2 horas)
 //
 // Segredos (wrangler secret put): TELEGRAM_TOKEN, TELEGRAM_CHAT_ID, GITHUB_TOKEN, ROBO_SECRET, WEBHOOK_SECRET
-// Variáveis: GITHUB_REPO = "dono/repositorio" (wrangler.toml); LARGADAS = "HH:MM,…" (config.yml → largadas, na instalação)
+// Variáveis: GITHUB_REPO = "dono/repositorio" (wrangler.toml); LARGADAS = "HH:MM,…" (config.yml → edicoes → largada, na instalação)
 // Largada (02/12/2026): no horário de cada largada, chama o GitHub para rodar a "Pautas da edição" (largada.mjs).
+// 07/12/2026: 3 largadas (placar 7h20, giro 10h37, fechamento 23h20). O robô descobre a edição pela hora em que roda.
 import { DurableObject } from 'cloudflare:workers';
 import { proximaLargada, largadaVencida } from './largada.mjs';
 

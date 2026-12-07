@@ -52,3 +52,10 @@
 - Pedido do Igor. Nos botões do vídeo pronto (📤 Publicar agora · 🕗 Agendar), inclusive na mensagem "🤖 agendada" do revisor, entrou "🚫 Cancelar postagem".
 - Pede confirmação ("✅ Sim, cancelar" / "↩️ Voltar"). Confirmado: tira o agendamento (Meta, despertador do Worker e posts automáticos do Buffer) e o giro vira "descartada", então não sai mais.
 - O que já foi ao ar não é apagado (Instagram/Facebook, ou Buffer agendado à mão): a mensagem avisa para apagar por lá. Antes só havia "Cancelar agendamento", escondido dentro do 🕗 Agendar.
+
+## 07/12/2026 — 3 edições por dia (placar 8h · giro 12h30 · fechamento 23h50) e correções
+- Novo `robo/placar.js`: resultados da API pública da ESPN (`scoreboard?dates=AAAAMMDD&lang=pt&region=br`; o "dia" dela é no fuso dos EUA e intervalo volta vazio, por isso pede 3 dias e filtra pelo dia de Brasília). Roteiro escrito pelo código; cartões de placar só com texto (`visual.js → htmlPlacar`, isolado). ESPN fora: placar pelas manchetes (2 veículos) e alerta.
+- Editor: `revisor.js → revisarPlacar` confere cada placar (cartão, fala, abertura) contra a ESPN; errado é remontado, depois cortado. Bug corrigido: `edicaoDaRodada` jogava a rodada atrasada (ou do meio-dia) na edição do dia seguinte; agora é a da largada mais recente, e `vence_em` respeita `validade_horas`.
+- Cancelar (🚫): giro cancelado segura a edição (não sai outro no mesmo dia), avisa se YouTube/TikTok já saíram e só diz "cancelado no Buffer" para o que deu certo. Rede de segurança contra a fila do grupo `giro-dados` (produção/cliques cancelados).
+- Avisos removidos (pedido do Igor): "🚀 no ar", "📊 Uso desta rodada", resumo noturno (fica só o alerta do token da Meta) e relatório de segunda (a coleta continua). Alertas de erro mantidos.
+- Falta fazer à mão: rodar "Instalar a recepção (Cloudflare)" para o Worker conhecer as largadas 7h20 e 23h20.

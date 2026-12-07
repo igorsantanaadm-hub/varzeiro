@@ -285,4 +285,90 @@ async function renderizar(telas) {
   return telas.map(t => t.destino);
 }
 
-module.exports = { LARGURA, ALTURA, COR, htmlTela, htmlAnimado, palavrasDaManchete, renderizar, abrirNavegador, destacar, corEditoria };
+// ------------------------------------------------------------------ CARTÃO DE PLACAR (07/12/2026, edições de placar)
+// Isolado do resto do visual de propósito (para juntar fácil com as mudanças de imagem do Giro 60).
+// Só TEXTO: nome do time, placar grande, competição. Nada de escudo, logo ou foto (marca registrada dos clubes).
+// cena: { tipo: 'gancho'|'cena', duracao, legendas: [{ inicio, fim, palavras: [{ p, inicio, fim }] }],
+//         dados: { rotulo, placar: { titulo, subtitulo, jogos: [{ mandante, visitante, gols_mandante, gols_visitante, penaltis }] } } }
+// opcoes.parado = true: a tela fica pronta já no estado final (caminho das telas paradas, sem animação); legenda = dados.legenda.
+const POR_PAGINA = 7;
+// os jogos em páginas de até 7 (cada página fica uma fatia igual do tempo da cena) — puro, testável
+function paginasDoPlacar(jogos, porPagina = POR_PAGINA) {
+  const saida = [];
+  for (let i = 0; i < (jogos || []).length; i += porPagina) saida.push(jogos.slice(i, i + porPagina));
+  return saida.length ? saida : [[]];
+}
+const CSS_PLACAR = `
+.pl-titulo{position:absolute;left:60px;right:60px;top:200px;font-size:76px;font-weight:900;line-height:1.05;color:${COR.branco};opacity:0}
+.pl-sub{position:absolute;left:60px;right:60px;top:300px;font-size:38px;font-weight:600;color:${COR.cinza};opacity:0}
+.pl-lista{position:absolute;left:50px;right:50px;top:390px;height:960px;display:flex;flex-direction:column;justify-content:center;gap:16px}
+.pl-pag{position:absolute;inset:0;display:flex;flex-direction:column;justify-content:center;gap:18px;opacity:0}
+.pl-jogo{display:grid;grid-template-columns:1fr 250px 1fr;align-items:center;background:rgba(255,255,255,.07);border-radius:22px;
+  padding:18px 22px;min-height:112px;opacity:0;will-change:transform,opacity;border-left:8px solid ${COR.vermelho}}
+.pl-time{font-size:42px;font-weight:800;line-height:1.05;overflow:hidden}
+.pl-time.m{text-align:right;padding-right:22px}
+.pl-time.v{text-align:left;padding-left:22px}
+.pl-time.venceu{color:${COR.branco}}
+.pl-time.perdeu{color:${COR.cinza}}
+.pl-placar{text-align:center;font-size:78px;font-weight:900;color:${COR.amarelo};letter-spacing:-1px;line-height:1}
+.pl-placar small{display:block;font-size:26px;font-weight:700;color:${COR.cinza};letter-spacing:0;margin-top:6px}
+.pl-grande .pl-jogo{min-height:260px;grid-template-columns:1fr 330px 1fr}
+.pl-grande .pl-time{font-size:62px}
+.pl-grande .pl-placar{font-size:130px}
+.pl-fonte{position:absolute;left:60px;right:60px;top:1355px;font-size:28px;font-weight:700;color:${COR.cinza};text-align:right;opacity:.85}
+#legt{font-size:60px;font-weight:800;line-height:1.14;text-align:center;background:rgba(7,20,40,.86);
+  border-left:10px solid ${COR.vermelho};padding:18px 30px;border-radius:12px}
+#legt .lw{display:inline-block}
+#legt .lw.f{opacity:.5}
+#legt .lw.a{color:${COR.noite};background:${COR.amarelo};border-radius:10px;padding:0 .1em;margin:0 -.04em}
+`;
+function linhaDoCartao(j) {
+  const m = Number(j.gols_mandante), v = Number(j.gols_visitante);
+  const pen = j.penaltis ? `<small>pên. ${esc(j.penaltis.mandante)} x ${esc(j.penaltis.visitante)}</small>` : '';
+  const ganhou = j.penaltis ? (j.penaltis.mandante > j.penaltis.visitante ? 'm' : 'v') : (m > v ? 'm' : m < v ? 'v' : '');
+  const cl = lado => ganhou ? (ganhou === lado ? ' venceu' : ' perdeu') : '';
+  return `<div class="pl-jogo"><div class="pl-time m${cl('m')}">${esc(j.mandante)}</div>` +
+    `<div class="pl-placar">${esc(m)} x ${esc(v)}${pen}</div><div class="pl-time v${cl('v')}">${esc(j.visitante)}</div></div>`;
+}
+function htmlPlacar(cena, opcoes = {}) {
+  const d = cena.dados || {}, pl = d.placar || {};
+  const paginas = paginasDoPlacar(pl.jogos || []);
+  let h = cabeca().replace('</style>', CSS_PLACAR + '</style>');
+  h += logo(60, 60, 64) + `<div class="data">${esc(d.rotulo || '')}</div>`;
+  h += `<div class="pl-titulo">${esc(pl.titulo || '')}</div><div class="pl-sub">${esc(pl.subtitulo || '')}</div>`;
+  h += `<div class="pl-lista${cena.tipo === 'gancho' ? ' pl-grande' : ''}">` +
+    paginas.map(pg => '<div class="pl-pag">' + pg.map(linhaDoCartao).join('') + '</div>').join('') + '</div>';
+  h += `<div class="pl-fonte">Fonte: ${esc(pl.fonte || 'ESPN')}</div>`;
+  h += `<div class="legenda" id="leg"><div id="legt">${opcoes.parado ? destacar(d.legenda || '') : ''}</div></div>`;
+  const dados = { duracao: cena.duracao || 1, parado: !!opcoes.parado, paginas: paginas.length,
+    legendas: (cena.legendas || []).map(l => ({ inicio: l.inicio, fim: l.fim, palavras: l.palavras.map(w => [w.p, w.inicio, w.fim]) })) };
+  return h + '<script>window.C=' + JSON.stringify(dados).replace(/</g, '\\u003c') + `;
+const clamp=(x,a=0,b=1)=>Math.max(a,Math.min(b,x)), easeOut=x=>1-Math.pow(1-clamp(x),3);
+const $=s=>document.querySelector(s), $$=s=>[...document.querySelectorAll(s)];
+const escH=s=>String(s).replace(/[&<>"]/g,x=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[x]));
+let legAtual=-1;
+function legenda(t){ const ls=C.legendas, box=$('#legt'); if(!ls.length) return;
+  let i=ls.findIndex(l=>t>=l.inicio&&t<l.fim); if(i<0) i=t<ls[0].inicio?0:ls.length-1;
+  if(i!==legAtual){ legAtual=i; box.innerHTML=ls[i].palavras.map(w=>'<span class="lw">'+escH(w[0])+'</span>').join(' ');
+    box.style.fontSize=''; let tam=parseFloat(getComputedStyle(box).fontSize); const cx=$('#leg');
+    while((box.scrollWidth>cx.clientWidth||box.offsetHeight>cx.clientHeight)&&tam>30){tam-=3;box.style.fontSize=tam+'px';} }
+  const ws=ls[i].palavras; $$('#legt .lw').forEach((el,k)=>{const w=ws[k]; el.className='lw'+(t>=w[1]&&t<w[2]?' a':(t<w[1]?' f':''));}); }
+window.setT=function(t){
+  if(C.parado) t=1e6;
+  [$('.pl-titulo'),$('.pl-sub')].forEach((el,i)=>{ if(!el)return; const p=easeOut((t-i*.12)/.35); el.style.opacity=p; el.style.transform='translateX('+((1-p)*-60)+'px)'; });
+  const fatia=C.duracao/C.paginas, pg=C.parado?0:Math.min(C.paginas-1,Math.floor(t/fatia));
+  $$('.pl-pag').forEach((el,k)=>{ el.style.opacity=k===pg?1:0;
+    const t0=C.parado?-9:k*fatia+.15; [...el.children].forEach((row,i)=>{ const p=easeOut((t-t0-i*.09)/.35);
+      row.style.opacity=p; row.style.transform='translateX('+((1-p)*80)+'px)'; }); });
+  if(!C.parado) legenda(t);
+};
+window.addEventListener('load',()=>{
+  const caber=()=>$$('.pl-time').forEach(el=>{ let tam=parseFloat(getComputedStyle(el).fontSize);
+    while((el.scrollWidth>el.clientWidth||el.scrollHeight>el.clientHeight*1.02)&&tam>24){tam-=2;el.style.fontSize=tam+'px';} });
+  const pronto=()=>{ $$('.pl-pag').forEach(p=>p.style.opacity=1); caber(); window.setT(0); document.body.dataset.pronto='1'; };
+  const espera=Promise.all(['900 80px Archivo','800 60px Archivo','600 30px Archivo'].map(f=>document.fonts.load(f).catch(()=>null)));
+  Promise.race([espera.then(()=>document.fonts.ready),new Promise(r=>setTimeout(r,8000))]).then(pronto,pronto);
+});</script></body></html>`;
+}
+
+module.exports = { LARGURA, ALTURA, COR, htmlTela, htmlAnimado, htmlPlacar, paginasDoPlacar, palavrasDaManchete, renderizar, abrirNavegador, destacar, corEditoria };

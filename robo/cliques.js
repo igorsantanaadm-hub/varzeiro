@@ -1,7 +1,7 @@
 // 👆 Robô VARzeiro — CLIQUES DO TELEGRAM (motor copiado do Robô Sabia Não?)
 // Roda na hora do clique (recepção da Cloudflare) e, por segurança, de 3 em 3 horas.
 // Botões do giro: ✅ Aprovar · ✏️ Ajustar (nova abertura, mais curto, instrução livre) · 🗑 Descartar
-// Comandos: /fila · /ajuda
+// Comandos: /pauta · /fila · /ajuda
 // Responder a mensagem de um giro com um texto = pedir um ajuste livre no roteiro.
 // Vídeo aprovado → 📤 Publicar agora · 🕗 Agendar · 🚫 Cancelar postagem (Instagram e Facebook pela Meta; YouTube e TikTok pelo Buffer).
 // Notícia estraga: depois de "vence_em" (config validade_horas) o robô não publica mais o giro.
@@ -156,19 +156,34 @@ function acaoPublicar(pauta, acao, agora, ctx = {}) {
 }
 
 
+// Posts do Buffer automático que JÁ SAÍRAM (ou estão saindo): "publicar agora" (quando null) ou horário que já passou.
+// Esses não dá para cancelar: só apagar à mão no YouTube/TikTok (puro, testável)
+const NOME_REDE = { youtube: 'YouTube', tiktok: 'TikTok', instagram: 'Instagram', facebook: 'Facebook' };
+function bufferJaSaiu(pauta, agora = new Date()) {
+  return Object.keys(pauta.buffer_auto || {}).filter(rede => {
+    const q = pauta.buffer_auto[rede] && pauta.buffer_auto[rede].quando;
+    return q === null || q === undefined || Date.parse(q) <= new Date(agora).getTime() + 60000;
+  });
+}
+
 // "🚫 Cancelar postagem": o vídeo pronto NÃO sai mais. Tira o agendamento (Meta, despertador do Worker e Buffer
 // automático, via agenda: null) e marca o giro como descartado. O que já foi ao ar não sai do ar: avisa para apagar à mão.
+// 07/12/2026: o giro cancelado fica marcado ("cancelada"): o robô NÃO monta outro para a mesma edição (antes a repescagem
+// via "descartada" e saía outro giro no mesmo dia); e avisa se o YouTube/TikTok já tinham saído pelo Buffer.
 function acaoCancelar(pauta, acao, agora) {
   if (!pauta.video || !PODE_PUBLICAR.includes(pauta.status)) return { aviso: 'não há postagem para cancelar (' + pauta.status + ')', botoes: 'nenhum' };
   if (publicadaTudo(pauta)) return { aviso: 'já está no ar no Instagram e no Facebook: apague por lá', botoes: 'nenhum' };
   if (acao === 'cx') return { botoes: 'cancelar', aviso: 'tem certeza? toque em "Sim, cancelar"' };
-  const noAr = ['instagram', 'facebook'].filter(x => pauta.redes && pauta.redes[x]);
+  const noAr = ['instagram', 'facebook'].filter(x => pauta.redes && pauta.redes[x]).map(x => NOME_REDE[x]);
+  const saiuBuffer = bufferJaSaiu(pauta, agora).map(x => NOME_REDE[x] || x);
   delete pauta.agendado; delete pauta.revisor_agendar;
   pauta.status = 'descartada';
+  pauta.cancelada = agora;
   (pauta.historico = pauta.historico || []).push({ ts: agora, acao: 'postagem cancelada' });
   return { salvar: true, botoes: 'nenhum', agenda: null,
     mensagem: '🚫 Postagem de ' + pauta.id + ' cancelada: o vídeo não vai ao ar.' +
       (noAr.length ? '\n⚠️ Já estava no ar no ' + noAr.join(' e ') + ': apague por lá.' : '') +
+      (saiuBuffer.length ? '\n⚠️ O ' + saiuBuffer.join(' e ') + ' já saiu (ou está saindo) pelo Buffer: apague por lá.' : '') +
       (pauta.buffer ? '\n⚠️ O YouTube e o TikTok foram agendados à mão no Buffer: apague por lá.' : ''),
     registros: [{ arquivo: 'videos', dados: { video_id: pauta.id, data: agora, status: 'cancelado' } }] };
 }
@@ -292,7 +307,8 @@ const AJUDA = ['🤖 Comandos do Robô VARzeiro',
   '',
   'Para ajustar o texto de um giro com suas palavras: responda a mensagem do giro.',
   'Para trocar uma foto: responda a mensagem do VÍDEO com "cena 2: termos em inglês".',
-  'Os giros chegam às 5h37 (edição da manhã) e às 15h37 (edição da noite).'].join('\n');
+  'Edições (config.yml → edicoes): placar de ontem às 8h, giro às 12h30 e fechamento às 23h50 (só em noite com jogo).',
+  'O editor automático monta, confere e agenda sozinho; você recebe só os avisos de erro e de decisão.'].join('\n');
 
 // ------------------------------------------------------------------ Telegram
 async function botoesNaMensagem(msgId, botoes) {
@@ -343,9 +359,10 @@ async function publicarPauta(pauta, agendada) {
 
   const links = ['instagram', 'facebook'].filter(x => pauta.redes[x]).map(x => (x === 'instagram' ? '📸 ' : '📘 ') + (pauta.redes[x].permalink || 'publicado'));
   if (!erros.length) {
+    // 07/12/2026 (pedido do Igor): deu tudo certo = nenhuma mensagem ("🚀 no ar" desligado). Só fica no log.
     delete pauta.agendado; delete pauta.falhas_publicacao;
     salvarPauta(pauta);
-    await c.telegram('🚀 ' + pauta.id + ' no ar' + (agendada ? ' (agendada)' : '') + '!\n' + links.join('\n'));
+    c.log(pauta.id + ' no ar' + (agendada ? ' (agendada)' : '') + ': ' + links.join(' · '));
     return;
   }
   // deu erro: agendada tenta de novo em 20 min (até 3 vezes); "publicar agora" devolve os botões
@@ -361,7 +378,7 @@ async function publicarPauta(pauta, agendada) {
   // o motivo da falha fica também no histórico do giro
   (pauta.historico = pauta.historico || []).push({ ts: new Date().toISOString(), acao: 'publicação falhou: ' + erros.join(' | ').slice(0, 200) });
   salvarPauta(pauta);
-  await c.telegram('⚠️ ' + pauta.id + ': a publicação não completou.\n' + erros.join('\n') + (links.length ? '\nJá no ar: ' + links.join(' · ') : '') +
+  await c.telegram('⚠️ ' + pauta.id + ': a publicação não completou (' + erros.map(x => x.split(':')[0]).join(', ') + ').\n' + erros.join('\n') + (links.length ? '\nJá no ar: ' + links.join(' · ') : '') +
     (agendada && !desiste ? '\n\n🔁 Tento de novo em 20 minutos (tentativa ' + falhas + ' de 3).' : '\n\nA pauta continua pronta: toque em 📤 para tentar de novo.'),
   PRONTA(pauta.id));
 }
@@ -426,15 +443,20 @@ async function bufferAutomatico(pauta, quandoIso, auto) {
   } finally { fs.rmSync(pasta, { recursive: true, force: true }); }
 }
 
-// Cancelou o agendamento: apaga os posts automáticos no Buffer
-async function cancelarBufferAuto(pauta) {
+// Cancelou o agendamento: apaga os posts automáticos no Buffer que ainda não saíram.
+// 07/12/2026: só diz "cancelado no Buffer" para as redes que deram certo; as que deram erro têm aviso próprio,
+// e as que já saíram não são mexidas (o aviso de apagar à mão vem na mensagem do cancelamento).
+async function cancelarBufferAuto(pauta, agora = new Date()) {
   const b = require('./buffer');
-  const redes = Object.keys(pauta.buffer_auto || {});
+  const jaSaiu = bufferJaSaiu(pauta, agora);
+  const redes = Object.keys(pauta.buffer_auto || {}).filter(x => !jaSaiu.includes(x));
+  const ok = [];
   for (const r of redes) {
-    try { await b.apagarPost(pauta.buffer_auto[r].id); delete pauta.buffer_auto[r]; }
-    catch (e) { await c.telegram('⚠️ Não consegui cancelar o ' + r + ' de ' + pauta.id + ' no Buffer (' + e.message.slice(0, 120) + '). Apague à mão no Buffer.'); }
+    try { await b.apagarPost(pauta.buffer_auto[r].id); delete pauta.buffer_auto[r]; ok.push(NOME_REDE[r] || r); }
+    catch (e) { await c.telegram('⚠️ Não consegui cancelar o ' + (NOME_REDE[r] || r) + ' de ' + pauta.id + ' no Buffer (' + e.message.slice(0, 120) + '). Apague à mão no Buffer.'); }
   }
-  if (redes.length) { salvarPauta(pauta); await c.telegram('✖️ ' + pauta.id + ': cancelado também no Buffer (' + redes.join(', ') + ').'); }
+  if (redes.length) salvarPauta(pauta);
+  if (ok.length) await c.telegram('✖️ ' + pauta.id + ': cancelado também no Buffer (' + ok.join(' e ') + ').');
 }
 
 // Pacote manual: texto + MP4 original (documento, sem recompressão) + botão "✅ Agendado no Buffer".
@@ -512,12 +534,13 @@ async function agendarPeloRevisor(cfg) {
   }
 }
 
-// a produção está rodando ou na fila do GitHub? (para não pedir de novo à toa)
-async function producaoRodando() {
+// um workflow (a produção, os cliques) está rodando ou na fila do GitHub? (para não pedir de novo à toa)
+const producaoRodando = () => workflowRodando('producao.yml');
+async function workflowRodando(arquivo) {
   const repo = process.env.GITHUB_REPOSITORY, token = process.env.GITHUB_TOKEN;
   if (!repo || !token) return false;
   try {
-    const resp = await c.buscar('https://api.github.com/repos/' + repo + '/actions/workflows/producao.yml/runs?per_page=5',
+    const resp = await c.buscar('https://api.github.com/repos/' + repo + '/actions/workflows/' + arquivo + '/runs?per_page=5',
       { headers: { authorization: 'Bearer ' + token, accept: 'application/vnd.github+json' } }, 30000);
     const j = await resp.json();
     return (j.workflow_runs || []).some(x => x.status !== 'completed');
@@ -699,4 +722,4 @@ if (require.main === module) {
     .catch(async e => { await c.avisarErro('cliques', e); process.exit(1); });
 }
 module.exports = { lerCallback, lerComando, aplicarAcao, trocarImagem, registrosNoticias, resumoFila, pautaDaMensagem, lerHorarioEscrito,
-  motivoNaoPublica, vencida, horarioDaEdicao, textoBuffer, planoDoRevisor, principal, confirmar, BOTOES, SUBMENU, PRONTA, CANCELAR, AGENDA, BUFFER };
+  motivoNaoPublica, vencida, horarioDaEdicao, bufferJaSaiu, workflowRodando, textoBuffer, planoDoRevisor, principal, confirmar, BOTOES, SUBMENU, PRONTA, CANCELAR, AGENDA, BUFFER };

@@ -1,15 +1,15 @@
-name: Resumo diário
+name: Conferir o token da Meta
 
 on:
   schedule:
-    - cron: '37 0 * * *'   # 21h37 de Brasília
+    - cron: '37 0 * * *'   # 21h37 de Brasília (07/12/2026: só avisa se o META_TOKEN estiver vencendo ou inválido)
   workflow_dispatch:
 
 permissions:
   contents: read
 
 jobs:
-  resumo:
+  token:
     runs-on: ubuntu-latest
     timeout-minutes: 10
     steps:
@@ -19,7 +19,7 @@ jobs:
           node-version: '22'
       - run: npm ci --no-audit --no-fund || npm install --no-audit --no-fund
       - run: npm test
-      - name: Mandar o resumo
+      - name: Conferir o token (só manda mensagem se houver problema)
         env:
           TELEGRAM_TOKEN: ${{ secrets.TELEGRAM_TOKEN }}
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}

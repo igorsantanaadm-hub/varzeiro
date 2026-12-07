@@ -1,7 +1,8 @@
 // 📰 Robô VARzeiro — PAUTA DA EDIÇÃO
-// Duas vezes por dia (5h37 para a edição da manhã, 15h37 para a da noite):
-// jornais (RSS) → triagem pela IA → checagem de cada notícia em 2 veículos → roteiro do giro de 60 s → revisão → Telegram.
-// Nada é publicado: o giro só chega para você aprovar.
+// Roda na largada de cada edição (config.yml → edicoes; a recepção da Cloudflare chama, os crons do pautas.yml são reserva).
+// Edição "giro" (12h30): jornais (RSS) → triagem pela IA → checagem de cada notícia em 2 veículos → roteiro → revisão → editor.
+// Edições "placar" (8h) e "fechamento" (23h50): resultados da ESPN, em robo/placar.js.
+// O editor automático (revisor.js) aprova e manda produzir; quem publica é o cliques.js, no horário da edição.
 const fs = require('fs');
 const path = require('path');
 const c = require('./comum');
@@ -74,7 +75,11 @@ function noticiaAprovada(x, checagem, fontes) {
     fontes: fontes.map(({ n, titulo, url, dominio, data, trecho, completo, manchete }) => ({ n, titulo, url, dominio, data, trecho, completo, manchete: !!manchete })) };
 }
 
-const jaTemGiro = (pautas, edicao) => pautas.some(p => p.edicao && p.edicao.publicar_em === edicao.publicar_em && p.status !== 'descartada');
+// Já existe giro desta edição? Descartado pelo editor não conta (o robô busca outro), mas CANCELADO por você conta:
+// "🚫 Cancelar postagem" quer dizer que nada sai nessa edição (07/12/2026: antes outro giro saía no mesmo dia)
+// validade do giro em horas: a da edição (config.yml → edicoes → validade_horas) ou a geral
+const validadeHoras = (cfg, edicao) => ((ag.edicoes(cfg).find(e => e.nome === (edicao && edicao.nome)) || {}).validade_horas) || cfg.validade_horas || 10;
+const jaTemGiro = (pautas, edicao) => pautas.some(p => p.edicao && p.edicao.publicar_em === edicao.publicar_em && (p.status !== 'descartada' || !!p.cancelada));
 
 // Próximo número de pauta do dia
 function proximoNumero(agora = new Date()) {
@@ -337,15 +342,84 @@ function formatarPauta(p) {
   return l.join('\n');
 }
 
+// ------------------------------------------------------------------ rede de segurança (grupo de concorrência "giro-dados")
+// O GitHub guarda só 1 execução ESPERANDO por grupo e cancela a anterior. Com 3 edições por dia, uma repescagem pode
+// chegar na fila logo depois de uma produção ou de uma publicação agendada e derrubar essa espera. Por isso toda rodada
+// de pautas, mesmo quando não tem nada a fazer, confere: há vídeo para fazer e nenhuma produção rodando? Há publicação
+// vencida ou vídeo aprovado esperando agendar? Então chama de novo (o que já estava certo não muda: chamar a mais não repete nada).
+function pendencias(pautas, agora = Date.now()) {
+  const fila = require('./producao').filaDeProducao(pautas, agora);
+  const publicar = pautas.some(p => (p.revisor_agendar && p.status === 'video_aprovado' && !p.agendado) ||
+    (p.agendado && Date.parse(p.agendado) <= agora + 60000 && !(p.redes && p.redes.instagram && p.redes.facebook)));
+  return { producao: fila.length > 0, cliques: publicar };
+}
+async function redeDeSeguranca() {
+  try {
+    const k = require('./cliques');
+    const pend = pendencias(lerPautas());
+    if (pend.producao && !(await k.workflowRodando('producao.yml'))) {
+      c.log('rede de segurança: há vídeo para fazer e nenhuma produção rodando — chamando');
+      await c.dispararWorkflow('producao.yml', {});
+    }
+    if (pend.cliques && !(await k.workflowRodando('cliques.yml'))) {
+      c.log('rede de segurança: há publicação esperando — chamando os cliques');
+      await c.dispararWorkflow('cliques.yml', {});
+    }
+  } catch (e) { c.log('rede de segurança falhou: ' + e.message); }
+}
+
+// ------------------------------------------------------------------ entregar ao editor (giro e placar)
+// Manda a pauta no Telegram e, aprovada pelo editor, segue o mesmo caminho do ✅ Aprovar: já chama a produção.
+async function entregar(cfg, pauta, decisao, modoRev) {
+  const rv = require('./revisor');
+  const k = require('./cliques');
+  const aprovaSozinho = modoRev === 'sozinho' && decisao && decisao.acao === 'aprovar';
+  const ids = await c.telegram(formatarPauta(pauta) + (decisao ? '\n\n' + rv.textoDecisao(decisao, modoRev) : ''),
+    aprovaSozinho ? undefined : k.BOTOES(pauta.id));   // aprovada pelo revisor: sem botões (não há o que decidir)
+  pauta.telegram_msg = ids[ids.length - 1];
+  pauta.mensagens = ids;
+  c.salvarJson(path.join(c.ARQ.pautas, pauta.id + '.json'), pauta);
+  if (!aprovaSozinho) return;
+  const res = k.aplicarAcao(pauta, 'ap', c.horaBR(), new Date().toISOString());
+  if (!res.salvar) throw new Error('o revisor aprovou, mas a pauta não aceitou: ' + res.aviso);
+  pauta.historico.push({ ts: new Date().toISOString(), acao: 'aprovada pelo agente revisor' });
+  c.salvarJson(path.join(c.ARQ.pautas, pauta.id + '.json'), pauta);
+  for (const reg of res.registros || []) if (pauta.categoria !== 'placar' || reg.arquivo !== 'temas') c.acrescentarJsonl(c.ARQ[reg.arquivo], reg.dados);
+  // a produção espera esta rodada salvar no repositório (mesmo grupo "giro-dados") e então começa
+  if (!(await c.dispararWorkflow('producao.yml', {})))
+    await c.avisarErro('revisor — chamar a produção', 'a pauta ' + pauta.id + ' foi aprovada, mas não consegui começar a produção. ' +
+      'Abra a aba Actions, escolha "Produzir vídeo" e clique em "Run workflow".');
+  else await c.telegram('🎬 ' + pauta.id + ': produção do vídeo pedida pelo revisor. Ele mesmo confere o vídeo e agenda para ' +
+    ag.diaHoraBR(pauta.edicao.publicar_em) + '.');
+}
+
 // ------------------------------------------------------------------ principal
 async function principal() {
   const cfg = c.lerConfig();
   const agora = new Date();
   const hoje = agora.toISOString();
-  const edicao = ag.edicaoDaRodada(cfg, agora);
+  const forcar = process.env.FORCAR === 'true';
+  // a edição desta rodada: a da largada mais recente (07/12/2026: um atraso não joga mais o giro para o dia seguinte)
+  let edicao = ag.edicaoDaRodada(cfg, agora, String(process.env.EDICAO || '').trim());
+  if (!edicao && forcar && !String(process.env.EDICAO || '').trim()) edicao = ag.proximas(cfg, agora, 'giro', 1)[0] || null;
+  if (!edicao) {
+    c.log('nenhuma edição para esta hora (' + c.horaBR(agora) + (process.env.EDICAO ? ', pedida: ' + process.env.EDICAO : '') + '): nada a fazer');
+    await redeDeSeguranca();
+    return;
+  }
   // As rodadas de repescagem só trabalham se a principal não entregou o giro desta edição.
   // Rodando pelo botão (Run workflow), FORCAR=true e sempre gera.
-  if (process.env.FORCAR !== 'true' && jaTemGiro(lerPautas(), edicao)) { c.log('já tem giro da edição ' + edicao.nome + '; nada a fazer'); return; }
+  if (!forcar && jaTemGiro(lerPautas(), edicao)) {
+    c.log('já tem ' + (edicao.tipo === 'giro' ? 'giro' : 'vídeo') + ' da edição ' + edicao.nome + ' (' + ag.diaHoraBR(edicao.publicar_em) + '); nada a fazer');
+    await redeDeSeguranca();
+    return;
+  }
+  c.log('edição ' + edicao.nome + ' (' + edicao.tipo + ') de ' + ag.diaHoraBR(edicao.publicar_em));
+  if (edicao.tipo !== 'giro') {
+    try { await require('./placar').principal(cfg, edicao, agora); }
+    catch (e) { await c.avisarErro('placar — ' + edicao.nome, e); process.exitCode = 1; }
+    return;
+  }
   let passo = 'encomendas';
   try {
     // 0. pedidos do Igor (/pauta) que já passaram na checagem: entram no giro como notícia obrigatória
@@ -421,7 +495,7 @@ async function principal() {
       if (mais.length) await checarLista(ordemDeChecagem(await triagem(cfg, mais, usados), extras));
     }
     if (aprovadas.length < minimo) {
-      await c.telegram('📰 VARzeiro — edição da ' + edicao.nome + ' (' + c.dataBR() + ')\nSó ' + aprovadas.length + ' notícia(s) passaram na checagem ' +
+      await c.telegram('📰 VARzeiro — edição ' + edicao.nome + ' (' + c.dataBR() + ')\nSó ' + aprovadas.length + ' notícia(s) passaram na checagem ' +
         'mesmo com as rodadas extras (o mínimo é ' + minimo + '). 🔁 O robô procura de novo na próxima repescagem. Os motivos ficaram em dados/temas.jsonl.');
       return;
     }
@@ -440,8 +514,9 @@ async function principal() {
     const id = c.novoId(proximoNumero(agora), agora);
     const pauta = {
       id, criada_em: hoje, status: 'aguardando', categoria: 'giro', edicao,
-      // vale X horas depois de criado, e nunca menos que 1 h depois do horário da edição (giro feito à mão de manhã para a noite)
-      vence_em: new Date(Math.max(agora.getTime() + (cfg.validade_horas || 9) * 3600000, Date.parse(edicao.publicar_em) + 3600000)).toISOString(),
+      // vale X horas depois de criado (config validade_horas, ou a da edição). 07/12/2026: não estica mais até a edição + 1 h
+      // (era isso que deixava um giro de ontem sair hoje, quando a rodada caía na edição do dia seguinte)
+      vence_em: new Date(agora.getTime() + validadeHoras(cfg, edicao) * 3600000).toISOString(),
       tema: noticias.map(n => n.assunto).join(' · '),
       noticias, noticias_fora: noticiasFora, roteiro, duracao_estimada: r.estimarDuracao(roteiro),
       alertas: r.travas(roteiro, noticias, cfg).concat(await revisar(cfg, roteiro, noticias)),
@@ -466,7 +541,6 @@ async function principal() {
         link: n.link, assunto: n.assunto, editoria: n.editoria, status: 'barrada', motivo: 'cortada pelo editor: ' + (n.motivos || []).join(' · ').slice(0, 200) });
       c.salvarJson(path.join(c.ARQ.pautas, id + '.json'), pauta);
     }
-    const aprovaSozinho = modoRev === 'sozinho' && decisao && decisao.acao === 'aprovar';
 
     // 6b. descartado pelo editor (na dúvida, fica de fora): o giro não sai assim, e o robô já busca outro
     if (modoRev === 'sozinho' && decisao && decisao.acao === 'descartar') {
@@ -481,34 +555,14 @@ async function principal() {
       return;
     }
 
-    // 7. Telegram
+    // 7 e 8. Telegram e, aprovada pelo revisor, o mesmo caminho do ✅ Aprovar (já chama a produção do vídeo)
     passo = 'Telegram';
     await fecharEncomendas(encomendas, pauta);
-    const k = require('./cliques');
-    const ids = await c.telegram(formatarPauta(pauta) + (decisao ? '\n\n' + rv.textoDecisao(decisao, modoRev) : ''),
-      aprovaSozinho ? undefined : k.BOTOES(id));   // aprovada pelo revisor: sem botões (não há o que decidir)
-    pauta.telegram_msg = ids[ids.length - 1];
-    pauta.mensagens = ids;
-    c.salvarJson(path.join(c.ARQ.pautas, id + '.json'), pauta);
-
-    // 8. aprovada pelo revisor: o mesmo caminho do ✅ Aprovar, e já chama a produção do vídeo
-    if (aprovaSozinho) {
-      passo = 'aprovação pelo revisor';
-      const res = k.aplicarAcao(pauta, 'ap', c.horaBR(), new Date().toISOString());
-      if (!res.salvar) throw new Error('o revisor aprovou, mas a pauta não aceitou: ' + res.aviso);
-      pauta.historico.push({ ts: new Date().toISOString(), acao: 'aprovada pelo agente revisor' });
-      c.salvarJson(path.join(c.ARQ.pautas, id + '.json'), pauta);
-      for (const reg of res.registros || []) c.acrescentarJsonl(c.ARQ[reg.arquivo], reg.dados);
-      // a produção espera esta rodada salvar no repositório (mesmo grupo "giro-dados") e então começa
-      if (!(await c.dispararWorkflow('producao.yml', {})))
-        await c.avisarErro('revisor — chamar a produção', 'a pauta ' + id + ' foi aprovada, mas não consegui começar a produção. ' +
-          'Abra a aba Actions, escolha "Produzir vídeo" e clique em "Run workflow".');
-      else await c.telegram('🎬 ' + id + ': produção do vídeo pedida pelo revisor. Ele mesmo confere o vídeo e agenda para ' +
-        ag.diaHoraBR(edicao.publicar_em) + '.');
-    }
-    await c.telegram('📊 Uso desta rodada: ' + s.USO.gemini + ' chamadas à IA' + (s.USO.reserva ? ' (' + s.USO.reserva + ' no modelo reserva)' : '') +
-      ' · ' + s.USO.tavily + ' créditos da Tavily (1.000 por mês, somando os robôs que usam a mesma chave)' +
-      (falhas.length ? '\n⚠️ Feeds que falharam: ' + falhas.join(', ') : ''));
+    passo = 'aprovação pelo revisor';
+    await entregar(cfg, pauta, decisao, modoRev);
+    // 07/12/2026: o "📊 Uso desta rodada" saiu do Telegram (pedido do Igor) e ficou só no log. Feed com falha continua avisando.
+    c.log('uso desta rodada: ' + s.USO.gemini + ' chamadas à IA' + (s.USO.reserva ? ' (' + s.USO.reserva + ' no modelo reserva)' : '') + ' · ' + s.USO.tavily + ' créditos da Tavily');
+    if (falhas.length) await c.telegram('⚠️ VARzeiro — feeds que falharam no giro ' + id + ': ' + falhas.join(', '));
     c.log('fim: giro ' + id + ' com ' + noticias.length + ' notícias');
   } catch (e) {
     await c.avisarErro('pautas — ' + passo, new Error(e.message + '\n🔁 Repescagem automática daqui a 40 minutos (se ainda não tiver giro desta edição).'));
@@ -517,5 +571,5 @@ async function principal() {
 }
 
 if (require.main === module) principal();
-module.exports = { arrumarRoteiro, separarNoticias, principal, coletar, formatarPauta, escrever, revisar, refazerRoteiro, assuntosUsados, proximoNumero, ordemDeChecagem, jaTemGiro, blocoNoticias,
+module.exports = { entregar, redeDeSeguranca, pendencias, validadeHoras, arrumarRoteiro, separarNoticias, principal, coletar, formatarPauta, escrever, revisar, refazerRoteiro, assuntosUsados, proximoNumero, ordemDeChecagem, jaTemGiro, blocoNoticias,
   lerPautas, triagem, pesquisarNoticia, checar, noticiaAprovada, lerEncomendas, separarEncomendas, salvarEncomenda, destinoDasEncomendas, obrigatorias, faltandoNoGiro };

@@ -136,6 +136,8 @@ async function produzir(pauta, pasta, opcoes = {}) {
   for (const [i, cena] of (k.cenas || []).entries()) {
     const termos = (cena.imagens && cena.imagens.length ? cena.imagens : [cena.imagem_prompt]).filter(Boolean);
     fotos[i] = [];
+    // edição de placar (07/12/2026): a cena é o cartão de placar (só texto, sem escudo nem foto): não busca imagem
+    if (cena.placar) { c.log('2/4 notícia ' + (i + 1) + ': cartão de placar (' + cena.placar.competicao + ')'); continue; }
     // o editor tirou a imagem desta cena (não combinava): foto genérica da editoria, que nunca destoa (02/12/2026: antes
     // ficava só a cor de fundo, e o Igor achou fraco)
     if (cena.sem_imagem) {
@@ -173,14 +175,26 @@ async function produzir(pauta, pasta, opcoes = {}) {
   const ed = pauta.edicao || {};
   const rotulo = new Intl.DateTimeFormat('pt-BR', { timeZone: c.FUSO, weekday: 'short', day: '2-digit', month: '2-digit' })
     .format(ed.publicar_em ? new Date(ed.publicar_em) : new Date()) + (ed.nome ? ' · ' + ed.nome : '');
-  const rotuloFechamento = ag.edicoes(c.lerConfig()).map(e => 'às ' + e.texto.replace(':', 'h')).join(' e ');
+  // "todo dia às 12h30": o horário do giro (as edições de placar não entram nesta frase)
+  const rotuloFechamento = ag.edicoes(c.lerConfig()).filter(e => e.tipo === 'giro').map(e => 'às ' + e.texto.replace(':', 'h')).join(' e ');
+  // cartão de placar: a competição e os jogos (a abertura mostra o jogo de destaque); os placares vêm da pauta (dados da ESPN)
+  const pl = pauta.placar || null;
+  const subtitulo = pl ? (pauta.edicao && pauta.edicao.tipo === 'fechamento' ? 'Jogos encerrados · ' : 'Resultados · ') + pl.dia.slice(8, 10) + '/' + pl.dia.slice(5, 7) : '';
+  const fonteDoPlacar = pl && pl.fonte === 'noticias' ? 'manchetes de 2 veículos' : 'ESPN';
+  const placarDe = s => {
+    if (!pl) return undefined;
+    const cena = s.tipo === 'cena' ? k.cenas[s.cena] : null;
+    if (cena && cena.placar) return { titulo: cena.placar.competicao, subtitulo, jogos: cena.placar.jogos, fonte: fonteDoPlacar };
+    const destaque = s.tipo === 'gancho' && (pl.jogos || []).find(j => j.id === k.gancho_jogo);
+    return destaque ? { titulo: k.serie || '', subtitulo, jogos: [destaque], fonte: fonteDoPlacar } : undefined;
+  };
   const principal = (k.cenas || [])[0] || {};
   // dados de cada tela (os mesmos nos dois caminhos: animado e parado)
   const dadosDe = s => {
     const cena = s.tipo === 'cena' ? k.cenas[s.cena] : null;
     return { tela: s.tela, editoria: cena ? cena.editoria : '', indice: s.cena + 1, total,
       rotulo: s.tipo === 'fechamento' ? rotuloFechamento : rotulo, serie: k.serie || '',
-      destaque: cena ? cena.destaque : (s.tipo === 'gancho' ? principal.destaque : ''), fonte: cena ? fonteDaCena(cena) : '' };
+      destaque: cena ? cena.destaque : (s.tipo === 'gancho' ? principal.destaque : ''), fonte: cena ? fonteDaCena(cena) : '', placar: placarDe(s) };
   };
   const trilha = opcoes.semTrilha ? null : video.acharTrilha();
   const audios = narr.audios.map(a => a.destino);
@@ -209,7 +223,8 @@ async function produzir(pauta, pasta, opcoes = {}) {
     await v.renderizar(segs.map((s, i) => {
       const foto = fotoDoSegmento(s);
       const img = foto && !foto.video ? foto : null;
-      return { html: v.htmlTela(s.tipo, Object.assign(dadosDe(s), { legenda: s.legenda, imagem: img && img.arquivo, credito: img && img.credito })),
+      const dados = Object.assign(dadosDe(s), { legenda: s.legenda, imagem: img && img.arquivo, credito: img && img.credito });
+      return { html: dados.placar ? v.htmlPlacar({ tipo: s.tipo, duracao: 1, legendas: [], dados }, { parado: true }) : v.htmlTela(s.tipo, dados),
         destino: (s.tela_png = path.join(pasta, 'tela' + String(i).padStart(2, '0') + '.png')) };
     }));
     segs.forEach(s => { s.tela = s.tela_png; });
@@ -217,8 +232,9 @@ async function produzir(pauta, pasta, opcoes = {}) {
     mp4 = video.montar(segs, audios, pasta, destino, trilha);
   }
   const todas = [].concat(...fotos);
-  return { mp4, segs, frases, prompts, imagens: [...new Set(todas.filter(Boolean).map(f => f.arquivo))], semFoto: fotos.filter(l => !l[0]).length,
-    voz: narr.motor, trilha: trilha && trilha.info, animado, falhaAnimacao, checagem: video.conferir(mp4, cfg) };
+  return { mp4, segs, frases, prompts, imagens: [...new Set(todas.filter(Boolean).map(f => f.arquivo))], semFoto: fotos.filter((l, i) => !l[0] && !((k.cenas || [])[i] || {}).placar).length,
+    // limites da edição (placar: 10 a 90 s) valem sobre os gerais do config
+    voz: narr.motor, trilha: trilha && trilha.info, animado, falhaAnimacao, checagem: video.conferir(mp4, Object.assign({}, cfg, pauta.limites || {})) };
 }
 
 // ------------------------------------------------------------------ fila de produção
@@ -267,7 +283,7 @@ async function principal() {
     const res = await produzir(pauta, pasta);
     const minutos = ((Date.now() - inicio) / 60000).toFixed(1);
 
-    const legenda = ['🎬 ' + pauta.id + ' · giro da ' + ((pauta.edicao && pauta.edicao.nome) || '?'),
+    const legenda = ['🎬 ' + pauta.id + ' · ' + ((pauta.roteiro && pauta.roteiro.serie) || 'edição ' + ((pauta.edicao && pauta.edicao.nome) || '?')),
       '📌 ' + pauta.roteiro.titulo,
       '⏱️ ' + res.checagem.duracao.toFixed(1) + ' s · ' + res.checagem.tamanho_mb + ' MB · feito em ' + minutos + ' min',
       '🎙️ Voz: ' + res.voz + (res.trilha ? ' · 🎵 ' + res.trilha.titulo : ' · sem trilha'),

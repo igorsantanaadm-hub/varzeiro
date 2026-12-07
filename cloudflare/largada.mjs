@@ -1,6 +1,6 @@
 // 🏁 Largada (02/12/2026): a recepção na Cloudflare dá a largada da "Pautas da edição" no minuto certo.
 // Por quê: o horário automático do GitHub atrasa (chegou a 2h20 no Giro 60) e às vezes nem roda.
-// Os horários vêm de config.yml → largadas (hora de Brasília) e entram no Worker na instalação.
+// Os horários vêm de config.yml → edicoes → largada (hora de Brasília) e entram no Worker na instalação.
 // O Brasil não tem horário de verão desde 2019: Brasília = UTC−3 o ano todo.
 const FUSO_MS = 3 * 3600000;
 const DIA_MS = 86400000;

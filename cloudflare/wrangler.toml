@@ -5,7 +5,7 @@ compatibility_date = "2025-09-01"
 
 [vars]
 GITHUB_REPO = "igorsantanaadm-hub/varzeiro"
-# horários da largada das pautas (Brasília): a instalação copia de config.yml → largadas
+# horários da largada das edições (Brasília): a instalação copia de config.yml → edicoes → largada
 LARGADAS = ""
 
 # a "central": fila de cliques + agenda, num objeto durável com SQLite (incluído no plano grátis)

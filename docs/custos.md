@@ -18,6 +18,7 @@ com o Jararaca e o Sabia Não? tudo o que usa a mesma conta ou a mesma chave. Es
 | Meta Graph API (Reels) | grátis, app do Jararaca | 50 publicações por 24 h por conta | 2 por dia | 24/11/2026 |
 | Cloudflare Workers (recepção) | grátis, mesma conta | 100 mil chamadas/dia | algumas dezenas | 24/11/2026 |
 | Buffer (YouTube e TikTok) | Free | 3 canais por organização; 10 posts na fila por canal | 2 posts por dia por rede | 24/11/2026 |
+| **ESPN** (placares, API pública não oficial) | grátis, sem chave nem conta | não publicado (é a API do site deles; pode mudar ou sair do ar sem aviso: aí o robô usa as manchetes) | ~17 ligas × 3 dias = ~51 pedidos por edição de placar, 2 por dia (+ até 5 releituras no fechamento) | 07/12/2026 |
 | YouTube Data API v3 (inscritos do canal) | grátis, sem cartão (chave YOUTUBE_API_KEY) | 10.000 unidades/dia | 1 consulta por dia | 04/12/2026 |
 
 ## Os dois limites que apertam

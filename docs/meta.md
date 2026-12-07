@@ -79,9 +79,9 @@ Se der erro "não achei o endereço do Worker": abra **Workers & Pages** uma vez
 - Vídeo chega → **✅ Aprovar vídeo** → vem a legenda exata e os botões **📤 Publicar agora** · **🕗 Agendar**.
 - **🕗 Agendar**: 📅 horário da edição deste giro (7h30 ou 18h30, do `config.yml → edicoes`), 🌅 7h30, 🌆 18h30,
   ⌨️ outro ("hoje 8h", "19h") ou ✖️ cancelar. Horário depois da validade do giro é recusado (notícia velha).
-- No minuto marcado, a Cloudflare acorda o robô e ele publica nas duas redes. Chega "🚀 no ar" com os links.
+- No minuto marcado, a Cloudflare acorda o robô e ele publica nas duas redes. Deu certo: nenhuma mensagem (07/12/2026); falhou: aviso ⚠️ dizendo quais redes.
 - Se a publicação falhar, ele tenta de novo em 20 min (até 3 vezes) e avisa.
-- O resumo das 21h37 mostra quantos estão agendados.
+- Para ver o que está agendado: /fila no Telegram.
 - Se o robô estiver produzindo um vídeo na hora marcada, a publicação espera ele terminar (alguns minutos).
 - A legenda leva as manchetes, os veículos de cada notícia e o aviso de IA. Na primeira publicação, confira no app se a Meta mostrou o
   rótulo "Informações de IA"; se não, dá para marcar à mão no post.

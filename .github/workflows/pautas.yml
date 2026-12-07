@@ -1,15 +1,26 @@
 name: Pautas da edição
 
-# Uma edição por dia (horário de publicação em config.yml → edicoes: 12h30).
-# O giro chega no Telegram umas 2 horas antes, para dar tempo de aprovar, produzir o vídeo e agendar.
+# Três edições por dia (07/12/2026; horários em config.yml → edicoes): placar de ontem 8h, giro 12h30, fechamento 23h50.
+# Quem começa no minuto certo é a recepção da Cloudflare (largada); os crons abaixo são a RESERVA (o GitHub atrasa).
+# O robô descobre a edição pela hora (a da largada mais recente); se ela já tem vídeo, a rodada só confere e para.
+# Cuidado com o grupo "giro-dados": nenhum cron aqui cai no minuto 33 (cliques de 3 em 3 h) nem no 17 da hora 1 (métricas).
 on:
   schedule:
-    - cron: '37 13 * * *'   # 10h37 de Brasília: giro do dia (publica 12h30)
+    - cron: '20 10 * * *'   # 7h20 de Brasília: placar de ontem (publica 8h)
+    - cron: '47 10 * * *'   # 7h47: repescagem do placar
+    - cron: '37 13 * * *'   # 10h37: giro do dia (publica 12h30)
     - cron: '17 14 * * *'   # 11h17: repescagem (só trabalha se a das 10h37 falhou)
     - cron: '47 14 * * *'   # 11h47: 2ª repescagem (o giro tem que sair)
+    - cron: '20 2 * * *'    # 23h20: fechamento da noite (publica 23h50; só se houve jogo)
+    - cron: '29 2 * * *'    # 23h29: repescagem do fechamento
   repository_dispatch:      # 🏁 largada: a recepção da Cloudflare chama no minuto certo (02/12/2026); o cron acima fica de reserva
     types: [largada]
-  workflow_dispatch:        # botão "Run workflow" para gerar um giro agora (vale para a próxima edição)
+  workflow_dispatch:        # botão "Run workflow" para montar uma edição agora
+    inputs:
+      edicao:
+        description: 'Edição: vazio = a da hora (largada mais recente; fora de hora, o próximo giro) · ou placar, dia, fechamento'
+        required: false
+        default: ''
 
 permissions:
   contents: write           # para salvar o giro e a memória de assuntos no repositório
@@ -49,6 +60,7 @@ jobs:
           TELEGRAM_TOKEN: ${{ secrets.TELEGRAM_TOKEN }}
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
           FORCAR: ${{ github.event_name == 'workflow_dispatch' }}
+          EDICAO: ${{ inputs.edicao }}
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}                # agente revisor: chamar a produção do vídeo
         run: node robo/pautas.js
 

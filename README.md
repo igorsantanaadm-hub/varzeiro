@@ -1,6 +1,8 @@
 # ⚽ Robô VARzeiro
 
-As notícias e os resultados do futebol num vídeo curto por dia, checados em 2 veículos, com humor de resenha e sem torcer.
+As notícias e os resultados do futebol em vídeos curtos, checados em 2 veículos, com humor de resenha e sem torcer.
+Três edições por dia: **8h** placar de ontem · **12h30** giro das notícias · **23h50** fechamento da noite (só em dia de jogo).
+Os placares vêm da API pública da ESPN, em cartões só com texto (sem escudo).
 
 1. **10h37** — o robô lê o Google News de esportes, a IA escolhe o que o torcedor quer saber (resultados, mercado da bola,
    arbitragem, seleção…) e cada notícia é checada em 2 veículos independentes (ou fonte oficial).

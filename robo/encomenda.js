@@ -38,11 +38,10 @@ const arquivosDaPasta = () => fs.existsSync(c.ARQ.encomendas) ? fs.readdirSync(c
 // Até quando o pedido pode entrar num giro (puro, testável)
 const venceEm = (cfg, agora = new Date()) => new Date(agora.getTime() + (cfg.janela_horas_extra || 24) * 3600000).toISOString();
 
-// Em qual edição o pedido deve entrar: a próxima que ainda não tem giro montado (puro, testável)
+// Em qual edição o pedido deve entrar: o próximo GIRO (as edições de placar não levam notícia) que ainda não foi
+// montado (puro, testável). 07/12/2026: antes usava edicaoDaRodada, que agora só responde na hora da largada.
 function proximaEdicao(cfg, agora, todasPautas) {
-  let e = ag.edicaoDaRodada(cfg, agora);
-  for (let i = 0; i < 3 && e && pautas.jaTemGiro(todasPautas, e); i++) e = ag.edicaoDaRodada(cfg, new Date(Date.parse(e.publicar_em) + 60000));
-  return e;
+  return ag.proximas(cfg, agora, 'giro', 3).find(e => !pautas.jaTemGiro(todasPautas, e)) || null;
 }
 
 // Texto do aviso no Telegram (puro, testável)

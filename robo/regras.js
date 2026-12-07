@@ -32,7 +32,7 @@ function grupoSite(dominio) {
 }
 // Nome de exibição dos veículos mais comuns (os outros aparecem pelo endereço)
 const NOMES_VEICULO = { 'g1.globo.com': 'g1', 'oglobo.globo.com': 'O Globo', 'valor.globo.com': 'Valor', 'ge.globo.com': 'ge', 'globo.com': 'Globo',
-  'folha.uol.com.br': 'Folha', 'uol.com.br': 'UOL', 'estadao.com.br': 'Estadão', 'r7.com': 'R7', 'ebc.com.br': 'Agência Brasil',
+  'espn.com.br': 'ESPN', 'folha.uol.com.br': 'Folha', 'uol.com.br': 'UOL', 'estadao.com.br': 'Estadão', 'r7.com': 'R7', 'ebc.com.br': 'Agência Brasil',
   'agenciabrasil.ebc.com.br': 'Agência Brasil', 'gazetadopovo.com.br': 'Gazeta do Povo', 'poder360.com.br': 'Poder360',
   'cnnbrasil.com.br': 'CNN Brasil', 'metropoles.com': 'Metrópoles', 'infomoney.com.br': 'InfoMoney', 'exame.com': 'Exame',
   'abril.com.br': 'Veja', 'terra.com.br': 'Terra', 'correiobraziliense.com.br': 'Correio Braziliense', 'bbc.com': 'BBC',
@@ -214,10 +214,17 @@ const PALAVRAS_POR_SEG = 2.5;
 const FECHAMENTO_FALA = 'Esse foi o VARzeiro. Segue o canal pra não perder a próxima rodada.';
 // Série (1 edição por dia, decisão de 02/12/2026): o giro do futebol sai ao meio-dia, com os jogos da noite anterior.
 // O código põe a despedida; a IA não escreve o fechamento.
+// 07/12/2026: mais duas séries, as de placar (robo/placar.js), escolhidas pelo tipo da edição.
 const SERIES = {
   dia: { nome: 'Giro da bola', fala: 'Esse foi o giro da bola do VARzeiro. Amanhã tem mais: segue o canal.', tela: 'Amanhã tem *mais*' },
+  placar: { nome: 'Placar de ontem', fala: 'Esses foram os placares de ontem. Ao meio-dia tem o giro da bola: segue o VARzeiro.', tela: 'Meio-dia tem *giro*' },
+  fechamento: { nome: 'Fechamento da noite', fala: 'Esse foi o fechamento do VARzeiro. Amanhã cedo tem o placar completo: segue o canal.', tela: 'Amanhã cedo tem *placar*' },
 };
-const serieDaEdicao = () => SERIES.dia;
+const serieDaEdicao = tipo => SERIES[tipo] || SERIES.dia;
+
+// "Flamengo 2 x 1 Palmeiras" (+ pênaltis): a linha de um resultado no Telegram, na legenda e na checagem
+const linhaPlacar = j => j.mandante + ' ' + j.gols_mandante + ' x ' + j.gols_visitante + ' ' + j.visitante +
+  (j.penaltis ? ' (pênaltis: ' + j.penaltis.mandante + ' x ' + j.penaltis.visitante + ')' : '');
 const FECHAMENTO_TELA = 'Siga o *VARzeiro*';
 // O nome do canal é sempre "VARzeiro" (a IA às vezes escreve "Var zeiro" ou "varzeiro")
 const corrigeNome = s => typeof s === 'string' ? s.replace(/\bvar\s?zeiro\b/gi, 'VARzeiro') : s;
@@ -322,19 +329,28 @@ function fontesDoGiro(pauta) {
 }
 
 const semAsterisco = s => String(s || '').replace(/\*/g, '');
+// Edições de placar (07/12/2026): a lista traz cada resultado, e o aviso diz de onde vêm os dados (não há imagem ilustrativa)
+const AVISO_PLACAR = 'Resultados da ESPN (dados públicos). Cartões de placar só com texto, sem escudos: sem ligação com os clubes.';
 function legendaRede(pauta, rede) {
   const k = pauta.roteiro || {};
   const linhas = [];
+  const placar = pauta.categoria === 'placar';
   if (rede !== 'youtube') linhas.push(String(k.titulo || '').trim(), '');
   linhas.push(String(k.descricao || '').trim(), '');
-  linhas.push('⚽ Neste giro:');
-  for (const c of k.cenas || []) linhas.push('• ' + semAsterisco(c.tela));
+  linhas.push(placar ? '⚽ Resultados:' : '⚽ Neste giro:');
+  for (const c of k.cenas || []) {
+    if (!c.placar) { linhas.push('• ' + semAsterisco(c.tela)); continue; }
+    linhas.push('• ' + c.placar.competicao + ':');
+    for (const j of c.placar.jogos || []) linhas.push('   ' + linhaPlacar(j));
+  }
   if (String(k.pergunta || '').trim()) linhas.push('', String(k.pergunta).trim());
   linhas.push('');
   const fontes = fontesDoGiro(pauta);
   if (rede === 'youtube') { linhas.push('Fontes:'); for (const f of fontes) linhas.push('• ' + nomeVeiculo(f.dominio) + ' — ' + f.url); }
   else linhas.push('Fontes: ' + [...new Set(fontes.map(f => nomeVeiculo(f.dominio)))].join(', '));
-  linhas.push('', (REDES_SEM_MARCA_IA.includes(rede) ? AVISO_IA_META + ' ' : '') + AVISO_IA, '', hashtagsFinais(k.hashtags).join(' '));
+  const aviso = placar ? (pauta.placar && pauta.placar.fonte === 'noticias' ? AVISO_PLACAR.replace('Resultados da ESPN (dados públicos)', 'Resultados confirmados em 2 veículos')
+    : AVISO_PLACAR) + (pauta.placar && pauta.placar.incompleto ? ' A lista pode estar incompleta.' : '') : AVISO_IA;
+  linhas.push('', (REDES_SEM_MARCA_IA.includes(rede) ? AVISO_IA_META + ' ' : '') + aviso, '', hashtagsFinais(k.hashtags).join(' '));
   let texto = linhas.join('\n');
   if (rede === 'youtube') texto = texto.replace(/[<>]/g, '');   // o YouTube recusa descrição com < ou >
   return texto.slice(0, LIMITE_LEGENDA[rede] || 2200);
@@ -344,5 +360,5 @@ module.exports = {
   norm, palavras, host, limpa, naoConta, ehOficial, ehReconhecido, RECONHECIDOS, grupoSite, nomeVeiculo, emPortugues, chaves, mesmoAssunto, relevantes,
   dec, lerRss, naoENoticia, intercalar, STATUS, aplicarRegras, fontesUsadas, escolherNoticias,
   PALAVRAS_POR_SEG, FECHAMENTO_FALA, FECHAMENTO_TELA, SERIES, serieDaEdicao, nomeDoCanal, estimarDuracao, numeros, travas,
-  legendaRede, hashtagsFinais, fontesDoGiro, fontesParaMostrar, AVISO_IA, AVISO_IA_META,
+  legendaRede, hashtagsFinais, linhaPlacar, AVISO_PLACAR, fontesDoGiro, fontesParaMostrar, AVISO_IA, AVISO_IA_META,
 };

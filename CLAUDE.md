@@ -1,8 +1,10 @@
 # CLAUDE.md — Robô VARzeiro
 
 ## O que é este repositório
-Robô que produz **1 giro de futebol por dia** (publica 12h30) para o canal **VARzeiro**: um vídeo vertical de 30 a 75 s
-com 3 a 5 notícias e resultados, na ordem de impacto, narrado por IA, com imagens ilustrativas.
+Robô que produz **3 edições por dia** para o canal **VARzeiro** (07/12/2026): **8h "Placar de ontem"** (todos os resultados do
+dia anterior, só se houve jogo), **12h30 "Giro da bola"** (vídeo vertical de 30 a 75 s com 3 a 5 notícias, na ordem de impacto,
+narrado por IA, com imagens ilustrativas) e **23h50 "Fechamento da noite"** (só em noite com jogo: os jogos do dia já encerrados).
+As edições de placar usam a **API pública da ESPN** (grátis, sem chave, não oficial) e cartões de placar só com texto (sem escudo).
 Criado em 02/12/2026 a partir do motor do **Giro 60** (mesmo código, outra linha editorial).
 Fase 2 (ainda não feito, pedido do Igor): 1 vídeo de curiosidades por semana, 1 vídeo longo com o resumo da semana e
 foto real do jogador quando a notícia é sobre ele (só foto com licença livre, ex. Wikimedia Commons, com crédito na tela).
@@ -53,13 +55,19 @@ Igor: pouca experiência com programação, constrói com IA. Portanto:
 - Legenda da rede sempre com os veículos de cada notícia e o aviso de IA (montada por código em `legendaRede`).
 
 ## Arquitetura
-- **GitHub Actions** faz tudo: `pautas.yml` (10h37 + repescagens 11h17 e 11h47), `cliques.yml`, `producao.yml`, `rotina.yml`,
+- **GitHub Actions** faz tudo: `pautas.yml` (largadas 7h20, 10h37 e 23h20 + repescagens), `cliques.yml`, `producao.yml`, `rotina.yml` (só o token da Meta),
   `recepcao.yml`, e os testes manuais (`teste.yml`, `meta.yml`, `buffer.yml`, `amostra_voz.yml`).
 - **Telegram** é a interface; a **recepção na Cloudflare** (`cloudflare/`) acorda o robô na hora do clique e do agendamento.
 - **Estado em arquivos no repo**, gravados pelo workflow: `pautas/<id>.json` (um giro), `dados/temas.jsonl`
   (cada manchete usada ou barrada, e por quê), `dados/noticias.jsonl` (o que foi ao ar, com fontes), `dados/videos.jsonl`.
 - **MP4 nunca no repo**: artefato do Actions (7 dias) + cópia no Telegram.
 - Node 22, `js-yaml` e `playwright-core` (Chrome do servidor). FFmpeg e Kokoro só na produção.
+
+## Fluxo das edições de placar (`robo/placar.js`)
+ESPN (`scoreboard?dates=AAAAMMDD&lang=pt&region=br`, 3 dias por causa do fuso) → só jogos encerrados do dia → um bloco por competição
+(ordem de `config.yml → placar.ligas`) → roteiro escrito pelo CÓDIGO (placar por extenso) → editor (`revisarPlacar`: confere cada placar
+contra a ESPN; errado é remontado, depois cortado) → produção com cartões de placar (`visual.js → htmlPlacar`) → agenda.
+ESPN fora do ar: placar pelas manchetes (2 veículos por resultado), com aviso "pode estar incompleto" e alerta ⚠️.
 
 ## Fluxo de um giro
 `pautas.js`: RSS (rodízio entre feeds) → filtro de não-notícia e assunto repetido → triagem pela IA (nota, assunto,
@@ -70,7 +78,10 @@ Com `revisor: desligado`, os botões do Telegram (`cliques.js`) voltam a esperar
 ## Convenções
 - Fuso `America/Sao_Paulo`. Cron em UTC e **fora da hora cheia**.
 - IDs: `V<AAMMDD>-<n>` (ex.: `V261203-1`).
-- Edições e horários em `config.yml → edicoes`; se mudar, mude também o cron do `pautas.yml`.
+- Edições, horários e largadas em `config.yml → edicoes`; se mudar, mude também o cron do `pautas.yml` e rode "Instalar a recepção (Cloudflare)".
+- A edição de uma rodada é a da **largada mais recente** (`agenda.js → edicaoDaRodada`): rodada atrasada nunca vira edição do dia seguinte.
+- Grupo de concorrência `giro-dados`: o GitHub guarda só 1 execução esperando. Toda rodada de pautas chama a `redeDeSeguranca`.
+- Avisos no Telegram (07/12/2026): sem "🚀 no ar", sem "📊 Uso", sem resumo noturno e sem relatório de segunda. Erros sempre avisam.
 - Erros: avisar no Telegram com o nome do passo. Nunca falhar em silêncio.
 - **Quem guarda é o código, não a IA.**
 

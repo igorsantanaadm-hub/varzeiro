@@ -135,6 +135,13 @@ function decidirVideo(pauta, res, cfg, agora = new Date(), visao = null) {
   if (!motivos.length) return { acao: 'aprovar', motivos: [], avisos };
   if (modo(cfg) !== 'sozinho') return { acao: 'chamar', motivos };
   const refeitos = (pauta.revisor_video && pauta.revisor_video.refeitos) || 0;
+  if (pauta.categoria === 'placar') {
+    // placar: o cartão é texto feito dos dados da ESPN (já conferidos). Refaz 1 vez se algo saiu errado na tela/som; depois vai.
+    if (refeitos === 0) return { acao: 'refazer', motivos, trocas: [] };
+    const quebrado = ((res.checagem && res.checagem.problemas) || []).filter(m => /sem áudio|sem imagem|tamanho/i.test(m));
+    if (quebrado.length) return { acao: 'falhou', motivos: quebrado };
+    return { acao: 'aprovar', motivos: [], avisos: avisos.concat(motivos.map(m => 'ficou assim: ' + m)) };
+  }
   if (refeitos === 0) return { acao: 'refazer', motivos, trocas: (visao && visao.trocas) || [] };
   // 2ª vez: na dúvida, a imagem fica de fora (a cena usa o fundo da cor da editoria)
   const k = pauta.roteiro || {};
@@ -310,6 +317,71 @@ async function revisarPauta(cfg, pauta) {
   return fim({ acao: 'descartar', motivos: ['o revisor deu voltas demais sem fechar o giro'] });
 }
 
+// ------------------------------------------------------------------ edições de placar (07/12/2026)
+// O roteiro do placar é escrito pelo código a partir dos dados da ESPN (robo/placar.js). O editor é o mesmo, com outra régua:
+//   1. o CÓDIGO confere cada placar (cartão, fala e abertura) contra os dados da ESPN — é isso que segura o vídeo;
+//   2. travas de sempre (palavra proibida, duração) e a leitura final da IA (tom, português) viram avisos ou cortes.
+// Placar que não bate: 1ª vez remonta o roteiro dos dados; se ainda não bater, a competição sai (na dúvida, fica de fora).
+// Sem competição sobrando: descarta (não há "outro placar" para buscar).
+// problemasCodigo = conferência dos placares + travas graves; ia = problemas da leitura final (puro, testável)
+function decidirPlacar(pauta, problemasCodigo, ia, tentativas, cfg, agora = new Date()) {
+  if (vencido(pauta, agora)) return { acao: 'descartar', motivos: ['o placar já venceu (validade da edição)'] };
+  const iaUteis = (ia || []).filter(m => !SEM_IA.test(m));
+  if (!problemasCodigo.length) return { acao: 'aprovar', motivos: [],
+    avisos: (pauta.alertas || []).filter(m => !GRAVE.test(m)).concat(iaUteis.map(m => 'a IA comentou (os placares conferem com a ESPN): ' + m)) };
+  if (modo(cfg) !== 'sozinho') return { acao: 'chamar', motivos: problemasCodigo };
+  if (tentativas < 1) return { acao: 'refazer', motivos: problemasCodigo };
+  const cortar = unicos([].concat(...problemasCodigo.map(m => localizar(m, pauta.roteiro).noticias)));
+  const sobram = ((pauta.roteiro && pauta.roteiro.cenas) || []).filter(x => !cortar.includes(x.noticia)).length;
+  if (cortar.length && sobram) return { acao: 'cortar', noticias: cortar, motivos: problemasCodigo };
+  return { acao: 'descartar', motivos: problemasCodigo };
+}
+
+async function revisarPlacar(cfg, pauta) {
+  const pl = require('./placar');
+  const ligas = (cfg.placar && cfg.placar.ligas) || [];
+  const regua = pl.cfgDoPlacar(cfg, pauta);
+  let tentativas = 0, ia = null;
+  const passos = [];
+  for (let volta = 0; volta < 6; volta++) {
+    pauta.alertas = r.travas(pauta.roteiro, pauta.noticias, regua);
+    const graves = pauta.alertas.filter(m => GRAVE.test(m)).map(m => /cena\s*\d+|not[íi]cia\s*\d+/i.test(m) ? m : 'abertura: ' + m);
+    const conf = pl.conferirPlacares(pauta.roteiro, pauta.placar.jogos, ligas);
+    if (ia === null) ia = await leituraFinal(cfg, pauta);   // a IA lê uma vez só (o texto vem do código, não muda de tom)
+    pauta.revisor = { modo: modo(cfg), problemas: ia, conferencia: conf };
+    const d = decidirPlacar(pauta, conf.concat(graves), ia, tentativas, cfg);
+    passos.push(d.acao + (d.motivos.length ? ' (' + d.motivos.length + ')' : ''));
+    if (d.acao === 'refazer') {
+      tentativas++;
+      pauta.roteiro = pl.montarRoteiro(pauta.edicao.tipo, pl.montarBlocos(pauta.placar.jogos, ligas, 9999).blocos, pauta.placar.dia, { incompleto: pauta.placar.incompleto, ligas });
+      (pauta.historico = pauta.historico || []).push({ ts: new Date().toISOString(), acao: 'revisor: roteiro do placar remontado dos dados' });
+      continue;
+    }
+    if (d.acao === 'cortar') {
+      const sai = new Set(d.noticias);
+      const ficam = blocosDaPauta(pauta).filter((b, i) => !sai.has(i + 1));
+      pauta.cortadas = (pauta.cortadas || []).concat((pauta.noticias || []).filter(n => sai.has(n.n)).map(n => ({ n: n.n, assunto: n.assunto, motivos: d.motivos })));
+      pauta.placar.jogos = [].concat(...ficam.map(b => b.jogos));
+      pauta.roteiro = pl.montarRoteiro(pauta.edicao.tipo, ficam, pauta.placar.dia, { incompleto: pauta.placar.incompleto, ligas });
+      pauta.noticias = pl.noticiasDoPlacar(ficam, pauta.placar.dia, pauta.placar.fonte === 'noticias' ? [].concat(...(pauta.noticias || []).map(n => n.fontes)) : null);
+      pauta.duracao_estimada = r.estimarDuracao(pauta.roteiro);
+      (pauta.historico = pauta.historico || []).push({ ts: new Date().toISOString(), acao: 'revisor: cortou ' + d.noticias.join(', ') });
+      continue;
+    }
+    Object.assign(pauta.revisor, { decisao: d.acao, motivos: d.motivos, avisos: d.avisos || [], tentativas, passos, em: new Date().toISOString() });
+    (pauta.historico = pauta.historico || []).push({ ts: pauta.revisor.em, acao: 'revisor (placar): ' + d.acao });
+    c.log('revisor do placar: ' + passos.join(' → '));
+    return d;
+  }
+  return { acao: 'descartar', motivos: ['o revisor deu voltas demais sem fechar o placar'] };
+}
+// Os blocos (competição + jogos) do jeito que estão no roteiro agora, com os placares OFICIAIS guardados na pauta
+function blocosDaPauta(pauta) {
+  const porId = new Map((pauta.placar.jogos || []).map(j => [j.id, j]));
+  return ((pauta.roteiro && pauta.roteiro.cenas) || []).filter(x => x.placar).map(x => ({ liga: x.placar.liga, competicao: x.placar.competicao,
+    jogos: x.placar.jogos.map(j => porId.get(j.id)).filter(Boolean) })).filter(b => b.jogos.length);
+}
+
 // texto curto para o Telegram
 function textoDecisao(d, m) {
   const lista = l => (l || []).map(x => '• ' + x).join('\n');
@@ -321,4 +393,4 @@ function textoDecisao(d, m) {
 }
 
 module.exports = { MODOS, modo, GRAVE, localizar, decidirPauta, decidirSemRevisor, aplicarTextoSeguro, cortarNoticias, decidirVideo,
-  linhaDoTempo, faixasDasCenas, assistirVideo, olharQuadros, leituraFinal, revisarPauta, textoDecisao };
+  linhaDoTempo, faixasDasCenas, assistirVideo, olharQuadros, leituraFinal, revisarPauta, textoDecisao, decidirPlacar, revisarPlacar, blocosDaPauta };

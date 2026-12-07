@@ -111,7 +111,8 @@ async function filmar(cenas, destino, fps = 24, abrirNavegador = v.abrirNavegado
     const quadros = quadrosDasCenas(cenas, fps);
     for (const [i, cn] of cenas.entries()) {
       const html = path.join(pasta, 'cena' + i + '.html');
-      fs.writeFileSync(html, v.htmlAnimado(cn));
+      // cena de placar (07/12/2026): cartão só com texto (robo/visual.js → htmlPlacar); as outras, a tela de sempre
+      fs.writeFileSync(html, cn.dados && cn.dados.placar ? v.htmlPlacar(cn) : v.htmlAnimado(cn));
       await pag.goto('file://' + html);
       try {
         await pag.waitForFunction(() => document.body.dataset.pronto === '1', null, { timeout: 20000 });
