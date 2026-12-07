@@ -441,6 +441,29 @@ t('publicação: 📅 agenda no horário da edição do giro; cancelar tira o ag
   assert.deepStrictEqual(teclado.inline_keyboard[1].map(b => b.text), ['🌅 07:30', '🌆 18:30', '⌨️ Outro']);
 });
 
+t('publicação: 🚫 cancelar postagem pede confirmação, tira o agendamento e o giro não sai mais', () => {
+  const p = Object.assign(pautaTeste(), { status: 'video_aprovado', video: {}, agendado: '2026-11-24T10:30:00.000Z', revisor_agendar: true });
+  assert.deepStrictEqual(k.lerCallback('cs|V261124-1'), { acao: 'cs', id: 'V261124-1' });
+  assert.ok(k.PRONTA('V261124-1').inline_keyboard.flat().some(b => b.callback_data === 'cx|V261124-1'));
+  // 1º toque: só pergunta, não mexe em nada
+  assert.strictEqual(k.aplicarAcao(p, 'cx', '06h50', '2026-11-24T09:50:00.000Z').botoes, 'cancelar');
+  assert.strictEqual(p.agendado, '2026-11-24T10:30:00.000Z');
+  // "Sim, cancelar": tira o agendamento (agenda null limpa o Worker e o Buffer) e descarta
+  const r = k.aplicarAcao(p, 'cs', '06h51', '2026-11-24T09:51:00.000Z');
+  assert.ok(r.salvar && r.agenda === null && r.mensagem.includes('cancelada'));
+  assert.strictEqual(p.agendado, undefined);
+  assert.strictEqual(p.revisor_agendar, undefined);
+  assert.strictEqual(p.status, 'descartada');
+  assert.ok(k.motivoNaoPublica(p));                                   // não publica mais
+  assert.ok(k.aplicarAcao(p, 'cs', '06h52').aviso.includes('não há postagem'));
+  // já no ar nas duas redes: não há o que cancelar
+  const noAr = Object.assign(pautaTeste(), { status: 'video_aprovado', video: {}, redes: { instagram: {}, facebook: {} } });
+  assert.ok(k.aplicarAcao(noAr, 'cs', '06h50').aviso.includes('já está no ar'));
+  // só no Instagram: cancela o resto e avisa para apagar o que já saiu
+  const meio = Object.assign(pautaTeste(), { status: 'video_aprovado', video: {}, redes: { instagram: {} } });
+  assert.ok(k.aplicarAcao(meio, 'cs', '06h50').mensagem.includes('instagram'));
+});
+
 t('cliques: ajustar abre o submenu; "cena 2: ..." troca a busca da foto; resposta de horário é entendida', () => {
   const p = pautaTeste();
   assert.strictEqual(k.aplicarAcao(p, 'aj', '06h10').botoes, 'submenu');

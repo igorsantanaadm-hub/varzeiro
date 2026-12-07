@@ -3,7 +3,7 @@
 // Botões do giro: ✅ Aprovar · ✏️ Ajustar (nova abertura, mais curto, instrução livre) · 🗑 Descartar
 // Comandos: /fila · /ajuda
 // Responder a mensagem de um giro com um texto = pedir um ajuste livre no roteiro.
-// Vídeo aprovado → 📤 Publicar agora · 🕗 Agendar (Instagram e Facebook pela Meta; YouTube e TikTok pelo Buffer).
+// Vídeo aprovado → 📤 Publicar agora · 🕗 Agendar · 🚫 Cancelar postagem (Instagram e Facebook pela Meta; YouTube e TikTok pelo Buffer).
 // Notícia estraga: depois de "vence_em" (config validade_horas) o robô não publica mais o giro.
 // Com a recepção da Cloudflare instalada (cloudflare/endereco.txt), roda na hora do clique e lê a fila de lá.
 const fs = require('fs');
@@ -69,7 +69,11 @@ const SUBMENU = id => ({ inline_keyboard: [
 const SEM_BOTOES = { inline_keyboard: [] };
 // vídeo aprovado: publicar no Instagram e no Facebook
 const PRONTA = id => ({ inline_keyboard: [
-  [{ text: '📤 Publicar agora', callback_data: 'pb|' + id }, { text: '🕗 Agendar', callback_data: 'ag|' + id }]] });
+  [{ text: '📤 Publicar agora', callback_data: 'pb|' + id }, { text: '🕗 Agendar', callback_data: 'ag|' + id }],
+  [{ text: '🚫 Cancelar postagem', callback_data: 'cx|' + id }]] });
+// "🚫 Cancelar postagem" pede confirmação antes (um toque sem querer não derruba o giro)
+const CANCELAR = id => ({ inline_keyboard: [
+  [{ text: '✅ Sim, cancelar', callback_data: 'cs|' + id }, { text: '↩️ Voltar', callback_data: 'pv|' + id }]] });
 // pacote do Buffer (YouTube e TikTok): confirmar que agendou
 const BUFFER = id => ({ inline_keyboard: [[{ text: '✅ Agendado no Buffer', callback_data: 'bf|' + id }]] });
 // rotuloEdicao: o horário da edição deste giro (ex.: "ter., 24/11, 07:30"); edicoes: as 2 do config.yml
@@ -152,6 +156,23 @@ function acaoPublicar(pauta, acao, agora, ctx = {}) {
 }
 
 
+// "🚫 Cancelar postagem": o vídeo pronto NÃO sai mais. Tira o agendamento (Meta, despertador do Worker e Buffer
+// automático, via agenda: null) e marca o giro como descartado. O que já foi ao ar não sai do ar: avisa para apagar à mão.
+function acaoCancelar(pauta, acao, agora) {
+  if (!pauta.video || !PODE_PUBLICAR.includes(pauta.status)) return { aviso: 'não há postagem para cancelar (' + pauta.status + ')', botoes: 'nenhum' };
+  if (publicadaTudo(pauta)) return { aviso: 'já está no ar no Instagram e no Facebook: apague por lá', botoes: 'nenhum' };
+  if (acao === 'cx') return { botoes: 'cancelar', aviso: 'tem certeza? toque em "Sim, cancelar"' };
+  const noAr = ['instagram', 'facebook'].filter(x => pauta.redes && pauta.redes[x]);
+  delete pauta.agendado; delete pauta.revisor_agendar;
+  pauta.status = 'descartada';
+  (pauta.historico = pauta.historico || []).push({ ts: agora, acao: 'postagem cancelada' });
+  return { salvar: true, botoes: 'nenhum', agenda: null,
+    mensagem: '🚫 Postagem de ' + pauta.id + ' cancelada: o vídeo não vai ao ar.' +
+      (noAr.length ? '\n⚠️ Já estava no ar no ' + noAr.join(' e ') + ': apague por lá.' : '') +
+      (pauta.buffer ? '\n⚠️ O YouTube e o TikTok foram agendados à mão no Buffer: apague por lá.' : ''),
+    registros: [{ arquivo: 'videos', dados: { video_id: pauta.id, data: agora, status: 'cancelado' } }] };
+}
+
 // O horário da edição deste giro (se ainda não passou); senão, o próximo horário de edição livre
 function horarioDaEdicao(pauta, cfg, ocupados, agora = new Date()) {
   const iso = pauta.edicao && pauta.edicao.publicar_em;
@@ -161,7 +182,7 @@ function horarioDaEdicao(pauta, cfg, ocupados, agora = new Date()) {
 
 // ------------------------------------------------------------------ regras puras (testáveis sem internet)
 function lerCallback(data) {
-  const m = String(data || '').match(/^(ap|aj|de|gc|en|li|vo|va|vr|vd|pb|ag|pv|ah|a0|a1|a2|a3|bf)\|(V\d{6}-\d+)$/);
+  const m = String(data || '').match(/^(ap|aj|de|gc|en|li|vo|va|vr|vd|pb|ag|pv|ah|a0|a1|a2|a3|bf|cx|cs)\|(V\d{6}-\d+)$/);
   return m ? { acao: m[1], id: m[2] } : null;
 }
 const fechada = p => p.status === 'descartada' || p.status === 'publicado' || p.status === 'agendada' ||
@@ -178,6 +199,7 @@ function aplicarAcao(pauta, acao, hora, agora = new Date().toISOString(), ctx = 
   if (!pauta) return { aviso: 'pauta não encontrada no repositório' };
   if (['pb', 'ag', 'pv', 'ah', 'a0', 'a1', 'a2', 'a3'].includes(acao)) return acaoPublicar(pauta, acao, agora, ctx);
   if (acao === 'bf') return acaoBuffer(pauta, agora);
+  if (acao === 'cx' || acao === 'cs') return acaoCancelar(pauta, acao, agora);
   if (fechada(pauta) && acao !== 'vo') return { aviso: 'já ' + pauta.status + ': clique sem efeito', botoes: 'nenhum' };
   const marca = a => (pauta.historico = pauta.historico || []).push({ ts: agora, acao: a });
   if (acao === 'ap' && vencida(pauta, agora)) return { aviso: 'este giro já venceu (notícia velha): descarte', botoes: 'principal' };
@@ -555,6 +577,7 @@ async function principal() {
         const alvo = q.message && q.message.message_id;
         const livre = pauta && horarioDaEdicao(pauta, cfg, ocupados(todas, cb.id));
         const teclado = tipo => tipo === 'principal' ? BOTOES(cb.id) : tipo === 'submenu' ? SUBMENU(cb.id) : tipo === 'pronta' ? PRONTA(cb.id)
+          : tipo === 'cancelar' ? CANCELAR(cb.id)
           : tipo === 'agenda' ? AGENDA(cb.id, livre && ag.diaHoraBR(livre) + ' (edição)', ag.edicoes(cfg)) : SEM_BOTOES;
         if (res.botoes) await botoesNaMensagem(alvo, teclado(res.botoes));
         if (res.mensagem) await c.telegram(res.mensagem + (cb.acao === 'ap' ? '\n' + resumoFila(todasPautas()) : ''),
@@ -676,4 +699,4 @@ if (require.main === module) {
     .catch(async e => { await c.avisarErro('cliques', e); process.exit(1); });
 }
 module.exports = { lerCallback, lerComando, aplicarAcao, trocarImagem, registrosNoticias, resumoFila, pautaDaMensagem, lerHorarioEscrito,
-  motivoNaoPublica, vencida, horarioDaEdicao, textoBuffer, planoDoRevisor, principal, confirmar, BOTOES, SUBMENU, PRONTA, AGENDA, BUFFER };
+  motivoNaoPublica, vencida, horarioDaEdicao, textoBuffer, planoDoRevisor, principal, confirmar, BOTOES, SUBMENU, PRONTA, CANCELAR, AGENDA, BUFFER };

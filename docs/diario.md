@@ -47,3 +47,8 @@
 - YouTube: novo `robo/youtube.js`. Quando o Buffer falha (ex.: VARzeiro "Post not found"), pergunta direto à YouTube Data API (mesma chave grátis dos inscritos, 3 unidades por rodada) e acha o vídeo pelo horário de publicação (até 3 h). Linha marcada com `fonte: "youtube"`.
 - `seguidores.js` passou a exportar `idCanalYoutube` (mesma lógica de antes). Testes novos sem internet.
 - Ficam de fora: seguidores do TikTok (API oficial exige aprovação do app) e do X (API agora é paga por uso).
+
+## 07/12/2026 — [motor] botão "🚫 Cancelar postagem"
+- Pedido do Igor. Nos botões do vídeo pronto (📤 Publicar agora · 🕗 Agendar), inclusive na mensagem "🤖 agendada" do revisor, entrou "🚫 Cancelar postagem".
+- Pede confirmação ("✅ Sim, cancelar" / "↩️ Voltar"). Confirmado: tira o agendamento (Meta, despertador do Worker e posts automáticos do Buffer) e o giro vira "descartada", então não sai mais.
+- O que já foi ao ar não é apagado (Instagram/Facebook, ou Buffer agendado à mão): a mensagem avisa para apagar por lá. Antes só havia "Cancelar agendamento", escondido dentro do 🕗 Agendar.
