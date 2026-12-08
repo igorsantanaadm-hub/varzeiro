@@ -163,7 +163,7 @@ animacao: true
 # Escudos, logotipos e uniformes de clube: a conferência da IA reprova (direito de marca); o roteiro pede cena genérica.
 ordem_imagens: [agencias, video, openverse, wikimedia, pixabay, ia]
 # Licenças aceitas no Openverse e no Wikimedia: cc0, pdm (domínio público), by (CC BY), by-sa (CC BY-SA).
-# NC (não comercial) e ND (sem modificação) nunca entram. Para recusar o BY-SA, tire "by-sa" da lista.
+# NC (não comercial) e ND (sem modificação) nunca entram. BY-SA aceito pelo dono em 08/12/2026; para recusar, tire "by-sa" da lista.
 licencas_imagem: [cc0, pdm, by, by-sa]
 imagens: ia                       # "ia" = pode usar imagem de IA (na posição da ordem acima); "banco" = nunca usa IA
 fundo_video: true                 # 1ª parte de cada notícia com vídeo de banco no fundo (Pixabay), quando houver um que passe na conferência

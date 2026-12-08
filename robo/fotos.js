@@ -62,7 +62,7 @@ const reservaDaEditoria = ed => RESERVA_EDITORIA[norm(ed).trim()] || 'newspaper'
 // ------------------------------------------------------------------ licenças (puro, testável)
 // Só licenças que deixam usar num vídeo de canal com anúncio e recortar/animar a imagem:
 // domínio público (CC0, PDM, "pd"), CC BY e CC BY-SA (qualquer versão). NC (não comercial) e ND (sem modificação) NUNCA.
-// Quais delas valem fica no config.yml → licencas_imagem (07/12/2026: o dono ainda decide sobre o BY-SA).
+// Quais delas valem fica no config.yml → licencas_imagem (BY-SA aceito pelo dono em 08/12/2026).
 const LICENCAS_TODAS = ['cc0', 'pdm', 'by', 'by-sa'];
 let licencasDoConfig = null;
 function licencasAceitas(lista) {
