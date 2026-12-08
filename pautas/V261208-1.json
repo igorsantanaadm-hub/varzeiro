@@ -1,0 +1,697 @@
+{
+  "id": "V261208-1",
+  "criada_em": "2026-12-08T13:29:46.814Z",
+  "status": "aprovada",
+  "categoria": "giro",
+  "edicao": {
+    "nome": "dia",
+    "tipo": "giro",
+    "texto": "12:30",
+    "publicar_em": "2026-12-08T15:30:00.000Z"
+  },
+  "vence_em": "2026-12-08T23:29:46.814Z",
+  "tema": "Lionel Messi confirma permanência no Inter Miami até 2027 · CBF anuncia reestruturação na diretoria da Seleção Brasileira · Ricardinho é anunciado como novo executivo de futebol do Corinthians · CBF atualiza Ranking Nacional de Clubes com Flamengo na liderança",
+  "noticias": [
+    {
+      "manchete": "Messi confirma que jogará pelo Inter Miami em 2027 - 08/12/2026 - Esporte",
+      "veiculo": "Folha de S.Paulo",
+      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOQnVKRElTdkphOEViRnlhQkU1Xy0zOUVpNGhlZkpSMXhqUER4cTBucV9iVUYtZTVNRUc4TVZJZEhhZXc5SkxaZEpuSTIyUkNiS21CbV9oZWVFYU9aNkhMRExqNGw0MVF0NndnZmZZZ2dkZ3pzYk5UN1NyWVZERlBkc0ZqM194MUtpWF9hTEpkS3dlcThTM3pISEdXOFAyNFBnWS1ERg?oc=5",
+      "assunto": "Lionel Messi confirma permanência no Inter Miami até 2027",
+      "editoria": "futebol internacional",
+      "nota": 8,
+      "violencia": false,
+      "checagem": {
+        "afirmacoes": [
+          {
+            "texto": "Lionel Messi confirma que jogara pelo Inter Miami na temporada de 2027.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2,
+              3
+            ],
+            "independentes": 3,
+            "oficial": false,
+            "veiculos": [
+              "Folha",
+              "CNN Brasil",
+              "portaldozacarias.com.br"
+            ],
+            "reconhecidos": 2
+          }
+        ],
+        "fato_central": "Lionel Messi confirma que jogara pelo Inter Miami na temporada de 2027.",
+        "ressalvas": "",
+        "lados": "",
+        "data_do_fato": "08/12/2026",
+        "veredito": "PASSA",
+        "motivo": "O fato central esta confirmado pelas manchetes compativeis das fontes apresentadas na data de hoje.",
+        "ajustes": []
+      },
+      "fontes": [
+        {
+          "n": 1,
+          "titulo": "Messi confirma que jogará pelo Inter Miami em 2027 - 08/12/2026 - Esporte",
+          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOQnVKRElTdkphOEViRnlhQkU1Xy0zOUVpNGhlZkpSMXhqUER4cTBucV9iVUYtZTVNRUc4TVZJZEhhZXc5SkxaZEpuSTIyUkNiS21CbV9oZWVFYU9aNkhMRExqNGw0MVF0NndnZmZZZ2dkZ3pzYk5UN1NyWVZERlBkc0ZqM194MUtpWF9hTEpkS3dlcThTM3pISEdXOFAyNFBnWS1ERg?oc=5",
+          "dominio": "folha.uol.com.br",
+          "data": "2026-12-08",
+          "trecho": "Messi confirma que jogará pelo Inter Miami em 2027 - 08/12/2026 - Esporte",
+          "completo": "",
+          "manchete": true
+        },
+        {
+          "n": 2,
+          "titulo": "Messi confirma permanência no Inter Miami para temporada de 2027",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOOEFqd3dQbXlWU21PT2NRckZ0ekV6M3h3V0NKRUhVbFg5eEtqc09Zc0hkMkVZYVlQdlI4b0dncmNjcjBMdEJmdTVaeXYzOWZUSkV0UDdOS01BaEdfdWdEZ2VKcDhfUE1OMy1iYUl0M0ZoeVM1TjdpekRRUlZQeHNVZUZfRklvZzBGT0tUaHJ4YUo1UHJ5TG5lZlNjUDZMSmNUWkM3Z3NPQVJOYzFGQnloUQ?oc=5",
+          "dominio": "cnnbrasil.com.br",
+          "data": "2026-12-08",
+          "trecho": "Messi confirma permanência no Inter Miami para temporada de 2027",
+          "completo": "",
+          "manchete": true
+        },
+        {
+          "n": 3,
+          "titulo": "Messi confirma permanência no Inter Miami para a temporada de 2027",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNNEhDUW5BQkF4bXV6YUFrLVhQQ3Q2Ujk2UzloTmhiM3kwMllvSkxfZjlKeUZVY1d3MnNLa3FLU0RaZ3Z4b1lvdVhxZ1VnRkJ4bnp5V2RCd0lta3RpWVI5RGpNSUtneXl2MFFrejhaSVFNR1gtTGRqNDlJQWpOc1NIQTdkRkZYNXhJbEt1a1M3Vkp1RzVSUGhRSldWTkRBdno2M08yUTQwYVVuc0F6Q1YyZ0RR?oc=5",
+          "dominio": "portaldozacarias.com.br",
+          "data": "2026-12-08",
+          "trecho": "Messi confirma permanência no Inter Miami para a temporada de 2027",
+          "completo": "",
+          "manchete": true
+        }
+      ],
+      "n": 1
+    },
+    {
+      "manchete": "CBF faz mudanças importantes na direção da Seleção Brasileira",
+      "veiculo": "Jornal do Radialista",
+      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPUjA5TnFvRk5hd0xVclkyUGxibXNaN1JNbXhoR3ZHTFg5V0loMlhITUtscmM5ekxyaHRyTk5GQUhuRThWS3NmdUpoNF9ycmpoZ2FUQXhOQzF4Qldlckx2ZUxQRm5IcTFDaDcxcXptcUV4amdJUDM3SWoyLTZ0Wk5NeFZiV3NRbDBpWkpDeUtPQi1RRWF0Sjd1SS01LUw?oc=5",
+      "assunto": "CBF anuncia reestruturação na diretoria da Seleção Brasileira",
+      "editoria": "seleção",
+      "nota": 8,
+      "violencia": false,
+      "checagem": {
+        "afirmacoes": [
+          {
+            "texto": "A CBF decidiu não renovar os contratos de Rodrigo Caetano, Juan, Cícero Souza e Sérgio Dimas para 2027.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              4,
+              6
+            ],
+            "independentes": 3,
+            "oficial": false,
+            "veiculos": [
+              "diariodegoias.com.br",
+              "cartacapital.com.br",
+              "O Globo"
+            ],
+            "reconhecidos": 2
+          },
+          {
+            "texto": "A comissão técnica direta de Carlo Ancelotti foi preservada na reestruturação.",
+            "status": "FONTE ÚNICA",
+            "fontes": [
+              1
+            ],
+            "independentes": 1,
+            "oficial": false,
+            "veiculos": [
+              "diariodegoias.com.br"
+            ],
+            "reconhecidos": 0
+          },
+          {
+            "texto": "Cícero Souza já negocia para assumir o cargo de executivo de futebol do São Paulo em 2027.",
+            "status": "FONTE ÚNICA",
+            "fontes": [
+              1
+            ],
+            "independentes": 1,
+            "oficial": false,
+            "veiculos": [
+              "diariodegoias.com.br"
+            ],
+            "reconhecidos": 0
+          }
+        ],
+        "fato_central": "A Confederação Brasileira de Futebol (CBF) promove uma reformulação na diretoria da Seleção Brasileira para 2027 e encerra o ciclo de Rodrigo Caetano, Juan, Cícero Souza e Sérgio Dimas.",
+        "ressalvas": "A CBF informou que não comentará as mudanças, segundo a matéria [1].",
+        "lados": "",
+        "data_do_fato": "07/12/2026",
+        "veredito": "PASSA",
+        "motivo": "O fato central está amplamente confirmado pelas matérias e pelas manchetes recentes de fontes confiáveis.",
+        "ajustes": []
+      },
+      "fontes": [
+        {
+          "n": 1,
+          "titulo": "CBF promove reestruturação na Seleção e dispensa Rodrigo Caetano e Juan para 2027",
+          "url": "https://diariodegoias.com.br/cbf-promove-reestruturacao-na-selecao-e-dispensa-rodrigo-caetano-e-juan-para-2027/556821",
+          "dominio": "diariodegoias.com.br",
+          "data": "Mon, 07 Dec 2026 23:19:22 GMT",
+          "trecho": "A Seleção Brasileira masculina principal terá uma nova estrutura de comando a partir de 2027. A Confederação Brasileira de Futebol (CBF) decidiu encerrar o ciclo atual da gestão do departamento. Por isso, não estenderá os contratos do coordenador executivo Rodrigo Caetano, do coordenador técnico Juan, do gerente Cícero Souza e do supervisor Sérgio Dimas. [...] Os quatro profissionais têm vínculo vigente até 31 de dezembro de 2026. Eles cumprem nesta semana os últimos dias na rotina diária da entidade, que entra em recesso na próxima segunda-feira (14/12). Procurada, a CBF informou que não comentará as mudanças. [...] A diretoria determinou o enxugamento da comissão técnica permanente, considerada sobreposta às funções já exercidas pelos quatro auxiliares diretos de Carlo Ancelotti. ícone Whatsapp Os principais pontos da reestruturação incluem:",
+          "completo": "A Seleção Brasileira masculina principal terá uma nova estrutura de comando a partir de 2027. A Confederação Brasileira de Futebol (CBF) decidiu encerrar o ciclo atual da gestão do departamento. Por isso, não estenderá os contratos do coordenador executivo Rodrigo Caetano, do coordenador técnico Juan, do gerente Cícero Souza e do supervisor Sérgio Dimas. Os quatro profissionais têm vínculo vigente até 31 de dezembro de 2026. Eles cumprem nesta semana os últimos dias na rotina diária da entidade, que entra em recesso na próxima segunda-feira (14/12). Procurada, a CBF informou que não comentará as mudanças. A readequação acontece em meio a um déficit projetado de R$ 420 milhões no orçamento provocado pela proibição das casas de apostas no Brasil. Nos bastidores, contudo, dirigentes apontam que a reformulação vai além da questão financeira. Ela busca redesenhar o organograma e a metodologia de trabalho antes da próxima Data Fifa, marcada para março. Comissão de Ancelotti é preservada em meio aos cortes A diretoria determinou o enxugamento da comissão técnica permanente, considerada sobreposta às funções já exercidas pelos quatro auxiliares diretos de Carlo Ancelotti. ícone Whatsapp Os principais pontos da reestruturação incluem: - Núcleo preservado: a equipe direta de Ancelotti segue intacta, assim como o preparador de goleiros Taffarel e o auxiliar Marquinho; - Desligamentos e revisões: o preparador físico Cristiano Nunes deve deixar o cargo. Enquanto isso, os analistas Bruno Baquete e Thomaz Araújo passam por avaliação com tendência de convocações pontuais por Data Fifa; - Outros departamentos: áreas como comunicação e saúde também serão auditadas nos próximos meses. Premiações em amistosos são revistas e Cícero negocia com o São Paulo Com a necessidade de conter despesas, a CBF planeja revisar protocolos internos de convocações, como o pagamento de bônus por vitórias em amistosos ou participação em Datas Fifa. Nesse contexto, a intenção da cúpula é restringir premiações financeiras a jogadores e comissão técnica apenas a torneios oficiais. Entre os dirigentes que deixam a entidade, Cícero Souza já negocia para assumir o cargo de executivo de futebol do São Paulo em 2027. Rodrigo Caetano, Juan e Cícero haviam chegado à Seleção em fevereiro de 2024 durante a reformulação comandada à época por Ednaldo Rodrigues. Clique e siga o Diário de Goiás no Google com notícias atualizadas Seguir no Google Discover Leia mais sobre: carlo ancelotti seleção / cbf reestruturação / cícero souza são paulo / comissão técnica seleção / juan seleção brasileira / orçamento cbf apostas / rodrigo caetano cbf / seleção brasileira 2027 / Esportes / Futebol / Seleção Brasileira",
+          "manchete": false
+        },
+        {
+          "n": 2,
+          "titulo": "CBF prepara reformulação na Seleção Brasileira, veja possíveis saídas",
+          "url": "https://ocp.news/esporte/cbf-prepara-reformulacao-na-selecao-brasileira-veja-possiveis-saidas",
+          "dominio": "ocp.news",
+          "data": "Mon, 07 Dec 2026 22:00:00 GMT",
+          "trecho": "A Seleção Brasileira masculina terá uma nova estrutura administrativa a partir de 2027. A Confederação Brasileira de Futebol (CBF) prepara uma ampla",
+          "completo": "",
+          "manchete": false
+        },
+        {
+          "n": 3,
+          "titulo": "Paulo Vinicius Coelho (PVC): CBF muda direção e precisa de novo trilho após trocar cúpula da seleção",
+          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOVnpOREhOWmZLUmRQdC1XRjF0WUNiQld2X2hkb3dRZmgwdHVuSXhLcGMtckpBbFltMWtZYkV6eWxreTBGNEVxeHhfSlAyN25XNHM3QVMxZm9ZMU4xdTQ1ZjUzRzhfSGpFYmZpal9SOGxieWRoSG1DQXlQYy1EVjlFQjdQbmRkbWJ5SThpdmZ4dzBlaFA4UmVSay1FcEtURUxHSzF1d1Fhck1jeks0VFp6dWdFa3JvS196dmlna181Vk9RWTJMX09XQw?oc=5",
+          "dominio": "uol.com.br",
+          "data": "2026-12-08",
+          "trecho": "Paulo Vinicius Coelho (PVC): CBF muda direção e precisa de novo trilho após trocar cúpula da seleção",
+          "completo": "",
+          "manchete": true
+        },
+        {
+          "n": 4,
+          "titulo": "CBF promove reformulação na Seleção Brasileira e não renova com Rodrigo Caetano e mais três",
+          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNOG91b0dMZDhiRG5TLXNPVTctUjlFd2xiX1FqNHVjZXNOVE5mVUxNVXFzeDFKVUN3bm5zdHc1amdlR1AtWF9heDJvN2wta0NSVV94U2dyeHFLbG9rdE95VWhZTE5FVEVmd1dBUXJyaGRGejBSbkpJMGNQenVsUjgzc2tfSlhXQTVTang4elhXN3E1cy10YnAtNGVrN2JST2Iyd0FDRm1pM2hsQVZsRG9uemduVWk2dzBzSnpxbGhMamV0NTZJNVJqazAyMUM?oc=5",
+          "dominio": "cartacapital.com.br",
+          "data": "2026-12-07",
+          "trecho": "CBF promove reformulação na Seleção Brasileira e não renova com Rodrigo Caetano e mais três",
+          "completo": "",
+          "manchete": true
+        },
+        {
+          "n": 5,
+          "titulo": "CBF anuncia mudanças na estrutura da Seleção Brasileira",
+          "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQam9WREdQLTVTMVREaFFKUjhQTGhTTWFwUDhFb1YwZVQwaC1sLWxZbFJlUndjbl9IUldZNzMtcDVvUXVvTllTZTl4WHFHU3Zwdy0ya19lT1lHSVZiQktpbXI4NDd2R2pBVnJBQ0h0Q0ZwbktQekVFbXZDa2pzSlp5WGFQOGZmNDZ5SUhDU2dIYWdWa0diNnpQamZkU2F0bHRNYU05SkdSR0JjRkJ0eGtpdV9BMXUtdnBGTF81ZUpnUGUzQ0ZYQzNUX1VLZ3NtWk1QZzFWVzU4dXBGUXM?oc=5",
+          "dominio": "terra.com.br",
+          "data": "2026-12-07",
+          "trecho": "CBF anuncia mudanças na estrutura da Seleção Brasileira",
+          "completo": "",
+          "manchete": true
+        },
+        {
+          "n": 6,
+          "titulo": "Com saídas de Rodrigo Caetano e Juan, CBF inicia reformulação geral na seleção brasileira",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOYlZRYW1OanNiVGt2UU1uempWU0s1aUVVSDFqSDN0V0J1c0dmRjY3RW9JbjRfd0xFTy1TVDFzVDBBY2RxLURjNG5Kck5vdnhtQVhXVG1Vd2s2RDhuQ3lZMkdYblZEZC1GTGJOVlZVRmtVbEFYNm9FYmtDOVFFckZxQV9mMnhNVGJhbU1vWXRoakZHdDR5VEJkN2czZzlsYVlXS1ZSSnZFbkViY0VYYVloREk3Nk_SAcMBQVVfeXFMTUxvcnZCQmlpUzVOTkxJRXB5MTdySVBmMlBwRTZnNzVRLUxSRmJ1aXNWcnVtRHpIeDNTMzd0NEdETVhtSDRKeEZDa3owRDB3Tkw4VFJiZHlfclJwV2JGVTRNSjBLNDlzLTVfWjhiTUdmdENvbnBfTzY5NEZyRG5kZFNJWjcxR3JsRllnbC1uclgtVm9tYVJVWWtCM19fc0p0Tk1SWjZsRUN4MnBIb2JyTVpaajNfb0ZMaUlISFQ4akU0UXJZ?oc=5",
+          "dominio": "oglobo.globo.com",
+          "data": "2026-12-07",
+          "trecho": "Com saídas de Rodrigo Caetano e Juan, CBF inicia reformulação geral na seleção brasileira",
+          "completo": "",
+          "manchete": true
+        }
+      ],
+      "n": 2
+    },
+    {
+      "manchete": "Pentacampeão em 2002 é o novo executivo de futebol do Corinthians",
+      "veiculo": "Somos Fanáticos",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQSHYwR1BUUkxsWXhCWi1kQnYtdU9IYlF6ZlVnb29VLVJJc1JSYjRpbWpfS1JFei1temNUNV9NREhpN3QtOWU3akRBYVdrTXNvN1JidHdUUW9MbDhCdnpqQ2NFdDNLYzBMZTQ1UDN5ZGxVa2d1YVhvaE42QXBGMFlkYUNZcnM0X0FPV1VGc0NyYWlRdG91NGI5T1RDelNvUzc5Y2FYWml0dUxEZlU?oc=5",
+      "assunto": "Ricardinho é anunciado como novo executivo de futebol do Corinthians",
+      "editoria": "mercado da bola",
+      "nota": 8,
+      "violencia": false,
+      "checagem": {
+        "afirmacoes": [
+          {
+            "texto": "Ricardinho foi contratado como novo executivo de futebol do Corinthians.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              3,
+              4
+            ],
+            "independentes": 3,
+            "oficial": false,
+            "veiculos": [
+              "Estadão",
+              "clicrbs.com.br",
+              "ge"
+            ],
+            "reconhecidos": 3
+          },
+          {
+            "texto": "Ricardinho é pentacampeão mundial com a Seleção Brasileira em 2002.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              2,
+              3
+            ],
+            "independentes": 2,
+            "oficial": false,
+            "veiculos": [
+              "band.com.br",
+              "clicrbs.com.br"
+            ],
+            "reconhecidos": 2
+          },
+          {
+            "texto": "Ricardinho deixou a Globo para acertar com o Corinthians.",
+            "status": "FONTE ÚNICA",
+            "fontes": [
+              3
+            ],
+            "independentes": 1,
+            "oficial": false,
+            "veiculos": [
+              "clicrbs.com.br"
+            ],
+            "reconhecidos": 1
+          }
+        ],
+        "fato_central": "O pentacampeão mundial Ricardinho foi contratado para ser o novo executivo de futebol do Corinthians.",
+        "ressalvas": "",
+        "lados": "",
+        "data_do_fato": "07/12/2026",
+        "veredito": "PASSA",
+        "motivo": "O fato central está confirmado por múltiplas fontes e é recente.",
+        "ajustes": []
+      },
+      "fontes": [
+        {
+          "n": 1,
+          "titulo": "Ricardinho será o novo executivo de futebol do Corinthians",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPQzRwODJVMEtuZW1kazd5aVpqTUQ4STZQYkhFNk5taGowVXNCZGsxOVpkd2JENG1KMUxLUEJTWV9NaFVhLWhyOG1YYU0xUHJoZWJDUlp5ZDRZbnM2djJEQ1NyUzJGU0I5UkRwSUdkcW94NzRGQm1hWkZCeS1SQXlRVjJNYWpKSjVnRDY3aDZBUGk1UdIBlwFBVV95cUxOc2prTTQ0bVZVckVmYkRDaHBhdWRsWjZhblF1SjBuVUtMTWRDTElyTWpYSGhpX1hqV2VnNVN2eExSQXNPRVZ1YnFrUmFoM3JwaU80YW1WMVppUnl6UWdEUjB5M0tCSE16LTJNdjhueWFoYXVfLXZyNkxXa2I0VUZhb1R6Z3dZZWlqTzAzejNoVWZHV3hvSlpr?oc=5",
+          "dominio": "estadao.com.br",
+          "data": "2026-12-07",
+          "trecho": "Ricardinho será o novo executivo de futebol do Corinthians",
+          "completo": "",
+          "manchete": true
+        },
+        {
+          "n": 2,
+          "titulo": "Novo executivo, Ricardinho teve saída polêmica do Corinthians em 2002",
+          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPbjBaRWg0T0lyVFdwNUdVcFl2Y3lXYmJqR1M4dHlCSVFwOHl6MThsZ3JLa0U2UGJ5ZzlLNWozS2xiSVRITUpGLVhPMWlwQm9UZlUxTjlyVGJVS3pWLWY1ajRWTnctTk1QSG5Qd2FSTjFNaGdnc2oxQTgtNkZCVms3UHZiNk5DblRQb1hfVGMtejdHMDlReFhyWHdGaFBoWVlBaHhRcFBrTXVDYWJsclFTZDhQWkE1V2oycG9WQXBrUmJVVkhabWc?oc=5",
+          "dominio": "band.com.br",
+          "data": "2026-12-08",
+          "trecho": "Novo executivo, Ricardinho teve saída polêmica do Corinthians em 2002",
+          "completo": "",
+          "manchete": true
+        },
+        {
+          "n": 3,
+          "titulo": "Pentacampeão mundial com a Seleção deixa a Globo e acerta com o Corinthians",
+          "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxNdWdWWG5DdjdxTnM3SFkyZDBqSXV4S3N3dGdGdjNfZDJWM2ZRVjJ4NlhmTHVSQjJLa3BhNGJWQTVXR0FYTkJkM0JRRzBrSW5IbHRkT1lZSzBVZ0w3dHoyMlVOeWRjVGZHOUE3TEtlYkhYbENSemVaNU9xNjc3WDB3d0IxTXZsREhzREx2Y1N3Y0JLRVNkZ1pDekFaZkc3T0l1Z2swUUZoN1NjSGR6clRqOFpYa0o5ZG9yX0thMU94a3psWG5fVG80NmpsYVQ3TFF0aTVwV1VyanVtRnNfUWdTWEhlTHVTc3BadWpvSXVkanVxYzVsZnl5NW1qQjQ3YlQ4OTdaY0dB?oc=5",
+          "dominio": "gauchazh.clicrbs.com.br",
+          "data": "2026-12-08",
+          "trecho": "Pentacampeão mundial com a Seleção deixa a Globo e acerta com o Corinthians",
+          "completo": "",
+          "manchete": true
+        },
+        {
+          "n": 4,
+          "titulo": "Corinthians contrata Ricardinho para ser o novo executivo de futebol",
+          "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPdU9wczFqVXJrOTg3NkJsd0JJSEdwdnNuMGFWTmtOVm1rTFA2Q0F1ZUVNQUdLQWdvcmdMQU9iTGlnQnB1YTkwdXNLTktqRXRjaW1fMFg2RTBGN1ZOeWlWZlhnYmZYTU9iV3ZyN0ZvU3ROQVdCYVBmdVFYM3pGZEZFNE9CeVhnbXN0Q3FjMGlIckc0aFhwSzBmbDc2dmV1RDZnTUdjRTRxTkF5b0syMEdOZW5oSzY4Y3JVZVpzMnZCRDVIYUJIcVNZSEQ2cGUyM2xpUVdzU0FOWTh1TUwtUWxwNk1BMFNLd9IB5gFBVV95cUxPdU9wczFqVXJrOTg3NkJsd0JJSEdwdnNuMGFWTmtOVm1rTFA2Q0F1ZUVNQUdLQWdvcmdMQU9iTGlnQnB1YTkwdXNLTktqRXRjaW1fMFg2RTBGN1ZOeWlWZlhnYmZYTU9iV3ZyN0ZvU3ROQVdCYVBmdVFYM3pGZEZFNE9CeVhnbXN0Q3FjMGlIckc0aFhwSzBmbDc2dmV1RDZnTUdjRTRxTkF5b0syMEdOZW5oSzY4Y3JVZVpzMnZCRDVIYUJIcVNZSEQ2cGUyM2xpUVdzU0FOWTh1TUwtUWxwNk1BMFNLdw?oc=5",
+          "dominio": "ge.globo.com",
+          "data": "2026-12-07",
+          "trecho": "Corinthians contrata Ricardinho para ser o novo executivo de futebol",
+          "completo": "",
+          "manchete": true
+        }
+      ],
+      "n": 3
+    },
+    {
+      "manchete": "Flamengo lidera Ranking de Clubes da CBF, e Palmeiras assume segundo lugar",
+      "veiculo": "Jornal do Tocantins",
+      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNNFFCbmtZQklrY0JreXFCS1hFTXBqWWQ5NzBzUWVLWXdOR1VJenhMNURxdm5jcFEzbTFVZ1RmSUx1dEFJdVl5Wld0dUx4azN0Z3hGaC1Zd2xqeDVieFhpcU1hQVB5TDlsMVZSYzFtWWxPQU93SVotNFg0eVJWWFFZNnlGMG1NRVZ3eHMzcTE1R2M0cXNYR0trT1JRWkFaUHhsc2NPb2lnUGprZ2RSMExnTE51YVVoU3VvRTVmcTF0OUJHZVRTN0Vj?oc=5",
+      "assunto": "CBF atualiza Ranking Nacional de Clubes com Flamengo na liderança",
+      "editoria": "Brasileirão",
+      "nota": 7,
+      "violencia": false,
+      "checagem": {
+        "afirmacoes": [
+          {
+            "texto": "O Flamengo continua sendo o clube mais bem colocado do Brasil no Ranking Nacional dos Clubes (RNC) 2027 do futebol masculino, divulgado pela CBF.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2,
+              3,
+              4,
+              5
+            ],
+            "independentes": 3,
+            "oficial": false,
+            "veiculos": [
+              "UOL",
+              "ge",
+              "jornalopiniao.net",
+              "redeutv.com.br",
+              "espacodopovo.com.br"
+            ],
+            "reconhecidos": 2
+          },
+          {
+            "texto": "O Palmeiras assume o segundo lugar no ranking.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2,
+              3,
+              4,
+              5
+            ],
+            "independentes": 3,
+            "oficial": false,
+            "veiculos": [
+              "UOL",
+              "ge",
+              "jornalopiniao.net",
+              "redeutv.com.br",
+              "espacodopovo.com.br"
+            ],
+            "reconhecidos": 2
+          },
+          {
+            "texto": "O Vasco entra no Top-5.",
+            "status": "FONTE ÚNICA",
+            "fontes": [
+              2,
+              3
+            ],
+            "independentes": 1,
+            "oficial": false,
+            "veiculos": [
+              "ge",
+              "jornalopiniao.net"
+            ],
+            "reconhecidos": 1
+          },
+          {
+            "texto": "O São Paulo cai cinco posições.",
+            "status": "FONTE ÚNICA",
+            "fontes": [
+              5
+            ],
+            "independentes": 1,
+            "oficial": false,
+            "veiculos": [
+              "espacodopovo.com.br"
+            ],
+            "reconhecidos": 0
+          }
+        ],
+        "fato_central": "O Flamengo continua na liderança do Ranking Nacional de Clubes (RNC) 2027 da CBF, enquanto o Palmeiras assume a segunda colocação, segundo divulgação da entidade.",
+        "ressalvas": "Detalhes completos de todas as posições variam entre as manchetes.",
+        "lados": "",
+        "data_do_fato": "07/12/2026",
+        "veredito": "PASSA",
+        "motivo": "O fato central está amplamente confirmado por múltiplas matérias e fontes confiáveis dentro da data recente.",
+        "ajustes": [
+          "rebaixei \"O Vasco entra no Top-5.…\" (só 1 veículo independente, sem fonte oficial)"
+        ]
+      },
+      "fontes": [
+        {
+          "n": 1,
+          "titulo": "Flamengo lidera Ranking de Clubes da CBF, e Palmeiras assume segundo lugar",
+          "url": "https://www.uol.com.br/esporte/futebol/ultimas-noticias/2026/12/07/flamengo-lidera-ranking-de-clubes-da-cbf-palmeiras-vem-logo-atras.ghtm",
+          "dominio": "uol.com.br",
+          "data": "Mon, 07 Dec 2026 22:00:00 GMT",
+          "trecho": "O Flamengo continua sendo o clube mais bem colocado do Brasil no Ranking Nacional dos Clubes (RNC) 2027 do futebol masculino, divulgado pela CBF.",
+          "completo": "",
+          "manchete": false
+        },
+        {
+          "n": 2,
+          "titulo": "Ranking da CBF: Flamengo segue na liderança, Palmeiras assume 2º lugar e Vasco entra no Top-5",
+          "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPR0NfLXFNZktRMkItOVo5R0tnZmhZc3U2LVI0U25RaUs2SlJzejJaYWRjbGhESzFicFBZUlFxMHpLeHBOTlhrTkVWX3k5Z2szZFc4NTFGNDhidEpDM2c3MjRhZWZaMXNFb1BJMWYxcm8tT3d0UDhBa3ZGV2pvS2ZLcXhpY01La1ZPX0Vjczk3U3VkNnBfVzQ1bjNoS19kNzN0TGE1UTBlM3paUVBvamdVRVRzWFYyTHNHU3FwaktIcnYzZ1JEYWlLX3hYLUdyUzBQRTFfOHdhWElTWDBXaUxOOFNR0gHwAUFVX3lxTFBPa3pEUXprd19FN2NtOTNvNmYtV2otaUFOb0RtRFRuZnVmQkdMRGV0ZVE3NzZsa21wZ3BjWUxPc0hQNTdXSjdkWnliUFd1d3hOR2ZHVTYyWnQ3di1LOXR4OVlpVm1LZVlmZERLcEoybXZsRUtIZUo4OXJwQWVkWHdpY1JXMU1DcTFDazJ1NmJxZVhTM0QyN0JFaXh5aFliZ25aR0dLUHpYaDNvZjNmQ0dqWWZlZy1kUGRmRk9HWXE2RU1ZOFFnOVcwS01peE1JR2liRU1rbG04Y3lEMGJrRi1DX0NtaEJhekZQcUJvTmtGZA?oc=5",
+          "dominio": "ge.globo.com",
+          "data": "2026-12-07",
+          "trecho": "Ranking da CBF: Flamengo segue na liderança, Palmeiras assume 2º lugar e Vasco entra no Top-5",
+          "completo": "",
+          "manchete": true
+        },
+        {
+          "n": 3,
+          "titulo": "Ranking da CBF: Flamengo segue na liderança, Palmeiras assume 2º lugar e Vasco entra no Top-5",
+          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNUWU0ZU01UGdzUFZSRVQxZmo1MkhGVTJVNzdVa3d4WGJ4bUw1eE9GYU4wUGFWRUtWVEp0ODQ4TGhnWDNmZkpDcTdaYnhORThTMmR1NTRUaUJUSHFKVmN0WENFRVdXS05IRjNuY2tJN01ORXBOaXFRVFh2Z2Z4VWxoZWdHR3lrVHozM3dfc3k0S0ZQVF9yUW9QZmhSNFZmaE1oeExLVHlNQWhBYS13UEVsY2JLaThJcjN4blE?oc=5",
+          "dominio": "jornalopiniao.net",
+          "data": "2026-12-08",
+          "trecho": "Ranking da CBF: Flamengo segue na liderança, Palmeiras assume 2º lugar e Vasco entra no Top-5",
+          "completo": "",
+          "manchete": true
+        },
+        {
+          "n": 4,
+          "titulo": "Flamengo lidera Ranking de Clubes da CBF, e Palmeiras assume segundo lugar",
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxONVo0Z2pVaExBekQ1X2IwUGJYVm84M01WSTZHbEFZWHJzWmU1ZjdyazdIMm1PLVV2N3duRGY4VWZ3MldUOEkxTFZxS0pIckllNkxER2V0MXBUWW9XWE1KbWJJSlAwOHRONnNzVXNLdlM4aHNCaGpOeUVfUW4taVUyRlgxLWJBMDJoWDI4aklEY1luR2JVZzV2dWNBalU?oc=5",
+          "dominio": "redeutv.com.br",
+          "data": "2026-12-08",
+          "trecho": "Flamengo lidera Ranking de Clubes da CBF, e Palmeiras assume segundo lugar",
+          "completo": "",
+          "manchete": true
+        },
+        {
+          "n": 5,
+          "titulo": "Ranking da CBF 2027: Flamengo lidera, Palmeiras é segundo e São Paulo cai cinco posições",
+          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9pUnduVzZwUWMtaU5kb0NDblNrSnROeDlwbVZkSEF6TlZrQmw4V1Z4RTl3WEl5N2JraHAwbjNrV19VSmNZb3RlMkJMdm0xMEVSLV9yZkQtcFU4SDF0cnpzSDBSMlpMY2NibXMtdkJXMG9BMHVodFdvNWxDWQ?oc=5",
+          "dominio": "espacodopovo.com.br",
+          "data": "2026-12-08",
+          "trecho": "Ranking da CBF 2027: Flamengo lidera, Palmeiras é segundo e São Paulo cai cinco posições",
+          "completo": "",
+          "manchete": true
+        }
+      ],
+      "n": 4
+    }
+  ],
+  "noticias_fora": [
+    {
+      "manchete": "CBF divulga clubes classificados para a Copa do Brasil de 2027",
+      "veiculo": "Diário da Manhã",
+      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNVGo1R3J6b0RoOFphZGt0dGZ5T29ja0Z0MlBvLWxKYjVQRm9ucmMzQnpUU0VHbXp5U182TF9iNWRFT0djdnVrQkZ4OENqUEloVUpQLVFFMjVFelFaV1ZacF9tTUIzQ1g2T05JNk9KWVhTbzVYbjFKZUZERFNva096TUROVWo3eXRZdmg3Vk9DQllZT0dYSnlZT1JB?oc=5",
+      "assunto": "CBF oficializa clubes classificados para a Copa do Brasil",
+      "editoria": "copas",
+      "nota": 6,
+      "violencia": false,
+      "checagem": {
+        "afirmacoes": [
+          {
+            "texto": "A CBF divulgou os 128 clubes classificados e participantes da Copa do Brasil de 2027.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2,
+              3,
+              4,
+              5
+            ],
+            "independentes": 5,
+            "oficial": true,
+            "veiculos": [
+              "cbf.com.br",
+              "Terra",
+              "otempo.com.br",
+              "Metrópoles",
+              "dm.com.br"
+            ],
+            "reconhecidos": 4
+          },
+          {
+            "texto": "A competição terá equipes com diferentes fases de entrada, de acordo com os critérios estabelecidos pela entidade.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2
+            ],
+            "independentes": 2,
+            "oficial": true,
+            "veiculos": [
+              "cbf.com.br",
+              "Terra"
+            ],
+            "reconhecidos": 2
+          }
+        ],
+        "fato_central": "A CBF divulgou e definiu os 128 clubes classificados para a Copa do Brasil de 2027.",
+        "ressalvas": "A lista completa de todos os estados não foi detalhada no corpo das matérias fornecidas.",
+        "lados": "",
+        "data_do_fato": "08/12/2026",
+        "veredito": "PASSA",
+        "motivo": "O fato central está confirmado por múltiplas fontes oficiais e manchetes na data correta.",
+        "ajustes": []
+      },
+      "fontes": [
+        {
+          "n": 1,
+          "titulo": "Copa do Brasil 2027 terá 128 clubes; confira os participantes",
+          "url": "https://www.cbf.com.br/futebol-brasileiro/noticias/copa-brasil/a/copa-do-brasil-2027-tera-128-clubes-confira-os-participantes",
+          "dominio": "cbf.com.br",
+          "data": "Tue, 08 Dec 2026 00:00:00 GMT",
+          "trecho": "Competição terá equipes com diferentes fases de entrada, de acordo com os critérios estabelecidos pela entidade.",
+          "completo": "",
+          "manchete": false
+        },
+        {
+          "n": 2,
+          "titulo": "CBF define participantes da Copa do Brasil 2027; veja em qual fase seu time estreia",
+          "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxOeVNWVDNDWGZrVkFYendUZUtWWTdVM2ZTZEkxS2pmUmQtd2VuU1pSclR3N2J5aVUzQ2lBMXRRUVFOalFSNzhPbEZiSDc0aFFqY09nbmYwbE9WcjdEd09HN2JnYU1fUmMtQ0dXQUlpaTM3MF85N3BMdlhUUWxPcWRBaFRlTEdDQ0NJaWpvZk40UU9HNmk0blFGTkZEZnlxUkxXQmdLc0pZU0pDNEVNaFlQVlp5bUhsXzZzejRtR2UwdkFmSEpwQld6Y3lQYXE0WnNmRXRyNG1vbmlOZW1uOWVnalR3aXdGU0tXVjFaVXpnNzZQR0dC?oc=5",
+          "dominio": "terra.com.br",
+          "data": "2026-12-08",
+          "trecho": "CBF define participantes da Copa do Brasil 2027; veja em qual fase seu time estreia",
+          "completo": "",
+          "manchete": true
+        },
+        {
+          "n": 3,
+          "titulo": "CBF confirma os 128 clubes classificados para a Copa do Brasil de 2027; veja lista por estado",
+          "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQN1ZId3RaNi1NR25TMktJUVNBbnZkTlhvVl96OF9UY3AtNHE3Q0lLVjE5Z21KYWktYVhsNndPZVZsN25xeG9wMWZSaTVuZ3AyYXpCYlZlSHY3WmJOd3FuY1NrN1N2dzk4anh3SEJURy1ZSThvRDdCMjQ3Nmo3eEtoYzB3Y0JwUTU1MURLS1RwT3ZUQmJGLWRrQTJkYlFaSkJzcTUxLXZ2UjhMR0NsNHJ1VDdKQm5Na29zVy1oaDd6WDdfeWpOalpIdFRiNVBiX3Q2N2pyMzB4bDhVTzhTYlJwZmhjMEFJbE0?oc=5",
+          "dominio": "otempo.com.br",
+          "data": "2026-12-08",
+          "trecho": "CBF confirma os 128 clubes classificados para a Copa do Brasil de 2027; veja lista por estado",
+          "completo": "",
+          "manchete": true
+        },
+        {
+          "n": 4,
+          "titulo": "CBF confirma os 128 participantes da Copa do Brasil 2027; confira",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNVFJGX1lLTENmbG9iem5fMmJsWGhlRDFvcnd0Q0t0UVZzSU1VSC0tOTg3TS1vUXY4dExwSk1LdnRmeFZfUWJjaEpwX2dPbUM4Ny1XV2E1WmloeUFfa3dnQm1fS0dtdm9XYnphWWhnWHNJNWR6U3JyZUZNTUV0YVVQYWFodVg5NUl2UkhQUUZrOXVGaC04Y3FuZ1lIejJyLUFsR1E?oc=5",
+          "dominio": "metropoles.com",
+          "data": "2026-12-08",
+          "trecho": "CBF confirma os 128 participantes da Copa do Brasil 2027; confira",
+          "completo": "",
+          "manchete": true
+        },
+        {
+          "n": 5,
+          "titulo": "CBF divulga clubes classificados para a Copa do Brasil de 2027",
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNVGo1R3J6b0RoOFphZGt0dGZ5T29ja0Z0MlBvLWxKYjVQRm9ucmMzQnpUU0VHbXp5U182TF9iNWRFT0djdnVrQkZ4OENqUEloVUpQLVFFMjVFelFaV1ZacF9tTUIzQ1g2T05JNk9KWVhTbzVYbjFKZUZERFNva096TUROVWo3eXRZdmg3Vk9DQllZT0dYSnlZT1JB?oc=5",
+          "dominio": "dm.com.br",
+          "data": "2026-12-08",
+          "trecho": "CBF divulga clubes classificados para a Copa do Brasil de 2027",
+          "completo": "",
+          "manchete": true
+        }
+      ],
+      "n": 5
+    }
+  ],
+  "roteiro": {
+    "gancho_fala": "Messi confirma futuro para dois mil e vinte e sete.",
+    "gancho_tela": "Messi Fica Até 2027",
+    "cenas": [
+      {
+        "noticia": 1,
+        "fala": "Confirmado no futebol internacional. Lionel Messi anunciou que vai continuar jogando pelo Inter Miami na temporada de dois mil e vinte e sete. O astro argentino segue firme no futebol dos Estados Unidos.",
+        "tela": "Messi Fica No Inter Miami Em 2027",
+        "editoria": "futebol internacional",
+        "destaque": "2027",
+        "imagens": [
+          "soccer ball night stadium",
+          "football field lights"
+        ],
+        "imagem_ia": "a football resting on a green field under stadium lights at night",
+        "contexto": "permanência confirmada no futebol dos EUA",
+        "imagem_prompt": "soccer ball night stadium"
+      },
+      {
+        "noticia": 2,
+        "fala": "Na Seleção Brasileira, a CBF promoveu uma reformulação na diretoria para dois mil e vinte e sete. Rodrigo Caetano, Juan, Cícero Souza e Sérgio Dimas deixam os cargos. A entidade informou que não vai comentar a decisão.",
+        "tela": "CBF Reformula Diretoria Da Seleção",
+        "editoria": "seleção",
+        "destaque": "Reformulação",
+        "imagens": [
+          "empty bench football stadium",
+          "soccer stadium bench"
+        ],
+        "imagem_ia": "an empty bench near a football pitch in a large modern stadium",
+        "contexto": "saída de diretores da Seleção Brasileira",
+        "imagem_prompt": "empty bench football stadium"
+      },
+      {
+        "noticia": 3,
+        "fala": "No mercado da bola, o Corinthians anunciou seu novo homem forte do futebol. O pentacampeão mundial Ricardinho assume o cargo de executivo do clube.",
+        "tela": "Ricardinho É Executivo No Corinthians",
+        "editoria": "mercado da bola",
+        "destaque": "Pentacampeão",
+        "imagens": [
+          "tactical clipboard soccer",
+          "whistle grass field"
+        ],
+        "imagem_ia": "a tactical clipboard with a whistle lying on grass",
+        "contexto": "novo executivo de futebol do clube",
+        "imagem_prompt": "tactical clipboard soccer"
+      },
+      {
+        "noticia": 4,
+        "fala": "E tem ranking atualizado pela CBF. O Flamengo segue na liderança do Ranking Nacional de Clubes para dois mil e vinte e sete, enquanto o Palmeiras assumiu o segundo lugar.",
+        "tela": "Flamengo Lidera Ranking Da CBF 2027",
+        "editoria": "Brasileirão",
+        "destaque": "1º lugar",
+        "imagens": [
+          "stadium electronic scoreboard",
+          "empty stadium lights"
+        ],
+        "imagem_ia": "an illuminated electronic scoreboard in a huge empty stadium",
+        "contexto": "liderança no ranking nacional da CBF",
+        "imagem_prompt": "stadium electronic scoreboard"
+      }
+    ],
+    "titulo": "Inter Miami: Messi confirma futuro até 2027 | VARzeiro",
+    "descricao": "Giro da bola do VARzeiro com as principais notícias sobre a permanência de Messi no Inter Miami, reformulação na Seleção Brasileira e novidades no Corinthians.",
+    "pergunta": "O que achou das mudanças na Seleção Brasileira? 👇",
+    "hashtags": [
+      "intermiami",
+      "messi",
+      "selecaobrasileira",
+      "corinthians"
+    ],
+    "fechamento_fala": "Esse foi o giro da bola do VARzeiro. Amanhã tem mais: segue o canal.",
+    "fechamento_tela": "Amanhã tem *mais*",
+    "serie": "Giro da bola"
+  },
+  "duracao_estimada": 61,
+  "alertas": [],
+  "historico": [
+    {
+      "ts": "2026-12-08T13:29:46.814Z",
+      "acao": "criada"
+    },
+    {
+      "ts": "2026-12-08T13:44:56.127Z",
+      "acao": "ajuste: O revisor do canal achou estes problemas. Corrija TODOS, mudando só o texto (os fatos e as fontes não mudam):\n- revisor:"
+    },
+    {
+      "ts": "2026-12-08T13:45:01.034Z",
+      "acao": "revisor: aprovar depois de 1 correção(ões)"
+    },
+    {
+      "ts": "2026-12-08T13:45:04.387Z",
+      "acao": "aprovada"
+    },
+    {
+      "ts": "2026-12-08T13:45:04.387Z",
+      "acao": "aprovada pelo agente revisor"
+    }
+  ],
+  "descartes_edicao": 0,
+  "revisor": {
+    "modo": "sozinho",
+    "problemas": [],
+    "decisao": "aprovar",
+    "motivos": [],
+    "avisos": [],
+    "tentativas": 1,
+    "passos": [
+      "ajustar (1 problema)",
+      "aprovar"
+    ],
+    "em": "2026-12-08T13:45:01.034Z"
+  },
+  "versao": 2,
+  "telegram_msg": 61,
+  "mensagens": [
+    59,
+    60,
+    61
+  ],
+  "aprovada_em": "2026-12-08T13:45:04.387Z",
+  "producao_pedida": "2026-12-08T13:45:04.387Z"
+}
