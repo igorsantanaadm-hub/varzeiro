@@ -220,6 +220,13 @@ export class Central extends DurableObject {
       } catch (e) {
         console.log('disparo do agendamento falhou: ' + e.message + ' — tento de novo em 2 min');
         falhou = true;
+        // 08/12/2026: post agendado que não sai é o pior caso calado; avisa no máximo 1 vez a cada 6 h
+        if (agora - ((await st.get('agendada_avisada')) || 0) > 6 * 3600000) {
+          await st.put('agendada_avisada', agora);
+          await tg(this.env, 'sendMessage', { chat_id: String(this.env.TELEGRAM_CHAT_ID || '').trim(),
+            text: '⚠️ VARzeiro: chegou a hora de ' + vencidas.join(', ') + ', mas a recepção não conseguiu chamar o GitHub (' + String(e.message).slice(0, 200) + '). '
+              + 'Confira o ROBO_PAT e rode "Instalar a recepção"; até lá o post espera a rodada de 3 em 3 h.' }).catch(() => {});
+        }
       }
     }
     // largada: chama a "Pautas da edição" (se o giro desta edição já existe, o robô só confere e para)
@@ -232,6 +239,14 @@ export class Central extends DurableObject {
       } catch (e) {
         console.log('largada falhou: ' + e.message + ' — tento de novo em 2 min (vale por 30 min)');
         falhou = true;
+        // 08/12/2026: a largada falhava calada (nenhum repository_dispatch desde a instalação). Avisa 1 vez por largada.
+        if ((await st.get('largada_avisada')) !== largada) {
+          await st.put('largada_avisada', largada);
+          await tg(this.env, 'sendMessage', { chat_id: String(this.env.TELEGRAM_CHAT_ID || '').trim(),
+            text: '⚠️ VARzeiro: a recepção não conseguiu chamar o GitHub para montar a edição (' + String(e.message).slice(0, 200) + ').\n'
+              + 'Se for 401/403/404: o ROBO_PAT venceu ou não tem acesso ao varzeiro (Contents: Read and write). Gere outro, grave no GitHub e rode "Instalar a recepção". '
+              + 'Enquanto isso, o horário de reserva do GitHub tenta montar a edição.' }).catch(() => {});
+        }
       }
     }
     if (falhou) { await st.setAlarm(agora + 120000); return; }

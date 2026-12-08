@@ -67,3 +67,8 @@
 - Cartões: arbitragem vira tela sem foto (apito, número grande e frase-chave; roteiro ganhou o campo `contexto`). Cena de placar continua com o cartão de placar (não vira cartão de editoria). Revisor: numeração única pela posição no vídeo e não pede imagem para cartão.
 - Placar: a tela final diz "Fonte: ESPN" (ou "manchetes de 2 veículos"), não mais "checados em 2 veículos". 🕗 Agendar: botões das 3 edições (8h, 12h30, 23h50; novo callback `a4`).
 - Falta fazer à mão (opcional): segredos `CF_IMAGENS_ACCOUNT_ID` e `CF_IMAGENS_TOKEN` para separar a cota de imagens.
+
+## 08/12/2026 — a recepção nunca chamou o GitHub
+- Diagnóstico: desde a instalação, nenhuma rodada veio por `repository_dispatch` (largada, clique ou agendada). Tudo rodou pelos horários de reserva do GitHub, que atrasaram ou nem rodaram: sem giro em 07/12, V261206-1 não saiu às 12h30, sem placar às 8h de 08/12.
+- Causa mais provável: o `ROBO_PAT` gravado no Worker não tem acesso ao varzeiro (ou venceu). Correção: gerar outro (docs/meta.md, parte 2) e rodar "Instalar a recepção".
+- O Worker agora avisa no Telegram quando a largada (1 vez por largada) ou o agendado (no máximo 1 vez a cada 6 h) não consegue chamar o GitHub.
