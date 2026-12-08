@@ -1,7 +1,7 @@
 {
   "id": "V261208-1",
   "criada_em": "2026-12-08T13:29:46.814Z",
-  "status": "aprovada",
+  "status": "video_aprovado",
   "categoria": "giro",
   "edicao": {
     "nome": "dia",
@@ -669,6 +669,18 @@
     {
       "ts": "2026-12-08T13:45:04.387Z",
       "acao": "aprovada pelo agente revisor"
+    },
+    {
+      "ts": "2026-12-08T14:03:39.132Z",
+      "acao": "vídeo produzido"
+    },
+    {
+      "ts": "2026-12-08T14:03:39.135Z",
+      "acao": "vídeo aprovado"
+    },
+    {
+      "ts": "2026-12-08T14:03:39.136Z",
+      "acao": "vídeo aprovado pelo agente revisor"
     }
   ],
   "descartes_edicao": 0,
@@ -690,8 +702,145 @@
   "mensagens": [
     59,
     60,
-    61
+    61,
+    63
   ],
   "aprovada_em": "2026-12-08T13:45:04.387Z",
-  "producao_pedida": "2026-12-08T13:45:04.387Z"
+  "producao_pedida": "2026-12-08T13:45:04.387Z",
+  "video": {
+    "produzido_em": "2026-12-08T14:03:39.132Z",
+    "duracao": 60,
+    "tamanho_mb": 16.4,
+    "file_id": "BAACAgEAAxkDAAM_axgOOk9kW3pxRVMGGF-WnqTHtdIAAsgKAALPPsBEdVrz93TVTfc9BA",
+    "telegram_msg": 63,
+    "prompts": [
+      "soccer ball night stadium",
+      "football field lights",
+      "soccer ball night stadium",
+      "empty bench football stadium",
+      "soccer stadium bench",
+      "empty bench football stadium",
+      "tactical clipboard soccer",
+      "whistle grass field",
+      "stadium electronic scoreboard",
+      "empty stadium lights"
+    ],
+    "minutos_producao": 16.2,
+    "voz": "Gemini (Puck)",
+    "trilha": {
+      "arquivo": "propria-documentario.mp3",
+      "id": "propria-documentario",
+      "titulo": "Documentário — piano de feltro e cordas, sem bateria forte (80 bpm)",
+      "autor": "Robô Jararaca (ferramentas/compor.py)",
+      "licenca": "própria",
+      "fonte": "composta por código, sem amostras de terceiros; copiada do Jararaca (mesmo dono)",
+      "adicionada_em": "2026-11-24T00:00:00.000Z"
+    },
+    "problemas": [],
+    "versao": 1,
+    "imagens": [
+      [
+        {
+          "id": "pixabayv:147704",
+          "banco": "video",
+          "credito": "Pixabay / u_sajylqtz0q",
+          "ia": false,
+          "video": true,
+          "do_acervo": false
+        },
+        {
+          "id": "openverse:ec20d5a8-93d5-46f5-a54f-36bd973e360d",
+          "banco": "openverse",
+          "credito": "King.... / CC BY 2.0",
+          "ia": false,
+          "video": false,
+          "do_acervo": false
+        },
+        {
+          "id": "openverse:ed53c7b6-452c-45d2-a1c2-ff6ad6d0dbc7",
+          "banco": "openverse",
+          "credito": "See-ming Lee (SML) / CC BY 2.0",
+          "ia": false,
+          "video": false,
+          "do_acervo": false
+        }
+      ],
+      [
+        {
+          "id": "pixabayv:208387",
+          "banco": "video",
+          "credito": "Pixabay / ThomaLutfpv",
+          "ia": false,
+          "video": true,
+          "do_acervo": false
+        },
+        {
+          "id": "openverse:d30c1dd6-39be-4d59-84e1-1ba7c72422c4",
+          "banco": "openverse",
+          "credito": "martha_chapa95 / CC BY 2.0",
+          "ia": false,
+          "video": false,
+          "do_acervo": false
+        },
+        {
+          "id": "openverse:86df3027-431e-4b56-aee3-d337497178da",
+          "banco": "openverse",
+          "credito": "frielp / CC BY 2.0",
+          "ia": false,
+          "video": false,
+          "do_acervo": false
+        }
+      ],
+      [
+        {
+          "id": "pixabay:1015988",
+          "banco": "pixabay",
+          "credito": "Pixabay / Alexas_Fotos",
+          "ia": false,
+          "video": false,
+          "do_acervo": false
+        },
+        {
+          "id": "openverse:d8e75389-6a05-47f6-b125-632f97dba69a",
+          "banco": "openverse",
+          "credito": "flimdy / CC BY 2.0",
+          "ia": false,
+          "video": false,
+          "do_acervo": false
+        }
+      ],
+      [
+        {
+          "id": "pixabayv:239973",
+          "banco": "video",
+          "credito": "Pixabay / Valentin_Aleksandrov",
+          "ia": false,
+          "video": true,
+          "do_acervo": false
+        },
+        {
+          "id": "openverse:db13a7a6-af37-444f-b1f6-9c050d4196bf",
+          "banco": "openverse",
+          "credito": "markus spiske / CC0",
+          "ia": false,
+          "video": false,
+          "do_acervo": false
+        }
+      ]
+    ],
+    "creditos": [
+      "Pixabay / u_sajylqtz0q",
+      "King.... / CC BY 2.0",
+      "See-ming Lee (SML) / CC BY 2.0",
+      "Pixabay / ThomaLutfpv",
+      "martha_chapa95 / CC BY 2.0",
+      "frielp / CC BY 2.0",
+      "Pixabay / Alexas_Fotos",
+      "flimdy / CC BY 2.0",
+      "Pixabay / Valentin_Aleksandrov",
+      "markus spiske / CC0"
+    ],
+    "aprovado_em": "2026-12-08T14:03:39.135Z"
+  },
+  "revisor_agendar": "2026-12-08T14:03:39.136Z"
 }
