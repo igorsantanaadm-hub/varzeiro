@@ -1,7 +1,7 @@
 {
   "id": "V261206-1",
   "criada_em": "2026-12-06T15:30:03.146Z",
-  "status": "video_aprovado",
+  "status": "descartada",
   "categoria": "giro",
   "edicao": {
     "nome": "dia",
@@ -439,6 +439,10 @@
     {
       "ts": "2026-12-06T15:38:09.858Z",
       "acao": "tiktok agendado pelo Buffer"
+    },
+    {
+      "ts": "2026-12-09T14:40:00.000Z",
+      "acao": "descartada (09/12, pedido do Igor): notícia velha que não saiu no Instagram/Facebook; não publicar"
     }
   ],
   "descartes_edicao": 0,
