@@ -1,0 +1,647 @@
+{
+  "id": "V261209-1",
+  "criada_em": "2026-12-09T14:58:14.352Z",
+  "status": "aguardando",
+  "categoria": "giro",
+  "edicao": {
+    "nome": "dia",
+    "tipo": "giro",
+    "texto": "12:30",
+    "publicar_em": "2026-12-09T15:30:00.000Z"
+  },
+  "vence_em": "2026-12-10T00:58:14.352Z",
+  "tema": "Palmeiras enfrenta Toluca na estreia da Copa Intercontinental · Vasco recebe proposta de 10 milhões de euros por Andrey Fernandes · Seleção Sub-17 é eliminada nos pênaltis pela Itália no Mundial · Neymar lidera estatísticas do Brasileirão atuando em apenas 19 jogos",
+  "noticias": [
+    {
+      "manchete": "Palmeiras enfrenta o Toluca pela Copa Intercontinental valendo o 'Dérbi das Américas'",
+      "veiculo": "Terceiro Tempo",
+      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNeURtNTJCMHJwYmxhbnZHSHJXaGEzdGFMVlpYX1lVQ0pEUTRmNTNCRkZROURPS0dPQ01wcHVEdm9LbzlSWVJFTmpEb3RGUnZsSGlzQzNkNG03eWMtOUdzNjQ5d1NxV2oxeTYtY1R6b1F1bWFKU3FqQTA4TGl2QnZJdW8yak1VQWg2cVJtXzU2S2JsY1J4TzNYaDFaSFFVX2habU56RFFQTFc0dmtYWUUwUnk1LTVwRFNFOGdaVzJMZDBHVnc?oc=5",
+      "assunto": "Palmeiras enfrenta Toluca na estreia da Copa Intercontinental",
+      "editoria": "copas",
+      "nota": 8,
+      "violencia": false,
+      "checagem": {
+        "afirmacoes": [
+          {
+            "texto": "Palmeiras e Toluca se enfrentam pela Copa Intercontinental valendo o 'Dérbi das Américas' nesta quarta-feira.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2,
+              3
+            ],
+            "independentes": 3,
+            "oficial": false,
+            "veiculos": [
+              "tmc.com.br",
+              "UOL",
+              "Terra"
+            ],
+            "reconhecidos": 2
+          },
+          {
+            "texto": "O jogo vale vaga para a semifinal do Intercontinental.",
+            "status": "FONTE ÚNICA",
+            "fontes": [
+              1
+            ],
+            "independentes": 1,
+            "oficial": false,
+            "veiculos": [
+              "tmc.com.br"
+            ],
+            "reconhecidos": 0
+          }
+        ],
+        "fato_central": "Palmeiras e Toluca se enfrentam nesta quarta-feira pela Copa Intercontinental em partida válida pelo 'Dérbi das Américas'.",
+        "ressalvas": "A matéria do portal Terra apenas pergunta onde assistir, sem detalhar o local da partida.",
+        "lados": "",
+        "data_do_fato": "09/12/2026",
+        "veredito": "PASSA",
+        "motivo": "O fato central é recente, ocorreu na data de hoje e está confirmado por múltiplas matérias.",
+        "ajustes": []
+      },
+      "fontes": [
+        {
+          "n": 1,
+          "titulo": "Palmeiras e Toluca voltam a se enfrentar após 67 anos; veja retrospecto",
+          "url": "https://tmc.com.br/esporte/palmeiras-e-toluca-voltam-a-se-enfrentar-apos-67-anos-veja-retrospecto",
+          "dominio": "tmc.com.br",
+          "data": "Wed, 09 Dec 2026 10:00:00 GMT",
+          "trecho": "Equipes se encaram no Dérbi das Américas valendo vaga para a semifinal do Intercontinental. Confira na íntegra.",
+          "completo": "",
+          "manchete": false
+        },
+        {
+          "n": 2,
+          "titulo": "Palmeiras enfrenta o Toluca pela Copa Intercontinental valendo o 'Dérbi das Américas'",
+          "url": "https://terceirotempo.uol.com.br/noticias/palmeiras-enfrenta-o-toluca-pela-copa-intercontinental-valendo-o-derbi-das-americas",
+          "dominio": "terceirotempo.uol.com.br",
+          "data": "Wed, 09 Dec 2026 13:00:00 GMT",
+          "trecho": "Palmeiras enfrenta o Toluca pela Copa Intercontinental valendo o 'Dérbi das Américas' - Notícias - Terceiro Tempo.",
+          "completo": "",
+          "manchete": false
+        },
+        {
+          "n": 3,
+          "titulo": "Palmeiras x Toluca vai passar na Rede Globo? Confira onde assistir ao jogo pelo Intercontinental",
+          "url": "https://www.terra.com.br/esportes/palmeiras/palmeiras-x-toluca-vai-passar-na-rede-globo-confira-onde-assistir-ao-jogo-pelo-intercontinental,fbedfa67757c0352a86a829e74dc94a7fldqwxpq.html",
+          "dominio": "terra.com.br",
+          "data": "Wed, 09 Dec 2026 13:00:00 GMT",
+          "trecho": "O Palmeiras volta a campo nesta quarta-feira (9) para enfrentar o Toluca, do México, pela Copa",
+          "completo": "",
+          "manchete": false
+        }
+      ],
+      "n": 3
+    },
+    {
+      "manchete": "Vasco recebe proposta do Atlético de Madrid de 10 milhões de euros por Andrey Fernandes",
+      "veiculo": "NETVASCO",
+      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOX2NrSlRGb2hGRTNXTFVNNUx1SEVYLU0teUZsYmEySTFlZjcxUFFBeVlha0JjUnM3OHRJZVJOa0tCbjc1alptQ1JzZGkyNlFJcWFpbHk1OV9sa2lfdVFzU3h4djhQa2w5Y2Y4b0F2Zlh0VmQ1anFWRjNqMDZQTUdGUF9GcHdyZ1ZyOEd4bzM1bXpKT1ZqOFRtWU9ZaFFBaldIcHdSZHVWQ0h1VTR2SWZObzlaNnBhRzMweGp6VQ?oc=5",
+      "assunto": "Vasco recebe proposta de 10 milhões de euros por Andrey Fernandes",
+      "editoria": "mercado da bola",
+      "nota": 8,
+      "violencia": false,
+      "checagem": {
+        "afirmacoes": [
+          {
+            "texto": "O Vasco recebeu uma proposta do Atlético de Madrid pelo jogador Andrey Fernandes.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2,
+              3,
+              4
+            ],
+            "independentes": 4,
+            "oficial": false,
+            "veiculos": [
+              "ge",
+              "netvasco.com.br",
+              "supervasco.com",
+              "tufutbolero.com"
+            ],
+            "reconhecidos": 1
+          },
+          {
+            "texto": "A proposta do Atlético de Madrid é de 10 milhões de euros.",
+            "status": "FONTE ÚNICA",
+            "fontes": [
+              2
+            ],
+            "independentes": 1,
+            "oficial": false,
+            "veiculos": [
+              "netvasco.com.br"
+            ],
+            "reconhecidos": 0
+          },
+          {
+            "texto": "Andrey Fernandes é artilheiro do time sub-20 do Vasco.",
+            "status": "FONTE ÚNICA",
+            "fontes": [
+              1
+            ],
+            "independentes": 1,
+            "oficial": false,
+            "veiculos": [
+              "ge"
+            ],
+            "reconhecidos": 1
+          }
+        ],
+        "fato_central": "O Vasco recebeu uma proposta do Atlético de Madrid pelo jogador Andrey Fernandes.",
+        "ressalvas": "O valor exato de 10 milhões de euros consta apenas em uma fonte, e não há informações sobre aceite ou recusa do clube.",
+        "lados": "",
+        "data_do_fato": "09/12/2026",
+        "veredito": "PASSA",
+        "motivo": "O fato central do recebimento da proposta está confirmado por múltiplas fontes e a notícia é recente.",
+        "ajustes": []
+      },
+      "fontes": [
+        {
+          "n": 1,
+          "titulo": "Vasco recebe proposta do Atlético de Madrid por Andrey Fernandes, artilheiro do sub-20",
+          "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOMkJuSkVlTk5ZdzFtOGNCY0s1TG9ubXVoLVFNN0pfX0R1Y09VbkY4REpPaUs1bk1xM2RpM0pUbkR0cVJUeGk3NlkzbGVBUjFvTnZhV2JGYnI3Zk9yeFJtSUJ6WnY3NXFZZWM0bnlicFhBajNPaWZhX0JrVUd1UFktZHpQVGVHRFNHNEFFaDdzOVdFSlFpb2lzZmlzY3d2RW1Fc1hhcnRidzkzeWRtUFlVZjV1YWhmWm00YktUcU91dFg1bk9JblZ0ZHdib01FNmladkpPX1gyYXQ5NDVEZDRsQ2hTNVQxQdIB9AFBVV95cUxQMm9uWUV5TlNSRXJ0Y3AxSjFTSFBzejlvcENuWlBYWnZob05PbEN1b21tVGhFTHI0X2RlTmVhTklWUjFrbkNvZ2xsRVZVNWoyc3YtQmlUdEZnemJuZmsxcEtUWjljdWd0MXZQZGtlX2R4cXp5dlM5VXJOVTBiS3ZnN2FfSDNiSjFUTmVrZHN0MFl0Q2xId2FneU1yRUhvWm5OcklLWkhLNWhxSG5lTFRHU0V0VktiYVVsT1p1T251ZHNWODV5OVk1eXpRZUNmZjJqQlBhZVhEanBYRVhzLXlQSVptcXVYaDFUWTZSWEJRc2NxeE9K?oc=5",
+          "dominio": "ge.globo.com",
+          "data": "2026-12-09",
+          "trecho": "Vasco recebe proposta do Atlético de Madrid por Andrey Fernandes, artilheiro do sub-20",
+          "completo": "",
+          "manchete": true
+        },
+        {
+          "n": 2,
+          "titulo": "Vasco recebe proposta do Atlético de Madrid de 10 milhões de euros por Andrey Fernandes",
+          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOX2NrSlRGb2hGRTNXTFVNNUx1SEVYLU0teUZsYmEySTFlZjcxUFFBeVlha0JjUnM3OHRJZVJOa0tCbjc1alptQ1JzZGkyNlFJcWFpbHk1OV9sa2lfdVFzU3h4djhQa2w5Y2Y4b0F2Zlh0VmQ1anFWRjNqMDZQTUdGUF9GcHdyZ1ZyOEd4bzM1bXpKT1ZqOFRtWU9ZaFFBaldIcHdSZHVWQ0h1VTR2SWZObzlaNnBhRzMweGp6VQ?oc=5",
+          "dominio": "netvasco.com.br",
+          "data": "2026-12-09",
+          "trecho": "Vasco recebe proposta do Atlético de Madrid de 10 milhões de euros por Andrey Fernandes",
+          "completo": "",
+          "manchete": true
+        },
+        {
+          "n": 3,
+          "titulo": "Atlético de Madrid faz proposta por Andrey Fernandes, do Vasco",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNVngzNEpBaDlMazRPeEVlcW91SHhTWEZ2UHhLMHNnZE5ZcGIxSVJlQkNFZjh2NVRYTjNQTjhicmRhcEVMMjFYaWJGODlGcTNLNTFNeDlmbS1kdmdnem5XelFlYzV3N2hQSFdlYm5JaHR3U3hDMENHMDRrbjVYRmJPdGdhbXRQdjItOUUtNlMxSE5EdzlXTFAyWkw3QThERGh6R1Eta0RTZDJBOGFPdVHSAbABQVVfeXFMTWFOdTRLN1RHSHZFdVJvRWV6V1gydFEyeUIwZk9vVG05REFiMy1VU21HZ0F3WFE4SXZOaktSVVo2ZzJMUUtsZlk3QW9vYzRKYm9GSXN4dEVxNklQUW8zRTVSSTlzdW1fbGJ2U29rSWh3RmFiTjhyTHExRnRrWThwWVFzVGZvWFlqQS15UHpHSVJPeHppeXNhSWx6dU9MczhvSG9YTUZwNm05YkRsLW00X2M?oc=5",
+          "dominio": "supervasco.com",
+          "data": "2026-12-09",
+          "trecho": "Atlético de Madrid faz proposta por Andrey Fernandes, do Vasco",
+          "completo": "",
+          "manchete": true
+        },
+        {
+          "n": 4,
+          "titulo": "Atlético de Madrid oferece R$ 62 mi por Andrey Fernandes, do Vasco",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPMmY1eVotSXZOaXcxQTJZV1lxR0J2cWVWV245bzV6YWNGSTYxeUhTRjM4amkzQjVPeEtnLXdxd2RBNk5xelVnMnhRa2xOOFgxWExxekt0UlFnQm1tWmFUU3hmLTdqM1lJVWYxbkRxNGN1ZFI2ZVZjeVFqd1JUSWRNa3dmb0pjWEpQYXVlS3lNTWlvUi1OTndlblJucnAxdjNtc1pObWNGYjk?oc=5",
+          "dominio": "tufutbolero.com",
+          "data": "2026-12-09",
+          "trecho": "Atlético de Madrid oferece R$ 62 mi por Andrey Fernandes, do Vasco",
+          "completo": "",
+          "manchete": true
+        }
+      ],
+      "n": 1
+    },
+    {
+      "manchete": "Brasil domina a Itália, mas perde nos pênaltis e é eliminado do Mundial Sub-17 após campanha com cinco vitórias",
+      "veiculo": "Jornal Grande Bahia",
+      "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNZkt0akJab093bnROQ01yUmktT3Z3VUR4d0pBV2NabEtrZW8ybWtLczN3R0xEZWlNRWpmMFVFVERXT3JVQXdnYlZSaTNxV0szVm1CaTJtbjk0Z0RER3pfTm1jS2kyX0w5OHl1VkpIV1c5X3hfWEJiYVkwcnhhVUhGTVJ6THh4SlQtY3BHbkdGNmg4QlcxNXotVW1ldV9fNFJfVDU0YWl6ZUdXcEpwcEVfdHNKMDdRODdSZG1vbUkwRHBDZjVUS3FSbXhCeGpIY3FxRUl0MUYzaVJlRC1meHQxbmo4Um1ENUU?oc=5",
+      "assunto": "Seleção Sub-17 é eliminada nos pênaltis pela Itália no Mundial",
+      "editoria": "seleção",
+      "nota": 6,
+      "violencia": false,
+      "checagem": {
+        "afirmacoes": [
+          {
+            "texto": "A Seleção Brasileira Sub-17 foi eliminada da Copa do Mundo da categoria pela Itália nos pênaltis (3 a 2), após um empate sem gols no tempo regulamentar, em partida das quartas de final disputada em 7 de dezembro de 2026.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7
+            ],
+            "independentes": 7,
+            "oficial": true,
+            "veiculos": [
+              "cbf.com.br",
+              "jornaldaorla.com.br",
+              "jornalgrandebahia.com.br",
+              "Veja",
+              "365scores.com",
+              "tribunadonorte.com.br",
+              "ajn1.com.br"
+            ],
+            "reconhecidos": 2
+          },
+          {
+            "texto": "O Brasil encerrou sua campanha no Mundial com cinco vitórias em seis jogos, 13 gols marcados e apenas um sofrido.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2,
+              3
+            ],
+            "independentes": 3,
+            "oficial": true,
+            "veiculos": [
+              "cbf.com.br",
+              "jornaldaorla.com.br",
+              "jornalgrandebahia.com.br"
+            ],
+            "reconhecidos": 1
+          },
+          {
+            "texto": "A seleção italiana avançou para enfrentar a França nas semifinais na próxima quinta-feira (9).",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2
+            ],
+            "independentes": 2,
+            "oficial": true,
+            "veiculos": [
+              "cbf.com.br",
+              "jornaldaorla.com.br"
+            ],
+            "reconhecidos": 1
+          },
+          {
+            "texto": "O Brasil registrou 29 finalizações na partida, contra três da Itália.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2
+            ],
+            "independentes": 2,
+            "oficial": true,
+            "veiculos": [
+              "cbf.com.br",
+              "jornaldaorla.com.br"
+            ],
+            "reconhecidos": 1
+          }
+        ],
+        "fato_central": "A Seleção Brasileira Sub-17 foi eliminada do Mundial da categoria pela Itália nos pênaltis, por 3 a 2, após empate sem gols no tempo regulamentar, conforme divulgado pelas matérias.",
+        "ressalvas": "",
+        "lados": "",
+        "data_do_fato": "07/12/2026",
+        "veredito": "PASSA",
+        "motivo": "Fato central recente, amplamente confirmado por múltiplas fontes oficiais e jornalísticas sem contradições.",
+        "ajustes": []
+      },
+      "fontes": [
+        {
+          "n": 1,
+          "titulo": "Seleção Brasileira Sub-17 é superada pela Itália nos pênaltis e se despede do Mundial\n - Confederação Brasileira de Futebol",
+          "url": "https://www.cbf.com.br/selecao-brasileira/noticias/copa-mundo-sub17/a/selecao-brasileira-sub-17-e-superada-pela-italia-nos-penaltis-e-se-despede-do-mundial",
+          "dominio": "cbf.com.br",
+          "data": "Mon, 07 Dec 2026 16:31:01 GMT",
+          "trecho": "Seleção Brasileira Sub-17 é superada pela Itália nos pênaltis e se despede do Mundial Nelson Terme / CBF Apesar do amplo domínio nos 90 minutos, a Seleção Brasileira Masculina Sub-17 foi eliminada nos pênaltis para a Itália por 3 a 2, após um empate sem gols no tempo regulamentar. O Brasil se despede do Mundial com cinco vitórias em seis jogos, 13 gols marcados e apenas um sofrido. A Itália enfrentará a França nas semifinais na próxima quinta-feira (9). [...] No lance seguinte, em uma dividida, Eduardo Pape caiu na área e o árbitro assinalou pênalti. A Itália utilizou o recurso do desafio de vídeo e reverteu a decisão, poupando um amarelo por simulação para o brasileiro, que significaria expulsão do meia (que estaria suspenso em caso de classificação para as semifinais). [...] Veja também Copa do Mundo Sub-17 Image 7 Palavra do professor! Patetuci lamenta eliminação na Copa do Mundo Sub-",
+          "completo": "![Image 1](https://www.cbf.com.br/) ImprensaCredenciamentoCBF Media Center CBF Academy CNRD STJD BID Canal de Etica Portal de Governança A CBFSeleção BrasileiraFutebol BrasileiroCBF TVNotíciasIntegridade Notícias Principal Masculina Principal Feminina Base Masculina Sub 20Sub 17Sub 15 Base Feminina Sub 20Sub 17Sub 15 Feminina Futsal Futsal Olímpica Beach Soccer Torcedor Jogadores Imortais Jogos Inesquecíveis Canarinho eSeleção Brasileira Fotos Seleção Brasileira Seleção Brasileira Sub-17 é superada pela Itália nos pênaltis e se despede do Mundial Amarelinha dominou a partida, mas, após empate sem gols no tempo regulamentar, foi superada por 3 a 2 nas penalidades. Brasil encerra campanha com cinco vitórias em seis jogos Ouvir notícia 1x Image 2Assessoria CBF 07/12/2026 - 13h31 Atualizado há cerca de 11 horas Compartilhe: Image 3: Brasil emptaou no tempo normal, mas foi eliminado nos pênaltis para a Itália Brasil emptaou no tempo normal, mas foi eliminado nos pênaltis para a Itália Nelson Terme / CBF Apesar do amplo domínio nos 90 minutos, a Seleção Brasileira Masculina Sub-17 foi eliminada nos pênaltis para a Itália por 3 a 2, após um empate sem gols no tempo regulamentar. O Brasil se despede do Mundial com cinco vitórias em seis jogos, 13 gols marcados e apenas um sofrido. A Itália enfrentará a França nas semifinais na próxima quinta-feira (9). Brasil e Itália é um clássico independente da categoria. Assim sendo, o início da quarta de final foi de respeito e estudo entre as equipes, com os times obedecendo às características de suas respectivas escolas de futebol: a Seleção Brasileira valorizando a posse de bola e a Itália apostando em sua qualidade defensiva para suportar a pressão. Image 4 A Seleção buscou acelerar o jogo para abrir espaços na defesa italiana Créditos: Nelson Terme / CBF Com espaço reduzido, o Brasil subiu o bloco para pressionar a saída de bola italiana e progressivamente criar espaços. Os primeiros arremates vieram de chutes de longa distância, como o de Lucca Caramico, aos cinco minutos, ou em bolas mascadas, como na tentativa de Richard Wendel. A melhor chance da primeira etapa veio com um chute cruzado de Eduardo Conceição, que o goleiro Galliera mandou para escanteio. Após uma jogada ensaiada, Daniel Thuram tentou de cabeça e no rebote João Couto mandou por cima. Em outra jogada, Couto lançou na área buscando Pape, que se esforçou mas não alcançou a bola. Para a Itália, que se defendia com dez, restou resistir à pressão e buscar contra-ataques acionando o centroavante Perillo como pivô, mas a estratégia não rendeu lances de perigo. Image 5 O capitão do Brasil, Kauê Furquim, tenta se livrar da marcação italiana Créditos: Nelson Terme / CBF A Amarelinha voltou para a segunda etapa sem mudanças e mantendo a postura do período inicial. O artilheiro do Brasil na competição, Rodrigo Jr., levou perigo ao receber dentro da área, girar sobre a marcação e chutar, mas o goleiro da Itália fez a defesa. No lance seguinte, em uma dividida, Eduardo Pape caiu na área e o árbitro assinalou pênalti. A Itália utilizou o recurso do desafio de vídeo e reverteu a decisão, poupando um amarelo por simulação para o brasileiro, que significaria expulsão do meia (que estaria suspenso em caso de classificação para as semifinais). Minutos depois, foi a vez do técnico Carlos Eduardo Patetuci usar o recurso do desafio, pedindo revisão de uma possível falta sobre Eduardo Conceição dentro da área. O árbitro foi ao vídeo e considerou que o jogador brasileiro não tinha o domínio da bola no momento do contato. Image 6 A Amarelinha tentou furar a retranca italiana com bolas aéreas Créditos: Nelson Terme / CBF Em uma descida veloz pela direita, o lateral Marcos Pesseti cruzou e Rodrigo Jr. se esticou mas não conseguiu pegar. A bola sobrou à feição para Riquelme bater, mas o brasileiro mandou por cima do gol. O domínio brasileiro estava expresso também em números: à esta altura, a Amarelinha tinha 29 finalizações contra três da Itália. Ainda assim, a retranca funcionou e os italianos conseguiram levar a decisão para a marca da cal. Pênaltis O capitão Kauê Furquim foi quem abriu a série, mas parou na defesa de Galliera. Na vez da Itália, Werneck se agigantou e também defendeu a cobrança de Rigo. Na segunda rodada, Lucca Caramicco fez o seu e Casagrande empatou para a Itália. Em seguida, o zagueiro Daniel Silva buscou o ângulo, mas acabou acertando a trave. Mas Werneck manteve a Seleção viva ao defender o chute de Olivieri. Apesar de ter batido forte, João Couto parou na defesa do goleiro italiano na quarta rodada. E novamente Werneck apareceu na contenção, fazendo linda defesa na cobrança de Okon-Englster. Riquelme colocou o Brasil em vantagem na rodada final com uma cobrança de extrema categoria no canto esquerdo do goleiro. Perillo empatou a série mandando para as cobranças alternadas. O zagueiro Breno Sales parou mais uma vez em Galliera, que fez grande defesa. E Diallo bateu deslocando Werneck para classificar a Itáli",
+          "manchete": false
+        },
+        {
+          "n": 2,
+          "titulo": "Brasil é eliminado pela Itália nos pênaltis e dá adeus ao Mundial Sub-17 - Jornal da Orla",
+          "url": "https://jornaldaorla.com.br/noticias/brasil-e-eliminado-pela-italia-nos-penaltis-e-da-adeus-ao-mundial-sub-17",
+          "dominio": "jornaldaorla.com.br",
+          "data": "Mon, 07 Dec 2026 17:46:41 GMT",
+          "trecho": "Brasil é eliminado pela Itália nos pênaltis e dá adeus ao Mundial Sub-17 Neste texto 4 tópicos A Seleção Brasileira Sub-17 está fora do Mundial da categoria. Mesmo com amplo controle das ações durante o confronto das quartas de final, disputado nesta segunda-feira (7), a equipe comandada por Dudu Patetuci não conseguiu transformar a superioridade em gols e acabou eliminada pela Itália na disputa por pênaltis, por 3 a 2, depois de um empate sem gols no tempo regulamentar. [...] Com o resultado, o Brasil encerra sua campanha com cinco vitórias em seis partidas, 13 gols marcados e apenas um sofrido. Já a seleção italiana avançou à semifinal e terá a França como adversária na próxima quinta-feira (9). [...] Seleção brasileira aumenta pressão na etapa final A superioridade brasileira também apareceu nas estatísticas. Ao longo da partida, a Seleção chegou a registrar 29 finalizações, contra ap",
+          "completo": "Brasil é eliminado pela Itália nos pênaltis e dá adeus ao Mundial Sub-17 Mesmo com 29 finalizações contra três dos italianos, Amarelinha não conseguiu marcar e perdeu a disputa por 3 a 2 Neste texto 4 tópicos A Seleção Brasileira Sub-17 está fora do Mundial da categoria. Mesmo com amplo controle das ações durante o confronto das quartas de final, disputado nesta segunda-feira (7), a equipe comandada por Dudu Patetuci não conseguiu transformar a superioridade em gols e acabou eliminada pela Itália na disputa por pênaltis, por 3 a 2, depois de um empate sem gols no tempo regulamentar. Com o resultado, o Brasil encerra sua campanha com cinco vitórias em seis partidas , 13 gols marcados e apenas um sofrido. Já a seleção italiana avançou à semifinal e terá a França como adversária na próxima quinta-feira (9). Brasil pressiona, mas não consegue superar defesa italiana Desde o início, a equipe brasileira assumiu a iniciativa e procurou controlar a posse de bola, enquanto os italianos priorizaram a organização defensiva e as tentativas de contra-ataque. Diante dos espaços reduzidos, a Amarelinha adiantou suas linhas e aumentou a pressão sobre a saída de jogo adversária. As primeiras oportunidades surgiram em finalizações de média e longa distância. Lucca Caramico tentou aos cinco minutos, enquanto Richard Wendel também buscou o gol em uma jogada de bola dividida. A chance mais perigosa da etapa inicial foi construída por Eduardo Conceição, que finalizou cruzado e obrigou o goleiro Galliera a espalmar para escanteio. Na cobrança ensaiada, Daniel Thuram cabeceou, e João Couto aproveitou o rebote, mas mandou por cima da meta. A Itália encontrou dificuldades para avançar e concentrou seus esforços em conter as investidas brasileiras. Quando recuperava a bola, a equipe tentava acionar o centroavante Perillo para organizar os contra-ataques, sem conseguir criar oportunidades claras. Seleção brasileira aumenta pressão na etapa final O panorama não mudou após o intervalo. Sem alterações na formação, o Brasil manteve o controle territorial e voltou a ameaçar com Rodrigo Jr. O artilheiro da equipe no torneio recebeu dentro da área, girou sobre a marcação e finalizou, mas parou em mais uma intervenção do goleiro italiano. Na sequência, um lance na área gerou reclamação brasileira e levou à marcação de pênalti após a queda de Eduardo Pape em uma dividida. A Itália acionou o recurso de revisão por vídeo, e o árbitro voltou atrás na decisão. Com a revisão, o brasileiro também deixou de receber um cartão amarelo que resultaria em expulsão, conforme a situação disciplinar do jogador na partida. Pouco depois, foi a vez de Dudu Patetuci solicitar a revisão de um possível pênalti sobre Eduardo Conceição. Após analisar as imagens, o árbitro entendeu que o atacante não tinha o domínio da bola no momento do contato e manteve a decisão de não marcar a penalidade. O Brasil seguiu em busca do gol, inclusive com jogadas pelos lados do campo. Em uma delas, Marcos Pesseti avançou pela direita e cruzou para Rodrigo Jr., que não alcançou a bola. Na sequência, Riquelme recebeu em boas condições para finalizar, mas chutou por cima. A superioridade brasileira também apareceu nas estatísticas. Ao longo da partida, a Seleção chegou a registrar 29 finalizações, contra apenas três da Itália . Apesar da diferença, a equipe europeia conseguiu sustentar o empate até o encerramento do tempo regulamentar. Werneck defende três cobranças, mas Itália fica com a vaga A decisão foi para os pênaltis, em uma série marcada por defesas dos dois goleiros. Capitão brasileiro, Kauê Furquim abriu as cobranças, mas Galliera defendeu. Na sequência, Werneck também apareceu e impediu o gol de Rigo. Lucca Caramico converteu para o Brasil na segunda rodada, enquanto Casagrande marcou para os italianos. Na cobrança seguinte, Daniel Silva acertou a trave. Werneck manteve a equipe brasileira na disputa ao defender a tentativa de Olivieri. João Couto teve a oportunidade de colocar o Brasil em vantagem na quarta série, mas parou novamente em Galliera. Do outro lado, Werneck fez sua terceira defesa na disputa, desta vez na cobrança de Okon-Engstler. Na última rodada da série inicial, Riquelme marcou com uma finalização no canto esquerdo e colocou a Seleção em vantagem. Perillo, porém, converteu para a Itália e levou a disputa às cobranças alternadas. Breno Sales foi o primeiro brasileiro a bater na sequência, mas Galliera voltou a defender. Na cobrança decisiva, Diallo deslocou Werneck e garantiu a classificação italiana para a semifinal. Campanha brasileira no Mundial Sub-17 Apesar da eliminação, o Brasil deixa a competição com cinco resultados positivos em seis jogos. A equipe marcou 13 gols e sofreu apenas um ao longo do torneio, números que encerram a participação da Amarelinha antes da disputa por uma vaga na decisão. A Itália, por sua vez, segue na competição e terá pela frente a França na semifinal, marcada para quinta-feira (9). Últimas de Seleção Brasileira - Futebol Ingr",
+          "manchete": false
+        },
+        {
+          "n": 3,
+          "titulo": "Brasil domina a Itália, mas perde nos pênaltis e é eliminado do Mundial Sub-17 após campanha com cinco vitórias",
+          "url": "https://jornalgrandebahia.com.br/2026/12/brasil-domina-a-italia-mas-perde-nos-penaltis-e-e-eliminado-do-mundial-sub-17-apos-campanha-com-cinco-vitorias",
+          "dominio": "jornalgrandebahia.com.br",
+          "data": "Wed, 09 Dec 2026 11:00:00 GMT",
+          "trecho": "Brasil Sub-17 perde para a Itália nos pênaltis após empate sem gols e se despede do Mundial com cinco vitórias, 13 gols marcados e apenas um sofrido.",
+          "completo": "",
+          "manchete": false
+        },
+        {
+          "n": 4,
+          "titulo": "Brasil domina, mas perde para a Itália nos pênaltis e cai no Mundial sub-17",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQZElpcmh5UURaN3lManlIOUM3RWdiRnQ1LXg1bGEzS2w1azlfVUp1LXVjLURKRTdKc3FVY1FpcDRwZU5MOHVpWUpDUTRrczR0LWdWUnBobEhqaU9OUUIxdmdscjkxd0s0SmlZNHljTzBLZEhUVC1hUTF1MzFMeFF5OWtTck5fNmIwVW9vRUs5dXg4RHJNY0V2cHBJRXMtRlBRM3dyVjlUNWMxTTlZZ1E?oc=5",
+          "dominio": "veja.abril.com.br",
+          "data": "2026-12-07",
+          "trecho": "Brasil domina, mas perde para a Itália nos pênaltis e cai no Mundial sub-17",
+          "completo": "",
+          "manchete": true
+        },
+        {
+          "n": 5,
+          "titulo": "Brasil domina Itália, mas perde nos pênaltis e cai na Copa do Mundo Sub-17",
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNTXdxamJ5TnVfUm83VHZOc3JZYzllU05hSktwWFVCNEQzdUJmYVlBa2gxc3E3WGZaTmthd1ZMQ3JRRUtLdFo5a04wWS1UVHlMQmlzZW9WVGg2SUgyeVBZV0R3U3pLS2tkdVl5dWp6RTB2aWNVZ0J1VlcyMHhVNmNRV20xbzBGZ1B4NVNrWGRtUGtzUm1GZ256R3hnVQ?oc=5",
+          "dominio": "365scores.com",
+          "data": "2026-12-07",
+          "trecho": "Brasil domina Itália, mas perde nos pênaltis e cai na Copa do Mundo Sub-17",
+          "completo": "",
+          "manchete": true
+        },
+        {
+          "n": 6,
+          "titulo": "Brasil domina, mas cai nas penalidades diante da Itália no Mundial Sub-17",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPT01XMk83UW81S2JlSEdwSE8wdWdIbFQtTWRRLTFmelVtN1R0QURITlhBZVRHdWxIeUU5ZlN4LV8yaktjTG13M3M3U2h3ZXV2NmhneVQtSS11YTYzWlZuYTVGRVZac3NOQngwYV9sRnJ3QVI5NjY3eWJmVjFKZlVDSGZIc2pHbkIzWHpTVzZ1VnMxQ0hMZUJHSDdhMUZLa05SV0dTQ2pkbG9nR1BlbkFxVFp3?oc=5",
+          "dominio": "tribunadonorte.com.br",
+          "data": "2026-12-08",
+          "trecho": "Brasil domina, mas cai nas penalidades diante da Itália no Mundial Sub-17",
+          "completo": "",
+          "manchete": true
+        },
+        {
+          "n": 7,
+          "titulo": "Copa do Mundo Sub-17: após perder para Itália nos pênaltis, Seleção Brasileira Masculina é eliminada",
+          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNODVYcE1seUhkd292MUN6VTY3M3d3Q3JaOFZhRnhCMlN1ZGJEYWhCRE92dGRIWnlxY0RWLU56dXd2ZGdOdXI1enI2dk5PYlVpSDlmYjFmQVBRUzZacTdLSVE3MldYdlJ2NlFUN1ZKZkttRGdEay1kejlfVU5GWUZiQllhVTVuRVBBM082LWlFYTk0RHdNVFRHckpGRnVKakN5UkYyOHdlMWtLSlV3OE5DNHZZX2VCcTFjTk5Z?oc=5",
+          "dominio": "ajn1.com.br",
+          "data": "2026-12-07",
+          "trecho": "Copa do Mundo Sub-17: após perder para Itália nos pênaltis, Seleção Brasileira Masculina é eliminada",
+          "completo": "",
+          "manchete": true
+        }
+      ],
+      "n": 5
+    },
+    {
+      "manchete": "Aos 34, Neymar lidera estatística no Brasileirão jogando só 19 partidas | Diário do Grande ABC - Notícias e informações",
+      "veiculo": "Diário do Grande ABC",
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOdlNQWUZ2REl6ckp2bFk3RmpqZVFKU09ab3hmS0cweWlnejhMakhFclNVUVRaaS1jbVpfbzl2QUpfUkF1UURLWmlDcERZcDlzZjRRZ2pmMmZGanh2eEM2MDN2X2sxYXVnRjYtVm9jS212M3hHSzFYQWswZThXWmVyYVNjUWtuV2ZrOXJZSVVtcjVDdXJ6dlRub0wyM0NsTWo0YW04ZWthYmtyY0cyVFpyOQ?oc=5",
+      "assunto": "Neymar lidera estatísticas do Brasileirão atuando em apenas 19 jogos",
+      "editoria": "Brasileirão",
+      "nota": 8,
+      "violencia": false,
+      "checagem": {
+        "afirmacoes": [
+          {
+            "texto": "Neymar liderou uma estatística no Campeonato Brasileiro disputando 19 partidas pelo Santos.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2
+            ],
+            "independentes": 2,
+            "oficial": false,
+            "veiculos": [
+              "Terra",
+              "dgabc.com.br"
+            ],
+            "reconhecidos": 1
+          },
+          {
+            "texto": "A estatística em que Neymar ficou na liderança foi a de tentativas de drible, alcançando 62 tentativas.",
+            "status": "FONTE ÚNICA",
+            "fontes": [
+              1
+            ],
+            "independentes": 1,
+            "oficial": false,
+            "veiculos": [
+              "Terra"
+            ],
+            "reconhecidos": 1
+          }
+        ],
+        "fato_central": "Neymar terminou o Campeonato Brasileiro como líder em tentativas de drible, somando 62 tentativas em 19 jogos disputados pelo Santos.",
+        "ressalvas": "A liderança citada se refere a tentativas de drible, não a dribles certos ou outra estatística.",
+        "lados": "",
+        "data_do_fato": "09/12/2026",
+        "veredito": "PASSA",
+        "motivo": "O fato central está confirmado por matérias recentes publicadas em 09/12/2026.",
+        "ajustes": []
+      },
+      "fontes": [
+        {
+          "n": 1,
+          "titulo": "Neymar termina Brasileirão como líder em tentativas de drible",
+          "url": "https://www.terra.com.br/esportes/santos/neymar-termina-brasileirao-como-lider-em-tentativas-de-drible,8fdab683d7c004a36cae73c17a45186b9a5uyp6b.html",
+          "dominio": "terra.com.br",
+          "data": "Wed, 09 Dec 2026 13:00:00 GMT",
+          "trecho": "Atacante santista alcançou 62 tentativas em apenas 19 partidas com a camisa do Santos pelo Campeonato Brasileiro.",
+          "completo": "",
+          "manchete": false
+        },
+        {
+          "n": 2,
+          "titulo": "Aos 34, Neymar lidera estatística no Brasileirão jogando só 19 partidas | Diário do Grande ABC - Notícias e informações",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOdlNQWUZ2REl6ckp2bFk3RmpqZVFKU09ab3hmS0cweWlnejhMakhFclNVUVRaaS1jbVpfbzl2QUpfUkF1UURLWmlDcERZcDlzZjRRZ2pmMmZGanh2eEM2MDN2X2sxYXVnRjYtVm9jS212M3hHSzFYQWswZThXWmVyYVNjUWtuV2ZrOXJZSVVtcjVDdXJ6dlRub0wyM0NsTWo0YW04ZWthYmtyY0cyVFpyOQ?oc=5",
+          "dominio": "dgabc.com.br",
+          "data": "2026-12-09",
+          "trecho": "Aos 34, Neymar lidera estatística no Brasileirão jogando só 19 partidas | Diário do Grande ABC - Notícias e informações",
+          "completo": "",
+          "manchete": true
+        }
+      ],
+      "n": 2
+    }
+  ],
+  "noticias_fora": [
+    {
+      "manchete": "Supremo tribunal da Espanha confirma absolvição de Daniel Alves por condenação de agressão sexual",
+      "veiculo": "Estadão",
+      "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQVkVnUXR2OE1jdjNzTVRuRXpLeE90Ml9rWW5OU0xySWcyMEEydTdQbFpUMWNsWks1dFNWaElCZlZDczdYak1HbkUxZDNjZEI3QXl4LXg1cjRhTFdNWUNkY1FkNFdVdkpGVHMxalNxN190V0dnNlEyenU4MHVidXI0eTVLNG9sbUsxNTlTZVh1NXprN3hhM2ROTUJmNC1SZW5FTlBJN2JBbWdrQ3J1cGFocU1LdkR1Y29mZHVOYkQyak9HZGU1VVVQQ1hHRFBwWk1TdDV5MVUyUHByR3NZekRIZFF30gHnAUFVX3lxTE9Fem5pRDlVaUIybG5qVGZyUFlwVW8xWkxyTm8wdlJJN3NqRV9oYTZLOUJ1aEdtdXRpdE9hNjY0OHNsbGZIbnJQVENVenIwNVF6UmZjWmY4djZyLVlxekxDODk4VUNELVhvSXdhR3RYNDBxWkZ5Rzd6QzFURlVsTDZySmZDSldQcUVxMGtZVTVjeE5pdll4dXNhcU5sV2xBQUdabHB5N2NKNXdpSVpBSHk1cDc0Z21NTTNBanpKWlFUb3VLWTUwb1JVc3duMTFYbFhzS3hfMzJieENXMm1ablk0cU1BQnREZw?oc=5",
+      "assunto": "Justiça espanhola confirma absolvição de Daniel Alves em caso de agressão",
+      "editoria": "futebol internacional",
+      "nota": 8,
+      "violencia": true,
+      "checagem": {
+        "afirmacoes": [
+          {
+            "texto": "O supremo tribunal da Espanha confirmou a absolvição de Daniel Alves no caso de agressão sexual.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2,
+              3,
+              4,
+              5
+            ],
+            "independentes": 3,
+            "oficial": false,
+            "veiculos": [
+              "O Globo",
+              "Agência Brasil",
+              "InfoMoney",
+              "UOL",
+              "cartacapital.com.br"
+            ],
+            "reconhecidos": 5
+          },
+          {
+            "texto": "O tribunal concluiu que não havia provas suficientes para sustentar a condenação do ex-jogador.",
+            "status": "FONTE ÚNICA",
+            "fontes": [
+              1
+            ],
+            "independentes": 1,
+            "oficial": false,
+            "veiculos": [
+              "O Globo"
+            ],
+            "reconhecidos": 1
+          },
+          {
+            "texto": "O ex-jogador passou 14 meses em prisão preventiva.",
+            "status": "FONTE ÚNICA",
+            "fontes": [
+              1
+            ],
+            "independentes": 1,
+            "oficial": false,
+            "veiculos": [
+              "O Globo"
+            ],
+            "reconhecidos": 1
+          }
+        ],
+        "fato_central": "O supremo tribunal da Espanha confirmou a absolvição do ex-jogador Daniel Alves em caso de agressão sexual, segundo veículos de imprensa.",
+        "ressalvas": "",
+        "lados": "",
+        "data_do_fato": "09/12/2026",
+        "veredito": "PASSA",
+        "motivo": "O fato central está amplamente confirmado por múltiplas fontes e é recente.",
+        "ajustes": []
+      },
+      "fontes": [
+        {
+          "n": 1,
+          "titulo": "Supremo da Espanha confirma absolvição de Daniel Alves em caso ...",
+          "url": "https://oglobo.globo.com/esportes/noticia/2026/12/09/supremo-da-espanha-confirma-absolvicao-de-daniel-alves-em-caso-de-agressao-sexual.ghtml",
+          "dominio": "oglobo.globo.com",
+          "data": "Wed, 09 Dec 2026 12:00:00 GMT",
+          "trecho": "O Tribunal da Espanha concluiu que não havia provas suficientes para sustentar a condenação do ex-jogador, que passou 14 meses em prisão preventiva e foi",
+          "completo": "",
+          "manchete": false
+        },
+        {
+          "n": 2,
+          "titulo": "Suprema Corte espanhola confirma absolvição do ex-jogador Daniel Alves",
+          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQSWxaMDJsdjFMXzZOR1ZWck5OajhwQ1F6NzhDbmJkSkdoYTd6ZHRJRkVRdDlKd1R4Y1hzWWJRc2xJeU8tZDcxb1RoRzhxZUthWUllam5uWVBOY0pLbFBfREVWV1E1ZUtfaThBcDJVT2w1bGNhNW1Mb29QS0hzRUVQc1VLOVpjSWNaal9UM0tTbmN2dko3czQzQldSYjRBWWZjc3IyZmhuRlhORm1IeERYZlNibWpteWF0VDlDaF9iY1F0S3JVM2Rz?oc=5",
+          "dominio": "agenciabrasil.ebc.com.br",
+          "data": "2026-12-09",
+          "trecho": "Suprema Corte espanhola confirma absolvição do ex-jogador Daniel Alves",
+          "completo": "",
+          "manchete": true
+        },
+        {
+          "n": 3,
+          "titulo": "Supremo da Espanha confirma absolvição de Daniel Alves em caso de agressão sexual",
+          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOMkpJdEZYM08zazN2ZFo5V3FkSWdVajNyTG9fZFRhY2ZMbGc0ejl2SjhtN0JWd3daNjYtUzdyLW9MS3lBVXVtS0NXaDRBS2dUVm84dV9mQkNoYjdXRUFBOUpITlVQaHVlbnhsWmNxME82bEk1elVNQUJJM0tRcWxKLWdIRC1za25Fc0xFbTVPbjZxS0VSZFhvU2NHcVR5RXlLOWZXWkJCWmdadUVkZTZIaWxqT0NnbG5Y0gG-AUFVX3lxTE5XM0Exa0w5WUt0bVpVOHVxOVBBY0p2a3VuVm1YWE9kVVJTTWlVLXBmNXFHMGhmdVYyNmdjUEh5RFZTR0E2cVFPWjV3RDBEXzdnR003bmExRWo1WUhxVjdPMnVYdmkzejJEMXl4MDF3ZTZNRDV6MUV4N0JhcTVvSThvLWxXQ3BUZGlUTzNobi04MEJpQk1sal9GMW1BZWF2RFJweG1ZczdEUi1LZVhjUmkxZ2lnMzNKR1Qzc3d2NGc?oc=5",
+          "dominio": "infomoney.com.br",
+          "data": "2026-12-09",
+          "trecho": "Supremo da Espanha confirma absolvição de Daniel Alves em caso de agressão sexual",
+          "completo": "",
+          "manchete": true
+        },
+        {
+          "n": 4,
+          "titulo": "Justiça da Espanha confirma absolvição de Daniel Alves por condenação de agressão sexual",
+          "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPWV82QW1weFRQY2dJaTBNUGNTQnFpSHVFZWl6SHI0M25QQkIwdlRaWEQ3dk5KczBMVDhKNnd6X1RyTEktbUxqTlNGX05MSXFGaTluVlMydktxeEVNT0k5WjduWUo4V0FfNXJNMnZ0VjhUOUFUa3JpaDB0MTdGMXhuMEVJcEJ1Sjd1MDdHMzNpeksySUxsR3JObHhPYXlDekhIa2tyQUEzV1BtN01WeEhTbHNVT1IxUTd4NHJhYWZIMDF0T1JNVk1ZMjBtdUcwOVhfUzVvcW1xNzVGSVVmVjFGeHY3TmxfUEtXYkhUUEQ2bUM?oc=5",
+          "dominio": "uol.com.br",
+          "data": "2026-12-09",
+          "trecho": "Justiça da Espanha confirma absolvição de Daniel Alves por condenação de agressão sexual",
+          "completo": "",
+          "manchete": true
+        },
+        {
+          "n": 5,
+          "titulo": "Supremo da Espanha confirma absolvição de Daniel Alves em caso de estupro",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQaEhrVWlUOHdMdGR5LWtCMWN1Um5CR01weTkzOFIzQjBJVENEMmczQlhtSDBnVGhzYjJ1aF83NTRvTHRMM3dBV2tqVHdRMV9KMHcxMU90dGR3V1RKVERhRmQ2b3ZWTEJnMXQwX3ROYkhyd3lCZGR1b3ozcllZSjZ5Rnl4QmN6bWlZUXNtanpNU2NaWFdiTGNWaHo5cmE5TFdWSExLXzlhSjlvU1FXVmJycFRId2k?oc=5",
+          "dominio": "cartacapital.com.br",
+          "data": "2026-12-09",
+          "trecho": "Supremo da Espanha confirma absolvição de Daniel Alves em caso de estupro",
+          "completo": "",
+          "manchete": true
+        }
+      ],
+      "n": 4
+    }
+  ],
+  "roteiro": {
+    "gancho_fala": "Palmeiras em campo pela Copa Intercontinental nesta quarta.",
+    "gancho_tela": "Palmeiras na Intercontinental",
+    "cenas": [
+      {
+        "noticia": 3,
+        "fala": "Tem decisão na área! O Palmeiras encara o Toluca nesta quarta-feira pela Copa Intercontinental. O confronto vale o famoso Dérbi das Américas.",
+        "tela": "Palmeiras encara Toluca na Intercontinental",
+        "editoria": "copas",
+        "destaque": "Dérbi das Américas",
+        "imagens": [
+          "football stadium lights night",
+          "soccer field grass night"
+        ],
+        "imagem_ia": "A wide shot of a professional football stadium lit up at night, with green grass field and vibrant stadium lights.",
+        "contexto": "confronto decisivo pela Copa Intercontinental",
+        "imagem_prompt": "football stadium lights night"
+      },
+      {
+        "noticia": 1,
+        "fala": "No mercado da bola: o Vasco recebeu uma proposta do Atlético de Madrid pelo meia Andrey Fernandes. Os valores e a resposta do clube ainda não foram confirmados.",
+        "tela": "Vasco recebe proposta por Andrey",
+        "editoria": "mercado da bola",
+        "destaque": "Andrey Fernandes",
+        "imagens": [
+          "soccer ball grass stadium",
+          "football stadium bench"
+        ],
+        "imagem_ia": "A close-up of a leather football resting on white pitch lines in a stadium under floodlights.",
+        "contexto": "alvo de proposta do futebol espanhol",
+        "imagem_prompt": "soccer ball grass stadium"
+      },
+      {
+        "noticia": 5,
+        "fala": "E deu ruim na Seleção. O Brasil Sub-dezessete acabou eliminado da Copa do Mundo pela Itália nos pênaltis por três a dois, após zero a zero no tempo normal. O Brasil deu vinte e nove chutes no gol, mas a bola não entrou.",
+        "tela": "Brasil Sub-17 cai nos pênaltis",
+        "editoria": "seleção",
+        "destaque": "3 x 2",
+        "imagens": [
+          "penalty kick soccer goal",
+          "soccer ball inside net"
+        ],
+        "imagem_ia": "A goal net with a football inside it, seen from behind the goal post in a stadium.",
+        "contexto": "derrota nos pênaltis contra a Itália",
+        "imagem_prompt": "penalty kick soccer goal"
+      },
+      {
+        "noticia": 2,
+        "fala": "Pra fechar: Neymar terminou o Brasileirão como o líder em tentativas de drible. Foram sessenta e duas tentativas em dezenove partidas disputadas pelo Santos.",
+        "tela": "Neymar lidera tentativas de drible",
+        "editoria": "Brasileirão",
+        "destaque": "62 tentativas",
+        "imagens": [
+          "soccer cleat touching ball",
+          "footballer feet grass"
+        ],
+        "imagem_ia": "A football boot stepping on a soccer ball on a green grass pitch.",
+        "contexto": "de drible em 19 jogos no Brasileirão",
+        "imagem_prompt": "soccer cleat touching ball"
+      }
+    ],
+    "titulo": "Palmeiras na Intercontinental: Dérbi das Américas | VARzeiro",
+    "descricao": "O Palmeiras tem decisão pela Copa Intercontinental contra o Toluca. Confira também as movimentações do mercado e a Seleção Sub-17.",
+    "pergunta": "Quem leva a melhor no Dérbi das Américas? 👇",
+    "hashtags": [
+      "palmeiras",
+      "copaintercontinental",
+      "vasco",
+      "futebol"
+    ],
+    "fechamento_fala": "Esse foi o giro da bola do VARzeiro. Amanhã tem mais: segue o canal.",
+    "fechamento_tela": "Amanhã tem *mais*",
+    "serie": "Giro da bola"
+  },
+  "duracao_estimada": 57,
+  "alertas": [],
+  "historico": [
+    {
+      "ts": "2026-12-09T14:58:14.352Z",
+      "acao": "criada"
+    }
+  ]
+}
