@@ -72,3 +72,6 @@
 - Diagnóstico: desde a instalação, nenhuma rodada veio por `repository_dispatch` (largada, clique ou agendada). Tudo rodou pelos horários de reserva do GitHub, que atrasaram ou nem rodaram: sem giro em 07/12, V261206-1 não saiu às 12h30, sem placar às 8h de 08/12.
 - Causa mais provável: o `ROBO_PAT` gravado no Worker não tem acesso ao varzeiro (ou venceu). Correção: gerar outro (docs/meta.md, parte 2) e rodar "Instalar a recepção".
 - O Worker agora avisa no Telegram quando a largada (1 vez por largada) ou o agendado (no máximo 1 vez a cada 6 h) não consegue chamar o GitHub.
+
+## 09/12/2026 — vídeo aprovado à mão agora se agenda sozinho [motor]
+- No E Você? uma história aprovada pelo Igor nunca saiu: o robô esperava um 2º clique em "agendar". Com `revisor: sozinho`, o ✅ Aprovar vídeo agora marca `revisor_agendar` e o agendamento automático põe no horário da edição; os botões continuam para mudar. Editor desligado: nada muda. +1 teste.
