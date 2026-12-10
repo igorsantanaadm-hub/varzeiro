@@ -79,3 +79,8 @@
 ## 10/12/2026 — fechamento caiu com "pautas.proximoNumero is not a function" [motor]
 - O fechamento de 09/12 (rodada das 23h20) parou no passo "placar — fechamento": o `pautas.js` começava a rodar antes de exportar as funções, e o `placar.js`, que pede `proximoNumero` de volta ao `pautas.js` (require circular), achava a lista vazia.
 - Correção: em todos os robôs que rodam sozinhos (`pautas`, `cliques`, `producao`, `encomenda` e os outros), o `if (require.main === module)` agora fica depois do `module.exports`. 104 testes passam.
+
+## 10/12/2026 — giro do dia: gol do Mbappé sem imagem do gol e imagens repetindo [motor]
+- Revisão do V261210-1 (já no ar): a notícia 1 teve um único vídeo de banco genérico ("soccer ball net goal"), usado na abertura E na notícia 1; o clipe voltava ao começo em loop, então a mesma cena aparecia 2 a 3 vezes.
+- Correção: o vídeo de fundo continua de onde parou na tela anterior (`desde` em `animacao.linhaDoTempo`) e, se o clipe acabar, fica no último quadro (`visual.js → videos`), sem loop.
+- Imagem que combina: roteiro pede termos com a AÇÃO do fato (gol → bola na rede, chute, goleiro batido) e termos diferentes entre si; a conferência reprova estádio/gramado sozinhos em notícia de gol; o editor que assiste o vídeo reclama de imagem sem o lance e de imagem repetida. +1 verificação no teste.

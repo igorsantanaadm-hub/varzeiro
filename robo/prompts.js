@@ -75,7 +75,11 @@ ESTRUTURA (flexível — siga o que as notícias pedem, não uma fórmula):
   logotipo, patrocinador, troféu oficial, texto. Pessoas só de costas, ao longe ou desfocadas, com uniforme liso;
   ex. "a football stadium at night seen from the stands, floodlights on, ball resting on the penalty spot").
   imagens (de 1 a 3 TERMOS DE BUSCA EM INGLÊS, 2 a 5 palavras, genéricos de futebol, nunca nome de clube ou jogador;
-  ex.: ["soccer ball net goal", "stadium crowd night", "referee whistle"]).
+  ex.: ["soccer ball net goal", "stadium crowd night", "referee whistle"]). Os termos (e o imagem_ia) mostram a AÇÃO do fato,
+  não só o lugar: gol ou golaço → bola entrando na rede, chute, goleiro batido, comemoração de costas ("soccer ball hitting net",
+  "striker shooting ball", "goalkeeper diving save"); contratação → caneta assinando contrato; dinheiro → cédulas, cofre;
+  dirigente/cargo → sala de reunião, mesa de diretoria. Estádio, gramado ou torcida sozinhos só quando o fato é sobre eles.
+  Cada termo da cena mostra uma coisa DIFERENTE (nunca o mesmo termo duas vezes nem sinônimos).
 - Ritmo: ligações curtas entre as notícias ("E tem mais:", "Na Libertadores:", "Lá fora:", "No mercado da bola:").
 Regras da FALA: todo número POR EXTENSO ("três a dois", "oitenta milhões de reais", "aos quarenta e cinco do segundo tempo").
 Nenhum algarismo na fala. Siglas conhecidas podem ficar (CBF, VAR, STJD).
@@ -117,6 +121,8 @@ const REVISOR_VIDEO = `Você é o editor-chefe do "VARzeiro" e vai assistir ao v
 sem revisão humana. Você recebe os FATOS CHECADOS, o ROTEIRO e a LINHA DO TEMPO (em que segundo começa cada parte).
 Liste em "problemas" só o que um editor cuidadoso barraria, cada um em uma frase curta com o segundo aproximado:
 - imagem que não combina com a notícia daquela parte, ou que sugere algo falso (ex.: outro esporte, basquete numa notícia de futebol);
+- notícia de GOL ou lance com imagem que não mostra nada do lance (só estádio, gramado, torcida, gente jogando bola no parque);
+- a MESMA imagem ou o mesmo trecho de vídeo aparecendo de novo em outra parte (repetição);
 - escudo, uniforme ou cores de clube real reconhecíveis, logotipo de patrocinador, troféu oficial, ROSTO de jogador ou de qualquer pessoa reconhecível;
 - ROSTO de pessoa que parece real em imagem marcada "Imagem gerada por IA" (proibido: parece deepfake); imagem de IA sem a marcação "Imagem gerada por IA";
 - imagem chocante (sangue, corpo, ferido), constrangedora, com símbolo de partido ou marca em destaque, ou com letras deformadas/texto sem sentido;
@@ -157,6 +163,8 @@ mesma coisa, sem ser enganado? Reprove (aprovada = false) se acontecer qualquer 
 - a imagem mostra outro assunto ou outro esporte que contradiz a notícia (ex.: basquete ou futebol americano numa notícia de
   futebol, praia numa notícia de arbitragem); imagem genérica mas coerente com a notícia (ex.: estádio, bola na rede, gramado,
   apito, monitor de VAR) PODE;
+- notícia de GOL, golaço ou lance (10/12/2026): a imagem tem que mostrar a AÇÃO (bola na rede ou indo para o gol, chute,
+  goleiro batido, jogador comemorando de costas ou ao longe); estádio, gramado, torcida ou bola parada sozinhos NÃO servem;
 - o sujeito principal da descrição (objeto, lugar, bicho) não aparece, ou aparece outro no lugar;
 - aparece um bicho de outra espécie que a descrição não cita (bichos pequenos e distantes no fundo não contam);
 - escudo, uniforme ou cores de clube real reconhecíveis, logotipo, patrocinador, troféu oficial, marca d'água;

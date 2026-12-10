@@ -742,6 +742,9 @@ t('animação: segmentos viram cenas com tempo local, legendas e janelas de foto
   assert.deepStrictEqual(cenas[1].legendas.map(l => [l.inicio, l.fim]), [[0, 3], [3, 6], [6, 8]], 'tempo local da cena');
   assert.deepStrictEqual(cenas[1].fotos.map(f => [f.arquivo, f.inicio, f.fim]), [['a.jpg', 0, 3], ['b.jpg', 3, 8]], 'fotos iguais seguidas se juntam');
   assert.deepStrictEqual(cenas[2].fotos, []);
+  // a notícia 1 continua o que a abertura já mostrou (vídeo de fundo não recomeça do zero)
+  assert.deepStrictEqual(cenas[1].fotos.map(f => f.desde), [2, 0], 'a.jpg já passou 2 s na abertura');
+  assert.strictEqual(cenas[0].fotos[0].desde, 0);
   // quadros: somados dão o vídeo inteiro, sem escorregar do áudio
   const q = an.quadrosDasCenas(cenas, 24);
   assert.strictEqual(q.reduce((s, x) => s + x.quantos, 0), 12 * 24);

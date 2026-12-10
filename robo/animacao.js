@@ -30,8 +30,11 @@ function palavrasComTempo(texto, inicio, duracao) {
 
 // Junta os segmentos (legendas) em cenas, com tempos LOCAIS (0 = começo da cena).
 // fotoDe(seg) → { arquivo, credito } | null · dadosDe(seg) → dados da tela (tela, editoria, destaque, fonte…)
+// "desde" (10/12/2026): quanto da mesma imagem/vídeo já passou antes. A abertura usa o vídeo da notícia 1; sem isso a notícia 1
+// começava o clipe do zero e o Igor via a mesma cena duas vezes seguidas.
 function linhaDoTempo(segs, fotoDe, dadosDe) {
   const cenas = [];
+  const jaMostrado = new Map();   // arquivo → segundos já mostrados no vídeo
   let t = 0;
   for (const s of segs) {
     let cena = cenas[cenas.length - 1];
@@ -45,7 +48,9 @@ function linhaDoTempo(segs, fotoDe, dadosDe) {
     const ultima = cena.fotos[cena.fotos.length - 1];
     if (foto && foto.arquivo) {
       if (ultima && ultima.arquivo === foto.arquivo) ultima.fim = r3(local + s.duracao);
-      else cena.fotos.push({ arquivo: foto.arquivo, credito: foto.credito || '', ia: !!foto.ia, video: !!foto.video, inicio: r3(local), fim: r3(local + s.duracao) });
+      else cena.fotos.push({ arquivo: foto.arquivo, credito: foto.credito || '', ia: !!foto.ia, video: !!foto.video, inicio: r3(local), fim: r3(local + s.duracao),
+        desde: r3(jaMostrado.get(foto.arquivo) || 0) });
+      jaMostrado.set(foto.arquivo, (jaMostrado.get(foto.arquivo) || 0) + s.duracao);
     }
     cena.duracao = r3(cena.duracao + s.duracao);
     t += s.duracao;
