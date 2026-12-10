@@ -312,7 +312,8 @@
         ],
         "imagem_ia": "A soccer field seen from above, green grass, white lines under bright stadium lights",
         "contexto": "recursos da XP para amenizar crise",
-        "imagem_prompt": "soccer field grass"
+        "imagem_prompt": "soccer field grass",
+        "sem_imagem": true
       },
       {
         "noticia": 2,
@@ -367,6 +368,10 @@
     {
       "ts": "2026-12-10T13:49:36.315Z",
       "acao": "revisor: refazer vídeo (no vídeo: No segundo 26, a imagem mostra pessoas irreconhecíveis caminhando em um corredor público genérico, sem relação com futebol ou com a notícia.)"
+    },
+    {
+      "ts": "2026-12-10T13:56:07.146Z",
+      "acao": "revisor: refazer vídeo (no vídeo: No segundo 16, a imagem mostra uma área residencial genérica sem relação com o Corinthians ou futebol brasileiro.)"
     }
   ],
   "descartes_edicao": 0,
@@ -390,25 +395,25 @@
     70
   ],
   "aprovada_em": "2026-12-10T13:41:21.205Z",
-  "producao_pedida": "2026-12-10T13:49:36.315Z",
+  "producao_pedida": "2026-12-10T13:56:07.146Z",
   "revisor_video": {
-    "refeitos": 1,
+    "refeitos": 2,
     "motivos": [
-      "no vídeo: No segundo 26, a imagem mostra pessoas irreconhecíveis caminhando em um corredor público genérico, sem relação com futebol ou com a notícia."
+      "no vídeo: No segundo 16, a imagem mostra uma área residencial genérica sem relação com o Corinthians ou futebol brasileiro."
     ],
-    "trocas": [
-      {
-        "cena": 3,
-        "termos": "soccer manager suit boardroom meeting"
-      }
-    ],
-    "sem_imagem": []
+    "trocas": [],
+    "sem_imagem": [
+      2
+    ]
   },
   "imagens_refazer": [
-    2
+    2,
+    3
   ],
   "imagens_recusadas": [
     "pixabay:1853667",
-    "openverse:41f6cf5d-df1e-4d81-bc1a-65a1a62984f7"
+    "openverse:41f6cf5d-df1e-4d81-bc1a-65a1a62984f7",
+    "pixabayv:239973",
+    "wikimedia:File:Referee Whistle in Action.jpg"
   ]
 }
