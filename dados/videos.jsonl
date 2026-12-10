@@ -27,3 +27,5 @@
 {"video_id": "V261206-1", "data": "2026-12-09T14:40:00.000Z", "status": "descartado", "motivo": "notícia velha que não saiu no Instagram/Facebook (pedido do Igor)"}
 {"video_id":"V261210-1","data":"2026-12-10T14:03:55.869Z","status":"aguardando_aprovacao","categoria":"giro","duracao":32.666667,"gancho":"Golaço de Mbappé na Inglaterra.","titulo":"Real Madrid, Corinthians e Seleção | VARzeiro","cenas":3,"imagens":3,"minutos_producao":4.2,"trilha":"propria-pulso.mp3"}
 {"video_id":"V261210-1","data":"2026-12-10T14:03:55.872Z","status":"aprovado","titulo":"Real Madrid, Corinthians e Seleção | VARzeiro","duracao":32.666667,"edicao":"dia"}
+{"video_id":"V261210-1","data":"2026-12-10T14:48:56.550Z","status":"agendado","via":"buffer_api","rede":"youtube","publica_em":"2026-12-10T15:30:00.000Z","titulo":"Real Madrid, Corinthians e Seleção | VARzeiro"}
+{"video_id":"V261210-1","data":"2026-12-10T14:48:57.307Z","status":"agendado","via":"buffer_api","rede":"tiktok","publica_em":"2026-12-10T15:30:00.000Z","titulo":"Real Madrid, Corinthians e Seleção | VARzeiro"}
