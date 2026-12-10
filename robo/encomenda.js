@@ -77,7 +77,8 @@ async function montar() {
     const x = { id: 1, titulo: String(resp.manchete || pedido).trim().slice(0, 200), veiculo: 'pedido do Igor', link: '', data: agora.getTime() };
     e.manchete = x.titulo;
     c.log('→ ' + x.titulo);
-    if (r.naoENoticia(x.titulo)) barrar('parece não-notícia (palpite, aposta, vídeo de melhores momentos…), que o giro não aceita');
+    if (r.ehLance(x.titulo)) barrar('é sobre um lance ou golaço: sem a imagem do lance (direitos de transmissão) não dá para mostrar');
+    else if (r.naoENoticia(x.titulo)) barrar('parece não-notícia (palpite, aposta, vídeo de melhores momentos…), que o giro não aceita');
     else {
       passo = 'triagem';
       // os pedidos que já estão na fila contam como "já usados": o mesmo fato não entra 2 vezes

@@ -12,7 +12,8 @@ jogador ou técnico de time grande (confirmada), lesão de jogador importante, c
 Europa quando envolvem brasileiros ou jogo histórico.
 Nota média (5 a 7): resultados de jogos menores, bastidores com fato concreto, calendário e tabela.
 Nota 0: especulação sem fonte ("pode ser", "interessa", "sonda"), coluna de opinião, palpite, odds e casa de aposta,
-vídeo de melhores momentos sem fato novo, fofoca de vida pessoal de jogador, briga de torcida com detalhe mórbido,
+vídeo de melhores momentos sem fato novo, notícia cujo assunto é o LANCE em si (golaço, gol bonito, drible, defesa,
+"gol que correu o mundo": o canal não pode mostrar a imagem do lance; resultado do jogo e arbitragem/VAR continuam valendo), fofoca de vida pessoal de jogador, briga de torcida com detalhe mórbido,
 outros esportes (vôlei, F1, basquete…), futebol feminino, publicidade, promoção, manchete que não diz o fato.
 Se vierem ASSUNTOS JÁ USADOS, dê nota 0 para manchete sobre o mesmo fato, a não ser que traga um desdobramento novo e
 importante (nesse caso, deixe isso claro no "assunto").

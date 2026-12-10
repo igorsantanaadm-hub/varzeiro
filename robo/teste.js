@@ -200,6 +200,15 @@ t('coleta: coluna, horóscopo e publicidade nunca viram notícia', () => {
   assert.ok(!r.naoENoticia('Senado aprova reforma do setor elétrico'));
 });
 
+t('coleta: notícia de lance ou golaço sai (sem a imagem do lance não faz sentido); resultado e arbitragem ficam', () => {
+  for (const x of ['O golo sensacional de Kylian Mbappé', 'Golaço de Mbappé corre mundo', 'Veja o gol de bicicleta de Hulk',
+    'Goleiro faz defesa milagrosa no clássico', 'Drible de Neymar viraliza', 'Gol de placa no Maracanã'])
+    assert.ok(r.ehLance(x), x);
+  for (const x of ['Flamengo vence o Palmeiras por 2 a 1', 'VAR anula gol do Corinthians e árbitro explica',
+    'Corinthians consegue R$ 65 milhões da XP', 'Mbappé marca dois e Real Madrid vence o Arsenal'])
+    assert.ok(!r.ehLance(x), x);
+});
+
 t('sites: redes sociais não contam; .gov.br e .leg.br são oficiais; subdomínios contam como 1 veículo', () => {
   assert.ok(r.naoConta('pt.wikipedia.org') && r.naoConta('instagram.com') && !r.naoConta('g1.globo.com'));
   assert.ok(r.naoConta('bcharts.com.br', ['bcharts.com.br']));
