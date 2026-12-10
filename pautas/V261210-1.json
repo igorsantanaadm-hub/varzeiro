@@ -1,0 +1,391 @@
+{
+  "id": "V261210-1",
+  "criada_em": "2026-12-10T13:37:22.930Z",
+  "status": "aprovada",
+  "categoria": "giro",
+  "edicao": {
+    "nome": "dia",
+    "tipo": "giro",
+    "texto": "12:30",
+    "publicar_em": "2026-12-10T15:30:00.000Z"
+  },
+  "vence_em": "2026-12-10T23:37:22.930Z",
+  "tema": "Gol sensacional de Kylian Mbappe na Champions · Corinthians consegue R$ 65 milhoes da XP para crise · De saida da CBF, Rodrigo Caetano e procurado por gigante",
+  "noticias": [
+    {
+      "manchete": "O golo sensacional de Kylian Mbappé",
+      "veiculo": "UEFA.com",
+      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOTW94TDRuSEVJSU5vZzI1QkdDX3QxbjhXcFctVEN2Xy1vTlpHSGl5RmkxWWcyNU1BaWxOemhTbGFMTGlNZUJvWFNWSkYwLTUxRTNSZ0RMamtZSHlCZnhiM3Z1cmJjVU82WXJ2WUZnNXZKX01hbHZBTDN6V0lNbzNnWnFnei1FYVo1dFR3OHJTcm5lMGdoZ1pOcFJCUG1BTlhWWGpVU0F6VWs1N3FzWFQtLWZjWTEzV1NnSVBv?oc=5",
+      "assunto": "Gol sensacional de Kylian Mbappe na Champions",
+      "editoria": "futebol internacional",
+      "nota": 8,
+      "violencia": false,
+      "checagem": {
+        "afirmacoes": [
+          {
+            "texto": "Kylian Mbappé marcou um golo sensacional na visita do Real Madrid ao Arsenal.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              3,
+              4
+            ],
+            "independentes": 2,
+            "oficial": false,
+            "veiculos": [
+              "noticiasaominuto.com",
+              "goal.com",
+              "twaslnews.com"
+            ],
+            "reconhecidos": 1
+          },
+          {
+            "texto": "O golo fez com que Haaland não ficasse indiferente.",
+            "status": "FONTE ÚNICA",
+            "fontes": [
+              1
+            ],
+            "independentes": 1,
+            "oficial": false,
+            "veiculos": [
+              "noticiasaominuto.com"
+            ],
+            "reconhecidos": 0
+          },
+          {
+            "texto": "Ezri Konsa foi desfeito na jogada.",
+            "status": "FONTE ÚNICA",
+            "fontes": [
+              1
+            ],
+            "independentes": 1,
+            "oficial": false,
+            "veiculos": [
+              "noticiasaominuto.com"
+            ],
+            "reconhecidos": 0
+          }
+        ],
+        "fato_central": "Kylian Mbappé marcou um golo sensacional na visita do Real Madrid ao Arsenal.",
+        "ressalvas": "Detalhes sobre a reação de Haaland ou a participação de Ezri Konsa constam apenas em uma fonte.",
+        "lados": "",
+        "data_do_fato": "10/12/2026",
+        "veredito": "PASSA",
+        "motivo": "O fato central está confirmado por múltiplas fontes e é recente.",
+        "ajustes": []
+      },
+      "fontes": [
+        {
+          "n": 1,
+          "titulo": "\"Desfeito\". Golaço de Mbappé corre mundo e nem Haaland fica indiferente",
+          "url": "https://www.noticiasaominuto.com/desporto/3097113/desfeito-golaco-de-mbappe-deixou-ate-haaland-de-queixo-caido",
+          "dominio": "noticiasaominuto.com",
+          "data": "Thu, 10 Dec 2026 09:00:00 GMT",
+          "trecho": "Kylian Mbappé volta a estar nas bocas do mundo depois de assinar um golo sensacional na visita do Real Madrid ao Arsenal. Ezri Konsa foi \"desfeito\" e até levou",
+          "completo": "",
+          "manchete": false
+        },
+        {
+          "n": 2,
+          "titulo": "Kylian Mbappé na Champions League: recordes, estatísticas, a ...",
+          "url": "https://pt.uefa.com/uefachampionsleague/news/026f-13c03a4549f2-dded13db7755-1000--kylian-mbappe-na-champions-league-recordes-estatisticas-a-",
+          "dominio": "pt.uefa.com",
+          "data": "Thu, 10 Dec 2026 05:00:00 GMT",
+          "trecho": "Kylian Mbappé soma 78 golos em 104 jogos na UEFA Champions League, sendo uma das estrelas da prova desde que se deu a conhecer na época 2016/17 com o Mónaco. O",
+          "completo": "",
+          "manchete": false
+        },
+        {
+          "n": 3,
+          "titulo": "Técnico do Real Madrid, Jose Mourinho exalta gol 'incrível' de Kylian Mbappe após explorar o DNA do Arsenal em jogo de seis gols",
+          "url": "https://news.google.com/rss/articles/CBMikAJBVV95cUxPT2UxaG5uV0JkbXN6VzJBR3R2eUJVbDBlTktQZkE2YVd5ZjRJTXRINF9nZERkSjF0anRmLWJkandnNVBwWXl5QkVENmFQaWRJczR1WDdlUGFkUGlMQmRmZWI4RUx3aDRtc1VhUEE3Xy1LRUl1dWFvb1VRaFo4Q1VXMXBFMWQ2Q3pKRWg2QUx2dEJya2ZNdllqU1ZXTWlnMkJXSlNvWVFiWURPOVZ2MTB0RkhFTU9ZaDJkWlMybnlnajRxMHl3NENyVnRMa2EyeGV3SzFxZXNtSk5SNXlnYXNVbG9lTjJLR2ZuOVdPUGJBOEtSQjhEaS0tOUViOEtHRWFDM0FHZXhpQlFVWmFnWWpoMg?oc=5",
+          "dominio": "goal.com",
+          "data": "2026-12-10",
+          "trecho": "Técnico do Real Madrid, Jose Mourinho exalta gol 'incrível' de Kylian Mbappe após explorar o DNA do Arsenal em jogo de seis gols",
+          "completo": "",
+          "manchete": true
+        },
+        {
+          "n": 4,
+          "titulo": "Técnico do Real Madrid, Jose Mourinho exalta gol 'incrível' de Kylian Mbappe após explorar o DNA do Arsenal em jogo de seis gols",
+          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBJdVU1S3JnTkpBVFVLS1FZcnZYZUE0ZmJjdVMzNXVILWJzWEtZOG9oNU0xY2FWWFJNdEQ3cGRJWjZJYVB0SGtmRWRVRmVnVk9UX3Rj?oc=5",
+          "dominio": "twaslnews1.twaslnews.com",
+          "data": "2026-12-10",
+          "trecho": "Técnico do Real Madrid, Jose Mourinho exalta gol 'incrível' de Kylian Mbappe após explorar o DNA do Arsenal em jogo de seis gols",
+          "completo": "",
+          "manchete": true
+        }
+      ],
+      "n": 1
+    },
+    {
+      "manchete": "Corinthians consegue R$ 65 milhões da XP para amenizar crise financeira",
+      "veiculo": "Estadão",
+      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNcGl0aVQweUU0THVJTHgwX2lucTRwRzJCTDdjUWliUWJvZU1zc2J3UGNoNkNMM0JWRDZvdWN6S3FhQkVNMGNsSlgza1JHMjJ6cU1qQS1YdUdEQ3hKU09vS0gzOGljUFJVZVhDdUU1N1QxNm5yUTNQbFdtQWpWV3JmZGhCY2dVYlhIX21kWkZ1WUE0NmYwLXR1TXl5MFVtVVd1WWhNX1lOX3lzaktpWktaZXVHUXVEdGY0M0Y3dnZn0gHDAUFVX3lxTFByQmMwX3dEMXREZ0xCeWJEUGhWNThpSFlYOGV2N1BKM19CeXhUV2dvMmFkUTlXZVlWTzFFVGZ5UXAtSlZ2b0RaSjdzY2h6Y0JvX2ZQSVBvVDVSOGwyTXhhVXNaT0JwSHRac1hWNk5xaDI5YkU4M1hHeEc1Vm5JdldoQXJTby1PNU1IRjA0Q1lJLW9HYWJHaE9uTEdWMTR0NXlqWS14QU1FS2M1dlpsOFo5bHNGaXlUZWpUWjVPVzBlMUFoOA?oc=5",
+      "assunto": "Corinthians consegue R$ 65 milhoes da XP para crise",
+      "editoria": "Brasileirão",
+      "nota": 7,
+      "violencia": false,
+      "checagem": {
+        "afirmacoes": [
+          {
+            "texto": "O Corinthians conseguiu R$ 65 milhões da XP para amenizar sua crise financeira.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2
+            ],
+            "independentes": 2,
+            "oficial": false,
+            "veiculos": [
+              "Estadão",
+              "Terra"
+            ],
+            "reconhecidos": 2
+          }
+        ],
+        "fato_central": "O Corinthians conseguiu R$ 65 milhões da XP para amenizar crise financeira, segundo matérias recentes.",
+        "ressalvas": "Detalhes sobre a operação financeira específica não foram informados nas manchetes.",
+        "lados": "",
+        "data_do_fato": "10/12/2026",
+        "veredito": "PASSA",
+        "motivo": "O fato central está sustentado por fontes jornalísticas e é recente.",
+        "ajustes": []
+      },
+      "fontes": [
+        {
+          "n": 1,
+          "titulo": "Corinthians consegue R$ 65 milhões da XP para amenizar crise financeira",
+          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNcGl0aVQweUU0THVJTHgwX2lucTRwRzJCTDdjUWliUWJvZU1zc2J3UGNoNkNMM0JWRDZvdWN6S3FhQkVNMGNsSlgza1JHMjJ6cU1qQS1YdUdEQ3hKU09vS0gzOGljUFJVZVhDdUU1N1QxNm5yUTNQbFdtQWpWV3JmZGhCY2dVYlhIX21kWkZ1WUE0NmYwLXR1TXl5MFVtVVd1WWhNX1lOX3lzaktpWktaZXVHUXVEdGY0M0Y3dnZn0gHDAUFVX3lxTFByQmMwX3dEMXREZ0xCeWJEUGhWNThpSFlYOGV2N1BKM19CeXhUV2dvMmFkUTlXZVlWTzFFVGZ5UXAtSlZ2b0RaSjdzY2h6Y0JvX2ZQSVBvVDVSOGwyTXhhVXNaT0JwSHRac1hWNk5xaDI5YkU4M1hHeEc1Vm5JdldoQXJTby1PNU1IRjA0Q1lJLW9HYWJHaE9uTEdWMTR0NXlqWS14QU1FS2M1dlpsOFo5bHNGaXlUZWpUWjVPVzBlMUFoOA?oc=5",
+          "dominio": "estadao.com.br",
+          "data": "2026-12-10",
+          "trecho": "Corinthians consegue R$ 65 milhões da XP para amenizar crise financeira",
+          "completo": "",
+          "manchete": true
+        },
+        {
+          "n": 2,
+          "titulo": "Corinthians consegue antecipação milionária com empresa para resolver problemas primordiais",
+          "url": "https://news.google.com/rss/articles/CBMikAJBVV95cUxQWFFWX3FLZmxnNlZ5djRrSHI1Z3R3b2liTzVsbEtuaXE1LXA0N3JkYzdrcWR4Ny1OY201TWNSQ29IT1FlTDc0bjEwN19OOXkwSDJqSXdibXRkVWdqbkRaamplY1VYenU5bi15Sm1SVUJZMmw5MFdEbFptd2ZzTlFGbGtvMDk5QTNQSUZ6NHlaMWFtM0llN0QxOXJjeXRJUTBEb3NfSmY5cmRBTkhnazNTZGtxTTRhbEQzT2xENkxzaEhDN3RmWGpwaDU5U3ItX25LZkh5bnM0dUhOdUZsd3RCcFQ3LWVuYTQ3NUpNd0JuaG5qNDVfZ3AyQmV5dmNsQzUyNVlCM1ZxLUhYcWlBSnU0Rg?oc=5",
+          "dominio": "terra.com.br",
+          "data": "2026-12-10",
+          "trecho": "Corinthians consegue antecipação milionária com empresa para resolver problemas primordiais",
+          "completo": "",
+          "manchete": true
+        }
+      ],
+      "n": 3
+    },
+    {
+      "manchete": "De saída da CBF, Rodrigo Caetano é procurado por gigante do Brasil para assumir direção de futebol",
+      "veiculo": "ESPN Brasil",
+      "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNNzVkVEs0VHVFUWZ5WGdlYUUzdUQ0c3c1QWRmbHNiREZYbGc3NFlzaXFpZkJyZTNDNFYzRDBZdUl5b0lYeWJjNzhoUTBFcERwWFNQSGlicm42Ql9tYkhURnVxQmdNcmxIZ2FQVEppSmEydUpJRF8tUFJDQUNPNWNDR0p6SWxnZGI0VzBNd3p3YmZxZkZud3NoODlfSXhINEpVVFMyYUhvRWstRWpKMjN0NnNSN2FncDI0WlI4QThWX2VmMlVvOVRrenROYy1GWUozTl9BQ0dYS2k?oc=5",
+      "assunto": "De saida da CBF, Rodrigo Caetano e procurado por gigante",
+      "editoria": "seleção",
+      "nota": 8,
+      "violencia": false,
+      "checagem": {
+        "afirmacoes": [
+          {
+            "texto": "Rodrigo Caetano foi procurado pelo Atlético-MG para assumir a direção de futebol do clube.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2,
+              3
+            ],
+            "independentes": 3,
+            "oficial": false,
+            "veiculos": [
+              "ESPN",
+              "itatiaia.com.br",
+              "ig.com.br"
+            ],
+            "reconhecidos": 1
+          },
+          {
+            "texto": "O Atlético-MG busca um profissional para o lugar de Paulo Bracks para o ano de 2027.",
+            "status": "FONTE ÚNICA",
+            "fontes": [
+              2,
+              3
+            ],
+            "independentes": 2,
+            "oficial": false,
+            "veiculos": [
+              "itatiaia.com.br",
+              "ig.com.br"
+            ],
+            "reconhecidos": 0
+          },
+          {
+            "texto": "Rodrigo Caetano está de saída da CBF.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2,
+              3
+            ],
+            "independentes": 3,
+            "oficial": false,
+            "veiculos": [
+              "ESPN",
+              "itatiaia.com.br",
+              "ig.com.br"
+            ],
+            "reconhecidos": 1
+          }
+        ],
+        "fato_central": "Rodrigo Caetano, de saída da CBF, foi procurado pelo Atlético-MG para assumir a direção de futebol do clube em 2027.",
+        "ressalvas": "Trata-se de uma sondagem ou contato inicial, não de contratação fechada.",
+        "lados": "",
+        "data_do_fato": "09/12/2026",
+        "veredito": "PASSA",
+        "motivo": "O fato central está devidamente confirmado por múltiplas fontes e é recente.",
+        "ajustes": [
+          "rebaixei \"O Atlético-MG busca um profissional para o lugar d…\" (só 0 veículo reconhecido entre itatiaia.com.br, ig.com.br)"
+        ]
+      },
+      "fontes": [
+        {
+          "n": 1,
+          "titulo": "Rodrigo Caetano é procurado pelo Atlético-MG para assumir direção de ...",
+          "url": "https://www.espn.com.br/futebol/atletico-mg/artigo/_/id/17622111/atletico-mg-rodrigo-caetano-saida-cbf-procurado-para-assumir-direcao-futebol",
+          "dominio": "espn.com.br",
+          "data": "Thu, 10 Dec 2026 01:00:00 GMT",
+          "trecho": "De saída da CBF, Rodrigo Caetano é procurado por gigante do Brasil para assumir direção de futebol play André consegue liminar na Justiça para rescindir com",
+          "completo": "",
+          "manchete": false
+        },
+        {
+          "n": 2,
+          "titulo": "Atlético faz contato inicial com Rodrigo Caetano, alvo para vaga de Paulo ...",
+          "url": "https://www.itatiaia.com.br/esportes/futebol/futebol-nacional/futebol-mineiro/atletico/atletico-faz-contato-inicial-com-rodrigo-caetano-alvo-para-vaga-de-paulo-bracks",
+          "dominio": "itatiaia.com.br",
+          "data": "Wed, 09 Dec 2026 21:00:00 GMT",
+          "trecho": "De saída da CBF, Rodrigo Caetano foi procurado pelo Atlético para comandar o futebol do clube em 2027. O clube tem interesse no profissional para o lugar de",
+          "completo": "",
+          "manchete": false
+        },
+        {
+          "n": 3,
+          "titulo": "Atlético procura Rodrigo Caetano para substituir Paulo Bracks",
+          "url": "https://esporte.ig.com.br/parceiros/jogada10/2026-12-09/atletico-procura-rodrigo-caetano-para-substituir-paulo-bracks.html",
+          "dominio": "esporte.ig.com.br",
+          "data": "Wed, 09 Dec 2026 23:00:00 GMT",
+          "trecho": "Clube mineiro busca entendimento inicial com ex-diretor da CBF para assumir o futebol em 2027 e também avalia o nome de Marcelo Paz.",
+          "completo": "",
+          "manchete": false
+        }
+      ],
+      "n": 2
+    }
+  ],
+  "noticias_fora": [],
+  "roteiro": {
+    "gancho_fala": "Golaço de Mbappé na Inglaterra.",
+    "gancho_tela": "Golaço de Mbappé",
+    "cenas": [
+      {
+        "noticia": 1,
+        "fala": "Golaço de Kylian Mbappé na visita do Real Madrid ao Arsenal. O atacante marcou um lance sensacional na partida.",
+        "tela": "Golaço de Mbappé contra o Arsenal",
+        "editoria": "futebol internacional",
+        "destaque": "Golaço",
+        "imagens": [
+          "soccer ball net goal",
+          "stadium crowd night"
+        ],
+        "imagem_ia": "A football stadium at night seen from the stands, floodlights on, ball resting on the penalty spot",
+        "contexto": "visita do Real Madrid ao Arsenal",
+        "imagem_prompt": "soccer ball net goal"
+      },
+      {
+        "noticia": 3,
+        "fala": "No mercado da bola: o Corinthians conseguiu sessenta e cinco milhões de reais da XP para amenizar a crise financeira.",
+        "tela": "Corinthians capta sessenta e cinco milhões",
+        "editoria": "Brasileirão",
+        "destaque": "R$ 65 mi",
+        "imagens": [
+          "soccer field grass",
+          "referee whistle"
+        ],
+        "imagem_ia": "A soccer field seen from above, green grass, white lines under bright stadium lights",
+        "contexto": "recursos da XP para amenizar crise",
+        "imagem_prompt": "soccer field grass"
+      },
+      {
+        "noticia": 2,
+        "fala": "E na Seleção: Rodrigo Caetano está de saída da CBF e foi procurado pelo Atlético Mineiro para assumir a direção de futebol em dois mil e vinte e sete.",
+        "tela": "Rodrigo Caetano procurado",
+        "editoria": "seleção",
+        "destaque": "Busca no mercado",
+        "imagens": [
+          "coach sideline tactics",
+          "stadium tunnel view"
+        ],
+        "imagem_ia": "A coach standing on the touchline of a football pitch, blurred background, stadium lights",
+        "contexto": "contato inicial para a diretoria",
+        "imagem_prompt": "coach sideline tactics"
+      }
+    ],
+    "titulo": "Real Madrid, Corinthians e Seleção | VARzeiro",
+    "descricao": "Confira os destaques do futebol internacional, do mercado da bola e da Seleção no giro rápido do VARzeiro.",
+    "pergunta": "Qual foi o melhor lance do dia? 👇",
+    "hashtags": [
+      "futebol",
+      "realmadrid",
+      "corinthians",
+      "selecaobrasileira"
+    ],
+    "fechamento_fala": "Esse foi o giro da bola do VARzeiro. Amanhã tem mais: segue o canal.",
+    "fechamento_tela": "Amanhã tem *mais*",
+    "serie": "Giro da bola"
+  },
+  "duracao_estimada": 36,
+  "alertas": [],
+  "historico": [
+    {
+      "ts": "2026-12-10T13:37:22.930Z",
+      "acao": "criada"
+    },
+    {
+      "ts": "2026-12-10T13:41:13.627Z",
+      "acao": "ajuste: O revisor do canal achou estes problemas. Corrija TODOS, mudando só o texto (os fatos e as fontes não mudam):\n- detalhe "
+    },
+    {
+      "ts": "2026-12-10T13:41:19.000Z",
+      "acao": "revisor: aprovar depois de 1 correção(ões)"
+    },
+    {
+      "ts": "2026-12-10T13:41:21.205Z",
+      "acao": "aprovada"
+    },
+    {
+      "ts": "2026-12-10T13:41:21.206Z",
+      "acao": "aprovada pelo agente revisor"
+    }
+  ],
+  "descartes_edicao": 0,
+  "revisor": {
+    "modo": "sozinho",
+    "problemas": [],
+    "decisao": "aprovar",
+    "motivos": [],
+    "avisos": [],
+    "tentativas": 1,
+    "passos": [
+      "ajustar (1 problema)",
+      "aprovar"
+    ],
+    "em": "2026-12-10T13:41:19.000Z"
+  },
+  "versao": 2,
+  "telegram_msg": 70,
+  "mensagens": [
+    69,
+    70
+  ],
+  "aprovada_em": "2026-12-10T13:41:21.205Z",
+  "producao_pedida": "2026-12-10T13:41:21.205Z"
+}
