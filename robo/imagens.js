@@ -7,6 +7,7 @@
 const fs = require('fs');
 const path = require('path');
 const c = require('./comum');
+const cotas = require('./cotas');   // anota o gasto da cota grátis em dados/cotas.json (a Central lê)
 
 const MODELO = '@cf/black-forest-labs/flux-1-schnell';
 // estilo fixo acrescentado pelo código: foto de jornal, composição vertical (a imagem quadrada é cortada para a tela cheia)
@@ -74,11 +75,14 @@ async function gerarImagem(prompt, destino, { seed, passos } = {}) {
       const j = await r.json();
       const b64 = j.result && j.result.image;
       if (!b64) throw new Error('Cloudflare: resposta sem imagem');
+      cotas.contar('imagens', cotas.neuronsFlux(passos), cotas.apelido('cloudflare', cf.conta));   // vigia de riscos (10/12)
       fs.mkdirSync(path.dirname(destino), { recursive: true });
       fs.writeFileSync(destino, Buffer.from(b64, 'base64'));
       return destino;
     }
-    ultimo = 'HTTP ' + r.status + ' ' + String(await r.text()).slice(0, 200);
+    const texto = String(await r.text());
+    ultimo = 'HTTP ' + r.status + ' ' + texto.slice(0, 200);
+    if (r.status === 429 && cotas.ehCotaDiariaCloudflare(texto)) cotas.esgotou('imagens', cotas.apelido('cloudflare', cf.conta));
     if (r.status === 401 || r.status === 403) throw new Error('Cloudflare: ' + ultimo + ' → confira os segredos ' + cf.segredos);
     if (r.status === 429) throw new Error('Cloudflare: ' + ultimo + ' → acabou a cota grátis de imagens (volta em até 24 h)');
     await c.dormir(5000 * t);
