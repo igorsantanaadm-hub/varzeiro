@@ -194,6 +194,7 @@ async function wikimedia(termo) {
 async function pixabay(termo) {
   const r = await c.buscar('https://pixabay.com/api/?key=' + process.env.PIXABAY_API_KEY + '&q=' + encodeURIComponent(termo) +
     '&image_type=photo&safesearch=true&per_page=30', {}, 30000);
+  require('./cotas').contar('pixabay', 1, require('./cotas').apelido('pixabay', process.env.PIXABAY_API_KEY));   // vigia de riscos (10/12)
   if (!r.ok) throw new Error('Pixabay HTTP ' + r.status);
   return ((await r.json()).hits || []).filter(x => fotoServe(x.tags || '', termo))
     .map(f => ({ id: 'pixabay:' + f.id, banco: 'pixabay', tipo: 'foto', url: f.largeImageURL || f.webformatURL, miniatura: f.webformatURL || f.largeImageURL,
@@ -210,6 +211,7 @@ function escolherArquivoDeVideo(arquivos, maxMB = 25) {
 async function pixabayVideo(termo) {
   const r = await c.buscar('https://pixabay.com/api/videos/?key=' + process.env.PIXABAY_API_KEY + '&q=' + encodeURIComponent(termo) +
     '&video_type=film&safesearch=true&per_page=30', {}, 30000);
+  require('./cotas').contar('pixabay', 1, require('./cotas').apelido('pixabay', process.env.PIXABAY_API_KEY));   // vigia de riscos (10/12)
   if (!r.ok) throw new Error('Pixabay vídeos HTTP ' + r.status);
   const lista = [];
   for (const h of ((await r.json()).hits || []).filter(x => x.duration >= 5 && fotoServe(x.tags || '', termo))) {
