@@ -13,7 +13,7 @@ com o Jararaca e o Sabia Não? tudo o que usa a mesma conta ou a mesma chave. Es
 | Kokoro (voz reserva) | grátis | roda no servidor do Actions (modelo em cache) | — | 24/11/2026 |
 | **Tavily** (busca das matérias) | grátis | **1.000 créditos/mês por conta** | 1 a 2 créditos por notícia checada, até 10 por edição ≈ **300 a 500/mês**; em dia fraco as rodadas extras checam até +16 (01/12/2026) | 24/11/2026 |
 | **GitHub Actions** | grátis (repo **público**: sem limite de minutos) | **2.000 min/mês por conta, somando todos os robôs** | pautas ~4 min × 2, produção ~6 min × 2, cliques ~1 min × ~12, segurança 8/dia ≈ **900 a 1.200 min/mês** | 24/11/2026 |
-| Pexels / Pixabay (fotos) | grátis, mesmas chaves do Jararaca | Pexels: 200 pedidos/hora; Pixabay: 100 por minuto | ~5 a 10 por vídeo | 24/11/2026 |
+| Pixabay (fotos e vídeos) | grátis, mesma chave do Jararaca | 100 pedidos por minuto (Pexels: API fechada para cadastro; não usar nem sugerir, só se reabrir) | ~5 a 10 por vídeo | 24/11/2026 |
 | Google News e feeds RSS | grátis, sem chave | o Google recusa muitos pedidos juntos (por isso o robô espera 1,5 s entre os feeds) | 12 feeds × 2 | 24/11/2026 |
 | Meta Graph API (Reels) | grátis, app do Jararaca | 50 publicações por 24 h por conta | 2 por dia | 24/11/2026 |
 | Cloudflare Workers (recepção) | grátis, mesma conta | 100 mil chamadas/dia | algumas dezenas | 24/11/2026 |
