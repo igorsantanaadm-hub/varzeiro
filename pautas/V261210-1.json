@@ -321,12 +321,11 @@
         "editoria": "seleção",
         "destaque": "Busca no mercado",
         "imagens": [
-          "coach sideline tactics",
-          "stadium tunnel view"
+          "soccer manager suit boardroom meeting"
         ],
-        "imagem_ia": "A coach standing on the touchline of a football pitch, blurred background, stadium lights",
+        "imagem_ia": "soccer manager suit boardroom meeting",
         "contexto": "contato inicial para a diretoria",
-        "imagem_prompt": "coach sideline tactics"
+        "imagem_prompt": "soccer manager suit boardroom meeting"
       }
     ],
     "titulo": "Real Madrid, Corinthians e Seleção | VARzeiro",
@@ -364,6 +363,10 @@
     {
       "ts": "2026-12-10T13:41:21.206Z",
       "acao": "aprovada pelo agente revisor"
+    },
+    {
+      "ts": "2026-12-10T13:49:36.315Z",
+      "acao": "revisor: refazer vídeo (no vídeo: No segundo 26, a imagem mostra pessoas irreconhecíveis caminhando em um corredor público genérico, sem relação com futebol ou com a notícia.)"
     }
   ],
   "descartes_edicao": 0,
@@ -387,5 +390,25 @@
     70
   ],
   "aprovada_em": "2026-12-10T13:41:21.205Z",
-  "producao_pedida": "2026-12-10T13:41:21.205Z"
+  "producao_pedida": "2026-12-10T13:49:36.315Z",
+  "revisor_video": {
+    "refeitos": 1,
+    "motivos": [
+      "no vídeo: No segundo 26, a imagem mostra pessoas irreconhecíveis caminhando em um corredor público genérico, sem relação com futebol ou com a notícia."
+    ],
+    "trocas": [
+      {
+        "cena": 3,
+        "termos": "soccer manager suit boardroom meeting"
+      }
+    ],
+    "sem_imagem": []
+  },
+  "imagens_refazer": [
+    2
+  ],
+  "imagens_recusadas": [
+    "pixabay:1853667",
+    "openverse:41f6cf5d-df1e-4d81-bc1a-65a1a62984f7"
+  ]
 }
