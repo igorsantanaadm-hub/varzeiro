@@ -113,8 +113,10 @@ async function coletar(agora = new Date()) {
   return { gravadas, erros };
 }
 
+module.exports = { coletar, diaBR, jaGravadas, numero, canalYoutube, idCanalYoutube, ARQ };
+
+// roda só depois de exportar: assim um módulo que pede este de volta (require circular) já acha as funções
 if (require.main === module) {
   coletar().then(r => { if (!r.gravadas.length && r.erros.length) throw new Error(r.erros.join('; ')); })
     .catch(async e => { await c.avisarErro('seguidores', e); process.exit(1); });
 }
-module.exports = { coletar, diaBR, jaGravadas, numero, canalYoutube, idCanalYoutube, ARQ };

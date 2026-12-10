@@ -575,6 +575,8 @@ async function principal() {
   }
 }
 
-if (require.main === module) principal();
 module.exports = { entregar, redeDeSeguranca, pendencias, validadeHoras, arrumarRoteiro, separarNoticias, principal, coletar, formatarPauta, escrever, revisar, refazerRoteiro, assuntosUsados, proximoNumero, ordemDeChecagem, jaTemGiro, blocoNoticias,
   lerPautas, triagem, pesquisarNoticia, checar, noticiaAprovada, lerEncomendas, separarEncomendas, salvarEncomenda, destinoDasEncomendas, obrigatorias, faltandoNoGiro };
+
+// roda só depois de exportar: assim um módulo que pede este de volta (require circular) já acha as funções
+if (require.main === module) principal();

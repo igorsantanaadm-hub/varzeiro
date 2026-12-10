@@ -150,8 +150,10 @@ async function teste() {
   await c.telegram(msg);
 }
 
+module.exports = { api, canais, linkPublico, campos, montarEntrada, criarPost, apagarPost, redesAutomaticas };
+
+// roda só depois de exportar: assim um módulo que pede este de volta (require circular) já acha as funções
 if (require.main === module) {
   if (process.argv[2] !== 'teste') { console.error('uso: node robo/buffer.js teste'); process.exit(1); }
   teste().catch(async e => { await c.avisarErro('teste do Buffer', e); process.exit(1); });
 }
-module.exports = { api, canais, linkPublico, campos, montarEntrada, criarPost, apagarPost, redesAutomaticas };

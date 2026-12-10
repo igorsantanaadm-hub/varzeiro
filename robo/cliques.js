@@ -726,9 +726,11 @@ async function confirmar() {
   c.log('cliques confirmados até ' + ate);
 }
 
+module.exports = { lerCallback, lerComando, aplicarAcao, trocarImagem, registrosNoticias, resumoFila, pautaDaMensagem, lerHorarioEscrito,
+  motivoNaoPublica, vencida, horarioDaEdicao, bufferJaSaiu, workflowRodando, textoBuffer, planoDoRevisor, principal, confirmar, BOTOES, SUBMENU, PRONTA, CANCELAR, AGENDA, BUFFER };
+
+// roda só depois de exportar: assim um módulo que pede este de volta (require circular) já acha as funções
 if (require.main === module) {
   (process.argv.includes('--confirmar') ? confirmar() : principal())
     .catch(async e => { await c.avisarErro('cliques', e); process.exit(1); });
 }
-module.exports = { lerCallback, lerComando, aplicarAcao, trocarImagem, registrosNoticias, resumoFila, pautaDaMensagem, lerHorarioEscrito,
-  motivoNaoPublica, vencida, horarioDaEdicao, bufferJaSaiu, workflowRodando, textoBuffer, planoDoRevisor, principal, confirmar, BOTOES, SUBMENU, PRONTA, CANCELAR, AGENDA, BUFFER };
