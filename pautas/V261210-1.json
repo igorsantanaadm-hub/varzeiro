@@ -1,7 +1,7 @@
 {
   "id": "V261210-1",
   "criada_em": "2026-12-10T13:37:22.930Z",
-  "status": "aprovada",
+  "status": "video_aprovado",
   "categoria": "giro",
   "edicao": {
     "nome": "dia",
@@ -372,6 +372,18 @@
     {
       "ts": "2026-12-10T13:56:07.146Z",
       "acao": "revisor: refazer vídeo (no vídeo: No segundo 16, a imagem mostra uma área residencial genérica sem relação com o Corinthians ou futebol brasileiro.)"
+    },
+    {
+      "ts": "2026-12-10T14:03:55.868Z",
+      "acao": "vídeo produzido"
+    },
+    {
+      "ts": "2026-12-10T14:03:55.872Z",
+      "acao": "vídeo aprovado"
+    },
+    {
+      "ts": "2026-12-10T14:03:55.875Z",
+      "acao": "vídeo aprovado pelo agente revisor"
     }
   ],
   "descartes_edicao": 0,
@@ -392,7 +404,8 @@
   "telegram_msg": 70,
   "mensagens": [
     69,
-    70
+    70,
+    74
   ],
   "aprovada_em": "2026-12-10T13:41:21.205Z",
   "producao_pedida": "2026-12-10T13:56:07.146Z",
@@ -406,14 +419,74 @@
       2
     ]
   },
-  "imagens_refazer": [
-    2,
-    3
-  ],
   "imagens_recusadas": [
     "pixabay:1853667",
     "openverse:41f6cf5d-df1e-4d81-bc1a-65a1a62984f7",
     "pixabayv:239973",
     "wikimedia:File:Referee Whistle in Action.jpg"
-  ]
+  ],
+  "video": {
+    "produzido_em": "2026-12-10T14:03:55.868Z",
+    "duracao": 32.666667,
+    "tamanho_mb": 5.6,
+    "file_id": "BAACAgEAAxkDAANKaxqxS1mhItTSmgpBjN4t9ij656AAAp4OAAKRddhEEPJT5FdbZz09BA",
+    "telegram_msg": 74,
+    "prompts": [
+      "soccer ball net goal",
+      "soccer manager suit boardroom meeting",
+      "soccer manager suit boardroom meeting"
+    ],
+    "minutos_producao": 4.2,
+    "voz": "Gemini (Puck)",
+    "trilha": {
+      "arquivo": "propria-pulso.mp3",
+      "id": "propria-pulso",
+      "titulo": "Pulso — eletrônico, baixo pulsando, bumbo reto (110 bpm)",
+      "autor": "Robô Jararaca (ferramentas/compor.py)",
+      "licenca": "própria",
+      "fonte": "composta por código, sem amostras de terceiros; copiada do Jararaca (mesmo dono)",
+      "adicionada_em": "2026-11-24T00:00:00.000Z"
+    },
+    "problemas": [],
+    "versao": 1,
+    "imagens": [
+      [
+        {
+          "id": "pixabayv:10783",
+          "banco": "video",
+          "credito": "Pixabay / Coverr-Free-Footage",
+          "ia": false,
+          "video": true,
+          "do_acervo": true
+        }
+      ],
+      [
+        {
+          "id": "pixabay:595478",
+          "banco": "pixabay",
+          "credito": "Pixabay / markusspiske",
+          "ia": false,
+          "video": false,
+          "do_acervo": false
+        }
+      ],
+      [
+        {
+          "id": "pixabayv:202749",
+          "banco": "video",
+          "credito": "Pixabay / Matthias_Groeneveld",
+          "ia": false,
+          "video": true,
+          "do_acervo": false
+        }
+      ]
+    ],
+    "creditos": [
+      "Pixabay / Coverr-Free-Footage",
+      "Pixabay / markusspiske",
+      "Pixabay / Matthias_Groeneveld"
+    ],
+    "aprovado_em": "2026-12-10T14:03:55.872Z"
+  },
+  "revisor_agendar": "2026-12-10T14:03:55.875Z"
 }

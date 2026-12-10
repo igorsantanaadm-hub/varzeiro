@@ -25,3 +25,5 @@
 {"video_id":"V261208-1","data":"2026-12-08T19:00:56.412Z","status":"publicado","rede":"instagram","url":"https://www.instagram.com/reel/DgstHHxti-W/","agendada":true,"titulo":"Inter Miami: Messi confirma futuro até 2027 | VARzeiro"}
 {"video_id":"V261208-1","data":"2026-12-08T19:01:08.554Z","status":"publicado","rede":"facebook","url":"https://www.facebook.com/reel/2156299811636459/","agendada":true,"titulo":"Inter Miami: Messi confirma futuro até 2027 | VARzeiro"}
 {"video_id": "V261206-1", "data": "2026-12-09T14:40:00.000Z", "status": "descartado", "motivo": "notícia velha que não saiu no Instagram/Facebook (pedido do Igor)"}
+{"video_id":"V261210-1","data":"2026-12-10T14:03:55.869Z","status":"aguardando_aprovacao","categoria":"giro","duracao":32.666667,"gancho":"Golaço de Mbappé na Inglaterra.","titulo":"Real Madrid, Corinthians e Seleção | VARzeiro","cenas":3,"imagens":3,"minutos_producao":4.2,"trilha":"propria-pulso.mp3"}
+{"video_id":"V261210-1","data":"2026-12-10T14:03:55.872Z","status":"aprovado","titulo":"Real Madrid, Corinthians e Seleção | VARzeiro","duracao":32.666667,"edicao":"dia"}
