@@ -150,10 +150,6 @@ async function teste() {
   await c.telegram(msg);
 }
 
-if (require.main === module) {
-  if (process.argv[2] !== 'teste') { console.error('uso: node robo/meta.js teste'); process.exit(1); }
-  teste().catch(async e => { await c.avisarErro('teste da Meta', e); process.exit(1); });
-}
 // frase para o Telegram sobre a validade (pura, testável)
 function textoValidade(v) {
   if (!v || !v.valido) return '⚠️ META_TOKEN inválido ou vencido' + (v && v.erro ? ' (' + String(v.erro).slice(0, 120) + ')' : '') + ': gere outro (docs/meta.md).';
@@ -164,3 +160,9 @@ function textoValidade(v) {
 }
 
 module.exports = { api, validadeToken, textoValidade, publicarInstagram, publicarFacebook, jaNoInstagram, legendaDaPauta, mesmaLegenda, contas };
+
+// roda só depois de exportar: assim um módulo que pede este de volta (require circular) já acha as funções
+if (require.main === module) {
+  if (process.argv[2] !== 'teste') { console.error('uso: node robo/meta.js teste'); process.exit(1); }
+  teste().catch(async e => { await c.avisarErro('teste da Meta', e); process.exit(1); });
+}

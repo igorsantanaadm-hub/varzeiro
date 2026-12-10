@@ -23,5 +23,7 @@ async function principal() {
   }
 }
 
-if (require.main === module) principal();
 module.exports = { avisoToken };
+
+// roda só depois de exportar: assim um módulo que pede este de volta (require circular) já acha as funções
+if (require.main === module) principal();

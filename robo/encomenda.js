@@ -122,5 +122,7 @@ async function enviar() {
   }
 }
 
-if (require.main === module) (process.argv.includes('--enviar') ? enviar() : montar());
 module.exports = { limparPedido, LIMITE, novoIdEncomenda, venceEm, proximaEdicao, textoAviso };
+
+// roda só depois de exportar: assim um módulo que pede este de volta (require circular) já acha as funções
+if (require.main === module) (process.argv.includes('--enviar') ? enviar() : montar());

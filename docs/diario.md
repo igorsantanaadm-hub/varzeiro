@@ -75,3 +75,7 @@
 
 ## 09/12/2026 — vídeo aprovado à mão agora se agenda sozinho [motor]
 - No E Você? uma história aprovada pelo Igor nunca saiu: o robô esperava um 2º clique em "agendar". Com `revisor: sozinho`, o ✅ Aprovar vídeo agora marca `revisor_agendar` e o agendamento automático põe no horário da edição; os botões continuam para mudar. Editor desligado: nada muda. +1 teste.
+
+## 10/12/2026 — fechamento caiu com "pautas.proximoNumero is not a function" [motor]
+- O fechamento de 09/12 (rodada das 23h20) parou no passo "placar — fechamento": o `pautas.js` começava a rodar antes de exportar as funções, e o `placar.js`, que pede `proximoNumero` de volta ao `pautas.js` (require circular), achava a lista vazia.
+- Correção: em todos os robôs que rodam sozinhos (`pautas`, `cliques`, `producao`, `encomenda` e os outros), o `if (require.main === module)` agora fica depois do `module.exports`. 104 testes passam.

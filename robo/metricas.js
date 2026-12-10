@@ -285,5 +285,7 @@ async function principal() {
   }
 }
 
-if (require.main === module) principal();
 module.exports = { lerInsights, facebookSociais, normalizar, postsPublicados, ultimas, relatorio, lerMetricasBuffer, DIAS_COLETA };
+
+// roda só depois de exportar: assim um módulo que pede este de volta (require circular) já acha as funções
+if (require.main === module) principal();

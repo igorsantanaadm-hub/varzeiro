@@ -461,6 +461,8 @@ async function principal() {
   }
 }
 
-if (require.main === module) principal();
 module.exports = { planoDeFotos, SEGUNDOS_POR_FOTO, montarFrases, montarBlocos, montarSegmentos, calcularZoom, produzir, precisaVideo, filaDeProducao, BOTOES_VIDEO,
   ordemImagens, contextoDaCena, imagemDaCena, creditosDasImagens, imagensReclamadas, ORDEM_PADRAO };
+
+// roda só depois de exportar: assim um módulo que pede este de volta (require circular) já acha as funções
+if (require.main === module) principal();
