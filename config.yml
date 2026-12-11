@@ -25,6 +25,7 @@ edicoes:
     tipo: placar
     publica: "08:00"            # "Placar de ontem": todos os resultados do dia anterior (só sai se houve jogo)
     largada: "07:20"
+    repescagens: ["07:47"]      # a Cloudflare chama de novo (11/12/2026: o GitHub travou a largada e nem rodou as reservas)
     atraso_max_min: 120         # atrasou mais que isso (10h), não sai: o giro do meio-dia já vem
     validade_horas: 4
     duracao_min_seg: 10         # placar com 1 jogo só é curto, e tudo bem
@@ -33,10 +34,12 @@ edicoes:
     tipo: giro
     publica: "12:30"            # meio-dia e meia: as notícias do dia
     largada: "10:37"
+    repescagens: ["11:17", "11:47"]   # se o giro já saiu, a rodada só confere e para
   - nome: fechamento
     tipo: fechamento
     publica: "23:50"            # só em noite com jogo: os jogos de hoje que JÁ terminaram (os outros ficam para o placar)
     largada: "23:20"
+    repescagens: ["23:29"]
     atraso_max_min: 40
     validade_horas: 3
     duracao_min_seg: 10

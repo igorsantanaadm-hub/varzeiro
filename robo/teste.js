@@ -132,7 +132,12 @@ t('VARzeiro: 3 edições (placar 8h, giro 12h30, fechamento 23h50), cada uma na 
   assert.deepStrictEqual(e('2026-12-07T10:20:00Z'), ['placar', 'placar', '2026-12-07T11:00:00.000Z']);   // 7h20
   assert.deepStrictEqual(e('2026-12-07T13:37:00Z'), ['dia', 'giro', '2026-12-07T15:30:00.000Z']);       // 10h37
   assert.deepStrictEqual(e('2026-12-08T02:20:00Z'), ['fechamento', 'fechamento', '2026-12-08T02:50:00.000Z']);   // 23h20
-  assert.deepStrictEqual(agd.largadas(cfgReal), ['07:20', '10:37', '23:20']);
+  assert.deepStrictEqual(agd.largadas(cfgReal), ['07:20', '07:47', '10:37', '11:17', '11:47', '23:20', '23:29']);
+  // 11/12/2026: a Cloudflare também chama nas repescagens, e cada uma cai na edição da sua largada
+  assert.deepStrictEqual(e('2026-12-07T14:17:00Z'), ['dia', 'giro', '2026-12-07T15:30:00.000Z']);       // 11h17
+  assert.deepStrictEqual(e('2026-12-07T14:47:00Z'), ['dia', 'giro', '2026-12-07T15:30:00.000Z']);       // 11h47
+  assert.deepStrictEqual(e('2026-12-07T10:47:00Z'), ['placar', 'placar', '2026-12-07T11:00:00.000Z']);   // 7h47
+  assert.deepStrictEqual(e('2026-12-08T02:29:00Z'), ['fechamento', 'fechamento', '2026-12-08T02:50:00.000Z']);   // 23h29
   assert.strictEqual(cfgReal.youtube_categoria, '17');
 });
 

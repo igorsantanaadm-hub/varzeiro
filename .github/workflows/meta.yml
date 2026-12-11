@@ -18,6 +18,7 @@ jobs:
           node-version: '22'
           cache: npm
       - run: npm ci --no-audit --no-fund || npm install --no-audit --no-fund
+        timeout-minutes: 5   # 11/12/2026: o GitHub às vezes trava aqui; sem isso a fila fica presa 30 min
       - name: Testar a conexão
         env:
           META_TOKEN: ${{ secrets.META_TOKEN }}

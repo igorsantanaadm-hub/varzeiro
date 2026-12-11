@@ -52,9 +52,11 @@ jobs:
           cache: npm
 
       - name: Instalar dependências
+        timeout-minutes: 5   # 11/12/2026: o GitHub às vezes trava aqui; sem isso a fila fica presa 30 min
         run: npm ci --no-audit --no-fund || npm install --no-audit --no-fund
 
       - name: Testar as regras (se falhar, o robô não roda)
+        timeout-minutes: 5   # 11/12/2026: o GitHub às vezes trava aqui; sem isso a fila fica presa 30 min
         run: npm test
 
       - name: Checar o pedido
