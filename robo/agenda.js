@@ -38,10 +38,14 @@ function edicoes(cfg) {
   return lista.sort((a, b) => a.hora * 60 + a.minuto - (b.hora * 60 + b.minuto));
 }
 
-// Horários de largada (Brasília) para a recepção da Cloudflare, sem repetir: ["07:20", "10:37", "23:20"]
+// Horários em que a recepção da Cloudflare acorda o robô (Brasília), sem repetir: largadas + repescagens de cada edição.
+// 11/12/2026: as repescagens ficavam só no cron do GitHub, que às vezes nem roda; a rodada das 10h37 travou e o giro não saiu.
+// Uma repescagem cai na edição da largada mais recente (edicaoDaRodada); se o vídeo já existe, a rodada só confere e para.
 function largadas(cfg) {
   if (Array.isArray(cfg.largadas) && cfg.largadas.length && !(cfg.edicoes || []).some(e => e.largada)) return cfg.largadas.map(String);
-  return [...new Set(edicoes(cfg).map(e => e.largada.texto))].sort();
+  const horas = [];
+  for (const e of edicoes(cfg)) horas.push(e.largada.texto, ...(Array.isArray(e.repescagens) ? e.repescagens.map(String) : []));
+  return [...new Set(horas.filter(h => /^([01]\d|2[0-3]):[0-5]\d$/.test(h)))].sort();
 }
 
 // Uma edição num dia: largada (começo da rodada) e publicação, em milissegundos. A publicação é no mesmo dia da largada
