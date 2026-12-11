@@ -9,7 +9,7 @@ Secrets and variables → Actions → New repository secret** (nome exatamente c
 |---|---|
 | `GEMINI_API_KEY` | mesma chave do Sabia/Jararaca (Google AI Studio) |
 | `TAVILY_API_KEY` | ⚠️ de preferência uma conta Tavily **nova**, só do VARzeiro (ver `docs/custos.md`) |
-| `PEXELS_API_KEY` e `PIXABAY_API_KEY` | mesmas do Jararaca (fotos) |
+| `PIXABAY_API_KEY` | mesma do Jararaca (fotos e vídeos). Pexels: a API não aceita mais cadastro; não usar |
 | `CF_ACCOUNT_ID` e `CF_WORKERS_TOKEN` | mesmos do Sabia (Cloudflare) |
 | `CF_IMAGENS_ACCOUNT_ID` e `CF_IMAGENS_TOKEN` | **opcionais** (07/12/2026): conta Cloudflare só para as imagens de IA (token com permissão Workers AI). Sem eles, usa a conta de sempre |
 | `BUFFER_API_KEY` | mesma chave do Buffer (enxerga todas as organizações da conta) |

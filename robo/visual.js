@@ -244,10 +244,12 @@ function fotos(t){
     im.style.transform='scale('+s.toFixed(4)+')'; if(t>=f.inicio) atual=k; });
   const cr=$('#cred'); if(cr&&C.fotos[atual]) cr.textContent=C.fotos[atual].ia?'Imagem gerada por IA':(C.fotos[atual].video?'Vídeo ilustrativo':'Imagem ilustrativa')+(C.fotos[atual].credito?' · '+C.fotos[atual].credito:'');
 }
-// vídeo de fundo: a cada quadro vai para o instante certo (em loop) e espera a imagem chegar
+// vídeo de fundo: a cada quadro vai para o instante certo e espera a imagem chegar. Continua de onde parou na tela anterior
+// (f.desde: a abertura e a notícia 1 dividem o clipe) e, se o clipe acabar, fica no último quadro (o zoom segue):
+// até 10/12/2026 voltava ao começo em loop e a mesma cena aparecia repetida.
 function videos(t){
   return Promise.all($$('video.fx').map(vd=>{ const k=$$('.fx').indexOf(vd), f=C.fotos[k]; if(!f||!vd.duration) return null;
-    const alvo=Math.max(0,t-f.inicio)%Math.max(.5,vd.duration-.1); if(Math.abs(vd.currentTime-alvo)<.001) return null;
+    const alvo=Math.min((f.desde||0)+Math.max(0,t-f.inicio),Math.max(0,vd.duration-.1)); if(Math.abs(vd.currentTime-alvo)<.001) return null;
     return new Promise(ok=>{ const fim=()=>{vd.removeEventListener('seeked',fim);ok();}; vd.addEventListener('seeked',fim); setTimeout(fim,1500); vd.currentTime=alvo; }); }));
 }
 window.setT=function(t){
@@ -322,7 +324,7 @@ function htmlAnimado(cena) {
   h += `<div class="legenda" id="leg"${tipo === 'fechamento' ? ' style="top:1420px"' : ''}><div id="legt"></div></div>`;
   const dados = { tipo, duracao: cena.duracao, destaque: d.destaque || '',
     legendas: (cena.legendas || []).map(l => ({ inicio: l.inicio, fim: l.fim, palavras: l.palavras.map(w => [w.p, w.inicio, w.fim]) })),
-    fotos: (cena.fotos || []).map(f => ({ inicio: f.inicio, fim: f.fim, credito: f.credito || '', ia: !!f.ia, video: !!f.video })) };
+    fotos: (cena.fotos || []).map(f => ({ inicio: f.inicio, fim: f.fim, desde: f.desde || 0, credito: f.credito || '', ia: !!f.ia, video: !!f.video })) };
   const { contagem } = require('./animacao');
   return h + '<script>window.C=' + JSON.stringify(dados).replace(/</g, '\\u003c') + ';' + SCRIPT_ANIM(contagem.toString()) + '</script></body></html>';
 }

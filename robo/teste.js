@@ -201,6 +201,15 @@ t('coleta: coluna, horóscopo e publicidade nunca viram notícia', () => {
   assert.ok(!r.naoENoticia('Senado aprova reforma do setor elétrico'));
 });
 
+t('coleta: notícia de lance ou golaço sai (sem a imagem do lance não faz sentido); resultado e arbitragem ficam', () => {
+  for (const x of ['O golo sensacional de Kylian Mbappé', 'Golaço de Mbappé corre mundo', 'Veja o gol de bicicleta de Hulk',
+    'Goleiro faz defesa milagrosa no clássico', 'Drible de Neymar viraliza', 'Gol de placa no Maracanã'])
+    assert.ok(r.ehLance(x), x);
+  for (const x of ['Flamengo vence o Palmeiras por 2 a 1', 'VAR anula gol do Corinthians e árbitro explica',
+    'Corinthians consegue R$ 65 milhões da XP', 'Mbappé marca dois e Real Madrid vence o Arsenal'])
+    assert.ok(!r.ehLance(x), x);
+});
+
 t('sites: redes sociais não contam; .gov.br e .leg.br são oficiais; subdomínios contam como 1 veículo', () => {
   assert.ok(r.naoConta('pt.wikipedia.org') && r.naoConta('instagram.com') && !r.naoConta('g1.globo.com'));
   assert.ok(r.naoConta('bcharts.com.br', ['bcharts.com.br']));
@@ -743,6 +752,9 @@ t('animação: segmentos viram cenas com tempo local, legendas e janelas de foto
   assert.deepStrictEqual(cenas[1].legendas.map(l => [l.inicio, l.fim]), [[0, 3], [3, 6], [6, 8]], 'tempo local da cena');
   assert.deepStrictEqual(cenas[1].fotos.map(f => [f.arquivo, f.inicio, f.fim]), [['a.jpg', 0, 3], ['b.jpg', 3, 8]], 'fotos iguais seguidas se juntam');
   assert.deepStrictEqual(cenas[2].fotos, []);
+  // a notícia 1 continua o que a abertura já mostrou (vídeo de fundo não recomeça do zero)
+  assert.deepStrictEqual(cenas[1].fotos.map(f => f.desde), [2, 0], 'a.jpg já passou 2 s na abertura');
+  assert.strictEqual(cenas[0].fotos[0].desde, 0);
   // quadros: somados dão o vídeo inteiro, sem escorregar do áudio
   const q = an.quadrosDasCenas(cenas, 24);
   assert.strictEqual(q.reduce((s, x) => s + x.quantos, 0), 12 * 24);

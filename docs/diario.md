@@ -79,7 +79,15 @@
 ## 10/12/2026 — fechamento caiu com "pautas.proximoNumero is not a function" [motor]
 - O fechamento de 09/12 (rodada das 23h20) parou no passo "placar — fechamento": o `pautas.js` começava a rodar antes de exportar as funções, e o `placar.js`, que pede `proximoNumero` de volta ao `pautas.js` (require circular), achava a lista vazia.
 - Correção: em todos os robôs que rodam sozinhos (`pautas`, `cliques`, `producao`, `encomenda` e os outros), o `if (require.main === module)` agora fica depois do `module.exports`. 104 testes passam.
+
 ## 10/12/2026 — vigia de riscos: o robô anota as próprias cotas em `dados/cotas.json` [motor]
 - A Central (só lê) passa a avisar antes de faltar vídeo. Novo `robo/cotas.js` (igual no Sabia, Giro 60, VARzeiro e E Você?): conta imagens da Cloudflare (conta própria em CF_IMAGENS_* ou a dividida) (58 neurons por imagem, 10 mil/dia), Gemini texto e voz, Groq, Tavily e Pixabay, e anota `esgotada_em` quando o serviço diz que a cota do dia/mês acabou.
 - `producao`: vídeo montado zera `falhas_seguidas`; cada produção que falha soma. Grava sozinho no fim de cada rodada; o `git add ... dados` que já existe leva o arquivo junto. Formato: `central/docs/formatos.md` → "Vigia de riscos".
 - "conta" é um apelido (serviço + 6 letras embaralhadas da chave, ex.: `gemini-3fa9c1`), nunca a chave: chave igual em robôs diferentes = mesmo apelido = a Central mostra a cota dividida. 109 testes.
+
+## 10/12/2026 — giro do dia: gol do Mbappé sem imagem do gol e imagens repetindo [motor]
+- Revisão do V261210-1 (já no ar): a notícia 1 teve um único vídeo de banco genérico ("soccer ball net goal"), usado na abertura E na notícia 1; o clipe voltava ao começo em loop, então a mesma cena aparecia 2 a 3 vezes.
+- Correção: o vídeo de fundo continua de onde parou na tela anterior (`desde` em `animacao.linhaDoTempo`) e, se o clipe acabar, fica no último quadro (`visual.js → videos`), sem loop.
+- Imagem que combina: roteiro pede termos com a AÇÃO do fato (gol → bola na rede, chute, goleiro batido) e termos diferentes entre si; a conferência reprova estádio/gramado sozinhos em notícia de gol; o editor que assiste o vídeo reclama de imagem sem o lance e de imagem repetida. +1 verificação no teste.
+- Decisão do Igor (10/12/2026): sem poder mostrar a imagem do lance, notícia de lance/golaço não entra no giro. `regras.js → ehLance` barra a manchete antes da IA (golaço, gol bonito, drible, defesa, "correu o mundo"…), a triagem dá nota 0 ao que escapar e a encomenda recusa. Resultado do jogo e arbitragem/VAR continuam. +1 teste (105).
+- Pexels: a API não aceita mais cadastro (Igor, 10/12/2026). Tirado de `docs/custos.md`, `docs/configurar.md` e do comentário da produção, para nenhuma sessão sugerir de novo; só volta se a API reabrir.

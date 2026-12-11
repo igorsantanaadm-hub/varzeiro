@@ -117,6 +117,17 @@ const EPISODIO = /#\s?\d{2,}|\bep\.?\s?\d+\b|\bepisodio\b|\bo assunto\b/;
 const naoENoticia = titulo => NAO_E_NOTICIA.test(norm(titulo)) || /^videos?\b/.test(norm(titulo)) ||
   EPISODIO.test(String(titulo || '').toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, ''));
 
+// Lance e gol como espetáculo (10/12/2026, pedido do Igor): sem a imagem do lance (direito de transmissão, sem rosto de jogador)
+// a notícia não faz sentido no vídeo. Golaço, gol bonito, drible, defesa, "gol que correu o mundo" saem antes da IA.
+// Resultado ("vence por 2 a 1") e arbitragem/VAR (vira cartão de texto) continuam.
+const LANCE = new RegExp('\\b(golacos?|golaco|gols? de placa|gols? (de |da )?(bicicleta|letra|calcanhar|cobertura|falta (espetacular|incrivel))|' +
+  'gols? (sensaciona(l|is)|incrive(l|is)|bonitos?|lindos?|antologicos?|espetaculare?s?|historicos? de|do ano|mais bonito)|' +
+  'golos? (sensaciona(l|is)|incrive(l|is)|bonitos?|espetaculare?s?)|golaso|' +
+  'lances? (incrive(l|is)|sensaciona(l|is)|bonitos?|geniais?|genial|espetaculare?s?|de craque)|jogadas? (incrive(l|is)|sensaciona(l|is)|geniais?|genial|espetaculare?s?)|' +
+  'dribles?|caneta|chapeu|defesas? (incrive(l|is)|milagrosas?|espetaculare?s?|sensaciona(l|is))|milagre do goleiro|' +
+  'puskas|melhores momentos|gols da rodada|veja (o|os) gols?|assista (ao|aos) gols?|corre(u)? o mundo|viraliza|viralizou)\\b');
+const ehLance = titulo => LANCE.test(norm(titulo));
+
 // Rodízio entre listas: 1º de cada fonte, depois o 2º de cada… (cada lista já vem da mais nova para a mais velha)
 function intercalar(listas) {
   const saida = [];
@@ -361,7 +372,7 @@ function legendaRede(pauta, rede) {
 
 module.exports = {
   norm, palavras, host, limpa, naoConta, ehOficial, ehReconhecido, RECONHECIDOS, grupoSite, nomeVeiculo, emPortugues, chaves, mesmoAssunto, relevantes,
-  dec, lerRss, naoENoticia, intercalar, STATUS, aplicarRegras, fontesUsadas, escolherNoticias,
+  dec, lerRss, naoENoticia, ehLance, intercalar, STATUS, aplicarRegras, fontesUsadas, escolherNoticias,
   PALAVRAS_POR_SEG, FECHAMENTO_FALA, FECHAMENTO_TELA, SERIES, serieDaEdicao, nomeDoCanal, estimarDuracao, numeros, travas,
   legendaRede, hashtagsFinais, linhaPlacar, AVISO_PLACAR, fontesDoGiro, fontesParaMostrar, AVISO_IA, AVISO_IA_META,
 };
