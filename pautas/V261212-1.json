@@ -1,0 +1,700 @@
+{
+  "id": "V261212-1",
+  "criada_em": "2026-12-12T14:17:24.628Z",
+  "status": "aprovada",
+  "categoria": "giro",
+  "edicao": {
+    "nome": "dia",
+    "tipo": "giro",
+    "texto": "12:30",
+    "publicar_em": "2026-12-12T15:30:00.000Z"
+  },
+  "vence_em": "2026-12-13T00:17:24.628Z",
+  "tema": "Ganso deixa o Fluminense apos oito anos no clube · Corinthians atrasa salarios e divida chega a R$ 90 milhoes · Mourinho pede respeito da torcida do Real Madrid para Vini Jr · Palmeiras enfrenta campeão africano na Copa Intercontinental",
+  "noticias": [
+    {
+      "manchete": "Corinthians atrasa salários de novembro por quase uma semana e vê dívida chegar a R$ 90 milhões",
+      "veiculo": "懂球帝",
+      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5CM3NYQUpHNjNFd25LY2Q5T3k4ZVBkZnhpQUhpSmNGT0ZqMUdONkZOUHQwZkE0TUV0YTBPLUZ4c3k2eGtMR1R1eklST3RGYWs?oc=5",
+      "assunto": "Corinthians atrasa salarios e divida chega a R$ 90 milhoes",
+      "editoria": "Brasileirão",
+      "nota": 8,
+      "violencia": false,
+      "checagem": {
+        "afirmacoes": [
+          {
+            "texto": "O Corinthians atrasa salários de novembro por quase uma semana e a dívida com o elenco chega a R$ 90 milhões.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2,
+              3,
+              4,
+              5
+            ],
+            "independentes": 4,
+            "oficial": false,
+            "veiculos": [
+              "Terra",
+              "dongqiudi.com",
+              "meutimao.com.br",
+              "jogada10.com.br",
+              "vavel.com"
+            ],
+            "reconhecidos": 1
+          },
+          {
+            "texto": "O clube tem salários, direitos de imagem e férias pendentes, enquanto aguarda R$ 65 milhões de antecipação para aliviar as contas.",
+            "status": "FONTE ÚNICA",
+            "fontes": [
+              1
+            ],
+            "independentes": 1,
+            "oficial": false,
+            "veiculos": [
+              "Terra"
+            ],
+            "reconhecidos": 1
+          },
+          {
+            "texto": "Yuri Alberto pediu rescisão unilateral na quinta-feira.",
+            "status": "FONTE ÚNICA",
+            "fontes": [
+              2
+            ],
+            "independentes": 1,
+            "oficial": false,
+            "veiculos": [
+              "dongqiudi.com"
+            ],
+            "reconhecidos": 0
+          }
+        ],
+        "fato_central": "O Corinthians atrasa o pagamento dos salários de novembro por quase uma semana e vê a dívida com o elenco chegar a R$ 90 milhões.",
+        "ressalvas": "A informação sobre o pedido de rescisão de Yuri Alberto é exclusiva de uma matéria e precisa de confirmação adicional.",
+        "lados": "",
+        "data_do_fato": "11/12/2026 e 12/12/2026",
+        "veredito": "PASSA",
+        "motivo": "O fato central está amplamente confirmado por múltiplas matérias recentes e consistentes com a data atual.",
+        "ajustes": []
+      },
+      "fontes": [
+        {
+          "n": 1,
+          "titulo": "Corinthians acumula atrasos e dívida com elenco chega a R$ 90 milhões",
+          "url": "https://www.terra.com.br/esportes/corinthians/corinthians-acumula-atrasos-e-divida-com-elenco-chega-a-r-90-milhoes,48846e8dea6a1cabc145e49d8f6d19dd6xse4f7b.html",
+          "dominio": "terra.com.br",
+          "data": "Fri, 11 Dec 2026 14:00:00 GMT",
+          "trecho": "Clube tem salários, direitos de imagem e férias pendentes, enquanto aguarda R$ 65 milhões de antecipação para aliviar as contas.",
+          "completo": "",
+          "manchete": false
+        },
+        {
+          "n": 2,
+          "titulo": "Corinthians atrasa salários de novembro por quase uma semana e vê dívida chegar a R$ 90 milhões",
+          "url": "https://m.dongqiudi.com/pt/news/398509",
+          "dominio": "m.dongqiudi.com",
+          "data": "Sat, 12 Dec 2026 06:00:00 GMT",
+          "trecho": "Salários de novembro, previstos para sábado (5), seguem sem pagamento e o atraso chega perto de uma semana. Yuri Alberto pediu rescisão unilateral na quinta",
+          "completo": "",
+          "manchete": false
+        },
+        {
+          "n": 3,
+          "titulo": "Corinthians chega a quase uma semana de atraso no salário dos funcionários; prazo de atletas é maior",
+          "url": "https://www.meutimao.com.br/noticias-do-corinthians/545870/corinthians-chega-a-quase-uma-semana-de-atraso-no-salario-dos-funcionarios-prazo-de-atletas-e-maior",
+          "dominio": "meutimao.com.br",
+          "data": "Fri, 11 Dec 2026 14:00:00 GMT",
+          "trecho": "O Corinthians se aproxima de uma semana de atraso para quitação dos salários referentes a novembro para funcionários e jogadores.",
+          "completo": "",
+          "manchete": false
+        },
+        {
+          "n": 4,
+          "titulo": "Corinthians acumula atrasos e dívida com elenco chega a R$ 90 milhões",
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOZnR5czFVSHpmMk0tUW0tc1FFb2pheXllVmJpYUQzT2w4Qjg2aWZHQVl4dG9MckhKQ21DUEJaSm1vZm5LRFZuS2xZalh1Q0lNcDRMWGJpYmdsenJEUVZFOXhlRlVDMWdRXzRwaVVuakU2b3UxS0lSRVEzVGpVcVRUdFFYc1U4Q3ZBendhcm9KcHRxd3Q0TFVSaNIBngFBVV95cUxOaVRVWnBTdVZaVGRfODh2VFZHZXdmTFFjTjRuMnNHSDdFWnp5eG5HeGtGc3ZnZy1rZ1lYckxOcVFFeDZYb0RYdzA1Wnl0d2tDb05aYlhIbE5PZkhMNVB5VXNBV1d1eHp5bTVYdjhFLU9LWDdOU0hOY3IxQkpseldjZW51enF6TWl6cjR3aXhqRzFrZk1aSkd1YUhXZ3lFdw?oc=5",
+          "dominio": "jogada10.com.br",
+          "data": "2026-12-11",
+          "trecho": "Corinthians acumula atrasos e dívida com elenco chega a R$ 90 milhões",
+          "completo": "",
+          "manchete": true
+        },
+        {
+          "n": 5,
+          "titulo": "Corinthians acumula atrasos salariais e dívida com elenco chega a R$ 90 milhões",
+          "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNUmx5dFRzVU0zcVJsWUFOTDhRbC1Ld1VtU2M3VnVCWTBMbmVKMnRLSmRGbk1BUXR3cldjeERMYjItQ1FzXzREMnlzMEh0NFhPZ2lHUWxYUEZWYjFxTkxiZnFtemxrSVZmdGxEbEpPZVR3a0phSllKZS1HUXU2WHdwMGJ3cGF1dUd5bGJqWjNYMVpWNm54QmpsQkNNRUNJWGM3SGJIaFBNQVdaV2hEUWRSVFdwTHk3LTZLVTZ1VTByTlA4U0xzX21UR2JaeDQ2dGotVFNEZGVTeURJMHNLclkwQg?oc=5",
+          "dominio": "vavel.com",
+          "data": "2026-12-11",
+          "trecho": "Corinthians acumula atrasos salariais e dívida com elenco chega a R$ 90 milhões",
+          "completo": "",
+          "manchete": true
+        }
+      ],
+      "n": 5
+    },
+    {
+      "manchete": "Ganso deixa o Fluminense após oito anos, 341 jogos e 30 gols",
+      "veiculo": "懂球帝",
+      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9pYllkSXdCNmpObU9VaVR5NURjRjgyTDYwZlp3SFpxRXY1dGRXRDN0ZmFKNmVaaW4xUmFEX2F5UF9WeGVUQzRESXQxb0VqMjg?oc=5",
+      "assunto": "Ganso deixa o Fluminense apos oito anos no clube",
+      "editoria": "mercado da bola",
+      "nota": 9,
+      "violencia": false,
+      "checagem": {
+        "afirmacoes": [
+          {
+            "texto": "O contrato de Paulo Henrique Ganso com o Fluminense chegou ao fim e o clube oficializou a saída do jogador.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              3,
+              4,
+              5,
+              6,
+              7
+            ],
+            "independentes": 6,
+            "oficial": false,
+            "veiculos": [
+              "dongqiudi.com",
+              "diariodopoder.com.br",
+              "ge",
+              "Terra",
+              "placar.com.br",
+              "fluminense.com.br"
+            ],
+            "reconhecidos": 3
+          },
+          {
+            "texto": "Ganso encerrou sua passagem pelo Fluminense após oito anos, 341 jogos e 30 gols.",
+            "status": "FONTE ÚNICA",
+            "fontes": [
+              1
+            ],
+            "independentes": 1,
+            "oficial": false,
+            "veiculos": [
+              "dongqiudi.com"
+            ],
+            "reconhecidos": 0
+          },
+          {
+            "texto": "Ganso tem o seu nome especulado no Santos.",
+            "status": "FONTE ÚNICA",
+            "fontes": [
+              3,
+              6
+            ],
+            "independentes": 2,
+            "oficial": false,
+            "veiculos": [
+              "diariodopoder.com.br",
+              "placar.com.br"
+            ],
+            "reconhecidos": 1
+          }
+        ],
+        "fato_central": "Paulo Henrique Ganso deixa o Fluminense após o fim do seu contrato e a oficialização da saída pelo clube.",
+        "ressalvas": "A possível ida para o Santos é apenas especulação.",
+        "lados": "",
+        "data_do_fato": "11/12/2026",
+        "veredito": "PASSA",
+        "motivo": "Fato recente, confirmado pelas matérias e com fontes oficiais do clube atestando a saída.",
+        "ajustes": [
+          "rebaixei \"Ganso encerrou sua passagem pelo Fluminense após o…\" (só 1 veículo independente, sem fonte oficial)"
+        ]
+      },
+      "fontes": [
+        {
+          "n": 1,
+          "titulo": "Ganso deixa o Fluminense após oito anos, 341 jogos e 30 gols",
+          "url": "https://m.dongqiudi.com/pt/news/404978",
+          "dominio": "m.dongqiudi.com",
+          "data": "Sat, 12 Dec 2026 10:00:00 GMT",
+          "trecho": "Contrato de Paulo Henrique Ganso com o Fluminense termina e ele não segue no clube em 2027, após 341 jogos, 30 gols e o título da Libertadores de 2023.",
+          "completo": "",
+          "manchete": false
+        },
+        {
+          "n": 2,
+          "titulo": "Brasil: Ganso deixa Fluminense após oito épocas e mais de 300 jogos",
+          "url": "https://maisfutebol.iol.pt/fluminense/mercado-de-transferencias/brasil-ganso-deixa-fluminense-apos-oito-de-epocas-e-mais-de-300-jogos",
+          "dominio": "maisfutebol.iol.pt",
+          "data": "Fri, 11 Dec 2026 23:00:00 GMT",
+          "trecho": "Paulo Henrique Ganso encerrou a passagem pelo Fluminense aos 37 anos, após mais de 300 jogos em oito épocas. O internacional brasileiro vai terminar",
+          "completo": "",
+          "manchete": false
+        },
+        {
+          "n": 3,
+          "titulo": "Ganso deixa o Fluminense e acena para reencontro com Neymar no Santos",
+          "url": "https://diariodopoder.com.br/esporte/e10-esporte/ganso-deixa-o-fluminense-e-acena-para-reencontro-com-neymar-no-santos",
+          "dominio": "diariodopoder.com.br",
+          "data": "Fri, 11 Dec 2026 21:00:00 GMT",
+          "trecho": "O ciclo de Paulo Henrique Ganso no Fluminense chegou oficialmente ao fim após o clube das Laranjeiras confirmar que não renovará o contrato do meia de 37",
+          "completo": "",
+          "manchete": false
+        },
+        {
+          "n": 4,
+          "titulo": "Fluminense oficializa saída de Ganso",
+          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQV2VaY0J3dElMSVhoSzJHa1Jud1pqMnA1eE12RE53MjFfeEhwRVVMZW1NZWVwc3ZuVE9FTGQ5NlNULUdiWDEzajRFT0ozWnplQ3NyMlo4WTJoZndwS3ljbndOZE84UnNIbXE3cWhFS3lweGt3dFZSUkxPT05wT1p0RHRhT3JqUWZHX01DVkQtdGlUNXkzR3VHOTRSd0dMcWU3NTdCUFlwR1V4RjZnb21PTjZKV3hSYmVOc0HSAboBQVVfeXFMUFdlWmNCd3RJTElYaEsyR2tSbndaajJwNXhNdkROdzIxX3hIcEVVTGVtTWVlcHN2blRPRUxkOTZTVC1HYlgxM2o0RU9KM1p6ZUNzcjJaOFkyaGZ3cEt5Y253TmRPOFJzSG1xN3FoRUt5cHhrd3RWUlJMT09OcE9adER0YU9yalFmR19NQ1ZELXRpVDV5M0d1Rzk0UndHTHFlNzU3QlBZcEdVeEY2Z29tT042Sld4UmJlTnNB?oc=5",
+          "dominio": "ge.globo.com",
+          "data": "2026-12-11",
+          "trecho": "Fluminense oficializa saída de Ganso",
+          "completo": "",
+          "manchete": true
+        },
+        {
+          "n": 5,
+          "titulo": "Fluminense anuncia a saída de Paulo Henrique Ganso",
+          "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQR3VFczliMXNmVElCQ1lMQ1hkb09BZDZwMndWOFJJeU5URnRFcmJEWU9FMzNYMlpnbUZQcTA4SGMwMlAwdmswM05zQVhsNGgteE1WMktMTWtvdHJQOHNhNFVtSENSdWdQQUJabUttYi02ZE0tWl8wUktOd1pMZTJZUlJaVGs0OGpRZ3JIYUxnbnIzTUg4czRWLWExTy1qR0ZyV3daUFdidXFfOC01dm5BOVNHTy1XUjkwWUQyZ0NSSkFZOTFlaTZCQUhqX2FiSXNLVk5SUTVjUlU?oc=5",
+          "dominio": "terra.com.br",
+          "data": "2026-12-11",
+          "trecho": "Fluminense anuncia a saída de Paulo Henrique Ganso",
+          "completo": "",
+          "manchete": true
+        },
+        {
+          "n": 6,
+          "titulo": "Fluminense confirma saída de Ganso, especulado no Santos",
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNN0ZsSnVVS00tVU5TWmVmeGhORE8wSFNOUU9mUnl3dkhFNk9pNURxR3UxMlA4Mk01NERvT3llMmMxYm1JVXI3RTlTX2toWXhLTkV1aUthLTd2dGFYRGJwNnEtT3F3SGNfMnVMOElNVmd1MkZnRnJVVU5kUWs1QVF0blBhY1VuWE13SE9JZTJR?oc=5",
+          "dominio": "placar.com.br",
+          "data": "2026-12-11",
+          "trecho": "Fluminense confirma saída de Ganso, especulado no Santos",
+          "completo": "",
+          "manchete": true
+        },
+        {
+          "n": 7,
+          "titulo": "Obrigado, Maestro! Paulo Henrique Ganso encerra sua trajetória no Fluminense",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOcE9hazB3dmh0TVBHbzhaeVdfWXFDTnpMTHhFOEc2WnpjVjdyOE80Y3JTVFJuc0FlY2tqUVVwZUNHREg5RlJDUVhiNlpSZGN4UUJFOEsyS0hZSk1CZWJqMTU1cEU2TFdQWlBvZmFoQ0JkZUVZMUZ4ZW1CZnFRUl9HZUF3enY2VlBsRXRHS3pmSFZKalFZN1FvMzllQk1odUZKYUxJbjFmTDMzc2tuTmZoRERn?oc=5",
+          "dominio": "fluminense.com.br",
+          "data": "2026-12-11",
+          "trecho": "Obrigado, Maestro! Paulo Henrique Ganso encerra sua trajetória no Fluminense",
+          "completo": "",
+          "manchete": true
+        }
+      ],
+      "n": 1
+    },
+    {
+      "manchete": "Mourinho manda recado ao Bernabéu sobre Vini Jr: \"Vai jogar, e, se possível, com respeito da torcida\"",
+      "veiculo": "ge",
+      "link": "https://news.google.com/rss/articles/CBMilwJBVV95cUxOLVRxNlBMRkkxeEZ2T005a1VaNC1wbnpSelY1UG1XM1VPbk9aZWhGRHhJd0ZmcFBMczRZSnFxN08tUHBqcm1tZ0VpdXFKMG5HdENyV205WFhrNVFSS0t1S2gzaEd2aEhteDd1QlZOcnpQV2VJOVlzRF9CSVFkbXhITkg0QlBXWjdtWEtiRmhCWmhLenRGZnBNeDVlQXhWR0VTLVZNdWhNaEhzVHI2RVVDT3ZHWFMxdnEydTVScEo2RVJ0R3czSmQzSU5rTlpDcGtvSThfUnlkRWJrUlpFdkNJODhfNkpWTmxySkY1Vmg4UDhqQzdadVZ1azAxWXZGQXZmTU9PQXlmbGotMV82Q1djcDJqQVRYeUnSAaYCQVVfeXFMTkRzVWJOMFNyVmJwTFFjamJ3SEJ2S1hCZEVOTXJULWZVcC1nVUE0bUVmeWE3T1hyeHFlY05VdEhtc05zckhlTElKcHdqRF9RRkFTd2dVa2YwWVpLbzJQdDlWckF1eEp1TkprbU1WdUdLQWcwa1JMS21CQ1BSeUhLT1VtcUxTVnp1VlRONDRuaXc1c0VNdjR6WnBWNEhVVzNWS20zSTFRUDg3ZngwMTdfUjJ4bUlkOG1UUHpyVUlVUDJBaGp0TVowencyT1p5QTAtWnR4SzRrajZrdWJYdlVxLW1la0ZabWE5S2RmWlR6VjVqaXA1am5RcTM3bE43ZVkyanRZY0FzZl9pSnRpek1BdDRKbnJwTzVXUUtBQ2twTXVETnk3WjZB?oc=5",
+      "assunto": "Mourinho pede respeito da torcida do Real Madrid para Vini Jr",
+      "editoria": "futebol internacional",
+      "nota": 8,
+      "violencia": false,
+      "checagem": {
+        "afirmacoes": [
+          {
+            "texto": "Jose Mourinho confirma que Vini Jr. voltará a ser titular no Real Madrid.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2,
+              3
+            ],
+            "independentes": 3,
+            "oficial": false,
+            "veiculos": [
+              "UOL",
+              "twaslnews.com",
+              "ge"
+            ],
+            "reconhecidos": 2
+          },
+          {
+            "texto": "Mourinho pediu respeito da torcida para o jogador.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              3
+            ],
+            "independentes": 2,
+            "oficial": false,
+            "veiculos": [
+              "UOL",
+              "ge"
+            ],
+            "reconhecidos": 2
+          }
+        ],
+        "fato_central": "O técnico Jose Mourinho confirmou a volta de Vini Jr. ao time titular do Real Madrid e pediu respeito da torcida para o jogador.",
+        "ressalvas": "",
+        "lados": "",
+        "data_do_fato": "12/12/2026",
+        "veredito": "PASSA",
+        "motivo": "O fato central e os detalhes essenciais estão confirmados por múltiplas matérias recentes do dia 12/12/2026.",
+        "ajustes": []
+      },
+      "fontes": [
+        {
+          "n": 1,
+          "titulo": "Mourinho confirma Vini Jr. titular: 'Não estou fazendo favor. Ele merece'",
+          "url": "https://www.uol.com.br/esporte/futebol/ultimas-noticias/2026/12/12/mourinho-confirma-vini-jr-contra-osasuna-e-pede-respeito-da-torcida.ghtm",
+          "dominio": "uol.com.br",
+          "data": "Sat, 12 Dec 2026 13:00:00 GMT",
+          "trecho": "Vini Jr. volta ao time titular do Real Madrid após ficar no banco contra o Arsenal; Mourinho pede respeito ao brasileiro. Saiba mais.",
+          "completo": "",
+          "manchete": false
+        },
+        {
+          "n": 2,
+          "titulo": "Jose Mourinho apoia Vinicius Junior e confirma volta do atacante ao time titular do Real Madrid contra o Osasuna após ficar no banco diante do Arsenal",
+          "url": "https://twaslnews1.twaslnews.com/9396093",
+          "dominio": "twaslnews1.twaslnews.com",
+          "data": "Sat, 12 Dec 2026 13:00:00 GMT",
+          "trecho": "Técnico do Real Madrid, Jose Mourinho defende a atitude de Vinicius Junior e confirma que o brasileiro será titular contra o Osasuna após a vitória sobre o",
+          "completo": "",
+          "manchete": false
+        },
+        {
+          "n": 3,
+          "titulo": "Mourinho manda recado ao Bernabéu sobre Vini Jr: \"Vai jogar, e, se possível, com respeito da torcida\"",
+          "url": "https://news.google.com/rss/articles/CBMilwJBVV95cUxOLVRxNlBMRkkxeEZ2T005a1VaNC1wbnpSelY1UG1XM1VPbk9aZWhGRHhJd0ZmcFBMczRZSnFxN08tUHBqcm1tZ0VpdXFKMG5HdENyV205WFhrNVFSS0t1S2gzaEd2aEhteDd1QlZOcnpQV2VJOVlzRF9CSVFkbXhITkg0QlBXWjdtWEtiRmhCWmhLenRGZnBNeDVlQXhWR0VTLVZNdWhNaEhzVHI2RVVDT3ZHWFMxdnEydTVScEo2RVJ0R3czSmQzSU5rTlpDcGtvSThfUnlkRWJrUlpFdkNJODhfNkpWTmxySkY1Vmg4UDhqQzdadVZ1azAxWXZGQXZmTU9PQXlmbGotMV82Q1djcDJqQVRYeUnSAaYCQVVfeXFMTkRzVWJOMFNyVmJwTFFjamJ3SEJ2S1hCZEVOTXJULWZVcC1nVUE0bUVmeWE3T1hyeHFlY05VdEhtc05zckhlTElKcHdqRF9RRkFTd2dVa2YwWVpLbzJQdDlWckF1eEp1TkprbU1WdUdLQWcwa1JMS21CQ1BSeUhLT1VtcUxTVnp1VlRONDRuaXc1c0VNdjR6WnBWNEhVVzNWS20zSTFRUDg3ZngwMTdfUjJ4bUlkOG1UUHpyVUlVUDJBaGp0TVowencyT1p5QTAtWnR4SzRrajZrdWJYdlVxLW1la0ZabWE5S2RmWlR6VjVqaXA1am5RcTM3bE43ZVkyanRZY0FzZl9pSnRpek1BdDRKbnJwTzVXUUtBQ2twTXVETnk3WjZB?oc=5",
+          "dominio": "ge.globo.com",
+          "data": "2026-12-12",
+          "trecho": "Mourinho manda recado ao Bernabéu sobre Vini Jr: \"Vai jogar, e, se possível, com respeito da torcida\"",
+          "completo": "",
+          "manchete": true
+        }
+      ],
+      "n": 4
+    },
+    {
+      "manchete": "Palmeiras encara campeão africano por vaga na decisão da Copa Intercontinental contra o PSG; saiba onde assistir",
+      "veiculo": "Mais Goiás",
+      "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPU2pkVnhLMDJMVjVMbFBUdUVyTDkxRS00U3A0T09HZ3lNcjMwa2EzczVuUXk4Tk42cWttYjlPOWc4QUt1VWVHRW05LVBNQzV2OWFKLW5Oc0E4SVlFVl9Dc1ktV192Y2RWMzJlUGZYTlRicDFrYXphRVpLekhOXzhNWmVPal9kRU1aSlpZQ2VCMHNBSkVyTGRKSHRvU1R4dVZrZUhYN3E3ajBXc3RzUXpSeVB6YWkyRmZTaGx4azRLQlJDTjFxanY3SWRVUVdzdmRoVS1PT0RiazVvdXhXWDZGTDFvUjRiRHowUVJmM2RXd0FTMjJIOWdRbTkzYw?oc=5",
+      "assunto": "Palmeiras enfrenta campeão africano na Copa Intercontinental",
+      "editoria": "copas",
+      "nota": 8,
+      "violencia": false,
+      "checagem": {
+        "afirmacoes": [
+          {
+            "texto": "Palmeiras enfrenta o Mamelodi Sundowns pela semifinal da Copa Intercontinental.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2,
+              3
+            ],
+            "independentes": 3,
+            "oficial": false,
+            "veiculos": [
+              "Veja",
+              "Terra",
+              "Globo"
+            ],
+            "reconhecidos": 3
+          },
+          {
+            "texto": "A partida vale vaga na decisão do torneio contra o PSG.",
+            "status": "FONTE ÚNICA",
+            "fontes": [
+              4
+            ],
+            "independentes": 1,
+            "oficial": false,
+            "veiculos": [
+              "UOL"
+            ],
+            "reconhecidos": 1
+          }
+        ],
+        "fato_central": "O Palmeiras enfrenta o Mamelodi Sundowns pela semifinal da Copa Intercontinental, valendo vaga na decisão contra o PSG.",
+        "ressalvas": "As matérias fornecidas são apenas manchetes e títulos, sem o texto completo da notícia.",
+        "lados": "",
+        "data_do_fato": "12/12/2026",
+        "veredito": "PASSA",
+        "motivo": "O fato central está confirmado pelas manchetes apresentadas e a data é recente.",
+        "ajustes": [
+          "rebaixei \"A partida vale vaga na decisão do torneio contra o…\" (só 1 veículo independente, sem fonte oficial)"
+        ]
+      },
+      "fontes": [
+        {
+          "n": 1,
+          "titulo": "Palmeiras x Mamelodi Sundowns: onde assistir, horário e escalações",
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOa2t5SzVaX3VEdmEyQ0xWYmZFOUNTYzhkOTN5NzNLSnVRQkhiZ3hIdG9TSXNSLWNZVDk5VHUtQlBIZ1RHZU1KNzRieGZ0X2NZN2lIdTNJUFlZVmRkRUd0NmdveUNjbmpmQTJxaGc5Qk9qMEQzQWpTWmFyQmtDZTNDaWk1Z1dxcFIwSElZN2xSRmZlWWdzS1h6LW1Icm4weHBH?oc=5",
+          "dominio": "veja.abril.com.br",
+          "data": "2026-12-12",
+          "trecho": "Palmeiras x Mamelodi Sundowns: onde assistir, horário e escalações",
+          "completo": "",
+          "manchete": true
+        },
+        {
+          "n": 2,
+          "titulo": "Palmeiras x Mamelodi Sundowns: onde assistir, escalações e arbitragem",
+          "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOMlc2MFplM3BraVZmM0JlY3JBN2RHTGlwcXRIRkFvZDdKUnBWUFVpM0RPd1pGLTAyRVZZcWlPLWFmejlCVGRCa3V3Q1A1MDZjeXVPSHJTSEQ2T2hZY2wyNzhtbTZvZVlva3V1UF9pX3c3cVQxaHBLWVExd21TNkVKMU9uUk05bmFjOUVneUktbzVPcXlMTVNqRkpfeTh2bVJZZklEeE5SVHU4MXo0NkVhQzItUkJERlQ1TEtRYWFsR1pxcl9TWXV2bHl6SGt0d1cxUVFUTFlsRHRzUGNXX3ZmQVBFMFE1RXJvR1JNU3V3?oc=5",
+          "dominio": "terra.com.br",
+          "data": "2026-12-11",
+          "trecho": "Palmeiras x Mamelodi Sundowns: onde assistir, escalações e arbitragem",
+          "completo": "",
+          "manchete": true
+        },
+        {
+          "n": 3,
+          "titulo": "Palmeiras x Mamelodi Sundowns: horário e onde assistir à semifinal da Copa Intercontinental",
+          "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQbFlfbjlqNVZMMU1yUDM3dG1HZ3F4Mnc3dzRZZGV4b3dhUUJUckdoNTJqREFNajVESW1lSFZQbXJvR3V4cGdnZFRqVVhvcE43V3dpcGg0VnMtRkRCeWdJYmh3eUh5LWxwVWE2bEJkUm9CMkRKdVVUSTNRN254ZTRvMXF2SHFqcEJwbjBqWUllY1c4Qk1oOXlRclEtRC1Gb0ZCOFNVcmxzZGpSMDR4ZFNleXR2LUZtdnBNSWJXTUlqSXNTcTkwWU5uMzNjTkxEeHhGTjZQRVNRbGtvUdIB6AFBVV95cUxNTksyQXlqUkk1SHpVT25mQU9OS1ZHTkUzTGZjU2FxaHZQZmhGT3RKcVIxWklYUS1uWV9KZE91T00yTkZNOWg4MlRRaGlQTmNmX2c3VmxPZkpLRU9KRmFRbFBLNTNYQWVaOVRTWlBlR1BFMUdRcTQtQzlYOUlBQ3I2dVZwUkJ3MTBpS0dNU1lobjJYanF5UmRhSXByMVhESExndk5BQ0EwTkFxcEtsNldLT050b09ULWQtMXVGakx3VElEZURSSi14cjhhRldlRGdZelRpZmN1Rk9WTklGWmplZUJGTDJmNjlq?oc=5",
+          "dominio": "redeglobo.globo.com",
+          "data": "2026-12-10",
+          "trecho": "Palmeiras x Mamelodi Sundowns: horário e onde assistir à semifinal da Copa Intercontinental",
+          "completo": "",
+          "manchete": true
+        },
+        {
+          "n": 4,
+          "titulo": "Final contra o PSG e prêmio de R$ 29 mi movem Palmeiras a ignorar 'limite de esforço' no Catar",
+          "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOeVJ5Rkl6NEFZcm5xcktvcDJMVUZqYWxYRVl5bjJ0SzNURXFpMGdhekdLdC1ObUlCNkxBSmljYkhBSjlvWnNENllJUmtsY3lkZEppUUhQUjJhTHk2Z3czVmZUZnZZMGdiSi1nV21JSXB6SWxCSkl2aWhQVEY0UUpzU1pGVDVNcnNpeWxDTFhqUnBEaEZJendfRnZCUDhXWkd0N0M4dngwNHdJSThnUHRuYTFSZzhXZzFpeHpEX2lCWG1lQUU2eXZJQTdGYnNjUTlUb3d1YTVZOWlCRHFVeXfSAd4BQVVfeXFMTnlSeUZJejRBWXJucXJLb3AyTFVGamFsWEVZeW4ydEszVEVxaTBnYXpHS3QtTm1JQjZMQUppY2JIQUo5b1pzRDZZSVJrbGN5ZGRKaVFIUFIyYUx5Nmd3M1ZmVGZ2WTBnYkotZ1dtSUlweklsQkpJdmloUFRGNFFKc1NaRlQ1TXJzaXlsQ0xYalJwRGhGSXp3X0Z2QlA4V1pHdDdDOHZ4MDR3SUk4Z1B0bmExUmc4V2cxaXh6RF9pQlhtZUFFNnl2SUE3RmJzY1E5VG93dWE1WTlpQkRxVXl3?oc=5",
+          "dominio": "bol.uol.com.br",
+          "data": "2026-12-12",
+          "trecho": "Final contra o PSG e prêmio de R$ 29 mi movem Palmeiras a ignorar 'limite de esforço' no Catar",
+          "completo": "",
+          "manchete": true
+        }
+      ],
+      "n": 3
+    }
+  ],
+  "noticias_fora": [
+    {
+      "manchete": "Polícia de SP investiga ex-presidente da Gaviões da Fiel por ameaçar Yuri Alberto e André, do Corinthians: 'Vamos pôr o terror'",
+      "veiculo": "G1",
+      "link": "https://news.google.com/rss/articles/CBMijwJBVV95cUxNb0RybjNSZXRvSFFaRl9fYWpmdGNUeDFEb2JCczhEUWo5OU9LQXdFRGMyTXhmSzFuUFFHUlNKZWZpVTFXdlJIVGlzTWVnNWU0Q3pBcTA3aXpEeGlWVGtGam1WSXY4WElFNlJrSVUwWElQd0VuUTlKc1JsZ0tXc1RlQjMxRm83LVdUWUlORmRrNnRHRml6cDJ3QURGcXJHWTYtLWJ6NlUybXdNMFkyQ2I0VEkwVDVSNE1oUWVZUmRreUxmT0w3bk9jckJHQkpkdmpCTlJGZzBKaTZHNEVoTGF4d2pfWnFPM19OWC1fWWJ6YU1kUkZhZjZIS3F1WWJ1LTFkR1pwOHlnbUJnVVpwOTc00gGeAkFVX3lxTE5RUmQ5NDVfMDdLaGtvamJUajZ5M2I3UWlHLW9STm5JUWVhNUJIVk9EWU9OUGRReDZVcmg0NFNLNy1nREJ5Q1J5cjZRa1JHR3dpeWU2WVhlNGdJaHpVcEJrMEhNQkNYSm9uRUZCdGVmd2xXN2tDNVJfaExZblpySDNCOVRjSktMX3RkVldWQjNWbzlIaENmdlUwelJRSGlobGZwbEJyOUFhaHFRSWRiWU9leTB0eDhOeDE5Z2tsWVpTVnNxeXZoVm84dnVrSGhhWFVQY1dRc2pXNTBtX2N2em5RaklpTTczY0NTNW5TV2IzX2YzNVh4dkRCd00yeVR3OGY4TmxfZEppT2dONU1NQTctU0VJSHZUdkhUMDEwWXc?oc=5",
+      "assunto": "Policia investiga ex-presidente da Gaviões por ameaçar jogadores do Corinthians",
+      "editoria": "Brasileirão",
+      "nota": 9,
+      "violencia": true,
+      "checagem": {
+        "afirmacoes": [
+          {
+            "texto": "A Polícia Civil de São Paulo investiga o ex-presidente da Gaviões da Fiel Douglas Deungaro, conhecido como Metaleiro, por ameaças a Yuri Alberto e André, jogadores do Corinthians.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2,
+              3,
+              4,
+              5,
+              6
+            ],
+            "independentes": 6,
+            "oficial": false,
+            "veiculos": [
+              "g1",
+              "realidadeguaraeregiao.com.br",
+              "UOL",
+              "CNN Brasil",
+              "romanews.com.br",
+              "aliadosbrasiloficial.com.br"
+            ],
+            "reconhecidos": 3
+          }
+        ],
+        "fato_central": "A Polícia Civil de São Paulo investiga o ex-presidente da Gaviões da Fiel Douglas Deungaro por ameaçar os jogadores Yuri Alberto e André, do Corinthians.",
+        "ressalvas": "Investigado, não condenado.",
+        "lados": "",
+        "data_do_fato": "11/12/2026",
+        "veredito": "PASSA",
+        "motivo": "O fato central está amplamente confirmado por múltiplas fontes e matérias recentes.",
+        "ajustes": []
+      },
+      "fontes": [
+        {
+          "n": 1,
+          "titulo": "Polícia de SP investiga ex-presidente da Gaviões da Fiel por ameaçar Yuri Alberto e André, do Corinthians: 'Vamos pôr o terror'",
+          "url": "https://g1.globo.com/sp/sao-paulo/noticia/2026/12/12/policia-de-sp-investiga-ex-presidente-da-gavioes-da-fiel-por-ameacar-yuri-alberto-e-andre-do-corinthians-vamos-por-o-terror.ghtml",
+          "dominio": "g1.globo.com",
+          "data": "Sat, 12 Dec 2026 03:00:00 GMT",
+          "trecho": "A Polícia Civil de São Paulo abriu inquérito para investigar o ex-presidente da Gaviões da Fiel Douglas Deungaro, conhecido como Metaleiro, por suspeita de",
+          "completo": "",
+          "manchete": false
+        },
+        {
+          "n": 2,
+          "titulo": "Ex-presidente da Gaviões da Fiel ameaça família de Yuri Alberto",
+          "url": "https://realidadeguaraeregiao.com.br/ex-presidente-da-gavioes-da-fiel-ameaca-familia-de-yuri-alberto",
+          "dominio": "realidadeguaraeregiao.com.br",
+          "data": "Fri, 11 Dec 2026 20:00:00 GMT",
+          "trecho": "O atacante Yuri Alberto, natural de São José dos Campos, e o também jogador André, ambos do Corinthians, foram alvo de ameaças a seus familiares feitas por",
+          "completo": "",
+          "manchete": false
+        },
+        {
+          "n": 3,
+          "titulo": "Polícia investiga ex-presidente da Gaviões por ameaças a Yuri Alberto e André, do Corinthians",
+          "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPR0tSZ3hFbGpUYmRKV2Y4Ql9pYUE4U1pyemNpRmJ2WkdWcFBLc0NqMVVmV0QzbEdQWENrMjFPXzNxc0tQUUV0aGR4VzVaRmVhOUlKRmIwQzJmRmpTZE5QNjg1SjZHTkM4VkVEMFpYMlp6NVFNWUFoMGNya3UzOFpHeEw1aE9JQnl0Nkx2UlBjNlUyTTR6YWxfNHAxM2t0MUViYmVmazZJVjBiYkRJOG8wemxfckd0alM4R091M1NtR3hMS1hZdm9WQ3hndWFCdmdrcTM3ckZBY3hWMTVjMFFNMHRlQV9GQmhSakRXdGRCSk5STFZ0YWc?oc=5",
+          "dominio": "uol.com.br",
+          "data": "2026-12-11",
+          "trecho": "Polícia investiga ex-presidente da Gaviões por ameaças a Yuri Alberto e André, do Corinthians",
+          "completo": "",
+          "manchete": true
+        },
+        {
+          "n": 4,
+          "titulo": "Polícia investiga ex-presidente da Gaviões por vídeo de ameaça a jogadores",
+          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOdlFCT2pFVzlSUkY0Q2U3VDdlbGV1aWF5eUg2ZUVIX3pqVzBCMDhXSDdSR2RhY1AwV3hIek9pUDFJcWlwUlIwV0tFNFp4U2FUazhaUzh2OVRIX1AteGU2cm9nY0xMZk0zQmozc2g5WjNCYUk1MkFBalhtR3RxRXJ2OC1UZjkwUEp6My0yN21OT3BKQzhaSjB2bzF4U2wyUEFWbmZsM3VKd1EteXB3RDdNcFllaGFreE11bHNybll3RWlhdw?oc=5",
+          "dominio": "cnnbrasil.com.br",
+          "data": "2026-12-11",
+          "trecho": "Polícia investiga ex-presidente da Gaviões por vídeo de ameaça a jogadores",
+          "completo": "",
+          "manchete": true
+        },
+        {
+          "n": 5,
+          "titulo": "Ex-presidente da Gaviões é investigado por ameaças a jogadores do Corinthians: ‘Vamos pôr o terror na família de vocês’",
+          "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPMy1QbVZjc1p1dXh5UjNrQUcweGUwemxhYVhhcnF3OFZlMFVkODYtUjVDS0FDYW8ya0RjS29naC1wcDVyWlZsVXAzcmtGV2RwY2lsTF9CdUJtYVdOVGVPXzR6RjZJSVd3Z05IVmtfajhLUjA2bkZiZm9iRmctMU9aanBjc01vRVBobEd2OWktelBJTGpyaEZTa21IdVJLYW5CdzBocm5WYXVxTHlTRGZDemVaZUF0emRZaFZDdVo2ZWVWQkF6QlNLSXlUZnZIdGtIUFljdVloenRqbVd6NDZCN2VjMWMyRHhxY0p3eEFCbw?oc=5",
+          "dominio": "romanews.com.br",
+          "data": "2026-12-11",
+          "trecho": "Ex-presidente da Gaviões é investigado por ameaças a jogadores do Corinthians: ‘Vamos pôr o terror na família de vocês’",
+          "completo": "",
+          "manchete": true
+        },
+        {
+          "n": 6,
+          "titulo": "Em vídeo, ex-presidente da Gaviões ameaça Yuri Alberto e André, do Corinthians: 'Vamos pôr o terror em cima da família de vocês'",
+          "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxQbGhlMExGbE5qeHk5UjdIWXIwSVVRaDBzRWR6WGM0OGlBc0NVQmhXaUJFMHEwbDdMcGxGRm1IRFRtVmJYY1U2Y29tUTUtRGoyTE9pTmo5T0V4Ml9YSFRiN2czeXMySWt1UDV5SjZqZHZYcFFVcFpSWG5FdXQ2OW84eXk0cEc1akFjOTNnR25mOWdvSjFQM2QwUlJZZlNLbGtHMnJvNVcyMk1fZUxNS3pLTFU5Q2swbUQtMHowU3o0QkozTkdaSVo4TnJoOWpfcnp2UTk3eTA3aHhFT2NGTUxCM3Fzb0hNNHI2X0l3MVhaV1MwaDdvQ0RGdVVnMWJYSFBG?oc=5",
+          "dominio": "aliadosbrasiloficial.com.br",
+          "data": "2026-12-11",
+          "trecho": "Em vídeo, ex-presidente da Gaviões ameaça Yuri Alberto e André, do Corinthians: 'Vamos pôr o terror em cima da família de vocês'",
+          "completo": "",
+          "manchete": true
+        }
+      ],
+      "n": 2
+    }
+  ],
+  "roteiro": {
+    "gancho_fala": "Salários atrasados e dívida de noventa milhões no Corinthians.",
+    "gancho_tela": "Salários atrasados",
+    "cenas": [
+      {
+        "noticia": 5,
+        "fala": "O Corinthians atrasou o pagamento dos salários de novembro por quase uma semana e a dívida com o elenco chegou a noventa milhões de reais. E tem mais:",
+        "tela": "Salários atrasados no Timão",
+        "editoria": "Brasileirão",
+        "destaque": "R$ 90 mi",
+        "imagens": [
+          "stadium floodlights night",
+          "soccer goal net close up"
+        ],
+        "imagem_ia": "A wide shot of a modern football stadium at night under bright floodlights with empty green turf.",
+        "contexto": "dívida acumulada com o elenco",
+        "imagem_prompt": "stadium floodlights night"
+      },
+      {
+        "noticia": 1,
+        "fala": "Fim de uma era nas Laranjeiras. O contrato de Paulo Henrique Ganso chegou ao fim e o Fluminense oficializou a saída do meia. E no mercado da bola:",
+        "tela": "Ganso deixa o Fluminense",
+        "editoria": "mercado da bola",
+        "destaque": "Fim do contrato",
+        "imagens": [
+          "soccer player walking away",
+          "empty football stadium pitch"
+        ],
+        "imagem_ia": "A football field at sunset with a lonely soccer ball sitting on the center circle, viewed from the stands.",
+        "contexto": "oficializada a saída do clube",
+        "imagem_prompt": "soccer player walking away"
+      },
+      {
+        "noticia": 4,
+        "fala": "Lá fora, o técnico Jose Mourinho confirmou a volta de Vini Junior ao time titular do Real Madrid e ainda pediu respeito da torcida para o jogador. Na sequência:",
+        "tela": "Vini Jr. titular no Real",
+        "editoria": "futebol internacional",
+        "destaque": "Volta ao time",
+        "imagens": [
+          "football coach on sideline",
+          "stadium tunnel view"
+        ],
+        "imagem_ia": "A football stadium tunnel leading out to a brightly lit green pitch with no people.",
+        "contexto": "pedido de respeito da torcida",
+        "imagem_prompt": "football coach on sideline"
+      },
+      {
+        "noticia": 3,
+        "fala": "E na Copa Intercontinental, o Palmeiras entra em campo para enfrentar o Mamelodi Sundowns pela semifinal, de olho na vaga na grande decisão.",
+        "tela": "Palmeiras na Intercontinental",
+        "editoria": "copas",
+        "destaque": "Semifinal",
+        "imagens": [
+          "soccer ball on grass",
+          "stadium scoreboard lights"
+        ],
+        "imagem_ia": "A soccer ball resting neatly on the penalty spot of a lush green football field during daytime.",
+        "contexto": "busca por vaga na final",
+        "imagem_prompt": "soccer ball on grass"
+      }
+    ],
+    "titulo": "Corinthians: dívida e salários atrasados | VARzeiro",
+    "descricao": "Confira a situação financeira do Corinthians, a saída de Ganso do Fluminense e as novidades do futebol nacional e internacional.",
+    "pergunta": "Para onde vai o Ganso? 👇",
+    "hashtags": [
+      "futebol",
+      "corinthians",
+      "fluminense",
+      "mercadodabola"
+    ],
+    "fechamento_fala": "Esse foi o giro da bola do VARzeiro. Amanhã tem mais: segue o canal.",
+    "fechamento_tela": "Amanhã tem *mais*",
+    "serie": "Giro da bola"
+  },
+  "duracao_estimada": 54,
+  "alertas": [],
+  "historico": [
+    {
+      "ts": "2026-12-12T14:17:24.628Z",
+      "acao": "criada"
+    },
+    {
+      "ts": "2026-12-12T14:19:30.963Z",
+      "acao": "ajuste: O revisor do canal achou estes problemas. Corrija TODOS, mudando só o texto (os fatos e as fontes não mudam):\n- revisor:"
+    },
+    {
+      "ts": "2026-12-12T14:19:46.485Z",
+      "acao": "ajuste: O revisor do canal achou estes problemas. Corrija TODOS, mudando só o texto (os fatos e as fontes não mudam):\n- opinião/"
+    },
+    {
+      "ts": "2026-12-12T14:19:51.141Z",
+      "acao": "revisor: aprovar depois de 2 correção(ões)"
+    },
+    {
+      "ts": "2026-12-12T14:19:54.848Z",
+      "acao": "aprovada"
+    },
+    {
+      "ts": "2026-12-12T14:19:54.849Z",
+      "acao": "aprovada pelo agente revisor"
+    }
+  ],
+  "descartes_edicao": 0,
+  "revisor": {
+    "modo": "sozinho",
+    "problemas": [
+      "revisor: abertura: A abertura não é o fato mais forte do giro e funciona como lista de assuntos, reescreva começando pelo fato mais importante."
+    ],
+    "decisao": "aprovar",
+    "motivos": [],
+    "avisos": [
+      "ficou assim (forma, não conteúdo): revisor: abertura: A abertura não é o fato mais forte do giro e funciona como lista de assuntos, reescreva começando pelo fato mais importante."
+    ],
+    "tentativas": 2,
+    "passos": [
+      "ajustar (1 problema)",
+      "ajustar (2 problemas)",
+      "aprovar"
+    ],
+    "em": "2026-12-12T14:19:51.141Z"
+  },
+  "versao": 3,
+  "telegram_msg": 80,
+  "mensagens": [
+    78,
+    79,
+    80
+  ],
+  "aprovada_em": "2026-12-12T14:19:54.848Z",
+  "producao_pedida": "2026-12-12T14:19:54.848Z"
+}
