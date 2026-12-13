@@ -1,0 +1,1194 @@
+{
+  "id": "V261213-1",
+  "criada_em": "2026-12-13T10:20:22.476Z",
+  "status": "aprovada",
+  "categoria": "placar",
+  "edicao": {
+    "nome": "placar",
+    "tipo": "placar",
+    "texto": "08:00",
+    "publicar_em": "2026-12-13T11:00:00.000Z"
+  },
+  "vence_em": "2026-12-13T14:20:22.476Z",
+  "tema": "Placar de ontem: Premier League · LaLiga · Italiano · Alemão · Francês",
+  "placar": {
+    "dia": "2026-12-12",
+    "fonte": "espn",
+    "incompleto": false,
+    "falhas": [],
+    "jogos": [
+      {
+        "id": "401879206",
+        "liga": "eng.1",
+        "competicao": "Premier League",
+        "inicio": "2026-12-12T15:00:00.000Z",
+        "dia": "2026-12-12",
+        "estado": "post",
+        "situacao": "STATUS_FULL_TIME",
+        "detalhe": "Finalizado",
+        "adiado": false,
+        "final": true,
+        "mandante": "Fulham",
+        "visitante": "Brentford",
+        "gols_mandante": 0,
+        "gols_visitante": 2,
+        "penaltis": null
+      },
+      {
+        "id": "401878744",
+        "liga": "eng.1",
+        "competicao": "Premier League",
+        "inicio": "2026-12-12T15:00:00.000Z",
+        "dia": "2026-12-12",
+        "estado": "post",
+        "situacao": "STATUS_FULL_TIME",
+        "detalhe": "Finalizado",
+        "adiado": false,
+        "final": true,
+        "mandante": "Ipswich Town",
+        "visitante": "Newcastle United",
+        "gols_mandante": 0,
+        "gols_visitante": 3,
+        "penaltis": null
+      },
+      {
+        "id": "401878743",
+        "liga": "eng.1",
+        "competicao": "Premier League",
+        "inicio": "2026-12-12T15:00:00.000Z",
+        "dia": "2026-12-12",
+        "estado": "post",
+        "situacao": "STATUS_FULL_TIME",
+        "detalhe": "Finalizado",
+        "adiado": false,
+        "final": true,
+        "mandante": "Liverpool",
+        "visitante": "Leeds United",
+        "gols_mandante": 0,
+        "gols_visitante": 0,
+        "penaltis": null
+      },
+      {
+        "id": "401878742",
+        "liga": "eng.1",
+        "competicao": "Premier League",
+        "inicio": "2026-12-12T17:30:00.000Z",
+        "dia": "2026-12-12",
+        "estado": "post",
+        "situacao": "STATUS_FULL_TIME",
+        "detalhe": "Finalizado",
+        "adiado": false,
+        "final": true,
+        "mandante": "Manchester City",
+        "visitante": "Chelsea",
+        "gols_mandante": 3,
+        "gols_visitante": 3,
+        "penaltis": null
+      },
+      {
+        "id": "401882771",
+        "liga": "esp.1",
+        "competicao": "LaLiga",
+        "inicio": "2026-12-12T13:00:00.000Z",
+        "dia": "2026-12-12",
+        "estado": "post",
+        "situacao": "STATUS_FULL_TIME",
+        "detalhe": "Finalizado",
+        "adiado": false,
+        "final": true,
+        "mandante": "Levante",
+        "visitante": "Alavés",
+        "gols_mandante": 3,
+        "gols_visitante": 3,
+        "penaltis": null
+      },
+      {
+        "id": "401882767",
+        "liga": "esp.1",
+        "competicao": "LaLiga",
+        "inicio": "2026-12-12T15:15:00.000Z",
+        "dia": "2026-12-12",
+        "estado": "post",
+        "situacao": "STATUS_FULL_TIME",
+        "detalhe": "Finalizado",
+        "adiado": false,
+        "final": true,
+        "mandante": "Villareal",
+        "visitante": "Rayo Vallecano",
+        "gols_mandante": 2,
+        "gols_visitante": 0,
+        "penaltis": null
+      },
+      {
+        "id": "401882770",
+        "liga": "esp.1",
+        "competicao": "LaLiga",
+        "inicio": "2026-12-12T17:30:00.000Z",
+        "dia": "2026-12-12",
+        "estado": "post",
+        "situacao": "STATUS_FULL_TIME",
+        "detalhe": "Finalizado",
+        "adiado": false,
+        "final": true,
+        "mandante": "Málaga",
+        "visitante": "Barcelona",
+        "gols_mandante": 0,
+        "gols_visitante": 6,
+        "penaltis": null
+      },
+      {
+        "id": "401882775",
+        "liga": "esp.1",
+        "competicao": "LaLiga",
+        "inicio": "2026-12-12T20:00:00.000Z",
+        "dia": "2026-12-12",
+        "estado": "post",
+        "situacao": "STATUS_FULL_TIME",
+        "detalhe": "Finalizado",
+        "adiado": false,
+        "final": true,
+        "mandante": "Real Betis",
+        "visitante": "Racing Santander",
+        "gols_mandante": 1,
+        "gols_visitante": 1,
+        "penaltis": null
+      },
+      {
+        "id": "401874820",
+        "liga": "ita.1",
+        "competicao": "Italiano",
+        "inicio": "2026-12-12T14:00:00.000Z",
+        "dia": "2026-12-12",
+        "estado": "post",
+        "situacao": "STATUS_FULL_TIME",
+        "detalhe": "Finalizado",
+        "adiado": false,
+        "final": true,
+        "mandante": "Cagliari",
+        "visitante": "Venezia",
+        "gols_mandante": 0,
+        "gols_visitante": 0,
+        "penaltis": null
+      },
+      {
+        "id": "401874982",
+        "liga": "ita.1",
+        "competicao": "Italiano",
+        "inicio": "2026-12-12T17:00:00.000Z",
+        "dia": "2026-12-12",
+        "estado": "post",
+        "situacao": "STATUS_FULL_TIME",
+        "detalhe": "Finalizado",
+        "adiado": false,
+        "final": true,
+        "mandante": "Lecce",
+        "visitante": "Sassuolo",
+        "gols_mandante": 0,
+        "gols_visitante": 1,
+        "penaltis": null
+      },
+      {
+        "id": "401874821",
+        "liga": "ita.1",
+        "competicao": "Italiano",
+        "inicio": "2026-12-12T19:45:00.000Z",
+        "dia": "2026-12-12",
+        "estado": "post",
+        "situacao": "STATUS_FULL_TIME",
+        "detalhe": "Finalizado",
+        "adiado": false,
+        "final": true,
+        "mandante": "Como",
+        "visitante": "Bolonha",
+        "gols_mandante": 2,
+        "gols_visitante": 1,
+        "penaltis": null
+      },
+      {
+        "id": "401884709",
+        "liga": "ger.1",
+        "competicao": "Alemão",
+        "inicio": "2026-12-12T14:30:00.000Z",
+        "dia": "2026-12-12",
+        "estado": "post",
+        "situacao": "STATUS_FULL_TIME",
+        "detalhe": "Finalizado",
+        "adiado": false,
+        "final": true,
+        "mandante": "Borussia Dortmund",
+        "visitante": "Augsburg",
+        "gols_mandante": 4,
+        "gols_visitante": 2,
+        "penaltis": null
+      },
+      {
+        "id": "401884703",
+        "liga": "ger.1",
+        "competicao": "Alemão",
+        "inicio": "2026-12-12T14:30:00.000Z",
+        "dia": "2026-12-12",
+        "estado": "post",
+        "situacao": "STATUS_FULL_TIME",
+        "detalhe": "Finalizado",
+        "adiado": false,
+        "final": true,
+        "mandante": "Colônia",
+        "visitante": "RB Leipzig",
+        "gols_mandante": 4,
+        "gols_visitante": 1,
+        "penaltis": null
+      },
+      {
+        "id": "401884701",
+        "liga": "ger.1",
+        "competicao": "Alemão",
+        "inicio": "2026-12-12T14:30:00.000Z",
+        "dia": "2026-12-12",
+        "estado": "post",
+        "situacao": "STATUS_FULL_TIME",
+        "detalhe": "Finalizado",
+        "adiado": false,
+        "final": true,
+        "mandante": "Paderborn",
+        "visitante": "SV Elversberg",
+        "gols_mandante": 1,
+        "gols_visitante": 4,
+        "penaltis": null
+      },
+      {
+        "id": "401884708",
+        "liga": "ger.1",
+        "competicao": "Alemão",
+        "inicio": "2026-12-12T14:30:00.000Z",
+        "dia": "2026-12-12",
+        "estado": "post",
+        "situacao": "STATUS_FULL_TIME",
+        "detalhe": "Finalizado",
+        "adiado": false,
+        "final": true,
+        "mandante": "VfB Stuttgart",
+        "visitante": "Union Berlin",
+        "gols_mandante": 2,
+        "gols_visitante": 1,
+        "penaltis": null
+      },
+      {
+        "id": "401884705",
+        "liga": "ger.1",
+        "competicao": "Alemão",
+        "inicio": "2026-12-12T17:30:00.000Z",
+        "dia": "2026-12-12",
+        "estado": "post",
+        "situacao": "STATUS_FULL_TIME",
+        "detalhe": "Finalizado",
+        "adiado": false,
+        "final": true,
+        "mandante": "Borussia Monchengladbach",
+        "visitante": "Eintracht Frankfurt",
+        "gols_mandante": 2,
+        "gols_visitante": 2,
+        "penaltis": null
+      },
+      {
+        "id": "401876370",
+        "liga": "fra.1",
+        "competicao": "Francês",
+        "inicio": "2026-12-12T16:15:00.000Z",
+        "dia": "2026-12-12",
+        "estado": "post",
+        "situacao": "STATUS_FULL_TIME",
+        "detalhe": "Finalizado",
+        "adiado": false,
+        "final": true,
+        "mandante": "Paris Saint-Germain",
+        "visitante": "Paris FC",
+        "gols_mandante": 2,
+        "gols_visitante": 0,
+        "penaltis": null
+      },
+      {
+        "id": "401876376",
+        "liga": "fra.1",
+        "competicao": "Francês",
+        "inicio": "2026-12-12T19:45:00.000Z",
+        "dia": "2026-12-12",
+        "estado": "post",
+        "situacao": "STATUS_FULL_TIME",
+        "detalhe": "Finalizado",
+        "adiado": false,
+        "final": true,
+        "mandante": "Angers",
+        "visitante": "Strasbourg",
+        "gols_mandante": 1,
+        "gols_visitante": 0,
+        "penaltis": null
+      },
+      {
+        "id": "401876374",
+        "liga": "fra.1",
+        "competicao": "Francês",
+        "inicio": "2026-12-12T19:45:00.000Z",
+        "dia": "2026-12-12",
+        "estado": "post",
+        "situacao": "STATUS_FULL_TIME",
+        "detalhe": "Finalizado",
+        "adiado": false,
+        "final": true,
+        "mandante": "Brest",
+        "visitante": "Troyes",
+        "gols_mandante": 0,
+        "gols_visitante": 1,
+        "penaltis": null
+      },
+      {
+        "id": "401876373",
+        "liga": "fra.1",
+        "competicao": "Francês",
+        "inicio": "2026-12-12T19:45:00.000Z",
+        "dia": "2026-12-12",
+        "estado": "post",
+        "situacao": "STATUS_FULL_TIME",
+        "detalhe": "Finalizado",
+        "adiado": false,
+        "final": true,
+        "mandante": "Le Havre AC",
+        "visitante": "Le Mans",
+        "gols_mandante": 2,
+        "gols_visitante": 0,
+        "penaltis": null
+      },
+      {
+        "id": "401876371",
+        "liga": "fra.1",
+        "competicao": "Francês",
+        "inicio": "2026-12-12T19:45:00.000Z",
+        "dia": "2026-12-12",
+        "estado": "post",
+        "situacao": "STATUS_FULL_TIME",
+        "detalhe": "Finalizado",
+        "adiado": false,
+        "final": true,
+        "mandante": "Nice",
+        "visitante": "Lens",
+        "gols_mandante": 1,
+        "gols_visitante": 2,
+        "penaltis": null
+      }
+    ],
+    "cortados": [],
+    "em_andamento": 0
+  },
+  "limites": {
+    "duracao_min_seg": 10,
+    "duracao_max_seg": 90
+  },
+  "noticias": [
+    {
+      "n": 1,
+      "manchete": "Premier League: resultados de 12/12",
+      "veiculo": "ESPN",
+      "link": "https://www.espn.com.br/futebol/resultados",
+      "assunto": "Premier League — resultados de 12/12",
+      "editoria": "resultados",
+      "nota": 10,
+      "violencia": false,
+      "fontes": [
+        {
+          "n": 1,
+          "dominio": "espn.com.br",
+          "url": "https://www.espn.com.br/futebol/resultados",
+          "titulo": "Resultados de Premier League — ESPN",
+          "data": "2026-12-12",
+          "trecho": "Fulham 0 x 2 Brentford; Ipswich Town 0 x 3 Newcastle United; Liverpool 0 x 0 Leeds United; Manchester City 3 x 3 Chelsea",
+          "completo": ""
+        }
+      ],
+      "checagem": {
+        "fato_central": "Premier League (12/12): Fulham 0 x 2 Brentford; Ipswich Town 0 x 3 Newcastle United; Liverpool 0 x 0 Leeds United; Manchester City 3 x 3 Chelsea",
+        "ressalvas": "",
+        "lados": "",
+        "data_do_fato": "2026-12-12",
+        "veredito": "PASSA",
+        "motivo": "",
+        "afirmacoes": [
+          {
+            "texto": "Fulham 0 x 2 Brentford",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1
+            ]
+          },
+          {
+            "texto": "Ipswich Town 0 x 3 Newcastle United",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1
+            ]
+          },
+          {
+            "texto": "Liverpool 0 x 0 Leeds United",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1
+            ]
+          },
+          {
+            "texto": "Manchester City 3 x 3 Chelsea",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "n": 2,
+      "manchete": "LaLiga: resultados de 12/12",
+      "veiculo": "ESPN",
+      "link": "https://www.espn.com.br/futebol/resultados",
+      "assunto": "LaLiga — resultados de 12/12",
+      "editoria": "resultados",
+      "nota": 10,
+      "violencia": false,
+      "fontes": [
+        {
+          "n": 1,
+          "dominio": "espn.com.br",
+          "url": "https://www.espn.com.br/futebol/resultados",
+          "titulo": "Resultados de LaLiga — ESPN",
+          "data": "2026-12-12",
+          "trecho": "Levante 3 x 3 Alavés; Villareal 2 x 0 Rayo Vallecano; Málaga 0 x 6 Barcelona; Real Betis 1 x 1 Racing Santander",
+          "completo": ""
+        }
+      ],
+      "checagem": {
+        "fato_central": "LaLiga (12/12): Levante 3 x 3 Alavés; Villareal 2 x 0 Rayo Vallecano; Málaga 0 x 6 Barcelona; Real Betis 1 x 1 Racing Santander",
+        "ressalvas": "",
+        "lados": "",
+        "data_do_fato": "2026-12-12",
+        "veredito": "PASSA",
+        "motivo": "",
+        "afirmacoes": [
+          {
+            "texto": "Levante 3 x 3 Alavés",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1
+            ]
+          },
+          {
+            "texto": "Villareal 2 x 0 Rayo Vallecano",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1
+            ]
+          },
+          {
+            "texto": "Málaga 0 x 6 Barcelona",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1
+            ]
+          },
+          {
+            "texto": "Real Betis 1 x 1 Racing Santander",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "n": 3,
+      "manchete": "Italiano: resultados de 12/12",
+      "veiculo": "ESPN",
+      "link": "https://www.espn.com.br/futebol/resultados",
+      "assunto": "Italiano — resultados de 12/12",
+      "editoria": "resultados",
+      "nota": 10,
+      "violencia": false,
+      "fontes": [
+        {
+          "n": 1,
+          "dominio": "espn.com.br",
+          "url": "https://www.espn.com.br/futebol/resultados",
+          "titulo": "Resultados de Italiano — ESPN",
+          "data": "2026-12-12",
+          "trecho": "Cagliari 0 x 0 Venezia; Lecce 0 x 1 Sassuolo; Como 2 x 1 Bolonha",
+          "completo": ""
+        }
+      ],
+      "checagem": {
+        "fato_central": "Italiano (12/12): Cagliari 0 x 0 Venezia; Lecce 0 x 1 Sassuolo; Como 2 x 1 Bolonha",
+        "ressalvas": "",
+        "lados": "",
+        "data_do_fato": "2026-12-12",
+        "veredito": "PASSA",
+        "motivo": "",
+        "afirmacoes": [
+          {
+            "texto": "Cagliari 0 x 0 Venezia",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1
+            ]
+          },
+          {
+            "texto": "Lecce 0 x 1 Sassuolo",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1
+            ]
+          },
+          {
+            "texto": "Como 2 x 1 Bolonha",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "n": 4,
+      "manchete": "Alemão: resultados de 12/12",
+      "veiculo": "ESPN",
+      "link": "https://www.espn.com.br/futebol/resultados",
+      "assunto": "Alemão — resultados de 12/12",
+      "editoria": "resultados",
+      "nota": 10,
+      "violencia": false,
+      "fontes": [
+        {
+          "n": 1,
+          "dominio": "espn.com.br",
+          "url": "https://www.espn.com.br/futebol/resultados",
+          "titulo": "Resultados de Alemão — ESPN",
+          "data": "2026-12-12",
+          "trecho": "Borussia Dortmund 4 x 2 Augsburg; Colônia 4 x 1 RB Leipzig; Paderborn 1 x 4 SV Elversberg; VfB Stuttgart 2 x 1 Union Berlin; Borussia Monchengladbach 2 x 2 Eintracht Frankfurt",
+          "completo": ""
+        }
+      ],
+      "checagem": {
+        "fato_central": "Alemão (12/12): Borussia Dortmund 4 x 2 Augsburg; Colônia 4 x 1 RB Leipzig; Paderborn 1 x 4 SV Elversberg; VfB Stuttgart 2 x 1 Union Berlin; Borussia Monchengladbach 2 x 2 Eintracht Frankfurt",
+        "ressalvas": "",
+        "lados": "",
+        "data_do_fato": "2026-12-12",
+        "veredito": "PASSA",
+        "motivo": "",
+        "afirmacoes": [
+          {
+            "texto": "Borussia Dortmund 4 x 2 Augsburg",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1
+            ]
+          },
+          {
+            "texto": "Colônia 4 x 1 RB Leipzig",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1
+            ]
+          },
+          {
+            "texto": "Paderborn 1 x 4 SV Elversberg",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1
+            ]
+          },
+          {
+            "texto": "VfB Stuttgart 2 x 1 Union Berlin",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1
+            ]
+          },
+          {
+            "texto": "Borussia Monchengladbach 2 x 2 Eintracht Frankfurt",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "n": 5,
+      "manchete": "Francês: resultados de 12/12",
+      "veiculo": "ESPN",
+      "link": "https://www.espn.com.br/futebol/resultados",
+      "assunto": "Francês — resultados de 12/12",
+      "editoria": "resultados",
+      "nota": 10,
+      "violencia": false,
+      "fontes": [
+        {
+          "n": 1,
+          "dominio": "espn.com.br",
+          "url": "https://www.espn.com.br/futebol/resultados",
+          "titulo": "Resultados de Francês — ESPN",
+          "data": "2026-12-12",
+          "trecho": "Paris Saint-Germain 2 x 0 Paris FC; Angers 1 x 0 Strasbourg; Brest 0 x 1 Troyes; Le Havre AC 2 x 0 Le Mans; Nice 1 x 2 Lens",
+          "completo": ""
+        }
+      ],
+      "checagem": {
+        "fato_central": "Francês (12/12): Paris Saint-Germain 2 x 0 Paris FC; Angers 1 x 0 Strasbourg; Brest 0 x 1 Troyes; Le Havre AC 2 x 0 Le Mans; Nice 1 x 2 Lens",
+        "ressalvas": "",
+        "lados": "",
+        "data_do_fato": "2026-12-12",
+        "veredito": "PASSA",
+        "motivo": "",
+        "afirmacoes": [
+          {
+            "texto": "Paris Saint-Germain 2 x 0 Paris FC",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1
+            ]
+          },
+          {
+            "texto": "Angers 1 x 0 Strasbourg",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1
+            ]
+          },
+          {
+            "texto": "Brest 0 x 1 Troyes",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1
+            ]
+          },
+          {
+            "texto": "Le Havre AC 2 x 0 Le Mans",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1
+            ]
+          },
+          {
+            "texto": "Nice 1 x 2 Lens",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "noticias_fora": [],
+  "roteiro": {
+    "gancho_fala": "Manchester City e Chelsea empatam em três a três.",
+    "gancho_tela": "Placar de ontem",
+    "gancho_jogo": "401878742",
+    "cenas": [
+      {
+        "noticia": 1,
+        "editoria": "resultados",
+        "tela": "Premier League",
+        "destaque": "",
+        "imagens": [],
+        "imagem_prompt": "scoreboard",
+        "imagem_ia": "",
+        "fala": "Na Premier League: Fulham zero, Brentford dois. Ipswich Town zero, Newcastle United três. Liverpool zero, Leeds United zero. Manchester City três, Chelsea três.",
+        "placar": {
+          "competicao": "Premier League",
+          "liga": "eng.1",
+          "dia": "2026-12-12",
+          "jogos": [
+            {
+              "id": "401879206",
+              "liga": "eng.1",
+              "competicao": "Premier League",
+              "inicio": "2026-12-12T15:00:00.000Z",
+              "dia": "2026-12-12",
+              "estado": "post",
+              "situacao": "STATUS_FULL_TIME",
+              "detalhe": "Finalizado",
+              "adiado": false,
+              "final": true,
+              "mandante": "Fulham",
+              "visitante": "Brentford",
+              "gols_mandante": 0,
+              "gols_visitante": 2,
+              "penaltis": null
+            },
+            {
+              "id": "401878744",
+              "liga": "eng.1",
+              "competicao": "Premier League",
+              "inicio": "2026-12-12T15:00:00.000Z",
+              "dia": "2026-12-12",
+              "estado": "post",
+              "situacao": "STATUS_FULL_TIME",
+              "detalhe": "Finalizado",
+              "adiado": false,
+              "final": true,
+              "mandante": "Ipswich Town",
+              "visitante": "Newcastle United",
+              "gols_mandante": 0,
+              "gols_visitante": 3,
+              "penaltis": null
+            },
+            {
+              "id": "401878743",
+              "liga": "eng.1",
+              "competicao": "Premier League",
+              "inicio": "2026-12-12T15:00:00.000Z",
+              "dia": "2026-12-12",
+              "estado": "post",
+              "situacao": "STATUS_FULL_TIME",
+              "detalhe": "Finalizado",
+              "adiado": false,
+              "final": true,
+              "mandante": "Liverpool",
+              "visitante": "Leeds United",
+              "gols_mandante": 0,
+              "gols_visitante": 0,
+              "penaltis": null
+            },
+            {
+              "id": "401878742",
+              "liga": "eng.1",
+              "competicao": "Premier League",
+              "inicio": "2026-12-12T17:30:00.000Z",
+              "dia": "2026-12-12",
+              "estado": "post",
+              "situacao": "STATUS_FULL_TIME",
+              "detalhe": "Finalizado",
+              "adiado": false,
+              "final": true,
+              "mandante": "Manchester City",
+              "visitante": "Chelsea",
+              "gols_mandante": 3,
+              "gols_visitante": 3,
+              "penaltis": null
+            }
+          ]
+        }
+      },
+      {
+        "noticia": 2,
+        "editoria": "resultados",
+        "tela": "LaLiga",
+        "destaque": "",
+        "imagens": [],
+        "imagem_prompt": "scoreboard",
+        "imagem_ia": "",
+        "fala": "Na LaLiga: Levante três, Alavés três. Villareal dois, Rayo Vallecano zero. Málaga zero, Barcelona seis. Real Betis um, Racing Santander um.",
+        "placar": {
+          "competicao": "LaLiga",
+          "liga": "esp.1",
+          "dia": "2026-12-12",
+          "jogos": [
+            {
+              "id": "401882771",
+              "liga": "esp.1",
+              "competicao": "LaLiga",
+              "inicio": "2026-12-12T13:00:00.000Z",
+              "dia": "2026-12-12",
+              "estado": "post",
+              "situacao": "STATUS_FULL_TIME",
+              "detalhe": "Finalizado",
+              "adiado": false,
+              "final": true,
+              "mandante": "Levante",
+              "visitante": "Alavés",
+              "gols_mandante": 3,
+              "gols_visitante": 3,
+              "penaltis": null
+            },
+            {
+              "id": "401882767",
+              "liga": "esp.1",
+              "competicao": "LaLiga",
+              "inicio": "2026-12-12T15:15:00.000Z",
+              "dia": "2026-12-12",
+              "estado": "post",
+              "situacao": "STATUS_FULL_TIME",
+              "detalhe": "Finalizado",
+              "adiado": false,
+              "final": true,
+              "mandante": "Villareal",
+              "visitante": "Rayo Vallecano",
+              "gols_mandante": 2,
+              "gols_visitante": 0,
+              "penaltis": null
+            },
+            {
+              "id": "401882770",
+              "liga": "esp.1",
+              "competicao": "LaLiga",
+              "inicio": "2026-12-12T17:30:00.000Z",
+              "dia": "2026-12-12",
+              "estado": "post",
+              "situacao": "STATUS_FULL_TIME",
+              "detalhe": "Finalizado",
+              "adiado": false,
+              "final": true,
+              "mandante": "Málaga",
+              "visitante": "Barcelona",
+              "gols_mandante": 0,
+              "gols_visitante": 6,
+              "penaltis": null
+            },
+            {
+              "id": "401882775",
+              "liga": "esp.1",
+              "competicao": "LaLiga",
+              "inicio": "2026-12-12T20:00:00.000Z",
+              "dia": "2026-12-12",
+              "estado": "post",
+              "situacao": "STATUS_FULL_TIME",
+              "detalhe": "Finalizado",
+              "adiado": false,
+              "final": true,
+              "mandante": "Real Betis",
+              "visitante": "Racing Santander",
+              "gols_mandante": 1,
+              "gols_visitante": 1,
+              "penaltis": null
+            }
+          ]
+        }
+      },
+      {
+        "noticia": 3,
+        "editoria": "resultados",
+        "tela": "Italiano",
+        "destaque": "",
+        "imagens": [],
+        "imagem_prompt": "scoreboard",
+        "imagem_ia": "",
+        "fala": "No Italiano: Cagliari zero, Venezia zero. Lecce zero, Sassuolo um. Como dois, Bolonha um.",
+        "placar": {
+          "competicao": "Italiano",
+          "liga": "ita.1",
+          "dia": "2026-12-12",
+          "jogos": [
+            {
+              "id": "401874820",
+              "liga": "ita.1",
+              "competicao": "Italiano",
+              "inicio": "2026-12-12T14:00:00.000Z",
+              "dia": "2026-12-12",
+              "estado": "post",
+              "situacao": "STATUS_FULL_TIME",
+              "detalhe": "Finalizado",
+              "adiado": false,
+              "final": true,
+              "mandante": "Cagliari",
+              "visitante": "Venezia",
+              "gols_mandante": 0,
+              "gols_visitante": 0,
+              "penaltis": null
+            },
+            {
+              "id": "401874982",
+              "liga": "ita.1",
+              "competicao": "Italiano",
+              "inicio": "2026-12-12T17:00:00.000Z",
+              "dia": "2026-12-12",
+              "estado": "post",
+              "situacao": "STATUS_FULL_TIME",
+              "detalhe": "Finalizado",
+              "adiado": false,
+              "final": true,
+              "mandante": "Lecce",
+              "visitante": "Sassuolo",
+              "gols_mandante": 0,
+              "gols_visitante": 1,
+              "penaltis": null
+            },
+            {
+              "id": "401874821",
+              "liga": "ita.1",
+              "competicao": "Italiano",
+              "inicio": "2026-12-12T19:45:00.000Z",
+              "dia": "2026-12-12",
+              "estado": "post",
+              "situacao": "STATUS_FULL_TIME",
+              "detalhe": "Finalizado",
+              "adiado": false,
+              "final": true,
+              "mandante": "Como",
+              "visitante": "Bolonha",
+              "gols_mandante": 2,
+              "gols_visitante": 1,
+              "penaltis": null
+            }
+          ]
+        }
+      },
+      {
+        "noticia": 4,
+        "editoria": "resultados",
+        "tela": "Alemão",
+        "destaque": "",
+        "imagens": [],
+        "imagem_prompt": "scoreboard",
+        "imagem_ia": "",
+        "fala": "No Alemão: Borussia Dortmund quatro, Augsburg dois. Colônia quatro, RB Leipzig um. Paderborn um, SV Elversberg quatro. VfB Stuttgart dois, Union Berlin um. Borussia Monchengladbach dois, Eintracht Frankfurt dois.",
+        "placar": {
+          "competicao": "Alemão",
+          "liga": "ger.1",
+          "dia": "2026-12-12",
+          "jogos": [
+            {
+              "id": "401884709",
+              "liga": "ger.1",
+              "competicao": "Alemão",
+              "inicio": "2026-12-12T14:30:00.000Z",
+              "dia": "2026-12-12",
+              "estado": "post",
+              "situacao": "STATUS_FULL_TIME",
+              "detalhe": "Finalizado",
+              "adiado": false,
+              "final": true,
+              "mandante": "Borussia Dortmund",
+              "visitante": "Augsburg",
+              "gols_mandante": 4,
+              "gols_visitante": 2,
+              "penaltis": null
+            },
+            {
+              "id": "401884703",
+              "liga": "ger.1",
+              "competicao": "Alemão",
+              "inicio": "2026-12-12T14:30:00.000Z",
+              "dia": "2026-12-12",
+              "estado": "post",
+              "situacao": "STATUS_FULL_TIME",
+              "detalhe": "Finalizado",
+              "adiado": false,
+              "final": true,
+              "mandante": "Colônia",
+              "visitante": "RB Leipzig",
+              "gols_mandante": 4,
+              "gols_visitante": 1,
+              "penaltis": null
+            },
+            {
+              "id": "401884701",
+              "liga": "ger.1",
+              "competicao": "Alemão",
+              "inicio": "2026-12-12T14:30:00.000Z",
+              "dia": "2026-12-12",
+              "estado": "post",
+              "situacao": "STATUS_FULL_TIME",
+              "detalhe": "Finalizado",
+              "adiado": false,
+              "final": true,
+              "mandante": "Paderborn",
+              "visitante": "SV Elversberg",
+              "gols_mandante": 1,
+              "gols_visitante": 4,
+              "penaltis": null
+            },
+            {
+              "id": "401884708",
+              "liga": "ger.1",
+              "competicao": "Alemão",
+              "inicio": "2026-12-12T14:30:00.000Z",
+              "dia": "2026-12-12",
+              "estado": "post",
+              "situacao": "STATUS_FULL_TIME",
+              "detalhe": "Finalizado",
+              "adiado": false,
+              "final": true,
+              "mandante": "VfB Stuttgart",
+              "visitante": "Union Berlin",
+              "gols_mandante": 2,
+              "gols_visitante": 1,
+              "penaltis": null
+            },
+            {
+              "id": "401884705",
+              "liga": "ger.1",
+              "competicao": "Alemão",
+              "inicio": "2026-12-12T17:30:00.000Z",
+              "dia": "2026-12-12",
+              "estado": "post",
+              "situacao": "STATUS_FULL_TIME",
+              "detalhe": "Finalizado",
+              "adiado": false,
+              "final": true,
+              "mandante": "Borussia Monchengladbach",
+              "visitante": "Eintracht Frankfurt",
+              "gols_mandante": 2,
+              "gols_visitante": 2,
+              "penaltis": null
+            }
+          ]
+        }
+      },
+      {
+        "noticia": 5,
+        "editoria": "resultados",
+        "tela": "Francês",
+        "destaque": "",
+        "imagens": [],
+        "imagem_prompt": "scoreboard",
+        "imagem_ia": "",
+        "fala": "No Francês: Paris Saint-Germain dois, Paris FC zero. Angers um, Strasbourg zero. Brest zero, Troyes um. Le Havre AC dois, Le Mans zero. Nice um, Lens dois.",
+        "placar": {
+          "competicao": "Francês",
+          "liga": "fra.1",
+          "dia": "2026-12-12",
+          "jogos": [
+            {
+              "id": "401876370",
+              "liga": "fra.1",
+              "competicao": "Francês",
+              "inicio": "2026-12-12T16:15:00.000Z",
+              "dia": "2026-12-12",
+              "estado": "post",
+              "situacao": "STATUS_FULL_TIME",
+              "detalhe": "Finalizado",
+              "adiado": false,
+              "final": true,
+              "mandante": "Paris Saint-Germain",
+              "visitante": "Paris FC",
+              "gols_mandante": 2,
+              "gols_visitante": 0,
+              "penaltis": null
+            },
+            {
+              "id": "401876376",
+              "liga": "fra.1",
+              "competicao": "Francês",
+              "inicio": "2026-12-12T19:45:00.000Z",
+              "dia": "2026-12-12",
+              "estado": "post",
+              "situacao": "STATUS_FULL_TIME",
+              "detalhe": "Finalizado",
+              "adiado": false,
+              "final": true,
+              "mandante": "Angers",
+              "visitante": "Strasbourg",
+              "gols_mandante": 1,
+              "gols_visitante": 0,
+              "penaltis": null
+            },
+            {
+              "id": "401876374",
+              "liga": "fra.1",
+              "competicao": "Francês",
+              "inicio": "2026-12-12T19:45:00.000Z",
+              "dia": "2026-12-12",
+              "estado": "post",
+              "situacao": "STATUS_FULL_TIME",
+              "detalhe": "Finalizado",
+              "adiado": false,
+              "final": true,
+              "mandante": "Brest",
+              "visitante": "Troyes",
+              "gols_mandante": 0,
+              "gols_visitante": 1,
+              "penaltis": null
+            },
+            {
+              "id": "401876373",
+              "liga": "fra.1",
+              "competicao": "Francês",
+              "inicio": "2026-12-12T19:45:00.000Z",
+              "dia": "2026-12-12",
+              "estado": "post",
+              "situacao": "STATUS_FULL_TIME",
+              "detalhe": "Finalizado",
+              "adiado": false,
+              "final": true,
+              "mandante": "Le Havre AC",
+              "visitante": "Le Mans",
+              "gols_mandante": 2,
+              "gols_visitante": 0,
+              "penaltis": null
+            },
+            {
+              "id": "401876371",
+              "liga": "fra.1",
+              "competicao": "Francês",
+              "inicio": "2026-12-12T19:45:00.000Z",
+              "dia": "2026-12-12",
+              "estado": "post",
+              "situacao": "STATUS_FULL_TIME",
+              "detalhe": "Finalizado",
+              "adiado": false,
+              "final": true,
+              "mandante": "Nice",
+              "visitante": "Lens",
+              "gols_mandante": 1,
+              "gols_visitante": 2,
+              "penaltis": null
+            }
+          ]
+        }
+      }
+    ],
+    "fechamento_fala": "Esses foram os placares de ontem. Ao meio-dia tem o giro da bola: segue o VARzeiro.",
+    "fechamento_tela": "Meio-dia tem *giro*",
+    "serie": "Placar de ontem",
+    "titulo": "Placar de ontem (12/12): Premier League, LaLiga, Italiano e mais | VARzeiro",
+    "descricao": "Os resultados de 12/12, competição por competição. Fonte: ESPN.",
+    "pergunta": "Qual resultado mais te surpreendeu? 👇",
+    "hashtags": [
+      "futebol",
+      "placar",
+      "PremierLeague",
+      "LaLiga"
+    ]
+  },
+  "duracao_estimada": 57,
+  "alertas": [],
+  "historico": [
+    {
+      "ts": "2026-12-13T10:20:22.476Z",
+      "acao": "criada (placar, espn)"
+    },
+    {
+      "ts": "2026-12-13T10:20:45.371Z",
+      "acao": "revisor (placar): aprovar"
+    },
+    {
+      "ts": "2026-12-13T10:20:45.922Z",
+      "acao": "aprovada"
+    },
+    {
+      "ts": "2026-12-13T10:20:45.922Z",
+      "acao": "aprovada pelo agente revisor"
+    }
+  ],
+  "revisor": {
+    "modo": "sozinho",
+    "problemas": [
+      "revisor: abertura: A abertura destaca apenas um jogo e não o fato mais forte ou resumo do giro."
+    ],
+    "conferencia": [],
+    "decisao": "aprovar",
+    "motivos": [],
+    "avisos": [
+      "a IA comentou (os placares conferem com a ESPN): revisor: abertura: A abertura destaca apenas um jogo e não o fato mais forte ou resumo do giro."
+    ],
+    "tentativas": 0,
+    "passos": [
+      "aprovar"
+    ],
+    "em": "2026-12-13T10:20:45.371Z"
+  },
+  "telegram_msg": 82,
+  "mensagens": [
+    82
+  ],
+  "aprovada_em": "2026-12-13T10:20:45.922Z",
+  "producao_pedida": "2026-12-13T10:20:45.922Z"
+}
