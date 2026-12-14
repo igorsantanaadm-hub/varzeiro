@@ -23,12 +23,10 @@ jobs:
       fail-fast: false
       matrix:
         # rodada 2: testes no 26.04 (controle), testes no 24.04 e testes com tudo na memória RAM (/dev/shm) no 26.04
+        # rodada 2 (14/12): 24.04 também trava (3 de 6) → descartado. Rodada 3: controle x tudo na RAM, 8 de cada.
         variante: [testes, ram]
-        imagem: [ubuntu-latest, ubuntu-24.04]
-        n: [1, 2, 3, 4, 5, 6]
-        exclude:
-          - variante: ram
-            imagem: ubuntu-24.04
+        imagem: [ubuntu-latest]
+        n: [1, 2, 3, 4, 5, 6, 7, 8]
     steps:
       - name: Começar o batimento
         env:
@@ -84,8 +82,7 @@ jobs:
       - name: Instalar e testar 3 vezes, tudo na memória RAM
         if: matrix.variante == 'ram'
         run: |
-          mkdir -p /dev/shm/w /dev/shm/tmp; cp -r .github robo ferramentas config.yml package.json package-lock.json /dev/shm/w/
-          [ -d assets ] && cp -r assets /dev/shm/w/ || true; [ -d dados ] && cp -r dados /dev/shm/w/ || true; [ -d pautas ] && cp -r pautas /dev/shm/w/ || true
+          mkdir -p /dev/shm/w /dev/shm/tmp; cp -a . /dev/shm/w/
           cd /dev/shm/w; export TMPDIR=/dev/shm/tmp
           echo "instalar" > /dev/shm/etapa; bash ferramentas/instalar.sh
           for i in 1 2 3; do echo "teste $i" > /dev/shm/etapa; node robo/teste.js > /dev/shm/teste_$i.txt 2>&1; tail -1 /dev/shm/teste_$i.txt; done
