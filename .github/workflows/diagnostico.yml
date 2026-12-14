@@ -17,54 +17,59 @@ concurrency:
 
 jobs:
   maquina:
-    runs-on: ubuntu-latest
+    runs-on: ${{ matrix.imagem }}
     timeout-minutes: 6
     strategy:
       fail-fast: false
       matrix:
-        variante: [testes, parada]
+        # rodada 2: testes no 26.04 (controle), testes no 24.04 e testes com tudo na memória RAM (/dev/shm) no 26.04
+        variante: [testes, ram]
+        imagem: [ubuntu-latest, ubuntu-24.04]
         n: [1, 2, 3, 4, 5, 6]
+        exclude:
+          - variante: ram
+            imagem: ubuntu-24.04
     steps:
       - name: Começar o batimento
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           REPO: ${{ github.repository }}
           SHA: ${{ github.sha }}
-          NOME: diag-${{ matrix.variante }}-${{ matrix.n }}-${{ github.run_id }}
+          NOME: diag-${{ matrix.variante }}-${{ matrix.imagem }}-${{ matrix.n }}-${{ github.run_id }}
         run: |
           id=$(gh api -X POST "repos/$REPO/check-runs" -f name="$NOME" -f head_sha="$SHA" -f status=in_progress -q .id)
           echo "check run $id"
-          echo "início" > /tmp/etapa
-          cat > /tmp/batida.sh <<'SH'
+          echo "início" > /dev/shm/etapa
+          cat > /dev/shm/batida.sh <<'SH'
           #!/usr/bin/env bash
           id=$1
           while true; do
             {
-              echo "### $(date -u +%H:%M:%S.%N | cut -c1-12) etapa: $(cat /tmp/etapa) · uptime: $(cut -d' ' -f1 /proc/uptime)s"
+              echo "### $(date -u +%H:%M:%S.%N | cut -c1-12) etapa: $(cat /dev/shm/etapa) · uptime: $(cut -d' ' -f1 /proc/uptime)s"
               echo "carga: $(cat /proc/loadavg)"
               free -m | sed -n 2,3p
               echo "pressão: $(cat /proc/pressure/memory 2>/dev/null | head -1) | io: $(cat /proc/pressure/io 2>/dev/null | head -1) | cpu: $(cat /proc/pressure/cpu 2>/dev/null | head -1)"
               ps -eo pid,stat,pcpu,rss,etimes,comm --sort=-pcpu | head -8
               echo "kernel:"; sudo dmesg -T 2>/dev/null | tail -4
               echo
-            } > /tmp/agora
-            cat /tmp/agora >> /tmp/historico
-            tail -c 60000 /tmp/historico > /tmp/resumo
-            gh api -X PATCH "repos/$REPO/check-runs/$id" -f "output[title]=$(head -1 /tmp/agora | cut -c1-200)" \
-              -F "output[summary]=@/tmp/resumo" > /dev/null 2>&1 || echo "batida falhou $(date -u +%T)" >> /tmp/historico
+            } > /dev/shm/agora
+            cat /dev/shm/agora >> /dev/shm/historico
+            tail -c 60000 /dev/shm/historico > /dev/shm/resumo
+            gh api -X PATCH "repos/$REPO/check-runs/$id" -f "output[title]=$(head -1 /dev/shm/agora | cut -c1-200)" \
+              -F "output[summary]=@/dev/shm/resumo" > /dev/null 2>&1 || echo "batida falhou $(date -u +%T)" >> /dev/shm/historico
             sleep 2
           done
           SH
-          chmod +x /tmp/batida.sh
-          nohup /tmp/batida.sh "$id" > /dev/null 2>&1 &
-          echo "$id" > /tmp/check_id
+          chmod +x /dev/shm/batida.sh
+          nohup /dev/shm/batida.sh "$id" > /dev/null 2>&1 &
+          echo "$id" > /dev/shm/check_id
           sleep 3
 
       - name: Baixar o código
-        run: echo "checkout" > /tmp/etapa
+        run: echo "checkout" > /dev/shm/etapa
       - uses: actions/checkout@v4
       - name: Preparar o Node (marca)
-        run: echo "setup-node" > /tmp/etapa
+        run: echo "setup-node" > /dev/shm/etapa
       - uses: actions/setup-node@v4
         with:
           node-version: '22'
@@ -72,14 +77,19 @@ jobs:
       - name: Instalar e testar 3 vezes
         if: matrix.variante == 'testes'
         run: |
-          echo "instalar" > /tmp/etapa; bash ferramentas/instalar.sh
-          for i in 1 2 3; do echo "teste $i" > /tmp/etapa; node robo/teste.js > /tmp/teste_$i.txt 2>&1; tail -1 /tmp/teste_$i.txt; done
-          echo "fim dos testes" > /tmp/etapa; sleep 20
+          echo "instalar" > /dev/shm/etapa; bash ferramentas/instalar.sh
+          for i in 1 2 3; do echo "teste $i" > /dev/shm/etapa; node robo/teste.js > /dev/shm/teste_$i.txt 2>&1; tail -1 /dev/shm/teste_$i.txt; done
+          echo "fim dos testes" > /dev/shm/etapa; sleep 20
 
-      - name: Só esperar (sem node)
-        if: matrix.variante == 'parada'
+      - name: Instalar e testar 3 vezes, tudo na memória RAM
+        if: matrix.variante == 'ram'
         run: |
-          echo "parada" > /tmp/etapa; sleep 60; echo "fim da parada" > /tmp/etapa; sleep 5
+          mkdir -p /dev/shm/w /dev/shm/tmp; cp -r robo ferramentas config.yml package.json package-lock.json /dev/shm/w/
+          [ -d assets ] && cp -r assets /dev/shm/w/ || true; [ -d dados ] && cp -r dados /dev/shm/w/ || true; [ -d pautas ] && cp -r pautas /dev/shm/w/ || true
+          cd /dev/shm/w; export TMPDIR=/dev/shm/tmp
+          echo "instalar" > /dev/shm/etapa; bash ferramentas/instalar.sh
+          for i in 1 2 3; do echo "teste $i" > /dev/shm/etapa; node robo/teste.js > /dev/shm/teste_$i.txt 2>&1; tail -1 /dev/shm/teste_$i.txt; done
+          echo "fim dos testes" > /dev/shm/etapa; sleep 20
 
       - name: Fechar o batimento
         if: always()
@@ -87,6 +97,6 @@ jobs:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           REPO: ${{ github.repository }}
         run: |
-          echo "terminou bem" > /tmp/etapa; sleep 5
+          echo "terminou bem" > /dev/shm/etapa; sleep 5
           pkill -f batida.sh || true
-          gh api -X PATCH "repos/$REPO/check-runs/$(cat /tmp/check_id)" -f status=completed -f conclusion=success -f "output[title]=terminou bem" -F "output[summary]=@/tmp/resumo" > /dev/null
+          gh api -X PATCH "repos/$REPO/check-runs/$(cat /dev/shm/check_id)" -f status=completed -f conclusion=success -f "output[title]=terminou bem" -F "output[summary]=@/dev/shm/resumo" > /dev/null
