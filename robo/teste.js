@@ -1061,9 +1061,34 @@ t('encomenda: workflow válido, texto só por env, grupo de concorrência própr
   assert.strictEqual(job.env.PAUTA, '${{ inputs.pauta }}');
   const runs = job.steps.filter(s2 => s2.run).map(s2 => s2.run);
   assert.ok(runs.every(x => !/inputs\./.test(x)), 'o texto do pedido nunca pode ir direto no run:');
-  assert.ok(runs.indexOf('npm test') >= 0 && runs.indexOf('npm test') < runs.indexOf('node robo/encomenda.js'));
+  assert.ok(runs.indexOf('node robo/teste.js') >= 0 && runs.indexOf('node robo/teste.js') < runs.indexOf('node robo/encomenda.js'));
   assert.ok(runs.indexOf('node robo/encomenda.js') < runs.indexOf('node robo/encomenda.js --enviar'));
   assert.ok(runs.filter(x => /git add/.test(x)).every(x => /git add dados\/encomendas /.test(x)), 'só salva a pasta dos pedidos');
+});
+
+t('workflows: o npm só roda se o cache das dependências faltar (14/12/2026: o GitHub congelava no npm)', () => {
+  const pasta = path.join(__dirname, '..', '.github', 'workflows');
+  for (const f of fs.readdirSync(pasta).filter(x => x.endsWith('.yml'))) {
+    const txt = fs.readFileSync(path.join(pasta, f), 'utf8');
+    assert.ok(!/npm test/.test(txt.replace(/#.*$/gm, '')), f + ': testes com node robo/teste.js, não npm test');
+    assert.ok(!/cache: npm/.test(txt), f + ': o cache é da pasta node_modules, não do npm');
+    for (const linha of txt.split('\n').filter(l => /npm ci/.test(l)))
+      assert.ok(/test -f node_modules\/js-yaml\/package\.json \|\| npm ci/.test(linha), f + ': npm ci só sem o cache');
+    if (/npm ci/.test(txt)) assert.ok(/path: node_modules/.test(txt), f + ': falta o passo que recupera o node_modules');
+  }
+});
+
+t('pautas: vigia sem npm chama outra rodada e derruba a travada (no máximo 2 extras, nunca no botão manual)', () => {
+  const w = require('js-yaml').load(fs.readFileSync(path.join(__dirname, '..', '.github', 'workflows', 'pautas.yml'), 'utf8'));
+  const vg = w.jobs.vigia;
+  assert.ok(vg && !vg.needs, 'o vigia roda ao lado da rodada');
+  assert.ok(/workflow_dispatch/.test(vg.if) && /tentativa \|\| 0\) < 2/.test(vg.if));
+  const run = vg.steps.map(s2 => s2.run || '').join('\n');
+  assert.ok(!/npm/.test(run));
+  assert.ok(/Montar o giro/.test(run) && w.jobs.pautas.steps.some(s2 => s2.name === 'Montar o giro'), 'o nome do passo tem de bater');
+  assert.ok(run.indexOf('dispatches') < run.indexOf('force-cancel'), 'chama a nova antes de derrubar (o cancelamento derruba o vigia também)');
+  assert.ok(/event_type=largada/.test(run) && w.on.repository_dispatch.types.includes('largada'));
+  assert.strictEqual(w.jobs.pautas.name || 'pautas', 'pautas', 'o vigia procura o job pelo nome "pautas"');
 });
 
 // ================================================================== edições de placar (07/12/2026)
