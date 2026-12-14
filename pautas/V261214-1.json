@@ -1,7 +1,7 @@
 {
   "id": "V261214-1",
   "criada_em": "2026-12-14T14:17:15.948Z",
-  "status": "aprovada",
+  "status": "video_aprovado",
   "categoria": "giro",
   "edicao": {
     "nome": "dia",
@@ -612,6 +612,18 @@
     {
       "ts": "2026-12-14T15:44:13.510Z",
       "acao": "revisor: refazer vídeo (no vídeo: No segundo 19, a imagem mostra uma criança chutando bola em um parque, o que não combina com a notícia de mercado de transferências de um cl)"
+    },
+    {
+      "ts": "2026-12-14T17:22:51.936Z",
+      "acao": "vídeo produzido"
+    },
+    {
+      "ts": "2026-12-14T17:22:51.939Z",
+      "acao": "vídeo aprovado"
+    },
+    {
+      "ts": "2026-12-14T17:22:51.941Z",
+      "acao": "vídeo aprovado pelo agente revisor"
     }
   ],
   "descartes_edicao": 0,
@@ -634,7 +646,8 @@
   "mensagens": [
     84,
     85,
-    86
+    86,
+    89
   ],
   "aprovada_em": "2026-12-14T14:36:25.293Z",
   "producao_pedida": "2026-12-14T15:44:13.510Z",
@@ -651,11 +664,96 @@
     ],
     "sem_imagem": []
   },
-  "imagens_refazer": [
-    1
-  ],
   "imagens_recusadas": [
     "pixabayv:34602",
     "wikimedia:File:Soccer ball on grass.jpg"
-  ]
+  ],
+  "video": {
+    "produzido_em": "2026-12-14T17:22:51.936Z",
+    "duracao": 39.666667,
+    "tamanho_mb": 8.3,
+    "file_id": "BAACAgEAAxkDAANZayAl64kI-A6kJ0qgGZqJQOefAAHAAAI8DgACRc0BRa7IOtNgB44_PQQ",
+    "telegram_msg": 89,
+    "prompts": [
+      "football stadium night",
+      "soccer trophy",
+      "soccer penalty kick",
+      "football stadium night",
+      "soccer player training stadium field",
+      "soccer player training stadium field",
+      "hospital corridor"
+    ],
+    "minutos_producao": 7.9,
+    "voz": "Gemini (Puck)",
+    "trilha": {
+      "arquivo": "propria-documentario.mp3",
+      "id": "propria-documentario",
+      "titulo": "Documentário — piano de feltro e cordas, sem bateria forte (80 bpm)",
+      "autor": "Robô Jararaca (ferramentas/compor.py)",
+      "licenca": "própria",
+      "fonte": "composta por código, sem amostras de terceiros; copiada do Jararaca (mesmo dono)",
+      "adicionada_em": "2026-11-24T00:00:00.000Z"
+    },
+    "problemas": [],
+    "versao": 1,
+    "imagens": [
+      [
+        {
+          "id": "pixabayv:212642",
+          "banco": "video",
+          "credito": "Pixabay / xat-ch",
+          "ia": false,
+          "video": true,
+          "do_acervo": true
+        }
+      ],
+      [
+        {
+          "id": "pixabayv:202749",
+          "banco": "video",
+          "credito": "Pixabay / Matthias_Groeneveld",
+          "ia": false,
+          "video": true,
+          "do_acervo": true
+        },
+        {
+          "id": "openverse:90501d1a-473e-44a5-80f6-f609612e0b8b",
+          "banco": "openverse",
+          "credito": "Lawrie Cate / CC BY 2.0",
+          "ia": false,
+          "video": false,
+          "do_acervo": true
+        }
+      ],
+      [
+        {
+          "id": "pixabayv:10827",
+          "banco": "video",
+          "credito": "Pixabay / Coverr-Free-Footage",
+          "ia": false,
+          "video": true,
+          "do_acervo": false
+        }
+      ],
+      [
+        {
+          "id": "pixabay:1853667",
+          "banco": "pixabay",
+          "credito": "Pixabay / Pexels",
+          "ia": false,
+          "video": false,
+          "do_acervo": false
+        }
+      ]
+    ],
+    "creditos": [
+      "Pixabay / xat-ch",
+      "Pixabay / Matthias_Groeneveld",
+      "Lawrie Cate / CC BY 2.0",
+      "Pixabay / Coverr-Free-Footage",
+      "Pixabay / Pexels"
+    ],
+    "aprovado_em": "2026-12-14T17:22:51.939Z"
+  },
+  "revisor_agendar": "2026-12-14T17:22:51.941Z"
 }
