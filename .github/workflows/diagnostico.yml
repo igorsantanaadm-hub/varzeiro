@@ -84,7 +84,7 @@ jobs:
       - name: Instalar e testar 3 vezes, tudo na memória RAM
         if: matrix.variante == 'ram'
         run: |
-          mkdir -p /dev/shm/w /dev/shm/tmp; cp -r robo ferramentas config.yml package.json package-lock.json /dev/shm/w/
+          mkdir -p /dev/shm/w /dev/shm/tmp; cp -r .github robo ferramentas config.yml package.json package-lock.json /dev/shm/w/
           [ -d assets ] && cp -r assets /dev/shm/w/ || true; [ -d dados ] && cp -r dados /dev/shm/w/ || true; [ -d pautas ] && cp -r pautas /dev/shm/w/ || true
           cd /dev/shm/w; export TMPDIR=/dev/shm/tmp
           echo "instalar" > /dev/shm/etapa; bash ferramentas/instalar.sh
