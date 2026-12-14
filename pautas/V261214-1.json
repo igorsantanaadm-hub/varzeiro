@@ -1,0 +1,639 @@
+{
+  "id": "V261214-1",
+  "criada_em": "2026-12-14T14:17:15.948Z",
+  "status": "aprovada",
+  "categoria": "giro",
+  "edicao": {
+    "nome": "dia",
+    "tipo": "giro",
+    "texto": "12:30",
+    "publicar_em": "2026-12-14T15:30:00.000Z"
+  },
+  "vence_em": "2026-12-15T00:17:15.948Z",
+  "tema": "Palmeiras fecha 2026 com quatro títulos e queda no Mundial · Palmeiras registra maior faturamento do futebol brasileiro no ano · River Plate é campeão argentino e Grêmio fica no pote 2 · Santos oficializa proposta de empréstimo por Claudinho",
+  "noticias": [
+    {
+      "manchete": "Palmeiras fecha 2026 com quatro títulos e eliminação na semifinal do Mundial",
+      "veiculo": "BH 24 Horas",
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQc3hrUXFjRlBkUk83NEhqR3AtR1gzR0lDZTkxX21KS0ZkMkQ1dm9VTnBQSUppTGxHUkJBRmpFOElhR0Z1LWNxV2FNSkpGTXJMb1gxR094YlVBNTRDY3k2N0FpSUQtT2RVdVc2WTd2UFZacDNqR0JHQksySHUyXzNOcm9vRUZGdktMdkdjSGRCWEJld2R0VTZOUUxDSVo0QkxJRnBCREhfQm5pRkpuN0hjSg?oc=5",
+      "assunto": "Palmeiras fecha 2026 com quatro títulos e queda no Mundial",
+      "editoria": "copas",
+      "nota": 8,
+      "violencia": false,
+      "checagem": {
+        "afirmacoes": [
+          {
+            "texto": "O Palmeiras encerrou a temporada 2026 conquistando quatro títulos.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2,
+              4,
+              5,
+              6
+            ],
+            "independentes": 4,
+            "oficial": false,
+            "veiculos": [
+              "tvsimbrasil.com.br",
+              "lance.com.br",
+              "placar.com.br",
+              "Terra",
+              "tvprefeito.com"
+            ],
+            "reconhecidos": 3
+          },
+          {
+            "texto": "O Palmeiras foi eliminado na semifinal do Mundial/Copa Intercontinental pelo Mamelodi Sundowns.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2,
+              3
+            ],
+            "independentes": 3,
+            "oficial": false,
+            "veiculos": [
+              "tvsimbrasil.com.br",
+              "lance.com.br",
+              "UOL"
+            ],
+            "reconhecidos": 2
+          },
+          {
+            "texto": "Abel Ferreira chegou à sua terceira Libertadores e se igualou a Zubeldía.",
+            "status": "FONTE ÚNICA",
+            "fontes": [
+              1
+            ],
+            "independentes": 1,
+            "oficial": false,
+            "veiculos": [
+              "tvsimbrasil.com.br"
+            ],
+            "reconhecidos": 0
+          }
+        ],
+        "fato_central": "O Palmeiras fechou a temporada de 2026 com quatro títulos conquistados e a eliminação na semifinal da Copa Intercontinental para o Mamelodi Sundowns.",
+        "ressalvas": "",
+        "lados": "",
+        "data_do_fato": "13/12/2026",
+        "veredito": "PASSA",
+        "motivo": "O fato central está amplamente confirmado por múltiplas fontes e matérias recentes.",
+        "ajustes": []
+      },
+      "fontes": [
+        {
+          "n": 1,
+          "titulo": "Palmeiras fecha 2026 com 4 títulos, mas cai no Mundial",
+          "url": "https://tvsimbrasil.com.br/sp/sao-paulo/esportes/noticia/2026/12/14/palmeiras-fecha-2026-4-titulos-cai-semifinal-mundial",
+          "dominio": "tvsimbrasil.com.br",
+          "data": "Mon, 14 Dec 2026 05:00:00 GMT",
+          "trecho": "Palmeiras fecha 2026 com 4 títulos, mas cai no Mundial. Abel Ferreira chega à 3ª Libertadores e se iguala a Zubeldía, mas time cai para o Mamelodi Sundowns",
+          "completo": "",
+          "manchete": false
+        },
+        {
+          "n": 2,
+          "titulo": "Palmeiras fecha 2026 com maior número de jogos disputados e títulos conquistados",
+          "url": "https://www.lance.com.br/palmeiras/palmeiras-fecha-2026-com-maior-numero-de-jogos-disputados-e-titulos-conquistados.html",
+          "dominio": "lance.com.br",
+          "data": "Sun, 13 Dec 2026 15:00:00 GMT",
+          "trecho": "O Palmeiras encerrou sua participação na temporada 2026 com a derrota para o Mamelodi Sundowns, da África do Sul, na semifinal da Copa Intercontinental.",
+          "completo": "",
+          "manchete": false
+        },
+        {
+          "n": 3,
+          "titulo": "Assista aos melhores momentos da eliminação do Palmeiras no Mundial",
+          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNT29lNFluNHA2aUZ5RHl4ZnFQN2cwMU1lNGlleUNBUU1VUmlhanVJVE5Nd19PVjNkT0JFcEE0VFZrYnoxNnJBNy0wcy0xOUx1QlZ6RkpDV2VQaU9YWnl3NVZxb2FyLVNqMER3U0FBd2NlTmJRMGlwS21LMzBCS2hJQllkU0xQeXNFdU15eHpjZDZIeFZqQlZaMlZKeGFkY2VSQkY5cEFFcjd5YVYtOTlmZTh4cnBjMUpjWmpybXNR0gG-AUFVX3lxTE1Pb2U0WW40cDZpRnlEeXhmcVA3ZzAxTWU0aWV5Q0FRTVVSaWFqdUlUTk13X09WM2RPQkVwQTRUVmtiejE2ckE3LTBzLTE5THVCVnpGSkNXZVBpT1haeXc1VnFvYXItU2owRHdTQUF3Y2VOYlEwaXBLbUszMEJLaElCWWRTTFB5c0V1TXl4emNkNkh4VmpCVloyVkp4YWRjZVJCRjlwQUVyN3lhVi05OWZlOHhycGMxSmNaanJtc1E?oc=5",
+          "dominio": "bol.uol.com.br",
+          "data": "2026-12-12",
+          "trecho": "Assista aos melhores momentos da eliminação do Palmeiras no Mundial",
+          "completo": "",
+          "manchete": true
+        },
+        {
+          "n": 4,
+          "titulo": "Palmeiras peca no Intercontinental, mas pode celebrar ano com quatro troféus",
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPYlF5TldULW5zM0JaSjVPRFhMdzZWeGdva3BqYXZjcmpyWTd2dTBMQlBQbnBXdHFqS1pKcmdNNFg1YW1rNmVPN3dTTGVUSVlXTHlYVWdyMXdtaU9VSFFpbE1EbDBJRElpRFhHTU5TZ0RtbWVfcGlTSFI2NkhzYUxxWkRYZWh6QTZZWXhQN3hoVjk0RFJpTEpSVF9BMDRxczY0TURpRXZidktZay1VNVlfaGZ0NWNLQnc?oc=5",
+          "dominio": "placar.com.br",
+          "data": "2026-12-12",
+          "trecho": "Palmeiras peca no Intercontinental, mas pode celebrar ano com quatro troféus",
+          "completo": "",
+          "manchete": true
+        },
+        {
+          "n": 5,
+          "titulo": "Palmeiras fecha 2026 com recorde de taças e frustração por não encarar o PSG no Intercontinental",
+          "url": "https://news.google.com/rss/articles/CBMilAJBVV95cUxPNEs4R2JsV0RjQ2tSMmxkSmVJTTBseGcwYWpaanZ2Z2p1Z3NfNFEza2NCc0Zqc3Zjd1hSTjdNZ1lKa3JBTVBldFlpVlh1dG1TZGdzNTctTDJ6SGRiUW5UMWVFbXpEYlJlMjBuVlBWYnNEVTE0OFd3RU9zeU00blAwaERSV0F5VHJUcURMNGI0RkxlRVJWUUVPYlZwWUhuNThDMGVXQ1dYbUNiSk0zSnNkb1VZbjJncGJoM21STEwyRnFxN2pwRnRQN3lxYUZyN1pGSmVBLW1uVkhIdVZaT1ZiVm00X2ZyblBoWjNFeW1kbUFVQVh1Y3kzOFhuSldMV1lBN2hmRDhWSS1OdmYwNXJzcXVRei0?oc=5",
+          "dominio": "terra.com.br",
+          "data": "2026-12-12",
+          "trecho": "Palmeiras fecha 2026 com recorde de taças e frustração por não encarar o PSG no Intercontinental",
+          "completo": "",
+          "manchete": true
+        },
+        {
+          "n": 6,
+          "titulo": "Palmeiras fecha 2026 com maior número de jogos disputados e títulos conquistados",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNb0xtd0R2NzkxdndCZnFzdHR1SWRxaVZPdUxfcjFrVnozWDhkZmZyOEowbGF1WGtLNjdHT25XS0wtaEhsUFptN2RlbndxcHY0bk9lOUlYeTk0TmZPaGZ4YzdQYVZlb25uNThxS2E5WDRWQWRDdzVwNnVnU2lISDNBN2ZBcHYtSG5PZ1VMNHVBa2FodnlDVEYteUNKWUdsZ01UVWdIOXRCcw?oc=5",
+          "dominio": "tvprefeito.com",
+          "data": "2026-12-13",
+          "trecho": "Palmeiras fecha 2026 com maior número de jogos disputados e títulos conquistados",
+          "completo": "",
+          "manchete": true
+        }
+      ],
+      "n": 2
+    },
+    {
+      "manchete": "River Plate conquista título argentino e coloca Grêmio no pote 2 da Libertadores",
+      "veiculo": "Bolavip Brasil",
+      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1GTkJRcnVIMDhxNFN2V3RNa0ZwbzRyYzBFcUlGMG15UGlFZkFEOG9wV1k3dm10T2ZxcWVDeW1UQk9qeVhSNmc1LXdnTDBWb3Rad0VyVEJJTFdkS2JhX2kzMWkxTEZpUTJKckRzQnJrOGF3b2s3eUxtaWdVTC1vQQ?oc=5",
+      "assunto": "River Plate é campeão argentino e Grêmio fica no pote 2",
+      "editoria": "copas",
+      "nota": 8,
+      "violencia": false,
+      "checagem": {
+        "afirmacoes": [
+          {
+            "texto": "O River Plate venceu o Rosario Central nos pênaltis neste sábado (12) e conquistou o Torneio Clausura do Campeonato Argentino.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              2,
+              4
+            ],
+            "independentes": 2,
+            "oficial": false,
+            "veiculos": [
+              "clicrbs.com.br",
+              "CNN Brasil"
+            ],
+            "reconhecidos": 2
+          },
+          {
+            "texto": "Com o título do River Plate, o Grêmio foi colocado no pote 2 e perdeu a vaga no pote 1 da Libertadores.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              2,
+              3,
+              5,
+              6
+            ],
+            "independentes": 4,
+            "oficial": false,
+            "veiculos": [
+              "clicrbs.com.br",
+              "ge",
+              "wh3.com.br",
+              "bolavip.com"
+            ],
+            "reconhecidos": 2
+          }
+        ],
+        "fato_central": "O River Plate conquistou o título do Torneio Clausura do Campeonato Argentino ao vencer o Rosario Central nos pênaltis, colocando o Grêmio no pote 2 da Libertadores.",
+        "ressalvas": "",
+        "lados": "",
+        "data_do_fato": "12/12/2026",
+        "veredito": "PASSA",
+        "motivo": "O fato central está totalmente confirmado por múltiplas fontes e é recente.",
+        "ajustes": []
+      },
+      "fontes": [
+        {
+          "n": 1,
+          "titulo": "Final do Clausura entre Rosario Central e River Plate pode mudar o pote do Grêmio na Libertadores 2027",
+          "url": "https://m.dongqiudi.com/pt/news/411343",
+          "dominio": "m.dongqiudi.com",
+          "data": "Sun, 13 Dec 2026 14:00:00 GMT",
+          "trecho": "Projeção do Infobae aponta que o Grêmio fica no Pote 1 da Libertadores 2027 se o Rosario Central vencer o Clausura, mas cai ao Pote 2 se o River Plate for",
+          "completo": "",
+          "manchete": false
+        },
+        {
+          "n": 2,
+          "titulo": "River Plate é campeão na Argentina e tira Grêmio do pote 1 da Libertadores | GZH",
+          "url": "https://gauchazh.clicrbs.com.br/esportes/gremio/noticia/2026/12/river-plate-e-campeao-na-argentina-e-tira-gremio-do-pote-1-da-libertadores-cmxl5upzs0243016i6u9an6r4.html",
+          "dominio": "gauchazh.clicrbs.com.br",
+          "data": "Sun, 13 Dec 2026 01:24:21 GMT",
+          "trecho": "Alejandro PAGNI / AFP O River Plate venceu o Rosario Central nos pênaltis neste sábado (12) e conquistou o Torneio Clausura do Campeonato Argentino. Com o título, garantiu vaga na Copa Libertadores. Como está à frente do Grêmio no ranking da Conmebol, ficou com a vaga gremista entre os cabeças de chave. A decisão foi em jogo único, em La Plata. O goleiro Santiago Beltrán defendeu duas cobranças. [...] Os cabeças de chave Os potes da Libertadores são definidos pelo ranking de clubes da Conmebol, e cada um deles tem oito clubes. Agora com o River, o pote 1 tem Palmeiras, Flamengo, Fluminense, Boca Juniors, River Plate, Independiente del Valle, Peñarol e Olimpia. Cada grupo terá um desses times. [...] O Grêmio está na Libertadores como vice-campeão da Copa do Brasil e agora vai ao sorteio no pote 2. Como não pode cair com brasileiros, os possíveis rivais do pote 1 são Boca Juniors, River Pl",
+          "completo": "Alejandro PAGNI / AFP O River Plate venceu o Rosario Central nos pênaltis neste sábado (12) e conquistou o Torneio Clausura do Campeonato Argentino. Com o título, garantiu vaga na Copa Libertadores . Como está à frente do Grêmio no ranking da Conmebol , ficou com a vaga gremista entre os cabeças de chave. A decisão foi em jogo único, em La Plata. O goleiro Santiago Beltrán defendeu duas cobranças. Os cabeças de chave Os potes da Libertadores são definidos pelo ranking de clubes da Conmebol, e cada um deles tem oito clubes. Agora com o River, o pote 1 tem Palmeiras , Flamengo , Fluminense , Boca Juniors , River Plate , Independiente del Valle , Peñarol e Olimpia . Cada grupo terá um desses times. O Grêmio está na Libertadores como vice-campeão da Copa do Brasil e agora vai ao sorteio no pote 2. Como não pode cair com brasileiros, os possíveis rivais do pote 1 são Boca Juniors, River Plate, Independiente del Valle, Peñarol e Olimpia. 📩 Receba as principais notícias do Grêmio direto no seu e-mail. Clique aqui e inscreva-se na newsletter do Tricolor.",
+          "manchete": false
+        },
+        {
+          "n": 3,
+          "titulo": "Grêmio perde vaga no pote 1 da Libertadores após título do River Plate na Argentina",
+          "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNOXFRanB0STZmTEp2ZUhzbmtESWxqT3dVWGJCZDFWTFJhQ29TdDRQcDk2T3hKckJ2allBaElERDE3MS1YOEVublFpWEdPelRkNFRhc25vRFRmQWxrdzRlczJKal8temJCTjh4SWVOU3RiUEZub3paUE13R1hIWVM0NWlaM01oQ29Bc2N3aHAwdUJyNW1uTXZDMGQ1RGNteXc1WGtRNnM2ems2SjhWbUN1LXgzNmZYMnZkMl9OSkx1OXRhRGtKQkVKMzhRSDI3QzRCR3Y3NHBZT2xlTVlzUC03TTFJZEpnbXl40gH3AUFVX3lxTE5lNWF4T2ZzcGhiZEdNZXVicG11RHhZXzJzd1d3QWItUHpGSXR3b1VQdWRpeGIzM0dOVmRvRG1ucVU3eDBkNDJwNmNhS0lNdUdqdnZMYjhfSjUxVTlrQVd2SUpVbUNVZHlwOU1YSXE0SnRXVlduX0I2UWNqeEJQM21wMFdJZ0ZQbWF2RmpuVjJzQTRsRkd1ajMtZEg4NFVOSEpmR1BTR3RDb1pjeW12S25Sb01zTXpiQWJiRmwtcEVMM1k1TTFjRUMzbl94LUhzWUFfS3Q3RDFHYnkwLTA4a0dZQ28wX3pLQkRiNXkyX0RMNDJraDFSVjg?oc=5",
+          "dominio": "ge.globo.com",
+          "data": "2026-12-13",
+          "trecho": "Grêmio perde vaga no pote 1 da Libertadores após título do River Plate na Argentina",
+          "completo": "",
+          "manchete": true
+        },
+        {
+          "n": 4,
+          "titulo": "River Plate conquista Campeonato Argentino nos pênaltis",
+          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNazhHaVB5aEsxZHE0NnhsbUZLOXRFZWJWb0x6b3A0SnZOYnJHczlQMFphNlF5X1RtTjdMUU1ZRVdPeVd0ZUJQcHRrSnNsc3hIYzN0X0xwMi1KaG5MMGkzRmt4Z3ExeUJzemRESk1zN3NTQlZOQW12VzZRcDlZTFl3UmE0RzhXQXhGUkNwS0VoMHpzWFJUMm5hNDcyTndEb1hkeDh6SGJXd2pKdUc1emJfUWpmVVhsQktLdEx4cDR0MzFkQQ?oc=5",
+          "dominio": "cnnbrasil.com.br",
+          "data": "2026-12-13",
+          "trecho": "River Plate conquista Campeonato Argentino nos pênaltis",
+          "completo": "",
+          "manchete": true
+        },
+        {
+          "n": 5,
+          "titulo": "Título do River Plate tira Grêmio do grupo de cabeças de chave da Libertadores de 2027",
+          "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPYTExSVJDMmJJb25leDVhWlh0MmM3OWEtS241TGVScWJJeTFwamFSd0Zad25oMXNiV1NCNklCTDVSZTNYdS1NdnZUTG9nTUVLbmZmVUZJd1ozeHRGS2pmenVKZEhZX0ZqVGw0cjNCX09Wb1pXcE1JVEdybHF3cGlXcmlueS1tLVBRMlg0R29hZzdHMHFWNUY0YUc3bHFzU0h4eHNtY1lPaUhuSU5UM3RfNnpORHhYWkw2ZEdSY09fd1Bjc3RmLWJCZFJpWVZHYUk?oc=5",
+          "dominio": "wh3.com.br",
+          "data": "2026-12-13",
+          "trecho": "Título do River Plate tira Grêmio do grupo de cabeças de chave da Libertadores de 2027",
+          "completo": "",
+          "manchete": true
+        },
+        {
+          "n": 6,
+          "titulo": "River Plate conquista título argentino e coloca Grêmio no pote 2 da Libertadores",
+          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1GTkJRcnVIMDhxNFN2V3RNa0ZwbzRyYzBFcUlGMG15UGlFZkFEOG9wV1k3dm10T2ZxcWVDeW1UQk9qeVhSNmc1LXdnTDBWb3Rad0VyVEJJTFdkS2JhX2kzMWkxTEZpUTJKckRzQnJrOGF3b2s3eUxtaWdVTC1vQQ?oc=5",
+          "dominio": "br.bolavip.com",
+          "data": "2026-12-14",
+          "trecho": "River Plate conquista título argentino e coloca Grêmio no pote 2 da Libertadores",
+          "completo": "",
+          "manchete": true
+        }
+      ],
+      "n": 3
+    },
+    {
+      "manchete": "Santos oficializa proposta de empréstimo ao Al Sadd por Claudinho; veja os bastidores",
+      "veiculo": "ESPN Brasil",
+      "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNNUwwNTJfb1hlbjJvWkJYX0UtTnZUQVJtNTBfWHM3ZHplR1ZMOWpvS0hkOWdiT3NEeHd0aFBObDFfMkFvUE5RWnB1WXhvbVh0WlFGSkFkSk5KQTF0OU1feFhzOEx6OFo0NG9qcjZ4NlZiUVRVbGtWb0NkUWRLUUdMT3dDSVBiTFJfTzg5TWNhUlVna3lLajhvejR5ZjROdkxjc2hDeldRMU55QmtELTFicUktRUptVWZpNjdvN3B0NHFTU1dYT0g3Y0xYNEpxZUIyTVlXaldCcFJGeGJt?oc=5",
+      "assunto": "Santos oficializa proposta de empréstimo por Claudinho",
+      "editoria": "mercado da bola",
+      "nota": 8,
+      "violencia": false,
+      "checagem": {
+        "afirmacoes": [
+          {
+            "texto": "O Santos oficializou uma proposta de empréstimo com opção de compra ao Al Sadd pelo meia Claudinho.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2
+            ],
+            "independentes": 2,
+            "oficial": false,
+            "veiculos": [
+              "tufutbolero.com",
+              "ESPN"
+            ],
+            "reconhecidos": 1
+          },
+          {
+            "texto": "O clube busca o jogador para a temporada de 2027 enquanto procura um novo técnico.",
+            "status": "FONTE ÚNICA",
+            "fontes": [
+              1
+            ],
+            "independentes": 1,
+            "oficial": false,
+            "veiculos": [
+              "tufutbolero.com"
+            ],
+            "reconhecidos": 0
+          }
+        ],
+        "fato_central": "O Santos oficializou uma proposta de empréstimo ao Al Sadd pelo meia Claudinho, segundo as matérias.",
+        "ressalvas": "Trata-se apenas de uma proposta oficializada, sem confirmação de acordo fechado até o momento.",
+        "lados": "",
+        "data_do_fato": "14/12/2026",
+        "veredito": "PASSA",
+        "motivo": "O fato central está confirmado por mais de uma matéria recente e a contratação não é tratada como concluída, apenas como proposta oficializada.",
+        "ajustes": []
+      },
+      "fontes": [
+        {
+          "n": 1,
+          "titulo": "Santos oficializa oferta de empréstimo de Claudinho ao Al Sadd",
+          "url": "https://www.tufutbolero.com/pt/noticias/santos-oficializa-oferta-de-emprestimo-de-claudinho-ao-al-045757",
+          "dominio": "tufutbolero.com",
+          "data": "Mon, 14 Dec 2026 13:00:00 GMT",
+          "trecho": "Proposta com opção de compra; o Peixe quer o meia para o meio-campo de 2027 enquanto busca novo técnico para a temporada.",
+          "completo": "",
+          "manchete": false
+        },
+        {
+          "n": 2,
+          "titulo": "Santos oficializa proposta de empréstimo ao Al Sadd por Claudinho; veja os bastidores",
+          "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNNUwwNTJfb1hlbjJvWkJYX0UtTnZUQVJtNTBfWHM3ZHplR1ZMOWpvS0hkOWdiT3NEeHd0aFBObDFfMkFvUE5RWnB1WXhvbVh0WlFGSkFkSk5KQTF0OU1feFhzOEx6OFo0NG9qcjZ4NlZiUVRVbGtWb0NkUWRLUUdMT3dDSVBiTFJfTzg5TWNhUlVna3lLajhvejR5ZjROdkxjc2hDeldRMU55QmtELTFicUktRUptVWZpNjdvN3B0NHFTU1dYT0g3Y0xYNEpxZUIyTVlXaldCcFJGeGJt?oc=5",
+          "dominio": "espn.com.br",
+          "data": "2026-12-14",
+          "trecho": "Santos oficializa proposta de empréstimo ao Al Sadd por Claudinho; veja os bastidores",
+          "completo": "",
+          "manchete": true
+        }
+      ],
+      "n": 1
+    },
+    {
+      "manchete": "Roger Machado é internado após mal-estar e passa por cateterismo",
+      "veiculo": "CNN Brasil",
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPQmlYYWE1UTFuVmxYYXRWc2o2czZZcjFYQW4zZXhCVW1kX20xa0dubnJQbnZUOWl5WWJTNnEtU3BUTWpYUVhqSjVfMnFCeUtMSmtIdmZYeGlHQ21qWkE0ak5NNnZwM0w1Wms3WVhEU0dfblEzLV9ZX3U1bWNLTDE1YV9FN1FGTTZXM3ByVUZ4a01qbS1zNThLVXBFREtXWjRXMnZ0YVpYM3dVbW9xX3pjUA?oc=5",
+      "assunto": "Roger Machado é internado e submetido a cateterismo",
+      "editoria": "Brasileirão",
+      "nota": 8,
+      "violencia": false,
+      "checagem": {
+        "afirmacoes": [
+          {
+            "texto": "Roger Machado foi internado e passou por um procedimento de cateterismo após apresentar mal-estar.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2,
+              3,
+              4
+            ],
+            "independentes": 4,
+            "oficial": false,
+            "veiculos": [
+              "CNN Brasil",
+              "ge",
+              "placar.com.br",
+              "UOL"
+            ],
+            "reconhecidos": 4
+          }
+        ],
+        "fato_central": "Roger Machado foi internado após apresentar mal-estar e passou por um cateterismo.",
+        "ressalvas": "Não há informações detalhadas nas manchetes sobre o estado de saúde atual ou o hospital onde ocorreu a internação.",
+        "lados": "",
+        "data_do_fato": "13/12/2026 e 14/12/2026",
+        "veredito": "PASSA",
+        "motivo": "O fato central está amplamente confirmado pelas fontes e é recente.",
+        "ajustes": []
+      },
+      "fontes": [
+        {
+          "n": 1,
+          "titulo": "Roger Machado é internado após mal-estar e passa por cateterismo",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPQmlYYWE1UTFuVmxYYXRWc2o2czZZcjFYQW4zZXhCVW1kX20xa0dubnJQbnZUOWl5WWJTNnEtU3BUTWpYUVhqSjVfMnFCeUtMSmtIdmZYeGlHQ21qWkE0ak5NNnZwM0w1Wms3WVhEU0dfblEzLV9ZX3U1bWNLTDE1YV9FN1FGTTZXM3ByVUZ4a01qbS1zNThLVXBFREtXWjRXMnZ0YVpYM3dVbW9xX3pjUA?oc=5",
+          "dominio": "cnnbrasil.com.br",
+          "data": "2026-12-14",
+          "trecho": "Roger Machado é internado após mal-estar e passa por cateterismo",
+          "completo": "",
+          "manchete": true
+        },
+        {
+          "n": 2,
+          "titulo": "Roger Machado passa por cateterismo após apresentar mal-estar",
+          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQMkczeUhYNTF2cGpUUmxFemt3R09nSGxkRXhjaWg4QnRVX2RQaTFvN1JxOEI1aDdrYi0xYW5ObmRxQ2M5UGZKVUhNMWNubHI5dWsycFlCT19Yb2tacnExYnJ0RUExV3kxVURFTnNtNEk4a2Zybk1KQ19yY0FIWEt1N1lHUGNBeWozMmFrbklUTU45UFBwTm1PZHkySTdFQ3JMcnhseDBlS0htLW1FR3hmNHJiOURVM1Y4bVHSAcgBQVVfeXFMTU9BSTMzTVVtVl9STENPdG5NZFFTcGF1bHdWeTVPTUVseFRiblFpSG5YcHBpQnNrWWpUMFJzcjJHODRHZjRSOUNCcEV4T2NpcExTS0lXYTFIZG5zaW92QnF0T1MxVVZZX250RDcxYUhxX24ta3Jza29aT2ZHNGpndzNpQVI1ckVrQ2tHbFFibllXSUxFSFdLTU9EeUk3VF9ET2REZEhKRTZ2YUw1Zk1TcVhEWnA3aGFxZW5tTWZHSzNXanBma3V6cTU?oc=5",
+          "dominio": "ge.globo.com",
+          "data": "2026-12-13",
+          "trecho": "Roger Machado passa por cateterismo após apresentar mal-estar",
+          "completo": "",
+          "manchete": true
+        },
+        {
+          "n": 3,
+          "titulo": "Roger Machado é internado e passa por cateterismo",
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQbW43d1ZYa0RlaGc5Y2ZoX2xrdGhMYUhoNXhuYUpZYU5yZXZUTHg1WXhtekx0ZFVheEg5TDhjc2MtMjJ4bzljRjBuRUlvdUZSN0s5aEFla0pKTWgzMnVnUnFBWG5SdGhDaGFQazhDTVBpN01HZUNXbEtjcTdpM1RGRnRHeFliVkdlVGtTOC1TWQ?oc=5",
+          "dominio": "placar.com.br",
+          "data": "2026-12-14",
+          "trecho": "Roger Machado é internado e passa por cateterismo",
+          "completo": "",
+          "manchete": true
+        },
+        {
+          "n": 4,
+          "titulo": "Roger Machado é internado e passa por cateterismo após mal-estar",
+          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPLUZxN1BIZHAwVlZXQkk3WHdkRzFXWEwtdmRnam83UnM2WnYyd2NEem5WMkIwaG5hTGQxaEdrTG8wVWpMU05wTUFTREJSbUJIWjFtVDFfRlhQWXE3X0REOXFCRTdzcVhvWk5KVW1fSnp0dGcwUER3cWhCYWJzX2tWTDk4TUhHemhrdTRuWWs3S2JSdFY5VkJuTlpxOWNUV3M0TUJ3MERWejJpamdzSDJnZWVpbElsQ0Z3cXVZSGFSa2hDbkluSWxkd1ZLZ1I?oc=5",
+          "dominio": "uol.com.br",
+          "data": "2026-12-14",
+          "trecho": "Roger Machado é internado e passa por cateterismo após mal-estar",
+          "completo": "",
+          "manchete": true
+        }
+      ],
+      "n": 4
+    }
+  ],
+  "noticias_fora": [
+    {
+      "manchete": "Palmeiras fecha ano como time brasileiro que mais faturou em 2026; confira",
+      "veiculo": "Metrópoles",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPZ0JFNGNlZTFwVGljOGhvakoxbnN1QVhyUmJrcndwYl8xMVNfeVFCcjZqcWlqejBnR1pyQlpaMFcwd1JNNlBOZi0zZWo0aW9JN0V2U2NTQmdPNmVPUU16YUVwTmVRUjV6UmlOVEJXYVJxdGM0MmlDdTZtYmdlVUdIaW5hTFM0MEFPVWp0cXVleWNxRm1vY3JDVEZoQWgwMWVDc3FIdUViMzU?oc=5",
+      "assunto": "Palmeiras registra maior faturamento do futebol brasileiro no ano",
+      "editoria": "Brasileirão",
+      "nota": 7,
+      "violencia": false,
+      "checagem": {
+        "afirmacoes": [
+          {
+            "texto": "O Palmeiras fecha o ano como o time brasileiro que mais faturou em 2026.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              2,
+              3
+            ],
+            "independentes": 2,
+            "oficial": false,
+            "veiculos": [
+              "Metrópoles",
+              "ge"
+            ],
+            "reconhecidos": 2
+          }
+        ],
+        "fato_central": "O Palmeiras fecha o ano de 2026 como o time brasileiro que mais faturou, segundo manchetes de veículos de imprensa.",
+        "ressalvas": "Detalhes dos valores exatos e do ranking completo não constam no corpo das matérias fornecidas, apenas nas manchetes.",
+        "lados": "",
+        "data_do_fato": "14/12/2026",
+        "veredito": "PASSA",
+        "motivo": "O fato central está sustentado por manchetes coincidentes de múltiplos veículos confiáveis.",
+        "ajustes": []
+      },
+      "fontes": [
+        {
+          "n": 1,
+          "titulo": "Palmeiras fecha 2026 com maior número de jogos disputados e títulos conquistados",
+          "url": "https://www.lance.com.br/palmeiras/palmeiras-fecha-2026-com-maior-numero-de-jogos-disputados-e-titulos-conquistados.html",
+          "dominio": "lance.com.br",
+          "data": "Sun, 13 Dec 2026 15:00:00 GMT",
+          "trecho": "O Palmeiras encerrou sua participação na temporada 2026 com a derrota para o Mamelodi Sundowns, da África do Sul, na semifinal da Copa Intercontinental.",
+          "completo": "",
+          "manchete": false
+        },
+        {
+          "n": 2,
+          "titulo": "Palmeiras fecha ano como time brasileiro que mais faturou em 2026; confira",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPZ0JFNGNlZTFwVGljOGhvakoxbnN1QVhyUmJrcndwYl8xMVNfeVFCcjZqcWlqejBnR1pyQlpaMFcwd1JNNlBOZi0zZWo0aW9JN0V2U2NTQmdPNmVPUU16YUVwTmVRUjV6UmlOVEJXYVJxdGM0MmlDdTZtYmdlVUdIaW5hTFM0MEFPVWp0cXVleWNxRm1vY3JDVEZoQWgwMWVDc3FIdUViMzU?oc=5",
+          "dominio": "metropoles.com",
+          "data": "2026-12-14",
+          "trecho": "Palmeiras fecha ano como time brasileiro que mais faturou em 2026; confira",
+          "completo": "",
+          "manchete": true
+        },
+        {
+          "n": 3,
+          "titulo": "Ranking de premiações: Palmeiras fecha ano na liderança com R$ 361 milhões e cresce 12%; veja lista",
+          "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPNjlCQXFwRG5HS0w3WXlBYkpUNktzbGtIR2dnOS1UcUh4ckxoSkppYXhNaUs3T1puZXpQR1BMczhsa1dxcXlTRzl3eXlKQUFVaFJMSnJkdWZnNEVIcVplMmRORlprMFpSaDRNYnBGRlNLT09yVXJYXzVOWklZRlZmZ3Y5dE5Jcm1oWEdLRklLcDg2NWs0eXpSVTFUNnJsNUlZSi03UEQ0c3o5TGNRenFjTndtSHhwRVpKcnRSMm9tUkR4ZWl1Q1lJMzVkOThzZGVYMExubkh6ekxxVm9zYzdhR3F2bE4wcklWX3BuUmxHeDY0QdIBgAJBVV95cUxNNW9HRE9fdkhfUUY3c3R3LVFhX3NkWmhnNnN3eU1WUjhKcHI3YTZKRW5NVWdzeXBMX2tXVFhPOFRPS3l3Q1JnNGw5YU8wMXBISXNKcElXdTdfTDFKSERFN3pqeklFN1V4SDlfcXNlVk52OTdaMlJ4Q25jUzFiT0ZncE5UblRFSnluVUd0ank2cVIwd0UzcTRROWdlblFsaWhTNExfN0FkWWVTUGFGN2pnMjdxSk1FOGFIdGo4TGdkXzZWRkI2VUdDVmJzNVJyVFZsS0hBdEdScXRXSFhGN2RlcWNKUGZBNTZpZ0hlVGo0bmZBQXphS00zYVhzXzlOSjVC?oc=5",
+          "dominio": "ge.globo.com",
+          "data": "2026-12-13",
+          "trecho": "Ranking de premiações: Palmeiras fecha ano na liderança com R$ 361 milhões e cresce 12%; veja lista",
+          "completo": "",
+          "manchete": true
+        },
+        {
+          "n": 4,
+          "titulo": "Palmeiras fecha 2026 com recorde de taças e frustração por não encarar PSG no Intercontinental",
+          "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxQTHVCYl9CTGZCeUJCc1l3MGVEdWRGM3NLc0QyQ3RyRmdXV1I1N2VaWDlhanR3Yzd5ZmhkWUpXM2p1UDRrckxPUGNDMjZZUVBKRTRlbC1qOUYzS2Qwc21NZl90dGtMMUxuWjNldUpvRVJHLVJCYzU5VWRWdzJmY19uZ1lQSXdVX3lYSjdBSnFkcnBveUllZHVzNFpHYkhXUGtnN1llOFVJQllEdWR6SjdnM080dmtLTUtDdUdtS1dWUzRpbEM4YndYeGtrYlF2UHp5YkNmbGd1MU9rdk5TdHRxaFg4RmRBUVRjeHhsLUNpbTRUaU1ETHVQNw?oc=5",
+          "dominio": "uol.com.br",
+          "data": "2026-12-12",
+          "trecho": "Palmeiras fecha 2026 com recorde de taças e frustração por não encarar PSG no Intercontinental",
+          "completo": "",
+          "manchete": true
+        },
+        {
+          "n": 5,
+          "titulo": "Após queda no Mundial, Palmeiras fecha 2027 com mais de R$ 300 mi em premiações",
+          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPYXRQYS1NMXMxUDFINlFjcnRGcG90aVBPWFVGQzJrZTR3TkNVVV9iU3RDVU1vY0Q5TFRGNHVYUU9Ub1hMOVdxaE91MC1idXBvOXAyakRseVdmQ1djVDBnb2w3YkZadGFZcjlVdThJM1p3SHN1RDYwN2xhMS1ucEpTZGp2UG1vRllfV2U4UEI5TkdJcG1kTmdQQ1BielZOdHJMTGhpeV8xU2JydURjdVdmbmhaYzN1RUpwN1RCYTBOcUJpMzQ?oc=5",
+          "dominio": "hojeemdia.com.br",
+          "data": "2026-12-13",
+          "trecho": "Após queda no Mundial, Palmeiras fecha 2027 com mais de R$ 300 mi em premiações",
+          "completo": "",
+          "manchete": true
+        }
+      ],
+      "n": 5
+    }
+  ],
+  "roteiro": {
+    "gancho_fala": "Quatro títulos marcam temporada do Palmeiras",
+    "gancho_tela": "Palmeiras: 4 títulos",
+    "cenas": [
+      {
+        "noticia": 2,
+        "fala": "Palmeiras encerrou a temporada de dois mil e vinte e seis com quatro títulos e saiu nas semifinais da Copa Intercontinental contra o Mamelodi Sundowns.",
+        "tela": "Palmeiras 4 títulos",
+        "editoria": "copas",
+        "destaque": "quatro títulos",
+        "imagens": [
+          "football stadium night",
+          "soccer trophy",
+          "team celebration"
+        ],
+        "imagem_ia": "a football stadium at night with floodlights, empty stands and a trophy silhouette on the field",
+        "contexto": "semifinal intercontinental",
+        "imagem_prompt": "football stadium night"
+      },
+      {
+        "noticia": 3,
+        "fala": "River Plate levantou o Torneio Clausura ao vencer nos pênaltis o Rosario Central, e o resultado mandou o Grêmio para o pote dois da Libertadores.",
+        "tela": "River Plate conquista",
+        "editoria": "copas",
+        "destaque": "Clausura",
+        "imagens": [
+          "soccer penalty kick",
+          "football stadium night",
+          "crowd cheering"
+        ],
+        "imagem_ia": "a football pitch with the penalty spot illuminated, fans cheering in the background",
+        "contexto": "vencendo nos pênaltis",
+        "imagem_prompt": "soccer penalty kick"
+      },
+      {
+        "noticia": 1,
+        "fala": "Santos oficializou proposta de empréstimo com opção de compra ao Al Sadd pelo meia Claudinho, mas ainda não há acordo fechado.",
+        "tela": "Santos propõe Claudinho",
+        "editoria": "mercado da bola",
+        "destaque": "Empréstimo",
+        "imagens": [
+          "soccer training ground",
+          "football ball on grass",
+          "empty bench"
+        ],
+        "imagem_ia": "a football training ground with a ball on the sideline and an empty bench",
+        "contexto": "opção de compra",
+        "imagem_prompt": "soccer training ground"
+      },
+      {
+        "noticia": 4,
+        "fala": "Roger Machado foi internado e passou por cateterismo após apresentar mal-estar, conforme divulgado.",
+        "tela": "Roger Machado internado",
+        "editoria": "Brasileirão",
+        "destaque": "Cateterismo",
+        "imagens": [
+          "hospital corridor",
+          "medical monitor",
+          "empty stadium"
+        ],
+        "imagem_ia": "a generic indoor corridor with medical equipment and a football stadium visible through a window",
+        "contexto": "procedimento médico",
+        "imagem_prompt": "hospital corridor"
+      }
+    ],
+    "titulo": "Palmeiras quatro títulos na temporada 2026 | VARzeiro",
+    "descricao": "Palmeiras encerrou a temporada de 2026 com quatro conquistas e o mercado da bola agita o futebol brasileiro.",
+    "pergunta": "Qual notícia te surpreendeu mais? 👇",
+    "hashtags": [
+      "palmeiras",
+      "copas",
+      "mercado"
+    ],
+    "fechamento_fala": "Esse foi o giro da bola do VARzeiro. Amanhã tem mais: segue o canal.",
+    "fechamento_tela": "Amanhã tem *mais*",
+    "serie": "Giro da bola"
+  },
+  "duracao_estimada": 43,
+  "alertas": [],
+  "historico": [
+    {
+      "ts": "2026-12-14T14:17:15.948Z",
+      "acao": "criada"
+    },
+    {
+      "ts": "2026-12-14T14:34:51.019Z",
+      "acao": "ajuste: O revisor do canal achou estes problemas. Corrija TODOS, mudando só o texto (os fatos e as fontes não mudam):\n- número e"
+    },
+    {
+      "ts": "2026-12-14T14:36:16.463Z",
+      "acao": "ajuste: O revisor do canal achou estes problemas. Corrija TODOS, mudando só o texto (os fatos e as fontes não mudam):\n- detalhe "
+    },
+    {
+      "ts": "2026-12-14T14:36:21.689Z",
+      "acao": "revisor: aprovar depois de 2 correção(ões)"
+    },
+    {
+      "ts": "2026-12-14T14:36:25.293Z",
+      "acao": "aprovada"
+    },
+    {
+      "ts": "2026-12-14T14:36:25.293Z",
+      "acao": "aprovada pelo agente revisor"
+    }
+  ],
+  "descartes_edicao": 0,
+  "revisor": {
+    "modo": "sozinho",
+    "problemas": [],
+    "decisao": "aprovar",
+    "motivos": [],
+    "avisos": [],
+    "tentativas": 2,
+    "passos": [
+      "ajustar (3 problemas)",
+      "ajustar (2 problemas)",
+      "aprovar"
+    ],
+    "em": "2026-12-14T14:36:21.689Z"
+  },
+  "versao": 3,
+  "telegram_msg": 86,
+  "mensagens": [
+    84,
+    85,
+    86
+  ],
+  "aprovada_em": "2026-12-14T14:36:25.293Z",
+  "producao_pedida": "2026-12-14T14:36:25.293Z"
+}
