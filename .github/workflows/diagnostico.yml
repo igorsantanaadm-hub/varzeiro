@@ -1,0 +1,92 @@
+name: Diagnóstico do congelamento (temporário)
+
+# 14/12/2026 — TEMPORÁRIO: descobrir por que a máquina do GitHub congela ~10 s depois de começar (sem log).
+# Cada máquina manda um "batimento" a cada 2 s (memória, carga, processos, mensagens do kernel) para um check run
+# deste commit; quando ela congela, o último batimento mostra o que estava acontecendo. Não mexe em pautas nem dados.
+# Variante "testes": instala e roda os testes 3 vezes. Variante "parada": só espera (sem node), para comparar.
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  checks: write
+
+concurrency:
+  group: diagnostico
+  cancel-in-progress: false
+
+jobs:
+  maquina:
+    runs-on: ubuntu-latest
+    timeout-minutes: 6
+    strategy:
+      fail-fast: false
+      matrix:
+        variante: [testes, parada]
+        n: [1, 2, 3, 4, 5, 6]
+    steps:
+      - name: Começar o batimento
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          REPO: ${{ github.repository }}
+          SHA: ${{ github.sha }}
+          NOME: diag-${{ matrix.variante }}-${{ matrix.n }}-${{ github.run_id }}
+        run: |
+          id=$(gh api -X POST "repos/$REPO/check-runs" -f name="$NOME" -f head_sha="$SHA" -f status=in_progress -q .id)
+          echo "check run $id"
+          echo "início" > /tmp/etapa
+          cat > /tmp/batida.sh <<'SH'
+          #!/usr/bin/env bash
+          id=$1
+          while true; do
+            {
+              echo "### $(date -u +%H:%M:%S.%N | cut -c1-12) etapa: $(cat /tmp/etapa) · uptime: $(cut -d' ' -f1 /proc/uptime)s"
+              echo "carga: $(cat /proc/loadavg)"
+              free -m | sed -n 2,3p
+              echo "pressão: $(cat /proc/pressure/memory 2>/dev/null | head -1) | io: $(cat /proc/pressure/io 2>/dev/null | head -1) | cpu: $(cat /proc/pressure/cpu 2>/dev/null | head -1)"
+              ps -eo pid,stat,pcpu,rss,etimes,comm --sort=-pcpu | head -8
+              echo "kernel:"; sudo dmesg -T 2>/dev/null | tail -4
+              echo
+            } > /tmp/agora
+            cat /tmp/agora >> /tmp/historico
+            tail -c 60000 /tmp/historico > /tmp/resumo
+            gh api -X PATCH "repos/$REPO/check-runs/$id" -f "output[title]=$(head -1 /tmp/agora | cut -c1-200)" \
+              -F "output[summary]=@/tmp/resumo" > /dev/null 2>&1 || echo "batida falhou $(date -u +%T)" >> /tmp/historico
+            sleep 2
+          done
+          SH
+          chmod +x /tmp/batida.sh
+          nohup /tmp/batida.sh "$id" > /dev/null 2>&1 &
+          echo "$id" > /tmp/check_id
+          sleep 3
+
+      - name: Baixar o código
+        run: echo "checkout" > /tmp/etapa
+      - uses: actions/checkout@v4
+      - name: Preparar o Node (marca)
+        run: echo "setup-node" > /tmp/etapa
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+
+      - name: Instalar e testar 3 vezes
+        if: matrix.variante == 'testes'
+        run: |
+          echo "instalar" > /tmp/etapa; bash ferramentas/instalar.sh
+          for i in 1 2 3; do echo "teste $i" > /tmp/etapa; node robo/teste.js > /tmp/teste_$i.txt 2>&1; tail -1 /tmp/teste_$i.txt; done
+          echo "fim dos testes" > /tmp/etapa; sleep 20
+
+      - name: Só esperar (sem node)
+        if: matrix.variante == 'parada'
+        run: |
+          echo "parada" > /tmp/etapa; sleep 60; echo "fim da parada" > /tmp/etapa; sleep 5
+
+      - name: Fechar o batimento
+        if: always()
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          REPO: ${{ github.repository }}
+        run: |
+          echo "terminou bem" > /tmp/etapa; sleep 5
+          pkill -f batida.sh || true
+          gh api -X PATCH "repos/$REPO/check-runs/$(cat /tmp/check_id)" -f status=completed -f conclusion=success -f "output[title]=terminou bem" -F "output[summary]=@/tmp/resumo" > /dev/null
