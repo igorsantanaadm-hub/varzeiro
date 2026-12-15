@@ -578,7 +578,8 @@
         ],
         "imagem_ia": "soccer player celebrating goal",
         "contexto": "Atacante renova após investida russa",
-        "imagem_prompt": "soccer player celebrating goal"
+        "imagem_prompt": "soccer player celebrating goal",
+        "sem_imagem": true
       },
       {
         "noticia": 5,
@@ -629,6 +630,10 @@
     {
       "ts": "2026-12-15T14:17:00.103Z",
       "acao": "revisor: refazer vídeo (no vídeo: No segundo 13, a imagem mostra um árbitro com a bola da UEFA Champions League em uma notícia sobre o Campeonato Brasileiro. · no vídeo: No s)"
+    },
+    {
+      "ts": "2026-12-15T14:27:18.330Z",
+      "acao": "revisor: refazer vídeo (no vídeo: Aparece o rosto de um jogador reconhecível na cena 3 aos 32 segundos.)"
     }
   ],
   "descartes_edicao": 0,
@@ -651,29 +656,16 @@
     104
   ],
   "aprovada_em": "2026-12-15T13:54:46.889Z",
-  "producao_pedida": "2026-12-15T14:17:00.103Z",
+  "producao_pedida": "2026-12-15T14:27:18.330Z",
   "revisor_video": {
-    "refeitos": 1,
+    "refeitos": 2,
     "motivos": [
-      "no vídeo: No segundo 13, a imagem mostra um árbitro com a bola da UEFA Champions League em uma notícia sobre o Campeonato Brasileiro.",
-      "no vídeo: No segundo 22, a imagem mostra uma bola de futebol azul e branca em um campo de terra com traves amadoras em uma notícia sobre o ranking da Conmebol.",
-      "no vídeo: No segundo 40, a imagem mostra pessoas irreconhecíveis em campo de futebol com marcação de IA sem identificação clara ou em baixa qualidade."
+      "no vídeo: Aparece o rosto de um jogador reconhecível na cena 3 aos 32 segundos."
     ],
-    "trocas": [
-      {
-        "cena": 1,
-        "termos": "soccer referee holding yellow card"
-      },
-      {
-        "cena": 2,
-        "termos": "soccer stadium night match overview"
-      },
-      {
-        "cena": 3,
-        "termos": "soccer player celebrating goal"
-      }
-    ],
-    "sem_imagem": []
+    "trocas": [],
+    "sem_imagem": [
+      3
+    ]
   },
   "imagens_refazer": [
     3,
@@ -688,6 +680,8 @@
     "openverse:5c489d63-1720-4d91-bfb3-05faf7fb2577",
     "pixabayv:10827",
     "openverse:fa428b57-dc05-4604-8efd-e60d8d73c927",
-    "openverse:375d3c97-130a-4a28-88d0-9d90397356f1"
+    "openverse:375d3c97-130a-4a28-88d0-9d90397356f1",
+    "pixabayv:10783",
+    "openverse:029a3694-77f0-4990-832d-c01d7fa66358"
   ]
 }
