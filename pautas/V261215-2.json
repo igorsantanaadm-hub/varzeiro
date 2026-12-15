@@ -548,12 +548,11 @@
         "editoria": "Brasileirão",
         "destaque": "Mudanças oficiais",
         "imagens": [
-          "soccer stadium goal net",
-          "football referee whistle"
+          "soccer referee holding yellow card"
         ],
-        "imagem_ia": "a football stadium at night seen from the stands, floodlights on, ball resting on the penalty spot",
+        "imagem_ia": "soccer referee holding yellow card",
         "contexto": "Novas regras para o campeonato nacional",
-        "imagem_prompt": "soccer stadium goal net"
+        "imagem_prompt": "soccer referee holding yellow card"
       },
       {
         "noticia": 2,
@@ -562,12 +561,11 @@
         "editoria": "copas",
         "destaque": "Palmeiras líder",
         "imagens": [
-          "stadium crowd night",
-          "soccer ball on grass"
+          "soccer stadium night match overview"
         ],
-        "imagem_ia": "a soccer ball resting on green grass with a stadium in the background, daytime",
+        "imagem_ia": "soccer stadium night match overview",
         "contexto": "Cabeças de chave para competições internacionais",
-        "imagem_prompt": "stadium crowd night"
+        "imagem_prompt": "soccer stadium night match overview"
       },
       {
         "noticia": 1,
@@ -576,12 +574,11 @@
         "editoria": "mercado da bola",
         "destaque": "Cuello fica",
         "imagens": [
-          "soccer player running",
-          "stadium floodlights night"
+          "soccer player celebrating goal"
         ],
-        "imagem_ia": "a football player from behind walking on the pitch under stadium lights",
+        "imagem_ia": "soccer player celebrating goal",
         "contexto": "Atacante renova após investida russa",
-        "imagem_prompt": "soccer player running"
+        "imagem_prompt": "soccer player celebrating goal"
       },
       {
         "noticia": 5,
@@ -628,6 +625,10 @@
     {
       "ts": "2026-12-15T13:54:46.890Z",
       "acao": "aprovada pelo agente revisor"
+    },
+    {
+      "ts": "2026-12-15T14:17:00.103Z",
+      "acao": "revisor: refazer vídeo (no vídeo: No segundo 13, a imagem mostra um árbitro com a bola da UEFA Champions League em uma notícia sobre o Campeonato Brasileiro. · no vídeo: No s)"
     }
   ],
   "descartes_edicao": 0,
@@ -650,5 +651,43 @@
     104
   ],
   "aprovada_em": "2026-12-15T13:54:46.889Z",
-  "producao_pedida": "2026-12-15T13:54:46.889Z"
+  "producao_pedida": "2026-12-15T14:17:00.103Z",
+  "revisor_video": {
+    "refeitos": 1,
+    "motivos": [
+      "no vídeo: No segundo 13, a imagem mostra um árbitro com a bola da UEFA Champions League em uma notícia sobre o Campeonato Brasileiro.",
+      "no vídeo: No segundo 22, a imagem mostra uma bola de futebol azul e branca em um campo de terra com traves amadoras em uma notícia sobre o ranking da Conmebol.",
+      "no vídeo: No segundo 40, a imagem mostra pessoas irreconhecíveis em campo de futebol com marcação de IA sem identificação clara ou em baixa qualidade."
+    ],
+    "trocas": [
+      {
+        "cena": 1,
+        "termos": "soccer referee holding yellow card"
+      },
+      {
+        "cena": 2,
+        "termos": "soccer stadium night match overview"
+      },
+      {
+        "cena": 3,
+        "termos": "soccer player celebrating goal"
+      }
+    ],
+    "sem_imagem": []
+  },
+  "imagens_refazer": [
+    3,
+    2,
+    1
+  ],
+  "imagens_recusadas": [
+    "pixabayv:122965",
+    "pixabay:6679088",
+    "pixabayv:103462",
+    "openverse:603da40d-9622-491f-bf63-d0bccb879123",
+    "openverse:5c489d63-1720-4d91-bfb3-05faf7fb2577",
+    "pixabayv:10827",
+    "openverse:fa428b57-dc05-4604-8efd-e60d8d73c927",
+    "openverse:375d3c97-130a-4a28-88d0-9d90397356f1"
+  ]
 }
