@@ -28,6 +28,13 @@ const ICONES = {
   balanca: '<svg viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"><path d="M50 12v74M30 86h40M16 26h68"/><path d="M24 26 L12 54 h24 Z"/><path d="M76 26 L64 54 h24 Z"/></svg>',
   apito: '<svg viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="5" stroke-linejoin="round"><circle cx="38" cy="58" r="24"/><path d="M50 36 h38 v16 h-24"/><circle cx="38" cy="58" r="6" fill="currentColor"/></svg>',
   cartoes: '<svg viewBox="0 0 100 100"><rect x="18" y="20" width="36" height="54" rx="5" fill="#FFD166" transform="rotate(-12 36 47)"/><rect x="46" y="26" width="36" height="54" rx="5" fill="#E63946" transform="rotate(10 64 53)"/></svg>',
+  // 15/12/2026: ícones dos modelos de cartão (robo/modelos.js)
+  seta: '<svg viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 50h70"/><path d="M60 26l24 24-24 24"/></svg>',
+  calendario: '<svg viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="6" stroke-linejoin="round"><rect x="14" y="20" width="72" height="66" rx="8"/><path d="M14 40h72M32 12v16M68 12v16"/><path d="M30 56h10M45 56h10M60 56h10M30 70h10M45 70h10" stroke-linecap="round"/></svg>',
+  estrela: '<svg viewBox="0 0 100 100" fill="currentColor"><path d="M50 8l12 27 29 3-22 20 7 29-26-15-26 15 7-29-22-20 29-3z"/></svg>',
+  relogio: '<svg viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="6" stroke-linecap="round"><circle cx="50" cy="54" r="36"/><path d="M50 32v22l14 10M40 10h20"/></svg>',
+  pessoas: '<svg viewBox="0 0 100 100" fill="currentColor"><circle cx="34" cy="34" r="13"/><circle cx="68" cy="34" r="13"/><path d="M10 84c0-18 11-30 24-30s24 12 24 30zM44 84c2-17 12-30 24-30 13 0 24 12 24 30z"/></svg>',
+  cruz: '<svg viewBox="0 0 100 100" fill="currentColor"><path d="M38 12h24v26h26v24H62v26H38V62H12V38h26z"/></svg>',
 };
 // O ícone do cartão: pelo assunto, ou o padrão da editoria no config (puro, testável)
 function iconeDoCartao(padrao, texto) {
@@ -42,6 +49,8 @@ function iconeDoCartao(padrao, texto) {
 // A cena vira cartão? config.yml → cartoes: { editoria: ícone padrão } (ou lista de editorias). Devolve { icone } ou null.
 function cartaoDaCena(cfg, cena) {
   if (!cena) return null;
+  const modelo = (cfg || {}).modelos === false ? null : require('./modelos').doCartao(cena);
+  if (modelo) return modelo;
   const mapa = Array.isArray((cfg || {}).cartoes) ? Object.fromEntries(cfg.cartoes.map(e => [e, 'grafico'])) : ((cfg || {}).cartoes || {});
   const ed = Object.keys(mapa).find(k => norm(k) === norm(cena.editoria));
   if (!ed) return null;
@@ -59,6 +68,106 @@ body.cartao .destaque{left:60px;right:60px;top:610px;max-width:none;text-align:c
   text-align:center;font-size:48px;font-weight:700;line-height:1.15;color:${COR.cinza};z-index:2}
 body.cartao .manchete{top:990px;height:320px}
 `;
+
+// ------------------------------------------------------------------ MODELOS de cartão por tipo de notícia (15/12/2026)
+// Área do desenho: de 330 a 970 px (embaixo vêm a manchete, a fonte e a legenda, iguais às outras telas).
+// Tudo que entra animado tem a classe "mi" (entra um depois do outro); o carimbo "bate" na tela.
+const TOM_CARIMBO = { bom: /ACERTADO|ANUNCIADO|CONTRATADO|RENOVOU|CAMPE|SUBIU|CLASSIFICADO|DE VOLTA|RECORDE|ABSOLVIDO|NOVO/,
+  serio: /FORA|DEMITIDO|SAIU|CAIU|ELIMINADO|LES|DESFALQUE|SUSPENSO|INVESTIGADO|ACUSADO|DENUNCIADO|PUNI|D[IÍ]VIDA|JEJUM/ };
+const corCarimbo = t => TOM_CARIMBO.serio.test(t) ? '#F87171' : TOM_CARIMBO.bom.test(t) ? COR.amarelo : COR.branco;
+const ROTULOS_SETA = { renovacao: ['antes', 'agora'], mudanca: ['antes', 'agora'], comparacao: ['', ''], tecnico_novo: ['de', 'para'] };
+const CSS_MODELO = `
+.carimbo{position:absolute;left:0;right:0;top:330px;display:flex;justify-content:center;z-index:3}
+.carimbo span{display:flex;align-items:center;gap:18px;font-size:62px;font-weight:900;letter-spacing:4px;padding:6px 30px;border:8px solid currentColor;
+  border-radius:16px;transform:rotate(-4deg);background:rgba(7,20,40,.35)}
+.carimbo svg{width:62px;height:62px}
+.m-nome{position:absolute;left:60px;right:60px;top:460px;height:96px;display:flex;align-items:center;justify-content:center;text-align:center;z-index:2}
+.m-nome div{font-size:76px;font-weight:900;line-height:1;letter-spacing:-1px}
+.m-area{position:absolute;left:60px;right:60px;top:575px;height:395px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:16px;z-index:2}
+.m-caixa{width:100%;background:rgba(255,255,255,.1);border-radius:22px;padding:14px 26px;display:flex;align-items:center;gap:22px}
+.m-caixa small{font-size:30px;font-weight:800;text-transform:uppercase;letter-spacing:2px;color:${COR.cinza};min-width:110px}
+.m-caixa b{font-size:58px;font-weight:900;line-height:1.05}
+.m-caixa.para{background:rgba(250,204,21,.16);border:3px solid ${COR.amarelo}}
+.m-sinal{font-size:64px;font-weight:900;line-height:.8;color:${COR.amarelo}}
+.m-chips{display:flex;flex-wrap:wrap;justify-content:center;gap:14px}
+.m-chips i{font-style:normal;font-size:36px;font-weight:800;background:${COR.branco};color:${COR.noite};padding:8px 22px;border-radius:40px}
+.m-num{font-weight:900;line-height:1;color:${COR.amarelo};text-shadow:0 10px 40px rgba(0,0,0,.45);text-align:center}
+.m-ctx{font-size:46px;font-weight:700;line-height:1.12;color:${COR.cinza};text-align:center}
+.m-linha{width:100%;display:flex;align-items:center;gap:20px;background:rgba(255,255,255,.08);border-radius:16px;padding:0 24px;font-weight:800}
+.m-linha .p{color:${COR.cinza};min-width:70px}
+.m-linha .t{flex:1;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.m-linha .n{color:${COR.amarelo};font-weight:900}
+.m-linha.eu{background:${COR.amarelo};color:${COR.noite}}
+.m-linha.eu .p,.m-linha.eu .n{color:${COR.noite}}
+.m-barra{height:14px;border-radius:7px;background:${COR.amarelo};margin-top:6px}
+.m-tit{font-size:34px;font-weight:800;color:${COR.cinza};text-transform:uppercase;letter-spacing:2px}
+.m-bolas{display:flex;gap:14px;justify-content:center}
+.m-bola{width:140px;display:flex;flex-direction:column;align-items:center;gap:12px;text-align:center}
+.m-bola b{width:140px;height:140px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:80px;font-weight:900}
+.m-bola b.V{background:#22C55E}.m-bola b.E{background:#94A3B8}.m-bola b.D{background:#EF4444}
+.m-bola small{font-size:30px;font-weight:700;color:${COR.cinza};line-height:1.15}
+.m-jogo{font-size:84px;font-weight:900;line-height:1.05;text-align:center}
+.m-jogo em{display:block;font-style:normal;color:${COR.amarelo};font-size:60px;margin:6px 0}
+body.modelo .destaque{position:static;display:inline-block;background:none;box-shadow:none;padding:0;color:inherit;font-size:inherit;
+  max-width:none;line-height:1;transform-origin:center center}
+.contador{position:absolute;right:60px;top:168px;font-size:40px;font-weight:900;color:${COR.branco};z-index:2}
+.contador span{color:${COR.cinza};font-weight:700}
+`;
+// Uma linha de lista: "Pedro 21" vira nome + número (com barra, na artilharia), "23' Pedro" fica como está (puro)
+function linhaDaLista(item, maior, comBarra) {
+  const m = String(item).match(/^(.*?)\s+(\d+)$/);
+  if (!m) return `<div class="t">${esc(item)}</div>`;
+  const barra = comBarra && maior ? `<div class="m-barra" style="width:${Math.round(100 * Number(m[2]) / maior)}%"></div>` : '';
+  return `<div class="t">${esc(m[1])}${barra}</div><div class="n">${esc(m[2])}</div>`;
+}
+// O desenho de cada modelo (puro, testável). d = dados da tela (destaque, contexto); parado = tudo já visível
+function corpoDoModelo(cart, d, parado) {
+  const vis = parado ? '' : ' style="opacity:0"';
+  const mi = (html, largo) => `<div class="mi" style="${parado ? '' : 'opacity:0;'}${largo ? 'width:100%' : ''}">${html}</div>`;
+  let h = `<div class="carimbo"${vis}><span style="color:${corCarimbo(cart.carimbo)}">${(ICONES[cart.icone] || '')}${esc(cart.carimbo)}</span></div>`;
+  const comNome = cart.nome && !['tabela', 'bolinhas', 'jogo', 'lista'].includes(cart.desenho);
+  if (comNome) h += `<div class="m-nome" data-caber><div class="mi"${vis}>${esc(cart.nome)}</div></div>`;
+  const chips = [].concat(cart.desenho === 'numero' ? [] : [d.destaque], cart.detalhes || []).filter(Boolean)
+    .filter((x, i, l) => l.findIndex(y => y.toLowerCase() === String(x).toLowerCase()) === i).slice(0, 4);
+  const htmlChips = chips.length ? mi('<div class="m-chips">' + chips.map(x => `<i>${esc(x)}</i>`).join('') + '</div>') : '';
+  let area = '';
+  if (cart.desenho === 'seta') {
+    const [r1, r2] = ROTULOS_SETA[cart.modelo] || ['de', 'para'];
+    area = mi(`<div class="m-caixa">${r1 ? '<small>' + r1 + '</small>' : ''}<b>${esc(cart.de || '?')}</b></div>`) +
+      mi(`<div class="m-sinal">${cart.sinal === '×' ? '×' : '↓'}</div>`) +
+      mi(`<div class="m-caixa para">${r2 ? '<small>' + r2 + '</small>' : ''}<b>${esc(cart.para || '?')}</b></div>`) + htmlChips;
+    if (!cart.de) area = mi(`<div class="m-caixa para"><small>${r2 || 'para'}</small><b>${esc(cart.para)}</b></div>`) + htmlChips;
+    if (!cart.para) area = mi(`<div class="m-caixa"><small>${r1 || 'de'}</small><b>${esc(cart.de)}</b></div>`) + htmlChips;
+  } else if (cart.desenho === 'numero') {
+    area = (d.destaque ? `<div class="m-num destaque-m" style="font-size:${Math.min(170, tamCartao(d.destaque))}px"><span class="destaque">${esc(d.destaque)}</span></div>` : '') +
+      (d.contexto ? mi(`<div class="m-ctx">${esc(d.contexto)}</div>`) : '') + htmlChips;
+  } else if (cart.desenho === 'lista') {
+    const itens = (cart.itens || []).slice(0, cart.modelo === 'resultado' ? 5 : 7);
+    const tam = itens.length <= 4 ? 50 : itens.length <= 6 ? 42 : 36;
+    const nums = itens.map(x => Number((String(x).match(/\s(\d+)$/) || [])[1]) || 0);
+    const placar = cart.modelo === 'resultado' && d.destaque ? `<div class="m-num" style="font-size:120px"><span class="destaque">${esc(d.destaque)}</span></div>` : '';
+    area = placar + itens.map(x => mi(`<div class="m-linha" style="font-size:${tam}px;min-height:${tam + 22}px">${linhaDaLista(x, Math.max(...nums), cart.modelo === 'artilharia')}</div>`, true)).join('') +
+      (cart.modelo === 'resultado' ? '' : htmlChips);
+  } else if (cart.desenho === 'tabela') {
+    const e = cart.espn;
+    const linhas = e && e.tabela ? e.tabela.map(l => ({ p: l.pos + 'º', t: l.time, n: l.pontos + ' pts', eu: l.time === e.time, sobe: l.time === e.time ? l.sobe : 0 }))
+      : (cart.itens || []).map(x => { const m = String(x).match(/^(\d+)\s*º?\s+(.*?)\s+(\d+\s*(?:pts|pontos)?)$/i);
+        return m ? { p: m[1] + 'º', t: m[2], n: m[3], eu: !!cart.nome && m[2].toLowerCase().includes(cart.nome.toLowerCase()) } : { p: '', t: x, n: '', eu: false }; });
+    area = (e && e.liga ? mi(`<div class="m-tit">${esc(e.liga)}</div>`) : '') + linhas.map(l => mi(`<div class="m-linha${l.eu ? ' eu' : ''}" style="font-size:46px;min-height:74px">` +
+      `<div class="p">${esc(l.p)}</div><div class="t">${esc(l.t)}${l.sobe > 0 ? ' ▲' + l.sobe : l.sobe < 0 ? ' ▼' + -l.sobe : ''}</div><div class="n">${esc(l.n)}</div></div>`, true)).join('');
+  } else if (cart.desenho === 'bolinhas') {
+    const e = cart.espn;
+    const bolas = e && e.ultimos ? e.ultimos : (cart.itens || []).map(x => ({ letra: String(x).trim().charAt(0).toUpperCase(), placar: '', adversario: '' }));
+    area = mi(`<div class="m-tit">${esc((e && e.time) || cart.nome || '')}${e && e.liga ? ' · ' + esc(e.liga) : ''}</div>`) +
+      '<div class="m-bolas">' + bolas.slice(-6).map(b => mi(`<div class="m-bola"><b class="${/^[VED]$/.test(b.letra) ? b.letra : 'E'}">${esc(b.letra)}</b>` +
+        `<small>${esc(b.placar)}<br>${esc(b.adversario)}</small></div>`)).join('') + '</div>' +
+      mi('<div class="m-tit" style="font-size:26px">mais antigo → mais recente</div>') + htmlChips;
+  } else if (cart.desenho === 'jogo') {
+    area = mi(`<div class="m-jogo">${esc(cart.de)}<em>x</em>${esc(cart.para)}</div>`) + htmlChips;
+  }
+  const gap = cart.desenho === 'lista' || cart.desenho === 'tabela' ? 'gap:10px;' : '';
+  return h + `<div class="m-area" style="${comNome ? '' : 'top:450px;height:520px;'}${gap}">${area}</div>`;
+}
 
 // Frase de baixo da tela final. Giro: "checados em 2 veículos"; placar: de onde vêm os resultados ("Fonte: ESPN").
 const subFechamento = d => d.fonteFinal
@@ -148,6 +257,10 @@ function htmlTela(tipo, dados) {
   const destaque = dados.destaque ? `<div class="destaque"${tamDestaque}>${esc(dados.destaque)}</div>` : '';
   const fonte = dados.fonte ? `<b>Fonte: ${esc(dados.fonte)}</b>` : '';
   // cartão de texto e números (07/12/2026, do Giro 60): no lugar da foto, ícone + número grande + frase-chave, na cor da editoria
+  if (dados.cartao && dados.cartao.desenho) {
+    const palavras = String(dados.legenda || '').split(/\s+/).filter(Boolean).map(p => ({ p, inicio: 0, fim: 0 }));
+    return htmlAnimado({ tipo, duracao: 1, parado: true, legendas: palavras.length ? [{ inicio: 0, fim: 1, palavras }] : [], dados });
+  }
   if (dados.cartao) {
     h += `<div class="foto" style="background:${corEditoria(dados.editoria)};display:flex;flex-direction:column;align-items:center;justify-content:center;gap:28px;text-align:center;padding:40px">` +
       `<div style="color:#fff">${(ICONES[dados.cartao.icone] || ICONES.grafico).replace('<svg ', '<svg width="200" height="200" ')}</div>` +
@@ -251,6 +364,7 @@ function videos(t){
     return new Promise(ok=>{ const fim=()=>{vd.removeEventListener('seeked',fim);ok();}; vd.addEventListener('seeked',fim); setTimeout(fim,1500); vd.currentTime=alvo; }); }));
 }
 window.setT=function(t){
+  if(C.parado) t=99;
   if(C.tipo==='fechamento'){
     const lg=$('.logo'); if(lg){const p=easeBack(t/.5); lg.style.transform='scale('+(.7+.3*p)+')'; lg.style.opacity=clamp(t/.25);}
     $$('.w').forEach((w,i)=>entra(w,.25+i*.06,t,36)); entra($('#sub'),.6,t,30); legenda(t); return;
@@ -265,6 +379,9 @@ window.setT=function(t){
   const fo=$('#fonte'); if(fo) fo.style.opacity=clamp((t-.6)/.3);
   const ic=$('.icone'); if(ic){ const p=easeBack((t-.1)/.4); ic.style.opacity=clamp((t-.1)/.2)*.92; ic.style.transform='scale('+(.5+.5*p)+')'; }
   entra($('#ctx'),.9,t,30);
+  // modelos de cartão (15/12/2026): o carimbo bate na tela e os pedaços entram um depois do outro
+  const cb=$('.carimbo'); if(cb){ const p=easeOut((t-.15)/.25); cb.style.opacity=clamp((t-.15)/.1); cb.style.transform='scale('+(1.7-.7*p)+')'; }
+  $$('.mi').forEach((el,i)=>entra(el,.45+i*.12,t,30));
   const bar=$('.pontos i.agora b'); if(bar) bar.style.width=(clamp(t/C.duracao)*100)+'%';
   legenda(t);
   return videos(t);
@@ -295,11 +412,16 @@ function htmlAnimado(cena) {
     h += logo(60, 60, 64);
     h += `<div class="data">${esc(d.rotulo || '')}</div>`;
     if (tipo === 'cena' && d.total) h += '<div class="pontos">' + Array.from({ length: d.total }, (_, i) =>
-      i + 1 < d.indice ? '<i class="feito"></i>' : i + 1 === d.indice ? '<i class="agora"><b></b></i>' : '<i></i>').join('') + '</div>';
+      i + 1 < d.indice ? '<i class="feito"></i>' : i + 1 === d.indice ? '<i class="agora"><b></b></i>' : '<i></i>').join('') + '</div>' +
+      `<div class="contador">${d.indice}<span>/${d.total}</span></div>`;
     const etiqueta = tipo === 'gancho' ? (d.serie || '') : d.editoria;
     if (etiqueta) h += `<div class="etiqueta" style="opacity:0;background:${tipo === 'gancho' ? COR.vermelho : corEditoria(d.editoria)}">${esc(etiqueta)}</div>`;
     h += `<div class="manchete" data-caber><div>${manchete}</div></div>`;
-    if (d.cartao) {
+    if (d.cartao && d.cartao.desenho) {
+      // MODELO de cartão por tipo de notícia (15/12/2026): carimbo, nome e o desenho do tipo (seta, tabela, lista…)
+      h = h.replace('</style>', CSS_CARTAO + CSS_MODELO + '</style>').replace('<body>', `<body class="cartao modelo" style="--cor:${corEditoria(d.editoria)}aa">`);
+      h += corpoDoModelo(d.cartao, d, !!cena.parado) + (d.fonte ? `<div class="fonte" id="fonte"${cena.parado ? ' style="opacity:1"' : ''}>Fonte: ${esc(d.fonte)}</div>` : '');
+    } else if (d.cartao) {
       // CARTÃO (07/12/2026, do Giro 60): ícone, número grande, frase-chave e manchete, sem foto
       h = h.replace('</style>', CSS_CARTAO + '</style>').replace('<body>', `<body class="cartao" style="--cor:${corEditoria(d.editoria)}aa">`);
       h += `<div class="icone" style="opacity:0">${ICONES[d.cartao.icone] || ICONES.grafico}</div>` +
@@ -320,7 +442,7 @@ function htmlAnimado(cena) {
     }
   }
   h += `<div class="legenda" id="leg"${tipo === 'fechamento' ? ' style="top:1420px"' : ''}><div id="legt"></div></div>`;
-  const dados = { tipo, duracao: cena.duracao, destaque: d.destaque || '',
+  const dados = { tipo, duracao: cena.duracao, destaque: d.destaque || '', parado: !!cena.parado,
     legendas: (cena.legendas || []).map(l => ({ inicio: l.inicio, fim: l.fim, palavras: l.palavras.map(w => [w.p, w.inicio, w.fim]) })),
     fotos: (cena.fotos || []).map(f => ({ inicio: f.inicio, fim: f.fim, credito: f.credito || '', ia: !!f.ia, video: !!f.video })) };
   const { contagem } = require('./animacao');

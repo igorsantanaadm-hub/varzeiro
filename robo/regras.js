@@ -277,6 +277,8 @@ function travas(roteiro, noticias, cfg) {
     if (!String(c.imagem_prompt || '').trim()) alertas.push('cena ' + (i + 1) + ' sem termos de busca da foto');
   }
   if (!cenas.length) alertas.push('roteiro sem cenas');
+  // cartões por tipo de notícia (15/12/2026): o que o código tirou do cartão ou não achou na ESPN (só aviso)
+  for (const a of roteiro.cartao_avisos || []) alertas.push(a);
   // palavras proibidas (opinião e imputação de crime)
   const tudo = norm(falas(roteiro).concat(telas(roteiro), [roteiro.descricao, roteiro.pergunta]).join(' '));
   for (const p of cfg.palavras_proibidas || []) {

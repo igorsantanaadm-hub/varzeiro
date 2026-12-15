@@ -76,6 +76,22 @@ ESTRUTURA (flexível — siga o que as notícias pedem, não uma fórmula):
   ex. "a football stadium at night seen from the stands, floodlights on, ball resting on the penalty spot").
   imagens (de 1 a 3 TERMOS DE BUSCA EM INGLÊS, 2 a 5 palavras, genéricos de futebol, nunca nome de clube ou jogador;
   ex.: ["soccer ball net goal", "stadium crowd night", "referee whistle"]).
+  modelo (o CARTÃO da tela, da lista MODELOS DE CARTÃO do pedido: a tela é desenhada com os dados, sem foto. Escolha o que
+  conta a notícia de um olhar; "foto" só se nenhum servir). Campos do cartão, TODOS tirados dos fatos checados daquela
+  notícia, com números em ALGARISMOS (o sistema apaga o nome ou número que não estiver nas matérias):
+    carimbo (uma das palavras do modelo, ex. "ACERTADO", "CAMPEÃO", "DE SAÍDA");
+    nome (o protagonista: jogador, técnico ou time, como nas matérias);
+    de / para (origem → destino: clube de antes e clube novo; "até 2026" → "até 2029" na renovação; antes → depois na
+      regra que mudou; os dois números lado a lado na comparação; mandante e visitante no próximo jogo);
+    liga (classificação, briga na tabela, sequência e próximo jogo: o nome da competição como está em LIGAS; o sistema
+      busca a tabela e os jogos na ESPN, deixe itens vazio);
+    itens (linhas de lista, até 8: gols "23' Pedro", convocados "Alisson (Liverpool)", confrontos "Flamengo x Palmeiras",
+      artilheiros "Pedro 21");
+    detalhes (até 4 etiquetas curtas: "R$ 80 mi", "até 2029", "3 jogos", "38 jogos · 61%").
+  Exemplos: contratação → carimbo ACERTADO, nome "Pedro", de "Flamengo", para "Palmeiras", detalhes ["R$ 80 mi", "até 2030"];
+  técnico demitido → carimbo DEMITIDO, nome "Fulano", destaque "61%", contexto "de aproveitamento em 30 jogos";
+  lesão → carimbo LESÃO, nome, destaque "6 semanas", detalhes ["lesão na coxa"]. Notícia de crime ou acusação: modelo
+  investigacao, carimbo "INVESTIGADO" ou "ACUSADO", NUNCA "culpado".
 - Ritmo: ligações curtas entre as notícias ("E tem mais:", "Na Libertadores:", "Lá fora:", "No mercado da bola:").
 Regras da FALA: todo número POR EXTENSO ("três a dois", "oitenta milhões de reais", "aos quarenta e cinco do segundo tempo").
 Nenhum algarismo na fala. Siglas conhecidas podem ficar (CBF, VAR, STJD).
@@ -126,8 +142,10 @@ Liste em "problemas" só o que um editor cuidadoso barraria, cada um em uma fras
 Em "trocar_imagem", para cada imagem ruim, diga a parte (número da notícia: 1 é a primeira; a abertura usa a imagem da notícia 1)
 e novos termos de busca EM INGLÊS, concretos e genéricos de futebol (ex.: "empty stadium night", "soccer ball goal net").
 Numeração: "notícia N" é SEMPRE a N-ésima parte do vídeo, na ordem da LINHA DO TEMPO (os fatos vêm na mesma ordem).
-Partes em CARTÃO (fundo colorido com ícone, número grande e frase, sem foto) e CARTÕES DE PLACAR (nomes dos times e placar,
-sem escudo) são assim de propósito: não reclame da falta de imagem nelas; confira só o texto e os números.
+Partes em CARTÃO (fundo colorido com ícone, número grande e frase, sem foto), CARTÕES DE MODELO (carimbo como "ACERTADO" ou
+"LESÃO", nome, setas de → para, tabela, lista, bolinhas V/E/D, sem foto) e CARTÕES DE PLACAR (nomes dos times e placar,
+sem escudo) são assim de propósito: não reclame da falta de imagem nelas; confira só o texto e os números (tabela,
+sequência e próximo jogo vêm da ESPN).
 Se o vídeo estiver bom para ir ao ar, devolva as duas listas vazias. Não invente problema nem aponte questão de gosto.`;
 
 // Reserva do "assistir" (01/12/2026): quando o Gemini não consegue ver o vídeo, o Groq olha 3 quadros de cada notícia.

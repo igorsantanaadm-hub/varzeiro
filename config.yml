@@ -183,6 +183,10 @@ acervo_dias: 2                    # imagens aprovadas ficam guardadas X dias: o 
 # numa editoria, apague a linha dela. (Cartão de PLACAR é outra coisa: é a tela das edições de placar.)
 cartoes:
   arbitragem: apito
+# Modelos de cartão por tipo de notícia (15/12/2026): contratação, lesão, tabela, sequência, convocação… (lista em robo/modelos.js).
+# A IA escolhe o modelo de cada notícia; o código tira do cartão todo nome ou número que não está nas matérias, e tabela,
+# sequência e próximo jogo vêm da ESPN. Sem modelo que sirva, a notícia sai com foto, como antes. false = desliga.
+modelos: true
 video_fps: 24                     # quadros por segundo do vídeo animado (24 = cinema; mais = mais minutos do GitHub)
 # Voz: "gemini" (mais natural; 1 pedido por vídeo na cota grátis) ou "kokoro" (roda no servidor).
 # Se o Gemini falhar, o vídeo sai com o Kokoro (avisa no Telegram). Rode "Amostras de voz" para ouvir as opções.

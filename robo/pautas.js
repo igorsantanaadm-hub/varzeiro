@@ -10,6 +10,7 @@ const r = require('./regras');
 const s = require('./servicos');
 const P = require('./prompts');
 const ag = require('./agenda');
+const M = require('./modelos');
 
 const ICONE = { 'CONFIRMADO': '✅', 'FONTE ÚNICA': '🟡', 'DIVERGENTE': '⚠️', 'NÃO ENCONTRADO': '❔' };
 const NUM = ['0️⃣', '1️⃣', '2️⃣', '3️⃣', '4️⃣', '5️⃣', '6️⃣', '7️⃣', '8️⃣', '9️⃣'];
@@ -224,6 +225,10 @@ async function escrever(cfg, noticias, edicao, extra) {
     cenas: { type: 'ARRAY', items: { type: 'OBJECT', properties: {
       noticia: { type: 'INTEGER' }, fala: { type: 'STRING' }, tela: { type: 'STRING' }, editoria: { type: 'STRING' },
       destaque: { type: 'STRING' }, contexto: { type: 'STRING' }, imagens: { type: 'ARRAY', items: { type: 'STRING' } }, imagem_ia: { type: 'STRING' },
+      // cartão por tipo de notícia (15/12/2026): o código confere cada nome e número contra as matérias (robo/modelos.js)
+      modelo: { type: 'STRING', enum: M.CHAVES.concat(['foto']) }, carimbo: { type: 'STRING' }, nome: { type: 'STRING' },
+      de: { type: 'STRING' }, para: { type: 'STRING' }, liga: { type: 'STRING' },
+      itens: { type: 'ARRAY', items: { type: 'STRING' } }, detalhes: { type: 'ARRAY', items: { type: 'STRING' } },
     }, required: ['noticia', 'fala', 'tela', 'editoria', 'destaque', 'imagens', 'imagem_ia'] } },
     titulo: { type: 'STRING' }, descricao: { type: 'STRING' }, pergunta: { type: 'STRING' }, hashtags: { type: 'ARRAY', items: { type: 'STRING' } },
   }, required: ['gancho_fala', 'gancho_tela', 'cenas', 'titulo', 'descricao', 'pergunta', 'hashtags'] };
@@ -234,11 +239,17 @@ async function escrever(cfg, noticias, edicao, extra) {
     obrigatorias(noticias) +
     // cartões (07/12/2026, do Giro 60): nessas editorias a tela não tem foto; o destaque é obrigatório
     (edsCartao.length ? '\n\nCARTÃO (tela sem foto, com o destaque grande): editorias ' + edsCartao.join(', ') +
-      '. Nessas cenas, destaque e contexto são obrigatórios.' : '') + (extra ? '\n\n' + extra : '');
+      '. Nessas cenas, destaque e contexto são obrigatórios.' : '') +
+    (cfg.modelos !== false ? '\n\nMODELOS DE CARTÃO: ' + M.LISTA_PARA_IA + '; foto (nenhum serve).' +
+      '\nLIGAS (campo liga): ' + ((cfg.placar || {}).ligas || []).map(l => l.nome).join(', ') + '.' : '') + (extra ? '\n\n' + extra : '');
   const nmax = Math.min(noticias.length, cfg.noticias_por_giro || 5);
   const sistema = P.ROTEIRO.replace('{MIN}', cfg.duracao_min_seg || 30).replace('{MAX}', cfg.duracao_max_seg || 75)
     .replace('{NMIN}', Math.min(cfg.noticias_minimo || 3, nmax)).replace('{NMAX}', nmax);
-  return arrumarRoteiro(await s.gemini(cfg, sistema, pedido, schema, 0.6, 'Roteiro'), noticias, serie, cfg.cenas_por_noticia || 1);
+  const k = arrumarRoteiro(await s.gemini(cfg, sistema, pedido, schema, 0.6, 'Roteiro'), noticias, serie, cfg.cenas_por_noticia || 1, cfg);
+  // tabela, sequência e próximo jogo: os dados vêm da ESPN, não da IA
+  try { k.cartao_avisos = (k.cartao_avisos || []).concat(await M.completar(cfg, k)); }
+  catch (e) { k.cartao_avisos = (k.cartao_avisos || []).concat(['cartões da ESPN não rodaram (' + e.message.slice(0, 80) + ')']); }
+  return k;
 }
 
 // Pedido do Igor (/pauta) que já passou na checagem: a IA é avisada de que a notícia TEM que entrar no giro.
@@ -255,7 +266,7 @@ const faltandoNoGiro = (noticias, roteiro) => noticias.filter(n => n.encomenda &
 // que a IA escolheu; termos de foto em lista (1 a 3); fechamento da série; nome do canal.
 // porNoticia (config.yml → cenas_por_noticia): quantas cenas a MESMA notícia pode ter. 1 = um giro (cada cena
 // é uma notícia); mais de 1 = um tema contado em partes (o fato, os dados de cada lado, a pergunta).
-function arrumarRoteiro(k, noticias, serie, porNoticia = 1) {
+function arrumarRoteiro(k, noticias, serie, porNoticia = 1, cfg = {}) {
   const vistas = new Map();
   k.cenas = (k.cenas || []).filter(x => {
     const n = Number(x.noticia);
@@ -268,6 +279,12 @@ function arrumarRoteiro(k, noticias, serie, porNoticia = 1) {
     x.destaque = String(x.destaque || '').trim().slice(0, 30);
     x.contexto = x.destaque ? String(x.contexto || '').trim().slice(0, 60) : '';   // frase-chave do cartão (07/12/2026)
     x.imagem_ia = String(x.imagem_ia || '').trim().slice(0, 600) || x.imagem_prompt;   // descrição para a imagem gerada por IA
+  }
+  // cartão por tipo de notícia (15/12/2026): o que não está nas matérias daquela notícia sai do cartão
+  k.cartao_avisos = [];
+  for (const [i, x] of k.cenas.entries()) {
+    const cortes = M.arrumar(x, noticias.find(y => y.n === x.noticia), cfg);
+    if (cortes.length) k.cartao_avisos.push('notícia ' + (i + 1) + ': tirado do cartão (não está nas matérias da notícia): ' + cortes.join('; '));
   }
   k.fechamento_fala = serie.fala;
   k.fechamento_tela = serie.tela;
@@ -337,7 +354,7 @@ function formatarPauta(p) {
   l.push('🎬 Roteiro (~' + p.duracao_estimada + ' s):');
   l.push('ABERTURA: ' + k.gancho_fala + '  |  tela: ' + k.gancho_tela);
   for (const x of k.cenas || []) l.push((NUM[x.noticia] || x.noticia) + ' ' + x.fala + '  |  tela: ' + x.tela +
-    (x.destaque ? '  |  destaque: ' + x.destaque : '') + '  |  fotos: ' + (x.imagens || [x.imagem_prompt]).join(' / '));
+    (x.destaque ? '  |  destaque: ' + x.destaque : '') + (x.modelo ? '  |  🧩 cartão: ' + M.MODELOS[x.modelo].nome : '') + '  |  fotos: ' + (x.imagens || [x.imagem_prompt]).join(' / '));
   l.push('FIM: ' + k.fechamento_fala);
   if ((p.noticias_fora || []).length) l.push('🗂️ Checadas, mas fora do roteiro: ' + p.noticias_fora.map(n => n.assunto).join(' · ') +
     ' (para incluir, responda pedindo)');

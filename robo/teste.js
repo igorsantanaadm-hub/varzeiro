@@ -1526,6 +1526,8 @@ import('../cloudflare/largada.mjs').then(L => {
 }).then(() => {
   return testesConferencia();
 }).then(() => {
+  return testesModelos();
+}).then(() => {
   console.log('\n' + n + ' testes passaram.');
 }).catch(e => { console.error(e); process.exit(1); });
 
@@ -1544,6 +1546,87 @@ async function filmagemComDefeito() {
 }
 
 // Conferência das imagens de IA (04/12/2026, veio do Sabia Não): gerador e conferente de mentira, sem internet.
+// ------------------------------------------------------------------ modelos de cartão por tipo de notícia (15/12/2026)
+async function testesModelos() {
+  const M = require('./modelos');
+  const ta = async (nome, f) => { await f(); n++; console.log('✅ ' + nome); };
+  const noticia = { n: 1, fontes: [fonte(1, 'ge.globo.com', 'Palmeiras acerta a contratação de Pedro, do Flamengo', 'O clube paga R$ 80 milhões e o contrato vai até 2030.')] };
+  await ta('modelos: o que não está nas matérias sai do cartão; sem o essencial, a cena volta a ser de foto', async () => {
+    const cena = { modelo: 'Contratacao', carimbo: 'acertado', nome: 'Pedro', de: 'Flamengo', para: 'Palmeiras', destaque: 'R$ 80 mi',
+      detalhes: ['até 2030', 'até 2031', 'R$ 80 mi'], itens: ["12' Gabigol"] };
+    const cortes = M.arrumar(cena, noticia, {});
+    assert.strictEqual(cena.modelo, 'contratacao');
+    assert.strictEqual(cena.carimbo, 'ACERTADO');
+    assert.deepStrictEqual(cena.detalhes, ['até 2030', 'R$ 80 mi'], '2031 não está nas matérias');
+    assert.deepStrictEqual(cena.itens, [], 'Gabigol não está nas matérias');
+    assert.ok(cortes.some(x => /2031/.test(x)) && cortes.some(x => /Gabigol/.test(x)));
+    // carimbo fora da lista do modelo vira o primeiro dela (nunca "CULPADO" num cartão de investigação)
+    const inv = { modelo: 'investigacao', carimbo: 'CULPADO', nome: 'Pedro' };
+    M.arrumar(inv, noticia, {});
+    assert.strictEqual(inv.carimbo, 'INVESTIGADO');
+    // destino inventado: sem "para" a contratação não faz sentido → volta a ser cena de foto
+    const sem = { modelo: 'contratacao', nome: 'Pedro', para: 'Corinthians' };
+    assert.ok(M.arrumar(sem, noticia, {}).some(x => /volta a ser de foto/.test(x)));
+    assert.strictEqual(sem.modelo, '');
+    assert.strictEqual(M.doCartao(sem), null);
+    // modelo desconhecido ou desligado no config: nada de cartão
+    const x = { modelo: 'foto', nome: 'Pedro' }; M.arrumar(x, noticia, {}); assert.strictEqual(x.modelo, '');
+    const y = { modelo: 'lesao', nome: 'Pedro' }; M.arrumar(y, noticia, { modelos: false }); assert.strictEqual(y.modelo, '');
+  });
+  await ta('modelos: o roteiro confere o cartão e os cortes viram aviso (não grave) no Telegram', async () => {
+    const k = pa.arrumarRoteiro({ cenas: [{ noticia: 1, imagens: ['a'], imagem_ia: '', modelo: 'contratacao', nome: 'Pedro', de: 'Flamengo',
+      para: 'Palmeiras', detalhes: ['R$ 99 mi'] }] }, [noticia], r.serieDaEdicao('manhã'), 1, {});
+    assert.strictEqual(k.cenas[0].modelo, 'contratacao');
+    assert.ok(k.cartao_avisos.length === 1 && /99/.test(k.cartao_avisos[0]));
+    assert.ok(r.travas(Object.assign({ gancho_fala: 'Pedro no Palmeiras.' }, k), [noticia], cfg).some(a => /tirado do cartão/.test(a)));
+    assert.ok(!/palavra proibida|culpad|condena|crime|opini|sem fonte|não aparece nas matérias/i.test(k.cartao_avisos[0]), 'aviso não é grave');
+  });
+  await ta('modelos: a tela de cada desenho sai sem quebrar e escapa o texto', async () => {
+    for (const chave of M.CHAVES) {
+      const cena = { modelo: chave, carimbo: '', nome: 'Pedro <b>', de: 'A', para: 'B', itens: ['Pedro 21', '2º Flamengo 80 pts', 'V'], detalhes: ['até 2030'], destaque: '6 semanas', contexto: 'fora' };
+      const cart = M.doCartao(Object.assign(cena, { carimbo: M.MODELOS[chave].carimbos[0] }));
+      const dados = { tela: 'x', editoria: 'brasileirao', destaque: '6 semanas', contexto: 'fora', cartao: cart, indice: 1, total: 3 };
+      const anim = v.htmlAnimado({ tipo: 'cena', duracao: 3, legendas: [], fotos: [], dados });
+      assert.ok(anim.includes('class="carimbo"') && anim.includes('class="contador"') && !anim.includes('Pedro <b>'), chave);
+      assert.ok(v.htmlTela('cena', Object.assign({ legenda: 'oi' }, dados)).includes('"parado":true'), chave + ' parado');
+    }
+    // cartão de modelo vence a regra da editoria; sem modelo, a arbitragem continua com o apito
+    assert.strictEqual(v.cartaoDaCena(cfgReal, { modelo: 'lesao', editoria: 'arbitragem', nome: 'Pedro' }).desenho, 'numero');
+    assert.deepStrictEqual(v.cartaoDaCena(cfgReal, { editoria: 'arbitragem', tela: 'VAR anula gol' }), { icone: 'apito' });
+    assert.strictEqual(v.cartaoDaCena(Object.assign({}, cfgReal, { modelos: false }), { modelo: 'lesao', editoria: 'brasileirao', nome: 'P' }), null);
+  });
+  await ta('modelos: tabela, sequência e próximo jogo vêm da ESPN (resposta falsa, sem internet)', async () => {
+    const time = (id, nome) => ({ id, displayName: nome });
+    const tabela = { children: [{ standings: { entries: [
+      { team: time('1', 'Flamengo'), stats: [{ name: 'rank', value: 1 }, { name: 'points', value: 82 }, { name: 'rankChange', value: 1 }] },
+      { team: time('2', 'Palmeiras'), stats: [{ name: 'rank', value: 2 }, { name: 'points', value: 80 }] },
+      { team: time('3', 'Athletico Paranaense'), stats: [{ name: 'rank', value: 3 }, { name: 'points', value: 70 }] }] } }] };
+    const jogo = (d, a, b, ga, gb, feito) => ({ date: d, competitions: [{ status: { type: { completed: feito } }, venue: { fullName: 'Maracanã' },
+      competitors: [{ homeAway: 'home', team: a, score: ga == null ? undefined : { value: ga } }, { homeAway: 'away', team: b, score: gb == null ? undefined : { value: gb } }] }] });
+    const fla = time('1', 'Flamengo'), pal = time('2', 'Palmeiras'), cap = time('3', 'Athletico Paranaense');
+    const calendario = { events: [jogo('2026-12-01T22:00Z', fla, pal, 2, 1, true), jogo('2026-12-04T22:00Z', cap, fla, 1, 1, true),
+      jogo('2026-12-07T22:00Z', fla, cap, 0, 1, true), jogo('2099-01-10T23:30Z', pal, fla, null, null, false)] };
+    const ler = async url => /standings/.test(url) ? tabela : calendario;
+    const cfgM = { placar: { ligas: [{ codigo: 'bra.1', nome: 'Brasileirão' }], nomes: { 'Athletico Paranaense': 'Athletico-PR' } } };
+    const k = { cenas: [{ modelo: 'classificacao', nome: 'Athletico-PR', liga: 'Brasileirão' }, { modelo: 'sequencia', nome: 'Flamengo', liga: 'bra.1' },
+      { modelo: 'proximo_jogo', nome: 'Flamengo', liga: 'Brasileirão' }, { modelo: 'classificacao', nome: 'Santos', liga: 'Brasileirão', itens: [] }] };
+    const avisos = await M.completar(cfgM, k, ler);
+    assert.deepStrictEqual(k.cenas[0].espn.tabela.map(l => l.time), ['Flamengo', 'Palmeiras', 'Athletico-PR']);
+    assert.strictEqual(k.cenas[0].espn.time, 'Athletico-PR');
+    assert.deepStrictEqual(k.cenas[1].itens, ['V', 'E', 'D'], 'do mais antigo ao mais recente');
+    assert.deepStrictEqual([k.cenas[2].de, k.cenas[2].para], ['Palmeiras', 'Flamengo']);
+    assert.ok(k.cenas[2].detalhes.includes('Maracanã'));
+    // time que não está na tabela e sem itens das matérias: volta a ser cena de foto, com aviso
+    assert.strictEqual(k.cenas[3].modelo, '');
+    assert.ok(avisos.length === 1 && /Santos/.test(avisos[0]) && /volta a ser de foto/.test(avisos[0]));
+    // ESPN fora do ar: fica com o que veio das matérias
+    const k2 = { cenas: [{ modelo: 'classificacao', nome: 'Flamengo', liga: 'Brasileirão', itens: ['1º Flamengo 82 pts'] }] };
+    const av2 = await M.completar(cfgM, k2, async () => { throw new Error('HTTP 503'); });
+    assert.ok(k2.cenas[0].modelo === 'classificacao' && /fica com os dados das matérias/.test(av2[0]));
+    assert.ok(M.mesmoTime('Atlético-MG', 'Atlético Mineiro') && !M.mesmoTime('Atlético-MG', 'Athletico-PR'));
+  });
+}
+
 async function testesConferencia() {
   const im = require('./imagens');
   const ta = async (nome, f) => { await f(); n++; console.log('✅ ' + nome); };
