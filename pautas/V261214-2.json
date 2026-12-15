@@ -1,0 +1,397 @@
+{
+  "id": "V261214-2",
+  "criada_em": "2026-12-15T02:20:13.920Z",
+  "status": "aprovada",
+  "categoria": "placar",
+  "edicao": {
+    "nome": "fechamento",
+    "tipo": "fechamento",
+    "texto": "23:50",
+    "publicar_em": "2026-12-15T02:50:00.000Z"
+  },
+  "vence_em": "2026-12-15T05:20:13.920Z",
+  "tema": "Fechamento da noite: Premier League · LaLiga · Italiano",
+  "placar": {
+    "dia": "2026-12-14",
+    "fonte": "espn",
+    "incompleto": false,
+    "falhas": [],
+    "jogos": [
+      {
+        "id": "401879205",
+        "liga": "eng.1",
+        "competicao": "Premier League",
+        "inicio": "2026-12-14T20:00:00.000Z",
+        "dia": "2026-12-14",
+        "estado": "post",
+        "situacao": "STATUS_FULL_TIME",
+        "detalhe": "Finalizado",
+        "adiado": false,
+        "final": true,
+        "mandante": "Hull City",
+        "visitante": "Tottenham Hotspur",
+        "gols_mandante": 2,
+        "gols_visitante": 0,
+        "penaltis": null
+      },
+      {
+        "id": "401882772",
+        "liga": "esp.1",
+        "competicao": "LaLiga",
+        "inicio": "2026-12-14T20:00:00.000Z",
+        "dia": "2026-12-14",
+        "estado": "post",
+        "situacao": "STATUS_FULL_TIME",
+        "detalhe": "Finalizado",
+        "adiado": false,
+        "final": true,
+        "mandante": "Espanyol",
+        "visitante": "Celta de Vigo",
+        "gols_mandante": 1,
+        "gols_visitante": 1,
+        "penaltis": null
+      },
+      {
+        "id": "401875032",
+        "liga": "ita.1",
+        "competicao": "Italiano",
+        "inicio": "2026-12-14T17:30:00.000Z",
+        "dia": "2026-12-14",
+        "estado": "post",
+        "situacao": "STATUS_FULL_TIME",
+        "detalhe": "Finalizado",
+        "adiado": false,
+        "final": true,
+        "mandante": "Atalanta",
+        "visitante": "Genoa",
+        "gols_mandante": 3,
+        "gols_visitante": 0,
+        "penaltis": null
+      },
+      {
+        "id": "401874783",
+        "liga": "ita.1",
+        "competicao": "Italiano",
+        "inicio": "2026-12-14T19:45:00.000Z",
+        "dia": "2026-12-14",
+        "estado": "post",
+        "situacao": "STATUS_FULL_TIME",
+        "detalhe": "Finalizado",
+        "adiado": false,
+        "final": true,
+        "mandante": "Juventus",
+        "visitante": "Monza",
+        "gols_mandante": 1,
+        "gols_visitante": 2,
+        "penaltis": null
+      }
+    ],
+    "cortados": [],
+    "em_andamento": 0
+  },
+  "limites": {
+    "duracao_min_seg": 10,
+    "duracao_max_seg": 90
+  },
+  "noticias": [
+    {
+      "n": 1,
+      "manchete": "Premier League: resultados de 14/12",
+      "veiculo": "ESPN",
+      "link": "https://www.espn.com.br/futebol/resultados",
+      "assunto": "Premier League — resultados de 14/12",
+      "editoria": "resultados",
+      "nota": 10,
+      "violencia": false,
+      "fontes": [
+        {
+          "n": 1,
+          "dominio": "espn.com.br",
+          "url": "https://www.espn.com.br/futebol/resultados",
+          "titulo": "Resultados de Premier League — ESPN",
+          "data": "2026-12-14",
+          "trecho": "Hull City 2 x 0 Tottenham Hotspur",
+          "completo": ""
+        }
+      ],
+      "checagem": {
+        "fato_central": "Premier League (14/12): Hull City 2 x 0 Tottenham Hotspur",
+        "ressalvas": "",
+        "lados": "",
+        "data_do_fato": "2026-12-14",
+        "veredito": "PASSA",
+        "motivo": "",
+        "afirmacoes": [
+          {
+            "texto": "Hull City 2 x 0 Tottenham Hotspur",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "n": 2,
+      "manchete": "LaLiga: resultados de 14/12",
+      "veiculo": "ESPN",
+      "link": "https://www.espn.com.br/futebol/resultados",
+      "assunto": "LaLiga — resultados de 14/12",
+      "editoria": "resultados",
+      "nota": 10,
+      "violencia": false,
+      "fontes": [
+        {
+          "n": 1,
+          "dominio": "espn.com.br",
+          "url": "https://www.espn.com.br/futebol/resultados",
+          "titulo": "Resultados de LaLiga — ESPN",
+          "data": "2026-12-14",
+          "trecho": "Espanyol 1 x 1 Celta de Vigo",
+          "completo": ""
+        }
+      ],
+      "checagem": {
+        "fato_central": "LaLiga (14/12): Espanyol 1 x 1 Celta de Vigo",
+        "ressalvas": "",
+        "lados": "",
+        "data_do_fato": "2026-12-14",
+        "veredito": "PASSA",
+        "motivo": "",
+        "afirmacoes": [
+          {
+            "texto": "Espanyol 1 x 1 Celta de Vigo",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "n": 3,
+      "manchete": "Italiano: resultados de 14/12",
+      "veiculo": "ESPN",
+      "link": "https://www.espn.com.br/futebol/resultados",
+      "assunto": "Italiano — resultados de 14/12",
+      "editoria": "resultados",
+      "nota": 10,
+      "violencia": false,
+      "fontes": [
+        {
+          "n": 1,
+          "dominio": "espn.com.br",
+          "url": "https://www.espn.com.br/futebol/resultados",
+          "titulo": "Resultados de Italiano — ESPN",
+          "data": "2026-12-14",
+          "trecho": "Atalanta 3 x 0 Genoa; Juventus 1 x 2 Monza",
+          "completo": ""
+        }
+      ],
+      "checagem": {
+        "fato_central": "Italiano (14/12): Atalanta 3 x 0 Genoa; Juventus 1 x 2 Monza",
+        "ressalvas": "",
+        "lados": "",
+        "data_do_fato": "2026-12-14",
+        "veredito": "PASSA",
+        "motivo": "",
+        "afirmacoes": [
+          {
+            "texto": "Atalanta 3 x 0 Genoa",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1
+            ]
+          },
+          {
+            "texto": "Juventus 1 x 2 Monza",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "noticias_fora": [],
+  "roteiro": {
+    "gancho_fala": "Hull City vence Tottenham Hotspur por dois a zero.",
+    "gancho_tela": "Fechamento da noite",
+    "gancho_jogo": "401879205",
+    "cenas": [
+      {
+        "noticia": 1,
+        "editoria": "resultados",
+        "tela": "Premier League",
+        "destaque": "",
+        "imagens": [],
+        "imagem_prompt": "scoreboard",
+        "imagem_ia": "",
+        "fala": "Na Premier League: Hull City dois, Tottenham Hotspur zero.",
+        "placar": {
+          "competicao": "Premier League",
+          "liga": "eng.1",
+          "dia": "2026-12-14",
+          "jogos": [
+            {
+              "id": "401879205",
+              "liga": "eng.1",
+              "competicao": "Premier League",
+              "inicio": "2026-12-14T20:00:00.000Z",
+              "dia": "2026-12-14",
+              "estado": "post",
+              "situacao": "STATUS_FULL_TIME",
+              "detalhe": "Finalizado",
+              "adiado": false,
+              "final": true,
+              "mandante": "Hull City",
+              "visitante": "Tottenham Hotspur",
+              "gols_mandante": 2,
+              "gols_visitante": 0,
+              "penaltis": null
+            }
+          ]
+        }
+      },
+      {
+        "noticia": 2,
+        "editoria": "resultados",
+        "tela": "LaLiga",
+        "destaque": "",
+        "imagens": [],
+        "imagem_prompt": "scoreboard",
+        "imagem_ia": "",
+        "fala": "Na LaLiga: Espanyol um, Celta de Vigo um.",
+        "placar": {
+          "competicao": "LaLiga",
+          "liga": "esp.1",
+          "dia": "2026-12-14",
+          "jogos": [
+            {
+              "id": "401882772",
+              "liga": "esp.1",
+              "competicao": "LaLiga",
+              "inicio": "2026-12-14T20:00:00.000Z",
+              "dia": "2026-12-14",
+              "estado": "post",
+              "situacao": "STATUS_FULL_TIME",
+              "detalhe": "Finalizado",
+              "adiado": false,
+              "final": true,
+              "mandante": "Espanyol",
+              "visitante": "Celta de Vigo",
+              "gols_mandante": 1,
+              "gols_visitante": 1,
+              "penaltis": null
+            }
+          ]
+        }
+      },
+      {
+        "noticia": 3,
+        "editoria": "resultados",
+        "tela": "Italiano",
+        "destaque": "",
+        "imagens": [],
+        "imagem_prompt": "scoreboard",
+        "imagem_ia": "",
+        "fala": "No Italiano: Atalanta três, Genoa zero. Juventus um, Monza dois.",
+        "placar": {
+          "competicao": "Italiano",
+          "liga": "ita.1",
+          "dia": "2026-12-14",
+          "jogos": [
+            {
+              "id": "401875032",
+              "liga": "ita.1",
+              "competicao": "Italiano",
+              "inicio": "2026-12-14T17:30:00.000Z",
+              "dia": "2026-12-14",
+              "estado": "post",
+              "situacao": "STATUS_FULL_TIME",
+              "detalhe": "Finalizado",
+              "adiado": false,
+              "final": true,
+              "mandante": "Atalanta",
+              "visitante": "Genoa",
+              "gols_mandante": 3,
+              "gols_visitante": 0,
+              "penaltis": null
+            },
+            {
+              "id": "401874783",
+              "liga": "ita.1",
+              "competicao": "Italiano",
+              "inicio": "2026-12-14T19:45:00.000Z",
+              "dia": "2026-12-14",
+              "estado": "post",
+              "situacao": "STATUS_FULL_TIME",
+              "detalhe": "Finalizado",
+              "adiado": false,
+              "final": true,
+              "mandante": "Juventus",
+              "visitante": "Monza",
+              "gols_mandante": 1,
+              "gols_visitante": 2,
+              "penaltis": null
+            }
+          ]
+        }
+      }
+    ],
+    "fechamento_fala": "Esse foi o fechamento do VARzeiro. Amanhã cedo tem o placar completo: segue o canal.",
+    "fechamento_tela": "Amanhã cedo tem *placar*",
+    "serie": "Fechamento da noite",
+    "titulo": "Fechamento da noite (14/12): Premier League, LaLiga, Italiano | VARzeiro",
+    "descricao": "Os resultados de 14/12 (jogos já encerrados; os outros vêm no placar de amanhã cedo), competição por competição. Fonte: ESPN.",
+    "pergunta": "Qual resultado mais te surpreendeu? 👇",
+    "hashtags": [
+      "futebol",
+      "placar",
+      "PremierLeague",
+      "LaLiga"
+    ]
+  },
+  "duracao_estimada": 22,
+  "alertas": [],
+  "historico": [
+    {
+      "ts": "2026-12-15T02:20:13.920Z",
+      "acao": "criada (fechamento, espn)"
+    },
+    {
+      "ts": "2026-12-15T02:20:38.517Z",
+      "acao": "revisor (placar): aprovar"
+    },
+    {
+      "ts": "2026-12-15T02:20:39.247Z",
+      "acao": "aprovada"
+    },
+    {
+      "ts": "2026-12-15T02:20:39.248Z",
+      "acao": "aprovada pelo agente revisor"
+    }
+  ],
+  "revisor": {
+    "modo": "sozinho",
+    "problemas": [],
+    "conferencia": [],
+    "decisao": "aprovar",
+    "motivos": [],
+    "avisos": [],
+    "tentativas": 0,
+    "passos": [
+      "aprovar"
+    ],
+    "em": "2026-12-15T02:20:38.517Z"
+  },
+  "telegram_msg": 92,
+  "mensagens": [
+    92
+  ],
+  "aprovada_em": "2026-12-15T02:20:39.247Z",
+  "producao_pedida": "2026-12-15T02:20:39.247Z"
+}

@@ -1,9 +1,9 @@
 {
-  "atualizado_em": "2026-12-14T17:22:53.339Z",
+  "atualizado_em": "2026-12-15T02:20:40.645Z",
   "cotas": [
     {
       "nome": "Texto (Gemini)",
-      "usado": 53,
+      "usado": 54,
       "limite": null,
       "unidade": "pedidos",
       "zera_em": "2026-12-15T08:00:00.000Z",
@@ -30,7 +30,7 @@
     },
     {
       "nome": "IA reserva (Groq)",
-      "usado": 2,
+      "usado": 0,
       "limite": 1000,
       "unidade": "pedidos",
       "zera_em": null,
@@ -39,7 +39,7 @@
     },
     {
       "nome": "Fotos (Pixabay)",
-      "usado": 14,
+      "usado": 0,
       "limite": null,
       "unidade": "pedidos",
       "zera_em": null,
