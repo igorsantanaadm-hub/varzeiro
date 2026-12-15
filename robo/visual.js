@@ -127,7 +127,10 @@ function corpoDoModelo(cart, d, parado) {
   let h = `<div class="carimbo"${vis}><span style="color:${corCarimbo(cart.carimbo)}">${(ICONES[cart.icone] || '')}${esc(cart.carimbo)}</span></div>`;
   const comNome = cart.nome && !['tabela', 'bolinhas', 'jogo', 'lista'].includes(cart.desenho);
   if (comNome) h += `<div class="m-nome" data-caber><div class="mi"${vis}>${esc(cart.nome)}</div></div>`;
-  const chips = [].concat(cart.desenho === 'numero' ? [] : [d.destaque], cart.detalhes || []).filter(Boolean)
+  // etiquetas (16/12/2026, pedido do Igor): só DADO — número, valor, prazo, data ("R$ 80 mi", "até 2030", "6 seleções").
+  // Frase solta ("Cuello fica", "Palmeiras líder") fica de fora. No próximo jogo, dia/hora e estádio vêm da ESPN e ficam.
+  const ehDado = x => cart.desenho === 'jogo' || /\d/.test(String(x));
+  const chips = [].concat(cart.desenho === 'numero' ? [] : [d.destaque], cart.detalhes || []).filter(Boolean).filter(ehDado)
     .filter((x, i, l) => l.findIndex(y => y.toLowerCase() === String(x).toLowerCase()) === i).slice(0, 4);
   const htmlChips = chips.length ? mi('<div class="m-chips">' + chips.map(x => `<i>${esc(x)}</i>`).join('') + '</div>') : '';
   let area = '';

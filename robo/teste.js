@@ -1605,6 +1605,10 @@ async function testesModelos() {
       assert.ok(anim.includes('class="carimbo"') && anim.includes('class="contador"') && !anim.includes('Pedro <b>'), chave);
       assert.ok(v.htmlTela('cena', Object.assign({ legenda: 'oi' }, dados)).includes('"parado":true'), chave + ' parado');
     }
+    // etiquetas só com dado (16/12/2026): "investida russa" e "Cuello fica" não aparecem; "até 2029" sim
+    const ren = M.doCartao({ modelo: 'renovacao', carimbo: 'RENOVOU', nome: 'Cuello', para: 'até 2029', detalhes: ['investida russa', '3 anos'] });
+    const telaRen = v.htmlAnimado({ tipo: 'cena', duracao: 3, legendas: [], fotos: [], dados: { tela: 'x', editoria: 'mercado da bola', destaque: 'Cuello fica', cartao: ren, indice: 1, total: 3 } });
+    assert.ok(telaRen.includes('<i>3 anos</i>') && !telaRen.includes('investida russa') && !telaRen.includes('<i>Cuello fica</i>'));
     // cartão de modelo vence a regra da editoria; sem modelo, a arbitragem continua com o apito
     assert.strictEqual(v.cartaoDaCena(cfgReal, { modelo: 'lesao', editoria: 'arbitragem', nome: 'Pedro' }).desenho, 'numero');
     assert.deepStrictEqual(v.cartaoDaCena(cfgReal, { editoria: 'arbitragem', tela: 'VAR anula gol' }), { icone: 'apito' });
