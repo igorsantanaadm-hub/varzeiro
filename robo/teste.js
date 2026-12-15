@@ -1570,6 +1570,9 @@ async function testesModelos() {
     assert.strictEqual(sem.modelo, '');
     assert.strictEqual(M.doCartao(sem), null);
     // modelo desconhecido ou desligado no config: nada de cartão
+    // nome com hífen ("Atlético-MG") bate com o texto das matérias; número que as matérias não dizem ("1º") não
+    assert.ok(M.apareceNasFontes('Atlético-MG', 'Após investidas, Atlético-MG renova com Cuello'));
+    assert.ok(!M.apareceNasFontes('1º Palmeiras', 'O Palmeiras lidera o ranking'));
     const x = { modelo: 'foto', nome: 'Pedro' }; M.arrumar(x, noticia, {}); assert.strictEqual(x.modelo, '');
     const y = { modelo: 'lesao', nome: 'Pedro' }; M.arrumar(y, noticia, { modelos: false }); assert.strictEqual(y.modelo, '');
   });

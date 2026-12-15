@@ -62,8 +62,9 @@ function apareceNasFontes(pedaco, fontesTexto, numerosDasFontes) {
   for (const v of r.numeros(pedaco)) if (!nums.has(v)) return false;
   const base = ' ' + norm(fontesTexto).replace(/[^a-z0-9 ]/g, ' ').replace(/\s+/g, ' ') + ' ';
   for (const w of String(pedaco).match(/\p{Lu}[\p{L}'-]{2,}/gu) || []) {
-    const p = norm(w).replace(/[^a-z0-9]/g, '');
-    if (p && !base.includes(' ' + p + ' ') && !base.includes(' ' + p)) return false;
+    // "Atlético-MG" vira "atletico mg", igual ao texto das matérias (o hífen vira espaço dos dois lados)
+    const p = norm(w).replace(/[^a-z0-9]+/g, ' ').trim();
+    if (p && !base.includes(' ' + p)) return false;
   }
   return true;
 }

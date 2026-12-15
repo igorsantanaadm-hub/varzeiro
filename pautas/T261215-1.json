@@ -1,0 +1,703 @@
+{
+  "id": "T261215-1",
+  "criada_em": "2026-12-15T13:37:14.630Z",
+  "status": "descartada",
+  "categoria": "giro",
+  "edicao": {
+    "nome": "dia",
+    "tipo": "giro",
+    "texto": "12:30",
+    "publicar_em": "2026-12-15T15:30:00.000Z"
+  },
+  "vence_em": "2026-12-15T23:37:14.630Z",
+  "tema": "cbf anuncia alteracoes no regulamento do brasileirao para 2027 · Conmebol atualiza ranking e define cabeças de chave das competições internacionais · Atlético-MG renova contrato do atacante Cuello após investidas russas · cbf negocia amistosos da selecao brasileira contra selecoes europeias",
+  "noticias": [
+    {
+      "manchete": "CBF anuncia mudanças no regulamento do Brasileirão 2027; veja o que muda",
+      "veiculo": "Diário do Nordeste",
+      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNSFFQMHZGc0x1MzJNZmh4bGNITUg1Z3hKYmRORlVqc2czbEZiUW1TTFBjZ0tDbHBKU1VwWDJ6SkxkdzI1X2lJZGdwSmR1U3huZkgwbF9nNGNJWmZIV2RWYnpRc2hsdHJseWV6bkQ4eWRYVHhjWVAzbC1BZTIxQVZTWGVrd2Q2MFRRdkJldHc2NG9VTXRleGhhelZKVWM0OWtMem5MRzFpWk44V0V1MnZSY2M2WUpWLVJhT2RsbURtZ2xURVcyLUNuTV9QT0U?oc=5",
+      "assunto": "cbf anuncia alteracoes no regulamento do brasileirao para 2027",
+      "editoria": "Brasileirão",
+      "nota": 7,
+      "violencia": false,
+      "checagem": {
+        "afirmacoes": [
+          {
+            "texto": "A CBF anunciou e oficializou mudanças no regulamento do Brasileirão 2027.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2,
+              3,
+              4
+            ],
+            "independentes": 4,
+            "oficial": false,
+            "veiculos": [
+              "CNN Brasil",
+              "lance.com.br",
+              "ge",
+              "ESPN"
+            ],
+            "reconhecidos": 4
+          },
+          {
+            "texto": "As mudanças envolvem novas regras de transferência e desempate.",
+            "status": "FONTE ÚNICA",
+            "fontes": [
+              1
+            ],
+            "independentes": 1,
+            "oficial": false,
+            "veiculos": [
+              "CNN Brasil"
+            ],
+            "reconhecidos": 1
+          },
+          {
+            "texto": "Houve alteração específica nas transferências de jogadores e encerramento de restrições para transferências de atletas.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              3,
+              4
+            ],
+            "independentes": 2,
+            "oficial": false,
+            "veiculos": [
+              "ge",
+              "ESPN"
+            ],
+            "reconhecidos": 2
+          }
+        ],
+        "fato_central": "A CBF anunciou o regulamento do Brasileirão 2027 com mudanças nas regras de transferência e desempate.",
+        "ressalvas": "As matérias são apenas manchetes e não detalham todas as regras específicas do novo regulamento.",
+        "lados": "",
+        "data_do_fato": "15/12/2026",
+        "veredito": "PASSA",
+        "motivo": "O fato central está confirmado por múltiplas fontes na data de hoje.",
+        "ajustes": [
+          "rebaixei \"As mudanças envolvem novas regras de transferência…\" (só 1 veículo independente, sem fonte oficial)"
+        ]
+      },
+      "fontes": [
+        {
+          "n": 1,
+          "titulo": "Brasileirão 2027: CBF anuncia novas regras de transferência e desempate",
+          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQSzctVlVqdFY2aTdKZ2VGTUJWeWdFWk9DelRBMW9oUk5nd2RQUnpnUGUzOF9sSEpuWGhBZ0dTaS1fczhpSXBWc3ZGa29yNUcyRF9uTE9JdkF5Zzhod2NTYUE4aGJyUTdxTjFjTWNhVnBhU2dmbTRIQ1djNXc1cFdjVEFhV0hudFpRLU5RbUVMWU9NRy1wVS15VVNZMVpEUWdsQTlGNFAyTnRoTUJfSERrNVJ6RnFjR0xSMTRwU0Jn?oc=5",
+          "dominio": "cnnbrasil.com.br",
+          "data": "2026-12-15",
+          "trecho": "Brasileirão 2027: CBF anuncia novas regras de transferência e desempate",
+          "completo": "",
+          "manchete": true
+        },
+        {
+          "n": 2,
+          "titulo": "CBF divulga regulamento do Brasileirão 2027; confira mudanças",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOeVZ2cEpIMVFsekRDNzhTdUF2SjlvUnpDUVpkcjlVLUJjeGtETVloc2JtME00OExpdVE2dExISG9zX1VROFFBajdUaXI2YUVCNDhJaXVpeXFoLXQxT011WnZNc3ZhX2J2bmZubGlaYUM0Y0hEVzhSdi1mUy16MzAycWViUnpqclpobTVBXzVFWlVuT3gyY2FIYmNFN3BWdXpBZ3ZQRHpiS2pNMDQ?oc=5",
+          "dominio": "lance.com.br",
+          "data": "2026-12-15",
+          "trecho": "CBF divulga regulamento do Brasileirão 2027; confira mudanças",
+          "completo": "",
+          "manchete": true
+        },
+        {
+          "n": 3,
+          "titulo": "CBF divulga regulamento do Brasileirão com mudança nas transferências de jogadores",
+          "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQaERwSlNNdS05Sy0tNG1FaGlsbmFLVGxTX3BTLXR5akRES0lfbl9faGRmU3hndldFQjh5dWFQYnI5eFNtcmV0ZmNjNkp1amNkQUVoQ0w4MGF4U3ZFdXZ6d0FtUU5aWWhhUGxRZ2dtNUd1MTlXWFRBZ3dtYVVCRnNOYURNLW91Yk9oSUptcUZ3Q1FVa3p3ZnpCNV8wbm40U2ozU1dya1FnNFZfNHBqZjRFMmRmYmtidmlwRDJDSjdVZFZfMFZ2TW01dFlzOUxuRkxIV1pEYVBrUmVQRnE4UHZFV3Q4WXoxWllXc1lRMtIB-wFBVV95cUxOQjRSYnFzU2NwRDFkQnNNWXhvLU51MGpid2xFSkFVREJhUGlBWlJVeENwRzdJZFFkYmRicExzQ0xia19Wa2d1THRzUjBMckpPei1SZUxrWXNxdk01RWJfdlhrMXU2YzR4OHJ3bEhrSHhTQXpINllKQ1lBT0hFVW00ZHBOT21BUEtlS1M2ZFB0SlM0UkU4R2NOaWhxSHVlV0xIQkJqT3BxYmgwUjZOaFJQNUFMU29VU0F2MjVIQnBneUhHVnVuYkZCc0ZhUjVBdmlaQ2FFdnNuU3VqaC1hWlBLUjJxRDZjR0xXcm0tMUtlbXVSYWVlSXdnMnVfOA?oc=5",
+          "dominio": "ge.globo.com",
+          "data": "2026-12-15",
+          "trecho": "CBF divulga regulamento do Brasileirão com mudança nas transferências de jogadores",
+          "completo": "",
+          "manchete": true
+        },
+        {
+          "n": 4,
+          "titulo": "CBF oficializa mudanças no Brasileirão de 2027 e encerra restrições para transferências de atletas",
+          "url": "https://news.google.com/rss/articles/CBMilwJBVV95cUxPajJYRTZDV2VaQ09MWV8ySEh1TFlFcjRxVmJ2blVISTh0dFhvRjdJZkc5Tm5HVlR2Ym85dWpzUE9TOXdzX3V4a19vNHpPUU8xNmlqWkFBRVlxVU1XQUZ4ZV82SGxHWlhrUlhJTjE3VFV5S3k5NTgybG1mc21uNjlDY2IzY1VXSGR2NEJoR25mWElpNzgyYVJYbUNCS1ZtOGRILURLc1JBaXQwRElfLURCdkRYS0t5aV9reHRRZHV4d1hSNVBna0dqbDN2dksyVEVXcnA5MmtJVUxhV3RoelEyUURVY0owRVFudnhFYjlRcXFrT0VkY2hONUxXWGNlU2dsc3J2SXJYS1BpejJRQlhFOEk3aERnWEE?oc=5",
+          "dominio": "espn.com.br",
+          "data": "2026-12-15",
+          "trecho": "CBF oficializa mudanças no Brasileirão de 2027 e encerra restrições para transferências de atletas",
+          "completo": "",
+          "manchete": true
+        }
+      ],
+      "n": 3
+    },
+    {
+      "manchete": "Conmebol atualiza ranking e define cabeças de chave da Libertadores e da Sul-Americana 2027",
+      "veiculo": "Folha do Estado da Bahia",
+      "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQTTZiZ0pBOUpkNkxWalNTV3hJUXdKRi01V1lobWREMFNSaWs0cXlWc1pZRjdjMU51eDhvcEwtdzBFeEVDak1DR19HVm8yUkRFOF83eDdCMWFKaGpMRjZVZVo4ejFrZzNjbUpGZzF5a2xJa3FLMDQtc09HeldIV2hQbWo3TmtNRnJrSkN4ZDVocm1tN3pnWFhKakdTZTVZbHpqNVFWRjU4WDJTYVM0dWlmVmRqNWJ2WGNMRXlOTzBBaG5sbzZuZ1k1TnhuelgycWZyWl9z?oc=5",
+      "assunto": "Conmebol atualiza ranking e define cabeças de chave das competições internacionais",
+      "editoria": "copas",
+      "nota": 8,
+      "violencia": false,
+      "checagem": {
+        "afirmacoes": [
+          {
+            "texto": "A Conmebol divulgou o ranking de clubes que define os cabeças de chave para as competições de 2027.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2,
+              3
+            ],
+            "independentes": 2,
+            "oficial": false,
+            "veiculos": [
+              "abcmais.com",
+              "Terra",
+              "ge"
+            ],
+            "reconhecidos": 2
+          },
+          {
+            "texto": "O Palmeiras lidera a lista do ranking da Conmebol.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              2,
+              3
+            ],
+            "independentes": 2,
+            "oficial": false,
+            "veiculos": [
+              "Terra",
+              "ge"
+            ],
+            "reconhecidos": 2
+          },
+          {
+            "texto": "O Flamengo ocupa a segunda posição no ranking.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              2,
+              3
+            ],
+            "independentes": 2,
+            "oficial": false,
+            "veiculos": [
+              "Terra",
+              "ge"
+            ],
+            "reconhecidos": 2
+          },
+          {
+            "texto": "O Atlético-MG aparece na quinta posição do ranking.",
+            "status": "FONTE ÚNICA",
+            "fontes": [
+              2
+            ],
+            "independentes": 1,
+            "oficial": false,
+            "veiculos": [
+              "Terra"
+            ],
+            "reconhecidos": 1
+          }
+        ],
+        "fato_central": "A Conmebol divulgou o ranking de clubes atualizado que define os cabeças de chave para as competições internacionais de 2027, com o Palmeiras na liderança.",
+        "ressalvas": "A lista indica os cabeças de chave com base no ranking, mas os grupos oficiais ainda dependem do sorteio.",
+        "lados": "",
+        "data_do_fato": "14/12/2026",
+        "veredito": "PASSA",
+        "motivo": "O fato central está amplamente confirmado pelas matérias recentes e oficiais fornecidas.",
+        "ajustes": []
+      },
+      "fontes": [
+        {
+          "n": 1,
+          "titulo": "Conmebol divulga ranking de clubes que define cabeças de chave de ...",
+          "url": "https://www.abcmais.com/esportes/conmebol-divulga-ranking-de-clubes-que-define-cabecas-de-chave-de-2027",
+          "dominio": "abcmais.com",
+          "data": "Mon, 14 Dec 2026 22:00:00 GMT",
+          "trecho": "A Conmebol divulgou, nesta segunda-feira (14), o ranking de clubes desta temporada, que encaminham os cabeças e chave das competições de 2027.",
+          "completo": "",
+          "manchete": false
+        },
+        {
+          "n": 2,
+          "titulo": "Conmebol divulga ranking de clubes que define cabeças de chave de 2027",
+          "url": "https://www.terra.com.br/esportes/atletico-mg/conmebol-divulga-ranking-de-clubes-que-define-cabecas-de-chave-de-2027,2aa6aeca5dc6abd4b4e86067a3c7921dkcnue5cj.html",
+          "dominio": "terra.com.br",
+          "data": "Mon, 14 Dec 2026 20:00:00 GMT",
+          "trecho": "A Conmebol divulgou o ranking de clubes que define os cabeças de chave para 2027. O Palmeiras lidera a lista, seguido pelo Flamengo, com o Atlético-MG em quinto",
+          "completo": "",
+          "manchete": false
+        },
+        {
+          "n": 3,
+          "titulo": "Conmebol atualiza ranking e indica cabeças de chave da Libertadores e ...",
+          "url": "https://ge.globo.com/mg/futebol/noticia/2026/12/14/conmebol-atualiza-ranking-de-clubes-e-indica-cabecas-de-chave-da-libertadores.ghtml",
+          "dominio": "ge.globo.com",
+          "data": "Mon, 14 Dec 2026 19:00:00 GMT",
+          "trecho": "Conmebol atualiza ranking e indica cabeças de chave da Libertadores e da Sul-Americana. Palmeiras lidera ranking, com Flamengo em segundo, e o Atlético-MG em",
+          "completo": "",
+          "manchete": false
+        }
+      ],
+      "n": 2
+    },
+    {
+      "manchete": "Após investidas do futebol russo, Atlético-MG renova com Cuello",
+      "veiculo": "LANCE!",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPbHhYdy1TajIyMmZBdExHMkZpdS1hblM1NzJ4QnU1QzRsT2ZLbWVSaTZ4SXMwelRMLUhRQ2VSQmtDWU9iSUdrRHNtS1NKeHdLQ3FPNnVmZHlTWEJ2TWVuZEVuU09Samo3V2EwRXMwVHdQZmg3cm5nNU9kanFsYUlqdkZkejNCODNiMVJ2V3RfbTJrT3JVY01sR1FJVi1aTzV2OEFqMFluVGc4TnV5QkE?oc=5",
+      "assunto": "Atlético-MG renova contrato do atacante Cuello após investidas russas",
+      "editoria": "mercado da bola",
+      "nota": 8,
+      "violencia": false,
+      "checagem": {
+        "afirmacoes": [
+          {
+            "texto": "O Atlético-MG renovou o contrato do atacante Cuello após investidas do futebol russo.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2,
+              3
+            ],
+            "independentes": 3,
+            "oficial": false,
+            "veiculos": [
+              "otempo.com.br",
+              "lance.com.br",
+              "cartacapital.com.br"
+            ],
+            "reconhecidos": 3
+          },
+          {
+            "texto": "O novo contrato com o Atlético-MG vai até 2029.",
+            "status": "FONTE ÚNICA",
+            "fontes": [
+              3
+            ],
+            "independentes": 1,
+            "oficial": false,
+            "veiculos": [
+              "cartacapital.com.br"
+            ],
+            "reconhecidos": 1
+          },
+          {
+            "texto": "O Atlético-MG admite venda de Cuello na janela.",
+            "status": "FONTE ÚNICA",
+            "fontes": [
+              4
+            ],
+            "independentes": 1,
+            "oficial": false,
+            "veiculos": [
+              "brasileirao.com.br"
+            ],
+            "reconhecidos": 0
+          }
+        ],
+        "fato_central": "O Atlético-MG renovou contrato com o atacante Cuello após investidas do futebol russo.",
+        "ressalvas": "Detalhes sobre a duração exata do contrato e planos de futura venda divergem entre as fontes secundárias.",
+        "lados": "",
+        "data_do_fato": "14/12/2026",
+        "veredito": "PASSA",
+        "motivo": "O fato central sobre a renovação de Cuello com o Atlético-MG após investidas russas está amplamente confirmado pelas fontes e é recente.",
+        "ajustes": []
+      },
+      "fontes": [
+        {
+          "n": 1,
+          "titulo": "Cuello se declara ao Atlético após renovação de contrato: 'Me sentindo em casa'",
+          "url": "https://www.otempo.com.br/sports/atletico/2026/12/14/cuello-se-declara-ao-atletico-apos-renovacao-de-contrato-me-sentindo-em-casa",
+          "dominio": "otempo.com.br",
+          "data": "Mon, 14 Dec 2026 23:00:00 GMT",
+          "trecho": "Atacante participou de 18 gols do Galo na temporada.",
+          "completo": "",
+          "manchete": false
+        },
+        {
+          "n": 2,
+          "titulo": "Após investidas do futebol russo, Atlético-MG renova com Cuello",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPbHhYdy1TajIyMmZBdExHMkZpdS1hblM1NzJ4QnU1QzRsT2ZLbWVSaTZ4SXMwelRMLUhRQ2VSQmtDWU9iSUdrRHNtS1NKeHdLQ3FPNnVmZHlTWEJ2TWVuZEVuU09Samo3V2EwRXMwVHdQZmg3cm5nNU9kanFsYUlqdkZkejNCODNiMVJ2V3RfbTJrT3JVY01sR1FJVi1aTzV2OEFqMFluVGc4TnV5QkE?oc=5",
+          "dominio": "lance.com.br",
+          "data": "2026-12-15",
+          "trecho": "Após investidas do futebol russo, Atlético-MG renova com Cuello",
+          "completo": "",
+          "manchete": true
+        },
+        {
+          "n": 3,
+          "titulo": "Atlético-MG anuncia renovação com um dos principais nomes do elenco até 2029",
+          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNQ1pfN2lUT1FkWHlNcVh4cFliaWRQSmgwdG5XQ2RoTE83cktJQTA4Q050eDZMYnF3YmtfbVJBdWhIWklydlNuTTMzaVA3dHhFZWFOZkRWdzROa1VodXdkR25uenMxdHJyTmRXb0U3YU5jT3gxdGg0UFFuU1M0dGJ6OGV1ZGpZLWlGMW0zN1pqRjVSZWlGVFlpS01Ga3FnVTdzMUpmZUxIbHNZc0hhUml5S196NG9xellV?oc=5",
+          "dominio": "cartacapital.com.br",
+          "data": "2026-12-14",
+          "trecho": "Atlético-MG anuncia renovação com um dos principais nomes do elenco até 2029",
+          "completo": "",
+          "manchete": true
+        },
+        {
+          "n": 4,
+          "titulo": "Atlético-MG renova contrato de Tomás Cuello, mas admite venda na janela",
+          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5ndVFobUxxQmhNeXRzVGNJZWFZczhOYXpuSzVLOTFha2REanNnUjEwZ0dzMzJvX1FVNFFlNnVXSmxzSnlnbmJ2ODhRQmtmX1ZMQkJzUzIxNmRNN2FNbDJnakJFZUN5YUhfSHZqdGR0U3hxUThxSmVlRFhWcw?oc=5",
+          "dominio": "brasileirao.com.br",
+          "data": "2026-12-14",
+          "trecho": "Atlético-MG renova contrato de Tomás Cuello, mas admite venda na janela",
+          "completo": "",
+          "manchete": true
+        }
+      ],
+      "n": 1
+    },
+    {
+      "manchete": "Brasil negocia amistosos com seis seleções europeias para março; saiba quais",
+      "veiculo": "Exame",
+      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPa3FDbTJURldyTVFIMlBmdTA1Mld1UXltVTREdUpJVG0wcFNITEkxMEFKeTJXNmJ6Y0ZXMkQ5bDZ0aXp4T293QUZfbXN4Z3N4NTJUZzNIbUU2QVhHUDQtMEdhNkNmNF9MYW1QQlVySk5sR3NCYlljbHhnSGhMN0dTeHFqUGhqYWtxdjk0bUJmLWMxQ29GMzVhdGNkYlVVTmpJdXI4UA?oc=5",
+      "assunto": "cbf negocia amistosos da selecao brasileira contra selecoes europeias",
+      "editoria": "seleção",
+      "nota": 7,
+      "violencia": false,
+      "checagem": {
+        "afirmacoes": [
+          {
+            "texto": "A CBF negocia com seis seleções europeias a realização de amistosos da Seleção Brasileira para a Data Fifa de março de 2027.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7
+            ],
+            "independentes": 6,
+            "oficial": false,
+            "veiculos": [
+              "twaslnews.com",
+              "Exame",
+              "bnewssaopaulo.com.br",
+              "ge",
+              "Metrópoles",
+              "UOL",
+              "dpontanews.com.br"
+            ],
+            "reconhecidos": 4
+          },
+          {
+            "texto": "Entre os possíveis adversários negociados estão Suécia, Polônia e República Tcheca.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2
+            ],
+            "independentes": 2,
+            "oficial": false,
+            "veiculos": [
+              "twaslnews.com",
+              "Exame"
+            ],
+            "reconhecidos": 1
+          }
+        ],
+        "fato_central": "A CBF está negociando com seis seleções europeias para realizar dois amistosos com a Seleção Brasileira na Data Fifa de março de 2027.",
+        "ressalvas": "Os jogos ainda estão em fase de negociação e nenhum confronto foi oficializado ou confirmado como fechado.",
+        "lados": "",
+        "data_do_fato": "14/12/2026",
+        "veredito": "PASSA",
+        "motivo": "O fato central sobre as negociações da CBF com seis seleções europeias para a Data Fifa de março de 2027 está confirmado por múltiplas fontes e é recente.",
+        "ajustes": []
+      },
+      "fontes": [
+        {
+          "n": 1,
+          "titulo": "CBF negocia com seis seleções europeias para amistosos do Brasil em 2027",
+          "url": "https://twaslnews1.twaslnews.com/9544385",
+          "dominio": "twaslnews1.twaslnews.com",
+          "data": "Mon, 14 Dec 2026 15:00:00 GMT",
+          "trecho": "A CBF já tem seis possíveis adversários mapeados para os primeiros amistosos da Seleção em 2027. A entidade negocia com Suécia, Polônia, República Tcheca,",
+          "completo": "",
+          "manchete": false
+        },
+        {
+          "n": 2,
+          "titulo": "Brasil negocia amistosos com seis seleções europeias para março; saiba quais",
+          "url": "https://exame.com/esporte/brasil-negocia-amistosos-com-seis-selecoes-europeias-para-marco-saiba-quais",
+          "dominio": "exame.com",
+          "data": "Tue, 15 Dec 2026 09:00:00 GMT",
+          "trecho": "CBF busca dois adversários para a primeira Data Fifa do próximo ano e exige ao menos um confronto contra Suécia, Polônia ou República Tcheca.",
+          "completo": "",
+          "manchete": false
+        },
+        {
+          "n": 3,
+          "titulo": "CBF negocia amistosos com seis seleções europeias para março",
+          "url": "https://www.bnewssaopaulo.com.br/noticias/esportes/cbf-negocia-amistosos-com-seis-selecoes-europeias-para-marco.html",
+          "dominio": "bnewssaopaulo.com.br",
+          "data": "Mon, 14 Dec 2026 19:00:00 GMT",
+          "trecho": "A CBF já definiu seis seleções europeias como possíveis adversários para a primeira Data FIFA de 2027, com jogos entre 22 e 30 de março.",
+          "completo": "",
+          "manchete": false
+        },
+        {
+          "n": 4,
+          "titulo": "CBF negocia com seis europeus para jogos em março; veja seleções disponíveis",
+          "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxObUtMUHdaT1ZMdTdpcU1OcldlelVtNUdZUFhGbGhDQVNOZmhBcF9vNjZPRDZLZ0x2eU9rVTNocDBCeVB6WHRncUt2SjJLVHpQckdBdjB3MTNLMWtTRXN3a1gxWFBoQ082QVNVa3pxd2FPaGRCS2xmNDB1UDhYWmJpSHZpUzRQVkx6dS1qZUNENndIY0FaZDZMaVlza3Q1MHd1Wm4wUFlIb1prRW5heHNDTENTQWc4YkVNY0p2Q1pjaWhvWDdnczdqa0UxeFlSRXNWMTR2RG5xWThJZlJ0X2NEN3N30gHwAUFVX3lxTFA4bHRTS3RHTndDNGhNQ1ZIWEVNeVl1ckUxemE2OExtRFlYR0FYYXpFc2lOcmhFNDl2Z3FCVEF0MDJOOVE0MjFfMkMtU0lpRjVWWVBHUElPc0MyQ09IUk9lV3BnN2g0czg4NTU0dXJyWGdDcUVxMWNvYnpzLTZMRGtJSjk2OU5wYWQ5X0tuREpxRXRpVzExeDVjalFPVjQyN19lLXRwZ2hvUjNDSDZuTTlIcERxeVNSbGJCcXNnTWxyRWpMNHFUdkJ2VWhRZGYtVFNvMWcxUFpUOGZtdmxXTS1mODFWV1JBR0pwLUJOeDB6LQ?oc=5",
+          "dominio": "ge.globo.com",
+          "data": "2026-12-14",
+          "trecho": "CBF negocia com seis europeus para jogos em março; veja seleções disponíveis",
+          "completo": "",
+          "manchete": true
+        },
+        {
+          "n": 5,
+          "titulo": "CBF tem rivais europeus no radar para amistosos da Seleção em março",
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQaTdPT1dNc3F3ZHVobWNRX0pEWHVTMi1zUmhTcldaVmdNRHYzRTh5TlF6RHZhSEhPN0JMMGNvekRkQUU0NGlJQTlXOUJ2YUkySDZrcTlfTGt4bDNJMW9yUEFiZDkweXlYLUhoV1FFVjN4Q1pCTEVXLVduU3JKZ21CTncwR1FjTUQ3dkxTUE5XXzFVX1RCNG1XM0Y2QXVocHM0VVQ5b253?oc=5",
+          "dominio": "metropoles.com",
+          "data": "2026-12-14",
+          "trecho": "CBF tem rivais europeus no radar para amistosos da Seleção em março",
+          "completo": "",
+          "manchete": true
+        },
+        {
+          "n": 6,
+          "titulo": "CBF negocia com seis seleções europeias para amistosos do Brasil em março de 2027",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPSWV6bUNyemMwMUNKdENkdEZTS2pUQ014LTRmbllURVZEXzZzOGM1ak1hOWdfWU9OWHhNMEhIb3k5cnduSzd2OGtpVFpUVGhkOEZ4TWZVUG1wc2NWNC1hVHRwY0g2UE93M1NTNV80SW1JNHRMVHBPQjBTRkFvMkhxUWVkdVJHUUVXN1dnVGpmT3BrX0hhTVpsVjFuVEJyWkRRVWYyOWFYX2dwNVRRNEt5VXd3?oc=5",
+          "dominio": "redetv.uol.com.br",
+          "data": "2026-12-14",
+          "trecho": "CBF negocia com seis seleções europeias para amistosos do Brasil em março de 2027",
+          "completo": "",
+          "manchete": true
+        },
+        {
+          "n": 7,
+          "titulo": "CBF negocia amistosos da Seleção com seis europeus na primeira Data Fifa de 2027",
+          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNc2IyZXJRRDdBVzdBbDg0RmxybXcxQ1RVYkVBZ1ZHcXpYclNkQnBldm15Wi1ieV9jUm5SbnZ3NWRqRkdPcTM5NEdZYUlFYmlXTS1VaTJIMmEtbWdpWXhnWmt4aVBPc3VySzBTSjdyUWtwYXJfaThKb21Iai1iTjF4ai1EZlZ4TnlBbmFjSWtqU3hOZURkal8yMXZYN2dMUFREY0dmYVUzeVVUQQ?oc=5",
+          "dominio": "dpontanews.com.br",
+          "data": "2026-12-14",
+          "trecho": "CBF negocia amistosos da Seleção com seis europeus na primeira Data Fifa de 2027",
+          "completo": "",
+          "manchete": true
+        }
+      ],
+      "n": 5
+    }
+  ],
+  "noticias_fora": [
+    {
+      "manchete": "CBF oficializa mudanças no Brasileirão de 2027 e encerra restrições para transferências de atletas",
+      "veiculo": "ESPN Brasil",
+      "link": "https://news.google.com/rss/articles/CBMilwJBVV95cUxPajJYRTZDV2VaQ09MWV8ySEh1TFlFcjRxVmJ2blVISTh0dFhvRjdJZkc5Tm5HVlR2Ym85dWpzUE9TOXdzX3V4a19vNHpPUU8xNmlqWkFBRVlxVU1XQUZ4ZV82SGxHWlhrUlhJTjE3VFV5S3k5NTgybG1mc21uNjlDY2IzY1VXSGR2NEJoR25mWElpNzgyYVJYbUNCS1ZtOGRILURLc1JBaXQwRElfLURCdkRYS0t5aV9reHRRZHV4d1hSNVBna0dqbDN2dksyVEVXcnA5MmtJVUxhV3RoelEyUURVY0owRVFudnhFYjlRcXFrT0VkY2hONUxXWGNlU2dsc3J2SXJYS1BpejJRQlhFOEk3aERnWEE?oc=5",
+      "assunto": "CBF encerra limite de transferências de jogadores entre clubes brasileiros",
+      "editoria": "Brasileirão",
+      "nota": 7,
+      "violencia": false,
+      "checagem": {
+        "afirmacoes": [
+          {
+            "texto": "A CBF oficializou mudanças no Brasileirão de 2027 e encerrou as restrições para transferências de atletas.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2
+            ],
+            "independentes": 2,
+            "oficial": false,
+            "veiculos": [
+              "onefootball.com",
+              "ESPN"
+            ],
+            "reconhecidos": 1
+          }
+        ],
+        "fato_central": "A CBF anunciou mudanças para o Brasileirão de 2027, incluindo o fim das restrições para transferências de atletas, segundo a entidade.",
+        "ressalvas": "As matérias disponíveis não detalham as regras específicas de transferência que foram abolidas.",
+        "lados": "",
+        "data_do_fato": "15/12/2026",
+        "veredito": "PASSA",
+        "motivo": "O fato central está confirmado pelas matérias e é recente (15/12/2026).",
+        "ajustes": []
+      },
+      "fontes": [
+        {
+          "n": 1,
+          "titulo": "Confira as mudanças anunciadas pela CBF para o Brasileirão 2027",
+          "url": "https://onefootball.com/pt-br/noticias/confira-as-mudancas-anunciadas-pela-cbf-para-o-brasileirao-2027-43964434",
+          "dominio": "onefootball.com",
+          "data": "Tue, 15 Dec 2026 10:00:00 GMT",
+          "trecho": "A CBF (Confederação Brasileira de Futebol) anunciou uma série de mudanças para a disputa do Campeonato Brasileiro do próximo ano.Nas transferências, a…",
+          "completo": "",
+          "manchete": false
+        },
+        {
+          "n": 2,
+          "titulo": "CBF oficializa mudanças no Brasileirão de 2027 e encerra restrições para transferências de atletas",
+          "url": "https://news.google.com/rss/articles/CBMilwJBVV95cUxPajJYRTZDV2VaQ09MWV8ySEh1TFlFcjRxVmJ2blVISTh0dFhvRjdJZkc5Tm5HVlR2Ym85dWpzUE9TOXdzX3V4a19vNHpPUU8xNmlqWkFBRVlxVU1XQUZ4ZV82SGxHWlhrUlhJTjE3VFV5S3k5NTgybG1mc21uNjlDY2IzY1VXSGR2NEJoR25mWElpNzgyYVJYbUNCS1ZtOGRILURLc1JBaXQwRElfLURCdkRYS0t5aV9reHRRZHV4d1hSNVBna0dqbDN2dksyVEVXcnA5MmtJVUxhV3RoelEyUURVY0owRVFudnhFYjlRcXFrT0VkY2hONUxXWGNlU2dsc3J2SXJYS1BpejJRQlhFOEk3aERnWEE?oc=5",
+          "dominio": "espn.com.br",
+          "data": "2026-12-15",
+          "trecho": "CBF oficializa mudanças no Brasileirão de 2027 e encerra restrições para transferências de atletas",
+          "completo": "",
+          "manchete": true
+        }
+      ],
+      "n": 4
+    }
+  ],
+  "roteiro": {
+    "gancho_fala": "Brasileirão dois mil e vinte e sete com regras novas!",
+    "gancho_tela": "Brasileirão 2027",
+    "cenas": [
+      {
+        "noticia": 3,
+        "fala": "A CBF anunciou mudanças importantes no regulamento do Brasileirão dois mil e vinte e sete. O encerramento de restrições para transferências de atletas foi oficializado pela entidade.",
+        "tela": "Regulamento do Brasileirão 2027",
+        "editoria": "Brasileirão",
+        "destaque": "Mudanças oficiais",
+        "imagens": [
+          "soccer referee holding yellow card"
+        ],
+        "imagem_ia": "soccer referee holding yellow card",
+        "contexto": "Novas regras para o campeonato nacional",
+        "imagem_prompt": "soccer referee holding yellow card",
+        "modelo": "mudanca",
+        "carimbo": "MUDOU",
+        "nome": "Brasileirão 2027",
+        "de": "transferências com restrição",
+        "para": "restrições encerradas",
+        "liga": "",
+        "itens": [],
+        "detalhes": []
+      },
+      {
+        "noticia": 2,
+        "fala": "Na briga das copas, a Conmebol divulgou o ranking atualizado que define os cabeças de chave para dois mil e vinte e sete. O Palmeiras aparece na liderança, seguido de perto pelo Flamengo na segunda posição.",
+        "tela": "Ranking da Conmebol",
+        "editoria": "copas",
+        "destaque": "Palmeiras líder",
+        "imagens": [
+          "soccer stadium night match overview"
+        ],
+        "imagem_ia": "soccer stadium night match overview",
+        "contexto": "Cabeças de chave para competições internacionais",
+        "imagem_prompt": "soccer stadium night match overview",
+        "modelo": ""
+      },
+      {
+        "noticia": 1,
+        "fala": "No mercado da bola, o Atlético-MG garantiu a renovação de contrato do atacante Cuello. A investida do futebol russo foi superada e o jogador continua na equipe.",
+        "tela": "Renovação no Galo",
+        "editoria": "mercado da bola",
+        "destaque": "Cuello fica",
+        "imagens": [
+          "soccer player celebrating goal"
+        ],
+        "imagem_ia": "soccer player celebrating goal",
+        "contexto": "Atacante renova após investida russa",
+        "imagem_prompt": "soccer player celebrating goal",
+        "sem_imagem": true,
+        "modelo": "renovacao",
+        "carimbo": "RENOVOU",
+        "nome": "Cuello",
+        "de": "",
+        "para": "até 2029",
+        "detalhes": [
+          "investida russa"
+        ],
+        "liga": "",
+        "itens": []
+      },
+      {
+        "noticia": 5,
+        "fala": "E na Seleção, a CBF negocia com seis seleções europeias para amistosos em março de dois mil e vinte e sete. Entre os possíveis adversários na mesa estão Suécia, Polônia e República Tcheca.",
+        "tela": "Amistosos da Seleção",
+        "editoria": "seleção",
+        "destaque": "Europa em foco",
+        "imagens": [
+          "soccer field lines",
+          "referee holding whistle"
+        ],
+        "imagem_ia": "a soccer ball on the center circle of a green football pitch",
+        "contexto": "Negociações para a Data Fifa",
+        "imagem_prompt": "soccer field lines",
+        "modelo": ""
+      }
+    ],
+    "titulo": "Brasileirão: CBF anuncia novo regulamento | VARzeiro",
+    "descricao": "Confira as novidades do regulamento do Brasileirão dois mil e vinte e sete, o ranking da Conmebol e os movimentos no mercado da bola.",
+    "pergunta": "Qual mudança você mais quer ver no Brasileirão? 👇",
+    "hashtags": [
+      "brasileirao",
+      "futebol",
+      "mercadodabola"
+    ],
+    "fechamento_fala": "Esse foi o giro da bola do VARzeiro. Amanhã tem mais: segue o canal.",
+    "fechamento_tela": "Amanhã tem *mais*",
+    "serie": "Giro da bola",
+    "cartao_avisos": [
+      "notícia 2: tirado do cartão (não está nas matérias da notícia): item \"1º Palmeiras\"; item \"2º Flamengo\"; cartão de classificação sem itens: a cena volta a ser de foto"
+    ]
+  },
+  "duracao_estimada": 60,
+  "alertas": [
+    "notícia 2: tirado do cartão (não está nas matérias da notícia): item \"1º Palmeiras\"; item \"2º Flamengo\"; cartão de classificação sem itens: a cena volta a ser de foto"
+  ],
+  "historico": [
+    {
+      "ts": "2026-12-15T18:00:42.202Z",
+      "acao": "cópia de teste de V261215-2 com cartões"
+    }
+  ],
+  "descartes_edicao": 0,
+  "revisor": {
+    "modo": "sozinho",
+    "problemas": [],
+    "decisao": "aprovar",
+    "motivos": [],
+    "avisos": [],
+    "tentativas": 0,
+    "passos": [
+      "aprovar"
+    ],
+    "em": "2026-12-15T13:54:43.293Z"
+  },
+  "telegram_msg": 104,
+  "mensagens": [
+    102,
+    103,
+    104,
+    108
+  ],
+  "aprovada_em": "2026-12-15T13:54:46.889Z",
+  "producao_pedida": "2026-12-15T14:27:18.330Z",
+  "revisor_video": {
+    "refeitos": 2,
+    "motivos": [
+      "no vídeo: Aparece o rosto de um jogador reconhecível na cena 3 aos 32 segundos."
+    ],
+    "trocas": [],
+    "sem_imagem": [
+      3
+    ]
+  },
+  "imagens_recusadas": [
+    "pixabayv:122965",
+    "pixabay:6679088",
+    "pixabayv:103462",
+    "openverse:603da40d-9622-491f-bf63-d0bccb879123",
+    "openverse:5c489d63-1720-4d91-bfb3-05faf7fb2577",
+    "pixabayv:10827",
+    "openverse:fa428b57-dc05-4604-8efd-e60d8d73c927",
+    "openverse:375d3c97-130a-4a28-88d0-9d90397356f1",
+    "pixabayv:10783",
+    "openverse:029a3694-77f0-4990-832d-c01d7fa66358"
+  ],
+  "buffer_auto": {
+    "youtube": {
+      "id": "6b215041844a1085c3af2171",
+      "quando": "2026-12-15T15:30:00.000Z",
+      "conta": "Varzeiro",
+      "criado_em": "2026-12-15T14:35:46.184Z"
+    },
+    "tiktok": {
+      "id": "6b2150430272c4ba7c51833c",
+      "quando": "2026-12-15T15:30:00.000Z",
+      "conta": "canal.varzeiro",
+      "criado_em": "2026-12-15T14:35:47.412Z"
+    }
+  },
+  "motivo": "TESTE dos cartões por tipo de notícia (15/12/2026): só para a Produção de teste, nunca publica"
+}
