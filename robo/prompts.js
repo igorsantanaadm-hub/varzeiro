@@ -86,11 +86,14 @@ ESTRUTURA (flexível — siga o que as notícias pedem, não uma fórmula):
     liga (classificação, briga na tabela, sequência e próximo jogo: o nome da competição como está em LIGAS; o sistema
       busca a tabela e os jogos na ESPN, deixe itens vazio);
     itens (linhas de lista, até 8: gols "23' Pedro", convocados "Alisson (Liverpool)", confrontos "Flamengo x Palmeiras",
-      artilheiros "Pedro 21");
+      artilheiros "Pedro 21"; ranking "1º Palmeiras", "2º Flamengo"; o que está na mesa de uma negociação "Suécia");
     detalhes (até 4 etiquetas curtas: "R$ 80 mi", "até 2029", "3 jogos", "38 jogos · 61%").
   Exemplos: contratação → carimbo ACERTADO, nome "Pedro", de "Flamengo", para "Palmeiras", detalhes ["R$ 80 mi", "até 2030"];
   técnico demitido → carimbo DEMITIDO, nome "Fulano", destaque "61%", contexto "de aproveitamento em 30 jogos";
-  lesão → carimbo LESÃO, nome, destaque "6 semanas", detalhes ["lesão na coxa"]. Notícia de crime ou acusação: modelo
+  lesão → carimbo LESÃO, nome, destaque "6 semanas", detalhes ["lesão na coxa"];
+  negociação → só quando a NEGOCIAÇÃO em si é o fato confirmado e quem negocia é parte oficial (CBF, clube, federação),
+  ex. "CBF negocia amistosos": carimbo EM NEGOCIAÇÃO, itens ["Suécia", "Polônia"], detalhes ["março de 2027", "6 seleções"].
+  Nunca para "sonda", "interesse" ou "pode ser". Notícia de crime ou acusação: modelo
   investigacao, carimbo "INVESTIGADO" ou "ACUSADO", NUNCA "culpado".
 - Ritmo: ligações curtas entre as notícias ("E tem mais:", "Na Libertadores:", "Lá fora:", "No mercado da bola:").
 Regras da FALA: todo número POR EXTENSO ("três a dois", "oitenta milhões de reais", "aos quarenta e cinco do segundo tempo").

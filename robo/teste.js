@@ -1572,7 +1572,19 @@ async function testesModelos() {
     // modelo desconhecido ou desligado no config: nada de cartão
     // nome com hífen ("Atlético-MG") bate com o texto das matérias; número que as matérias não dizem ("1º") não
     assert.ok(M.apareceNasFontes('Atlético-MG', 'Após investidas, Atlético-MG renova com Cuello'));
-    assert.ok(!M.apareceNasFontes('1º Palmeiras', 'O Palmeiras lidera o ranking'));
+    // posição e número por extenso nas matérias confirmam o algarismo do cartão (16/12/2026)
+    assert.ok(M.apareceNasFontes('1º Palmeiras', 'O Palmeiras lidera o ranking'));
+    assert.ok(M.apareceNasFontes('2º Flamengo', 'O Flamengo ocupa a segunda posição'));
+    assert.ok(M.apareceNasFontes('6 seleções', 'CBF negocia com seis seleções europeias'));
+    assert.ok(!M.apareceNasFontes('3º Palmeiras', 'O Palmeiras lidera o ranking'), 'posição que as matérias não dizem');
+    assert.ok(!M.apareceNasFontes('1 gol', 'O Palmeiras lidera o ranking'), '"lidera" só confirma posição, não quantidade');
+    assert.ok(!M.apareceNasFontes('1 gol', 'Ele fez um gol'), '"um" é artigo: não confirma o 1');
+    // negociação confirmada: lista do que está na mesa, carimbo diz que não está fechado
+    const neg = { modelo: 'negociacao', carimbo: 'FECHADO', itens: ['Suécia', 'Polônia', 'Alemanha'], detalhes: ['6 seleções'] };
+    M.arrumar(neg, { fontes: [fonte(1, 'ge.globo.com', 'CBF negocia com seis seleções', 'Suécia e Polônia estão entre as opções.')] }, {});
+    assert.strictEqual(neg.carimbo, 'EM NEGOCIAÇÃO');
+    assert.deepStrictEqual(neg.itens, ['Suécia', 'Polônia'], 'Alemanha não está nas matérias');
+    assert.deepStrictEqual(neg.detalhes, ['6 seleções']);
     const x = { modelo: 'foto', nome: 'Pedro' }; M.arrumar(x, noticia, {}); assert.strictEqual(x.modelo, '');
     const y = { modelo: 'lesao', nome: 'Pedro' }; M.arrumar(y, noticia, { modelos: false }); assert.strictEqual(y.modelo, '');
   });

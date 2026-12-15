@@ -574,7 +574,19 @@
         "imagem_ia": "soccer stadium night match overview",
         "contexto": "Cabeças de chave para competições internacionais",
         "imagem_prompt": "soccer stadium night match overview",
-        "modelo": ""
+        "modelo": "classificacao",
+        "carimbo": "TABELA",
+        "nome": "Palmeiras",
+        "itens": [
+          "1º Palmeiras",
+          "2º Flamengo"
+        ],
+        "detalhes": [
+          "ranking da Conmebol"
+        ],
+        "de": "",
+        "para": "",
+        "liga": ""
       },
       {
         "noticia": 1,
@@ -613,7 +625,21 @@
         "imagem_ia": "a soccer ball on the center circle of a green football pitch",
         "contexto": "Negociações para a Data Fifa",
         "imagem_prompt": "soccer field lines",
-        "modelo": ""
+        "modelo": "negociacao",
+        "carimbo": "EM NEGOCIAÇÃO",
+        "nome": "Seleção",
+        "itens": [
+          "Suécia",
+          "Polônia",
+          "República Tcheca"
+        ],
+        "detalhes": [
+          "março de 2027",
+          "6 seleções"
+        ],
+        "de": "",
+        "para": "",
+        "liga": ""
       }
     ],
     "titulo": "Brasileirão: CBF anuncia novo regulamento | VARzeiro",
@@ -627,17 +653,13 @@
     "fechamento_fala": "Esse foi o giro da bola do VARzeiro. Amanhã tem mais: segue o canal.",
     "fechamento_tela": "Amanhã tem *mais*",
     "serie": "Giro da bola",
-    "cartao_avisos": [
-      "notícia 2: tirado do cartão (não está nas matérias da notícia): item \"1º Palmeiras\"; item \"2º Flamengo\"; cartão de classificação sem itens: a cena volta a ser de foto"
-    ]
+    "cartao_avisos": []
   },
   "duracao_estimada": 60,
-  "alertas": [
-    "notícia 2: tirado do cartão (não está nas matérias da notícia): item \"1º Palmeiras\"; item \"2º Flamengo\"; cartão de classificação sem itens: a cena volta a ser de foto"
-  ],
+  "alertas": [],
   "historico": [
     {
-      "ts": "2026-12-15T18:00:42.202Z",
+      "ts": "2026-12-15T18:20:04.030Z",
       "acao": "cópia de teste de V261215-2 com cartões"
     }
   ],

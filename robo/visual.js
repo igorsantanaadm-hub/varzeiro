@@ -151,10 +151,11 @@ function corpoDoModelo(cart, d, parado) {
   } else if (cart.desenho === 'tabela') {
     const e = cart.espn;
     const linhas = e && e.tabela ? e.tabela.map(l => ({ p: l.pos + 'º', t: l.time, n: l.pontos + ' pts', eu: l.time === e.time, sobe: l.time === e.time ? l.sobe : 0 }))
-      : (cart.itens || []).map(x => { const m = String(x).match(/^(\d+)\s*º?\s+(.*?)\s+(\d+\s*(?:pts|pontos)?)$/i);
-        return m ? { p: m[1] + 'º', t: m[2], n: m[3], eu: !!cart.nome && m[2].toLowerCase().includes(cart.nome.toLowerCase()) } : { p: '', t: x, n: '', eu: false }; });
+      : (cart.itens || []).map(x => { const m = String(x).match(/^(\d+)\s*[ºª°]?\s+(.*?)(?:\s+(\d+\s*(?:pts|pontos)?))?$/i);
+        return m ? { p: m[1] + 'º', t: m[2], n: m[3] || '', eu: !!cart.nome && m[2].toLowerCase().includes(cart.nome.toLowerCase()) } : { p: '', t: x, n: '', eu: false }; });
     area = (e && e.liga ? mi(`<div class="m-tit">${esc(e.liga)}</div>`) : '') + linhas.map(l => mi(`<div class="m-linha${l.eu ? ' eu' : ''}" style="font-size:46px;min-height:74px">` +
-      `<div class="p">${esc(l.p)}</div><div class="t">${esc(l.t)}${l.sobe > 0 ? ' ▲' + l.sobe : l.sobe < 0 ? ' ▼' + -l.sobe : ''}</div><div class="n">${esc(l.n)}</div></div>`, true)).join('');
+      `<div class="p">${esc(l.p)}</div><div class="t">${esc(l.t)}${l.sobe > 0 ? ' ▲' + l.sobe : l.sobe < 0 ? ' ▼' + -l.sobe : ''}</div><div class="n">${esc(l.n)}</div></div>`, true)).join('') +
+      (e ? '' : htmlChips);   // tabela das matérias (sem ESPN): as etiquetas dizem de que lista é (ex.: "ranking da Conmebol")
   } else if (cart.desenho === 'bolinhas') {
     const e = cart.espn;
     const bolas = e && e.ultimos ? e.ultimos : (cart.itens || []).map(x => ({ letra: String(x).trim().charAt(0).toUpperCase(), placar: '', adversario: '' }));

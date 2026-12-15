@@ -43,6 +43,9 @@ const MODELOS = {
   investigacao: { nome: 'investigação', carimbos: ['INVESTIGADO', 'ACUSADO', 'DENUNCIADO'], desenho: 'numero', icone: 'balanca', essencial: ['nome'] },
   dinheiro:     { nome: 'dinheiro do clube', carimbos: ['FINANÇAS', 'DÍVIDA', 'PREMIAÇÃO'], desenho: 'numero', icone: 'moeda', essencial: ['destaque'] },
   mudanca:      { nome: 'regra/calendário mudou', carimbos: ['MUDOU'], desenho: 'seta', icone: 'calendario', essencial: ['de', 'para'] },
+  // 16/12/2026: negociação que a própria parte oficial confirma (CBF negocia amistosos, clube negocia renovação).
+  // O carimbo diz que NÃO está fechado. "Sonda" e "interesse" continuam barrados na checagem.
+  negociacao:   { nome: 'negociação confirmada (ainda não fechada)', carimbos: ['EM NEGOCIAÇÃO'], desenho: 'lista', icone: 'pessoas', essencial: ['itens'] },
   arbitragem:   { nome: 'arbitragem/VAR', carimbos: ['VAR', 'ARBITRAGEM'], desenho: 'numero', icone: 'apito', essencial: [] },
 };
 const CHAVES = Object.keys(MODELOS);
@@ -53,14 +56,37 @@ const limpa = (s, max) => String(s == null ? '' : s).replace(/[*\n\r]/g, ' ').re
 // Texto das matérias de uma notícia (o mesmo que a trava do número da tela usa)
 const textoDasFontes = noticia => ((noticia && noticia.fontes) || []).map(f => [f.titulo, f.trecho, f.completo].join(' ')).join(' ');
 
-// Um pedaço do cartão (nome, item, detalhe) aparece nas matérias? (puro, testável)
-// Cada NÚMERO tem de estar nas matérias, e cada NOME (palavra com maiúscula, 3+ letras) também.
-// Palavras comuns com maiúscula no começo da frase ("Gol", "Contrato") passam se aparecem nas matérias em qualquer forma.
-function apareceNasFontes(pedaco, fontesTexto, numerosDasFontes) {
-  const r = require('./regras');
-  const nums = numerosDasFontes || r.numeros(fontesTexto);
-  for (const v of r.numeros(pedaco)) if (!nums.has(v)) return false;
+// Números escritos por extenso nas matérias (16/12/2026: "seis seleções" confirma o "6" do cartão; "lidera" e "segunda
+// posição" confirmam "1º" e "2º"). O "um/uma" fica de fora: é artigo e confirmaria qualquer 1.
+const POR_EXTENSO = { dois: 2, duas: 2, tres: 3, quatro: 4, cinco: 5, seis: 6, sete: 7, oito: 8, nove: 9, dez: 10, onze: 11, doze: 12,
+  treze: 13, catorze: 14, quatorze: 14, quinze: 15, dezesseis: 16, dezessete: 17, dezoito: 18, dezenove: 19, vinte: 20 };
+const ORDINAIS = { lider: 1, lidera: 1, lideranca: 1, primeiro: 1, primeira: 1, segundo: 2, segunda: 2, vice: 2,
+  terceiro: 3, terceira: 3, quarto: 4, quarta: 4, quinto: 5, quinta: 5, sexto: 6, sexta: 6, setimo: 7, setima: 7,
+  oitavo: 8, oitava: 8, nono: 9, nona: 9, decimo: 10, decima: 10 };
+// Prepara as matérias uma vez só: texto sem acento e os números que elas confirmam (puro)
+function prepararFontes(fontesTexto) {
   const base = ' ' + norm(fontesTexto).replace(/[^a-z0-9 ]/g, ' ').replace(/\s+/g, ' ') + ' ';
+  const cardinais = new Set(require('./regras').numeros(fontesTexto));
+  const ordinais = new Set(cardinais);
+  for (const p of base.split(' ')) {
+    if (POR_EXTENSO[p]) cardinais.add(POR_EXTENSO[p]);
+    if (ORDINAIS[p]) ordinais.add(ORDINAIS[p]);
+  }
+  for (const v of cardinais) ordinais.add(v);
+  return { base, cardinais, ordinais };
+}
+
+// Um pedaço do cartão (nome, item, detalhe) aparece nas matérias? (puro, testável)
+// Cada NÚMERO tem de estar nas matérias (em algarismo ou por extenso), e cada NOME (palavra com maiúscula, 3+ letras) também.
+// Posição ("1º", "2ª") vale também quando as matérias dizem "lidera", "segunda posição"…
+// Palavras comuns com maiúscula no começo da frase ("Gol", "Contrato") passam se aparecem nas matérias em qualquer forma.
+function apareceNasFontes(pedaco, fontesTexto, prep) {
+  const r = require('./regras');
+  const f = prep || prepararFontes(fontesTexto);
+  const texto = String(pedaco);
+  for (const m of texto.matchAll(/(\d+)\s*[ºª°]/g)) if (!f.ordinais.has(Number(m[1]))) return false;
+  for (const v of r.numeros(texto.replace(/\d+\s*[ºª°]/g, ' '))) if (!f.cardinais.has(v)) return false;
+  const base = f.base;
   for (const w of String(pedaco).match(/\p{Lu}[\p{L}'-]{2,}/gu) || []) {
     // "Atlético-MG" vira "atletico mg", igual ao texto das matérias (o hífen vira espaço dos dois lados)
     const p = norm(w).replace(/[^a-z0-9]+/g, ' ').trim();
@@ -89,8 +115,8 @@ function arrumar(cena, noticia, cfg = {}) {
   // conferência contra as matérias da notícia (os dados da ESPN entram depois, em completar(), e não passam por aqui)
   const fontes = textoDasFontes(noticia);
   if (fontes.trim()) {
-    const nums = require('./regras').numeros(fontes);
-    const ok = s => apareceNasFontes(s, fontes, nums);
+    const prep = prepararFontes(fontes);
+    const ok = s => apareceNasFontes(s, fontes, prep);
     for (const campo of ['nome', 'de', 'para']) if (cena[campo] && !ok(cena[campo])) { cortes.push(campo + ' "' + cena[campo] + '"'); cena[campo] = ''; }
     cena.itens = cena.itens.filter(x => ok(x) || (cortes.push('item "' + x + '"'), false));
     cena.detalhes = cena.detalhes.filter(x => ok(x) || (cortes.push('detalhe "' + x + '"'), false));
@@ -245,5 +271,5 @@ async function completar(cfg, roteiro, ler = lerJson) {
   return avisos;
 }
 
-module.exports = { MODELOS, CHAVES, LISTA_PARA_IA, arrumar, doCartao, apareceNasFontes, textoDasFontes, completar,
+module.exports = { MODELOS, CHAVES, LISTA_PARA_IA, arrumar, doCartao, apareceNasFontes, prepararFontes, textoDasFontes, completar,
   acharLiga, mesmoTime, lerTabela, fatiaDaTabela, lerCalendario, quandoBR, ESPN_TABELA, ESPN_CALENDARIO };
