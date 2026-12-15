@@ -1,7 +1,7 @@
 {
   "id": "V261215-1",
   "criada_em": "2026-12-15T10:20:10.739Z",
-  "status": "aprovada",
+  "status": "video_aprovado",
   "categoria": "placar",
   "edicao": {
     "nome": "placar",
@@ -373,6 +373,18 @@
     {
       "ts": "2026-12-15T10:20:35.670Z",
       "acao": "aprovada pelo agente revisor"
+    },
+    {
+      "ts": "2026-12-15T10:22:50.534Z",
+      "acao": "vídeo produzido"
+    },
+    {
+      "ts": "2026-12-15T10:22:50.537Z",
+      "acao": "vídeo aprovado"
+    },
+    {
+      "ts": "2026-12-15T10:22:50.539Z",
+      "acao": "vídeo aprovado pelo agente revisor"
     }
   ],
   "revisor": {
@@ -394,8 +406,38 @@
   },
   "telegram_msg": 97,
   "mensagens": [
-    97
+    97,
+    99
   ],
   "aprovada_em": "2026-12-15T10:20:35.669Z",
-  "producao_pedida": "2026-12-15T10:20:35.669Z"
+  "producao_pedida": "2026-12-15T10:20:35.669Z",
+  "video": {
+    "produzido_em": "2026-12-15T10:22:50.534Z",
+    "duracao": 26.458333,
+    "tamanho_mb": 1.2,
+    "file_id": "BAACAgEAAxkDAANjayEU-oL4WgAB2Ia5pA9pYcAB2eQWAAJ5CQACRc0JRS4T6UAAATD2Wz0E",
+    "telegram_msg": 99,
+    "prompts": [],
+    "minutos_producao": 0.8,
+    "voz": "Gemini (Puck)",
+    "trilha": {
+      "arquivo": "propria-documentario.mp3",
+      "id": "propria-documentario",
+      "titulo": "Documentário — piano de feltro e cordas, sem bateria forte (80 bpm)",
+      "autor": "Robô Jararaca (ferramentas/compor.py)",
+      "licenca": "própria",
+      "fonte": "composta por código, sem amostras de terceiros; copiada do Jararaca (mesmo dono)",
+      "adicionada_em": "2026-11-24T00:00:00.000Z"
+    },
+    "problemas": [],
+    "versao": 1,
+    "imagens": [
+      [],
+      [],
+      []
+    ],
+    "creditos": [],
+    "aprovado_em": "2026-12-15T10:22:50.537Z"
+  },
+  "revisor_agendar": "2026-12-15T10:22:50.539Z"
 }
