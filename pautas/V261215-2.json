@@ -1,7 +1,7 @@
 {
   "id": "V261215-2",
   "criada_em": "2026-12-15T13:37:14.630Z",
-  "status": "aprovada",
+  "status": "video_aprovado",
   "categoria": "giro",
   "edicao": {
     "nome": "dia",
@@ -634,6 +634,18 @@
     {
       "ts": "2026-12-15T14:27:18.330Z",
       "acao": "revisor: refazer vídeo (no vídeo: Aparece o rosto de um jogador reconhecível na cena 3 aos 32 segundos.)"
+    },
+    {
+      "ts": "2026-12-15T14:35:19.638Z",
+      "acao": "vídeo produzido"
+    },
+    {
+      "ts": "2026-12-15T14:35:19.641Z",
+      "acao": "vídeo aprovado"
+    },
+    {
+      "ts": "2026-12-15T14:35:19.642Z",
+      "acao": "vídeo aprovado pelo agente revisor"
     }
   ],
   "descartes_edicao": 0,
@@ -653,7 +665,8 @@
   "mensagens": [
     102,
     103,
-    104
+    104,
+    108
   ],
   "aprovada_em": "2026-12-15T13:54:46.889Z",
   "producao_pedida": "2026-12-15T14:27:18.330Z",
@@ -667,11 +680,6 @@
       3
     ]
   },
-  "imagens_refazer": [
-    3,
-    2,
-    1
-  ],
   "imagens_recusadas": [
     "pixabayv:122965",
     "pixabay:6679088",
@@ -683,5 +691,119 @@
     "openverse:375d3c97-130a-4a28-88d0-9d90397356f1",
     "pixabayv:10783",
     "openverse:029a3694-77f0-4990-832d-c01d7fa66358"
-  ]
+  ],
+  "video": {
+    "produzido_em": "2026-12-15T14:35:19.638Z",
+    "duracao": 56.666667,
+    "tamanho_mb": 10.9,
+    "file_id": "BAACAgEAAxkDAANsayFQJ9cbE3VgCa0-2ahgyA9RsfcAAvsJAAJFzQlFzXcz_f2mEPw9BA",
+    "telegram_msg": 108,
+    "prompts": [
+      "soccer referee holding yellow card",
+      "soccer referee holding yellow card",
+      "soccer stadium night match overview",
+      "soccer stadium night match overview",
+      "soccer stadium night match overview",
+      "soccer field lines",
+      "referee holding whistle"
+    ],
+    "minutos_producao": 6.9,
+    "voz": "Gemini (Puck)",
+    "trilha": {
+      "arquivo": "propria-pulso.mp3",
+      "id": "propria-pulso",
+      "titulo": "Pulso — eletrônico, baixo pulsando, bumbo reto (110 bpm)",
+      "autor": "Robô Jararaca (ferramentas/compor.py)",
+      "licenca": "própria",
+      "fonte": "composta por código, sem amostras de terceiros; copiada do Jararaca (mesmo dono)",
+      "adicionada_em": "2026-11-24T00:00:00.000Z"
+    },
+    "problemas": [],
+    "versao": 1,
+    "imagens": [
+      [
+        {
+          "id": "pixabayv:202749",
+          "banco": "video",
+          "credito": "Pixabay / Matthias_Groeneveld",
+          "ia": false,
+          "video": true,
+          "do_acervo": false
+        },
+        {
+          "id": "pixabay:1520875",
+          "banco": "pixabay",
+          "credito": "Pixabay / KeithJJ",
+          "ia": false,
+          "video": false,
+          "do_acervo": false
+        }
+      ],
+      [
+        {
+          "id": "pixabayv:158633",
+          "banco": "video",
+          "credito": "Pixabay / LumJakupi",
+          "ia": false,
+          "video": true,
+          "do_acervo": false
+        },
+        {
+          "id": "openverse:d30c1dd6-39be-4d59-84e1-1ba7c72422c4",
+          "banco": "openverse",
+          "credito": "martha_chapa95 / CC BY 2.0",
+          "ia": false,
+          "video": false,
+          "do_acervo": false
+        },
+        {
+          "id": "openverse:e3c554d6-62f6-4181-a905-83bf8dbd9d19",
+          "banco": "openverse",
+          "credito": "martha_chapa95 / CC BY 2.0",
+          "ia": false,
+          "video": false,
+          "do_acervo": false
+        }
+      ],
+      [
+        {
+          "id": "pixabay:350376",
+          "banco": "pixabay",
+          "credito": "Pixabay / ChristopherPluta",
+          "ia": false,
+          "video": false,
+          "do_acervo": false
+        }
+      ],
+      [
+        {
+          "id": "pixabayv:122966",
+          "banco": "video",
+          "credito": "Pixabay / Boal",
+          "ia": false,
+          "video": true,
+          "do_acervo": true
+        },
+        {
+          "id": "pixabay:2475470",
+          "banco": "pixabay",
+          "credito": "Pixabay / bluebudgie",
+          "ia": false,
+          "video": false,
+          "do_acervo": true
+        }
+      ]
+    ],
+    "creditos": [
+      "Pixabay / Matthias_Groeneveld",
+      "Pixabay / KeithJJ",
+      "Pixabay / LumJakupi",
+      "martha_chapa95 / CC BY 2.0",
+      "Pixabay / ChristopherPluta",
+      "Pixabay / Boal",
+      "Pixabay / bluebudgie"
+    ],
+    "aprovado_em": "2026-12-15T14:35:19.641Z"
+  },
+  "revisor_agendar": "2026-12-15T14:35:19.642Z"
 }
