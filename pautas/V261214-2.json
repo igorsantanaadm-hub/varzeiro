@@ -1,7 +1,7 @@
 {
   "id": "V261214-2",
   "criada_em": "2026-12-15T02:20:13.920Z",
-  "status": "aprovada",
+  "status": "video_aprovado",
   "categoria": "placar",
   "edicao": {
     "nome": "fechamento",
@@ -373,6 +373,18 @@
     {
       "ts": "2026-12-15T02:20:39.248Z",
       "acao": "aprovada pelo agente revisor"
+    },
+    {
+      "ts": "2026-12-15T02:22:25.706Z",
+      "acao": "vídeo produzido"
+    },
+    {
+      "ts": "2026-12-15T02:22:25.709Z",
+      "acao": "vídeo aprovado"
+    },
+    {
+      "ts": "2026-12-15T02:22:25.711Z",
+      "acao": "vídeo aprovado pelo agente revisor"
     }
   ],
   "revisor": {
@@ -390,8 +402,38 @@
   },
   "telegram_msg": 92,
   "mensagens": [
-    92
+    92,
+    94
   ],
   "aprovada_em": "2026-12-15T02:20:39.247Z",
-  "producao_pedida": "2026-12-15T02:20:39.247Z"
+  "producao_pedida": "2026-12-15T02:20:39.247Z",
+  "video": {
+    "produzido_em": "2026-12-15T02:22:25.705Z",
+    "duracao": 24.083333,
+    "tamanho_mb": 1.2,
+    "file_id": "BAACAgEAAxkDAANeayCkYPzSTfbSX5WYXkfyCB7CgIsAAtEOAAJFzQFFcMUeWlyMGtQ9BA",
+    "telegram_msg": 94,
+    "prompts": [],
+    "minutos_producao": 0.8,
+    "voz": "Gemini (Puck)",
+    "trilha": {
+      "arquivo": "propria-pulso.mp3",
+      "id": "propria-pulso",
+      "titulo": "Pulso — eletrônico, baixo pulsando, bumbo reto (110 bpm)",
+      "autor": "Robô Jararaca (ferramentas/compor.py)",
+      "licenca": "própria",
+      "fonte": "composta por código, sem amostras de terceiros; copiada do Jararaca (mesmo dono)",
+      "adicionada_em": "2026-11-24T00:00:00.000Z"
+    },
+    "problemas": [],
+    "versao": 1,
+    "imagens": [
+      [],
+      [],
+      []
+    ],
+    "creditos": [],
+    "aprovado_em": "2026-12-15T02:22:25.709Z"
+  },
+  "revisor_agendar": "2026-12-15T02:22:25.711Z"
 }
