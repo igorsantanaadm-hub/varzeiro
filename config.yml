@@ -206,7 +206,7 @@ semana:
   ligado: true                    # false = não faz o resumo (o botão "Run workflow" com "forçar" ainda faz)
   publicar: youtube               # youtube = sobe sozinho (com os segredos) · telegram = só manda o vídeo para você subir
   dias: 7                         # notícias dos giros dos últimos X dias
-  noticias_max: 8                 # capítulos de notícia, no máximo
+  noticias_max: 10                # capítulos de notícia, no máximo (16/12: 8 → 10, o 1º teste saiu com 3 min)
   noticias_min: 4                 # semana com menos notícias do que isso fica sem resumo (avisa no Telegram)
   duracao_min_seg: 240            # 4 minutos
   duracao_max_seg: 540            # 9 minutos

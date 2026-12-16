@@ -18,7 +18,7 @@ const PASTA = path.join(c.RAIZ, 'semana');
 const PADRAO = {
   ligado: true,
   dias: 7,                 // janela: notícias dos giros dos últimos X dias
-  noticias_max: 8,         // capítulos de notícia, no máximo
+  noticias_max: 10,        // capítulos de notícia, no máximo
   noticias_min: 4,         // com menos notícias do que isso na semana, não sai resumo (avisa no Telegram)
   duracao_min_seg: 240,
   duracao_max_seg: 540,
@@ -167,13 +167,15 @@ function separarAlertas(alertas) {
   return { graves: lista.filter(a => GRAVE.test(a)), avisos: lista.filter(a => !GRAVE.test(a)) };
 }
 
-// Na dúvida, fica de fora: tira os capítulos de notícia apontados nos alertas graves ("notícia 3: ..."), desde que
-// sobrem pelo menos "minimo". Devolve { roteiro, cortadas (números), resto (graves que não dá para resolver cortando) }.
+// Na dúvida, fica de fora: tira os capítulos de notícia apontados nos alertas graves ("notícia 3: ..." ou "cena 2: ...",
+// que é a POSIÇÃO no roteiro; o revisor usa os dois), desde que sobrem pelo menos "minimo".
+// Devolve { roteiro, cortadas (números das notícias), resto (graves que não dá para resolver cortando) }.
 function cortarCapitulos(roteiro, graves, minimo = 4) {
   const ruins = new Set(), resto = [];
   for (const g of graves || []) {
-    const m = String(g).match(/not[ií]cia (\d+)/i);
-    if (m) ruins.add(Number(m[1])); else resto.push(g);
+    const m = String(g).match(/not[ií]cia (\d+)/i), cn = String(g).match(/\bcena (\d+)/i);
+    const pelaCena = cn && ((roteiro.cenas || [])[Number(cn[1]) - 1] || {}).noticia;
+    if (m) ruins.add(Number(m[1])); else if (pelaCena) ruins.add(pelaCena); else resto.push(g);
   }
   const deNoticia = cn => !cn.placar;
   const sobram = (roteiro.cenas || []).filter(cn => deNoticia(cn) && !ruins.has(cn.noticia)).length;
@@ -195,6 +197,13 @@ function descricaoYoutube(roteiro, capitulosTexto, fontes, temPlacar) {
   return partes.join('\n\n').slice(0, 5000);
 }
 
+// Duração estimada só das notícias (sem placares e fechamento) abaixo do que a IA deveria entregar? Devolve os segundos ou 0.
+const alvoNoticias = sc => Math.max(120, sc.duracao_min_seg - 60);
+function curtoDemais(roteiro, sc = PADRAO) {
+  const s = r.estimarDuracao({ gancho_fala: roteiro.gancho_fala, cenas: (roteiro.cenas || []).filter(cn => !cn.placar) });
+  return s < alvoNoticias(sc) ? s : 0;
+}
+
 // ================================================================== IA (internet)
 
 async function escrever(cfg, sc, noticias, extra) {
@@ -208,9 +217,10 @@ async function escrever(cfg, sc, noticias, extra) {
     hashtags: { type: 'ARRAY', items: { type: 'STRING' } },
   }, required: ['gancho_fala', 'gancho_tela', 'cenas', 'titulo', 'capa_texto', 'descricao', 'pergunta', 'hashtags'] };
   const nmax = Math.min(noticias.length, sc.noticias_max);
+  const nmin = Math.min(nmax, Math.max(sc.noticias_min, nmax - 2));   // quase todas: o resumo é a semana inteira
   // os placares e o fechamento entram depois, pelo código: a IA conta só o tempo das notícias
-  const sistema = P.SEMANA.replace('{NMIN}', Math.min(sc.noticias_min, nmax)).replace('{NMAX}', nmax)
-    .replace('{MIN}', Math.max(120, sc.duracao_min_seg - 60)).replace('{MAX}', Math.max(180, sc.duracao_max_seg - 75));
+  const sistema = P.SEMANA.replace('{NMIN}', nmin).replace('{NMAX}', nmax)
+    .replace('{MIN}', alvoNoticias(sc)).replace('{MAX}', Math.max(180, sc.duracao_max_seg - 75));
   const pedido = 'SEMANA: ' + rotuloSemana(new Date(), sc.dias) + '\n\n' + blocoParaIA(noticias) + (extra ? '\n\n' + extra : '');
   return s.gemini(cfg, sistema, pedido, schema, 0.6, 'Resumo da semana');
 }
@@ -260,6 +270,14 @@ async function principal() {
     // 2. roteiro (IA) + conferência (código e revisor); um problema grave → reescreve 1 vez; sobrou → corta o capítulo
     c.log('2/5 roteiro');
     let roteiro = arrumarSemana(await escrever(cfg, sc, noticias), noticias, sc);
+    // curto demais (1º teste, 16/12: 3 min com 6 de 11 notícias): pede de novo, com mais notícias e todos os fatos confirmados
+    const curto = curtoDemais(roteiro, sc);
+    if (curto) {
+      c.log('roteiro curto (~' + curto + ' s de notícias); pedindo de novo');
+      roteiro = arrumarSemana(await escrever(cfg, sc, noticias, 'ROTEIRO ANTERIOR (JSON):\n' + JSON.stringify(roteiro) +
+        '\n\nFICOU CURTO: ~' + curto + ' s de notícias. Use MAIS notícias da lista (pelo menos ' + Math.min(noticias.length, sc.noticias_max) +
+        ' se houver) e TODOS os fatos confirmados, ressalvas e lados de cada uma. Sem inventar nada para encher.'), noticias, sc);
+    }
     let alertas = await conferir(cfg, sc, roteiro, noticias);
     let { graves, avisos } = separarAlertas(alertas);
     if (graves.length) {
@@ -361,6 +379,6 @@ async function principal() {
 }
 
 module.exports = { PADRAO, cfgSemana, idSemana, rotuloSemana, girosDaSemana, noticiasDaSemana, jogosDaSemana, blocoParaIA, arrumarSemana,
-  capituloPlacares, separarAlertas, cortarCapitulos, descricaoYoutube, falaFim, escrever, conferir, principal };
+  capituloPlacares, separarAlertas, cortarCapitulos, curtoDemais, descricaoYoutube, falaFim, escrever, conferir, principal };
 
 if (require.main === module) principal();

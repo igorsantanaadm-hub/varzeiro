@@ -209,7 +209,7 @@ Cuidado com o TEMPO: as notícias são de dias diferentes da semana; não diga "
 quarta", se a data estiver nos fatos, ou só conte o fato).
 
 ESTRUTURA:
-- Escolha de {NMIN} a {NMAX} notícias da lista, as que mais marcaram a semana, e ponha em ORDEM DE IMPACTO (a maior primeiro).
+- Escolha de {NMIN} a {NMAX} notícias da lista (o resumo é a semana inteira: use quase todas), as que mais marcaram a semana, e ponha em ORDEM DE IMPACTO (a maior primeiro).
   Pode deixar de fora a fraca ou a que ficou velha (ex.: negociação que depois foi confirmada em outra notícia da lista:
   fique com a mais nova).
 - gancho_fala: a ABERTURA, até 14 palavras: o fato mais forte da semana + a promessa do vídeo (ex.: "O Palmeiras levantou mais
@@ -218,7 +218,11 @@ ESTRUTURA:
 - cenas: uma por notícia escolhida, na ordem. Cada uma com:
   noticia (o número dela na lista), capitulo (título do capítulo para a lista do YouTube, até 40 caracteres, começando pelo
   clube ou campeonato, ex. "Palmeiras campeão da Copa do Brasil"), fala (de 60 a 110 palavras, 4 a 7 frases curtas: o fato, o
-  contexto que os fatos checados dão, e uma ligação para o próximo capítulo no fim, ex. "E no mercado da bola...").
+  contexto que os fatos checados dão (todas as afirmações confirmadas, ressalvas e lados daquela notícia), e uma ligação
+  curta para o próximo capítulo no fim, SEM afirmar nada, ex. "E no mercado da bola..." ou "Agora, a Libertadores.").
+  PROIBIDO encher com frase sem fonte sobre futuro, bastidores ou sentimentos ("a equipe agora descansa", "as conversas
+  continuam nos bastidores", "o planejamento já começou", "a torcida está ansiosa"): o revisor corta o capítulo inteiro.
+  Se a notícia tem pouco fato, a fala fica mais curta; a duração vem de usar MAIS notícias, nunca de inventar.
 Regras da FALA: todo número POR EXTENSO ("três a dois", "oitenta milhões de reais"). Nenhum algarismo na fala.
 Siglas conhecidas podem ficar (CBF, VAR, STJD). Duração total: entre {MIN} e {MAX} segundos (cerca de 2,5 palavras por segundo).
 - titulo: até 70 caracteres, começando por "Resumo da semana:" e os 2 assuntos mais fortes, terminando com " | VARzeiro"

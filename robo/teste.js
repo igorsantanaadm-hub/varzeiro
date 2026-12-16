@@ -1580,6 +1580,13 @@ t('cotas: grava dados/cotas.json no fim da rodada (arquivo de teste) e não grav
     assert.deepStrictEqual(c1.roteiro.cenas.map(x => x.noticia), [1, 3, 4, 5, 6]);
     assert.deepStrictEqual(c1.cortadas, [2]);
     assert.deepStrictEqual(c1.resto, ['título: detalhe sem fonte'], 'problema fora de capítulo continua travando');
+    const c3 = sm.cortarCapitulos(rot(), ['detalhe sem fonte: cena 3: "as conversas continuam nos bastidores"'], 4);
+    assert.deepStrictEqual(c3.cortadas, [3], '"cena 3" é a posição no roteiro (1º teste, 16/12)');
+    assert.deepStrictEqual(c3.resto, []);
+    const curto = { gancho_fala: 'Abertura curta.', cenas: [{ fala: 'palavra '.repeat(100) }, { placar: {}, fala: 'palavra '.repeat(400) }] };
+    assert.ok(sm.curtoDemais(curto, sm.PADRAO) > 0, 'placar não conta para a duração das notícias');
+    curto.cenas[0].fala = 'palavra '.repeat(500);
+    assert.strictEqual(sm.curtoDemais(curto, sm.PADRAO), 0);
     const c2 = sm.cortarCapitulos(rot(), ['notícia 1: x', 'notícia 2: x'], 4);
     assert.strictEqual(c2.roteiro.cenas.length, 6, 'sobrariam 3: não corta, segura o envio');
     assert.strictEqual(c2.resto.length, 2);

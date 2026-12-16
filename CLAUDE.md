@@ -83,7 +83,7 @@ Com `revisor: desligado`, os botões do Telegram (`cliques.js`) voltam a esperar
 
 ## Fluxo do resumo da semana (`robo/semana.js`)
 Giros com status `video_aprovado` dos últimos 7 dias → uma notícia por cena, sem repetir assunto (fica a mais nova) → a IA
-escolhe de 4 a 8 e escreve a fala longa e o título do capítulo (a TELA é a do giro, já conferida) → travas + revisão (a mesma
+escolhe quase todas (até 10) e escreve a fala longa e o título do capítulo (a TELA é a do giro, já conferida) → travas + revisão (a mesma
 do giro); problema grave → reescreve 1 vez → o que sobrar no capítulo é cortado → placares da semana (jogos das edições de
 placar, ESPN) no fim → `producao.produzir` faz as cenas em pé (narração em partes) → `horizontal.js` põe a cena à esquerda e um
 painel de capítulos à direita (1920×1080) e faz a capa → YouTube (público, marcado como IA, categoria 17) só se tudo estiver
