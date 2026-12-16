@@ -57,10 +57,11 @@ function montarSegmentos(frases) {
 // Quantas fotos cada notícia ganha: uma a cada ~5 s de fala, de 1 a 3 (puro, testável).
 // Devolve, para cada segmento (legenda), o número da foto dentro da cena (0, 1, 2) e o grupo de zoom.
 const SEGUNDOS_POR_FOTO = 5;
-function planoDeFotos(segs) {
+// maxFotos: 3 no giro; o resumo da semana (cenas de 30 a 45 s) passa mais, para a foto não ficar parada (15/12/2026)
+function planoDeFotos(segs, maxFotos = 3) {
   const durCena = new Map();
   for (const s of segs) if (s.tipo === 'cena') durCena.set(s.cena, (durCena.get(s.cena) || 0) + s.duracao);
-  const nFotos = new Map([...durCena].map(([cena, d]) => [cena, Math.max(1, Math.min(3, Math.round(d / SEGUNDOS_POR_FOTO)))]));
+  const nFotos = new Map([...durCena].map(([cena, d]) => [cena, Math.max(1, Math.min(maxFotos, Math.round(d / SEGUNDOS_POR_FOTO)))]));
   const andado = new Map();
   for (const s of segs) {
     if (s.tipo !== 'cena') { s.foto = 0; s.zoomGrupo = String(s.cena); continue; }
@@ -148,22 +149,44 @@ async function imagemDaCena(pauta, cena, n, termo, destino, usadas, cfg = c.lerC
   return null;
 }
 
+// Grupos de blocos para a narração em partes (puro, testável): [[0,1,2],[3,4,5],[6]] para 7 blocos de 3 em 3
+function gruposDeBlocos(total, porVez) {
+  const grupos = [];
+  for (let i = 0; i < total; i += porVez) grupos.push(Array.from({ length: Math.min(porVez, total - i) }, (_, j) => i + j));
+  return grupos;
+}
+
+// Narração de vídeo longo (resumo da semana, 15/12/2026): o Gemini grava de "porVez" em "porVez" blocos, cada grupo numa
+// subpasta (os arquivos têm o mesmo nome). Um pedido só com 6 minutos de fala é arriscado (corte, voz cansada no fim).
+async function narrarEmPartes(blocos, cfg, pasta, porVez) {
+  const audios = [], motores = new Set();
+  for (const [g, idx] of gruposDeBlocos(blocos.length, porVez).entries()) {
+    const sub = path.join(pasta, 'voz-parte' + g);
+    fs.mkdirSync(sub, { recursive: true });
+    const n = await voz.gerar(idx.map(i => blocos[i]), cfg, sub);
+    audios.push(...n.audios);
+    motores.add(n.motor);
+  }
+  return { audios, motor: [...motores].join(' + ') };
+}
+
 // ------------------------------------------------------------------ principal
 async function produzir(pauta, pasta, opcoes = {}) {
   const k = pauta.roteiro;
   const cfg = c.lerConfig();
   const blocos = montarBlocos(k);
+  const semana = pauta.formato === 'semana';   // resumo longo da semana (robo/semana.js)
 
   // 1. narração: uma gravação por bloco (define a duração de tudo)
   c.log('1/4 narração: ' + blocos.length + ' blocos');
-  const narr = await voz.gerar(blocos, cfg, pasta);
+  const narr = opcoes.blocosPorVoz ? await narrarEmPartes(blocos, cfg, pasta, opcoes.blocosPorVoz) : await voz.gerar(blocos, cfg, pasta);
   const frases = [];
   blocos.forEach((b, i) => {
     const durs = voz.repartirDuracao(b.frases.map(f => f.texto), narr.audios[i].duracao);
     b.frases.forEach((f, j) => { f.duracao = durs[j]; frases.push(f); });
   });
   const segs = montarSegmentos(frases);
-  const nFotos = planoDeFotos(segs);
+  const nFotos = planoDeFotos(segs, opcoes.maxFotos || 3);
   calcularZoom(segs);
 
   // 2. imagens: de 1 a 3 por notícia, conforme a duração (a abertura usa a 1ª da primeira notícia).
@@ -227,7 +250,8 @@ async function produzir(pauta, pasta, opcoes = {}) {
   const rotuloFechamento = ag.edicoes(cfg).filter(e => e.tipo === 'giro').map(e => 'às ' + e.texto.replace(':', 'h')).join(' e ');
   // cartão de placar: a competição e os jogos (a abertura mostra o jogo de destaque); os placares vêm da pauta (dados da ESPN)
   const pl = pauta.placar || null;
-  const subtitulo = pl ? (pauta.edicao && pauta.edicao.tipo === 'fechamento' ? 'Jogos encerrados · ' : 'Resultados · ') + pl.dia.slice(8, 10) + '/' + pl.dia.slice(5, 7) : '';
+  const subtitulo = !pl ? '' : semana ? 'Resultados da semana'
+    : (pauta.edicao && pauta.edicao.tipo === 'fechamento' ? 'Jogos encerrados · ' : 'Resultados · ') + pl.dia.slice(8, 10) + '/' + pl.dia.slice(5, 7);
   const fonteDoPlacar = pl && pl.fonte === 'noticias' ? 'manchetes de 2 veículos' : 'ESPN';
   const placarDe = s => {
     if (!pl) return undefined;
@@ -239,7 +263,8 @@ async function produzir(pauta, pasta, opcoes = {}) {
   const principal = (k.cenas || [])[0] || {};
   // dados de cada tela (os mesmos nos dois caminhos: animado e parado). A abertura segue a 1ª notícia (foto ou cartão).
   // Na edição de placar a tela final diz de onde vêm os resultados ("Fonte: ESPN"), não "checados em 2 veículos".
-  const fonteFinal = pl ? 'Fonte: ' + fonteDoPlacar : '';
+  // (no resumo da semana a tela final é a do giro: as notícias são checadas, os placares são só um capítulo)
+  const fonteFinal = pl && !semana ? 'Fonte: ' + fonteDoPlacar : '';
   const dadosDe = s => {
     const cena = s.tipo === 'cena' ? k.cenas[s.cena] : null;
     const base = cena || (s.tipo === 'gancho' ? principal : null);
@@ -463,7 +488,7 @@ async function principal() {
   }
 }
 
-module.exports = { planoDeFotos, SEGUNDOS_POR_FOTO, montarFrases, montarBlocos, montarSegmentos, calcularZoom, produzir, precisaVideo, filaDeProducao, BOTOES_VIDEO,
+module.exports = { planoDeFotos, SEGUNDOS_POR_FOTO, gruposDeBlocos, narrarEmPartes, montarFrases, montarBlocos, montarSegmentos, calcularZoom, produzir, precisaVideo, filaDeProducao, BOTOES_VIDEO,
   ordemImagens, contextoDaCena, imagemDaCena, creditosDasImagens, imagensReclamadas, ORDEM_PADRAO };
 
 // roda só depois de exportar: assim um módulo que pede este de volta (require circular) já acha as funções

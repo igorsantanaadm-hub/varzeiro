@@ -1506,6 +1506,119 @@ t('cotas: grava dados/cotas.json no fim da rodada (arquivo de teste) e não grav
   } finally { Object.assign(q.CONFIG, antes); fs.rmSync(pasta, { recursive: true, force: true }); }
 });
 
+// ------------------------------------------------------------------ resumo da semana (15/12/2026, fase 2)
+{
+  const sm = require('./semana');
+  const hz = require('./horizontal');
+  const yt = require('./youtube_envio');
+  const agora = new Date('2026-12-20T12:00:00Z');   // domingo, 9h de Brasília
+  const fonteT = (n, dominio) => ({ n, dominio, url: 'https://' + dominio + '/m' + n, titulo: 't', trecho: 'x', completo: '' });
+  const not = (n, assunto) => ({ n, assunto, manchete: assunto, editoria: 'Brasileirão', fontes: [fonteT(1, 'ge.globo.com'), fonteT(2, 'uol.com.br')],
+    checagem: { fato_central: assunto, afirmacoes: [{ texto: assunto, status: 'CONFIRMADO', fontes: [1, 2] }], veredito: 'PASSA' } });
+  const cenaT = (n, tela) => ({ noticia: n, editoria: 'Brasileirão', tela, destaque: '3 x 2', imagens: ['soccer ball'], imagem_prompt: 'soccer ball', fala: 'fala do giro ' + n });
+  const giro = (id, criada, status, noticias, tipo = 'giro') => ({ id, criada_em: criada, status, edicao: { tipo },
+    noticias, roteiro: { cenas: noticias.map(x => cenaT(x.n, 'Tela ' + id + ' ' + x.n)) } });
+  const jogo = (id, liga, inicio, gm = 1, gv = 0) => ({ id, liga, competicao: liga === 'bra.1' ? 'Brasileirão' : 'Premier League', inicio, final: true,
+    estado: 'post', mandante: 'Casa ' + String.fromCharCode(64 + Number(id)), visitante: 'Fora ' + String.fromCharCode(64 + Number(id)), gols_mandante: gm, gols_visitante: gv, penaltis: null });
+  const pautas = [
+    giro('V261215-1', '2026-12-15T13:00:00Z', 'video_aprovado', [not(1, 'Palmeiras contrata atacante uruguaio por oitenta milhões'), not(2, 'Corinthians demite técnico após derrota')]),
+    giro('V261218-1', '2026-12-18T13:00:00Z', 'video_aprovado', [not(1, 'Corinthians demite técnico após derrota no clássico'), not(2, 'CBF divulga tabela do Brasileirão 2027')]),
+    giro('V261219-1', '2026-12-19T13:00:00Z', 'descartada', [not(1, 'Assunto descartado não entra')]),
+    giro('V261210-1', '2026-12-10T13:00:00Z', 'video_aprovado', [not(1, 'Notícia velha fora da janela')]),
+    { id: 'V261219-2', criada_em: '2026-12-19T11:00:00Z', status: 'video_aprovado', edicao: { tipo: 'placar' }, placar: { dia: '2026-12-18' },
+      roteiro: { cenas: [{ placar: { jogos: [jogo('1', 'eng.1', '2026-12-18T15:00:00Z'), jogo('2', 'eng.1', '2026-12-18T17:00:00Z'), jogo('3', 'bra.1', '2026-12-18T22:00:00Z')] } }] } },
+    { id: 'V261220-1', criada_em: '2026-12-20T11:00:00Z', status: 'aprovada', edicao: { tipo: 'placar' }, placar: { dia: '2026-12-19' },
+      roteiro: { cenas: [{ placar: { jogos: [jogo('2', 'eng.1', '2026-12-18T17:00:00Z'), jogo('4', 'eng.1', '2026-12-19T15:00:00Z'), jogo('5', 'eng.1', '2026-12-19T17:00:00Z')] } }] } },
+  ];
+
+  t('semana: id, período e giros da semana (só os que foram ao ar, dentro da janela, sem placar)', () => {
+    assert.strictEqual(sm.idSemana(agora), 'S261220');
+    assert.strictEqual(sm.rotuloSemana(agora, 7), '14 a 20/12');
+    assert.strictEqual(sm.rotuloSemana(new Date('2026-12-02T15:00:00Z'), 7), '26/11 a 02/12');
+    assert.deepStrictEqual(sm.girosDaSemana(pautas, agora, 7).map(p => p.id), ['V261215-1', 'V261218-1']);
+  });
+
+  t('semana: notícias sem repetir assunto (fica a mais nova), renumeradas, com a tela do giro', () => {
+    const ns = sm.noticiasDaSemana(sm.girosDaSemana(pautas, agora, 7));
+    assert.deepStrictEqual(ns.map(n => n.n), [1, 2, 3]);
+    assert.deepStrictEqual(ns.map(n => n._pauta), ['V261215-1', 'V261218-1', 'V261218-1'], 'a demissão de 15/12 sai: voltou em 18/12');
+    assert.strictEqual(ns[1]._cena.tela, 'Tela V261218-1 1');
+    assert.ok(sm.blocoParaIA(ns).includes('NOTÍCIA 2 [Brasileirão] · foi ao ar na sexta, 18/12') && sm.blocoParaIA(ns).includes('Como saiu no giro: "fala do giro 1"'));
+  });
+
+  t('semana: placares da semana sem repetir jogo, os mais recentes de cada competição', () => {
+    const js = sm.jogosDaSemana(pautas, agora, 7, 2);
+    assert.deepStrictEqual(js.map(j => j.id).sort(), ['3', '4', '5'], 'Premier: só os 2 mais recentes; jogo 2 não repete');
+    const cap = sm.capituloPlacares(js, [{ codigo: 'bra.1', nome: 'Brasileirão' }, { codigo: 'eng.1', nome: 'Premier League' }], 4, '2026-12-20', 9);
+    assert.deepStrictEqual(cap.cenas.map(x => [x.noticia, x.capitulo]), [[4, 'Placares: Brasileirão'], [5, 'Placares: Premier League']]);
+    assert.ok(cap.cenas[0].fala.startsWith('Agora, os placares que marcaram a semana.') && !/\d/.test(cap.cenas[0].fala));
+    assert.deepStrictEqual(cap.noticias.map(n => n.n), [4, 5]);
+    assert.strictEqual(cap.jogos.length, 3);
+  });
+
+  t('semana: o roteiro usa a tela do giro e a fala da IA; nada de notícia inventada ou repetida', () => {
+    const ns = sm.noticiasDaSemana(sm.girosDaSemana(pautas, agora, 7));
+    const k = sm.arrumarSemana({ gancho_fala: 'A semana teve demissão e contratação.', gancho_tela: 'A semana', titulo: 'Resumo da semana: tudo | VARzeiro',
+      capa_texto: '*Palmeiras*', descricao: 'd', pergunta: 'Qual foi o assunto da semana? 👇', hashtags: ['futebol'],
+      cenas: [{ noticia: 2, capitulo: 'Corinthians demite o técnico', fala: 'Fala longa.' }, { noticia: 2, fala: 'repetida' }, { noticia: 9, fala: 'inventada' },
+        { noticia: 1, capitulo: '', fala: 'Outra.' }] }, ns, Object.assign({}, sm.PADRAO, { noticias_max: 8 }));
+    assert.deepStrictEqual(k.cenas.map(x => x.noticia), [2, 1]);
+    assert.strictEqual(k.cenas[0].tela, 'Tela V261218-1 1', 'tela do giro');
+    assert.strictEqual(k.cenas[0].fala, 'Fala longa.', 'fala da IA');
+    assert.strictEqual(k.cenas[1].capitulo, 'Tela V261215-1 1', 'sem capítulo: usa a manchete');
+    assert.strictEqual(k.titulo, 'Resumo da semana: tudo | VARzeiro');
+    assert.strictEqual(k.capa_texto, 'Palmeiras');
+    assert.ok(k.fechamento_fala.endsWith('conta nos comentários: qual foi o assunto da semana?') && !/\d|👇/u.test(k.fechamento_fala));
+  });
+
+  t('semana: alertas graves travam o envio; na dúvida o capítulo sai (se sobrarem notícias)', () => {
+    const { graves, avisos } = sm.separarAlertas(['notícia 2: detalhe sem fonte: minuto 40', 'abertura longa (13 palavras)', 'duração estimada de 600 s, fora da faixa']);
+    assert.deepStrictEqual(graves, ['notícia 2: detalhe sem fonte: minuto 40']);
+    assert.deepStrictEqual(avisos, ['duração estimada de 600 s, fora da faixa']);
+    const rot = () => ({ cenas: [1, 2, 3, 4, 5].map(n => ({ noticia: n })).concat([{ noticia: 6, placar: {} }]) });
+    const c1 = sm.cortarCapitulos(rot(), ['notícia 2: opinião/adjetivo: x', 'título: detalhe sem fonte'], 4);
+    assert.deepStrictEqual(c1.roteiro.cenas.map(x => x.noticia), [1, 3, 4, 5, 6]);
+    assert.deepStrictEqual(c1.cortadas, [2]);
+    assert.deepStrictEqual(c1.resto, ['título: detalhe sem fonte'], 'problema fora de capítulo continua travando');
+    const c2 = sm.cortarCapitulos(rot(), ['notícia 1: x', 'notícia 2: x'], 4);
+    assert.strictEqual(c2.roteiro.cenas.length, 6, 'sobrariam 3: não corta, segura o envio');
+    assert.strictEqual(c2.resto.length, 2);
+  });
+
+  t('semana: capítulos do YouTube (0:00, nada abaixo de 10 s) e o tempo do painel', () => {
+    const segs = [{ tipo: 'gancho', cena: -1, duracao: 4 }, { tipo: 'cena', cena: 0, duracao: 20 }, { tipo: 'cena', cena: 0, duracao: 15 },
+      { tipo: 'cena', cena: 1, duracao: 6 }, { tipo: 'cena', cena: 2, duracao: 40 }, { tipo: 'fechamento', cena: -2, duracao: 8 }];
+    const caps = hz.capitulos(segs, { cenas: [{ capitulo: 'Palmeiras campeão' }, { tela: 'Gol *anulado*' }, { capitulo: 'Placares' }] });
+    assert.deepStrictEqual(caps.painel.map(p => [p.tipo, p.inicio, p.fim]), [['gancho', 0, 4], ['cena', 4, 39], ['cena', 39, 45], ['cena', 45, 85], ['fechamento', 85, 93]]);
+    assert.deepStrictEqual(caps.youtube, [{ inicio: 0, titulo: 'Palmeiras campeão' }, { inicio: 39, titulo: 'Gol anulado e Placares' }]);
+    assert.strictEqual(hz.textoCapitulos(caps.youtube), '0:00 Palmeiras campeão\n0:39 Gol anulado e Placares');
+    assert.strictEqual(hz.tempo(3725), '1:02:05');
+    assert.strictEqual(hz.bitratePrevia(360), 891);
+    assert.strictEqual(hz.bitratePrevia(10), 1500);
+    assert.strictEqual(hz.bitratePrevia(5000), 250);
+    assert.ok(hz.htmlPainel({ semana: '14 a 20/12', titulos: ['A', 'B'], atual: 1 }).includes('Capítulo 2 de 2'));
+  });
+
+  t('semana: descrição do YouTube e dados do envio (público, marcado como IA, Esportes)', () => {
+    const d = sm.descricaoYoutube({ descricao: 'Tudo da semana.', pergunta: 'Qual? 👇', hashtags: ['brasileirao'] }, '0:00 A', [{ dominio: 'ge.globo.com', url: 'https://ge.globo.com/x' }], true);
+    assert.ok(d.startsWith('Tudo da semana.') && d.includes('Capítulos:\n0:00 A') && d.includes('https://ge.globo.com/x') && d.includes('ESPN') && d.includes('#varzeiro'));
+    const m = yt.metadados({ titulo: 'Resumo <da> semana', descricao: 'x', categoria: '17', tags: ['futebol'] });
+    assert.strictEqual(m.snippet.title, 'Resumo da semana');
+    assert.strictEqual(m.snippet.categoryId, '17');
+    assert.strictEqual(m.status.privacyStatus, 'public');
+    assert.strictEqual(m.status.containsSyntheticMedia, true);
+    assert.strictEqual(yt.limpo('a'.repeat(120), 100).length, 100);
+  });
+
+  t('semana: narração em partes e mais fotos por capítulo longo', () => {
+    assert.deepStrictEqual(pr.gruposDeBlocos(7, 3), [[0, 1, 2], [3, 4, 5], [6]]);
+    assert.deepStrictEqual(pr.gruposDeBlocos(2, 3), [[0, 1]]);
+    const segs = () => [{ tipo: 'cena', cena: 0, duracao: 40 }];
+    assert.strictEqual(pr.planoDeFotos(segs()).get(0), 3, 'giro: no máximo 3');
+    assert.strictEqual(pr.planoDeFotos(segs(), 6).get(0), 6, 'resumo: até 6');
+  });
+}
+
 // largada.mjs é do Worker (módulo ES): carrega à parte e só então fecha a contagem
 import('../cloudflare/largada.mjs').then(L => {
   t('largada: próxima no minuto certo, de hoje ou de amanhã, e nunca a mesma duas vezes', () => {

@@ -6,7 +6,10 @@ dia anterior, só se houve jogo), **12h30 "Giro da bola"** (vídeo vertical de 3
 narrado por IA, com imagens ilustrativas) e **23h50 "Fechamento da noite"** (só em noite com jogo: os jogos do dia já encerrados).
 As edições de placar usam a **API pública da ESPN** (grátis, sem chave, não oficial) e cartões de placar só com texto (sem escudo).
 Criado em 02/12/2026 a partir do motor do **Giro 60** (mesmo código, outra linha editorial).
-Fase 2 (ainda não feito, pedido do Igor): 1 vídeo de curiosidades por semana, 1 vídeo longo com o resumo da semana e
+**Resumo da semana** (fase 2, 15/12/2026): todo domingo às 9h07, um vídeo LONGO e DEITADO (16:9, 4 a 9 min) para o YouTube
+com as notícias que foram ao ar nos giros da semana e os placares da semana (`robo/semana.js`, `robo/horizontal.js`,
+`semana.yml`). Sobe direto pela API do YouTube (`robo/youtube_envio.js`; o Buffer só publica Shorts).
+Fase 2 ainda não feita (pedido do Igor): 1 vídeo de curiosidades por semana e
 foto real do jogador quando a notícia é sobre ele (só foto com licença livre, ex. Wikimedia Commons, com crédito na tela).
 Publica no Instagram e no Facebook (API da Meta) e no YouTube e no TikTok (Buffer). Quem aprova é o **editor**
 (agente revisor, `robo/revisor.js`); o Igor só recebe os avisos no Telegram.
@@ -77,6 +80,14 @@ ESPN fora do ar: placar pelas manchetes (2 veículos por resultado), com aviso "
 editoria) → checagem uma a uma (Tavily + Gemini + `aplicarRegras`) até juntar 5 → `escolherNoticias` (máx. 2 por
 editoria) → roteiro (1 cena por notícia) → travas + revisão → agente revisor (corrige até 2×, aprova sozinho) → produção → revisor assiste o vídeo → agenda 12h30.
 Com `revisor: desligado`, os botões do Telegram (`cliques.js`) voltam a esperar o Igor.
+
+## Fluxo do resumo da semana (`robo/semana.js`)
+Giros com status `video_aprovado` dos últimos 7 dias → uma notícia por cena, sem repetir assunto (fica a mais nova) → a IA
+escolhe de 4 a 8 e escreve a fala longa e o título do capítulo (a TELA é a do giro, já conferida) → travas + revisão (a mesma
+do giro); problema grave → reescreve 1 vez → o que sobrar no capítulo é cortado → placares da semana (jogos das edições de
+placar, ESPN) no fim → `producao.produzir` faz as cenas em pé (narração em partes) → `horizontal.js` põe a cena à esquerda e um
+painel de capítulos à direita (1920×1080) e faz a capa → YouTube (público, marcado como IA, categoria 17) só se tudo estiver
+limpo e os segredos existirem; senão, Telegram + artefato para subir à mão. Registro em `semana/S<AAMMDD>.json`.
 
 ## Convenções
 - Fuso `America/Sao_Paulo`. Cron em UTC e **fora da hora cheia**.

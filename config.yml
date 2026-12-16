@@ -197,6 +197,24 @@ voz_gemini_estilo: "Narre em português do Brasil como apresentador de programa 
 voz: pm_santa                     # voz do Kokoro (reserva). Outras em português: pm_alex, pf_dora
 velocidade_voz: 1.08              # velocidade do Kokoro (1.0 = normal)
 
+# ---------------------------------------------------------------- resumo da semana (15/12/2026, fase 2)
+# Todo domingo às 9h07 (workflow "Resumo da semana"): um vídeo LONGO e DEITADO (16:9) para o YouTube, com as notícias que
+# foram ao ar nos giros dos últimos 7 dias (já checadas) e os placares da semana. Nenhuma pesquisa nova.
+# Sobe direto pela API do YouTube (o Buffer só publica Shorts). Antes, crie os 3 segredos: docs/youtube-automatico.md.
+# Sem os segredos, ou se o revisor achar problema, o vídeo chega no Telegram e fica na aba Actions para você subir à mão.
+semana:
+  ligado: true                    # false = não faz o resumo (o botão "Run workflow" com "forçar" ainda faz)
+  publicar: youtube               # youtube = sobe sozinho (com os segredos) · telegram = só manda o vídeo para você subir
+  dias: 7                         # notícias dos giros dos últimos X dias
+  noticias_max: 8                 # capítulos de notícia, no máximo
+  noticias_min: 4                 # semana com menos notícias do que isso fica sem resumo (avisa no Telegram)
+  duracao_min_seg: 240            # 4 minutos
+  duracao_max_seg: 540            # 9 minutos
+  placares_por_liga: 3            # capítulo dos placares: os X jogos mais recentes de cada competição
+  placares_max: 9                 # jogos no total (cada competição vira um cartão de placar)
+  blocos_por_voz: 3               # a narração é gravada em partes (um pedido de 6 minutos ao Gemini é arriscado)
+  fotos_por_cena: 6               # fotos por capítulo (uma a cada ~5 s de fala)
+
 # ---------------------------------------------------------------- publicação
 # Buffer (YouTube e TikTok). Instagram e Facebook o robô publica direto, pela Meta.
 # buffer_auto: rede → NOME da conta como aparece no "Teste do Buffer". Vazio = não agenda sozinho.

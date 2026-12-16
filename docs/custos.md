@@ -26,6 +26,7 @@ com o Jararaca e o Sabia Não? tudo o que usa a mesma conta ou a mesma chave. Es
 | GitHub Actions cache (acervo de imagens aprovadas) | grátis | 10 GB por repositório (cache sem uso some em 7 dias) | poucos MB por vídeo, 2 dias guardados (`acervo_dias`) | 07/12/2026 |
 | Cloudflare Workers AI (imagens FLUX) | grátis | 10 mil neurônios/dia por conta; conta própria opcional em `CF_IMAGENS_*` | até ~5 imagens por vídeo (placar: nenhuma); acabou a cota, pausa a IA por `pausa_cota_imagens_horas` (4 h) | 07/12/2026 |
 | YouTube Data API v3 (inscritos do canal) | grátis, sem cartão (chave YOUTUBE_API_KEY) | 10.000 unidades/dia | 1 consulta por dia | 04/12/2026 |
+| YouTube Data API v3 (envio do resumo da semana, OAuth) | grátis, sem cartão (app próprio no Google Cloud, `YOUTUBE_CLIENT_*` e `YOUTUBE_REFRESH_TOKEN`) | 100 envios/dia; 10.000 unidades/dia (cada envio ~1.600) | 1 envio por semana + 2 consultas | 15/12/2026 |
 
 ## Os dois limites que apertam
 
