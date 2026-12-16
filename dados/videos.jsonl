@@ -57,3 +57,5 @@
 {"video_id":"V261215-2","data":"2026-12-15T15:32:00.927Z","status":"publicado","rede":"facebook","url":"https://www.facebook.com/reel/1139534262190850/","agendada":true,"titulo":"Brasileirão: CBF anuncia novo regulamento | VARzeiro"}
 {"video_id":"V261216-1","data":"2026-12-16T13:49:30.109Z","status":"aguardando_aprovacao","categoria":"giro","duracao":41.708333,"gancho":"Até oito seleções da América do Sul na Copa.","titulo":"Seleção, Corinthians e Vasco no mercado | VARzeiro","cenas":4,"imagens":2,"minutos_producao":2,"trilha":"propria-documentario.mp3"}
 {"video_id":"V261216-1","data":"2026-12-16T13:49:30.112Z","status":"aprovado","titulo":"Seleção, Corinthians e Vasco no mercado | VARzeiro","duracao":41.708333,"edicao":"dia"}
+{"video_id":"V261216-1","data":"2026-12-16T13:49:55.145Z","status":"agendado","via":"buffer_api","rede":"youtube","publica_em":"2026-12-16T15:30:00.000Z","titulo":"Seleção, Corinthians e Vasco no mercado | VARzeiro"}
+{"video_id":"V261216-1","data":"2026-12-16T13:49:55.824Z","status":"agendado","via":"buffer_api","rede":"tiktok","publica_em":"2026-12-16T15:30:00.000Z","titulo":"Seleção, Corinthians e Vasco no mercado | VARzeiro"}
