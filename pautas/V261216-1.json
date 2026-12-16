@@ -1,7 +1,7 @@
 {
   "id": "V261216-1",
   "criada_em": "2026-12-16T13:31:41.573Z",
-  "status": "aprovada",
+  "status": "video_aprovado",
   "categoria": "giro",
   "edicao": {
     "nome": "dia",
@@ -610,6 +610,18 @@
     {
       "ts": "2026-12-16T13:38:53.386Z",
       "acao": "aprovada pelo agente revisor"
+    },
+    {
+      "ts": "2026-12-16T13:49:30.108Z",
+      "acao": "vídeo produzido"
+    },
+    {
+      "ts": "2026-12-16T13:49:30.112Z",
+      "acao": "vídeo aprovado"
+    },
+    {
+      "ts": "2026-12-16T13:49:30.114Z",
+      "acao": "vídeo aprovado pelo agente revisor"
     }
   ],
   "descartes_edicao": 0,
@@ -630,8 +642,62 @@
   "telegram_msg": 123,
   "mensagens": [
     122,
-    123
+    123,
+    125
   ],
   "aprovada_em": "2026-12-16T13:38:53.386Z",
-  "producao_pedida": "2026-12-16T13:38:53.386Z"
+  "producao_pedida": "2026-12-16T13:38:53.386Z",
+  "video": {
+    "produzido_em": "2026-12-16T13:49:30.108Z",
+    "duracao": 41.708333,
+    "tamanho_mb": 4.7,
+    "file_id": "BAACAgEAAxkDAAN9ayKW6cgS9fCRb8Hgj9CdjIjg8lcAAigHAALKXBFFO3Gdu86UrbA9BA",
+    "telegram_msg": 125,
+    "prompts": [
+      "world cup trophy stadium",
+      "soccer ball field"
+    ],
+    "minutos_producao": 2,
+    "voz": "Gemini (Puck)",
+    "trilha": {
+      "arquivo": "propria-documentario.mp3",
+      "id": "propria-documentario",
+      "titulo": "Documentário — piano de feltro e cordas, sem bateria forte (80 bpm)",
+      "autor": "Robô Jararaca (ferramentas/compor.py)",
+      "licenca": "própria",
+      "fonte": "composta por código, sem amostras de terceiros; copiada do Jararaca (mesmo dono)",
+      "adicionada_em": "2026-11-24T00:00:00.000Z"
+    },
+    "problemas": [],
+    "versao": 1,
+    "imagens": [
+      [
+        {
+          "id": "pixabayv:326739",
+          "banco": "video",
+          "credito": "Pixabay / Kanenori",
+          "ia": false,
+          "video": true,
+          "do_acervo": false
+        },
+        {
+          "id": "openverse:fe424622-d54f-4e7a-a22d-d5d4fb7a2b11",
+          "banco": "openverse",
+          "credito": "Markus Spiske / CC0",
+          "ia": false,
+          "video": false,
+          "do_acervo": false
+        }
+      ],
+      [],
+      [],
+      []
+    ],
+    "creditos": [
+      "Pixabay / Kanenori",
+      "Markus Spiske / CC0"
+    ],
+    "aprovado_em": "2026-12-16T13:49:30.112Z"
+  },
+  "revisor_agendar": "2026-12-16T13:49:30.114Z"
 }
