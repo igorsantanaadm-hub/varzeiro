@@ -1,7 +1,7 @@
 {
   "id": "V261217-1",
   "criada_em": "2026-12-17T13:37:12.105Z",
-  "status": "aprovada",
+  "status": "video_aprovado",
   "categoria": "giro",
   "edicao": {
     "nome": "dia",
@@ -513,6 +513,18 @@
     {
       "ts": "2026-12-17T13:51:15.666Z",
       "acao": "aprovada pelo agente revisor"
+    },
+    {
+      "ts": "2026-12-17T13:55:24.645Z",
+      "acao": "vídeo produzido"
+    },
+    {
+      "ts": "2026-12-17T13:55:24.647Z",
+      "acao": "vídeo aprovado"
+    },
+    {
+      "ts": "2026-12-17T13:55:24.649Z",
+      "acao": "vídeo aprovado pelo agente revisor"
     }
   ],
   "descartes_edicao": 0,
@@ -531,8 +543,53 @@
   "telegram_msg": 129,
   "mensagens": [
     128,
-    129
+    129,
+    131
   ],
   "aprovada_em": "2026-12-17T13:51:15.666Z",
-  "producao_pedida": "2026-12-17T13:51:15.666Z"
+  "producao_pedida": "2026-12-17T13:51:15.666Z",
+  "video": {
+    "produzido_em": "2026-12-17T13:55:24.645Z",
+    "duracao": 50.5,
+    "tamanho_mb": 4.5,
+    "file_id": "BAACAgEAAxkDAAODayPpzBKgY49UMkNBnED0tgesq2sAAkYIAAJigSBFPVXdZ5aE6Zs9BA",
+    "telegram_msg": 131,
+    "prompts": [
+      "soccer tactics whiteboard",
+      "soccer coach bench"
+    ],
+    "minutos_producao": 3.2,
+    "voz": "Gemini (Puck)",
+    "trilha": {
+      "arquivo": "propria-pulso.mp3",
+      "id": "propria-pulso",
+      "titulo": "Pulso — eletrônico, baixo pulsando, bumbo reto (110 bpm)",
+      "autor": "Robô Jararaca (ferramentas/compor.py)",
+      "licenca": "própria",
+      "fonte": "composta por código, sem amostras de terceiros; copiada do Jararaca (mesmo dono)",
+      "adicionada_em": "2026-11-24T00:00:00.000Z"
+    },
+    "problemas": [],
+    "versao": 1,
+    "imagens": [
+      [],
+      [],
+      [],
+      [
+        {
+          "id": "pixabayv:202749",
+          "banco": "video",
+          "credito": "Pixabay / Matthias_Groeneveld",
+          "ia": false,
+          "video": true,
+          "do_acervo": false
+        }
+      ]
+    ],
+    "creditos": [
+      "Pixabay / Matthias_Groeneveld"
+    ],
+    "aprovado_em": "2026-12-17T13:55:24.647Z"
+  },
+  "revisor_agendar": "2026-12-17T13:55:24.649Z"
 }
