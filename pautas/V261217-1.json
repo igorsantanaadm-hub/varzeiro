@@ -1,0 +1,538 @@
+{
+  "id": "V261217-1",
+  "criada_em": "2026-12-17T13:37:12.105Z",
+  "status": "aprovada",
+  "categoria": "giro",
+  "edicao": {
+    "nome": "dia",
+    "tipo": "giro",
+    "texto": "12:30",
+    "publicar_em": "2026-12-17T15:30:00.000Z"
+  },
+  "vence_em": "2026-12-17T23:37:12.105Z",
+  "tema": "Libertadores confirma os 47 classificados com oito times brasileiros · Jorginho, jogador do Flamengo, é suspenso por doping por quatro meses · Al-Ittihad anuncia a contratação do volante Fabinho · CBF garante permanência de Ancelotti e define valor de multa",
+  "noticias": [
+    {
+      "manchete": "Libertadores 2027 tem todos os 47 classificados definidos, com oito brasileiros",
+      "veiculo": "TV Prefeito",
+      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOamJIallNcGN2Umd6UHBvSGIzWDNCOXRQR1gtS0pMYUZfZ2t2VEIzdFN3b1dZQ0ZJdDNnQk5sZkFodXUwek9BSjlfSS1vSnk5OVpicnN1aEszLXpwa1Buck1NZGxyS3plZ1BROFdwdExwSXRGemo2M3Y2RTRfMm1YNmpqRFROQXZScENPcERlOW1hSWdIZlowVlN0MEtmLWU3NXF3Mg?oc=5",
+      "assunto": "Libertadores confirma os 47 classificados com oito times brasileiros",
+      "editoria": "copas",
+      "nota": 9,
+      "violencia": false,
+      "checagem": {
+        "afirmacoes": [
+          {
+            "texto": "A Libertadores 2027 tem todos os 47 classificados definidos.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2,
+              3,
+              4
+            ],
+            "independentes": 4,
+            "oficial": false,
+            "veiculos": [
+              "noataque.com.br",
+              "Estadão",
+              "UOL",
+              "tvprefeito.com"
+            ],
+            "reconhecidos": 2
+          },
+          {
+            "texto": "A competição conta com a confirmação de Everton do Chile e América de Cali da Colômbia para fechar os participantes.",
+            "status": "FONTE ÚNICA",
+            "fontes": [
+              1
+            ],
+            "independentes": 1,
+            "oficial": false,
+            "veiculos": [
+              "noataque.com.br"
+            ],
+            "reconhecidos": 0
+          }
+        ],
+        "fato_central": "A Libertadores 2027 tem todos os 47 classificados definidos, com a confirmação dos últimos participantes.",
+        "ressalvas": "A menção específica aos oito clubes brasileiros presente na manchete não é detalhada no corpo das matérias fornecidas, embora conste em títulos de outras fontes.",
+        "lados": "",
+        "data_do_fato": "17/12/2026",
+        "veredito": "PASSA",
+        "motivo": "O fato central está confirmado pelas matérias recentes de 17/12/2026.",
+        "ajustes": []
+      },
+      "fontes": [
+        {
+          "n": 1,
+          "titulo": "Libertadores 2027: Cruzeiro conhece os possíveis adversários; veja todos os classificados",
+          "url": "https://noataque.com.br/noticia/2026/12/17/libertadores-2027-cruzeiro-conhece-os-possiveis-adversarios-veja-todos-os-classificados",
+          "dominio": "noataque.com.br",
+          "data": "Thu, 17 Dec 2026 11:00:00 GMT",
+          "trecho": "Com a confirmação de Everton, do Chile, e América de Cali, da Colômbia, competição tem todos os 47 participantes conhecidos.",
+          "completo": "",
+          "manchete": false
+        },
+        {
+          "n": 2,
+          "titulo": "Libertadores 2027: veja os clubes classificados por fase e quando será o sorteio",
+          "url": "https://www.estadao.com.br/esportes/futebol/libertadores-2027-veja-clubes-classificados-por-fase-e-quando-sera-sorteio-npres",
+          "dominio": "estadao.com.br",
+          "data": "Thu, 17 Dec 2026 02:00:00 GMT",
+          "trecho": "Serão 47 postulantes ao título do maior torneio das Américas, que vale vaga na Copa Intercontinental, Recopa e no Mundial de Clubes de 2029.",
+          "completo": "",
+          "manchete": false
+        },
+        {
+          "n": 3,
+          "titulo": "Libertadores 2027 tem todos os 47 times classificados definidos; veja",
+          "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPaTAtdjF3X0tPcnRxQnR0NHB0UUJwdUtwWmUxaTg0a0VLWEQzVW5HR0pRcnNVY3dPQXlSYldjNWdpVzFibVFMY19sV1ZlNWpvUGJPRUsyNzQteXZxeHJESUhscWdHNFJxY2lQaGFNVW9iakxZalVPeGsxYXdTZUpJbExNaFpsN29EZDlFWlZ0Z0tJc1Fzc25HWV83akswTHFTNHJDSEFfU08zRTdnWXJVZWxPX1Zhd1p2b3N1LUNCVTlXZkVPQllRT0ZpMU9jMURZNVN6UGZZWQ?oc=5",
+          "dominio": "uol.com.br",
+          "data": "2026-12-17",
+          "trecho": "Libertadores 2027 tem todos os 47 times classificados definidos; veja",
+          "completo": "",
+          "manchete": true
+        },
+        {
+          "n": 4,
+          "titulo": "Libertadores 2027 tem todos os 47 classificados definidos, com oito brasileiros",
+          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOamJIallNcGN2Umd6UHBvSGIzWDNCOXRQR1gtS0pMYUZfZ2t2VEIzdFN3b1dZQ0ZJdDNnQk5sZkFodXUwek9BSjlfSS1vSnk5OVpicnN1aEszLXpwa1Buck1NZGxyS3plZ1BROFdwdExwSXRGemo2M3Y2RTRfMm1YNmpqRFROQXZScENPcERlOW1hSWdIZlowVlN0MEtmLWU3NXF3Mg?oc=5",
+          "dominio": "tvprefeito.com",
+          "data": "2026-12-17",
+          "trecho": "Libertadores 2027 tem todos os 47 classificados definidos, com oito brasileiros",
+          "completo": "",
+          "manchete": true
+        },
+        {
+          "n": 5,
+          "titulo": "Libertadores 2027 chega a 46 classificados e terá oito clubes brasileiros",
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOVmVCbzBVYVpTRzdhX1J3LUo5eGFlTHZTN1VHU2p0TXFoanptTHhLOEVmSXhYczJYNG1jVW5pNDlYOVRKRHZ4Z3Jwblh4S3c0dDhzU25rNjlIc3JsNThKVFFOU3NnZllGS1p1RzdfOG5SYkpBSDlVYUh5YlJfNjE1LTZOaUhZdWRLQ1ZhNXVpa1dkTzdIQTd3dHVYdktNd29v?oc=5",
+          "dominio": "amazonas1.com.br",
+          "data": "2026-12-15",
+          "trecho": "Libertadores 2027 chega a 46 classificados e terá oito clubes brasileiros",
+          "completo": "",
+          "manchete": true
+        },
+        {
+          "n": 6,
+          "titulo": "Libertadores 2027 tem 45 times definidos e restam duas vagas; veja cenários",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNZFJpSTJQdU1VTjB3Z29abzluT3V6SWUyRHptamlMT1hfQlIxSXR2STBmQVhBc2U0WkNQVGxlZGp4a25xMklCZkpxb1pSZC1GLVBvUm9PUmFzLVB6NDE5d3hlRlFtdWtpNV80bG9NSnVsTjhCakdDUGFvOW9GNGVvbEFBTjBuMWc3SmNiTEhUMm9xamdvMmtlMVlDclpubEFyV3JkMWRIcjhIQVQ1MXJXUGpCckk?oc=5",
+          "dominio": "agazeta.com.br",
+          "data": "2026-12-15",
+          "trecho": "Libertadores 2027 tem 45 times definidos e restam duas vagas; veja cenários",
+          "completo": "",
+          "manchete": true
+        }
+      ],
+      "n": 1
+    },
+    {
+      "manchete": "Jorginho, do Flamengo, é suspenso por 4 meses após cair no antidoping",
+      "veiculo": "A Tribuna RJ",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQOUt4bFFaSTRsU3lKSWNWQ1NLeFlLMlQtZUhwMGstbDZ4TGtfdW9GY0c5ZXV4dzhzQl81VFo4T3Zua2JCcEFYSEpUSFpXZnZockZqbk1VSUNOUmhUek9CYzJaY1dNMzNpV3VpQVJ6UWUtSXAzdTlud0lCb2tQMUxvTnJjelBBbHZvNkFuTTNHOFRyRlUwV1V2ZWJxRy03bFB4TVBjRFRSZG0?oc=5",
+      "assunto": "Jorginho, jogador do Flamengo, é suspenso por doping por quatro meses",
+      "editoria": "mercado da bola",
+      "nota": 8,
+      "violencia": false,
+      "checagem": {
+        "afirmacoes": [
+          {
+            "texto": "Jorginho, jogador do Flamengo, foi punido com quatro meses de suspensão após teste positivo em exame antidoping.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2,
+              3
+            ],
+            "independentes": 3,
+            "oficial": false,
+            "veiculos": [
+              "ge",
+              "UOL",
+              "Estadão"
+            ],
+            "reconhecidos": 3
+          },
+          {
+            "texto": "A punição foi aplicada pelo tribunal da Conmebol.",
+            "status": "FONTE ÚNICA",
+            "fontes": [
+              2
+            ],
+            "independentes": 1,
+            "oficial": false,
+            "veiculos": [
+              "UOL"
+            ],
+            "reconhecidos": 1
+          },
+          {
+            "texto": "Durante o tempo de suspensão, o atleta não poderá treinar no CT Ninho do Urubu e terá que manter a forma física por conta própria.",
+            "status": "FONTE ÚNICA",
+            "fontes": [
+              3
+            ],
+            "independentes": 1,
+            "oficial": false,
+            "veiculos": [
+              "Estadão"
+            ],
+            "reconhecidos": 1
+          }
+        ],
+        "fato_central": "O volante Jorginho, do Flamengo, foi punido com quatro meses de suspensão devido a um teste positivo em exame antidoping.",
+        "ressalvas": "Detalhes sobre a entidade que aplicou a pena e as restrições de treino constam em fontes únicas.",
+        "lados": "",
+        "data_do_fato": "16/12/2026",
+        "veredito": "PASSA",
+        "motivo": "O fato central está amplamente confirmado pelas matérias fornecidas e a data é recente.",
+        "ajustes": []
+      },
+      "fontes": [
+        {
+          "n": 1,
+          "titulo": "Jorginho, do Flamengo, é punido com quatro meses de suspensão por teste positivo em exame antidoping",
+          "url": "https://ge.globo.com/futebol/times/flamengo/noticia/2026/12/16/jorginho-do-flamengo-e-punido-com-quatro-meses-de-suspensao-por-teste-positivo-em-exame-antidoping.ghtml",
+          "dominio": "ge.globo.com",
+          "data": "Wed, 16 Dec 2026 21:00:00 GMT",
+          "trecho": "Volante vira desfalque na Supercopa, Carioca e no início do Brasileirão; decisão ainda cabe recurso A Comissão Disciplinar da Conmebol encerrou nesta quarta-feira o julgamento do caso Jorginho, que testou positivo no exame antidoping por uso de diurético. O volante rubro-negro, que corria risco de suspensão de até quatro anos, em caso de ingestão intencional da substância, ou até dois anos se conseguisse comprovar que não teve culpa, foi punido com quatro meses. Ainda cabe recurso tanto do jogador quanto da Agência Mundial Antidoping (WADA), se o órgão achar que a punição foi branda. [...] A notícia foi divulgada primeiro pelo site \"UOL\" e confirmada pelo ge. A decisão tem efeito imediato e vale para todas as competições. Jorginho também não pode frequentar o Ninho do Urubu, sendo liberado a voltar aos treinos apenas um mês antes do fim da punição. O Flamengo ainda avalia se vai entrar c",
+          "completo": "Pular para o conteúdo MENU TIMES Série A ![Image 1: Tottenham](https://ge.globo.com/pr/futebol/times/athletico-pr/ \"Athletico-PR\") ![Image 2: Tottenham](https://ge.globo.com/futebol/times/atletico-mg/ \"Atlético-MG\") ![Image 3: Tottenham](https://ge.globo.com/ba/futebol/times/bahia/ \"Bahia\") ![Image 4: Tottenham](https://ge.globo.com/sp/vale-do-paraiba-regiao/futebol/times/bragantino/ \"Bragantino\") ![Image 5: Tottenham](https://ge.globo.com/futebol/times/corinthians/ \"Corinthians\") ![Image 6: Tottenham](https://ge.globo.com/pr/futebol/times/coritiba/ \"Coritiba\") ![Image 7: Tottenham](https://ge.globo.com/futebol/times/cruzeiro/ \"Cruzeiro\") ![Image 8: Tottenham](https://ge.globo.com/futebol/times/flamengo/ \"Flamengo\") ![Image 9: Tottenham](https://ge.globo.com/futebol/times/fluminense/ \"Fluminense\") ![Image 10: Tottenham](https://ge.globo.com/ce/futebol/times/fortaleza/ \"Fortaleza\") ![Image 11: Tottenham](https://ge.globo.com/rs/futebol/times/gremio/ \"Grêmio\") ![Image 12: Tottenham](https://ge.globo.com/rs/futebol/times/juventude/ \"Juventude\") ![Image 13: Tottenham](https://ge.globo.com/sp/tem-esporte/futebol/times/mirassol/ \"Mirassol\") ![Image 14: Tottenham](https://ge.globo.com/sp/tem-esporte/futebol/times/novorizontino/ \"Novorizontino\") ![Image 15: Tottenham](https://ge.globo.com/futebol/times/palmeiras/ \"Palmeiras\") ![Image 16: Tottenham](https://ge.globo.com/sp/santos-e-regiao/futebol/times/santos/ \"Santos\") ![Image 17: Tottenham](https://ge.globo.com/futebol/times/sao-paulo/ \"São Paulo\") ![Image 18: Tottenham](https://ge.globo.com/futebol/times/vasco/ \"Vasco\") ![Image 19: Tottenham](https://ge.globo.com/go/futebol/times/vila-nova/ \"Vila Nova\") ![Image 20: Tottenham](https://ge.globo.com/ba/futebol/times/vitoria/ \"Vitória\") Série B ![Image 21: Tottenham](https://ge.globo.com/mg/zona-da-mata-centro-oeste/futebol/times/athletic-club/ \"Athletic Club\") ![Image 22: Tottenham](https://ge.globo.com/go/futebol/times/atletico-go/ \"Atlético-GO\") ![Image 23: Tottenham](https://ge.globo.com/futebol/times/botafogo/ \"Botafogo\") ![Image 24: Tottenham](https://ge.globo.com/sp/ribeirao-preto-e-regiao/futebol/times/botafogo-sp/ \"Botafogo-SP\") ![Image 25: Tottenham](https://ge.globo.com/ce/futebol/times/ceara/ \"Ceará\") ![Image 26: Tottenham](https://ge.globo.com/sc/futebol/times/chapecoense/ \"Chapecoense\") ![Image 27: Tottenham](https://ge.globo.com/al/futebol/times/crb/ \"CRB\") ![Image 28: Tottenham](https://ge.globo.com/sc/futebol/times/criciuma/ \"Criciúma\") ![Image 29: Tottenham](https://ge.globo.com/mt/futebol/times/cuiaba/ \"Cuiabá\") ![Image 30: Tottenham](https://ge.globo.com/sp/ribeirao-preto-e-regiao/futebol/times/ferroviaria/ \"Ferroviária\") ![Image 31: Tottenham](https://ge.globo.com/go/futebol/times/goias/ \"Goiás\") ![Image 32: Tottenham](https://ge.globo.com/rs/futebol/times/internacional/ \"Internacional\") ![Image 33: Tottenham](https://ge.globo.com/sp/campinas-e-regiao/futebol/times/inter-de-limeira/ \"Inter de Limeira\") ![Image 34: Tottenham](https://ge.globo.com/pr/futebol/times/maringa \"Maringá\") ![Image 35: Tottenham](https://ge.globo.com/pe/futebol/times/nautico/ \"Náutico\") ![Image 36: Tottenham](https://ge.globo.com/pr/futebol/times/operario-pr/ \"Operário-PR\") ![Image 37: Tottenham](https://ge.globo.com/pa/futebol/times/remo/ \"Remo\") ![Image 38: Tottenham](https://ge.globo.com/pe/futebol/times/santa-cruz/ \"Santa Cruz\") ![Image 39: Tottenham](https://ge.globo.com/sp/futebol/times/sao-bernardo \"São Bernardo\") ![Image 40: Tottenham](https://ge.globo.com/pe/futebol/times/sport/ \"Sport\") Europa ![Image 41: Tottenham](https://ge.globo.com/futebol/futebol-internacional/futebol-ingles/times/arsenal/ \"Arsenal\") ![Image 42: Tottenham](https://ge.globo.com/equipe/futebol/futebol-internacional/futebol-ingles/aston-villa.html \"Aston Villa\") ![Image 43: Tottenham](https://ge.globo.com/futebol/futebol-internacional/futebol-espanhol/times/atletico-de-madrid/ \"Atlético de Madrid\") ![Image 44: Tottenham](https://ge.globo.com/futebol/futebol-internacional/futebol-espanhol/times/barcelona/ \"Barcelona\") ![Image 45: Tottenham](https://ge.globo.com/futebol/futebol-internacional/futebol-alemao/times/bayern-de-munique/ \"Bayern de Munique\") ![Image 46: Tottenham](https://ge.globo.com/futebol/futebol-internacional/futebol-alemao/times/borussia-dortmund/ \"Borussia Dortmund\") ![Image 47: Tottenham](https://ge.globo.com/futebol/futebol-internacional/futebol-ingles/times/chelsea/ \"Chelsea\") ![Image 48: Tottenham](https://ge.globo.com/futebol/futebol-internacional/futebol-italiano/times/internazionale/ \"Internazionale\") ![Image 49: Tottenham](https://ge.globo.com/futebol/futebol-internacional/futebol-italiano/times/juventus/ \"Juventus\") ![Image 50: Tottenham](https://ge.globo.com/futebol/futebol-internacional/futebol-ingles/times/liverpool/ \"Liverpool\") ![Image 51: Tottenham](https://ge.globo.com/futebol/futebol-internacional/futebol-ingles/times/manchester-city/ \"Manchester City\") ![Image 52: Tottenham](https://ge.globo.com/futebol/futebol",
+          "manchete": false
+        },
+        {
+          "n": 2,
+          "titulo": "Jorginho, do Flamengo, pega quatro meses de suspensão em caso de ...",
+          "url": "https://www.uol.com.br/esporte/futebol/ultimas-noticias/2026/12/16/jorginho-do-flamengo-pega-quatro-meses-de-suspensao-em-caso-de-doping.ghtm",
+          "dominio": "uol.com.br",
+          "data": "Wed, 16 Dec 2026 21:00:00 GMT",
+          "trecho": "O volante Jorginho, do Flamengo, foi punido com quatro meses de suspensão pelo tribunal da Conmebol. A punição se dá em um processo por doping.",
+          "completo": "",
+          "manchete": false
+        },
+        {
+          "n": 3,
+          "titulo": "Jorginho é suspenso por doping e desfalca Flamengo na Supercopa ...",
+          "url": "https://www.estadao.com.br/esportes/futebol/jorginho-flamengo-suspenso-doping-desfalca-supercopa-rei-palmeiras-npres",
+          "dominio": "estadao.com.br",
+          "data": "Wed, 16 Dec 2026 22:00:00 GMT",
+          "trecho": "Durante o tempo de suspensão, o meio-campista não poderá nem treinar no CT Ninho do Urubu e terá que manter a forma física durante três meses por conta própria.",
+          "completo": "",
+          "manchete": false
+        }
+      ],
+      "n": 2
+    },
+    {
+      "manchete": "Reforço! Fabinho é anunciado pelo Al-Ittihad e jogará ao lado de Benzema e Romarinho; veja",
+      "veiculo": "Gazeta Esportiva",
+      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNSXlMWGQ2N3U5TXVDLWlUd19iTnc5SXVwMUxTa3E5ajJpLUNDSXdUdjdaWkpBM3U1Y29SMHN2aGFqa0daaDZGM09Nc3h6RGl0RzNEZXhCbUpyY1ZGZ2xHUk9vWU1Zb3htcG1EemFSZnhXdVJpcjByTkhiM2dHd1hiV3puVTUzRTZqMlJRaGxKdERQdzZ4M29aWGxrcHRONUw2aGIzMjhSOTBlRFhrN2F4akwwdTZuaFloSzlUaWVFSldYLW94cGtON0lTUmXSAcwBQVVfeXFMTUl5TFhkNjd1OU11Qy1pVHdfYk53OUl1cDFMU2txOWoyaS1DQ0l3VHY3WlpKQTN1NWNvUjBzdmhhamtHWmg2RjNPTXN4ekRpdEczRGV4Qm1KcmNWRmdsR1JPb1lNWW94bXBtRHphUmZ4V3VSaXIwck5IYjNnR3dYYld6blU1M0U2ajJSUWhsSnREUHc2eDNvWlhsa3B0TjVMNmhiMzI4UjkwZURYazdheGpMMHU2bmhZaEs5VGllRUpXWC1veHBrTjdJU1Jl?oc=5",
+      "assunto": "Al-Ittihad anuncia a contratação do volante Fabinho",
+      "editoria": "mercado da bola",
+      "nota": 8,
+      "violencia": false,
+      "checagem": {
+        "afirmacoes": [
+          {
+            "texto": "O volante Fabinho assinou contrato de quatro anos e foi anunciado como reforço do Al-Ittihad.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2
+            ],
+            "independentes": 2,
+            "oficial": false,
+            "veiculos": [
+              "itatiaia.com.br",
+              "gazetaesportiva.com"
+            ],
+            "reconhecidos": 1
+          },
+          {
+            "texto": "Fabinho jogará ao lado de Benzema e Romarinho no clube saudita.",
+            "status": "FONTE ÚNICA",
+            "fontes": [
+              2
+            ],
+            "independentes": 1,
+            "oficial": false,
+            "veiculos": [
+              "gazetaesportiva.com"
+            ],
+            "reconhecidos": 1
+          }
+        ],
+        "fato_central": "O volante Fabinho assinou contrato de quatro anos com o Al-Ittihad e foi anunciado pelo clube.",
+        "ressalvas": "Apesar do anúncio e contrato assinado, uma das matérias aponta que questões envolvendo cachorros do jogador podem impedir sua transferência.",
+        "lados": "",
+        "data_do_fato": "17/12/2026",
+        "veredito": "PASSA",
+        "motivo": "O fato central do anúncio e assinatura de contrato está confirmado por mais de uma matéria na data de hoje.",
+        "ajustes": []
+      },
+      "fontes": [
+        {
+          "n": 1,
+          "titulo": "Últimas Notícias de Mercado da Bola(Página 95)",
+          "url": "https://www.itatiaia.com.br/esportes/futebol/mercado-da-bola/pagina/95",
+          "dominio": "itatiaia.com.br",
+          "data": "Thu, 17 Dec 2026 00:00:00 GMT",
+          "trecho": "Cachorros podem impedir a transferência de jogador brasileiro para a Arábia; entenda. Fabinho assinou um contrato de quatro anos com o Al-Ittihad, atual campeão",
+          "completo": "",
+          "manchete": false
+        },
+        {
+          "n": 2,
+          "titulo": "Reforço! Fabinho é anunciado pelo Al-Ittihad e jogará ao lado de Benzema e Romarinho; veja",
+          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNSXlMWGQ2N3U5TXVDLWlUd19iTnc5SXVwMUxTa3E5ajJpLUNDSXdUdjdaWkpBM3U1Y29SMHN2aGFqa0daaDZGM09Nc3h6RGl0RzNEZXhCbUpyY1ZGZ2xHUk9vWU1Zb3htcG1EemFSZnhXdVJpcjByTkhiM2dHd1hiV3puVTUzRTZqMlJRaGxKdERQdzZ4M29aWGxrcHRONUw2aGIzMjhSOTBlRFhrN2F4akwwdTZuaFloSzlUaWVFSldYLW94cGtON0lTUmXSAcwBQVVfeXFMTUl5TFhkNjd1OU11Qy1pVHdfYk53OUl1cDFMU2txOWoyaS1DQ0l3VHY3WlpKQTN1NWNvUjBzdmhhamtHWmg2RjNPTXN4ekRpdEczRGV4Qm1KcmNWRmdsR1JPb1lNWW94bXBtRHphUmZ4V3VSaXIwck5IYjNnR3dYYld6blU1M0U2ajJSUWhsSnREUHc2eDNvWlhsa3B0TjVMNmhiMzI4UjkwZURYazdheGpMMHU2bmhZaEs5VGllRUpXWC1veHBrTjdJU1Jl?oc=5",
+          "dominio": "gazetaesportiva.com",
+          "data": "2026-12-17",
+          "trecho": "Reforço! Fabinho é anunciado pelo Al-Ittihad e jogará ao lado de Benzema e Romarinho; veja",
+          "completo": "",
+          "manchete": true
+        }
+      ],
+      "n": 3
+    },
+    {
+      "manchete": "CBF passa confiança para Ancelotti e dá tempo até a Copa América; veja valor de multa rescisória",
+      "veiculo": "ge",
+      "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxQTU5zOE8xMXBrYURfek00clJCb2lmcHl3THh1bWNfNmVVMTBaelY1aXNoRnhDS3NydXMtbU1LYUhZSHo4a2l1UEY2SHp6by1VcENWNnlyb1Jza01BN3IyQ2Zac2R5T1NnOC1DZWZNQ3IxanlZMnU3NXhBQTNYSURlcmhmaGJiRzdtZThETUZ3S1JORDlGeFNUeEVWMVRxT2ZmR0ZJRmdmbWxGVW5YMThqSGstZzNzNkN6Y25iRGd6RmZqUGtmcDljTjhkVmk5cTEtYkp2WVRSSXhvdXBSak5jRHNTSG9mZDJjc2FFdmNYM2M5OUQ4dHhJUkw5VF8?oc=5",
+      "assunto": "CBF garante permanência de Ancelotti e define valor de multa",
+      "editoria": "seleção",
+      "nota": 7,
+      "violencia": false,
+      "checagem": {
+        "afirmacoes": [
+          {
+            "texto": "A CBF mantém confiança em Carlo Ancelotti e define prazo e avaliação até a Copa América.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2,
+              3,
+              4
+            ],
+            "independentes": 4,
+            "oficial": false,
+            "veiculos": [
+              "Terra",
+              "ge",
+              "bahiaeconomica.com.br",
+              "bnewssaopaulo.com.br"
+            ],
+            "reconhecidos": 2
+          },
+          {
+            "texto": "Há um valor de multa rescisória definido.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2,
+              3
+            ],
+            "independentes": 3,
+            "oficial": false,
+            "veiculos": [
+              "Terra",
+              "ge",
+              "bahiaeconomica.com.br"
+            ],
+            "reconhecidos": 2
+          }
+        ],
+        "fato_central": "A CBF passa confiança para o técnico Carlo Ancelotti, mantendo o trabalho avaliado até a Copa América.",
+        "ressalvas": "O texto da matéria principal não detalha o valor exato da multa rescisória apesar de citá-la.",
+        "lados": "",
+        "data_do_fato": "17/12/2026",
+        "veredito": "PASSA",
+        "motivo": "O fato central está amplamente confirmado pelas matérias recentes do dia 17/12/2026.",
+        "ajustes": []
+      },
+      "fontes": [
+        {
+          "n": 1,
+          "titulo": "Cai antes da Copa? Jornalista aponta momento em que Ancelotti será reavaliado e sua multa rescisória",
+          "url": "https://www.terra.com.br/esportes/brasil/cai-antes-da-copa-jornalista-aponta-momento-em-que-ancelotti-sera-reavaliado-e-sua-multa-rescisoria,20948aca8bdedecef0eb7e9dc9b35cc6nyto926c.html",
+          "dominio": "terra.com.br",
+          "data": "Thu, 17 Dec 2026 12:00:00 GMT",
+          "trecho": "Carlo Ancelotti segue prestigiado pela direção da Confederação Brasileira de Futebol (CBF), mas a confiança no trabalho do italiano não significa ausência",
+          "completo": "",
+          "manchete": false
+        },
+        {
+          "n": 2,
+          "titulo": "CBF passa confiança para Ancelotti e dá tempo até a Copa América; veja valor de multa rescisória",
+          "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxQTU5zOE8xMXBrYURfek00clJCb2lmcHl3THh1bWNfNmVVMTBaelY1aXNoRnhDS3NydXMtbU1LYUhZSHo4a2l1UEY2SHp6by1VcENWNnlyb1Jza01BN3IyQ2Zac2R5T1NnOC1DZWZNQ3IxanlZMnU3NXhBQTNYSURlcmhmaGJiRzdtZThETUZ3S1JORDlGeFNUeEVWMVRxT2ZmR0ZJRmdmbWxGVW5YMThqSGstZzNzNkN6Y25iRGd6RmZqUGtmcDljTjhkVmk5cTEtYkp2WVRSSXhvdXBSak5jRHNTSG9mZDJjc2FFdmNYM2M5OUQ4dHhJUkw5VF8?oc=5",
+          "dominio": "ge.globo.com",
+          "data": "2026-12-17",
+          "trecho": "CBF passa confiança para Ancelotti e dá tempo até a Copa América; veja valor de multa rescisória",
+          "completo": "",
+          "manchete": true
+        },
+        {
+          "n": 3,
+          "titulo": "ANCELOTTI SEGUE PRESTIGIADO NA CBF; VEJA VALOR DA MULTA RESCISÓRIA",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxObkxMaDk5RTgybWdmM3RMS3RlSGRSMVR1ZEM0bXRVbEU4MFBDXy10akw1eXNZOVVOenRiVXFNZXdrSWJldHZ5aVdzMEpWMmJmU3ZMVTQxbmFJcXduRkItQnQ2a1JKVG14aVViWWM4NFU0Y3JTWWtqN2lPbG9VaW93a3BFTUdrdklQNjllWFJpejBzUjJmOGFTV1ExQV92SHR4bHNWM2pPT256bk1NcjFN?oc=5",
+          "dominio": "bahiaeconomica.com.br",
+          "data": "2026-12-17",
+          "trecho": "ANCELOTTI SEGUE PRESTIGIADO NA CBF; VEJA VALOR DA MULTA RESCISÓRIA",
+          "completo": "",
+          "manchete": true
+        },
+        {
+          "n": 4,
+          "titulo": "CBF mantém confiança em Ancelotti e define prazo até a Copa América",
+          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNVTByMXdCREowd3FWMXRDejhZbDRWVWRKQWxSeHNBRERSUmZIdGxZWFo4dWRIUWcwd3pPLXItXzhYaVJFU2hDU043d1lfTzliNFE2ZHRHTzFLYjFLNXV2UHhucDltSUtySU1SV3NmM0dZYTl2cTlDMDhoUzJQRnpuOWpuZEM3dTdobExaamcyWjJ2U3VRYXpYZ1psMF9VTTZjTU9lN0FfYlN2N3M0VGd5clNiM2EzcVRHZjlGWmZ0TVbSAcYBQVVfeXFMTVNOcjlWaFlPUHN5UTFWV0d0eXhZVzEzRl91aUJram50SzRWTUtsMWpLZjI1UWhNQWZ2MmJKY1dkeWxQeW1rOW5EMzF2RG8xaXZCWE5BVWduSUxpWngtYmI5Q3FIenRHc2tvbnp5OXFNWmtfdTVuYzUtb21ZSHpIQ2JpLVBEN1JaV2lMc1k1UkRSYzBmMlRoU1ctcEc3RVBZclF6ZF9JeW5UdGhVYk5pdDlBaFB1WlhIQlJBdlJxT3BUV0NfUXJ3?oc=5",
+          "dominio": "bnewssaopaulo.com.br",
+          "data": "2026-12-17",
+          "trecho": "CBF mantém confiança em Ancelotti e define prazo até a Copa América",
+          "completo": "",
+          "manchete": true
+        }
+      ],
+      "n": 4
+    }
+  ],
+  "noticias_fora": [],
+  "roteiro": {
+    "gancho_fala": "Libertadores tem todos os quarenta e sete times definidos.",
+    "gancho_tela": "Libertadores: 47 times definidos",
+    "cenas": [
+      {
+        "noticia": 1,
+        "fala": "A Libertadores de dois mil e vinte e sete definiu todos os quarenta e sete classificados. A lista de participantes tá completa pra busca pela América.",
+        "tela": "Libertadores 2027: 47 classificados definidos",
+        "editoria": "copas",
+        "destaque": "47 times",
+        "imagens": [
+          "libertadores trophy soccer",
+          "stadium floodlights night"
+        ],
+        "imagem_ia": "a generic soccer stadium stands filled with fans under bright lights at night",
+        "modelo": "titulo",
+        "nome": "Libertadores 2027",
+        "para": "47 classificados",
+        "imagem_prompt": "libertadores trophy soccer",
+        "contexto": "",
+        "carimbo": "CAMPEÃO",
+        "de": "",
+        "liga": "",
+        "itens": [],
+        "detalhes": []
+      },
+      {
+        "noticia": 2,
+        "fala": "No mercado da bola, punição pesada. O volante Jorginho, do Flamengo, pegou quatro meses de suspensão após testar positivo em exame antidoping.",
+        "tela": "Jorginho suspenso por 4 meses",
+        "editoria": "mercado da bola",
+        "destaque": "4 meses",
+        "imagens": [
+          "soccer referee red card",
+          "soccer player sitting pitch"
+        ],
+        "imagem_ia": "a referee holding up a card on a soccer pitch seen from behind",
+        "modelo": "suspensao",
+        "nome": "Jorginho",
+        "para": "Flamengo",
+        "imagem_prompt": "soccer referee red card",
+        "contexto": "",
+        "carimbo": "SUSPENSO",
+        "de": "",
+        "liga": "",
+        "itens": [],
+        "detalhes": []
+      },
+      {
+        "noticia": 3,
+        "fala": "E tem reforço na Arábia. O volante Fabinho assinou contrato de quatro anos e foi anunciado oficialmente pelo Al-Ittihad.",
+        "tela": "Fabinho anunciado no Al-Ittihad",
+        "editoria": "mercado da bola",
+        "destaque": "4 anos",
+        "imagens": [
+          "soccer ball stadium field",
+          "football locker room"
+        ],
+        "imagem_ia": "a classic soccer ball resting on the grass of an empty stadium",
+        "modelo": "contratacao",
+        "nome": "Fabinho",
+        "para": "Al-Ittihad",
+        "imagem_prompt": "soccer ball stadium field",
+        "contexto": "",
+        "carimbo": "ACERTADO",
+        "de": "",
+        "liga": "",
+        "itens": [],
+        "detalhes": []
+      },
+      {
+        "noticia": 4,
+        "fala": "Na Seleção Brasileira, respaldo mantido. A CBF confirmou confiança no técnico Carlo Ancelotti e definiu que o trabalho será avaliado até a Copa América.",
+        "tela": "CBF mantém confiança em Ancelotti",
+        "editoria": "seleção",
+        "destaque": "Copa América",
+        "imagens": [
+          "soccer tactics whiteboard",
+          "soccer coach bench"
+        ],
+        "imagem_ia": "a tactical strategy whiteboard inside a soccer locker room",
+        "modelo": "",
+        "imagem_prompt": "soccer tactics whiteboard",
+        "contexto": ""
+      }
+    ],
+    "titulo": "Libertadores 2027: classificados definidos | VARzeiro",
+    "descricao": "Confira os 47 times definidos para a Libertadores 2027, a punição de Jorginho por antidoping e o futuro de Ancelotti na Seleção.",
+    "pergunta": "Quem vai ser o campeão da Libertadores 2027? 👇",
+    "hashtags": [
+      "libertadores",
+      "flamengo",
+      "futebol",
+      "selecaobrasileira"
+    ],
+    "cartao_avisos": [],
+    "fechamento_fala": "Esse foi o giro da bola do VARzeiro. Amanhã tem mais: segue o canal.",
+    "fechamento_tela": "Amanhã tem *mais*",
+    "serie": "Giro da bola"
+  },
+  "duracao_estimada": 47,
+  "alertas": [],
+  "historico": [
+    {
+      "ts": "2026-12-17T13:37:12.105Z",
+      "acao": "criada"
+    },
+    {
+      "ts": "2026-12-17T13:51:13.325Z",
+      "acao": "revisor: aprovar"
+    },
+    {
+      "ts": "2026-12-17T13:51:15.666Z",
+      "acao": "aprovada"
+    },
+    {
+      "ts": "2026-12-17T13:51:15.666Z",
+      "acao": "aprovada pelo agente revisor"
+    }
+  ],
+  "descartes_edicao": 0,
+  "revisor": {
+    "modo": "sozinho",
+    "problemas": [],
+    "decisao": "aprovar",
+    "motivos": [],
+    "avisos": [],
+    "tentativas": 0,
+    "passos": [
+      "aprovar"
+    ],
+    "em": "2026-12-17T13:51:13.325Z"
+  },
+  "telegram_msg": 129,
+  "mensagens": [
+    128,
+    129
+  ],
+  "aprovada_em": "2026-12-17T13:51:15.666Z",
+  "producao_pedida": "2026-12-17T13:51:15.666Z"
+}
