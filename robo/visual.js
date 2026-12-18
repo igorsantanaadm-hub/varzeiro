@@ -34,6 +34,8 @@ const ICONES = {
   estrela: '<svg viewBox="0 0 100 100" fill="currentColor"><path d="M50 8l12 27 29 3-22 20 7 29-26-15-26 15 7-29-22-20 29-3z"/></svg>',
   relogio: '<svg viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="6" stroke-linecap="round"><circle cx="50" cy="54" r="36"/><path d="M50 32v22l14 10M40 10h20"/></svg>',
   pessoas: '<svg viewBox="0 0 100 100" fill="currentColor"><circle cx="34" cy="34" r="13"/><circle cx="68" cy="34" r="13"/><path d="M10 84c0-18 11-30 24-30s24 12 24 30zM44 84c2-17 12-30 24-30 13 0 24 12 24 30z"/></svg>',
+  // 18/12/2026: cartão de reserva do futebol (nenhuma imagem passou na conferência ou o editor tirou a imagem)
+  bola: '<svg viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="5" stroke-linejoin="round"><circle cx="50" cy="50" r="38"/><path d="M50 34l15 11-6 18H41l-6-18z" fill="currentColor"/><path d="M50 34V12M65 45l20-7M59 63l12 18M41 63L29 81M35 45l-20-7"/></svg>',
   cruz: '<svg viewBox="0 0 100 100" fill="currentColor"><path d="M38 12h24v26h26v24H62v26H38V62H12V38h26z"/></svg>',
 };
 // O ícone do cartão: pelo assunto, ou o padrão da editoria no config (puro, testável)
@@ -47,6 +49,12 @@ function iconeDoCartao(padrao, texto) {
   return ICONES[padrao] ? padrao : 'grafico';
 }
 // A cena vira cartão? config.yml → cartoes: { editoria: ícone padrão } (ou lista de editorias). Devolve { icone } ou null.
+// Cartão de RESERVA (18/12/2026, auditoria de 12/12): a cena ficou sem imagem que combine (nada passou na conferência ou
+// o editor tirou a imagem). Antes entrava uma "foto genérica da editoria" sem conferência (veio xícara de café e jornal
+// alemão). Agora a tela vira cartão de texto: o ícone sai do assunto (R$ → moeda, tribunal → balança) ou é a bola. Puro.
+function cartaoReserva(cena) {
+  return { icone: iconeDoCartao('bola', [cena && cena.destaque, cena && cena.contexto, cena && cena.tela].join(' ')), reserva: true };
+}
 function cartaoDaCena(cfg, cena) {
   if (!cena) return null;
   const modelo = (cfg || {}).modelos === false ? null : require('./modelos').doCartao(cena);
@@ -567,4 +575,4 @@ window.addEventListener('load',()=>{
 }
 
 module.exports = { LARGURA, ALTURA, COR, htmlTela, htmlAnimado, htmlPlacar, paginasDoPlacar, palavrasDaManchete, renderizar, abrirNavegador, destacar, corEditoria,
-  cartaoDaCena, iconeDoCartao, ICONES, subFechamento };
+  cartaoDaCena, cartaoReserva, iconeDoCartao, ICONES, subFechamento };

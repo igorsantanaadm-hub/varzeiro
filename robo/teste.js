@@ -656,7 +656,9 @@ t('fotos: retrato posado e comida fora de contexto são recusados; a foto precis
   assert.ok(!ft.fotoServe('brazilian flag beach', 'brazilian ministry of finance building'), 'só o adjetivo não basta');
   assert.strictEqual(ft.reservaDaEditoria('Economia'), 'money coins');
   assert.strictEqual(ft.reservaDaEditoria('saúde e ciência'), 'hospital');
-  assert.strictEqual(ft.reservaDaEditoria('qualquer'), 'newspaper');
+  assert.strictEqual(ft.reservaDaEditoria('qualquer'), 'soccer stadium', '18/12: nunca mais "newspaper" (jornal alemão para o Tite)');
+  for (const ed of ['mercado da bola', 'Brasileirão', 'seleção', 'copas', 'futebol internacional', 'resultados'])
+    assert.ok(/soccer/.test(ft.reservaDaEditoria(ed)), 'editoria do VARzeiro sem termo de futebol: ' + ed);
   // vídeo de fundo: o arquivo mais perto de 1080 de altura, sem passar de 25 MB
   assert.strictEqual(ft.escolherArquivoDeVideo([{ url: 'a', altura: 360 }, { url: 'b', altura: 2160, bytes: 90e6 }, { url: 'c', altura: 1080, bytes: 12e6 },
     { url: 'd', altura: 720 }]).url, 'c');
@@ -684,6 +686,24 @@ t('métricas: nomes de cada rede viram os mesmos campos; tempo do Instagram em s
   // nomes reais devolvidos pelo Buffer em 25/11/2026
   assert.deepStrictEqual(mt.normalizar({ Reactions: 4, Comments: 1, 'Video Views': 210, Shares: 2, Reach: 150, 'Avg. Watch Time (sec)': 21.37 }),
     { visualizacoes: 210, alcance: 150, curtidas: 4, comentarios: 1, compartilhamentos: 2, tempo_medio_s: 21.4 });
+});
+
+t('imagens (auditoria 12/12): sem imagem que combine vira cartão; prompt exige futebol; vídeo conferido em 3 quadros', () => {
+  const V = require('./visual');
+  const k = V.cartaoReserva({ tela: 'Tite deixa o Botafogo', destaque: '', contexto: '' });
+  assert.strictEqual(k.icone, 'bola');
+  assert.ok(V.ICONES.bola, 'falta o desenho da bola');
+  assert.strictEqual(V.cartaoReserva({ tela: 'Corinthians capta R$ 65 mi', destaque: 'R$ 65 mi' }).icone, 'moeda', 'dinheiro → moeda');
+  const P = require('./prompts').CONFERE_IMAGEM;
+  for (const ex of ['partitura', 'jornais', 'xícara', 'boneco', 'pernas de criança', 'NA DÚVIDA, REPROVE', 'REMETER ao futebol'])
+    assert.ok(P.includes(ex), 'o prompt perdeu o exemplo: ' + ex);
+  assert.ok(/outro esporte/.test(P) && /escudo/.test(P) && /anatomia/.test(P));
+  assert.ok(require('./imagens').pedidoConferencia({ tipo: 'quadros', descricao: 'soccer' }).includes('TRÊS QUADROS'));
+  assert.deepStrictEqual(require('./fotos').momentosDosQuadros(20), [3, 10, 17]);
+  assert.deepStrictEqual(require('./fotos').momentosDosQuadros(NaN), [], 'sem duração, fica só a amostra');
+  assert.strictEqual(c.lerConfig().imagem_reserva, 'cartao');
+  const prod = fs.readFileSync(path.join(__dirname, 'producao.js'), 'utf8');
+  assert.ok(/nenhuma imagem passou na conferência; vira cartão de texto/.test(prod) && /editor tirou a imagem; vira cartão de texto/.test(prod));
 });
 
 t('métricas: post com ERRO no Buffer mostra o motivo e avisa no Telegram 1 vez por vídeo (17/12)', () => {

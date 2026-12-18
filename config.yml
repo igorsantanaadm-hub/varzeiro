@@ -174,6 +174,7 @@ passos_imagem: 4                  # qualidade da imagem de IA (4 = padrão; 8 = 
 conferir_imagens: true            # a IA confere TODA imagem (IA, foto, quadro do vídeo) contra a notícia (false = não confere)
 conferencias_por_imagem: 6        # quantas candidatas a IA olha, no máximo, para cada imagem (cada uma = 1 pedido ao Gemini; reserva Groq)
 conferencias_max: 40              # teto de conferências por vídeo; depois disso, o resto entra sem conferir (protege a cota)
+imagem_reserva: cartao            # 18/12/2026: nada passou na conferência (ou o editor tirou a imagem) → cartão de texto. "foto" = volta à foto genérica da editoria, SEM conferência
 tentativas_imagem: 2              # quantas vezes cada imagem de IA é gerada até passar (07/12/2026: 3 → 2, poupa a cota da Cloudflare)
 pausa_cota_imagens_horas: 4       # acabou a cota da Cloudflare: fica X horas sem tentar a IA (vai direto para as fotos de banco)
 acervo_dias: 2                    # imagens aprovadas ficam guardadas X dias: o "refazer vídeo" reaproveita e só troca as reclamadas

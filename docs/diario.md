@@ -122,3 +122,9 @@
 - Item 2: não era defeito. O canal é achado certo (o caminho direto achou o vídeo V261203-1 nele); inscritos reais: 0 até 10/12, 1 desde 15/12.
 - Item 3: o YouTube direto funciona; "Post not found"/"nenhum vídeo" = o vídeo não saiu mesmo. Desde 15/12 os posts do YouTube ficam em "error" no Buffer (provável canal desconectado; o Igor reconecta). Agora `metricas.js` lê o motivo (`error` do post, campos descobertos na hora), grava `falha_publicacao`/`motivo` e avisa no Telegram 1 vez por vídeo e rede (giro de teste T… não avisa). +1 teste (125).
 - Fica para decidir: subir o Short direto pela API do YouTube quando o Buffer falhar (parte 3).
+
+## 18/12/2026 — auditoria de 12/12, item 4: imagens que não combinavam com a notícia
+- Causas achadas nos logs: (1) "foto genérica da editoria" SEM conferência buscava "newspaper" para todas as editorias do VARzeiro (jornal alemão do Tite, xícara do Corinthians); (2) o prompt só reprovava o que CONTRADIZIA a notícia (boneco, pernas de criança passavam); (3) vídeo de banco conferido por 1 quadro de amostra; a partitura (05/12) é de antes da conferência de banco.
+- Agora: nada passou ou o editor tirou a imagem → cartão de texto (`visual.cartaoReserva`, ícone bola ou o do assunto; `config imagem_reserva: cartao`, "foto" volta ao antigo). Reserva da editoria com termos de futebol.
+- Prompt CONFERE_IMAGEM: aprova só o que REMETE ao futebol ou ao assunto (lista do que serve), com os 5 casos reais como exemplos do que reprovar; na dúvida, reprova. Vídeo aprovado na amostra é conferido de novo em 3 quadros (15/50/85%) numa imagem só (FFmpeg; +1 pedido).
+- Prova: workflow manual "Conferir imagens de teste" (`ferramentas/conferir-exemplos.js`): 5 ruins têm de reprovar e 2 boas passar. +1 teste (126).

@@ -1,0 +1,40 @@
+name: Conferir imagens de teste
+
+# Prova da conferência de imagens (18/12/2026, auditoria de 12/12): roda a conferência nas imagens que foram ao ar sem
+# combinar com a notícia (têm de ser reprovadas) e em algumas boas (têm de passar). NÃO publica nada; resultado no Telegram.
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  conferir:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Recuperar as dependências guardadas (sem npm)
+        # 14/12/2026: o servidor do GitHub congelava nos passos que chamam o npm; node_modules vem do cache
+        uses: actions/cache@v4
+        with:
+          path: node_modules
+          key: node-modules-${{ runner.os }}-node22-${{ hashFiles('package-lock.json') }}
+      - run: bash ferramentas/instalar.sh || npm ci --no-audit --no-fund || npm install --no-audit --no-fund
+        timeout-minutes: 5
+      - name: Testar as regras (se falhar, a prova não roda)
+        timeout-minutes: 5
+        run: node robo/teste.js
+      - name: Instalar o FFmpeg (3 quadros dos vídeos)
+        run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+      - name: Conferir as imagens
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
+          PIXABAY_API_KEY: ${{ secrets.PIXABAY_API_KEY }}
+          TELEGRAM_TOKEN: ${{ secrets.TELEGRAM_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+        run: node ferramentas/conferir-exemplos.js

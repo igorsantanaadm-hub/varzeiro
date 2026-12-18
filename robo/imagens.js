@@ -112,7 +112,8 @@ function lerVeredito(resp) {
 }
 
 const TIPOS = { ia: 'imagem GERADA POR IA', foto: 'FOTO de banco de imagens', video: 'QUADRO de amostra de um VÍDEO de banco',
-  materia: 'FOTO DA PRÓPRIA MATÉRIA (agência de notícias pública)' };
+  materia: 'FOTO DA PRÓPRIA MATÉRIA (agência de notícias pública)',
+  quadros: 'TRÊS QUADROS de um VÍDEO de banco (início, meio e fim, lado a lado): reprove se QUALQUER um dos três falhar' };
 // O pedido da conferência (puro, testável). contexto: { tipo, descricao, noticia: { manchete, fato, editoria }, credito }.
 // Texto solto = imagem de IA com essa descrição (como era antes de 07/12).
 function pedidoConferencia(contexto) {
