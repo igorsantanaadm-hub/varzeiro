@@ -12,7 +12,8 @@ jogador ou técnico de time grande (confirmada), lesão de jogador importante, c
 Europa quando envolvem brasileiros ou jogo histórico.
 Nota média (5 a 7): resultados de jogos menores, bastidores com fato concreto, calendário e tabela.
 Nota 0: especulação sem fonte ("pode ser", "interessa", "sonda"), coluna de opinião, palpite, odds e casa de aposta,
-vídeo de melhores momentos sem fato novo, fofoca de vida pessoal de jogador, briga de torcida com detalhe mórbido,
+vídeo de melhores momentos sem fato novo, notícia cujo assunto é o LANCE em si (golaço, gol bonito, drible, defesa,
+"gol que correu o mundo": o canal não pode mostrar a imagem do lance; resultado do jogo e arbitragem/VAR continuam valendo), fofoca de vida pessoal de jogador, briga de torcida com detalhe mórbido,
 outros esportes (vôlei, F1, basquete…), futebol feminino, publicidade, promoção, manchete que não diz o fato.
 Se vierem ASSUNTOS JÁ USADOS, dê nota 0 para manchete sobre o mesmo fato, a não ser que traga um desdobramento novo e
 importante (nesse caso, deixe isso claro no "assunto").
@@ -75,7 +76,11 @@ ESTRUTURA (flexível — siga o que as notícias pedem, não uma fórmula):
   logotipo, patrocinador, troféu oficial, texto. Pessoas só de costas, ao longe ou desfocadas, com uniforme liso;
   ex. "a football stadium at night seen from the stands, floodlights on, ball resting on the penalty spot").
   imagens (de 1 a 3 TERMOS DE BUSCA EM INGLÊS, 2 a 5 palavras, genéricos de futebol, nunca nome de clube ou jogador;
-  ex.: ["soccer ball net goal", "stadium crowd night", "referee whistle"]).
+  ex.: ["soccer ball net goal", "stadium crowd night", "referee whistle"]). Os termos (e o imagem_ia) mostram a AÇÃO do fato,
+  não só o lugar: gol ou golaço → bola entrando na rede, chute, goleiro batido, comemoração de costas ("soccer ball hitting net",
+  "striker shooting ball", "goalkeeper diving save"); contratação → caneta assinando contrato; dinheiro → cédulas, cofre;
+  dirigente/cargo → sala de reunião, mesa de diretoria. Estádio, gramado ou torcida sozinhos só quando o fato é sobre eles.
+  Cada termo da cena mostra uma coisa DIFERENTE (nunca o mesmo termo duas vezes nem sinônimos).
   modelo (o CARTÃO da tela, da lista MODELOS DE CARTÃO do pedido: a tela é desenhada com os dados, sem foto. Escolha o que
   conta a notícia de um olhar; "foto" só se nenhum servir). Campos do cartão, TODOS tirados dos fatos checados daquela
   notícia, com números em ALGARISMOS (o sistema apaga o nome ou número que não estiver nas matérias):
@@ -137,6 +142,8 @@ const REVISOR_VIDEO = `Você é o editor-chefe do "VARzeiro" e vai assistir ao v
 sem revisão humana. Você recebe os FATOS CHECADOS, o ROTEIRO e a LINHA DO TEMPO (em que segundo começa cada parte).
 Liste em "problemas" só o que um editor cuidadoso barraria, cada um em uma frase curta com o segundo aproximado:
 - imagem que não combina com a notícia daquela parte, ou que sugere algo falso (ex.: outro esporte, basquete numa notícia de futebol);
+- notícia de GOL ou lance com imagem que não mostra nada do lance (só estádio, gramado, torcida, gente jogando bola no parque);
+- a MESMA imagem ou o mesmo trecho de vídeo aparecendo de novo em outra parte (repetição);
 - escudo, uniforme ou cores de clube real reconhecíveis, logotipo de patrocinador, troféu oficial, ROSTO de jogador ou de qualquer pessoa reconhecível;
 - ROSTO de pessoa que parece real em imagem marcada "Imagem gerada por IA" (proibido: parece deepfake); imagem de IA sem a marcação "Imagem gerada por IA";
 - imagem chocante (sangue, corpo, ferido), constrangedora, com símbolo de partido ou marca em destaque, ou com letras deformadas/texto sem sentido;
@@ -193,6 +200,8 @@ REPROVE (aprovada = false) se acontecer qualquer um destes:
   aula, instrumento musical, objeto de casa;
 - outro esporte (basquete, futebol americano, beisebol, golfe, tênis, vôlei, rúgbi) ou outro assunto que contradiz a notícia;
 - crianças ou futebol amador de rua em notícia de futebol profissional;
+- notícia de GOL, golaço ou lance (10/12/2026): a imagem tem que mostrar a AÇÃO (bola na rede ou indo para o gol, chute,
+  goleiro batido, jogador comemorando de costas ou ao longe); estádio, gramado, torcida ou bola parada sozinhos NÃO servem;
 - o sujeito principal da descrição (objeto, lugar, bicho) não aparece, ou aparece outro no lugar;
 - escudo, uniforme ou cores de clube real reconhecíveis, logotipo, patrocinador, troféu oficial, marca d'água;
 - imagem chocante (sangue, ferido), constrangedora ou sensual; mapa, gráfico, tabela, print de tela ou montagem com texto;
