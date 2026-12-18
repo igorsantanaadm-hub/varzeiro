@@ -110,3 +110,9 @@
 - Envio direto pela API do YouTube (`robo/youtube_envio.js` e `ferramentas/youtube-autorizar.js`, vindos do Jararaca v12.9), com trava de canal errado e de vídeo repetido. Sem os 3 segredos: pacote no Telegram + artefato. Narração gravada em partes de 3 blocos (6 min num pedido só é arriscado).
 - Testado: 8 testes novos (124), seleção da semana com as pautas reais, painel e capa no Chrome e montagem com FFmpeg num vídeo de teste. Falta: rodar de verdade no GitHub (tempo de filmagem de ~6 min ainda não medido; limite da rodada 120 min).
 - 16/12, 1º teste no GitHub (sem publicar): 32 min no total, filmagem de 3 min em 12 min. Saiu com 3:02 (a IA usou 6 de 11 notícias, falas curtas) e o revisor apontou "cena N" (não "notícia N"), então nada foi cortado e o vídeo não subiria. Corrigido: "cena N" vira a notícia da posição, roteiro curto é pedido de novo, prompt proíbe frase de enchimento sem fonte, `noticias_max` 8 → 10. +1 teste.
+
+## 17/12/2026 — [motor] cliques parados: nome da conta da Cloudflare mudou
+- Por volta das 19h os "Cliques do Telegram" dos 4 robôs falharam juntos com `recepção da Cloudflare (/fila): fetch failed` (o código já tenta 3 vezes).
+- Causa: o Igor trocou o nome da conta na Cloudflare (para o nome dele não aparecer no navegador). Esse nome faz parte do endereço `*.workers.dev`, e os robôs e o webhook do Telegram continuavam no endereço antigo, que deixou de existir.
+- Conserto: "Instalar a recepção (Cloudflare)" rodado nos 4 robôs; o `cloudflare/endereco.txt` passou para o endereço novo e o webhook foi religado sem apagar os cliques pendentes. Cliques testados logo depois: verdes nos 4.
+- Regra: mudou o nome da conta (subdomínio) da Cloudflare → rodar "Instalar a recepção" em cada robô na hora.
