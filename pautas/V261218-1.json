@@ -1,0 +1,740 @@
+{
+  "id": "V261218-1",
+  "criada_em": "2026-12-18T13:58:26.212Z",
+  "status": "aprovada",
+  "categoria": "giro",
+  "edicao": {
+    "nome": "dia",
+    "tipo": "giro",
+    "texto": "12:30",
+    "publicar_em": "2026-12-18T15:30:00.000Z"
+  },
+  "vence_em": "2026-12-18T23:58:26.212Z",
+  "tema": "Conmebol altera regra de confrontos nas oitavas da Libertadores · Santos oficializa renovação de contrato do atacante Everton Cebolinha · Athletico-PR acerta contratação de Luan Cândido para 2027 · Real Madrid avalia declaração de Endrick sobre saída como erro",
+  "noticias": [
+    {
+      "manchete": "Conmebol muda regra e times do mesmo grupo não se enfrentarão mais nas oitavas da Libertadores",
+      "veiculo": "D'Ponta News",
+      "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQYWFDTm81T2JkbllZcXhxWnNQS2hNdmRqZTg2S2gyTDhHZ2lQekd6eEFxMDRrZ25KeWMxSm0yN3lWblB3dVhqT1o1eHF1dVhDX0JKNEYzbjFmSmp0b005TWU1TzM4UzNFemYzZlNlMDJHT2dSYjBlN291VnpEMjRkZmVHUHpwRUhUcmZ6YXFNNHlZZ3hqNU80cXVvMXJXbWFTN2RqalpISXlkM1BwUnBZazUxc1MzdjFyakdLMFlFYTlIVUFEVmpyY0ZxS0VjRlhDZE8zV3JyQS0?oc=5",
+      "assunto": "Conmebol altera regra de confrontos nas oitavas da Libertadores",
+      "editoria": "copas",
+      "nota": 8,
+      "violencia": false,
+      "checagem": {
+        "afirmacoes": [
+          {
+            "texto": "A Conmebol alterou as regras do regulamento da Copa Libertadores de 2027 relativas aos confrontos das oitavas de final.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2,
+              3,
+              4,
+              5,
+              6
+            ],
+            "independentes": 6,
+            "oficial": false,
+            "veiculos": [
+              "placar.com.br",
+              "colunadofla.com",
+              "meionews.com",
+              "UOL",
+              "vgnoticias.com.br",
+              "trbn.com.br"
+            ],
+            "reconhecidos": 2
+          },
+          {
+            "texto": "A nova regra proíbe reencontros entre equipes do mesmo grupo na fase de oitavas de final.",
+            "status": "FONTE ÚNICA",
+            "fontes": [
+              5
+            ],
+            "independentes": 1,
+            "oficial": false,
+            "veiculos": [
+              "vgnoticias.com.br"
+            ],
+            "reconhecidos": 0
+          },
+          {
+            "texto": "A entidade também alterou o regulamento em relação ao acúmulo de cartões para a edição de 2027.",
+            "status": "FONTE ÚNICA",
+            "fontes": [
+              2
+            ],
+            "independentes": 1,
+            "oficial": false,
+            "veiculos": [
+              "colunadofla.com"
+            ],
+            "reconhecidos": 0
+          }
+        ],
+        "fato_central": "A Conmebol alterou as regras dos confrontos das oitavas de final da Copa Libertadores para a edição de 2027.",
+        "ressalvas": "A proibição específica de reencontro entre times do mesmo grupo é mencionada apenas por uma fonte em manchete, sem detalhamento do texto oficial nas matérias fornecidas.",
+        "lados": "",
+        "data_do_fato": "17/12/2026",
+        "veredito": "PASSA",
+        "motivo": "O fato central de que a Conmebol alterou as regras de confrontos das oitavas de final da Libertadores 2027 está confirmado por múltiplas fontes e é recente.",
+        "ajustes": []
+      },
+      "fontes": [
+        {
+          "n": 1,
+          "titulo": "Libertadores muda regra para disputa das oitavas de final em 2027; entenda",
+          "url": "https://placar.com.br/copa-libertadores/libertadores-2027-veta-duelo-de-rivais-de-grupo-nas-oitavas",
+          "dominio": "placar.com.br",
+          "data": "Fri, 18 Dec 2026 12:00:00 GMT",
+          "trecho": "Libertadores muda regra para disputa das oitavas de final em 2027; entenda",
+          "completo": "",
+          "manchete": false
+        },
+        {
+          "n": 2,
+          "titulo": "Libertadores 2027: Conmebol muda regra de cartões e de confrontos das oitavas; entenda as 2 mudanças",
+          "url": "https://colunadofla.com/2026/12/libertadores-2027-conmebol-muda-regra-de-cartoes-e-de-confrontos-das-oitavas-entenda-as-2-mudancas",
+          "dominio": "colunadofla.com",
+          "data": "Thu, 17 Dec 2026 22:00:00 GMT",
+          "trecho": "Libertadores 2027: Conmebol muda regra de cartões e de confrontos das oitavas; entenda as 2 mudanças",
+          "completo": "",
+          "manchete": false
+        },
+        {
+          "n": 3,
+          "titulo": "Libertadores 2027 terá nova regra para confrontos das oitavas de final; entenda",
+          "url": "https://www.meionews.com/esportes/ole/libertadores-2027-tera-nova-regra-para-confrontos-das-oitavas-de-final-entenda-584226",
+          "dominio": "meionews.com",
+          "data": "Thu, 17 Dec 2026 22:00:00 GMT",
+          "trecho": "Libertadores 2027 terá nova regra para confrontos das oitavas de final; entenda",
+          "completo": "",
+          "manchete": false
+        },
+        {
+          "n": 4,
+          "titulo": "Libertadores 2027 terá duas mudanças nas regras; veja quais",
+          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPZmI0WVZNYUFIVTZSUXVZd3ZmX1pUY0JIUXdHcDYyY2RmV0F0dC1NQ3N1T2t5WEpqUDlVamZINUN5T2VUVG5YUXZlOFFDZHZFbm5pT0NjQV9EVzNzdEZ5a09Xc2lncHM0Q0tWV2hDTnpjMzVadHVMcnp3eWNuaDlpWHQ4MWlLQlRPR0hOVHhGVGJnWHpPLWNWbmdnZ0hEaXRWWXk1QnJ2RDY3NTJqbFZIZFR4ZmFTMDNTZ3pzY2dmb2IxLVA2dlkyeA?oc=5",
+          "dominio": "uol.com.br",
+          "data": "2026-12-17",
+          "trecho": "Libertadores 2027 terá duas mudanças nas regras; veja quais",
+          "completo": "",
+          "manchete": true
+        },
+        {
+          "n": 5,
+          "titulo": "Conmebol muda regras da Libertadores e proíbe reencontros nas oitavas",
+          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOTTlPX1o0WWtZLTROdE5qSlhOSThHN0FqU1FzSWwyVE9HOEdtcExnSmN6NFFKNVF4UF9pcl9iejlPVEJTYVpueWZZdE4tM0xTdVFsemczWjg1LVBMVDdGdnZlT2RGeUlYMW41Tk1sZ0RyREZoRVAtSE9HZ05HbmMtUGRtdDJMWXNWeV9oZ0RlNzNnbXlVUVBuWldwcF9fY2dkNFAxYU13ZG1uVDZTYUwtMjFjNjY4dw?oc=5",
+          "dominio": "vgnoticias.com.br",
+          "data": "2026-12-18",
+          "trecho": "Conmebol muda regras da Libertadores e proíbe reencontros nas oitavas",
+          "completo": "",
+          "manchete": true
+        },
+        {
+          "n": 6,
+          "titulo": "NOVAS REGRAS: Libertadores terá novidades no seu regulamento em 2027",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOOEJjam9lNUVQdHRRLWhIcVBWWVZSRHlpQ1MydUZ0TWVBOWhKM05OYzUyc0lBVFlWWmJLbms5bkNOcEZHZ09haXprZ0NTeEZJdHNFZnlraXk5RDRjMmJHNF9rWkxnZFJOcVQtNThUM2w0cTVlYTVMNUNyaFFuQ3MxVjJsYWY0bm1ERkc3OUdzNlFXRC1sekJlY3NnZjlvSTJoclItcEZ3UVJad2M?oc=5",
+          "dominio": "trbn.com.br",
+          "data": "2026-12-18",
+          "trecho": "NOVAS REGRAS: Libertadores terá novidades no seu regulamento em 2027",
+          "completo": "",
+          "manchete": true
+        },
+        {
+          "n": 7,
+          "titulo": "Santos pega Everton-CHI e conhece caminho por vaga na fase de grupos na Libertadores",
+          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPY1ZqS3lXMXQ0aVNQNmVEemtjdS1CN3pPbUQxOXRVaVF1dFhaRG84TjV2MEM0R0lvdzJ4Wks3Q2hHOHVhemhKV1gtajZpLW5IRFdTLWVlODd5bjVLRy1DWG9TRVlTdGZyNnVIVTB6Y2FNWFVaZ1RDWkJOVFlncGZWWk1lclFpSjJqOG1JcnFERVhJNXlHV0RpcVB6STVIWWZzbGFHaUFGSURGQQ?oc=5",
+          "dominio": "aredacao.com.br",
+          "data": "2026-12-17",
+          "trecho": "Santos pega Everton-CHI e conhece caminho por vaga na fase de grupos na Libertadores",
+          "completo": "",
+          "manchete": true
+        }
+      ],
+      "n": 1
+    },
+    {
+      "manchete": "Santos acerta a renovação de contrato com o atacante Everton Cebolinha",
+      "veiculo": "BOL",
+      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPZmhuZkp3TmVQVEtCVUxZZE9IMmtGVzRJUE01cVpVcUk1TWJuU0xRZVY0ZVZKRzM4T2UtblROSHZhbFBoS21POE5oTkV6VmpSNVhYcXp2S00zSXFiRkx1cEVORjkyeGMwRFpta1V4Sy00X2h5RnVuaUV2SUFRX3dTN3UxbnQ4blQwWDZqbUE4UWppMGlnTU8xYVp2ejh2YjdQbVhaV3B1eEY3TVloTmxlV01tVnNFSWxNeUZqV2ljLVZ4UdIBwgFBVV95cUxPZmhuZkp3TmVQVEtCVUxZZE9IMmtGVzRJUE01cVpVcUk1TWJuU0xRZVY0ZVZKRzM4T2UtblROSHZhbFBoS21POE5oTkV6VmpSNVhYcXp2S00zSXFiRkx1cEVORjkyeGMwRFpta1V4Sy00X2h5RnVuaUV2SUFRX3dTN3UxbnQ4blQwWDZqbUE4UWppMGlnTU8xYVp2ejh2YjdQbVhaV3B1eEY3TVloTmxlV01tVnNFSWxNeUZqV2ljLVZ4UQ?oc=5",
+      "assunto": "Santos oficializa renovação de contrato do atacante Everton Cebolinha",
+      "editoria": "mercado da bola",
+      "nota": 8,
+      "violencia": false,
+      "checagem": {
+        "afirmacoes": [
+          {
+            "texto": "O Santos acertou a renovação de contrato com o atacante Everton Cebolinha.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2,
+              3,
+              4,
+              6
+            ],
+            "independentes": 5,
+            "oficial": false,
+            "veiculos": [
+              "esportenewsmundo.com.br",
+              "UOL",
+              "placar.com.br",
+              "ge",
+              "lance.com.br"
+            ],
+            "reconhecidos": 4
+          },
+          {
+            "texto": "O novo contrato com Everton Cebolinha vai até 2029.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2
+            ],
+            "independentes": 2,
+            "oficial": false,
+            "veiculos": [
+              "esportenewsmundo.com.br",
+              "UOL"
+            ],
+            "reconhecidos": 1
+          },
+          {
+            "texto": "A renovação do Santos frustrou o interesse do Grêmio no jogador.",
+            "status": "FONTE ÚNICA",
+            "fontes": [
+              2
+            ],
+            "independentes": 1,
+            "oficial": false,
+            "veiculos": [
+              "UOL"
+            ],
+            "reconhecidos": 1
+          }
+        ],
+        "fato_central": "O Santos anunciou e acertou a renovação de contrato com o atacante Everton Cebolinha.",
+        "ressalvas": "Detalhes sobre valores não foram mencionados.",
+        "lados": "",
+        "data_do_fato": "18/12/2026",
+        "veredito": "PASSA",
+        "motivo": "O fato central está amplamente confirmado por várias fontes e matérias recentes da data de hoje.",
+        "ajustes": []
+      },
+      "fontes": [
+        {
+          "n": 1,
+          "titulo": "Santos anuncia renovação com Everton Cebolinha até 2029",
+          "url": "https://esportenewsmundo.com.br/santos-anuncia-renovacao-com-everton-cebolinha-ate-2029",
+          "dominio": "esportenewsmundo.com.br",
+          "data": "Fri, 18 Dec 2026 02:00:00 GMT",
+          "trecho": "Santos anuncia renovação com Everton Cebolinha até 2029",
+          "completo": "",
+          "manchete": false
+        },
+        {
+          "n": 2,
+          "titulo": "Santos frustra interesse do Grêmio e renova com Cebolinha até 2029",
+          "url": "https://www.bol.uol.com.br/esporte/2026/12/17/santos-frustra-interesse-do-gremio-e-renova-com-cebolinha-ate-2029.amp.htm",
+          "dominio": "bol.uol.com.br",
+          "data": "Fri, 18 Dec 2026 01:00:00 GMT",
+          "trecho": "Santos frustra interesse do Grêmio e renova com Cebolinha até 2029",
+          "completo": "",
+          "manchete": false
+        },
+        {
+          "n": 3,
+          "titulo": "Santos acerta renovação com Everton Cebolinha; veja tempo de contrato",
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNSExMM0ZKLWdxSkNQZVRjYmhMRy0tVXRnRk9iaEUtQlJqamNBTlBLazZ0R1AtTkNHM0JMTWhzbUx1YjhELXF3YkR3dUE5ZWFHQVlDWnFBakdLYWdWRXY5aWJZQkhtTlhZdGViU3JfekxzTnprVlg2dXZ4SlR1MWFmS0pDRF9yLUEwQk5mRHFWR1lkaE55Mkk5MjlKT0NJU3pMTVppRzFn?oc=5",
+          "dominio": "placar.com.br",
+          "data": "2026-12-18",
+          "trecho": "Santos acerta renovação com Everton Cebolinha; veja tempo de contrato",
+          "completo": "",
+          "manchete": true
+        },
+        {
+          "n": 4,
+          "titulo": "Santos renova com Everton Cebolinha",
+          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQUnU0amNDb2tlR1p3VjdwdmVuNnBpWURJaGxvOG9TT3hXck9hSmZZYklXZ05GOVZPTWM1WGIteTNDanJTN1I2Qks4VVhCSHlvS2FBaEt2WGh2Mk82U0xUcng1WmFTMzV0eTNHRGVtVTRRZml2V2xSTXJNSVlSOWhOWGljN0llQW8wZVRuSVk2Y3pIenZKUUF3ZERmdVJBMDVyUUF4cFpjeGh2ckZNN0tsSGo3ek1nS1NFVlZtazFB0gHMAUFVX3lxTE5GcUVyeEViREFoMWNUN2E1cDZicFJ5RVhTQjBvS1ljQzJibm1PS29BWF9OSVROOVB6NEc5VmFhLWw3M2Q1XzZkc01IendVUWNxWVlTbUFWVG9qclpSTEdTSk41TTktWEI5N1Q4MHUzYVNLbDVON3ZMRktlODQ1RDNjUWowYmQtZ2tpeFI1YU1zaTRwQnBDQU9nUGtqTmFaX1Qzak5jT0w4V3BPTW9uN0E5Ri1lbDE0Ri1KUV9jaER5dDNSTlBLa3VXRlpPXw?oc=5",
+          "dominio": "ge.globo.com",
+          "data": "2026-12-18",
+          "trecho": "Santos renova com Everton Cebolinha",
+          "completo": "",
+          "manchete": true
+        },
+        {
+          "n": 5,
+          "titulo": "Em meio a renovações de Neymar e ‘Vingadores’, Santos atrasa salários e 13º de jogadores",
+          "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOcmtpVkVPcWNKanJ0ZWVSQmRwR2l5aDE3am5udDdCUGJ2MWhrTFVIYktlM1hjUm5ZRVExaW5GX3FZZ2dEM3oxSWFCZ2Z5V2dPdUJabHN2czZIUEt5RXFZSHpfNkxHd19mcFJJUG90czU3Y0hUOFRpVmJPaTZSb1Z3akZ5dno1UHhMbFNLX0duWkR5cnVHQUQ4VGV0RVhySHhuSGxvdlZjRGhOb2xhNTF2a1l6aHVLZFVrQzFnU3M4Njh5NnkwbzJUZTZEOUtZdjAy0gHWAUFVX3lxTE9RbnYwRmZJbEJ0WGZrWC1FMmpkcVpRdjk0aEVncGxKZmE4WnowaEFyUVpPbTd2Y1dDWVF4RjlyWmZMVnNmMG51QkRET1QyZTRKY2gyQzBFWXc1LV9JOEhXVEFualEwWVNhMUZrd244Vk5udGhpa1d5SFU4WTZONW1tYktSZEVoUlFaZzdrNnF5T1pmbXdSVGQ2ZmpQOHp2NVhXRE91T0xxNDViRXZVSkdCWWh4Q2VhUlJYRk5WTkU3d21iWTU3VVFsRG1uamc1UVFtV09ZRVE?oc=5",
+          "dominio": "estadao.com.br",
+          "data": "2026-12-18",
+          "trecho": "Em meio a renovações de Neymar e ‘Vingadores’, Santos atrasa salários e 13º de jogadores",
+          "completo": "",
+          "manchete": true
+        },
+        {
+          "n": 6,
+          "titulo": "Fim da novela! Santos anuncia renovação de Cebolinha",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQbWUtd003eWg1SzgyUFVfemdfX28xbHdOYWZyN3BQRFlpS2xtZnhTTUpkZW5uS1o3eGhfMGRjN1k2clh5Zl95T3hwNmRlN1NRU2RINHdjeVRVZFI5UTNkR1lkeGY2blhIUVVQa2ppbk9taGU3d0pRY1ZlYXdQVXNKVG9keEFvaGNlMHJqY3hRWkFoUQ?oc=5",
+          "dominio": "lance.com.br",
+          "data": "2026-12-18",
+          "trecho": "Fim da novela! Santos anuncia renovação de Cebolinha",
+          "completo": "",
+          "manchete": true
+        }
+      ],
+      "n": 3
+    },
+    {
+      "manchete": "De olho na Libertadores, Athletico acerta a contratação de Luan Cândido para 2027",
+      "veiculo": "ge",
+      "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNYjlJdzBZMTEtclh0dUlOcmtoZGU3RlMtOGE5N0p1OE1XNmlCN0Q1Sl8tMnEyWW11bl85MXFhc3NSNE5sN2JyYkg2Yi1SNFdQcTFPSlVsVVREZVpvaFgxNDFtQkVYcEg4YVR4d19sOVYteW8wbi1jT2R5b0ttaTZoaUYwM1BPX1J0c1l2Vk80MEpKUUc4RS1GQ1d1M0NEY2ZXeDdINUFMcHdNTXg4RFNZQmdOUXRfaVQyYmc3VHRsX3JkamVVX1ZTaVlLNXIwdGlJOUkyb29pUjZKSjRnb0lV0gHuAUFVX3lxTE01d2ZnRUVtMXJaSzJTYzZvLWRETVVxV2tWTlFGZE5NenQ1SVN3MHFydUh5c0tET093MW9tQ3ROLW5UNG5LdUJodm1iSWFQakJ3Wk1pVHBCb2ZjOGd5OTZmU190b19rRGROT0RlQWxINWl1dkdKVml4X3ZxMDlCVzAyLXhaN3pGZ2N4Zk5venZRUGMwbV9VT2kyZTRjQk0yMS0teEtWWVdCOTMwUngyb0s5UDhVVjkwZk5nNUdSYVRNU01zSW5KNFdDVTEtVURGbVZMekFiV1FBSm9RdzVzdFkyNFU4RUZybVNYX1NhLWc?oc=5",
+      "assunto": "Athletico-PR acerta contratação de Luan Cândido para 2027",
+      "editoria": "mercado da bola",
+      "nota": 8,
+      "violencia": false,
+      "checagem": {
+        "afirmacoes": [
+          {
+            "texto": "O Athletico-PR acertou a contratação de Luan Cândido para 2027.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2
+            ],
+            "independentes": 2,
+            "oficial": false,
+            "veiculos": [
+              "tec.br",
+              "ge"
+            ],
+            "reconhecidos": 1
+          },
+          {
+            "texto": "Luan Cândido é zagueiro e está de saída do Vitória.",
+            "status": "FONTE ÚNICA",
+            "fontes": [
+              1
+            ],
+            "independentes": 1,
+            "oficial": false,
+            "veiculos": [
+              "tec.br"
+            ],
+            "reconhecidos": 0
+          }
+        ],
+        "fato_central": "O Athletico-PR acertou a contratação de Luan Cândido para a temporada de 2027.",
+        "ressalvas": "A matéria [1] menciona que o jogador é zagueiro e está de saída do Vitória, mas a manchete principal e a fonte [2] tratam apenas da contratação pelo Athletico para 2027.",
+        "lados": "",
+        "data_do_fato": "17/12/2026",
+        "veredito": "PASSA",
+        "motivo": "O fato central sobre o acerto da contratação de Luan Cândido pelo Athletico-PR para 2027 está confirmado pelas fontes.",
+        "ajustes": []
+      },
+      "fontes": [
+        {
+          "n": 1,
+          "titulo": "Athletico-PR acerta contratação de Luan Cândido, de saída do Vitória",
+          "url": "https://noticias.nptecnologia.tec.br/noticia/354625/athletico-pr-acerta-contratacao-de-luan-candido-de-saida-do-vitoria",
+          "dominio": "noticias.nptecnologia.tec.br",
+          "data": "Thu, 17 Dec 2026 20:00:00 GMT",
+          "trecho": "Athletico-PR acertou a contratação do zagueiro Luan Cândido, que está de saída do Vitória. O contrato era válido até o fim de 2026.",
+          "completo": "",
+          "manchete": false
+        },
+        {
+          "n": 2,
+          "titulo": "De olho na Libertadores, Athletico acerta a contratação de Luan Cândido para 2027",
+          "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNYjlJdzBZMTEtclh0dUlOcmtoZGU3RlMtOGE5N0p1OE1XNmlCN0Q1Sl8tMnEyWW11bl85MXFhc3NSNE5sN2JyYkg2Yi1SNFdQcTFPSlVsVVREZVpvaFgxNDFtQkVYcEg4YVR4d19sOVYteW8wbi1jT2R5b0ttaTZoaUYwM1BPX1J0c1l2Vk80MEpKUUc4RS1GQ1d1M0NEY2ZXeDdINUFMcHdNTXg4RFNZQmdOUXRfaVQyYmc3VHRsX3JkamVVX1ZTaVlLNXIwdGlJOUkyb29pUjZKSjRnb0lV0gHuAUFVX3lxTE01d2ZnRUVtMXJaSzJTYzZvLWRETVVxV2tWTlFGZE5NenQ1SVN3MHFydUh5c0tET093MW9tQ3ROLW5UNG5LdUJodm1iSWFQakJ3Wk1pVHBCb2ZjOGd5OTZmU190b19rRGROT0RlQWxINWl1dkdKVml4X3ZxMDlCVzAyLXhaN3pGZ2N4Zk5venZRUGMwbV9VT2kyZTRjQk0yMS0teEtWWVdCOTMwUngyb0s5UDhVVjkwZk5nNUdSYVRNU01zSW5KNFdDVTEtVURGbVZMekFiV1FBSm9RdzVzdFkyNFU4RUZybVNYX1NhLWc?oc=5",
+          "dominio": "ge.globo.com",
+          "data": "2026-12-18",
+          "trecho": "De olho na Libertadores, Athletico acerta a contratação de Luan Cândido para 2027",
+          "completo": "",
+          "manchete": true
+        }
+      ],
+      "n": 4
+    },
+    {
+      "manchete": "Real Madrid considera fala de Endrick sobre saída como um \"erro de juvenil\"",
+      "veiculo": "CNN Brasil",
+      "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQQ0JRVWFrZFRTdktsZzdPbWFkT0N4d253UHhVNHE0ZGozanZ6eklOQmNBSk1YVzNqZmQ5MEk2VVpyZDFHZm9WXzN1aFA4cm5FSUwweFRNSkQ5TUNsZzNIbXhmT0djTTJCbXhZSmhjal9XSDRlczIwR2tSblFRRHBPVGF3VW5jRjFtSElmcjA4YW1yRGNvV0V4TUNMRzZWMlBzT1VUYzFER1dRcm5ZMzFrSVpLcmloMU45bldEX05pdUN4VjNrUUx6UlE0TFFWckVaRUFjdWhHc0dzZl93anZHRldiRl9fZ204cGVqcHFlY1k?oc=5",
+      "assunto": "Real Madrid avalia declaração de Endrick sobre saída como erro",
+      "editoria": "futebol internacional",
+      "nota": 6,
+      "violencia": false,
+      "checagem": {
+        "afirmacoes": [
+          {
+            "texto": "O Real Madrid considera a fala de Endrick sobre saída como um erro juvenil.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2,
+              3,
+              4
+            ],
+            "independentes": 4,
+            "oficial": false,
+            "veiculos": [
+              "CNN Brasil",
+              "ge",
+              "Estadão",
+              "UOL"
+            ],
+            "reconhecidos": 4
+          }
+        ],
+        "fato_central": "O Real Madrid avalia e trata a declaração de Endrick sobre saída como um \"erro juvenil\" ou \"erro de juventude\".",
+        "ressalvas": "Trata-se de uma avaliação interna atribuída ao clube.",
+        "lados": "",
+        "data_do_fato": "18/12/2026",
+        "veredito": "PASSA",
+        "motivo": "O fato central está amplamente confirmado pelas manchetes das fontes fornecidas.",
+        "ajustes": []
+      },
+      "fontes": [
+        {
+          "n": 1,
+          "titulo": "Real Madrid considera fala de Endrick sobre saída como um \"erro de juvenil\"",
+          "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQQ0JRVWFrZFRTdktsZzdPbWFkT0N4d253UHhVNHE0ZGozanZ6eklOQmNBSk1YVzNqZmQ5MEk2VVpyZDFHZm9WXzN1aFA4cm5FSUwweFRNSkQ5TUNsZzNIbXhmT0djTTJCbXhZSmhjal9XSDRlczIwR2tSblFRRHBPVGF3VW5jRjFtSElmcjA4YW1yRGNvV0V4TUNMRzZWMlBzT1VUYzFER1dRcm5ZMzFrSVpLcmloMU45bldEX05pdUN4VjNrUUx6UlE0TFFWckVaRUFjdWhHc0dzZl93anZHRldiRl9fZ204cGVqcHFlY1k?oc=5",
+          "dominio": "cnnbrasil.com.br",
+          "data": "2026-12-18",
+          "trecho": "Real Madrid considera fala de Endrick sobre saída como um \"erro de juvenil\"",
+          "completo": "",
+          "manchete": true
+        },
+        {
+          "n": 2,
+          "titulo": "Real Madrid minimiza declaração de Endrick e classifica atitude como “erro juvenil”",
+          "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOeTJwMVFyeV9uWlVIVDdPS0lGUUhqcjhEbFFqZ3g5SVlPUGs0UWJFWWZXajBkVGFGaENnOFpHUlg5NnZ6R0ZGR0V0ekhnX0RNM2txMVdKenJTWUJCNzJDblNReDF3anFjekUyM2FQMFo0UFNDR01IbjQ5T0tyZ2p3aWlaR3YtSUVpY2l2bGgyc216SzROalhCU3dYZHZfMGlmMEhpQnRYS2cxdU8zWldwTk9HNVRRay10aHE0MXdNOGJUNWswdlpxeXluNUFJVzdvSzcwZTdxcFI4SUE5QkdYdE80dGl1TmJEWUFmVFNB0gH8AUFVX3lxTFB2NGJFeFhVUlJCME9udks2dU5Lc2FhSjM0cDNjUS1McVMwSW1icW9WQzItWFhGbC1MWlVlWDYwdHYtaVhkdm9mOVZmSGJXMFFaa0c1Rm1WSVdROTNDQjhHUHR0NnB4cVNBei1JR0lST242SmwxTEcyRDdiSGxZSGZaaWlraGlOQTlIanpFbW5lLUl0MmEyNi04TjVqRS11dE1oYU5XbHNRanU0UXFxYTRwOTNKRmdraDhqSzJNTXRjNk1CQnFQUUJMdDFlOEJ1dUJkc2xPTFpORGtoRExJTkZpMWpTV0dJdmJCalI4Ri1Ob2tpTFgxTEpXV1JYQw?oc=5",
+          "dominio": "ge.globo.com",
+          "data": "2026-12-18",
+          "trecho": "Real Madrid minimiza declaração de Endrick e classifica atitude como “erro juvenil”",
+          "completo": "",
+          "manchete": true
+        },
+        {
+          "n": 3,
+          "titulo": "Real Madrid vê rebeldia em postura de Endrick e trata episódio como ‘erro de juventude’, diz jornal",
+          "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQT1ZZYjUzSHlIQk5xV1pNVmJJSDBzbHZja3RmdGlFbGV3ZGJXcFd4QXJYZFdDRnY2UDJKMVh1TGpsekNxV0Y1R3FqdkJLX1dsSTZjVHBOYkhSTzBRYUNkU2NSWEJ3ZFY4aUhZaDRjYnVxZklUTWdwSUctdU02aURWYWpEZXE1RzV4S3NSYlZOWlQzUFNaSGZzdFpLMTFRZElJOVM0eVpSSEE0LVdGbndoU3ZlT21HdG1Gdkt6T0NEUTV4Sl8ybV9NMUFXVEdEYVU5VDVtRENBNmHSAd4BQVVfeXFMUGtEdVJMVkZDRXlHZXozQXFaNlFSRy1nbzBtWUtkc3hpSF9tTXJ6RFdxMWgtRlJCdmU0M1JaVldhaFdUX1NFT05Na2tvN29hN2t6NGpacnBNcGl2TWN6cWVsMHpUdkZKdG1IWmZKWlVnVm0wUFlYWnRxSHhkWkhZQmljZThNdUFBRWI1VU9hS3doWUdyaG9Fa0syaU9oVTJSVnV6a0hlVk5kWW5wamc0Z3VBWFBrWkdtT19URmZKQTVlSWk0blN6STMxNkNhSFFkSTlGQnZPU2ZSUXJERjZR?oc=5",
+          "dominio": "estadao.com.br",
+          "data": "2026-12-18",
+          "trecho": "Real Madrid vê rebeldia em postura de Endrick e trata episódio como ‘erro de juventude’, diz jornal",
+          "completo": "",
+          "manchete": true
+        },
+        {
+          "n": 4,
+          "titulo": "Real vê 'erro de juventude' em pedido de saída de Endrick",
+          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOYXprZUxEQ1FlRjA3V3c1aU12b0NsWnpKRlcycl90aDlZUS1pZUpJZVMxYzMxckJmbW1LTnpPanluOFlTcENfTUVzeGlseC1vc2cwVV95WkZaaW1UQUZrSHg1ZFB1U1BQZHNSUXhka3FJMkE1Rm9ReWNmckdwRE80T0lXbk1PbDJZSVIxVTlWaU9oVWV3Z082X1hUTEhqcnMyY1BwSHNZeWp5Ml9qQTZGVDV0bV9YQzdTUWtYSTlOOEhzZGMxdWc?oc=5",
+          "dominio": "uol.com.br",
+          "data": "2026-12-18",
+          "trecho": "Real vê 'erro de juventude' em pedido de saída de Endrick",
+          "completo": "",
+          "manchete": true
+        }
+      ],
+      "n": 5
+    }
+  ],
+  "noticias_fora": [
+    {
+      "manchete": "Santos e Athletico-PR conhecem adversários na segunda fase da Pré-Libertadores 2027",
+      "veiculo": "Pinga Fogo Notícias",
+      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPTnd2S2JEUlZxbmRnM2d5dlg4LThKa01zVGJqaWtiemFLSHlmRk9zZUY2QkgxMFdFQnc0VkNhSjZoRGhrd2VmMWVjemttSjhWSWcwdENjLXY4aHktWUh0X2RoaGc1dVRHTk1RSjFLendkbFBUTWlheURmSWVra0FnZTY5Y0VmcXRHU2ZhU29zX0ljUTRGR2FQUnZoQk1ST1FnYS14RFotVmlEWG1Va0RxckQwZDZvZjNCLVpSMHR3?oc=5",
+      "assunto": "Santos e Athletico conhecem adversários no mata-mata da Pré-Libertadores",
+      "editoria": "copas",
+      "nota": 8,
+      "violencia": false,
+      "checagem": {
+        "afirmacoes": [
+          {
+            "texto": "Santos e Athletico-PR conheceram seus adversários na segunda fase da Pré-Libertadores 2027 após sorteio realizado na sede da Conmebol.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2,
+              3,
+              4,
+              5
+            ],
+            "independentes": 5,
+            "oficial": false,
+            "veiculos": [
+              "Agência Brasil",
+              "Folha",
+              "otempo.com.br",
+              "Terra",
+              "placar.com.br"
+            ],
+            "reconhecidos": 5
+          },
+          {
+            "texto": "O Santos enfrentará o Everton do Chile na estreia da segunda fase preliminar.",
+            "status": "FONTE ÚNICA",
+            "fontes": [
+              1
+            ],
+            "independentes": 1,
+            "oficial": false,
+            "veiculos": [
+              "Agência Brasil"
+            ],
+            "reconhecidos": 1
+          },
+          {
+            "texto": "O Athletico-PR duelará contra o vencedor do jogo entre Real Potosí e Melgar na segunda fase.",
+            "status": "FONTE ÚNICA",
+            "fontes": [
+              1
+            ],
+            "independentes": 1,
+            "oficial": false,
+            "veiculos": [
+              "Agência Brasil"
+            ],
+            "reconhecidos": 1
+          },
+          {
+            "texto": "O sorteio ocorreu nesta quinta-feira, 17 de dezembro de 2026, na sede da Conmebol em Luque, no Paraguai.",
+            "status": "FONTE ÚNICA",
+            "fontes": [
+              1
+            ],
+            "independentes": 1,
+            "oficial": false,
+            "veiculos": [
+              "Agência Brasil"
+            ],
+            "reconhecidos": 1
+          }
+        ],
+        "fato_central": "Santos e Athletico-PR conheceram seus adversários na segunda fase da Pré-Libertadores 2027 em sorteio realizado pela Conmebol em 17 de dezembro de 2026.",
+        "ressalvas": "Os confrontos dependem dos resultados da primeira fase para algumas chaves.",
+        "lados": "",
+        "data_do_fato": "17/12/2026",
+        "veredito": "PASSA",
+        "motivo": "A notícia é recente, oficial, amplamente confirmada pelas matérias fornecidas e sem divergências.",
+        "ajustes": [
+          "rebaixei \"O Santos enfrentará o Everton do Chile na estreia …\" (só 1 veículo independente, sem fonte oficial)",
+          "rebaixei \"O Athletico-PR duelará contra o vencedor do jogo e…\" (só 1 veículo independente, sem fonte oficial)",
+          "rebaixei \"O sorteio ocorreu nesta quinta-feira, 17 de dezemb…\" (só 1 veículo independente, sem fonte oficial)"
+        ]
+      },
+      "fontes": [
+        {
+          "n": 1,
+          "titulo": "Santos e Athletico-PR conhecem adversários na Pré-Libertadores | Agência Brasil",
+          "url": "https://agenciabrasil.ebc.com.br/esportes/noticia/2026-12/santos-e-athletico-pr-conhecem-adversarios-na-pre-libertadores",
+          "dominio": "agenciabrasil.ebc.com.br",
+          "data": "Thu, 17 Dec 2026 20:56:00 GMT",
+          "trecho": "Santos e Athletico-PR conhecem adversários na Pré-Libertadores Santos e Athletico-PR já sabem quem irão enfrentar na etapa preliminar da Copa Libertadores da América 2027, que garante quatro vagas na fase de grupos, a principal da competição. Ambos estrearão fora de casa na segunda fase prévia do torneio: o Peixe medirá forças com o Everton (Chile) enquanto o Furacão duelará contra o vencedor do jogo entre Real Potosí (Bolívia) e Melgar (Peru). [...] As partidas da segunda fase preliminar estão previstas para 16 e 18 de fevereiro (jogos de ida) e 23 e 25 de fevereiro (volta). Caso o Santos passe pela estreia, duelará em seguida com o vencedor da partida entre América de Cali (Colômbia) e Coquimbo Unido (Chile). No caminho do Atlhetico-PR, caso vença o primeira partida, estará o vencedor do embate entre Melgar (Peru) x Atlético Nacional (Colômbia) ou o Sport Huancayo (Peru). [...] Confron",
+          "completo": "Esportes Santos e Athletico-PR conhecem adversários na Pré-Libertadores Taça Libertadores - troféu - Botafogo Santos e Athletico-PR já sabem quem irão enfrentar na etapa preliminar da Copa Libertadores da América 2027, que garante quatro vagas na fase de grupos, a principal da competição. Ambos estrearão fora de casa na segunda fase prévia do torneio: o Peixe medirá forças com o Everton (Chile) enquanto o Furacão duelará contra o vencedor do jogo entre Real Potosí (Bolívia) e Melgar (Peru). As partidas da segunda fase preliminar estão previstas para 16 e 18 de fevereiro (jogos de ida) e 23 e 25 de fevereiro (volta). Caso o Santos passe pela estreia, duelará em seguida com o vencedor da partida entre América de Cali (Colômbia) e Coquimbo Unido (Chile). No caminho do Atlhetico-PR, caso vença o primeira partida, estará o vencedor do embate entre Melgar (Peru) x Atlético Nacional (Colômbia) ou o Sport Huancayo (Peru). 🤩 ¡Bolilleros de Fase 2 actualizados con la clasificación de @AmericadeCali! Se viene el Sorteo de Fase Preliminar de la CONMEBOL Libertadores https://t.co/sS5RaPycJD — CONMEBOL Libertadores (@Libertadores)December 17, 2026 Os confrontos e o chaveamento da Pré-Libertadores, que reunirá 19 clubes, foram definidos em sorteio nesta quinta-feira (17), na sede da Conmebol, em Luque (Paraguai). A competição preliminar é dividida em três etapas e, ao final, os quatro times que avançarem à fase de grupos se juntarão aos demais 28 clubes já classificados. O sorteio da Libertadores 2027 está previsto para 17 de março. As 32 equipes serão distribuídas em oito grupos de quatro. A Conmebol também divulgou o calendário completo do principal torneio de futebol masculino da América do Sul. &gt;&gt; Siga o canal da Agência Brasil no WhatsApp Confrontos da fase preliminar da Libertadores 2027 PRIMEIRA FASE\\ Melgar-PER x Real Potosí-BOL Nacional-URU x La Guaira-VEN Universidad Católica-EQU x Recoleta-PAR Clubes à esquerda farão jogo da volta em casa SEGUNDA FASE\\ América de Cali-COL x Coquimbo Unido-CHI Athletico-PR x Real Potosí-BOL ou Melgar-PER Deportivo Táchira-VEN x La Guaira-VEN ou Nacional-URU Montevideo City Torque-URU x Aucas-EQU Libertad-PAR x Recoleta-PAR ou Universidad Católica-EQU The Strongest-BOL x Independiente Rivadavia-ARG Atlético Nacional-COL x Sport Huancayo-PER Santos x Everton-CHI Clubes à esquerda farão jogo da volta em casa TERCEIRA FASE\\ América de Cali-COL ou Coquimbo Unido-CHI x Santos ou Everton-CHI Athletico-PR ou Real Potosí-BOL / Melgar-PER x Atlético Nacional-COL ou Sport Huancayo-PER Deportivo Táchira-VEN ou La Guaira-VEN / Nacional-URU x The Strongest-BOL ou Independiente Rivadavia-ARG Montevideo City Torque-URU ou Aucas-EQU x Libertad-PAR ou Recoleta-PAR / Universidad Católica-EQU Clubes mais bem posicionados no ranking de clubes da Conmebol decidirão vaga em casa GloriaEterna https://t.co/yxbmE0RQuI — CONMEBOL Libertadores (@Libertadores) December 17, 2026 Copa Libertadores 2027 - calendário Primeira fase prévia: 2 a 4 de fevereiro (ida); e 9 a 11 de fevereiro (volta); Segunda fase prévia: 16 a 18 de fevereiro (ida); e 23 a 25 de fevereiro (volta); Terceira fase prévia: 2 a 4 de março (ida); e 9 a 11 de março (volta); Sorteio da fase de grupos: 17 de março; 1ª rodada: 6 a 8 de abril 2ª rodada: 13 a 15 de abril 3ª rodada: 27 a 29 de abril 4ª rodada: 4 a 6 de maio 5ª rodada: 18 a 20 de maio 6ª rodada: 25 a 27 de maio Sorteio do mata-mata: 2 de junho; Oitavas de final: 10 a 12 de agosto (ida); e 17 a 19 de agosto (volta); Quartas de final: 7 a 9 de setembro (ida); e 14 a 16 de setembro (volta); Semifinal: 12 a 14 de outubro (ida); e 19 a 21 de outubro (volta); Final: 27 de novembro Brasileirão: Inter é rebaixado e Botafogo cai pela quarta vez Internacional perde do Cruzeiro em Belo Horizonte e é rebaixado no Campeonato Brasileiro. CBF anuncia apoio à reeleição de Infantino à presidência da Fifa CBF, apoio, reeleição, Gianni Infantino - em 16/12/2026 Esqui cross-country: Ribera é ouro e Aline Rocha prata na Finlândia Cristina Ribera conquista ouro na prova sprint da classe sitting da Copa do Mundo, esqui cross-country - em 16/12/2026 Rio de Janeiro (RJ), 01/01/2026 - Pessoas durante queima de fogos na virada do ano novo do réveillon em Copacabana. Foto: Fábio Motta/Prefeitura do Rio 10/07/2026 - Brasília - dinheiro, moeda, real, reais, cédula, cédulas, nota, notas, moeda brasileira, dinheiro brasileiro, inflação, inflação alta, deflação, economia, economia brasileira, mercado, mercado financeiro, finanças, finanças pessoais, orçamento, orçamento doméstico, renda, renda familiar, salário, salário mínimo, remuneração, vencimento, pagamento, poder de compra, custo de vida, custo dos alimentos, aumento de preços, alta dos preços, carestia, desvalorização, valorização, perda do poder de compra, crise econômica, recessão, crescimento econômico, consumo, consumidor, compras, supermercado, cesta básica, despesas, gastos, contas, contas a pagar, boletos, dívida, dívidas, endividamento, inadi",
+          "manchete": false
+        },
+        {
+          "n": 2,
+          "titulo": "Sorteio define adversários de Santos e Athletico-PR na pré-Libertadores",
+          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPWndWMVJSMVVsc0F1T0xRUi10ZmFIb0l4SE45bjNlamNSZGdTYkgyajh6d2Fab2EycUlhNEh5Sm8zN2Zic2h3OTlxR2tzNHB5d05HWV9qX2k3NUdOeEItazJpNmRuSjVVdm5TZElFbGpNMnBSVlN2LWp0eHlPSXZUZExRcTN2MnNtMTVxMXdlbnRnNDEybVN0V0k4SkE3VC00OTAyNmc5ZUlFeURWSlZmZWsweTNpbHV2Yjg0RkRPbEo?oc=5",
+          "dominio": "folha.uol.com.br",
+          "data": "2026-12-17",
+          "trecho": "Sorteio define adversários de Santos e Athletico-PR na pré-Libertadores",
+          "completo": "",
+          "manchete": true
+        },
+        {
+          "n": 3,
+          "titulo": "Sorteio da Pré-Libertadores 2027 define adversários de Santos e Athletico-PR",
+          "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPdnhtUW1GUmpMN0hXMWtKUHRhWjl1RG0wX09jNGNrTDY2cG1mWm4wNDBOVDhlLVlJekJNTFpBOU8wVUhJRWNuQjI1VGFvSWhIQy11TXpyTXZfOHd6YnozSmg3OXhXeXo4SUJfNTVyd0YtWmJhVkJoeUNuNzk5WGY3cVJWRzBkSjhKVTRGWHJlaVBfUmNiUTdMS0NydVpXUmJLM1Q4Nm9wWjhkZU1vRUctdlhTSUV4SUctWlQ5d0Y1SGhGaVVNZVY2dVZVZU9fRkVaMXd4RnNKNUxLZw?oc=5",
+          "dominio": "otempo.com.br",
+          "data": "2026-12-17",
+          "trecho": "Sorteio da Pré-Libertadores 2027 define adversários de Santos e Athletico-PR",
+          "completo": "",
+          "manchete": true
+        },
+        {
+          "n": 4,
+          "titulo": "Libertadores 2027: conheça os adversários de Santos e Athletico-PR na fase preliminar",
+          "url": "https://news.google.com/rss/articles/CBMikwJBVV95cUxOUWxmMjJQaDZsVWxjRm5VZTlmeTZOTEhVanl6c0ZnbXc2WHYyOXJaajI0a280SDNielpnU2h5c0NXc1lmVU5DakN3ZG9hUHZkT3FqY2dmZ1d0aGxuUEhVZE9VSzhELWIzSmVQX3pFbXZRMUNXb3FZQThfX0p2Q21PZmpnX2c5ZDRnaWd3WEZfM3ZvM09WenZNUzhzSTM2MVdVZHhiVzJJN3Q1RDU1OENvbEl4S2JIeU9nMWIzalhQMVBLUTRoOVBFclN1ckhjUEllNXl6LVlJek9IcXN0V3ZfZVd3emJWVVJpNGZ0TjNkMnFocHAtSHBWU3RoVDBreXo1OXUyX3hUM0xBbnVOa2VKaGhIUQ?oc=5",
+          "dominio": "terra.com.br",
+          "data": "2026-12-17",
+          "trecho": "Libertadores 2027: conheça os adversários de Santos e Athletico-PR na fase preliminar",
+          "completo": "",
+          "manchete": true
+        },
+        {
+          "n": 5,
+          "titulo": "Veja os adversários de Santos e Athletico-PR na pré-Libertadores",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOcDdhTjJJVEpZSTVmQ2dQLTZub05tcU1KOWhFWmRCajhWZTZtMHdOSVNqeUc1bVJmVzRqeW0tNW1DdHpIaEQ5am1raVZUaTlpUFRtZ2hyQnMyXzlvSFRnYjdkeVZzZUlZanRJZDBqWFFmdHZURG1ScFl3Tkc3a05OdWlVU3ZIQW9DT2ZaT2x5OW1aUjIwOERwcW9mWURHWXh3QklkdDdHZkFtSkZ6d1E?oc=5",
+          "dominio": "placar.com.br",
+          "data": "2026-12-17",
+          "trecho": "Veja os adversários de Santos e Athletico-PR na pré-Libertadores",
+          "completo": "",
+          "manchete": true
+        }
+      ],
+      "n": 2
+    }
+  ],
+  "roteiro": {
+    "gancho_fala": "A Conmebol mudou as regras da Libertadores!",
+    "gancho_tela": "Libertadores: Mudança",
+    "cenas": [
+      {
+        "noticia": 1,
+        "fala": "A Conmebol alterou o regulamento da Copa Libertadores para a edição de dois mil e vinte e sete, mexendo nas regras dos confrontos das oitavas de final.",
+        "tela": "Libertadores muda regras para 2027",
+        "editoria": "copas",
+        "destaque": "Regras novas",
+        "imagens": [
+          "stadium night lights",
+          "soccer ball center circle"
+        ],
+        "imagem_ia": "a football stadium at night seen from the stands, floodlights on, ball resting in the center circle",
+        "modelo": "",
+        "imagem_prompt": "stadium night lights",
+        "contexto": ""
+      },
+      {
+        "noticia": 3,
+        "fala": "No mercado da bola, o Santos garantiu a permanência do atacante Everton Cebolinha com renovação de contrato até dois mil e vinte e nove.",
+        "tela": "Santos renova com Everton Cebolinha",
+        "editoria": "mercado da bola",
+        "destaque": "Até 2029",
+        "imagens": [
+          "soccer player celebrating",
+          "stadium turf close up"
+        ],
+        "imagem_ia": "a football player celebrating on the pitch with arms raised, stadium in the background",
+        "modelo": "renovacao",
+        "nome": "Everton Cebolinha",
+        "para": "2029",
+        "imagem_prompt": "soccer player celebrating",
+        "contexto": "",
+        "carimbo": "RENOVOU",
+        "de": "",
+        "liga": "",
+        "itens": [],
+        "detalhes": []
+      },
+      {
+        "noticia": 4,
+        "fala": "E tem mais reforço: o Athletico Paranaense acertou a contratação de Luan Cândido para a temporada de dois mil e vinte e sete.",
+        "tela": "Athletico-PR contrata Luan Cândido",
+        "editoria": "mercado da bola",
+        "destaque": "2027",
+        "imagens": [
+          "soccer player running",
+          "stadium floodlights sky"
+        ],
+        "imagem_ia": "a soccer player running with the ball on a green pitch, stadium stands blurred",
+        "modelo": "contratacao",
+        "nome": "Luan Cândido",
+        "para": "Athletico-PR",
+        "imagem_prompt": "soccer player running",
+        "contexto": "",
+        "carimbo": "ACERTADO",
+        "de": "",
+        "liga": "",
+        "itens": [],
+        "detalhes": []
+      },
+      {
+        "noticia": 5,
+        "fala": "Lá fora, o Real Madrid tratou a declaração do atacante Endrick sobre uma possível saída como um erro juvenil.",
+        "tela": "Real Madrid avalia fala de Endrick",
+        "editoria": "futebol internacional",
+        "destaque": "Erro juvenil",
+        "imagens": [
+          "soccer stadium bench",
+          "football referee whistle"
+        ],
+        "imagem_ia": "a modern football stadium interior with empty seats and bright floodlights",
+        "modelo": "investigacao",
+        "nome": "Endrick",
+        "para": "Real Madrid",
+        "imagem_prompt": "soccer stadium bench",
+        "contexto": "",
+        "carimbo": "INVESTIGADO",
+        "de": "",
+        "liga": "",
+        "itens": [],
+        "detalhes": []
+      }
+    ],
+    "titulo": "Libertadores muda regras e mercado agita | VARzeiro",
+    "descricao": "Confira as mudanças na Libertadores de 2027, a renovação de Everton Cebolinha no Santos e as últimas do mercado da bola.",
+    "pergunta": "Quem leva o título da Libertadores em 2027? 👇",
+    "hashtags": [
+      "libertadores",
+      "futebol",
+      "mercadodabola"
+    ],
+    "cartao_avisos": [
+      "notícia 1: tirado do cartão (não está nas matérias da notícia): cartão de regra/calendário mudou sem de: a cena volta a ser de foto"
+    ],
+    "fechamento_fala": "Esse foi o giro da bola do VARzeiro. Amanhã tem mais: segue o canal.",
+    "fechamento_tela": "Amanhã tem *mais*",
+    "serie": "Giro da bola"
+  },
+  "duracao_estimada": 47,
+  "alertas": [
+    "notícia 1: tirado do cartão (não está nas matérias da notícia): cartão de regra/calendário mudou sem de: a cena volta a ser de foto"
+  ],
+  "historico": [
+    {
+      "ts": "2026-12-18T13:58:26.212Z",
+      "acao": "criada"
+    },
+    {
+      "ts": "2026-12-18T14:12:52.744Z",
+      "acao": "ajuste: O revisor do canal achou estes problemas. Corrija TODOS, mudando só o texto (os fatos e as fontes não mudam):\n- abertura"
+    },
+    {
+      "ts": "2026-12-18T14:13:13.582Z",
+      "acao": "ajuste: O revisor do canal achou estes problemas. Corrija TODOS, mudando só o texto (os fatos e as fontes não mudam):\n- revisor:"
+    },
+    {
+      "ts": "2026-12-18T14:13:18.539Z",
+      "acao": "revisor: aprovar depois de 2 correção(ões)"
+    },
+    {
+      "ts": "2026-12-18T14:13:24.019Z",
+      "acao": "aprovada"
+    },
+    {
+      "ts": "2026-12-18T14:13:24.019Z",
+      "acao": "aprovada pelo agente revisor"
+    }
+  ],
+  "descartes_edicao": 0,
+  "revisor": {
+    "modo": "sozinho",
+    "problemas": [],
+    "decisao": "aprovar",
+    "motivos": [],
+    "avisos": [
+      "ficou assim (forma, não conteúdo): notícia 1: tirado do cartão (não está nas matérias da notícia): cartão de regra/calendário mudou sem de: a cena volta a ser de foto"
+    ],
+    "tentativas": 2,
+    "passos": [
+      "ajustar (3 problemas)",
+      "ajustar (1 problema)",
+      "aprovar"
+    ],
+    "em": "2026-12-18T14:13:18.539Z"
+  },
+  "versao": 3,
+  "telegram_msg": 140,
+  "mensagens": [
+    137,
+    138,
+    139,
+    140
+  ],
+  "aprovada_em": "2026-12-18T14:13:24.019Z",
+  "producao_pedida": "2026-12-18T14:13:24.019Z"
+}
