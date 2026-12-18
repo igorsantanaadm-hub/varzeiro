@@ -1,5 +1,5 @@
 // 🎬 Robô VARzeiro — PRODUÇÃO DO VÍDEO
-// Giro aprovado → narração (Gemini; reserva Kokoro) + fotos ilustrativas (Pexels/Pixabay) + telas (HTML) + montagem (FFmpeg) → Telegram.
+// Giro aprovado → narração (Gemini; reserva Kokoro) + imagens ilustrativas (Openverse, Wikimedia, Pixabay, IA) + telas (HTML) + montagem (FFmpeg) → Telegram.
 // Nada é publicado daqui. Com o agente revisor (config revisor: sozinho), ele confere o vídeo e, limpo, aprova e chama o agendamento.
 const fs = require('fs');
 const os = require('os');
