@@ -56,8 +56,11 @@ function termosDeBusca(termo) {
 // Foto genérica da editoria: último recurso antes do fundo só de cor
 const RESERVA_EDITORIA = { 'economia': 'money coins', 'politica': 'government building', 'mundo': 'world map',
   'brasil': 'city skyline', 'saude e ciencia': 'hospital', 'tecnologia': 'technology', 'esportes': 'stadium', 'cultura': 'concert stage',
-  'arbitragem': 'soccer referee' };
-const reservaDaEditoria = ed => RESERVA_EDITORIA[norm(ed).trim()] || 'newspaper';
+  'arbitragem': 'soccer referee',
+  // 18/12/2026: editorias do VARzeiro (antes caíam todas em "newspaper": jornal alemão para a saída do Tite)
+  'mercado da bola': 'soccer stadium', 'brasileirao': 'soccer stadium', 'selecao': 'soccer ball grass', 'copas': 'soccer stadium night',
+  'futebol internacional': 'soccer stadium crowd', 'resultados': 'soccer goal net' };
+const reservaDaEditoria = ed => RESERVA_EDITORIA[norm(ed).trim()] || 'soccer stadium';
 
 // ------------------------------------------------------------------ licenças (puro, testável)
 // Só licenças que deixam usar num vídeo de canal com anúncio e recortar/animar a imagem:
@@ -241,6 +244,27 @@ async function baixar(url, destino, maxMB = 40) {
   return true;
 }
 
+// 3 quadros do vídeo (15%, 50% e 85% da duração) lado a lado numa imagem só, para a conferência (18/12/2026).
+// Precisa do FFmpeg (só na produção). Sem ele ou com erro: devolve false e fica valendo a amostra (não trava o vídeo).
+function momentosDosQuadros(duracao) {
+  const d = Number(duracao);
+  return d > 0 ? [0.15, 0.5, 0.85].map(x => Math.round(d * x * 100) / 100) : [];
+}
+function quadrosDoVideo(video, saida) {
+  try {
+    const { spawnSync } = require('child_process');
+    const pr = spawnSync('ffprobe', ['-v', 'error', '-show_entries', 'format=duration', '-of', 'csv=p=0', video], { encoding: 'utf8', timeout: 30000 });
+    const ts = momentosDosQuadros(parseFloat(pr.stdout));
+    if (ts.length !== 3) return false;
+    const args = ['-y', '-v', 'error'];
+    for (const t of ts) args.push('-ss', String(t), '-i', video);
+    args.push('-filter_complex', '[0:v]scale=480:270,setsar=1[a];[1:v]scale=480:270,setsar=1[b];[2:v]scale=480:270,setsar=1[c];[a][b][c]hstack=inputs=3',
+      '-frames:v', '1', saida);
+    const r = spawnSync('ffmpeg', args, { timeout: 60000 });
+    return r.status === 0 && fs.existsSync(saida) && fs.statSync(saida).size > 0;
+  } catch (e) { return false; }
+}
+
 // ------------------------------------------------------------------ busca com conferência (07/12/2026)
 // Procura num banco, confere cada candidato com a IA (conferir(arquivo, candidato) → { aprovada, problemas, conferida })
 // e baixa o primeiro aprovado. Reprovado vai para "evitar" (não volta neste vídeo).
@@ -274,6 +298,21 @@ async function buscarImagem({ termo, destino, evitar = new Set(), banco, context
         if (mesma) fs.renameSync(amostra, final); else fs.rmSync(amostra, { force: true });
       }
       if (!(conferir && mesma) && !(await baixar(cand.url, final, cand.tipo === 'video' ? 30 : 25))) { evitar.add(cand.id); continue; }
+      // 18/12/2026: vídeo de banco aprovado pelo quadro de amostra → confere também 3 quadros do vídeo (início, meio, fim)
+      // numa imagem só (1 pedido a mais). A amostra mostrava estádio e o vídeo trazia outra cena (auditoria de 12/12).
+      if (conferir && cand.tipo === 'video') {
+        const quadros = destino.replace(/\.\w+$/, '-quadros.jpg');
+        if (quadrosDoVideo(final, quadros)) {
+          const v2 = await conferir(quadros, Object.assign({}, cand, { tipo: 'quadros' }));
+          fs.rmSync(quadros, { force: true });
+          if (!v2.aprovada) {
+            fs.rmSync(final, { force: true });
+            evitar.add(cand.id); USO.reprovadas++;
+            c.log('  ' + banco + ' reprovada nos 3 quadros (' + cand.id.slice(0, 60) + '): ' + (v2.problemas || []).join('; ').slice(0, 160));
+            continue;
+          }
+        }
+      }
       evitar.add(cand.id);
       if (cand.tipo === 'video') USO.videos++; else USO.fotos++;
       if (t !== termos[0]) c.log('  achada com a busca mais larga "' + t + '"');
@@ -302,5 +341,5 @@ async function buscarFoto(termo, destino, evitar = new Set(), editoria) {
   return null;
 }
 
-module.exports = { buscarImagem, buscarFoto, fotoServe, termosDeBusca, escolherArquivoDeVideo, reservaDaEditoria, licencaLivre, licencasAceitas, tipoLicenca, nomeLicenca,
+module.exports = { momentosDosQuadros, quadrosDoVideo, buscarImagem, buscarFoto, fotoServe, termosDeBusca, escolherArquivoDeVideo, reservaDaEditoria, licencaLivre, licencasAceitas, tipoLicenca, nomeLicenca,
   creditoComLicenca, fotoDaMateria, agenciaDe, bancoDisponivel, BANCOS, AGENCIAS, USO };

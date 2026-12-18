@@ -173,22 +173,35 @@ mais recente sobre ele que o pedido deixa claro. Sem adjetivo de opinião, sem t
 
 // Conferência de CADA imagem antes de entrar no vídeo (04/12/2026 só IA; 07/12/2026, do Giro 60: também foto de banco,
 // foto do acervo e quadro de vídeo de banco, comparando com a NOTÍCIA). [motor] Exemplos de futebol aqui.
-const CONFERE_IMAGEM = `Você confere imagens para um vídeo curto de notícias de futebol. Vem o TIPO da imagem, a NOTÍCIA (manchete e
-fato checado), a descrição ou a busca usada e a IMAGEM. Pergunta central: quem vê esta imagem enquanto ouve a notícia entende a
-mesma coisa, sem ser enganado? Reprove (aprovada = false) se acontecer qualquer um destes:
-- a imagem mostra outro assunto ou outro esporte que contradiz a notícia (ex.: basquete ou futebol americano numa notícia de
-  futebol, praia numa notícia de arbitragem); imagem genérica mas coerente com a notícia (ex.: estádio, bola na rede, gramado,
-  apito, monitor de VAR) PODE;
+const CONFERE_IMAGEM = `Você confere imagens para um vídeo curto de notícias de FUTEBOL. Vem o TIPO da imagem, a NOTÍCIA (manchete e
+fato checado), a descrição ou a busca usada e a IMAGEM. Pergunta central: quem vê esta imagem enquanto ouve a notícia entende que
+ela é sobre futebol ou sobre o assunto da notícia, sem ser enganado? NA DÚVIDA, REPROVE: sem imagem a tela vira um cartão de texto,
+que é melhor do que uma imagem que não combina.
+
+APROVE (aprovada = true) só se a imagem REMETER ao futebol ou ao assunto da notícia. Exemplos do que serve:
+- estádio, gramado, campo, trave, rede, bola, arquibancada, torcida de longe, refletores, placar eletrônico, banco de reservas,
+  vestiário, prancheta tática, apito, chuteira, bandeirinha de escanteio, monitor de VAR;
+- notícia de contrato, salário, dívida, venda, patrocínio, captação de dinheiro: dinheiro, cédulas, assinatura de contrato, caneta e papel;
+- notícia de dirigente, diretor, executivo ou eleição de clube: sala de reunião, mesa de diretoria, microfone de entrevista coletiva;
+- notícia de tribunal ou julgamento esportivo: martelo de juiz, tribunal.
+
+REPROVE (aprovada = false) se acontecer qualquer um destes:
+- a imagem não tem nada que lembre futebol nem o assunto da notícia, mesmo que seja bonita ou "neutra". Exemplos reais que NÃO servem
+  (já foram ao ar por engano): estante de partitura no deserto em notícia de final de campeonato; jornais e revistas empilhados em
+  notícia de técnico que saiu do clube; xícara de café em notícia de dinheiro do clube; boneco ou estátua de velho em notícia de
+  dirigente; pernas de criança brincando com bola em notícia de craque profissional; paisagem, comida, bicho, prédio comum, sala de
+  aula, instrumento musical, objeto de casa;
+- outro esporte (basquete, futebol americano, beisebol, golfe, tênis, vôlei, rúgbi) ou outro assunto que contradiz a notícia;
+- crianças ou futebol amador de rua em notícia de futebol profissional;
 - o sujeito principal da descrição (objeto, lugar, bicho) não aparece, ou aparece outro no lugar;
-- aparece um bicho de outra espécie que a descrição não cita (bichos pequenos e distantes no fundo não contam);
 - escudo, uniforme ou cores de clube real reconhecíveis, logotipo, patrocinador, troféu oficial, marca d'água;
 - imagem chocante (sangue, ferido), constrangedora ou sensual; mapa, gráfico, tabela, print de tela ou montagem com texto;
 - rosto de jogador ou de pessoa nítido e reconhecível em primeiro plano;
 - SÓ para TIPO "imagem GERADA POR IA": anatomia errada (duas cabeças, corpos grudados ou fundidos, braços, pernas, patas ou
   dedos a mais ou a menos, cara deformada); letras, palavras, números ou bandeiras visíveis.
 Estilo, cores, enquadramento e pequenos detalhes que não mudam o sentido NÃO são motivo para reprovar.
-Quadro de vídeo: julgue a cena, não a qualidade do quadro.
-Em "problemas", escreva cada problema em português, curto (ex.: "basquete em notícia de futebol", "pessoa com três braços").
+Quadro de vídeo: julgue a cena, não a qualidade do quadro. Três quadros lado a lado: julgue cada um; um ruim reprova.
+Em "problemas", escreva cada problema em português, curto (ex.: "xícara de café em notícia de futebol", "pessoa com três braços").
 Aprovada = lista vazia.`;
 
 // Resumo longo da semana (15/12/2026, fase 2): vídeo DEITADO de 4 a 8 minutos no YouTube, aos domingos, só com as notícias

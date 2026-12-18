@@ -205,9 +205,14 @@ async function produzir(pauta, pasta, opcoes = {}) {
     // edição de placar (07/12/2026): a cena é o cartão de placar (só texto, sem escudo nem foto): não busca imagem
     if (cena.placar) { c.log('2/4 notícia ' + (i + 1) + ': cartão de placar (' + cena.placar.competicao + ')'); continue; }
     if (cartoes[i]) { c.log('2/4 notícia ' + (i + 1) + ': cartão de texto e números (' + cena.editoria + '), sem imagem'); continue; }
-    // o editor tirou a imagem desta cena (não combinava): foto genérica da editoria, que nunca destoa (02/12/2026: antes
-    // ficava só a cor de fundo, e o Igor achou fraco)
+    // o editor tirou a imagem desta cena (não combinava). 18/12/2026: vira cartão de texto (config imagem_reserva: cartao).
+    // Antes era a "foto genérica da editoria", sem conferência: no VARzeiro ela buscava "newspaper" e veio xícara de café.
     if (cena.sem_imagem) {
+      if (cfg.imagem_reserva !== 'foto') {
+        c.log('2/4 notícia ' + (i + 1) + ': editor tirou a imagem; vira cartão de texto');
+        cartoes[i] = v.cartaoReserva(cena);
+        continue;
+      }
       c.log('2/4 notícia ' + (i + 1) + ': editor tirou a imagem; usando foto genérica da editoria');
       fotos[i].push(await fotosBanco.buscarFoto(fotosBanco.reservaDaEditoria(cena.editoria), path.join(pasta, 'foto' + i + '-0.jpg'), usadas));
       continue;
@@ -227,7 +232,13 @@ async function produzir(pauta, pasta, opcoes = {}) {
       c.log('2/4 notícia ' + (i + 1) + ' (' + (n + 1) + '/' + nFotos.get(i) + '): ' + termo);
       const f = await imagemDaCena(pauta, cena, n, termo, destino, usadas, cfg);
       if (f && f.conferida) acervo.guardar(pauta.id, chave, f);
-      // se a 2ª ou 3ª não vier, a cena continua com a anterior; a 1ª, em último caso, vira a foto genérica da editoria
+      // se a 2ª ou 3ª não vier, a cena continua com a anterior. A 1ª: nada passou na conferência → cartão de texto
+      // (18/12/2026; config imagem_reserva: foto volta à foto genérica da editoria, sem conferência)
+      if (!f && n === 0 && cfg.imagem_reserva !== 'foto') {
+        c.log('2/4 notícia ' + (i + 1) + ': nenhuma imagem passou na conferência; vira cartão de texto');
+        cartoes[i] = v.cartaoReserva(cena);
+        break;
+      }
       fotos[i].push(f || fotos[i][n - 1] ||
         (n === 0 ? await fotosBanco.buscarFoto(fotosBanco.reservaDaEditoria(cena.editoria), destino, usadas) : null) || null);
     }
