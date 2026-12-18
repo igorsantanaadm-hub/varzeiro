@@ -1,7 +1,7 @@
 {
   "id": "V261218-1",
   "criada_em": "2026-12-18T13:58:26.212Z",
-  "status": "aprovada",
+  "status": "video_aprovado",
   "categoria": "giro",
   "edicao": {
     "nome": "dia",
@@ -708,6 +708,18 @@
     {
       "ts": "2026-12-18T14:13:24.019Z",
       "acao": "aprovada pelo agente revisor"
+    },
+    {
+      "ts": "2026-12-18T16:31:39.561Z",
+      "acao": "vídeo produzido"
+    },
+    {
+      "ts": "2026-12-18T16:31:39.563Z",
+      "acao": "vídeo aprovado"
+    },
+    {
+      "ts": "2026-12-18T16:31:39.565Z",
+      "acao": "vídeo aprovado pelo agente revisor"
     }
   ],
   "descartes_edicao": 0,
@@ -733,8 +745,62 @@
     137,
     138,
     139,
-    140
+    140,
+    142
   ],
   "aprovada_em": "2026-12-18T14:13:24.019Z",
-  "producao_pedida": "2026-12-18T14:13:24.019Z"
+  "producao_pedida": "2026-12-18T14:13:24.019Z",
+  "video": {
+    "produzido_em": "2026-12-18T16:31:39.561Z",
+    "duracao": 40.75,
+    "tamanho_mb": 4.8,
+    "file_id": "BAACAgEAAxkDAAOOayVf6vYeUX2xoY-vNkV3rPWSS0AAAoUJAAJigShFbjbEFh6d_6M9BA",
+    "telegram_msg": 142,
+    "prompts": [
+      "stadium night lights",
+      "soccer ball center circle"
+    ],
+    "minutos_producao": 2.2,
+    "voz": "Gemini (Puck)",
+    "trilha": {
+      "arquivo": "propria-documentario.mp3",
+      "id": "propria-documentario",
+      "titulo": "Documentário — piano de feltro e cordas, sem bateria forte (80 bpm)",
+      "autor": "Robô Jararaca (ferramentas/compor.py)",
+      "licenca": "própria",
+      "fonte": "composta por código, sem amostras de terceiros; copiada do Jararaca (mesmo dono)",
+      "adicionada_em": "2026-11-24T00:00:00.000Z"
+    },
+    "problemas": [],
+    "versao": 1,
+    "imagens": [
+      [
+        {
+          "id": "pixabayv:17725",
+          "banco": "video",
+          "credito": "Pixabay / websitestore",
+          "ia": false,
+          "video": true,
+          "do_acervo": false
+        },
+        {
+          "id": "openverse:aed4029c-7e26-452f-9d82-c894bd94d11e",
+          "banco": "openverse",
+          "credito": "chipgriffin / CC BY 2.0",
+          "ia": false,
+          "video": false,
+          "do_acervo": false
+        }
+      ],
+      [],
+      [],
+      []
+    ],
+    "creditos": [
+      "Pixabay / websitestore",
+      "chipgriffin / CC BY 2.0"
+    ],
+    "aprovado_em": "2026-12-18T16:31:39.563Z"
+  },
+  "revisor_agendar": "2026-12-18T16:31:39.565Z"
 }
