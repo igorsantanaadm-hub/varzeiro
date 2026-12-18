@@ -289,6 +289,7 @@ function arrumarRoteiro(k, noticias, serie, porNoticia = 1, cfg = {}) {
   k.fechamento_fala = serie.fala;
   k.fechamento_tela = serie.tela;
   k.serie = serie.nome;
+  r.maiusculasDasTelas(k, noticias);   // 18/12/2026: "Messi Fica No Inter Miami" → "Messi fica no Inter Miami"
   return r.nomeDoCanal(k);
 }
 

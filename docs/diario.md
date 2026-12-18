@@ -135,3 +135,8 @@
 - Prompt CONFERE_IMAGEM: aprova só o que REMETE ao futebol ou ao assunto (lista do que serve), com os 5 casos reais como exemplos do que reprovar; na dúvida, reprova. Vídeo aprovado na amostra é conferido de novo em 3 quadros (15/50/85%) numa imagem só (FFmpeg; +1 pedido).
 - Prova: workflow manual "Conferir imagens de teste" (`ferramentas/conferir-exemplos.js`): 5 ruins têm de reprovar e 2 boas passar. +1 teste (126).
 - 18/12: o PR #3 (rascunho de 10/12, entrada acima) entrou por um PR novo em cima do main; conflito só em `prompts.js` (prompt da conferência reescrito no item 4): ficou o prompt novo + a regra de gol/lance do #3, e a frase da AÇÃO nos termos de busca + o bloco dos cartões. 127 testes.
+
+## 18/12/2026 — auditoria de 12/12, item 5: títulos "Em Maiúscula Em Toda Palavra"
+- Só o V261208-1 teve o problema (5 telas: "Messi Fica No Inter Miami Em 2027"…); a IA escreveu assim e nada no código corrigia.
+- Agora `regras.js → maiusculasDasTelas` arruma abertura, título e telas: se o texto está em Title Case, só a 1ª palavra, siglas, números e nomes próprios ficam com maiúscula. Nome próprio = palavra com maiúscula NO MEIO de frase nas matérias da notícia (+ lista fixa: Seleção, Brasileirão, Libertadores…), não chute da IA. Título só de nomes ("Real Madrid, Corinthians e Seleção") não muda.
+- Roda no `arrumarRoteiro` (pautas) e de novo na produção (o editor pode reescrever a tela). Em todos os giros guardados, mudou exatamente as 5 telas do V261208-1. +1 teste (128).

@@ -244,6 +244,62 @@ function nomeDoCanal(k) {
   for (const c of k.cenas || []) { c.fala = corrigeNome(c.fala); c.tela = corrigeNome(c.tela); }
   return k;
 }
+// ------------------------------------------------------------------ maiúsculas nos títulos (18/12/2026, auditoria de 12/12)
+// A IA às vezes escreve a tela "Em Maiúscula Em Toda Palavra" ("Messi Fica No Inter Miami Em 2027"). Em português, só a
+// 1ª letra e os nomes próprios vão em maiúscula. Quem é nome próprio: palavra que aparece com maiúscula NO MEIO de uma frase
+// normal das matérias da notícia (ex.: "renovou com o Inter Miami") — não é chute da IA. Sigla (CBF, VAR) e número ficam.
+const PALAVRA = /[\p{L}\p{N}][\p{L}\p{N}'’-]*/gu;
+const maiuscula = w => /^\p{Lu}/u.test(w);
+const sigla = w => /^[\p{Lu}\p{N}-]{2,}$/u.test(w) && /\p{Lu}/u.test(w);
+// texto está "Em Maiúscula Em Toda Palavra"? Conta as palavras (menos a 1ª) que NÃO são sigla, número nem nome próprio
+// conhecido, inclusive as curtas ("No", "Em", "É"): 2 ou mais e quase todas com maiúscula. ("Real Madrid, Corinthians e Seleção" é só nome: não mexe.)
+function emTitleCase(texto, nomes = new Set()) {
+  const ws = (String(texto || '').match(PALAVRA) || []).slice(1)
+    .filter(w => !(w.length >= 2 && sigla(w)) && !/^\p{N}/u.test(w) && !nomes.has(w.toLowerCase()));
+  return ws.length >= 2 && ws.filter(maiuscula).length / ws.length >= 0.75;
+}
+// nomes que no futebol vão sempre com maiúscula, mesmo que as matérias da notícia não os tragam
+const NOMES_FIXOS = ['seleção', 'brasileirão', 'libertadores', 'sul-americana', 'copa', 'mundial', 'champions', 'varzeiro'];
+// nomes próprios das matérias: palavras com maiúscula que não abrem frase, em textos que não estão em Title Case
+function nomesProprios(textos) {
+  const nomes = new Set();
+  for (const t of textos || []) {
+    const s = String(t || '');
+    if (!s || emTitleCase(s, new Set(NOMES_FIXOS))) continue;   // manchete em Title Case não ensina nome
+    for (const frase of s.split(/[.!?:;\n|]+|\s[-–—]\s/)) {
+      (frase.match(PALAVRA) || []).forEach((w, i) => { if (i > 0 && maiuscula(w)) nomes.add(w.toLowerCase()); });
+    }
+  }
+  return nomes;
+}
+// "Messi Fica No Inter Miami Em 2027" → "Messi fica no Inter Miami em 2027" (puro, testável). Texto normal não muda.
+function capitalizacaoNormal(texto, nomes = new Set(NOMES_FIXOS)) {
+  if (!emTitleCase(texto, nomes)) return texto;
+  let primeira = true;
+  return String(texto).replace(PALAVRA, w => {
+    const era = primeira; primeira = false;
+    if (era || sigla(w) || /^\p{N}/u.test(w) || nomes.has(w.toLowerCase())) return w;
+    return w.toLowerCase();
+  });
+}
+// textos das matérias de cada notícia (manchetes, títulos das fontes, afirmações checadas, assunto)
+function textosDasNoticias(noticias) {
+  const out = [];
+  for (const n of noticias || []) {
+    out.push(n.manchete, n.assunto);
+    for (const f of n.fontes || []) out.push(f.titulo);
+    for (const a of ((n.checagem || {}).afirmacoes) || []) out.push(a.texto);
+  }
+  return out.filter(Boolean);
+}
+// arruma as telas do roteiro (abertura, título e cada notícia). Devolve o roteiro.
+function maiusculasDasTelas(k, noticias) {
+  const nomes = nomesProprios(textosDasNoticias(noticias));
+  NOMES_FIXOS.forEach(x => nomes.add(x));
+  for (const campo of ['gancho_tela', 'titulo']) if (k[campo]) k[campo] = capitalizacaoNormal(k[campo], nomes);
+  for (const c of k.cenas || []) if (c.tela && !c.placar) c.tela = capitalizacaoNormal(c.tela, nomes);
+  return k;
+}
 const falas = r => [r.gancho_fala].concat((r.cenas || []).map(c => c.fala), [r.fechamento_fala]).filter(Boolean);
 const telas = r => [r.gancho_tela, r.titulo].concat((r.cenas || []).map(c => c.tela)).filter(Boolean);
 function estimarDuracao(roteiro) {
@@ -372,7 +428,7 @@ function legendaRede(pauta, rede) {
   return texto.slice(0, LIMITE_LEGENDA[rede] || 2200);
 }
 
-module.exports = {
+module.exports = { emTitleCase, nomesProprios, capitalizacaoNormal, maiusculasDasTelas,
   norm, palavras, host, limpa, naoConta, ehOficial, ehReconhecido, RECONHECIDOS, grupoSite, nomeVeiculo, emPortugues, chaves, mesmoAssunto, relevantes,
   dec, lerRss, naoENoticia, ehLance, intercalar, STATUS, aplicarRegras, fontesUsadas, escolherNoticias,
   PALAVRAS_POR_SEG, FECHAMENTO_FALA, FECHAMENTO_TELA, SERIES, serieDaEdicao, nomeDoCanal, estimarDuracao, numeros, travas,

@@ -697,6 +697,26 @@ t('métricas: nomes de cada rede viram os mesmos campos; tempo do Instagram em s
     { visualizacoes: 210, alcance: 150, curtidas: 4, comentarios: 1, compartilhamentos: 2, tempo_medio_s: 21.4 });
 });
 
+t('títulos (auditoria 12/12): "Em Maiúscula Em Toda Palavra" vira o jeito normal; nome próprio e sigla ficam', () => {
+  const noticias = [{ manchete: 'Messi renova com o Inter Miami até 2027', fontes: [{ titulo: 'Messi fica no Inter Miami - 08/12/2026 - Esporte' }],
+    checagem: { afirmacoes: [{ texto: 'O Corinthians anunciou Ricardinho como executivo.' }] } }];
+  const k = { gancho_tela: 'Messi Fica Até 2027', titulo: 'Inter Miami: Messi confirma futuro até 2027 | VARzeiro',
+    cenas: [{ tela: 'Messi Fica No Inter Miami Em 2027' }, { tela: 'CBF Reformula Diretoria Da Seleção' },
+      { tela: 'Ricardinho É Executivo No Corinthians' }, { tela: 'Real Madrid, Corinthians e Seleção' }, { tela: 'Corinthians 2 x 1 Palmeiras', placar: {} }] };
+  r.maiusculasDasTelas(k, noticias);
+  assert.strictEqual(k.gancho_tela, 'Messi fica até 2027');
+  assert.strictEqual(k.cenas[0].tela, 'Messi fica no Inter Miami em 2027');
+  assert.strictEqual(k.cenas[1].tela, 'CBF reformula diretoria da Seleção', 'sigla fica; Seleção é nome fixo');
+  assert.strictEqual(k.cenas[2].tela, 'Ricardinho é executivo no Corinthians');
+  assert.strictEqual(k.cenas[3].tela, 'Real Madrid, Corinthians e Seleção', 'título só de nomes não muda');
+  assert.strictEqual(k.titulo, 'Inter Miami: Messi confirma futuro até 2027 | VARzeiro', 'título normal não muda');
+  assert.strictEqual(r.capitalizacaoNormal('Brasil vence a Itália por 2 a 1'), 'Brasil vence a Itália por 2 a 1');
+  assert.ok(!r.emTitleCase('Jorginho suspenso por 4 meses') && r.emTitleCase('Jorginho Suspenso Por Quatro Meses'));
+  // manchete inteira em Title Case não "ensina" nome próprio
+  assert.ok(!r.nomesProprios(['Flamengo Vence O Clássico']).has('vence'));
+  assert.ok(r.nomesProprios(['O técnico do Flamengo falou']).has('flamengo'));
+});
+
 t('imagens (auditoria 12/12): sem imagem que combine vira cartão; prompt exige futebol; vídeo conferido em 3 quadros', () => {
   const V = require('./visual');
   const k = V.cartaoReserva({ tela: 'Tite deixa o Botafogo', destaque: '', contexto: '' });
