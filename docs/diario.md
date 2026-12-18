@@ -116,3 +116,9 @@
 - Causa: o Igor trocou o nome da conta na Cloudflare (para o nome dele não aparecer no navegador). Esse nome faz parte do endereço `*.workers.dev`, e os robôs e o webhook do Telegram continuavam no endereço antigo, que deixou de existir.
 - Conserto: "Instalar a recepção (Cloudflare)" rodado nos 4 robôs; o `cloudflare/endereco.txt` passou para o endereço novo e o webhook foi religado sem apagar os cliques pendentes. Cliques testados logo depois: verdes nos 4.
 - Regra: mudou o nome da conta (subdomínio) da Cloudflare → rodar "Instalar a recepção" em cada robô na hora.
+
+## 17/12/2026 — auditoria de 12/12, itens 1 a 3 (placar sumido, inscritos do YouTube, erros do Buffer)
+- Item 1: placar e fechamento não saíam por 3 causas em sequência (ROBO_PAT da recepção até 09/12; `proximoNumero` em 09–10/12; máquinas do GitHub congelando em 10–14/12, resolvido pelo vigia de 14/12). Recepção reinstalada em 12/12 (repescagens na Cloudflare). Desde 15/12 todas as largadas rodam no horário; dia sem jogo não gera vídeo, como deve.
+- Item 2: não era defeito. O canal é achado certo (o caminho direto achou o vídeo V261203-1 nele); inscritos reais: 0 até 10/12, 1 desde 15/12.
+- Item 3: o YouTube direto funciona; "Post not found"/"nenhum vídeo" = o vídeo não saiu mesmo. Desde 15/12 os posts do YouTube ficam em "error" no Buffer (provável canal desconectado; o Igor reconecta). Agora `metricas.js` lê o motivo (`error` do post, campos descobertos na hora), grava `falha_publicacao`/`motivo` e avisa no Telegram 1 vez por vídeo e rede (giro de teste T… não avisa). +1 teste (125).
+- Fica para decidir: subir o Short direto pela API do YouTube quando o Buffer falhar (parte 3).

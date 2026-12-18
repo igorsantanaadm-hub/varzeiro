@@ -686,6 +686,19 @@ t('métricas: nomes de cada rede viram os mesmos campos; tempo do Instagram em s
     { visualizacoes: 210, alcance: 150, curtidas: 4, comentarios: 1, compartilhamentos: 2, tempo_medio_s: 21.4 });
 });
 
+t('métricas: post com ERRO no Buffer mostra o motivo e avisa no Telegram 1 vez por vídeo (17/12)', () => {
+  assert.strictEqual(mt.motivoTexto({ message: 'Token expired', supportUrl: 'https://x' }), 'Token expired', 'link de ajuda não entra no motivo');
+  assert.strictEqual(mt.motivoTexto(null), 'motivo não informado pelo Buffer');
+  assert.strictEqual(mt.motivoTexto({ message: '' , code: 'AUTH' }), 'AUTH');
+  const falha = { id: 'V261215-2', rede: 'youtube', titulo: 'Giro', falha_publicacao: true, motivo: 'Token expired' };
+  const aviso = mt.avisoFalha([], falha);
+  assert.ok(aviso.includes('YouTube não publicou V261215-2') && aviso.includes('Token expired'), aviso);
+  assert.strictEqual(mt.avisoFalha([falha], Object.assign({}, falha)), null, 'o mesmo vídeo e rede não avisa de novo');
+  assert.ok(mt.avisoFalha([Object.assign({}, falha, { rede: 'tiktok' })], falha), 'outra rede não conta');
+  assert.strictEqual(mt.avisoFalha([], Object.assign({}, falha, { id: 'T261215-1' })), null, 'giro de teste não avisa');
+  assert.strictEqual(mt.avisoFalha([], { id: 'V1', rede: 'youtube', erro: 'post ainda não saiu' }), null, 'agendado/sem números não é falha');
+});
+
 t('métricas: acha os posts de cada rede (Meta e Buffer) e para de medir depois de 14 dias', () => {
   const p = Object.assign(pautaTeste(), { status: 'video_aprovado', video: { duracao: 50 },
     redes: { instagram: { id: 'ig1', quando: '2026-11-25T13:00:00Z' }, facebook: { id: 'fb1', quando: '2026-11-25T12:00:00Z' } },

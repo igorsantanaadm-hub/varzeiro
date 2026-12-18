@@ -205,12 +205,52 @@ function lerMetricasBuffer(lista) {
   }
   return out;
 }
+// Motivo do erro de um post do Buffer (campo "error", tipo PostPublishingError). Os nomes dos campos são descobertos
+// na hora, como os das métricas; se nada vier, devolve um texto genérico (nunca derruba a coleta).
+async function motivoErroBuffer(b, d, idPost) {
+  try {
+    const T = 'name kind ofType { name kind }';
+    const t = (await b.api('query { __type(name: "PostPublishingError") { fields { name type { ' + T + ' } } } }')).__type;
+    const simples = ((t && t.fields) || []).filter(f => ['SCALAR', 'ENUM'].includes((f.type.ofType || f.type).kind)).map(f => f.name);
+    if (!simples.length) return 'motivo não informado pelo Buffer';
+    const consulta = 'query ($v: ' + d.tipoArg + ') { ' + d.campo + '(' + d.arg + ': $v) { error { ' + simples.join(' ') + ' } } }';
+    const r = (await b.api(consulta, { v: d.argEhObjeto ? { id: idPost } : idPost }))[d.campo];
+    return motivoTexto(r && r.error);
+  } catch (e) { return 'motivo não lido (' + String(e.message).slice(0, 80) + ')'; }
+}
+// { message: 'Token expired', supportUrl: '...' } → "Token expired" (puro, testável)
+function motivoTexto(erro) {
+  if (!erro || typeof erro !== 'object') return 'motivo não informado pelo Buffer';
+  const pref = ['message', 'userFriendlyMessage', 'rawError', 'code', 'type'];
+  const chaves = pref.filter(k => erro[k] != null && erro[k] !== '').concat(Object.keys(erro).filter(k => !pref.includes(k) && !/url$/i.test(k) && erro[k] != null && erro[k] !== ''));
+  const txt = [...new Set(chaves.map(k => String(erro[k]).replace(/\s+/g, ' ').trim()))].filter(Boolean).join(' · ');
+  return (txt || 'motivo não informado pelo Buffer').slice(0, 200);
+}
+
+// Aviso no Telegram quando uma rede do Buffer não publicou: 1 vez por vídeo e rede (olha as leituras já gravadas).
+// Giro de teste (id começando com T) não avisa. Puro, testável.
+function avisoFalha(antigas, linha) {
+  if (!linha || !linha.falha_publicacao || /^T/.test(String(linha.id))) return null;
+  if ((antigas || []).some(l => l && l.id === linha.id && l.rede === linha.rede && l.falha_publicacao)) return null;
+  return '⚠️ ' + (NOME_REDE[linha.rede] || linha.rede) + ' não publicou ' + linha.id + (linha.titulo ? ' (' + linha.titulo + ')' : '') + '.\n' +
+    'Motivo do Buffer: ' + (linha.motivo || 'não informado') + '\n' +
+    'Abra o Buffer → canal da rede: se pedir para reconectar, reconecte. Instagram e Facebook não são afetados.';
+}
+
 async function metricasBuffer(b, idPost) {
   const d = await descobrirBuffer(b);
   const sel = d.camposMetrica.length ? d.camposMetrica.join(' ') : 'name value';
   const consulta = 'query ($v: ' + d.tipoArg + ') { ' + d.campo + '(' + d.arg + ': $v) { id status sentAt metricsUpdatedAt metrics { ' + sel + ' } } }';
   const r = (await b.api(consulta, { v: d.argEhObjeto ? { id: idPost } : idPost }))[d.campo];
   if (!r) throw new Error('o Buffer não achou o post ' + idPost);
+  // 17/12/2026: post em ERRO no Buffer = a rede recusou (não saiu). Antes ficava só "ainda não saiu", sem motivo e sem aviso.
+  if (r.status && /error|fail/i.test(String(r.status))) {
+    const motivo = await motivoErroBuffer(b, d, idPost);
+    const e = new Error('o Buffer não publicou (status ' + r.status + '): ' + motivo);
+    e.falhaPublicacao = true;
+    e.motivo = motivo;
+    throw e;
+  }
   if (r.status && !/sent|published/i.test(String(r.status))) throw new Error('post ainda não saiu no Buffer (status ' + r.status + ')');
   // 04/12: sem data de atualização = o Buffer ainda não recebeu números da rede (até ~24 h depois de sair).
   // Antes isso virava "0 em tudo" e parecia que o vídeo não tinha visualização nenhuma.
@@ -250,7 +290,7 @@ async function coletar() {
           if (p.rede !== 'youtube' || !process.env.YOUTUBE_API_KEY) throw e;
           let y;
           try { y = await require('./youtube').numerosDoVideo(c.lerConfig(), p.quando); }
-          catch (e2) { throw new Error('Buffer: ' + e.message + ' | direto no YouTube: ' + e2.message); }
+          catch (e2) { throw Object.assign(new Error('Buffer: ' + e.message + ' | direto no YouTube: ' + e2.message), { falhaPublicacao: e.falhaPublicacao, motivo: e.motivo }); }
           bruto = Object.assign({}, y.bruto);
           linha.fonte = 'youtube';
           linha.youtube_video = y.video;
@@ -261,9 +301,12 @@ async function coletar() {
       c.log(p.id + ' ' + p.rede + ': ' + JSON.stringify(linha.numeros));
     } catch (e) {
       linha.erro = e.message.slice(0, 300);
+      if (e.falhaPublicacao) { linha.falha_publicacao = true; linha.motivo = String(e.motivo || '').slice(0, 200); }
       c.log(p.id + ' ' + p.rede + ': sem números (' + linha.erro + ')');
     }
+    const aviso = avisoFalha(c.lerJsonl(ARQ), linha);
     c.acrescentarJsonl(ARQ, linha);
+    if (aviso) await c.telegram(aviso).catch(e => c.log('aviso de falha não enviado: ' + e.message));
   }
   // seguidores de cada rede (1 linha por rede e por dia em dados/seguidores.jsonl). Falha aqui não apaga os números acima.
   try {
@@ -285,7 +328,7 @@ async function principal() {
   }
 }
 
-module.exports = { lerInsights, facebookSociais, normalizar, postsPublicados, ultimas, relatorio, lerMetricasBuffer, DIAS_COLETA };
+module.exports = { lerInsights, facebookSociais, normalizar, postsPublicados, ultimas, relatorio, lerMetricasBuffer, motivoTexto, motivoErroBuffer, avisoFalha, DIAS_COLETA };
 
 // roda só depois de exportar: assim um módulo que pede este de volta (require circular) já acha as funções
 if (require.main === module) principal();
