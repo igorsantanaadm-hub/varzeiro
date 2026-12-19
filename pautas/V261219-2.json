@@ -1,0 +1,502 @@
+{
+  "id": "V261219-2",
+  "criada_em": "2026-12-19T13:49:59.632Z",
+  "status": "aprovada",
+  "categoria": "giro",
+  "edicao": {
+    "nome": "dia",
+    "tipo": "giro",
+    "texto": "12:30",
+    "publicar_em": "2026-12-19T15:30:00.000Z"
+  },
+  "vence_em": "2026-12-19T23:49:59.632Z",
+  "tema": "Palmeiras acerta contratação de atacante do Bragantino · Brasileirão de 2027 terá VAR para escanteios e impedimento semiautomático · Tiago Nunes acerta com Tigres do México · Definidas datas e locais da Recopa entre Palmeiras e Boca",
+  "noticias": [
+    {
+      "manchete": "Brasileirão de 2027 terá VAR para escanteios e impedimento semiautomático",
+      "veiculo": "Enfoque MS",
+      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQNWtBb3ZxbkpVTGhyX3BQQWtyY2tscGtwV0NKdWkwc1MzU21FbEp5V0lGRXZFRldRUnZoMXNoRFNoUk5aNWpGT3NyRURMY0xVeXFucWlMYkxDc1Jqb2wtWXdvUzNNNnR5bVhWdEZwaE1uakhGWEp2N2tqQURtWW1UcWNGQ05XaXdDWk5zNWJOMEIyX0pqS0tmUzVDcVNrZUhtT2dsNFZR?oc=5",
+      "assunto": "Brasileirão de 2027 terá VAR para escanteios e impedimento semiautomático",
+      "editoria": "arbitragem",
+      "nota": 8,
+      "violencia": false,
+      "checagem": {
+        "afirmacoes": [
+          {
+            "texto": "O Campeonato Brasileiro de 2027 terá revisão de escanteios pelo VAR e impedimento semiautomático em todas as partidas, segundo anúncio da CBF.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2,
+              3
+            ],
+            "independentes": 3,
+            "oficial": false,
+            "veiculos": [
+              "campograndenews.com.br",
+              "enfoquems.com.br",
+              "Terra"
+            ],
+            "reconhecidos": 1
+          },
+          {
+            "texto": "A CBF também anunciou mudanças nas transferências, no limite de estrangeiros e nas punições financeiras aos clubes.",
+            "status": "FONTE ÚNICA",
+            "fontes": [
+              1,
+              2
+            ],
+            "independentes": 2,
+            "oficial": false,
+            "veiculos": [
+              "campograndenews.com.br",
+              "enfoquems.com.br"
+            ],
+            "reconhecidos": 0
+          }
+        ],
+        "fato_central": "O Campeonato Brasileiro de 2027 terá revisão de escanteios pelo VAR e impedimento semiautomático, conforme anunciado pela CBF.",
+        "ressalvas": "",
+        "lados": "",
+        "data_do_fato": "19/12/2026",
+        "veredito": "PASSA",
+        "motivo": "O fato central está confirmado por múltiplas fontes e é recente.",
+        "ajustes": [
+          "rebaixei \"A CBF também anunciou mudanças nas transferências,…\" (só 0 veículo reconhecido entre campograndenews.com.br, enfoquems.com.br)"
+        ]
+      },
+      "fontes": [
+        {
+          "n": 1,
+          "titulo": "Brasileirão terá VAR nos escanteios e novas regras para transferências",
+          "url": "https://www.campograndenews.com.br/esportes/brasileirao-tera-var-nos-escanteios-e-novas-regras-para-transferencias",
+          "dominio": "campograndenews.com.br",
+          "data": "Sat, 19 Dec 2026 03:00:00 GMT",
+          "trecho": "O Campeonato Brasileiro de 2027 terá revisão de escanteios pelo VAR (árbitro de vídeo), impedimento semiautomático em todas as partidas, pausas de três",
+          "completo": "",
+          "manchete": false
+        },
+        {
+          "n": 2,
+          "titulo": "Brasileirão de 2027 terá VAR para escanteios e impedimento semiautomático",
+          "url": "https://www.enfoquems.com.br/brasileirao-de-2027-tera-var-para-escanteios-e-impedimento-semiautomatico",
+          "dominio": "enfoquems.com.br",
+          "data": "Sat, 19 Dec 2026 12:00:00 GMT",
+          "trecho": "CBF também anunciou mudanças nas transferências, no limite de estrangeiros e nas punições financeiras aos clubes. O Campeonato Brasileiro de 2027 terá",
+          "completo": "",
+          "manchete": false
+        },
+        {
+          "n": 3,
+          "titulo": "VAR poderá corrigir escanteio no Brasileirão-2027; veja mudanças",
+          "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQd0ZpazBaZXpDYXRmdEgxemxQQXN4NjlicHhxOTVfdHdrWi1GU21CaFdLY25UenpnbGpuYk5hWE9xeEUwZ2ozNVlFbm0tMm5FMjh0VUcxVkpJZzZhM282UU1XRU1kd0VudEwyQy1XR0E0TEdwbjVkTDJRajN3NW5LT055U0RYd0k1cWRfYmY1WWo3eDlCOGhvaFVXQmVKdkRNdExvSFR1cjRlemtEWVdBd1padGIwT0xFSFhocXd1MTdib1o2SGRpa1FkdWt3ZlE1NnZ2MWRUVVR5aG9yRTJYR3lTUHdFZw?oc=5",
+          "dominio": "terra.com.br",
+          "data": "2026-12-18",
+          "trecho": "VAR poderá corrigir escanteio no Brasileirão-2027; veja mudanças",
+          "completo": "",
+          "manchete": true
+        },
+        {
+          "n": 4,
+          "titulo": "Brasileirão 2027 terá VAR em revisões de escanteios e pausas para hidratação",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQSG9LSjZZTXNnQnFYMzljblZFQW9KSWxoYmQ3NDZzaHpWQ21Oel92ZnVSMFI0a0FBOVpwbE8wRDY5X0ZMRHNzOEsxcDNsU1ZYaTlGNnQxWnJDaE00aDFRRThkR1IweXRMc3pUczZ3bzhPWk0wekxvWnBvaVBMdnZHRDNZbTZvaFRkUkpkYmxqcHNjdGZFdVVBOWU0T0lBMEMwXzU5VENTWVZYdXRWQ0E?oc=5",
+          "dominio": "colunadofla.com",
+          "data": "2026-12-19",
+          "trecho": "Brasileirão 2027 terá VAR em revisões de escanteios e pausas para hidratação",
+          "completo": "",
+          "manchete": true
+        }
+      ],
+      "n": 4
+    },
+    {
+      "manchete": "Tiago Nunes acerta com Tigres, do México, e define futuro após deixar a LDU",
+      "veiculo": "LANCE!",
+      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOa0NMdTBBOTJzSU1aaWgyYjE2Yl9kTUw0cXdoQW5FeV9sRGN4YWM4ZkRwVmNhQXpHamE1WWZUajRFMmozSUM5U3drSjk4M1Q3T3pXYy1HVUxkTllfaVc1UG4wdW9zRkowSWQ5NDdfS2wzOXoxQnd5X0xtc1JtZ1BoeDBWNFVDckZPMHpsR3hMRk1PWElTYXNPaW9KQnNqeS1aeHhJaDBfc2VSbWJRZk94S1ROenYzeTZNMkRvb0JIQTJFTWs?oc=5",
+      "assunto": "Tiago Nunes acerta com Tigres do México",
+      "editoria": "mercado da bola",
+      "nota": 8,
+      "violencia": false,
+      "checagem": {
+        "afirmacoes": [
+          {
+            "texto": "Tiago Nunes acerta com o Tigres, do México, e define novo futuro após deixar a LDU.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2
+            ],
+            "independentes": 2,
+            "oficial": false,
+            "veiculos": [
+              "lance.com.br",
+              "ESPN"
+            ],
+            "reconhecidos": 2
+          },
+          {
+            "texto": "O treinador fechou contrato de uma temporada com o clube mexicano.",
+            "status": "FONTE ÚNICA",
+            "fontes": [
+              1
+            ],
+            "independentes": 1,
+            "oficial": false,
+            "veiculos": [
+              "lance.com.br"
+            ],
+            "reconhecidos": 1
+          },
+          {
+            "texto": "Tiago Nunes deixou a LDU, do Equador, em julho de 2026.",
+            "status": "FONTE ÚNICA",
+            "fontes": [
+              1
+            ],
+            "independentes": 1,
+            "oficial": false,
+            "veiculos": [
+              "lance.com.br"
+            ],
+            "reconhecidos": 1
+          }
+        ],
+        "fato_central": "Tiago Nunes acertou com o Tigres, do México, definindo seu futuro após deixar a LDU.",
+        "ressalvas": "A duração do contrato e a data exata da saída da LDU são informadas por apenas uma fonte.",
+        "lados": "",
+        "data_do_fato": "19/12/2026",
+        "veredito": "PASSA",
+        "motivo": "O fato central está confirmado por múltiplas fontes e é recente.",
+        "ajustes": []
+      },
+      "fontes": [
+        {
+          "n": 1,
+          "titulo": "Tiago Nunes acerta com Tigres, do México, e define futuro após deixar a LDU",
+          "url": "https://www.lance.com.br/futebol-internacional/tiago-nunes-acerta-com-tigres-do-mexico-e-define-futuro-apos-deixar-a-ldu.html",
+          "dominio": "lance.com.br",
+          "data": "Sat, 19 Dec 2026 12:00:00 GMT",
+          "trecho": "Tiago Nunes acerta contrato de uma temporada com o Tigres, do México, e inicia novo desafio após deixar a LDU, do Equador, em julho de 2026.",
+          "completo": "",
+          "manchete": false
+        },
+        {
+          "n": 2,
+          "titulo": "Tiago Nunes acerta com gigante do México e tem novo clube após passagem pela LDU",
+          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQaW93RkVsanU2VU5BZDk3S1FTeVBsbW9ta2hEZnoyZ2JTWllQcWNXYm1vRHhMUVFtbEs0R3pfMm9FaFNZRk55MEE2OE8yNGtwa2pnRldtSTA3aHRmS3hzczZ5VXpXVm5LOEFOS0JJZDQteHdWc3JEU0pmZ1FiVl92TG9DUnJlME9DT3d5aHhuZVZqb3dLZktxNjE1bkp3cGV0UFVOdE8xdXpONXh2eWp6VFhuQThHT2xqWXl2Z195cEptV0U?oc=5",
+          "dominio": "espn.com.br",
+          "data": "2026-12-19",
+          "trecho": "Tiago Nunes acerta com gigante do México e tem novo clube após passagem pela LDU",
+          "completo": "",
+          "manchete": true
+        }
+      ],
+      "n": 2
+    },
+    {
+      "manchete": "Palmeiras x Boca Juniors: datas, horários e locais dos jogos decisivos da Recopa Sul-Americana",
+      "veiculo": "O Tempo",
+      "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPXzU4WEJMbWtzYTB6SG5pcHVuWEVsZ3h1M3BpX2s3eFZFMi0xVGVVWDc3SF9uM2hHcndXYVVNUkZuSmlSSkQ5TmEtUFZQVVFXQjJGQ0tHQmNFamlsZ0V3c0t1ZzQyQ1d2NGhFNUxvdU04LWFBSnVqM0J0Ul85UXNVVVNGTU9ZMVRtUUdnMDhxQ041RDNyNzRWbjVUT21pRW5JcXlUeXdGRHpxRF9zN0xUWnVNdEpON1k5MjBHak9tZlZoSF9WLWNhWkxmRnZfdWM2RE1ZVkxCR2RzM0J6ZkhScTlYSlhDNmpzX0xGZjNadkUxTHVnV2c?oc=5",
+      "assunto": "Definidas datas e locais da Recopa entre Palmeiras e Boca",
+      "editoria": "copas",
+      "nota": 8,
+      "violencia": false,
+      "checagem": {
+        "afirmacoes": [
+          {
+            "texto": "A CONMEBOL confirmou nesta quinta-feira as datas e horários das finais da CONMEBOL Recopa 2027 entre Palmeiras e Boca Juniors.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2
+            ],
+            "independentes": 2,
+            "oficial": false,
+            "veiculos": [
+              "conmebol.com",
+              "lance.com.br"
+            ],
+            "reconhecidos": 2
+          }
+        ],
+        "fato_central": "A CONMEBOL confirmou as datas, horários e locais dos jogos da Recopa Sul-Americana de 2027 entre Palmeiras e Boca Juniors.",
+        "ressalvas": "Nenhuma ressalva relevante.",
+        "lados": "",
+        "data_do_fato": "17/12/2026",
+        "veredito": "PASSA",
+        "motivo": "O fato central está confirmado por fontes oficiais e de imprensa recentes.",
+        "ajustes": []
+      },
+      "fontes": [
+        {
+          "n": 1,
+          "titulo": "Agenda definida para a CONMEBOL Recopa 2027",
+          "url": "https://www.conmebol.com/pt-br/noticias-pt-br/agenda-definida-para-a-conmebol-recopa-2027",
+          "dominio": "conmebol.com",
+          "data": "Fri, 18 Dec 2026 13:00:00 GMT",
+          "trecho": "A Direção de Competições e Operações da CONMEBOL confirmou nesta quinta-feira, 17 de dezembro, as datas e horários das finais da CONMEBOL Recopa 2027,",
+          "completo": "",
+          "manchete": false
+        },
+        {
+          "n": 2,
+          "titulo": "Palmeiras x Boca Juniors: data, horário e local pela Recopa Sul-Americana",
+          "url": "https://www.lance.com.br/palmeiras/palmeiras-x-boca-juniors-datas-horarios-e-locais-dos-jogos-decisivos-da-recopa-sul-americana.html",
+          "dominio": "lance.com.br",
+          "data": "Sat, 19 Dec 2026 11:00:00 GMT",
+          "trecho": "Veja todos os detalhes dos confrontos entre Palmeiras e Boca Juniors, válidos pela decisão da Recopa Sul-Americana de 2027.",
+          "completo": "",
+          "manchete": false
+        }
+      ],
+      "n": 3
+    },
+    {
+      "manchete": "Papa mira Libertadores e tri do Brasileirão em chegada ao Flamengo",
+      "veiculo": "Band",
+      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPMUNPYTZkSGhJUmZxYUZzZExzSTlUbWVkc3lPWU9iOWlLV3NIam1NLUw0eHYtakNxREZCYVBNTEhLTGF3SW9QdlllRjNZaGdCYjVyV292Z1BIQ3VHMmtfNWtCZXp5bVJ4dC1Ca3kzeENtajdGZVhhblBPWmQwUldwTkdwTmFUNUhNLWc4V3ZZRFM3T182cFh4U3Q3ZWFQVy0wN1JzVENWS1NqaEJ0VERNcVZPTDRQZzh4NTFNN1NBRQ?oc=5",
+      "assunto": "Filipe Luís chega ao Flamengo com meta de Libertadores",
+      "editoria": "copas",
+      "nota": 8,
+      "violencia": false,
+      "checagem": {
+        "afirmacoes": [
+          {
+            "texto": "Papa chega ao Flamengo com a meta de ganhar uma Libertadores e o terceiro Brasileirão seguido.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2
+            ],
+            "independentes": 2,
+            "oficial": false,
+            "veiculos": [
+              "Terra",
+              "band.com.br"
+            ],
+            "reconhecidos": 2
+          },
+          {
+            "texto": "O novo comandante rubro-negro conheceu as dependências da nova casa na última sexta-feira.",
+            "status": "FONTE ÚNICA",
+            "fontes": [
+              1
+            ],
+            "independentes": 1,
+            "oficial": false,
+            "veiculos": [
+              "Terra"
+            ],
+            "reconhecidos": 1
+          }
+        ],
+        "fato_central": "Papa chega ao Flamengo com a meta de conquistar uma Libertadores e o terceiro Campeonato Brasileiro seguido, segundo as matérias.",
+        "ressalvas": "",
+        "lados": "",
+        "data_do_fato": "19/12/2026",
+        "veredito": "PASSA",
+        "motivo": "O fato central está confirmado por fontes recentes e válidas.",
+        "ajustes": []
+      },
+      "fontes": [
+        {
+          "n": 1,
+          "titulo": "Papa chega ao Flamengo com meta ambiciosa: 'Ganhar uma Libertadores e o 3º Brasileirão seguido'",
+          "url": "https://www.terra.com.br/esportes/flamengo/papa-chega-ao-flamengo-com-meta-ambiciosa-ganhar-uma-libertadores-e-o-3-brasileirao-seguido,04b541e90f8625e3597f278b4399ae8bj9uwr28a.html",
+          "dominio": "terra.com.br",
+          "data": "Sat, 19 Dec 2026 13:00:00 GMT",
+          "trecho": "Novo comandante rubro-negro conheceu as dependências da nova casa na última sexta-feira.",
+          "completo": "",
+          "manchete": false
+        },
+        {
+          "n": 2,
+          "titulo": "Papa mira Libertadores e tri do Brasileirão em chegada ao Flamengo",
+          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPMUNPYTZkSGhJUmZxYUZzZExzSTlUbWVkc3lPWU9iOWlLV3NIam1NLUw0eHYtakNxREZCYVBNTEhLTGF3SW9QdlllRjNZaGdCYjVyV292Z1BIQ3VHMmtfNWtCZXp5bVJ4dC1Ca3kzeENtajdGZVhhblBPWmQwUldwTkdwTmFUNUhNLWc4V3ZZRFM3T182cFh4U3Q3ZWFQVy0wN1JzVENWS1NqaEJ0VERNcVZPTDRQZzh4NTFNN1NBRQ?oc=5",
+          "dominio": "band.com.br",
+          "data": "2026-12-19",
+          "trecho": "Papa mira Libertadores e tri do Brasileirão em chegada ao Flamengo",
+          "completo": "",
+          "manchete": true
+        }
+      ],
+      "n": 1
+    }
+  ],
+  "noticias_fora": [],
+  "roteiro": {
+    "gancho_fala": "Brasileirão de dois mil e vinte e sete terá VAR em escanteios!",
+    "gancho_tela": "VAR em escanteio",
+    "cenas": [
+      {
+        "noticia": 4,
+        "fala": "Novidade confirmada pela CBF para o Campeonato Brasileiro de dois mil e vinte e sete: todas as partidas vão ter revisão de escanteios pelo VAR e o impedimento semiautomático.",
+        "tela": "Brasileirão 2027 terá VAR em escanteios",
+        "editoria": "arbitragem",
+        "destaque": "VAR no escanteio",
+        "imagens": [
+          "referee watching video monitor var",
+          "soccer field VAR screen"
+        ],
+        "imagem_ia": "A referee reviewing a VAR monitor on the sidelines of a stadium, bright floodlights, no identifiable faces.",
+        "modelo": "arbitragem",
+        "nome": "Brasileirão",
+        "para": "2027",
+        "imagem_prompt": "referee watching video monitor var",
+        "contexto": "",
+        "carimbo": "VAR",
+        "de": "",
+        "liga": "",
+        "itens": [],
+        "detalhes": []
+      },
+      {
+        "noticia": 2,
+        "fala": "No mercado da bola, Tiago Nunes acertou com o Tigres, do México, e definiu o novo rumo da carreira após deixar a LDU.",
+        "tela": "Tiago Nunes acerta com o Tigres",
+        "editoria": "mercado da bola",
+        "destaque": "Novo clube",
+        "imagens": [
+          "contract signing pen",
+          "stadium grass close up"
+        ],
+        "imagem_ia": "A contract document on a desk with a football stadium background, floodlights on, no faces visible.",
+        "modelo": "contratacao",
+        "nome": "Tiago Nunes",
+        "para": "Tigres",
+        "imagem_prompt": "contract signing pen",
+        "contexto": "",
+        "carimbo": "ACERTADO",
+        "de": "",
+        "liga": "",
+        "itens": [],
+        "detalhes": []
+      },
+      {
+        "noticia": 3,
+        "fala": "E a CONMEBOL confirmou as datas e os horários das finais da Recopa Sul-Americana de dois mil e vinte e sete entre Palmeiras e Boca Juniors.",
+        "tela": "Finais da Recopa confirmadas",
+        "editoria": "copas",
+        "destaque": "Palmeiras x Boca",
+        "imagens": [
+          "stadium crowd night",
+          "soccer ball net goal"
+        ],
+        "imagem_ia": "A football stadium at night seen from the stands, floodlights on, ball resting on the penalty spot.",
+        "imagem_prompt": "stadium crowd night",
+        "contexto": "",
+        "modelo": ""
+      },
+      {
+        "noticia": 1,
+        "fala": "Chegando ao Flamengo, o novo comandante traz na bagagem a meta de conquistar uma Libertadores e o terceiro Campeonato Brasileiro seguido.",
+        "tela": "Metas para o Flamengo",
+        "editoria": "copas",
+        "destaque": "Tri seguido",
+        "imagens": [
+          "coach on football pitch",
+          "stadium floodlights night"
+        ],
+        "imagem_ia": "A football coach standing on the grass training ground, holding a tactic board, viewed from behind.",
+        "imagem_prompt": "coach on football pitch",
+        "contexto": "",
+        "modelo": ""
+      }
+    ],
+    "titulo": "Brasileirão 2027: novidades na arbitragem e mercado | VARzeiro",
+    "descricao": "O Campeonato Brasileiro de 2027 terá novidades no VAR, Tiago Nunes no Tigres e muito mais no giro da bola.",
+    "pergunta": "Qual contratação vai surpreender mais nesta temporada? 👇",
+    "hashtags": [
+      "futebol",
+      "mercado",
+      "brasileirao"
+    ],
+    "cartao_avisos": [],
+    "fechamento_fala": "Esse foi o giro da bola do VARzeiro. Amanhã tem mais: segue o canal.",
+    "fechamento_tela": "Amanhã tem *mais*",
+    "serie": "Giro da bola"
+  },
+  "duracao_estimada": 52,
+  "alertas": [
+    "abertura longa (12 palavras; o ideal é até 9)"
+  ],
+  "historico": [
+    {
+      "ts": "2026-12-19T13:49:59.632Z",
+      "acao": "criada"
+    },
+    {
+      "ts": "2026-12-19T13:53:05.398Z",
+      "acao": "ajuste: O revisor do canal achou estes problemas. Corrija TODOS, mudando só o texto (os fatos e as fontes não mudam):\n- notícia "
+    },
+    {
+      "ts": "2026-12-19T13:55:20.912Z",
+      "acao": "ajuste: O revisor do canal achou estes problemas. Corrija TODOS, mudando só o texto (os fatos e as fontes não mudam):\n- notícia "
+    },
+    {
+      "ts": "2026-12-19T13:55:25.608Z",
+      "acao": "revisor: cortou Palmeiras acerta contratação de atacante do Bragantino"
+    },
+    {
+      "ts": "2026-12-19T13:55:37.207Z",
+      "acao": "ajuste: Algumas notícias foram CORTADAS pelo editor e não existem mais. Monte o giro só com as notícias da lista, com abertura n"
+    },
+    {
+      "ts": "2026-12-19T13:55:52.289Z",
+      "acao": "ajuste: O revisor do canal achou estes problemas. Corrija TODOS, mudando só o texto (os fatos e as fontes não mudam):\n- abertura"
+    },
+    {
+      "ts": "2026-12-19T13:55:56.953Z",
+      "acao": "revisor: aprovar depois de 2 correção(ões)"
+    },
+    {
+      "ts": "2026-12-19T13:55:59.062Z",
+      "acao": "aprovada"
+    },
+    {
+      "ts": "2026-12-19T13:55:59.063Z",
+      "acao": "aprovada pelo agente revisor"
+    }
+  ],
+  "descartes_edicao": 0,
+  "revisor": {
+    "modo": "sozinho",
+    "problemas": [],
+    "decisao": "aprovar",
+    "motivos": [],
+    "avisos": [
+      "ficou assim (forma, não conteúdo): abertura longa (12 palavras; o ideal é até 9)"
+    ],
+    "tentativas": 2,
+    "passos": [
+      "ajustar (2 problemas)",
+      "ajustar (1 problema)",
+      "cortar (1 problema)",
+      "ajustar (3 problemas)",
+      "aprovar"
+    ],
+    "em": "2026-12-19T13:55:56.953Z"
+  },
+  "versao": 5,
+  "cortadas": [
+    {
+      "n": 5,
+      "assunto": "Palmeiras acerta contratação de atacante do Bragantino",
+      "manchete": "Palmeiras acerta contratação de atacante do Red Bull Bragantino",
+      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNR3RLbzZjT01tdFcyY2dQUjZUSWM0cWFtU29zWlcwZjR4OWVtTHZXY0lWQ3A0el9xci1naGFFU245WGJleWhqWXpMSmZXcFN2UFNyNVBPU1lGZXM3X2JOY3lndjUwdENWeU5zMkF0YTdQUmR1ZHZ1aXVvczlINnBiTGpuNy10a3FneEpBb2ZJZ2tyTTBJWjFKemF6c3BNUzhwZHcxZmJHekVEZkdDdl9veXh6RjR4c3hlRXZnWl8tOUZVaVJHaFVyY3V0MEszaVU?oc=5",
+      "veiculo": "O Tempo",
+      "editoria": "mercado da bola",
+      "motivos": [
+        "detalhe sem fonte: notícia 5: ex-Red Bull Bragantino"
+      ]
+    }
+  ],
+  "cortes": 1,
+  "telegram_msg": 151,
+  "mensagens": [
+    150,
+    151
+  ],
+  "aprovada_em": "2026-12-19T13:55:59.062Z",
+  "producao_pedida": "2026-12-19T13:55:59.062Z"
+}
