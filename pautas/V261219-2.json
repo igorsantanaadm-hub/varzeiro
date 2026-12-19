@@ -394,11 +394,10 @@
         "editoria": "copas",
         "destaque": "Tri seguido",
         "imagens": [
-          "coach on football pitch",
-          "stadium floodlights night"
+          "flamengo stadium fans celebration"
         ],
-        "imagem_ia": "A football coach standing on the grass training ground, holding a tactic board, viewed from behind.",
-        "imagem_prompt": "coach on football pitch",
+        "imagem_ia": "flamengo stadium fans celebration",
+        "imagem_prompt": "flamengo stadium fans celebration",
         "contexto": "",
         "modelo": ""
       }
@@ -456,6 +455,10 @@
     {
       "ts": "2026-12-19T13:55:59.063Z",
       "acao": "aprovada pelo agente revisor"
+    },
+    {
+      "ts": "2026-12-19T15:23:28.819Z",
+      "acao": "revisor: refazer vídeo (no vídeo: 00:15 - A noticia de mercado da bola nao mostra imagem nenhuma ligada a futebol, apenas um fundo gradiente. · no vídeo: 00:32 - A noticia do)"
     }
   ],
   "descartes_edicao": 0,
@@ -498,5 +501,26 @@
     151
   ],
   "aprovada_em": "2026-12-19T13:55:59.062Z",
-  "producao_pedida": "2026-12-19T13:55:59.062Z"
+  "producao_pedida": "2026-12-19T15:23:28.819Z",
+  "revisor_video": {
+    "refeitos": 1,
+    "motivos": [
+      "no vídeo: 00:15 - A noticia de mercado da bola nao mostra imagem nenhuma ligada a futebol, apenas um fundo gradiente.",
+      "no vídeo: 00:32 - A noticia do Flamengo nao mostra imagem de futebol, apenas um fundo verde."
+    ],
+    "trocas": [
+      {
+        "cena": 4,
+        "termos": "flamengo stadium fans celebration"
+      }
+    ],
+    "sem_imagem": []
+  },
+  "imagens_refazer": [
+    1
+  ],
+  "imagens_recusadas": [
+    "pixabayv:202749",
+    "openverse:fa428b57-dc05-4604-8efd-e60d8d73c927"
+  ]
 }
