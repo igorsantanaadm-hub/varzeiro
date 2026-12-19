@@ -1,0 +1,312 @@
+{
+  "id": "V261219-1",
+  "criada_em": "2026-12-19T10:20:27.943Z",
+  "status": "aprovada",
+  "categoria": "placar",
+  "edicao": {
+    "nome": "placar",
+    "tipo": "placar",
+    "texto": "08:00",
+    "publicar_em": "2026-12-19T11:00:00.000Z"
+  },
+  "vence_em": "2026-12-19T14:20:27.943Z",
+  "tema": "Placar de ontem: Italiano · Alemão",
+  "placar": {
+    "dia": "2026-12-18",
+    "fonte": "espn",
+    "incompleto": false,
+    "falhas": [],
+    "jogos": [
+      {
+        "id": "401875016",
+        "liga": "ita.1",
+        "competicao": "Italiano",
+        "inicio": "2026-12-18T17:30:00.000Z",
+        "dia": "2026-12-18",
+        "estado": "post",
+        "situacao": "STATUS_FULL_TIME",
+        "detalhe": "Finalizado",
+        "adiado": false,
+        "final": true,
+        "mandante": "Frosinone",
+        "visitante": "Lázio",
+        "gols_mandante": 2,
+        "gols_visitante": 6,
+        "penaltis": null
+      },
+      {
+        "id": "401874996",
+        "liga": "ita.1",
+        "competicao": "Italiano",
+        "inicio": "2026-12-18T19:45:00.000Z",
+        "dia": "2026-12-18",
+        "estado": "post",
+        "situacao": "STATUS_FULL_TIME",
+        "detalhe": "Finalizado",
+        "adiado": false,
+        "final": true,
+        "mandante": "Lecce",
+        "visitante": "Internazionale",
+        "gols_mandante": 1,
+        "gols_visitante": 5,
+        "penaltis": null
+      },
+      {
+        "id": "401884700",
+        "liga": "ger.1",
+        "competicao": "Alemão",
+        "inicio": "2026-12-18T19:30:00.000Z",
+        "dia": "2026-12-18",
+        "estado": "post",
+        "situacao": "STATUS_FULL_TIME",
+        "detalhe": "Finalizado",
+        "adiado": false,
+        "final": true,
+        "mandante": "Bayern Munich",
+        "visitante": "Werder Bremen",
+        "gols_mandante": 2,
+        "gols_visitante": 0,
+        "penaltis": null
+      }
+    ],
+    "cortados": [],
+    "em_andamento": 0
+  },
+  "limites": {
+    "duracao_min_seg": 10,
+    "duracao_max_seg": 90
+  },
+  "noticias": [
+    {
+      "n": 1,
+      "manchete": "Italiano: resultados de 18/12",
+      "veiculo": "ESPN",
+      "link": "https://www.espn.com.br/futebol/resultados",
+      "assunto": "Italiano — resultados de 18/12",
+      "editoria": "resultados",
+      "nota": 10,
+      "violencia": false,
+      "fontes": [
+        {
+          "n": 1,
+          "dominio": "espn.com.br",
+          "url": "https://www.espn.com.br/futebol/resultados",
+          "titulo": "Resultados de Italiano — ESPN",
+          "data": "2026-12-18",
+          "trecho": "Frosinone 2 x 6 Lázio; Lecce 1 x 5 Internazionale",
+          "completo": ""
+        }
+      ],
+      "checagem": {
+        "fato_central": "Italiano (18/12): Frosinone 2 x 6 Lázio; Lecce 1 x 5 Internazionale",
+        "ressalvas": "",
+        "lados": "",
+        "data_do_fato": "2026-12-18",
+        "veredito": "PASSA",
+        "motivo": "",
+        "afirmacoes": [
+          {
+            "texto": "Frosinone 2 x 6 Lázio",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1
+            ]
+          },
+          {
+            "texto": "Lecce 1 x 5 Internazionale",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "n": 2,
+      "manchete": "Alemão: resultados de 18/12",
+      "veiculo": "ESPN",
+      "link": "https://www.espn.com.br/futebol/resultados",
+      "assunto": "Alemão — resultados de 18/12",
+      "editoria": "resultados",
+      "nota": 10,
+      "violencia": false,
+      "fontes": [
+        {
+          "n": 1,
+          "dominio": "espn.com.br",
+          "url": "https://www.espn.com.br/futebol/resultados",
+          "titulo": "Resultados de Alemão — ESPN",
+          "data": "2026-12-18",
+          "trecho": "Bayern Munich 2 x 0 Werder Bremen",
+          "completo": ""
+        }
+      ],
+      "checagem": {
+        "fato_central": "Alemão (18/12): Bayern Munich 2 x 0 Werder Bremen",
+        "ressalvas": "",
+        "lados": "",
+        "data_do_fato": "2026-12-18",
+        "veredito": "PASSA",
+        "motivo": "",
+        "afirmacoes": [
+          {
+            "texto": "Bayern Munich 2 x 0 Werder Bremen",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "noticias_fora": [],
+  "roteiro": {
+    "gancho_fala": "Lázio vence Frosinone por seis a dois.",
+    "gancho_tela": "Placar de ontem",
+    "gancho_jogo": "401875016",
+    "cenas": [
+      {
+        "noticia": 1,
+        "editoria": "resultados",
+        "tela": "Italiano",
+        "destaque": "",
+        "imagens": [],
+        "imagem_prompt": "scoreboard",
+        "imagem_ia": "",
+        "fala": "No Italiano: Frosinone dois, Lázio seis. Lecce um, Internazionale cinco.",
+        "placar": {
+          "competicao": "Italiano",
+          "liga": "ita.1",
+          "dia": "2026-12-18",
+          "jogos": [
+            {
+              "id": "401875016",
+              "liga": "ita.1",
+              "competicao": "Italiano",
+              "inicio": "2026-12-18T17:30:00.000Z",
+              "dia": "2026-12-18",
+              "estado": "post",
+              "situacao": "STATUS_FULL_TIME",
+              "detalhe": "Finalizado",
+              "adiado": false,
+              "final": true,
+              "mandante": "Frosinone",
+              "visitante": "Lázio",
+              "gols_mandante": 2,
+              "gols_visitante": 6,
+              "penaltis": null
+            },
+            {
+              "id": "401874996",
+              "liga": "ita.1",
+              "competicao": "Italiano",
+              "inicio": "2026-12-18T19:45:00.000Z",
+              "dia": "2026-12-18",
+              "estado": "post",
+              "situacao": "STATUS_FULL_TIME",
+              "detalhe": "Finalizado",
+              "adiado": false,
+              "final": true,
+              "mandante": "Lecce",
+              "visitante": "Internazionale",
+              "gols_mandante": 1,
+              "gols_visitante": 5,
+              "penaltis": null
+            }
+          ]
+        }
+      },
+      {
+        "noticia": 2,
+        "editoria": "resultados",
+        "tela": "Alemão",
+        "destaque": "",
+        "imagens": [],
+        "imagem_prompt": "scoreboard",
+        "imagem_ia": "",
+        "fala": "No Alemão: Bayern Munich dois, Werder Bremen zero.",
+        "placar": {
+          "competicao": "Alemão",
+          "liga": "ger.1",
+          "dia": "2026-12-18",
+          "jogos": [
+            {
+              "id": "401884700",
+              "liga": "ger.1",
+              "competicao": "Alemão",
+              "inicio": "2026-12-18T19:30:00.000Z",
+              "dia": "2026-12-18",
+              "estado": "post",
+              "situacao": "STATUS_FULL_TIME",
+              "detalhe": "Finalizado",
+              "adiado": false,
+              "final": true,
+              "mandante": "Bayern Munich",
+              "visitante": "Werder Bremen",
+              "gols_mandante": 2,
+              "gols_visitante": 0,
+              "penaltis": null
+            }
+          ]
+        }
+      }
+    ],
+    "fechamento_fala": "Esses foram os placares de ontem. Ao meio-dia tem o giro da bola: segue o VARzeiro.",
+    "fechamento_tela": "Meio-dia tem *giro*",
+    "serie": "Placar de ontem",
+    "titulo": "Placar de ontem (18/12): Italiano, Alemão | VARzeiro",
+    "descricao": "Os resultados de 18/12, competição por competição. Fonte: ESPN.",
+    "pergunta": "Qual resultado mais te surpreendeu? 👇",
+    "hashtags": [
+      "futebol",
+      "placar",
+      "Italiano",
+      "Alemão"
+    ]
+  },
+  "duracao_estimada": 18,
+  "alertas": [],
+  "historico": [
+    {
+      "ts": "2026-12-19T10:20:27.943Z",
+      "acao": "criada (placar, espn)"
+    },
+    {
+      "ts": "2026-12-19T10:20:53.067Z",
+      "acao": "revisor (placar): aprovar"
+    },
+    {
+      "ts": "2026-12-19T10:20:54.010Z",
+      "acao": "aprovada"
+    },
+    {
+      "ts": "2026-12-19T10:20:54.011Z",
+      "acao": "aprovada pelo agente revisor"
+    }
+  ],
+  "revisor": {
+    "modo": "sozinho",
+    "problemas": [
+      "revisor: abertura: Na abertora, use o fato mais importante do giro em vez de citar apenas um resultado específico."
+    ],
+    "conferencia": [],
+    "decisao": "aprovar",
+    "motivos": [],
+    "avisos": [
+      "a IA comentou (os placares conferem com a ESPN): revisor: abertura: Na abertora, use o fato mais importante do giro em vez de citar apenas um resultado específico."
+    ],
+    "tentativas": 0,
+    "passos": [
+      "aprovar"
+    ],
+    "em": "2026-12-19T10:20:53.067Z"
+  },
+  "telegram_msg": 145,
+  "mensagens": [
+    145
+  ],
+  "aprovada_em": "2026-12-19T10:20:54.010Z",
+  "producao_pedida": "2026-12-19T10:20:54.010Z"
+}
