@@ -75,3 +75,5 @@
 {"video_id":"V261218-1","data":"2026-12-18T20:00:41.626Z","status":"publicando","via":"buffer_api","rede":"tiktok","publica_em":null,"titulo":"Libertadores muda regras e mercado agita | VARzeiro"}
 {"video_id":"V261219-1","data":"2026-12-19T10:22:44.231Z","status":"aguardando_aprovacao","categoria":"placar","duracao":22.833333,"gancho":"Lázio vence Frosinone por seis a dois.","titulo":"Placar de ontem (18/12): Italiano, Alemão | VARzeiro","cenas":2,"imagens":0,"minutos_producao":0.9,"trilha":"propria-pulso.mp3"}
 {"video_id":"V261219-1","data":"2026-12-19T10:22:44.233Z","status":"aprovado","titulo":"Placar de ontem (18/12): Italiano, Alemão | VARzeiro","duracao":22.833333,"edicao":"placar"}
+{"video_id":"V261219-1","data":"2026-12-19T10:29:25.913Z","status":"agendado","via":"buffer_api","rede":"youtube","publica_em":"2026-12-19T11:00:00.000Z","titulo":"Placar de ontem (18/12): Italiano, Alemão | VARzeiro"}
+{"video_id":"V261219-1","data":"2026-12-19T10:29:26.386Z","status":"agendado","via":"buffer_api","rede":"tiktok","publica_em":"2026-12-19T11:00:00.000Z","titulo":"Placar de ontem (18/12): Italiano, Alemão | VARzeiro"}
