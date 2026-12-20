@@ -1,7 +1,7 @@
 {
   "id": "V261220-2",
   "criada_em": "2026-12-20T13:37:15.733Z",
-  "status": "aprovada",
+  "status": "video_aprovado",
   "categoria": "giro",
   "edicao": {
     "nome": "dia",
@@ -778,6 +778,18 @@
     {
       "ts": "2026-12-20T13:40:41.150Z",
       "acao": "aprovada pelo agente revisor"
+    },
+    {
+      "ts": "2026-12-20T13:44:59.589Z",
+      "acao": "vídeo produzido"
+    },
+    {
+      "ts": "2026-12-20T13:44:59.597Z",
+      "acao": "vídeo aprovado"
+    },
+    {
+      "ts": "2026-12-20T13:44:59.601Z",
+      "acao": "vídeo aprovado pelo agente revisor"
     }
   ],
   "descartes_edicao": 0,
@@ -800,8 +812,42 @@
   "mensagens": [
     167,
     168,
-    169
+    169,
+    171
   ],
   "aprovada_em": "2026-12-20T13:40:41.149Z",
-  "producao_pedida": "2026-12-20T13:40:41.149Z"
+  "producao_pedida": "2026-12-20T13:40:41.149Z",
+  "video": {
+    "produzido_em": "2026-12-20T13:44:59.589Z",
+    "duracao": 40.125,
+    "tamanho_mb": 2.6,
+    "file_id": "BAACAgEAAxkDAAOrayfb20N8qQABUvxowzY4gu_PqpDCAAJYDQACU7FARRxzNJzshYggPQQ",
+    "telegram_msg": 171,
+    "prompts": [
+      "soccer ball net goal",
+      "soccer tournament bracket board"
+    ],
+    "minutos_producao": 3.3,
+    "voz": "Gemini (Puck)",
+    "trilha": {
+      "arquivo": "propria-pulso.mp3",
+      "id": "propria-pulso",
+      "titulo": "Pulso — eletrônico, baixo pulsando, bumbo reto (110 bpm)",
+      "autor": "Robô Jararaca (ferramentas/compor.py)",
+      "licenca": "própria",
+      "fonte": "composta por código, sem amostras de terceiros; copiada do Jararaca (mesmo dono)",
+      "adicionada_em": "2026-11-24T00:00:00.000Z"
+    },
+    "problemas": [],
+    "versao": 1,
+    "imagens": [
+      [],
+      [],
+      [],
+      []
+    ],
+    "creditos": [],
+    "aprovado_em": "2026-12-20T13:44:59.597Z"
+  },
+  "revisor_agendar": "2026-12-20T13:44:59.601Z"
 }
