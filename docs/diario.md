@@ -140,3 +140,8 @@
 - Só o V261208-1 teve o problema (5 telas: "Messi Fica No Inter Miami Em 2027"…); a IA escreveu assim e nada no código corrigia.
 - Agora `regras.js → maiusculasDasTelas` arruma abertura, título e telas: se o texto está em Title Case, só a 1ª palavra, siglas, números e nomes próprios ficam com maiúscula. Nome próprio = palavra com maiúscula NO MEIO de frase nas matérias da notícia (+ lista fixa: Seleção, Brasileirão, Libertadores…), não chute da IA. Título só de nomes ("Real Madrid, Corinthians e Seleção") não muda.
 - Roda no `arrumarRoteiro` (pautas) e de novo na produção (o editor pode reescrever a tela). Em todos os giros guardados, mudou exatamente as 5 telas do V261208-1. +1 teste (128).
+
+
+## 20/12/2026 — [motor] salvar no repositório com 4 tentativas
+- 30 workflows dos 4 robôs (e-voce, giro60, sabia-nao, varzeiro) salvavam com `git pull --rebase && git push` UMA vez só: se outro robô salvasse no meio ou a rede do GitHub caísse (fafito, 18/12: "GnuTLS recv error"), o trabalho da rodada se perdia.
+- Agora são até 4 tentativas (espera 5, 10, 15, 20 s; desfaz rebase com conflito antes de tentar de novo). Se as 4 falharem, o aviso no Telegram sai como antes.
