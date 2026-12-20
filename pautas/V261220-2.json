@@ -1,0 +1,807 @@
+{
+  "id": "V261220-2",
+  "criada_em": "2026-12-20T13:37:15.733Z",
+  "status": "aprovada",
+  "categoria": "giro",
+  "edicao": {
+    "nome": "dia",
+    "tipo": "giro",
+    "texto": "12:30",
+    "publicar_em": "2026-12-20T15:30:00.000Z"
+  },
+  "vence_em": "2026-12-20T23:37:15.733Z",
+  "tema": "Raphinha fecha ano com 43 gols e supera Kane no Barcelona · Bruno Rodrigues e anunciado como novo reforco do Gremio · Botafogo acerta com Rodrigo Caetano para novo CEO de futebol · CBF divulga tabela e primeiros jogos do Brasileirao 2027",
+  "noticias": [
+    {
+      "manchete": "Raphinha fecha o ano com 43 gols pelo Barcelona e supera Kane",
+      "veiculo": "TV Sim Brasil",
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPMXhqcVJtb25pWXhIZURJdndZTElnMlhaejktQ1oyTUFzSENrVHhzbWlzT1p6V2xVU3NydzgzRVNhX1M3RGNZZWpYdUd0LVBCWWFPdFVYR2hMNVZSTDRfNjJmd0tkVkY4NDNzYW9aSnRMRTlFNkc4SFFDdWk5SGgtcnkzbzRUMEhvbkd0OHBSUC1va2RFclhBRzFvTGpZUElmX2wwY3NSMVkzc1RqZS1z?oc=5",
+      "assunto": "Raphinha fecha ano com 43 gols e supera Kane no Barcelona",
+      "editoria": "futebol internacional",
+      "nota": 8,
+      "violencia": false,
+      "checagem": {
+        "afirmacoes": [
+          {
+            "texto": "Raphinha encerrou o ano de 2026 com 43 gols em 41 jogos pelo Barcelona, superando Harry Kane no critério restrito a clubes.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2
+            ],
+            "independentes": 2,
+            "oficial": false,
+            "veiculos": [
+              "ge",
+              "tvsimbrasil.com.br"
+            ],
+            "reconhecidos": 1
+          },
+          {
+            "texto": "Raphinha marcou duas vezes contra a Real Sociedad no sábado, partida que terminou em 3 a 0.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2
+            ],
+            "independentes": 2,
+            "oficial": false,
+            "veiculos": [
+              "ge",
+              "tvsimbrasil.com.br"
+            ],
+            "reconhecidos": 1
+          },
+          {
+            "texto": "Harry Kane marcou 41 gols em 42 partidas pelo Bayern de Munique em 2026 e está fora de ação desde 20 de novembro devido a uma lesão no tornozelo.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2
+            ],
+            "independentes": 2,
+            "oficial": false,
+            "veiculos": [
+              "ge",
+              "tvsimbrasil.com.br"
+            ],
+            "reconhecidos": 1
+          },
+          {
+            "texto": "Kylian Mbappé soma 36 gols em 43 jogos pelo Real Madrid e ainda tem uma partida a disputar contra o La Coruña.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2
+            ],
+            "independentes": 2,
+            "oficial": false,
+            "veiculos": [
+              "ge",
+              "tvsimbrasil.com.br"
+            ],
+            "reconhecidos": 1
+          },
+          {
+            "texto": "Considerando os gols por seleções no ano, o cenário se inverte a favor de Harry Kane e Kylian Mbappé.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2
+            ],
+            "independentes": 2,
+            "oficial": false,
+            "veiculos": [
+              "ge",
+              "tvsimbrasil.com.br"
+            ],
+            "reconhecidos": 1
+          }
+        ],
+        "fato_central": "Raphinha fechou o ano de 2026 com 43 gols pelo Barcelona e superou Harry Kane no critério de gols por clubes, segundo o ge e o TV Sim Brasil.",
+        "ressalvas": "",
+        "lados": "",
+        "data_do_fato": "19/12/2026",
+        "veredito": "PASSA",
+        "motivo": "A notícia é recente, o fato central está totalmente confirmado por múltiplas fontes e os dados numéricos coincidem exatamente com o apurado.",
+        "ajustes": []
+      },
+      "fontes": [
+        {
+          "n": 1,
+          "titulo": "Raphinha fecha 2026 com 43 gols pelo Barcelona e supera Harry Kane | Ge",
+          "url": "https://ge.globo.com/futebol/futebol-internacional/noticia/2026/12/20/raphinha-fecha-2026-com-43-gols-pelo-barcelona-e-supera-harry-kane-veja-numeros.ghtml",
+          "dominio": "ge.globo.com",
+          "data": "Sun, 20 Dec 2026 04:00:01 GMT",
+          "trecho": "Adicionar Raphinha encerrou com chave de ouro neste sábado o melhor ano da carreira - o Barcelona só volta a jogar em 2 de janeiro. Foram impressionantes 43 gols em 41 jogos, números que o fizeram superar Harry Kane quando o critério diz respeito somente ao futebol de clubes. Contra a Real Sociedad, encaminhou a vitória por 3 a 0 ao marcar duas vezes nos quatro primeiros minutos do jogo (veja acima). [...] Raphinha beija a camisa do Barcelona após marcar contra a Real Sociedad — Foto: JOSEP LAGO / AFP Fora de ação desde 20 de novembro, quando rompeu ligamento do tornozelo esquerdo, Kane fez 42 partidas pelo Bayern de Munique em 2026 e marcou 41 gols. Raphinha também supera Mbappé, este com folga. O camisa 10 do Real Madrid fez 36 gols em 43 jogos e ainda tem uma partida a disputar em 2026. Neste domingo, ele e seus companheiros enfrentam o La Coruña, fora de casa, às 17h de Brasília. [..",
+          "completo": "Barcelona 3 x 0 Real Sociedad Melhores momentos 17ª rodada Campeonato Espanhol Barcelona 3 x 0 Real Sociedad Melhores momentos 17ª rodada Campeonato Espanhol Adicione o ge aos Favoritos do Google Adicionar Raphinha encerrou com chave de ouro neste sábado o melhor ano da carreira - o Barcelona só volta a jogar em 2 de janeiro. Foram impressionantes 43 gols em 41 jogos, números que o fizeram superar Harry Kane quando o critério diz respeito somente ao futebol de clubes. Contra a Real Sociedad, encaminhou a vitória por 3 a 0 ao marcar duas vezes nos quatro primeiros minutos do jogo (veja acima) . Raphinha beija a camisa do Barcelona após marcar contra a Real Sociedad — Foto: JOSEP LAGO / AFP Fora de ação desde 20 de novembro, quando rompeu ligamento do tornozelo esquerdo, Kane fez 42 partidas pelo Bayern de Munique em 2026 e marcou 41 gols. Raphinha também supera Mbappé, este com folga. O camisa 10 do Real Madrid fez 36 gols em 43 jogos e ainda tem uma partida a disputar em 2026. Neste domingo, ele e seus companheiros enfrentam o La Coruña, fora de casa, às 17h de Brasília. Champions League: Raphinha marca, e Barcelona vence Manchester City Champions League: Raphinha marca, e Barcelona vence Manchester City Raphinha, de 30 anos, viveu um fim de ano espetacular. Marcou de forma consecutiva últimos seis jogos disputados, com 10 gols em tal recorte. Neste sábado, contra a Real Sociedad, foram dois. Málaga (um), Manchester City (um), Celta (dois), Atlético de Madrid (um) e La Coruña (três) são as outras vítimas. Málaga 0 x 6 Barcelona Melhores momentos 16ª rodada Campeonato Espanhol 2026/2027 Málaga 0 x 6 Barcelona Melhores momentos 16ª rodada Campeonato Espanhol 2026/2027 Na cola de Evaristo de Macedo e Neymar Raphinha chegou a 104 gols com a camisa do Barcelona em 199 partidas. Ele está a apenas um de igualar Neymar e Evaristo de Macedo, que dividem o posto de segundo maior artilheiro brasileiro do clube. À frente dos três está apenas Rivaldo, com 130 gols. Na atual temporada, Raphinha soma 29 gols em 22 partidas. Raphinha comemora um de seus gols pelo Barcelona contra a Real Sociedad — Foto: JOSEP LAGO / AFP Panorama muda com gols por seleções computados Se Raphinha superou os dois melhores centroavantes do mundo em 2026 na estatística restrita ao futebol de clubes, tal panorama se inverte quando se adiciona à conta os gols marcados por seleções. Aos 45 min do 1º tempo - gol de pênalti de Raphinha do Brasil contra a Austrália Aos 45 min do 1º tempo - gol de pênalti de Raphinha do Brasil contra a Austrália O camisa 10 do Barcelona só fez um gol pelo Brasil em 2026, na vitória por 4 a 2 sobre a Austrália, em amistoso realizado em setembro. Nos dois jogos disputados na Copa do Mundo, passou em branco. Harry Kane teve ano espetacular pela Inglaterra: 15 gols em mesmo número de jogos, seis na Copa do Mundo, oito em duelos pela Liga das Nações e um em amistosos. Raphinha finaliza em amistoso entre Brasil e Austrália — Foto: Rafael Ribeiro / CBF Mbappé foi um pouco inferior a Kane, com 12 gols em 14 jogos, mas apresentou números incríveis na Copa do Mundo, competição que terminou como artilheiro, com 10 gols em oito partidas.",
+          "manchete": false
+        },
+        {
+          "n": 2,
+          "titulo": "Raphinha fecha 2026 com 43 gols e supera Harry Kane",
+          "url": "https://tvsimbrasil.com.br/brasil/esportes/noticia/2026/12/20/raphinha-fecha-ano-43-gols-barcelona-supera-kane",
+          "dominio": "tvsimbrasil.com.br",
+          "data": "Sun, 20 Dec 2026 05:14:08 GMT",
+          "trecho": "Raphinha fechou o ano de 2026 com 43 gols em 41 jogos pelo Barcelona, mais do que qualquer outro atacante do futebol europeu no critério restrito a clubes. No sábado (19 de dezembro), marcou duas vezes ainda no primeiro tempo contra a Real Sociedad. Harry Kane, do Bayern de Munique, soma 41 gols em 42 partidas, mas está fora de ação desde 20 de novembro, quando rompeu o ligamento do tornozelo esquerdo. [...] Como fica a disputa entre os artilheiros Mbappé fez 12 gols em 14 jogos pela França e foi o artilheiro do Mundial, com 10 gols em oito partidas. Publicidade Pela seleção brasileira, Raphinha fez apenas um gol em 2026, na vitória por 4 a 2 sobre a Austrália, em amistoso de setembro. Nos dois jogos que disputou na Copa do Mundo, não balançou as redes. No acumulado pelo Barcelona, o atacante chegou a 104 gols em 199 partidas, depois de ultrapassar a marca de 100 gols pelo clube no iníci",
+          "completo": "Raphinha fechou o ano de 2026 com 43 gols em 41 jogos pelo Barcelona, mais do que qualquer outro atacante do futebol europeu no critério restrito a clubes. No sábado (19 de dezembro), marcou duas vezes ainda no primeiro tempo contra a Real Sociedad. Harry Kane, do Bayern de Munique, soma 41 gols em 42 partidas, mas está fora de ação desde 20 de novembro, quando rompeu o ligamento do tornozelo esquerdo. Kylian Mbappé, do Real Madrid, aparece logo atrás, com 36 gols em 43 jogos. Ele ainda tem uma partida a disputar no domingo, contra o La Coruña, fora de casa. O Barcelona ainda jogou boa parte da partida de sábado com um jogador a menos, mas isso não impediu dois gols do atacante logo no início e o placar elástico no fim. Como fica a disputa entre os artilheiros A disputa pelo posto de maior artilheiro do ano entre clubes termina com Raphinha na frente, seguido por Kane e Mbappé. A lesão do inglês desde novembro e o jogo que ainda falta ao francês no domingo podem mexer na diferença. O cenário muda quando a disputa inclui também o futebol de seleções: aí o quadro se inverte a favor dos rivais do brasileiro. Kane marcou 15 gols em 15 partidas pela Inglaterra em 2026, seis deles na própria Copa do Mundo. Mbappé fez 12 gols em 14 jogos pela França e foi o artilheiro do Mundial, com 10 gols em oito partidas. Publicidade Pela seleção brasileira, Raphinha fez apenas um gol em 2026 , na vitória por 4 a 2 sobre a Austrália, em amistoso de setembro. Nos dois jogos que disputou na Copa do Mundo, não balançou as redes. No acumulado pelo Barcelona, o atacante chegou a 104 gols em 199 partidas , depois de ultrapassar a marca de 100 gols pelo clube no início do mês. Ele está a um gol de igualar Neymar e Evaristo de Macedo, hoje empatados como segundo maior artilheiro brasileiro da história do clube. Rivaldo lidera o ranking, com 130 gols. Aos 16 ou 17 anos, enquanto defendia o Audax, time de base paulista ligado a uma rede de farmácias, Raphinha chegou a pensar em desistir da carreira. \"O que eu não quero é continuar aqui\", disse o atacante sobre aquela fase, segundo relato reproduzido no verbete da Wikipédia dedicado à sua trajetória. O pai dele, Rafael, descreveu o mesmo período: \"Você imagina, o cara ser escorraçado com 16 ou 17 anos e longe de casa?\" Raphinha chegou ao Barcelona em 13 de julho de 2022 e hoje é um dos principais nomes do ataque catalão, com contrato renovado até 2030 depois de virar artilheiro do time. O que acontece agora O Barcelona só volta a jogar em 2 de janeiro, com a temporada europeia já em recesso de fim de ano. O Real Madrid de Mbappé entra em campo no domingo, às 17h de Brasília, contra o La Coruña. É a última chance do francês de reduzir, ainda em 2026, a diferença para Raphinha no topo da artilharia do ano.",
+          "manchete": false
+        }
+      ],
+      "n": 4
+    },
+    {
+      "manchete": "Bruno Rodrigues é novo reforço do Grêmio",
+      "veiculo": "www.n3news.com.br",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBiX285cW40V1V2Z1pyWTRUanNEUDFLT3FXUjFudkJidXlsSXhtZ3NBUF94elVsS2xJNWU2ZzJ3UUpLcUJRcmozdEVrU28xT3Zjc0t6NGJ3QTQ2WmI4eDJmMFFUMUVDRld1REIzY2lGQUVsY0F0Y2pVQ2YtZGtpNjQ?oc=5",
+      "assunto": "Bruno Rodrigues e anunciado como novo reforco do Gremio",
+      "editoria": "mercado da bola",
+      "nota": 8,
+      "violencia": false,
+      "checagem": {
+        "afirmacoes": [
+          {
+            "texto": "O Grêmio acertou a contratação do atacante Bruno Rodrigues, pertencente ao Palmeiras.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              3,
+              4
+            ],
+            "independentes": 3,
+            "oficial": false,
+            "veiculos": [
+              "rede98.com.br",
+              "ge",
+              "clicrbs.com.br"
+            ],
+            "reconhecidos": 2
+          },
+          {
+            "texto": "O contrato com o Grêmio terá duração de três temporadas, com o clube gaúcho assumindo integralmente os salários do jogador.",
+            "status": "FONTE ÚNICA",
+            "fontes": [
+              1
+            ],
+            "independentes": 1,
+            "oficial": false,
+            "veiculos": [
+              "rede98.com.br"
+            ],
+            "reconhecidos": 0
+          },
+          {
+            "texto": "O Cruzeiro tentou manter o jogador por empréstimo para 2027, mas o Palmeiras priorizou a saída em definitivo.",
+            "status": "FONTE ÚNICA",
+            "fontes": [
+              1
+            ],
+            "independentes": 1,
+            "oficial": false,
+            "veiculos": [
+              "rede98.com.br"
+            ],
+            "reconhecidos": 0
+          }
+        ],
+        "fato_central": "O Grêmio acertou a contratação do atacante Bruno Rodrigues, do Palmeiras, após o fim do empréstimo do jogador ao Cruzeiro.",
+        "ressalvas": "Detalhes sobre o tempo de contrato e divisão de vencimentos foram confirmados apenas por uma das fontes.",
+        "lados": "",
+        "data_do_fato": "19/12/2026",
+        "veredito": "PASSA",
+        "motivo": "O fato central sobre a contratação de Bruno Rodrigues pelo Grêmio está confirmado por múltiplas fontes e matérias recentes.",
+        "ajustes": []
+      },
+      "fontes": [
+        {
+          "n": 1,
+          "titulo": "Bruno Rodrigues deixa o Cruzeiro e acerta transferência para o Grêmio",
+          "url": "https://rede98.com.br/esportes/cruzeiro/bruno-rodrigues-deixa-cruzeiro-acerta-gremio",
+          "dominio": "rede98.com.br",
+          "data": "Sat, 19 Dec 2026 19:56:39 GMT",
+          "trecho": "O Cruzeiro tentou manter Bruno Rodrigues no elenco para a temporada 2027, mas não conseguiu chegar a um acordo para renovar o empréstimo do atacante, que defenderá o Grêmio a partir do próximo ano. O clube gaúcho acertou com o Palmeiras a contratação sem custos de transferência e assumirá integralmente os salários do jogador, que terá contrato de três temporadas e chega com a perspectiva de ser uma das referências do setor ofensivo. [...] A intenção da Raposa era repetir o modelo utilizado em 2026, quando recebeu o atacante por empréstimo gratuito e ficou responsável por 60% dos vencimentos, enquanto o Palmeiras pagava os outros 40%. No entanto, o clube paulista não aceitou a proposta e priorizou a saída em definitivo, com o objetivo de se desvincular do alto salário do atacante. [...] Com a saída, Bruno Rodrigues encerra sua passagem pelo Cruzeiro em 2026 com 36 partidas disputadas, sen",
+          "completo": "O Cruzeiro tentou manter Bruno Rodrigues no elenco para a temporada 2027, mas não conseguiu chegar a um acordo para renovar o empréstimo do atacante, que defenderá o Grêmio a partir do próximo ano. O clube gaúcho acertou com o Palmeiras a contratação sem custos de transferência e assumirá integralmente os salários do jogador, que terá contrato de três temporadas e chega com a perspectiva de ser uma das referências do setor ofensivo. A intenção da Raposa era repetir o modelo utilizado em 2026, quando recebeu o atacante por empréstimo gratuito e ficou responsável por 60% dos vencimentos, enquanto o Palmeiras pagava os outros 40%. No entanto, o clube paulista não aceitou a proposta e priorizou a saída em definitivo, com o objetivo de se desvincular do alto salário do atacante. Com a saída, Bruno Rodrigues encerra sua passagem pelo Cruzeiro em 2026 com 36 partidas disputadas , sendo nove como titular, além de três gols e cinco assistências . O atacante somou oito participações diretas em gols e ganhou mais espaço na equipe de Artur Jorge durante a reta final do Campeonato Brasileiro.",
+          "manchete": false
+        },
+        {
+          "n": 2,
+          "titulo": "Mercado da Bola: Grêmio avança pela contratação de Bruno Rodrigues, do Palmeiras",
+          "url": "https://www.uol.com.br/esporte/colunas/mercado-da-bola/2026/12/19/gremio-avanca-pela-contratacao-de-bruno-rodrigues-do-palmeiras.htm",
+          "dominio": "uol.com.br",
+          "data": "Sat, 19 Dec 2026 22:00:00 GMT",
+          "trecho": "O atacante Bruno Rodrigues está encaminhado para ser o novo reforço do Grêmio. As negociações avançaram nas últimas horas, e o clube gaúcho trabalha para",
+          "completo": "",
+          "manchete": false
+        },
+        {
+          "n": 3,
+          "titulo": "Grêmio acerta a contratação de Bruno Rodrigues, do Palmeiras",
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNVmpkWTEtV3JQWDlRbWY3Z1RyWGYxeVhlNXJjejV1MlQ4eUkwc3J1TWU0Um1ybGZmTURHbU80SzVETTdaWnBPandnaVZ0N1dPX00tOXQtYXhaOF9fV1N5X1UzazEyNG9fXzRndWpFQUNJcjdJYWR6cVdUQTFDYUZsTVZaVzBjbW5MZ0FfU3VrY2JMOVBTR0xudjZ4QUNSdzlERWZkNEFpV2lvaGdaN2tvRlBXZmh3V1nSAcYBQVVfeXFMTUxFNWxidGJfY0I5VlZMYm9xY3NnNnl3NnFhbWpuMktrd2UtUjR5ZzZQMEhEbzhnTWJNcFJ6VFJ1ZE44T0c0ODNtV0s2clNMcUdwdnh5VXV3ajI4aFVwaG9aNjNvc3hYV19hSk02WmZqcFo1S0lEY0syWjdSVUNxS19EMTVFUHRlZU5uai1WdG9QT1pka2FDcTRhcDBfSWltYkYyZlFiUEduV0c4bl9KT0c1aE1zS3dpdF9WVnRoMXduWDVlb1lB?oc=5",
+          "dominio": "ge.globo.com",
+          "data": "2026-12-19",
+          "trecho": "Grêmio acerta a contratação de Bruno Rodrigues, do Palmeiras",
+          "completo": "",
+          "manchete": true
+        },
+        {
+          "n": 4,
+          "titulo": "Grêmio chega a acordo com o Palmeiras para a contratação de Bruno Rodrigues",
+          "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNejVfWFd0aFRiVW5jOGl3Y09ZdXo1Yi05UVY0YXNONDlpWXNVSHFqNGo1djlzLUNDbmlITEdhb25qemE5T2dpb0NBYUoyZGd2UnJ1WTFWQjBUS3hMbktOcUZyMFdSNGVFU0VJaGJsMi1KZmdZeXgxWm5vZGw3VWx6STc1UmprMC1zWjZIdTY0TzVyQ0h6c3ZaQ0pPX2xCc29xLUh6ODhXRFRQbVNWNTFFUjF1b0ZUWXZKcF9Wano4WkFzdTI5Wkl5bjFtcnhBUGtpNm11bnZFRzFTWkJadDVoc0tIOUdIU3doYms3Sw?oc=5",
+          "dominio": "gauchazh.clicrbs.com.br",
+          "data": "2026-12-19",
+          "trecho": "Grêmio chega a acordo com o Palmeiras para a contratação de Bruno Rodrigues",
+          "completo": "",
+          "manchete": true
+        },
+        {
+          "n": 5,
+          "titulo": "Grêmio tem interesse em Bruno Rodrigues, do Palmeiras",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPUTJWYWdKWThJWDhMOXJGQVFlcmVMZUI1aGprdmVSb1BZekJIRVd5cm9ZY1g0TnFfX3MyRVJlZ3cydXNJM0I0VzhkdDV0WTFONkRnaDNuZ2pwbUF0YlVrYWtSbW9ON1UtMENCZng0SjBoaUhYN3ktNjNVbjMyTlZXZEw1U3BPclhYUGdVc0FIdUZBX2F6YlpsX1kyOHNYSGFmdkU2Y3prLTEyQzh6TU1fNA?oc=5",
+          "dominio": "espn.com.br",
+          "data": "2026-12-18",
+          "trecho": "Grêmio tem interesse em Bruno Rodrigues, do Palmeiras",
+          "completo": "",
+          "manchete": true
+        },
+        {
+          "n": 6,
+          "titulo": "Grêmio manifesta interesse em Bruno Rodrigues, do Palmeiras",
+          "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOSDVuOHhmNlR4OEZKN2k4cGF1ZUExZmwtQmtyU1lubXR3OGV4UmVISC1NVWswVllRM2FQbk9VenJzaGp1X0ExZlhSMjVYajl6cnBMNGxYZXZyRUR2MjBDYnN3bmtGbGg2dE52QjBBY2pKZHdhVWhtVW10RTQyekpXRzlLdW5LNlZnMVFwMmszRjhOSlVrQ3h0eFV3Q3ZBMmZmbzFDd0h2Z2c1aEtNRDl5OEFZNlFuUHhVenV2UlJ3UnZ3cV85c0JUaFE1SnFudWhEbVZ2V2d6ZG1yZkNxVXc?oc=5",
+          "dominio": "terra.com.br",
+          "data": "2026-12-18",
+          "trecho": "Grêmio manifesta interesse em Bruno Rodrigues, do Palmeiras",
+          "completo": "",
+          "manchete": true
+        }
+      ],
+      "n": 2
+    },
+    {
+      "manchete": "Botafogo acerta com Rodrigo Caetano para ser novo CEO de futebol",
+      "veiculo": "O Dia",
+      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQSVZMTkVxOVJhUWl3aXYxS0dyVVRyYnFfdnZraDBOQW1LMWYxdThPd0RiUy12WXhYdWtpcl8xR285UjZYSHhRcFlnWFZKajNjbEVuamJwRWNHaEYyb2xzWUxUTW0xUm91NGhRU20zcGQ2aDlPSjNZSVBvT3pEODR3ekZGSkZ0NWpsTnRDUkc1SUhHVjFOMW9ubVBmT0xFRFBsV0VmSjZWWjZ5MmVtQTk4ei1CZVRIZEhaZ1RKWFZBUC1YNU3SAcgBQVVfeXFMTno2OFF4RmYzRmhvUUJhdkZ6Um9Ucl9Xc3AyZ2JQdFlSb3Y3MVVLdmNPandDMHYtcFdrUTRSaTZ3YXF2U0MzQ05wakFSQ2ZYS1VSWUlua01MaHFyajU0emVnMUtWc1FvTWN3Z2VtbHk0Q3paUFMtd0dya2wxUlEwYzg3dkpmaFlPS3lCd01KZ3NvQzFoSmJmbGlOMWFEeUlJM2ZuUDJXN25JaHNyX1NSQUpvQkxWcmdQd1pVd1k0dzEwd1RUZ2w0Zjk?oc=5",
+      "assunto": "Botafogo acerta com Rodrigo Caetano para novo CEO de futebol",
+      "editoria": "mercado da bola",
+      "nota": 8,
+      "violencia": false,
+      "checagem": {
+        "afirmacoes": [
+          {
+            "texto": "O Botafogo acertou com Rodrigo Caetano para ser o novo CEO de futebol do clube.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              3,
+              4,
+              5,
+              6
+            ],
+            "independentes": 5,
+            "oficial": false,
+            "veiculos": [
+              "ig.com.br",
+              "O Globo",
+              "CNN Brasil",
+              "Terra",
+              "otempo.com.br"
+            ],
+            "reconhecidos": 4
+          },
+          {
+            "texto": "Rodrigo Caetano é ex-coordenador da CBF e estava livre no mercado.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2,
+              4
+            ],
+            "independentes": 3,
+            "oficial": false,
+            "veiculos": [
+              "ig.com.br",
+              "ESPN",
+              "CNN Brasil"
+            ],
+            "reconhecidos": 2
+          }
+        ],
+        "fato_central": "O Botafogo acertou a contratação de Rodrigo Caetano para ser o novo CEO de futebol, segundo matérias publicadas em 20 de dezembro de 2026.",
+        "ressalvas": "Nenhuma ressalva relevante informada.",
+        "lados": "",
+        "data_do_fato": "20/12/2026",
+        "veredito": "PASSA",
+        "motivo": "O fato central está confirmado por múltiplas fontes e é recente.",
+        "ajustes": []
+      },
+      "fontes": [
+        {
+          "n": 1,
+          "titulo": "Botafogo acerta com Rodrigo Caetano para ser novo CEO de futebol",
+          "url": "https://odia.ig.com.br/esporte/botafogo/2026/12/7333430-botafogo-acerta-com-rodrigo-caetano-para-ser-novo-ceo-de-futebol.html",
+          "dominio": "odia.ig.com.br",
+          "data": "Sun, 20 Dec 2026 11:00:00 GMT",
+          "trecho": "O Botafogo tem um novo \"homem-forte\" no futebol. Rodrigo Caetano, ex-coordenador da CBF, acertou para ser o CEO do futebol do clube carioca.",
+          "completo": "",
+          "manchete": false
+        },
+        {
+          "n": 2,
+          "titulo": "Rodrigo Caetano abre conversas com Botafogo para cargo no departamento de futebol; veja bastidores",
+          "url": "https://www.espn.com.br/futebol/botafogo/artigo/_/id/17656159/botafogo-rodrigo-caetano-abre-conversas-por-cargo-departamento-futebol-veja-bastidores",
+          "dominio": "espn.com.br",
+          "data": "Sat, 19 Dec 2026 13:00:00 GMT",
+          "trecho": "Livre no mercado após deixar a CBF, Rodrigo Caetano abriu conversas com o Botafogo para ser o executivo de futebol do clube em 2027. Segundo apurou a ESPN,",
+          "completo": "",
+          "manchete": false
+        },
+        {
+          "n": 3,
+          "titulo": "Botafogo acerta contratação de Rodrigo Caetano como CEO do futebol",
+          "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOa2FNaFZPV3dGell3RFY1X1Z0ZVNnSjI5MUl6YmFhNHVHaENTbzVWV29aZUFRbG0xV3lYdjNsQlc3c1ZMWDUzNXJfYkVpREwzVDE4MWw5X19mUHEwMS10SlF0TEJpeXIzd1V4X3VncExvZ0EtU1R3OWYxWm1yRlJaeVFUa3VNSG5oanJRSTRLS1V4TXFBa2Mxb01pTVdPdnBjMldYNHQtTjl2bjktaUMwVkNmcnV5d1ZLcERHMGF6UkV0NmJwM20wd3oxYmhiZjZLMnVaWlJSZGxVd9IB6AFBVV95cUxOLWZESkwwS2NtZU5JZF9WNWk2Q08yRjFGS3ZuQVlfaVM3eThnbnpDYjdsdHc0NnFnQ0ZIX2RXbmRvdm1XcHFheEtRM09TSzlQdVFFbzlMTDVGSXpFYUdKMVJWYkhka2MyNmlUNlFpVFcyRFNEd2FidFdDaDhnRXNRVUc5UTJ5MUV6QkVzdnFmV0RWekMxTVNWTlRnUmRTN1Q0bDhtb3ZwTHZpZTQwZW9RV2NISURuV01qV0xqanpzX3pMbjdJLXVEQW9hWEpRakM2YktMZTM1cGlZLTFoT18xNWd5dWJGUHJV?oc=5",
+          "dominio": "oglobo.globo.com",
+          "data": "2026-12-19",
+          "trecho": "Botafogo acerta contratação de Rodrigo Caetano como CEO do futebol",
+          "completo": "",
+          "manchete": true
+        },
+        {
+          "n": 4,
+          "titulo": "Após deixar a CBF, Rodrigo Caetano acerta chegada ao Botafogo",
+          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNSzBreVJfbmRGWVQ1T0hlcy1jTDc4LWtlZ2Z0VjZQY3FMMWo1YmFRbENNM1BZQ25JaVMtVERnT25PZ19uaGZGdGh4WEJja09ablBwTDIxSkY4NVZ0bk9Rd3V0TV9KWGVmZHl6UVV0RHk2RTFzUk1SSmFEX3ZXMVA4bjVsNU9reGY4WTZZLTUxQ3NnSm5kWmZ6dVcwRUlHTktqcWVaSDJHYTk0NE1NZlEyakJpQlNaX2c1N2JlTjlR?oc=5",
+          "dominio": "cnnbrasil.com.br",
+          "data": "2026-12-19",
+          "trecho": "Após deixar a CBF, Rodrigo Caetano acerta chegada ao Botafogo",
+          "completo": "",
+          "manchete": true
+        },
+        {
+          "n": 5,
+          "titulo": "Rodrigo Caetano aceita projeto e assume o futebol do Botafogo",
+          "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNbm9uRlRpZVlnRHpycjJ5c0dQSXRMZVJOYWdRQ01PTDJkVGdkT0djd0pYRVZGQ041SlFvbEZmejNjTkZPd1Y4eUlmd2JFU1VwMUFENnZQdEI1Yk5CMXZzZWh3Q244cnY2MWZwSXBQNm9wUXRMM0FLTkFyb0hDR09CYlJLR2NxZmdGNjJIejRSdFlZUTFTZl9kU1FNWkk2OXZDS2w3OFdZUGt2M3hZTTA4ZFpOMTNsMmNWYVdHSGczdWUtVDV6WkpxWFItQzhPRnNSUVBjX3lSbFVsNG1CaXdVOFRvdkg?oc=5",
+          "dominio": "terra.com.br",
+          "data": "2026-12-19",
+          "trecho": "Rodrigo Caetano aceita projeto e assume o futebol do Botafogo",
+          "completo": "",
+          "manchete": true
+        },
+        {
+          "n": 6,
+          "titulo": "Botafogo acerta contratação de Rodrigo Caetano, ex-alvo do Atlético",
+          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOcG55WTFnTUV3MTN1cWUzWVFKc3NBbUR5eE5UYlJ0R0JqTUQzSnhkWEFQaGc0Q09rdlk2d2k0THhOWVQwTHVFNF9GY1VVYTJLUFcyVU9IVWc1Skt1Qkxpa0JwZTV3MWFEM1BqTjlTTDhLQW1rbHNhU2hIS1JEaDV1SjQxczZQZVF0d3JyZkRMTW0zbW91blNmV19FTFBoM2kyR3ROTjVnTndUS0pxcWVURFlSR1NXczRJbEtaZDd2OHhfZlQzdUE?oc=5",
+          "dominio": "otempo.com.br",
+          "data": "2026-12-19",
+          "trecho": "Botafogo acerta contratação de Rodrigo Caetano, ex-alvo do Atlético",
+          "completo": "",
+          "manchete": true
+        }
+      ],
+      "n": 3
+    },
+    {
+      "manchete": "CBF divulga jogos do Brasileirão de 2027; confira os primeiros confrontos",
+      "veiculo": "Grupo Lomes de Comunicação",
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPMmlTQUlPcVVQc1lpTXEtR3p6bzlDaHh0S2RCejVzYTQzanF0YmNqcFJEdm5SdW92NlU5NVBsNEwzd0lzTnkzZGh0cGFaQ2VhWXVWT2k1QU5lN2prMUIzdU96eXAxNDAwMkNQUEZob1FLUlRhT3FrZDFNS0VEWXZpLVlzbVc1aFo4RHl3SlVBeUJpRVNEc0pFU0wtYw?oc=5",
+      "assunto": "CBF divulga tabela e primeiros jogos do Brasileirao 2027",
+      "editoria": "Brasileirão",
+      "nota": 7,
+      "violencia": false,
+      "checagem": {
+        "afirmacoes": [
+          {
+            "texto": "A CBF divulgou a tabela do Campeonato Brasileiro Série A 2027 com os confrontos da competição.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2,
+              3,
+              4,
+              5
+            ],
+            "independentes": 5,
+            "oficial": true,
+            "veiculos": [
+              "cbf.com.br",
+              "Veja",
+              "ge",
+              "InfoMoney",
+              "gazetaesportiva.com"
+            ],
+            "reconhecidos": 5
+          },
+          {
+            "texto": "A rodada de abertura do Brasileirão 2027 acontecerá nos dias 27 e 28 de janeiro.",
+            "status": "FONTE ÚNICA",
+            "fontes": [
+              1
+            ],
+            "independentes": 1,
+            "oficial": true,
+            "veiculos": [
+              "cbf.com.br"
+            ],
+            "reconhecidos": 1
+          }
+        ],
+        "fato_central": "Segundo a CBF, foi divulgada a tabela do Campeonato Brasileiro Série A 2027, permitindo que os clubes conheçam os confrontos.",
+        "ressalvas": "Apenas a matéria oficial detalha as datas exatas da rodada de abertura como sendo 27 e 28 de janeiro.",
+        "lados": "",
+        "data_do_fato": "19/12/2026",
+        "veredito": "PASSA",
+        "motivo": "O fato central está confirmado por fontes oficiais e recentes da CBF e matérias de imprensa.",
+        "ajustes": []
+      },
+      "fontes": [
+        {
+          "n": 1,
+          "titulo": "CBF divulga tabela do Campeonato Brasileiro Série A 2027 - Confederação Brasileira de Futebol",
+          "url": "https://www.cbf.com.br/futebol-brasileiro/noticias/campeonato-brasileiro/serie-a/cbf-divulga-tabela-do-campeonato-brasileiro-serie-a-2027",
+          "dominio": "cbf.com.br",
+          "data": "Sat, 19 Dec 2026 20:00:00 GMT",
+          "trecho": "Clubes conhecem os confrontos da competição. Rodada de abertura acontecerá nos dias 27 e 28 de janeiro.",
+          "completo": "",
+          "manchete": false
+        },
+        {
+          "n": 2,
+          "titulo": "Brasileirão 2027: CBF divulga tabela da Série A; confira jogos da primeira rodada",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOdE9MYjlTaVc5N2plNVpIS2MyQXBtZDVfRHBPTFhicUlKY1E3LWxWZzZ1em9LTW95STBlaloxOHAxLWtQanZPclF6TkpsSzUxYktWaGdoZUI0LVlXOGFsNWUzWjA3SEVBT3VaZzBMVmtVWGp6c2dnYmV3dWxJU2l5cVl2UWtYaDN4QU14NktjTkh0c2g0bGE5YlQ1eUxER3FmamF5SGhIMTF1enZaS3IwYmZBc08?oc=5",
+          "dominio": "veja.abril.com.br",
+          "data": "2026-12-20",
+          "trecho": "Brasileirão 2027: CBF divulga tabela da Série A; confira jogos da primeira rodada",
+          "completo": "",
+          "manchete": true
+        },
+        {
+          "n": 3,
+          "titulo": "Brasileirão 2027: CBF divulga tabela",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQS19YNmpoM2dLUzhxNF9JbUJ3VWdIRnVOdXk5emRWLTRCdkJZc3ZrRlpyWEJCLVNKWVROaGpCN19oenNZbUkxMHo3TWlPSkRkQmhqajhFT2U2SjFEdUVRR3JIUXZGeEN0NnlrQXFpaWNaMHlKbE9nVV9DOHZlZTZDWHhSMW1kNXBNVkJ3Zl9kOXdoUHM2ZnZiemxlblpfVnZHSUJrYkYwZklySklTY1HSAbwBQVVfeXFMTTdIT0pIVWdtRFlnYTFodGFaWmRJYzFGVUhFQmZ4MzJQUTdTNjBEWkZYUTBtQTZ0MGxKT1FJSmp1TXI1NjlqUS1XeHNMSlNkR3dMZ0hlUFZCd29hYi1fbTJHTzk5d2J3emxzbmljUkdWOWluQloxdnNPWFpxYzE2YzgxLU1zN0FjZE5ia2UtdWsyVFFFeXNwRkotRFBzejl5VUxlZnMzYU9idE9NVGJwZ05zUkxBZlhGdjJVRkc?oc=5",
+          "dominio": "ge.globo.com",
+          "data": "2026-12-19",
+          "trecho": "Brasileirão 2027: CBF divulga tabela",
+          "completo": "",
+          "manchete": true
+        },
+        {
+          "n": 4,
+          "titulo": "CBF divulga tabela completa do Brasileirão 2027; veja os jogos da primeira rodada",
+          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQa08yZXFibmlsRWhnZ0R1WFZuWkR0SkdfS2RabjJxYTdnUy1iQUNHbldDV2g1QUt5SXdvR3E0d1BQQWlRT01Da0lJaUs3dGFBM3dXUkw1UnZBN0hkSU9BWGdOcmlzY2taaEh2OUhORV8yc25DazdZVzR5ejhfd0RIMFpCYTBYNW5QTDN6REx5NDREcGZRb2tqVDBKU1VhdFIzc2REa3cwRDg2Tk8xem9rbWVZLTJ6TFlzSk8w0gHAAUFVX3lxTE1DaW1yeTNCaUFiNFNmWVhKMTJ5ZV9nWGJmTXdmZF9sdHVMeWlHaWpyNGZOYXU1UXItY21COGVHZVVpX0JnN3NMNjJ1Z0o5eW9saTBnQ0RBMmtGUVU2RFV2QkwzVDJRTEU4UnBKU19sdG5iMWswYkpneHVqbXBPV1I0SDVHdU1HTTVGd0hHWDlaTFVCVkFVSG5yMDlnYVhRUGktOFJTWDJCdXMwQXNCaWx0b0NPd1hibE5ZZzVqNmRDaw?oc=5",
+          "dominio": "infomoney.com.br",
+          "data": "2026-12-19",
+          "trecho": "CBF divulga tabela completa do Brasileirão 2027; veja os jogos da primeira rodada",
+          "completo": "",
+          "manchete": true
+        },
+        {
+          "n": 5,
+          "titulo": "CBF divulga tabela do Brasileirão de 2027; conheça confrontos e datas",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPczUzaWVOYkN1N3RaVnNKVHVrV2FacjlPNGpkSWc2VGx6M0M5Tl9FTVQzSU50QW9tNHlhdV9jWTRieXNzQkQ1UFl2U29nM1BXMEJ3Q05lODBGcVU3enNua1NNd0F2eVMyZS1hWUY4YWxuMjhiWHdaLVlTRk9aOXY1MHI5cHhFVW16RF9kOXBTNFllMGpGLUs2dEZLeVBUQ19qQU1MU0x1R1B6TDN0Z0RUTzdKQWHSAboBQVVfeXFMT2N3SzltSkZ0SGU3NFVxNHZEZmlGc1RPQUg5NXRweFpuSERIREs5U3RoMklvbVB3YkNfa1RJWmNKSm5HVkI3SS1EdjJrblRGanVOcHFjQ19veUkxM0NFbm5NT1JBTTM0VWcyejZrcEo2dVgwYWJDblliVklldmpGYjdtNTFQTHRGcG9xcnZuR2p5NThWcHNYcElERVhzVktIUS0tWDFGc1lCaGVzTnZXbDRaYXdSR3hLUEFR?oc=5",
+          "dominio": "gazetaesportiva.com",
+          "data": "2026-12-19",
+          "trecho": "CBF divulga tabela do Brasileirão de 2027; conheça confrontos e datas",
+          "completo": "",
+          "manchete": true
+        }
+      ],
+      "n": 5
+    }
+  ],
+  "noticias_fora": [
+    {
+      "manchete": "Eduardo Coudet é anunciado como novo técnico do Elche, na Espanha",
+      "veiculo": "CNN Brasil",
+      "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNMVNHQllRNmNTeFIzLU8tcC1tQjZRXzA0bEdOZ05RV3NCWV9acGtNUDdaek5FdDh3NW1FdVA2a21tQWtvbG9MaVVyNHkxWGJuUEZGZy05Wk1UMTQ0N2lNc2Vvblkxb2Y2QmVpeEpXLTBkZG1neGhiLTJKVWhMQS1EVFBpSkdNUU8xdWV1bFQwdVpRRGNrZDZCdFdvODRrdUswUjExanFJU0Q5ZFJ3ZXpCMThTNDd3dlp2QnNOR1ZpbGhXUms2aTltdzlNSHhvTDVPd0kxVm1RdjNxb20tNmQ0NUlRN24?oc=5",
+      "assunto": "Eduardo Coudet e anunciado como novo tecnico do Elche",
+      "editoria": "futebol internacional",
+      "nota": 8,
+      "violencia": false,
+      "checagem": {
+        "afirmacoes": [
+          {
+            "texto": "Eduardo Coudet foi anunciado como novo técnico do Elche, na Espanha.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2,
+              3,
+              4,
+              5
+            ],
+            "independentes": 5,
+            "oficial": false,
+            "veiculos": [
+              "tufutbolero.com",
+              "CNN Brasil",
+              "ogol.com.br",
+              "noataque.com.br",
+              "365scores.com"
+            ],
+            "reconhecidos": 1
+          },
+          {
+            "texto": "O argentino assinou contrato até junho de 2028 com opção de mais uma temporada.",
+            "status": "FONTE ÚNICA",
+            "fontes": [
+              1
+            ],
+            "independentes": 1,
+            "oficial": false,
+            "veiculos": [
+              "tufutbolero.com"
+            ],
+            "reconhecidos": 0
+          },
+          {
+            "texto": "Neste domingo, contra o Alavés, Pepe Contreras ainda comanda o time.",
+            "status": "FONTE ÚNICA",
+            "fontes": [
+              1
+            ],
+            "independentes": 1,
+            "oficial": false,
+            "veiculos": [
+              "tufutbolero.com"
+            ],
+            "reconhecidos": 0
+          },
+          {
+            "texto": "O técnico tem a missão de salvar o time da zona de rebaixamento em sua terceira passagem pelo futebol espanhol.",
+            "status": "FONTE ÚNICA",
+            "fontes": [
+              2
+            ],
+            "independentes": 1,
+            "oficial": false,
+            "veiculos": [
+              "CNN Brasil"
+            ],
+            "reconhecidos": 1
+          },
+          {
+            "texto": "O último trabalho de Coudet foi no River Plate.",
+            "status": "FONTE ÚNICA",
+            "fontes": [
+              2
+            ],
+            "independentes": 1,
+            "oficial": false,
+            "veiculos": [
+              "CNN Brasil"
+            ],
+            "reconhecidos": 1
+          },
+          {
+            "texto": "Eduardo Coudet sucede a Martín Anselmi no comando do Elche.",
+            "status": "FONTE ÚNICA",
+            "fontes": [
+              6
+            ],
+            "independentes": 1,
+            "oficial": false,
+            "veiculos": [
+              "record.pt"
+            ],
+            "reconhecidos": 0
+          }
+        ],
+        "fato_central": "Eduardo Coudet foi anunciado como novo técnico do Elche, na Espanha, segundo o clube e veículos de imprensa.",
+        "ressalvas": "Detalhes sobre a duração exata do contrato e a sucessão de treinadores são trazidos por fontes específicas sem confirmação cruzada em todas as matérias.",
+        "lados": "",
+        "data_do_fato": "20/12/2026",
+        "veredito": "PASSA",
+        "motivo": "O fato central está confirmado por múltiplas fontes e é recente.",
+        "ajustes": []
+      },
+      "fontes": [
+        {
+          "n": 1,
+          "titulo": "Eduardo Coudet é o novo técnico do Elche até 2028",
+          "url": "https://www.tufutbolero.com/pt/noticias/eduardo-coudet-e-o-novo-tecnico-do-elche-ate-2028-ea6023",
+          "dominio": "tufutbolero.com",
+          "data": "Sat, 19 Dec 2026 20:00:00 GMT",
+          "trecho": "O argentino assinou até junho de 2028 com opção de mais uma temporada. Neste domingo, contra o Alavés, Pepe Contreras ainda comanda o time.",
+          "completo": "",
+          "manchete": false
+        },
+        {
+          "n": 2,
+          "titulo": "Eduardo Coudet é anunciado como novo técnico do Elche, na Espanha",
+          "url": "https://www.cnnbrasil.com.br/esportes/futebol/futebol-internacional/futebol-espanhol/eduardo-coudet-e-anunciado-como-novo-tecnico-do-elche-na-espanha",
+          "dominio": "cnnbrasil.com.br",
+          "data": "Sun, 20 Dec 2026 13:00:00 GMT",
+          "trecho": "Técnico argentino tem a missão de salvar o time da zona de rebaixamento em sua terceira passagem pelo futebol espanhol; último trabalho foi no River Plate.",
+          "completo": "",
+          "manchete": false
+        },
+        {
+          "n": 3,
+          "titulo": "Eduardo Coudet assume o Elche em sua terceira passagem pela Espanha",
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPYmVzTkJ4X2M4bmtBS1lFOGs2anQ0WFdSX0s3aFNzSHB2QnBkVDJQUGR1VnJ5V2JqdU9tbUg0LXR0aERhNl83djU3UXJQYURvVWJtdmFTU1dsdGFjT2tkRk15Y3RxUlh6VWJLWF9YY3o2X3V4YXZaNXYyQWpnZE9qUkptMEZwdmFOSTNxVGRlRHFKMmhN?oc=5",
+          "dominio": "ogol.com.br",
+          "data": "2026-12-19",
+          "trecho": "Eduardo Coudet assume o Elche em sua terceira passagem pela Espanha",
+          "completo": "",
+          "manchete": true
+        },
+        {
+          "n": 4,
+          "titulo": "Ex-Atlético, Coudet é anunciado como novo técnico de clube espanhol",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQV2JabGxMWU54bm5wQ2VvOWgwS1pvSWxXMGhBb0V4UUs5VlZxTDRmSFpQSE1penR5SzFFX3dMc3A4Y2ljZGw1SU9YTnJkVzBBOXRIVkd1eHg1YVR3WFdRRmxiUG9rVXRXYnRua0JRSXFfWDFsdDdGS0o2Z3BCQkpYLVd6VDJRenpoc0U4N0J4ZlplaUNZUmEwZndvclR3TFMwLWlBRmVORUZqbUVfZldr?oc=5",
+          "dominio": "noataque.com.br",
+          "data": "2026-12-19",
+          "trecho": "Ex-Atlético, Coudet é anunciado como novo técnico de clube espanhol",
+          "completo": "",
+          "manchete": true
+        },
+        {
+          "n": 5,
+          "titulo": "Ex-Inter e Atlético-MG, Eduardo Coudet é anunciado como técnico do Elche",
+          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNeXJCa0dmRXFqR1lYSWdxdExpQWZKejNHMW1QcHNYUEo3dTUyUFZxaVRDMFF0Q21HZ3pDTEpaQWtNb0pvY1l6eWRtTGJZVUJUOEZLMHF1WkF6OUVOVkc1a3RzMmdnYmRzNTRLc29HZUJ6Y1d2QnNaYlJfRmVJZFBjOE9qMTZ4QmM?oc=5",
+          "dominio": "365scores.com",
+          "data": "2026-12-19",
+          "trecho": "Ex-Inter e Atlético-MG, Eduardo Coudet é anunciado como técnico do Elche",
+          "completo": "",
+          "manchete": true
+        },
+        {
+          "n": 6,
+          "titulo": "Eduardo Coudet sucede a Martín Anselmi no comando do Elche",
+          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPaHJoZjhnM25sTGpkWUpKQ21HNGxYZy1Yel84SmphSUU0VHd3UzhvVDBVbl91NHdsOU9wanRSVGtST0ktMFFZSXFhR3Q1UUVldFBhakJxU2w1ZTBWd3ktY1hSc3o1WnVuRGphZllaUFpCUzA4SllQV1pqTDlZSU5qNVZaNkN1S2VnaUpTLTJsVHUtUE9iVEZaZFAtX1lRSER5UUtBcy1zYlZ1bjl3cFhZZnRPcU5hSmlfTWxsbTg1aVLSAbsBQVVfeXFMUFE2Y0doOUIwaDJfSGFuaUQ2Z0dZbXJIX283MmdJTjFzdTQtYjZaTXNlTFF0WDNYdEt5WVhwLVZBTEozN1ltNWh2czdDTGswU2ItZWZfMEQzMHFnYzZVYW5iWmVETTRJeWNoMndKNkwzQ0RBOExlZFVhTC1RWUhKUGNZbnF0LUNueFlnajgwVWZVZzcwMG5sZFc2djRFNWtqUTAwSHZqSkN1b3poMmItaXVudm9CdjFWT3JJMA?oc=5",
+          "dominio": "record.pt",
+          "data": "2026-12-19",
+          "trecho": "Eduardo Coudet sucede a Martín Anselmi no comando do Elche",
+          "completo": "",
+          "manchete": true
+        }
+      ],
+      "n": 1
+    }
+  ],
+  "roteiro": {
+    "gancho_fala": "Quarenta e três gols: Raphinha fecha o ano no topo.",
+    "gancho_tela": "43 GOLS",
+    "cenas": [
+      {
+        "noticia": 4,
+        "fala": "Raphinha acabou de deixar a concorrência para trás. O atacante fechou o ano com quarenta e três gols em quarenta e um jogos pelo Barcelona.",
+        "tela": "Raphinha supera Kane em gols por clubes",
+        "editoria": "futebol internacional",
+        "destaque": "43 gols",
+        "imagens": [
+          "soccer ball net goal",
+          "stadium crowd night",
+          "striker celebrating goal"
+        ],
+        "imagem_ia": "a football player celebrating a goal in a packed stadium at night, blurred background, dynamic action shot.",
+        "imagem_prompt": "soccer ball net goal",
+        "contexto": "",
+        "modelo": ""
+      },
+      {
+        "noticia": 2,
+        "fala": "E tem mais no mercado da bola: o Grêmio acertou a contratação do atacante Bruno Rodrigues, que estava no Palmeiras.",
+        "tela": "Grêmio acerta com Bruno Rodrigues",
+        "editoria": "mercado da bola",
+        "destaque": "Reforço",
+        "imagens": [
+          "soccer player signing contract",
+          "football stadium turf green",
+          "soccer jersey hanging locker"
+        ],
+        "imagem_ia": "a football jersey hanging in a locker room, dramatic lighting, modern stadium interior.",
+        "modelo": "contratacao",
+        "nome": "Bruno Rodrigues",
+        "para": "Grêmio",
+        "imagem_prompt": "soccer player signing contract",
+        "contexto": "",
+        "carimbo": "ACERTADO",
+        "de": "",
+        "liga": "",
+        "itens": [],
+        "detalhes": []
+      },
+      {
+        "noticia": 3,
+        "fala": "No Botafogo, novidade na diretoria. Rodrigo Caetano é o novo CEO de futebol do clube.",
+        "tela": "Botafogo acerta com Rodrigo Caetano",
+        "editoria": "mercado da bola",
+        "destaque": "Novo CEO",
+        "imagens": [
+          "modern office boardroom meeting",
+          "soccer stadium executive box",
+          "football management clipboard"
+        ],
+        "imagem_ia": "a modern executive boardroom overlooking a green football stadium pitch, bright daylight.",
+        "modelo": "contratacao",
+        "nome": "Rodrigo Caetano",
+        "para": "Botafogo",
+        "imagem_prompt": "modern office boardroom meeting",
+        "contexto": "",
+        "carimbo": "ACERTADO",
+        "de": "",
+        "liga": "",
+        "itens": [],
+        "detalhes": []
+      },
+      {
+        "noticia": 5,
+        "fala": "Para fechar, a CBF divulgou a tabela do Campeonato Brasileiro Série A de dois mil e vinte e sete.",
+        "tela": "Tabela do Brasileirão 2027 divulgada",
+        "editoria": "Brasileirão",
+        "destaque": "Série A",
+        "imagens": [
+          "soccer tournament bracket board",
+          "football pitch aerial view",
+          "referee holding fixture list"
+        ],
+        "imagem_ia": "a large electronic scoreboard in a modern football stadium showing fixture schedules, night floodlights.",
+        "imagem_prompt": "soccer tournament bracket board",
+        "contexto": "",
+        "modelo": ""
+      }
+    ],
+    "titulo": "Brasileirão: tabela de 2027 e mercado da bola | VARzeiro",
+    "descricao": "Confira as novidades do mercado da bola, a tabela do Brasileirão e os recordes do futebol internacional.",
+    "pergunta": "Quem vai ser o artilheiro do Brasileirão em 2027? 👇",
+    "hashtags": [
+      "futebol",
+      "brasileirao",
+      "mercadodabola"
+    ],
+    "cartao_avisos": [],
+    "fechamento_fala": "Esse foi o giro da bola do VARzeiro. Amanhã tem mais: segue o canal.",
+    "fechamento_tela": "Amanhã tem *mais*",
+    "serie": "Giro da bola"
+  },
+  "duracao_estimada": 43,
+  "alertas": [],
+  "historico": [
+    {
+      "ts": "2026-12-20T13:37:15.733Z",
+      "acao": "criada"
+    },
+    {
+      "ts": "2026-12-20T13:39:44.117Z",
+      "acao": "ajuste: O revisor do canal achou estes problemas. Corrija TODOS, mudando só o texto (os fatos e as fontes não mudam):\n- notícia "
+    },
+    {
+      "ts": "2026-12-20T13:39:58.907Z",
+      "acao": "ajuste: O revisor do canal achou estes problemas. Corrija TODOS, mudando só o texto (os fatos e as fontes não mudam):\n- notícia "
+    },
+    {
+      "ts": "2026-12-20T13:40:37.572Z",
+      "acao": "revisor: aprovar depois de 2 correção(ões)"
+    },
+    {
+      "ts": "2026-12-20T13:40:41.149Z",
+      "acao": "aprovada"
+    },
+    {
+      "ts": "2026-12-20T13:40:41.150Z",
+      "acao": "aprovada pelo agente revisor"
+    }
+  ],
+  "descartes_edicao": 0,
+  "revisor": {
+    "modo": "sozinho",
+    "problemas": [],
+    "decisao": "aprovar",
+    "motivos": [],
+    "avisos": [],
+    "tentativas": 2,
+    "passos": [
+      "ajustar (1 problema)",
+      "ajustar (1 problema)",
+      "aprovar"
+    ],
+    "em": "2026-12-20T13:40:37.572Z"
+  },
+  "versao": 3,
+  "telegram_msg": 169,
+  "mensagens": [
+    167,
+    168,
+    169
+  ],
+  "aprovada_em": "2026-12-20T13:40:41.149Z",
+  "producao_pedida": "2026-12-20T13:40:41.149Z"
+}
