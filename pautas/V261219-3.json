@@ -1,0 +1,982 @@
+{
+  "id": "V261219-3",
+  "criada_em": "2026-12-20T02:20:14.319Z",
+  "status": "aprovada",
+  "categoria": "placar",
+  "edicao": {
+    "nome": "fechamento",
+    "tipo": "fechamento",
+    "texto": "23:50",
+    "publicar_em": "2026-12-20T02:50:00.000Z"
+  },
+  "vence_em": "2026-12-20T05:20:14.319Z",
+  "tema": "Fechamento da noite: Premier League · LaLiga · Italiano · Alemão",
+  "placar": {
+    "dia": "2026-12-19",
+    "fonte": "espn",
+    "incompleto": false,
+    "falhas": [],
+    "jogos": [
+      {
+        "id": "401879203",
+        "liga": "eng.1",
+        "competicao": "Premier League",
+        "inicio": "2026-12-19T12:30:00.000Z",
+        "dia": "2026-12-19",
+        "estado": "post",
+        "situacao": "STATUS_FULL_TIME",
+        "detalhe": "Finalizado",
+        "adiado": false,
+        "final": true,
+        "mandante": "Brentford",
+        "visitante": "Newcastle United",
+        "gols_mandante": 1,
+        "gols_visitante": 4,
+        "penaltis": null
+      },
+      {
+        "id": "401878740",
+        "liga": "eng.1",
+        "competicao": "Premier League",
+        "inicio": "2026-12-19T15:00:00.000Z",
+        "dia": "2026-12-19",
+        "estado": "post",
+        "situacao": "STATUS_FULL_TIME",
+        "detalhe": "Finalizado",
+        "adiado": false,
+        "final": true,
+        "mandante": "AFC Bournemouth",
+        "visitante": "Conventry City",
+        "gols_mandante": 1,
+        "gols_visitante": 1,
+        "penaltis": null
+      },
+      {
+        "id": "401879201",
+        "liga": "eng.1",
+        "competicao": "Premier League",
+        "inicio": "2026-12-19T15:00:00.000Z",
+        "dia": "2026-12-19",
+        "estado": "post",
+        "situacao": "STATUS_FULL_TIME",
+        "detalhe": "Finalizado",
+        "adiado": false,
+        "final": true,
+        "mandante": "Leeds United",
+        "visitante": "Fulham",
+        "gols_mandante": 3,
+        "gols_visitante": 0,
+        "penaltis": null
+      },
+      {
+        "id": "401879199",
+        "liga": "eng.1",
+        "competicao": "Premier League",
+        "inicio": "2026-12-19T15:00:00.000Z",
+        "dia": "2026-12-19",
+        "estado": "post",
+        "situacao": "STATUS_FULL_TIME",
+        "detalhe": "Finalizado",
+        "adiado": false,
+        "final": true,
+        "mandante": "Manchester City",
+        "visitante": "Hull City",
+        "gols_mandante": 2,
+        "gols_visitante": 1,
+        "penaltis": null
+      },
+      {
+        "id": "401879200",
+        "liga": "eng.1",
+        "competicao": "Premier League",
+        "inicio": "2026-12-19T17:30:00.000Z",
+        "dia": "2026-12-19",
+        "estado": "post",
+        "situacao": "STATUS_FULL_TIME",
+        "detalhe": "Finalizado",
+        "adiado": false,
+        "final": true,
+        "mandante": "Liverpool",
+        "visitante": "Tottenham Hotspur",
+        "gols_mandante": 2,
+        "gols_visitante": 1,
+        "penaltis": null
+      },
+      {
+        "id": "401882758",
+        "liga": "esp.1",
+        "competicao": "LaLiga",
+        "inicio": "2026-12-19T13:00:00.000Z",
+        "dia": "2026-12-19",
+        "estado": "post",
+        "situacao": "STATUS_FULL_TIME",
+        "detalhe": "Finalizado",
+        "adiado": false,
+        "final": true,
+        "mandante": "Sevilla FC",
+        "visitante": "Racing Santander",
+        "gols_mandante": 4,
+        "gols_visitante": 0,
+        "penaltis": null
+      },
+      {
+        "id": "401882757",
+        "liga": "esp.1",
+        "competicao": "LaLiga",
+        "inicio": "2026-12-19T15:15:00.000Z",
+        "dia": "2026-12-19",
+        "estado": "post",
+        "situacao": "STATUS_FULL_TIME",
+        "detalhe": "Finalizado",
+        "adiado": false,
+        "final": true,
+        "mandante": "Valencia",
+        "visitante": "Espanyol",
+        "gols_mandante": 0,
+        "gols_visitante": 2,
+        "penaltis": null
+      },
+      {
+        "id": "401882760",
+        "liga": "esp.1",
+        "competicao": "LaLiga",
+        "inicio": "2026-12-19T17:30:00.000Z",
+        "dia": "2026-12-19",
+        "estado": "post",
+        "situacao": "STATUS_FULL_TIME",
+        "detalhe": "Finalizado",
+        "adiado": false,
+        "final": true,
+        "mandante": "Osasuna",
+        "visitante": "Villareal",
+        "gols_mandante": 1,
+        "gols_visitante": 3,
+        "penaltis": null
+      },
+      {
+        "id": "401882762",
+        "liga": "esp.1",
+        "competicao": "LaLiga",
+        "inicio": "2026-12-19T20:00:00.000Z",
+        "dia": "2026-12-19",
+        "estado": "post",
+        "situacao": "STATUS_FULL_TIME",
+        "detalhe": "Finalizado",
+        "adiado": false,
+        "final": true,
+        "mandante": "Barcelona",
+        "visitante": "Real Sociedad",
+        "gols_mandante": 3,
+        "gols_visitante": 0,
+        "penaltis": null
+      },
+      {
+        "id": "401874973",
+        "liga": "ita.1",
+        "competicao": "Italiano",
+        "inicio": "2026-12-19T14:00:00.000Z",
+        "dia": "2026-12-19",
+        "estado": "post",
+        "situacao": "STATUS_FULL_TIME",
+        "detalhe": "Finalizado",
+        "adiado": false,
+        "final": true,
+        "mandante": "Sassuolo",
+        "visitante": "Parma",
+        "gols_mandante": 4,
+        "gols_visitante": 1,
+        "penaltis": null
+      },
+      {
+        "id": "401875044",
+        "liga": "ita.1",
+        "competicao": "Italiano",
+        "inicio": "2026-12-19T17:00:00.000Z",
+        "dia": "2026-12-19",
+        "estado": "post",
+        "situacao": "STATUS_FULL_TIME",
+        "detalhe": "Finalizado",
+        "adiado": false,
+        "final": true,
+        "mandante": "AC Milan",
+        "visitante": "Como",
+        "gols_mandante": 1,
+        "gols_visitante": 1,
+        "penaltis": null
+      },
+      {
+        "id": "401874813",
+        "liga": "ita.1",
+        "competicao": "Italiano",
+        "inicio": "2026-12-19T19:45:00.000Z",
+        "dia": "2026-12-19",
+        "estado": "post",
+        "situacao": "STATUS_FULL_TIME",
+        "detalhe": "Finalizado",
+        "adiado": false,
+        "final": true,
+        "mandante": "AS Roma",
+        "visitante": "Juventus",
+        "gols_mandante": 0,
+        "gols_visitante": 3,
+        "penaltis": null
+      },
+      {
+        "id": "401884698",
+        "liga": "ger.1",
+        "competicao": "Alemão",
+        "inicio": "2026-12-19T14:30:00.000Z",
+        "dia": "2026-12-19",
+        "estado": "post",
+        "situacao": "STATUS_FULL_TIME",
+        "detalhe": "Finalizado",
+        "adiado": false,
+        "final": true,
+        "mandante": "Bayer Leverkusen",
+        "visitante": "Eintracht Frankfurt",
+        "gols_mandante": 4,
+        "gols_visitante": 1,
+        "penaltis": null
+      },
+      {
+        "id": "401884696",
+        "liga": "ger.1",
+        "competicao": "Alemão",
+        "inicio": "2026-12-19T14:30:00.000Z",
+        "dia": "2026-12-19",
+        "estado": "post",
+        "situacao": "STATUS_FULL_TIME",
+        "detalhe": "Finalizado",
+        "adiado": false,
+        "final": true,
+        "mandante": "Augsburg",
+        "visitante": "Paderborn",
+        "gols_mandante": 3,
+        "gols_visitante": 2,
+        "penaltis": null
+      },
+      {
+        "id": "401884695",
+        "liga": "ger.1",
+        "competicao": "Alemão",
+        "inicio": "2026-12-19T14:30:00.000Z",
+        "dia": "2026-12-19",
+        "estado": "post",
+        "situacao": "STATUS_FULL_TIME",
+        "detalhe": "Finalizado",
+        "adiado": false,
+        "final": true,
+        "mandante": "Mainz",
+        "visitante": "Colônia",
+        "gols_mandante": 2,
+        "gols_visitante": 2,
+        "penaltis": null
+      },
+      {
+        "id": "401884692",
+        "liga": "ger.1",
+        "competicao": "Alemão",
+        "inicio": "2026-12-19T14:30:00.000Z",
+        "dia": "2026-12-19",
+        "estado": "post",
+        "situacao": "STATUS_FULL_TIME",
+        "detalhe": "Finalizado",
+        "adiado": false,
+        "final": true,
+        "mandante": "SV Elversberg",
+        "visitante": "Hamburg SV",
+        "gols_mandante": 1,
+        "gols_visitante": 1,
+        "penaltis": null
+      },
+      {
+        "id": "401884699",
+        "liga": "ger.1",
+        "competicao": "Alemão",
+        "inicio": "2026-12-19T17:30:00.000Z",
+        "dia": "2026-12-19",
+        "estado": "post",
+        "situacao": "STATUS_FULL_TIME",
+        "detalhe": "Finalizado",
+        "adiado": false,
+        "final": true,
+        "mandante": "RB Leipzig",
+        "visitante": "Borussia Dortmund",
+        "gols_mandante": 2,
+        "gols_visitante": 0,
+        "penaltis": null
+      }
+    ],
+    "cortados": [],
+    "em_andamento": 0
+  },
+  "limites": {
+    "duracao_min_seg": 10,
+    "duracao_max_seg": 90
+  },
+  "noticias": [
+    {
+      "n": 1,
+      "manchete": "Premier League: resultados de 19/12",
+      "veiculo": "ESPN",
+      "link": "https://www.espn.com.br/futebol/resultados",
+      "assunto": "Premier League — resultados de 19/12",
+      "editoria": "resultados",
+      "nota": 10,
+      "violencia": false,
+      "fontes": [
+        {
+          "n": 1,
+          "dominio": "espn.com.br",
+          "url": "https://www.espn.com.br/futebol/resultados",
+          "titulo": "Resultados de Premier League — ESPN",
+          "data": "2026-12-19",
+          "trecho": "Brentford 1 x 4 Newcastle United; AFC Bournemouth 1 x 1 Conventry City; Leeds United 3 x 0 Fulham; Manchester City 2 x 1 Hull City; Liverpool 2 x 1 Tottenham Hotspur",
+          "completo": ""
+        }
+      ],
+      "checagem": {
+        "fato_central": "Premier League (19/12): Brentford 1 x 4 Newcastle United; AFC Bournemouth 1 x 1 Conventry City; Leeds United 3 x 0 Fulham; Manchester City 2 x 1 Hull City; Liverpool 2 x 1 Tottenham Hotspur",
+        "ressalvas": "",
+        "lados": "",
+        "data_do_fato": "2026-12-19",
+        "veredito": "PASSA",
+        "motivo": "",
+        "afirmacoes": [
+          {
+            "texto": "Brentford 1 x 4 Newcastle United",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1
+            ]
+          },
+          {
+            "texto": "AFC Bournemouth 1 x 1 Conventry City",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1
+            ]
+          },
+          {
+            "texto": "Leeds United 3 x 0 Fulham",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1
+            ]
+          },
+          {
+            "texto": "Manchester City 2 x 1 Hull City",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1
+            ]
+          },
+          {
+            "texto": "Liverpool 2 x 1 Tottenham Hotspur",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "n": 2,
+      "manchete": "LaLiga: resultados de 19/12",
+      "veiculo": "ESPN",
+      "link": "https://www.espn.com.br/futebol/resultados",
+      "assunto": "LaLiga — resultados de 19/12",
+      "editoria": "resultados",
+      "nota": 10,
+      "violencia": false,
+      "fontes": [
+        {
+          "n": 1,
+          "dominio": "espn.com.br",
+          "url": "https://www.espn.com.br/futebol/resultados",
+          "titulo": "Resultados de LaLiga — ESPN",
+          "data": "2026-12-19",
+          "trecho": "Sevilla FC 4 x 0 Racing Santander; Valencia 0 x 2 Espanyol; Osasuna 1 x 3 Villareal; Barcelona 3 x 0 Real Sociedad",
+          "completo": ""
+        }
+      ],
+      "checagem": {
+        "fato_central": "LaLiga (19/12): Sevilla FC 4 x 0 Racing Santander; Valencia 0 x 2 Espanyol; Osasuna 1 x 3 Villareal; Barcelona 3 x 0 Real Sociedad",
+        "ressalvas": "",
+        "lados": "",
+        "data_do_fato": "2026-12-19",
+        "veredito": "PASSA",
+        "motivo": "",
+        "afirmacoes": [
+          {
+            "texto": "Sevilla FC 4 x 0 Racing Santander",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1
+            ]
+          },
+          {
+            "texto": "Valencia 0 x 2 Espanyol",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1
+            ]
+          },
+          {
+            "texto": "Osasuna 1 x 3 Villareal",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1
+            ]
+          },
+          {
+            "texto": "Barcelona 3 x 0 Real Sociedad",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "n": 3,
+      "manchete": "Italiano: resultados de 19/12",
+      "veiculo": "ESPN",
+      "link": "https://www.espn.com.br/futebol/resultados",
+      "assunto": "Italiano — resultados de 19/12",
+      "editoria": "resultados",
+      "nota": 10,
+      "violencia": false,
+      "fontes": [
+        {
+          "n": 1,
+          "dominio": "espn.com.br",
+          "url": "https://www.espn.com.br/futebol/resultados",
+          "titulo": "Resultados de Italiano — ESPN",
+          "data": "2026-12-19",
+          "trecho": "Sassuolo 4 x 1 Parma; AC Milan 1 x 1 Como; AS Roma 0 x 3 Juventus",
+          "completo": ""
+        }
+      ],
+      "checagem": {
+        "fato_central": "Italiano (19/12): Sassuolo 4 x 1 Parma; AC Milan 1 x 1 Como; AS Roma 0 x 3 Juventus",
+        "ressalvas": "",
+        "lados": "",
+        "data_do_fato": "2026-12-19",
+        "veredito": "PASSA",
+        "motivo": "",
+        "afirmacoes": [
+          {
+            "texto": "Sassuolo 4 x 1 Parma",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1
+            ]
+          },
+          {
+            "texto": "AC Milan 1 x 1 Como",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1
+            ]
+          },
+          {
+            "texto": "AS Roma 0 x 3 Juventus",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "n": 4,
+      "manchete": "Alemão: resultados de 19/12",
+      "veiculo": "ESPN",
+      "link": "https://www.espn.com.br/futebol/resultados",
+      "assunto": "Alemão — resultados de 19/12",
+      "editoria": "resultados",
+      "nota": 10,
+      "violencia": false,
+      "fontes": [
+        {
+          "n": 1,
+          "dominio": "espn.com.br",
+          "url": "https://www.espn.com.br/futebol/resultados",
+          "titulo": "Resultados de Alemão — ESPN",
+          "data": "2026-12-19",
+          "trecho": "Bayer Leverkusen 4 x 1 Eintracht Frankfurt; Augsburg 3 x 2 Paderborn; Mainz 2 x 2 Colônia; SV Elversberg 1 x 1 Hamburg SV; RB Leipzig 2 x 0 Borussia Dortmund",
+          "completo": ""
+        }
+      ],
+      "checagem": {
+        "fato_central": "Alemão (19/12): Bayer Leverkusen 4 x 1 Eintracht Frankfurt; Augsburg 3 x 2 Paderborn; Mainz 2 x 2 Colônia; SV Elversberg 1 x 1 Hamburg SV; RB Leipzig 2 x 0 Borussia Dortmund",
+        "ressalvas": "",
+        "lados": "",
+        "data_do_fato": "2026-12-19",
+        "veredito": "PASSA",
+        "motivo": "",
+        "afirmacoes": [
+          {
+            "texto": "Bayer Leverkusen 4 x 1 Eintracht Frankfurt",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1
+            ]
+          },
+          {
+            "texto": "Augsburg 3 x 2 Paderborn",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1
+            ]
+          },
+          {
+            "texto": "Mainz 2 x 2 Colônia",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1
+            ]
+          },
+          {
+            "texto": "SV Elversberg 1 x 1 Hamburg SV",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1
+            ]
+          },
+          {
+            "texto": "RB Leipzig 2 x 0 Borussia Dortmund",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "noticias_fora": [],
+  "roteiro": {
+    "gancho_fala": "Newcastle United vence Brentford por quatro a um.",
+    "gancho_tela": "Fechamento da noite",
+    "gancho_jogo": "401879203",
+    "cenas": [
+      {
+        "noticia": 1,
+        "editoria": "resultados",
+        "tela": "Premier League",
+        "destaque": "",
+        "imagens": [],
+        "imagem_prompt": "scoreboard",
+        "imagem_ia": "",
+        "fala": "Na Premier League: Brentford um, Newcastle United quatro. AFC Bournemouth um, Conventry City um. Leeds United três, Fulham zero. Manchester City dois, Hull City um. Liverpool dois, Tottenham Hotspur um.",
+        "placar": {
+          "competicao": "Premier League",
+          "liga": "eng.1",
+          "dia": "2026-12-19",
+          "jogos": [
+            {
+              "id": "401879203",
+              "liga": "eng.1",
+              "competicao": "Premier League",
+              "inicio": "2026-12-19T12:30:00.000Z",
+              "dia": "2026-12-19",
+              "estado": "post",
+              "situacao": "STATUS_FULL_TIME",
+              "detalhe": "Finalizado",
+              "adiado": false,
+              "final": true,
+              "mandante": "Brentford",
+              "visitante": "Newcastle United",
+              "gols_mandante": 1,
+              "gols_visitante": 4,
+              "penaltis": null
+            },
+            {
+              "id": "401878740",
+              "liga": "eng.1",
+              "competicao": "Premier League",
+              "inicio": "2026-12-19T15:00:00.000Z",
+              "dia": "2026-12-19",
+              "estado": "post",
+              "situacao": "STATUS_FULL_TIME",
+              "detalhe": "Finalizado",
+              "adiado": false,
+              "final": true,
+              "mandante": "AFC Bournemouth",
+              "visitante": "Conventry City",
+              "gols_mandante": 1,
+              "gols_visitante": 1,
+              "penaltis": null
+            },
+            {
+              "id": "401879201",
+              "liga": "eng.1",
+              "competicao": "Premier League",
+              "inicio": "2026-12-19T15:00:00.000Z",
+              "dia": "2026-12-19",
+              "estado": "post",
+              "situacao": "STATUS_FULL_TIME",
+              "detalhe": "Finalizado",
+              "adiado": false,
+              "final": true,
+              "mandante": "Leeds United",
+              "visitante": "Fulham",
+              "gols_mandante": 3,
+              "gols_visitante": 0,
+              "penaltis": null
+            },
+            {
+              "id": "401879199",
+              "liga": "eng.1",
+              "competicao": "Premier League",
+              "inicio": "2026-12-19T15:00:00.000Z",
+              "dia": "2026-12-19",
+              "estado": "post",
+              "situacao": "STATUS_FULL_TIME",
+              "detalhe": "Finalizado",
+              "adiado": false,
+              "final": true,
+              "mandante": "Manchester City",
+              "visitante": "Hull City",
+              "gols_mandante": 2,
+              "gols_visitante": 1,
+              "penaltis": null
+            },
+            {
+              "id": "401879200",
+              "liga": "eng.1",
+              "competicao": "Premier League",
+              "inicio": "2026-12-19T17:30:00.000Z",
+              "dia": "2026-12-19",
+              "estado": "post",
+              "situacao": "STATUS_FULL_TIME",
+              "detalhe": "Finalizado",
+              "adiado": false,
+              "final": true,
+              "mandante": "Liverpool",
+              "visitante": "Tottenham Hotspur",
+              "gols_mandante": 2,
+              "gols_visitante": 1,
+              "penaltis": null
+            }
+          ]
+        }
+      },
+      {
+        "noticia": 2,
+        "editoria": "resultados",
+        "tela": "LaLiga",
+        "destaque": "",
+        "imagens": [],
+        "imagem_prompt": "scoreboard",
+        "imagem_ia": "",
+        "fala": "Na LaLiga: Sevilla FC quatro, Racing Santander zero. Valencia zero, Espanyol dois. Osasuna um, Villareal três. Barcelona três, Real Sociedad zero.",
+        "placar": {
+          "competicao": "LaLiga",
+          "liga": "esp.1",
+          "dia": "2026-12-19",
+          "jogos": [
+            {
+              "id": "401882758",
+              "liga": "esp.1",
+              "competicao": "LaLiga",
+              "inicio": "2026-12-19T13:00:00.000Z",
+              "dia": "2026-12-19",
+              "estado": "post",
+              "situacao": "STATUS_FULL_TIME",
+              "detalhe": "Finalizado",
+              "adiado": false,
+              "final": true,
+              "mandante": "Sevilla FC",
+              "visitante": "Racing Santander",
+              "gols_mandante": 4,
+              "gols_visitante": 0,
+              "penaltis": null
+            },
+            {
+              "id": "401882757",
+              "liga": "esp.1",
+              "competicao": "LaLiga",
+              "inicio": "2026-12-19T15:15:00.000Z",
+              "dia": "2026-12-19",
+              "estado": "post",
+              "situacao": "STATUS_FULL_TIME",
+              "detalhe": "Finalizado",
+              "adiado": false,
+              "final": true,
+              "mandante": "Valencia",
+              "visitante": "Espanyol",
+              "gols_mandante": 0,
+              "gols_visitante": 2,
+              "penaltis": null
+            },
+            {
+              "id": "401882760",
+              "liga": "esp.1",
+              "competicao": "LaLiga",
+              "inicio": "2026-12-19T17:30:00.000Z",
+              "dia": "2026-12-19",
+              "estado": "post",
+              "situacao": "STATUS_FULL_TIME",
+              "detalhe": "Finalizado",
+              "adiado": false,
+              "final": true,
+              "mandante": "Osasuna",
+              "visitante": "Villareal",
+              "gols_mandante": 1,
+              "gols_visitante": 3,
+              "penaltis": null
+            },
+            {
+              "id": "401882762",
+              "liga": "esp.1",
+              "competicao": "LaLiga",
+              "inicio": "2026-12-19T20:00:00.000Z",
+              "dia": "2026-12-19",
+              "estado": "post",
+              "situacao": "STATUS_FULL_TIME",
+              "detalhe": "Finalizado",
+              "adiado": false,
+              "final": true,
+              "mandante": "Barcelona",
+              "visitante": "Real Sociedad",
+              "gols_mandante": 3,
+              "gols_visitante": 0,
+              "penaltis": null
+            }
+          ]
+        }
+      },
+      {
+        "noticia": 3,
+        "editoria": "resultados",
+        "tela": "Italiano",
+        "destaque": "",
+        "imagens": [],
+        "imagem_prompt": "scoreboard",
+        "imagem_ia": "",
+        "fala": "No Italiano: Sassuolo quatro, Parma um. AC Milan um, Como um. AS Roma zero, Juventus três.",
+        "placar": {
+          "competicao": "Italiano",
+          "liga": "ita.1",
+          "dia": "2026-12-19",
+          "jogos": [
+            {
+              "id": "401874973",
+              "liga": "ita.1",
+              "competicao": "Italiano",
+              "inicio": "2026-12-19T14:00:00.000Z",
+              "dia": "2026-12-19",
+              "estado": "post",
+              "situacao": "STATUS_FULL_TIME",
+              "detalhe": "Finalizado",
+              "adiado": false,
+              "final": true,
+              "mandante": "Sassuolo",
+              "visitante": "Parma",
+              "gols_mandante": 4,
+              "gols_visitante": 1,
+              "penaltis": null
+            },
+            {
+              "id": "401875044",
+              "liga": "ita.1",
+              "competicao": "Italiano",
+              "inicio": "2026-12-19T17:00:00.000Z",
+              "dia": "2026-12-19",
+              "estado": "post",
+              "situacao": "STATUS_FULL_TIME",
+              "detalhe": "Finalizado",
+              "adiado": false,
+              "final": true,
+              "mandante": "AC Milan",
+              "visitante": "Como",
+              "gols_mandante": 1,
+              "gols_visitante": 1,
+              "penaltis": null
+            },
+            {
+              "id": "401874813",
+              "liga": "ita.1",
+              "competicao": "Italiano",
+              "inicio": "2026-12-19T19:45:00.000Z",
+              "dia": "2026-12-19",
+              "estado": "post",
+              "situacao": "STATUS_FULL_TIME",
+              "detalhe": "Finalizado",
+              "adiado": false,
+              "final": true,
+              "mandante": "AS Roma",
+              "visitante": "Juventus",
+              "gols_mandante": 0,
+              "gols_visitante": 3,
+              "penaltis": null
+            }
+          ]
+        }
+      },
+      {
+        "noticia": 4,
+        "editoria": "resultados",
+        "tela": "Alemão",
+        "destaque": "",
+        "imagens": [],
+        "imagem_prompt": "scoreboard",
+        "imagem_ia": "",
+        "fala": "No Alemão: Bayer Leverkusen quatro, Eintracht Frankfurt um. Augsburg três, Paderborn dois. Mainz dois, Colônia dois. SV Elversberg um, Hamburg SV um. RB Leipzig dois, Borussia Dortmund zero.",
+        "placar": {
+          "competicao": "Alemão",
+          "liga": "ger.1",
+          "dia": "2026-12-19",
+          "jogos": [
+            {
+              "id": "401884698",
+              "liga": "ger.1",
+              "competicao": "Alemão",
+              "inicio": "2026-12-19T14:30:00.000Z",
+              "dia": "2026-12-19",
+              "estado": "post",
+              "situacao": "STATUS_FULL_TIME",
+              "detalhe": "Finalizado",
+              "adiado": false,
+              "final": true,
+              "mandante": "Bayer Leverkusen",
+              "visitante": "Eintracht Frankfurt",
+              "gols_mandante": 4,
+              "gols_visitante": 1,
+              "penaltis": null
+            },
+            {
+              "id": "401884696",
+              "liga": "ger.1",
+              "competicao": "Alemão",
+              "inicio": "2026-12-19T14:30:00.000Z",
+              "dia": "2026-12-19",
+              "estado": "post",
+              "situacao": "STATUS_FULL_TIME",
+              "detalhe": "Finalizado",
+              "adiado": false,
+              "final": true,
+              "mandante": "Augsburg",
+              "visitante": "Paderborn",
+              "gols_mandante": 3,
+              "gols_visitante": 2,
+              "penaltis": null
+            },
+            {
+              "id": "401884695",
+              "liga": "ger.1",
+              "competicao": "Alemão",
+              "inicio": "2026-12-19T14:30:00.000Z",
+              "dia": "2026-12-19",
+              "estado": "post",
+              "situacao": "STATUS_FULL_TIME",
+              "detalhe": "Finalizado",
+              "adiado": false,
+              "final": true,
+              "mandante": "Mainz",
+              "visitante": "Colônia",
+              "gols_mandante": 2,
+              "gols_visitante": 2,
+              "penaltis": null
+            },
+            {
+              "id": "401884692",
+              "liga": "ger.1",
+              "competicao": "Alemão",
+              "inicio": "2026-12-19T14:30:00.000Z",
+              "dia": "2026-12-19",
+              "estado": "post",
+              "situacao": "STATUS_FULL_TIME",
+              "detalhe": "Finalizado",
+              "adiado": false,
+              "final": true,
+              "mandante": "SV Elversberg",
+              "visitante": "Hamburg SV",
+              "gols_mandante": 1,
+              "gols_visitante": 1,
+              "penaltis": null
+            },
+            {
+              "id": "401884699",
+              "liga": "ger.1",
+              "competicao": "Alemão",
+              "inicio": "2026-12-19T17:30:00.000Z",
+              "dia": "2026-12-19",
+              "estado": "post",
+              "situacao": "STATUS_FULL_TIME",
+              "detalhe": "Finalizado",
+              "adiado": false,
+              "final": true,
+              "mandante": "RB Leipzig",
+              "visitante": "Borussia Dortmund",
+              "gols_mandante": 2,
+              "gols_visitante": 0,
+              "penaltis": null
+            }
+          ]
+        }
+      }
+    ],
+    "fechamento_fala": "Esse foi o fechamento do VARzeiro. Amanhã cedo tem o placar completo: segue o canal.",
+    "fechamento_tela": "Amanhã cedo tem *placar*",
+    "serie": "Fechamento da noite",
+    "titulo": "Fechamento da noite (19/12): Premier League, LaLiga, Italiano e mais | VARzeiro",
+    "descricao": "Os resultados de 19/12 (jogos já encerrados; os outros vêm no placar de amanhã cedo), competição por competição. Fonte: ESPN.",
+    "pergunta": "Qual resultado mais te surpreendeu? 👇",
+    "hashtags": [
+      "futebol",
+      "placar",
+      "PremierLeague",
+      "LaLiga"
+    ]
+  },
+  "duracao_estimada": 49,
+  "alertas": [],
+  "historico": [
+    {
+      "ts": "2026-12-20T02:20:14.319Z",
+      "acao": "criada (fechamento, espn)"
+    },
+    {
+      "ts": "2026-12-20T02:20:40.030Z",
+      "acao": "revisor (placar): aprovar"
+    },
+    {
+      "ts": "2026-12-20T02:20:40.745Z",
+      "acao": "aprovada"
+    },
+    {
+      "ts": "2026-12-20T02:20:40.746Z",
+      "acao": "aprovada pelo agente revisor"
+    }
+  ],
+  "revisor": {
+    "modo": "sozinho",
+    "problemas": [
+      "revisor: abertura: Troque para o jogo mais importante ou emocionante do dia em vez de começar citando o Newcastle."
+    ],
+    "conferencia": [],
+    "decisao": "aprovar",
+    "motivos": [],
+    "avisos": [
+      "a IA comentou (os placares conferem com a ESPN): revisor: abertura: Troque para o jogo mais importante ou emocionante do dia em vez de começar citando o Newcastle."
+    ],
+    "tentativas": 0,
+    "passos": [
+      "aprovar"
+    ],
+    "em": "2026-12-20T02:20:40.030Z"
+  },
+  "telegram_msg": 158,
+  "mensagens": [
+    158
+  ],
+  "aprovada_em": "2026-12-20T02:20:40.745Z",
+  "producao_pedida": "2026-12-20T02:20:40.745Z"
+}
