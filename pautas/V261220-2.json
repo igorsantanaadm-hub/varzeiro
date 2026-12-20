@@ -790,6 +790,10 @@
     {
       "ts": "2026-12-20T13:44:59.601Z",
       "acao": "vídeo aprovado pelo agente revisor"
+    },
+    {
+      "ts": "2026-12-20T13:45:21.394Z",
+      "acao": "agendado para 2026-12-20T15:30:00.000Z"
     }
   ],
   "descartes_edicao": 0,
@@ -849,5 +853,5 @@
     "creditos": [],
     "aprovado_em": "2026-12-20T13:44:59.597Z"
   },
-  "revisor_agendar": "2026-12-20T13:44:59.601Z"
+  "agendado": "2026-12-20T15:30:00.000Z"
 }
