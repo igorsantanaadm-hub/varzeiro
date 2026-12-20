@@ -1,0 +1,1838 @@
+{
+  "id": "S261220",
+  "formato": "semana",
+  "criada_em": "2026-12-20T17:07:18.583Z",
+  "status": "para_subir",
+  "semana": "14 a 20/12",
+  "tema": "Resumo da semana 14 a 20/12",
+  "edicao": {
+    "nome": "resumo da semana",
+    "tipo": "semana",
+    "publicar_em": "2026-12-20T17:07:18.583Z"
+  },
+  "placar": {
+    "dia": "2026-12-20",
+    "jogos": [
+      {
+        "id": "401878740",
+        "liga": "eng.1",
+        "competicao": "Premier League",
+        "inicio": "2026-12-19T15:00:00.000Z",
+        "dia": "2026-12-19",
+        "estado": "post",
+        "situacao": "STATUS_FULL_TIME",
+        "detalhe": "Finalizado",
+        "adiado": false,
+        "final": true,
+        "mandante": "AFC Bournemouth",
+        "visitante": "Conventry City",
+        "gols_mandante": 1,
+        "gols_visitante": 1,
+        "penaltis": null
+      },
+      {
+        "id": "401879201",
+        "liga": "eng.1",
+        "competicao": "Premier League",
+        "inicio": "2026-12-19T15:00:00.000Z",
+        "dia": "2026-12-19",
+        "estado": "post",
+        "situacao": "STATUS_FULL_TIME",
+        "detalhe": "Finalizado",
+        "adiado": false,
+        "final": true,
+        "mandante": "Leeds United",
+        "visitante": "Fulham",
+        "gols_mandante": 3,
+        "gols_visitante": 0,
+        "penaltis": null
+      },
+      {
+        "id": "401879200",
+        "liga": "eng.1",
+        "competicao": "Premier League",
+        "inicio": "2026-12-19T17:30:00.000Z",
+        "dia": "2026-12-19",
+        "estado": "post",
+        "situacao": "STATUS_FULL_TIME",
+        "detalhe": "Finalizado",
+        "adiado": false,
+        "final": true,
+        "mandante": "Liverpool",
+        "visitante": "Tottenham Hotspur",
+        "gols_mandante": 2,
+        "gols_visitante": 1,
+        "penaltis": null
+      },
+      {
+        "id": "401882757",
+        "liga": "esp.1",
+        "competicao": "LaLiga",
+        "inicio": "2026-12-19T15:15:00.000Z",
+        "dia": "2026-12-19",
+        "estado": "post",
+        "situacao": "STATUS_FULL_TIME",
+        "detalhe": "Finalizado",
+        "adiado": false,
+        "final": true,
+        "mandante": "Valencia",
+        "visitante": "Espanyol",
+        "gols_mandante": 0,
+        "gols_visitante": 2,
+        "penaltis": null
+      },
+      {
+        "id": "401882760",
+        "liga": "esp.1",
+        "competicao": "LaLiga",
+        "inicio": "2026-12-19T17:30:00.000Z",
+        "dia": "2026-12-19",
+        "estado": "post",
+        "situacao": "STATUS_FULL_TIME",
+        "detalhe": "Finalizado",
+        "adiado": false,
+        "final": true,
+        "mandante": "Osasuna",
+        "visitante": "Villareal",
+        "gols_mandante": 1,
+        "gols_visitante": 3,
+        "penaltis": null
+      },
+      {
+        "id": "401882762",
+        "liga": "esp.1",
+        "competicao": "LaLiga",
+        "inicio": "2026-12-19T20:00:00.000Z",
+        "dia": "2026-12-19",
+        "estado": "post",
+        "situacao": "STATUS_FULL_TIME",
+        "detalhe": "Finalizado",
+        "adiado": false,
+        "final": true,
+        "mandante": "Barcelona",
+        "visitante": "Real Sociedad",
+        "gols_mandante": 3,
+        "gols_visitante": 0,
+        "penaltis": null
+      },
+      {
+        "id": "401874973",
+        "liga": "ita.1",
+        "competicao": "Italiano",
+        "inicio": "2026-12-19T14:00:00.000Z",
+        "dia": "2026-12-19",
+        "estado": "post",
+        "situacao": "STATUS_FULL_TIME",
+        "detalhe": "Finalizado",
+        "adiado": false,
+        "final": true,
+        "mandante": "Sassuolo",
+        "visitante": "Parma",
+        "gols_mandante": 4,
+        "gols_visitante": 1,
+        "penaltis": null
+      },
+      {
+        "id": "401875044",
+        "liga": "ita.1",
+        "competicao": "Italiano",
+        "inicio": "2026-12-19T17:00:00.000Z",
+        "dia": "2026-12-19",
+        "estado": "post",
+        "situacao": "STATUS_FULL_TIME",
+        "detalhe": "Finalizado",
+        "adiado": false,
+        "final": true,
+        "mandante": "AC Milan",
+        "visitante": "Como",
+        "gols_mandante": 1,
+        "gols_visitante": 1,
+        "penaltis": null
+      },
+      {
+        "id": "401874813",
+        "liga": "ita.1",
+        "competicao": "Italiano",
+        "inicio": "2026-12-19T19:45:00.000Z",
+        "dia": "2026-12-19",
+        "estado": "post",
+        "situacao": "STATUS_FULL_TIME",
+        "detalhe": "Finalizado",
+        "adiado": false,
+        "final": true,
+        "mandante": "AS Roma",
+        "visitante": "Juventus",
+        "gols_mandante": 0,
+        "gols_visitante": 3,
+        "penaltis": null
+      }
+    ],
+    "fonte": "espn"
+  },
+  "limites": {
+    "duracao_min_seg": 210,
+    "duracao_max_seg": 630
+  },
+  "noticias": [
+    {
+      "manchete": "Palmeiras fecha 2026 com quatro títulos e eliminação na semifinal do Mundial",
+      "veiculo": "BH 24 Horas",
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQc3hrUXFjRlBkUk83NEhqR3AtR1gzR0lDZTkxX21KS0ZkMkQ1dm9VTnBQSUppTGxHUkJBRmpFOElhR0Z1LWNxV2FNSkpGTXJMb1gxR094YlVBNTRDY3k2N0FpSUQtT2RVdVc2WTd2UFZacDNqR0JHQksySHUyXzNOcm9vRUZGdktMdkdjSGRCWEJld2R0VTZOUUxDSVo0QkxJRnBCREhfQm5pRkpuN0hjSg?oc=5",
+      "assunto": "Palmeiras fecha 2026 com quatro títulos e queda no Mundial",
+      "editoria": "copas",
+      "nota": 8,
+      "violencia": false,
+      "checagem": {
+        "afirmacoes": [
+          {
+            "texto": "O Palmeiras encerrou a temporada 2026 conquistando quatro títulos.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2,
+              4,
+              5,
+              6
+            ],
+            "independentes": 4,
+            "oficial": false,
+            "veiculos": [
+              "tvsimbrasil.com.br",
+              "lance.com.br",
+              "placar.com.br",
+              "Terra",
+              "tvprefeito.com"
+            ],
+            "reconhecidos": 3
+          },
+          {
+            "texto": "O Palmeiras foi eliminado na semifinal do Mundial/Copa Intercontinental pelo Mamelodi Sundowns.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2,
+              3
+            ],
+            "independentes": 3,
+            "oficial": false,
+            "veiculos": [
+              "tvsimbrasil.com.br",
+              "lance.com.br",
+              "UOL"
+            ],
+            "reconhecidos": 2
+          },
+          {
+            "texto": "Abel Ferreira chegou à sua terceira Libertadores e se igualou a Zubeldía.",
+            "status": "FONTE ÚNICA",
+            "fontes": [
+              1
+            ],
+            "independentes": 1,
+            "oficial": false,
+            "veiculos": [
+              "tvsimbrasil.com.br"
+            ],
+            "reconhecidos": 0
+          }
+        ],
+        "fato_central": "O Palmeiras fechou a temporada de 2026 com quatro títulos conquistados e a eliminação na semifinal da Copa Intercontinental para o Mamelodi Sundowns.",
+        "ressalvas": "",
+        "lados": "",
+        "data_do_fato": "13/12/2026",
+        "veredito": "PASSA",
+        "motivo": "O fato central está amplamente confirmado por múltiplas fontes e matérias recentes.",
+        "ajustes": []
+      },
+      "fontes": [
+        {
+          "n": 1,
+          "titulo": "Palmeiras fecha 2026 com 4 títulos, mas cai no Mundial",
+          "url": "https://tvsimbrasil.com.br/sp/sao-paulo/esportes/noticia/2026/12/14/palmeiras-fecha-2026-4-titulos-cai-semifinal-mundial",
+          "dominio": "tvsimbrasil.com.br",
+          "data": "Mon, 14 Dec 2026 05:00:00 GMT",
+          "trecho": "Palmeiras fecha 2026 com 4 títulos, mas cai no Mundial. Abel Ferreira chega à 3ª Libertadores e se iguala a Zubeldía, mas time cai para o Mamelodi Sundowns",
+          "completo": "",
+          "manchete": false
+        },
+        {
+          "n": 2,
+          "titulo": "Palmeiras fecha 2026 com maior número de jogos disputados e títulos conquistados",
+          "url": "https://www.lance.com.br/palmeiras/palmeiras-fecha-2026-com-maior-numero-de-jogos-disputados-e-titulos-conquistados.html",
+          "dominio": "lance.com.br",
+          "data": "Sun, 13 Dec 2026 15:00:00 GMT",
+          "trecho": "O Palmeiras encerrou sua participação na temporada 2026 com a derrota para o Mamelodi Sundowns, da África do Sul, na semifinal da Copa Intercontinental.",
+          "completo": "",
+          "manchete": false
+        },
+        {
+          "n": 3,
+          "titulo": "Assista aos melhores momentos da eliminação do Palmeiras no Mundial",
+          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNT29lNFluNHA2aUZ5RHl4ZnFQN2cwMU1lNGlleUNBUU1VUmlhanVJVE5Nd19PVjNkT0JFcEE0VFZrYnoxNnJBNy0wcy0xOUx1QlZ6RkpDV2VQaU9YWnl3NVZxb2FyLVNqMER3U0FBd2NlTmJRMGlwS21LMzBCS2hJQllkU0xQeXNFdU15eHpjZDZIeFZqQlZaMlZKeGFkY2VSQkY5cEFFcjd5YVYtOTlmZTh4cnBjMUpjWmpybXNR0gG-AUFVX3lxTE1Pb2U0WW40cDZpRnlEeXhmcVA3ZzAxTWU0aWV5Q0FRTVVSaWFqdUlUTk13X09WM2RPQkVwQTRUVmtiejE2ckE3LTBzLTE5THVCVnpGSkNXZVBpT1haeXc1VnFvYXItU2owRHdTQUF3Y2VOYlEwaXBLbUszMEJLaElCWWRTTFB5c0V1TXl4emNkNkh4VmpCVloyVkp4YWRjZVJCRjlwQUVyN3lhVi05OWZlOHhycGMxSmNaanJtc1E?oc=5",
+          "dominio": "bol.uol.com.br",
+          "data": "2026-12-12",
+          "trecho": "Assista aos melhores momentos da eliminação do Palmeiras no Mundial",
+          "completo": "",
+          "manchete": true
+        },
+        {
+          "n": 4,
+          "titulo": "Palmeiras peca no Intercontinental, mas pode celebrar ano com quatro troféus",
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPYlF5TldULW5zM0JaSjVPRFhMdzZWeGdva3BqYXZjcmpyWTd2dTBMQlBQbnBXdHFqS1pKcmdNNFg1YW1rNmVPN3dTTGVUSVlXTHlYVWdyMXdtaU9VSFFpbE1EbDBJRElpRFhHTU5TZ0RtbWVfcGlTSFI2NkhzYUxxWkRYZWh6QTZZWXhQN3hoVjk0RFJpTEpSVF9BMDRxczY0TURpRXZidktZay1VNVlfaGZ0NWNLQnc?oc=5",
+          "dominio": "placar.com.br",
+          "data": "2026-12-12",
+          "trecho": "Palmeiras peca no Intercontinental, mas pode celebrar ano com quatro troféus",
+          "completo": "",
+          "manchete": true
+        },
+        {
+          "n": 5,
+          "titulo": "Palmeiras fecha 2026 com recorde de taças e frustração por não encarar o PSG no Intercontinental",
+          "url": "https://news.google.com/rss/articles/CBMilAJBVV95cUxPNEs4R2JsV0RjQ2tSMmxkSmVJTTBseGcwYWpaanZ2Z2p1Z3NfNFEza2NCc0Zqc3Zjd1hSTjdNZ1lKa3JBTVBldFlpVlh1dG1TZGdzNTctTDJ6SGRiUW5UMWVFbXpEYlJlMjBuVlBWYnNEVTE0OFd3RU9zeU00blAwaERSV0F5VHJUcURMNGI0RkxlRVJWUUVPYlZwWUhuNThDMGVXQ1dYbUNiSk0zSnNkb1VZbjJncGJoM21STEwyRnFxN2pwRnRQN3lxYUZyN1pGSmVBLW1uVkhIdVZaT1ZiVm00X2ZyblBoWjNFeW1kbUFVQVh1Y3kzOFhuSldMV1lBN2hmRDhWSS1OdmYwNXJzcXVRei0?oc=5",
+          "dominio": "terra.com.br",
+          "data": "2026-12-12",
+          "trecho": "Palmeiras fecha 2026 com recorde de taças e frustração por não encarar o PSG no Intercontinental",
+          "completo": "",
+          "manchete": true
+        },
+        {
+          "n": 6,
+          "titulo": "Palmeiras fecha 2026 com maior número de jogos disputados e títulos conquistados",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNb0xtd0R2NzkxdndCZnFzdHR1SWRxaVZPdUxfcjFrVnozWDhkZmZyOEowbGF1WGtLNjdHT25XS0wtaEhsUFptN2RlbndxcHY0bk9lOUlYeTk0TmZPaGZ4YzdQYVZlb25uNThxS2E5WDRWQWRDdzVwNnVnU2lISDNBN2ZBcHYtSG5PZ1VMNHVBa2FodnlDVEYteUNKWUdsZ01UVWdIOXRCcw?oc=5",
+          "dominio": "tvprefeito.com",
+          "data": "2026-12-13",
+          "trecho": "Palmeiras fecha 2026 com maior número de jogos disputados e títulos conquistados",
+          "completo": "",
+          "manchete": true
+        }
+      ],
+      "n": 1,
+      "_pauta": "V261214-1",
+      "_dia": "2026-12-14T14:17:15.948Z"
+    },
+    {
+      "manchete": "River Plate conquista título argentino e coloca Grêmio no pote 2 da Libertadores",
+      "veiculo": "Bolavip Brasil",
+      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1GTkJRcnVIMDhxNFN2V3RNa0ZwbzRyYzBFcUlGMG15UGlFZkFEOG9wV1k3dm10T2ZxcWVDeW1UQk9qeVhSNmc1LXdnTDBWb3Rad0VyVEJJTFdkS2JhX2kzMWkxTEZpUTJKckRzQnJrOGF3b2s3eUxtaWdVTC1vQQ?oc=5",
+      "assunto": "River Plate é campeão argentino e Grêmio fica no pote 2",
+      "editoria": "copas",
+      "nota": 8,
+      "violencia": false,
+      "checagem": {
+        "afirmacoes": [
+          {
+            "texto": "O River Plate venceu o Rosario Central nos pênaltis neste sábado (12) e conquistou o Torneio Clausura do Campeonato Argentino.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              2,
+              4
+            ],
+            "independentes": 2,
+            "oficial": false,
+            "veiculos": [
+              "clicrbs.com.br",
+              "CNN Brasil"
+            ],
+            "reconhecidos": 2
+          },
+          {
+            "texto": "Com o título do River Plate, o Grêmio foi colocado no pote 2 e perdeu a vaga no pote 1 da Libertadores.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              2,
+              3,
+              5,
+              6
+            ],
+            "independentes": 4,
+            "oficial": false,
+            "veiculos": [
+              "clicrbs.com.br",
+              "ge",
+              "wh3.com.br",
+              "bolavip.com"
+            ],
+            "reconhecidos": 2
+          }
+        ],
+        "fato_central": "O River Plate conquistou o título do Torneio Clausura do Campeonato Argentino ao vencer o Rosario Central nos pênaltis, colocando o Grêmio no pote 2 da Libertadores.",
+        "ressalvas": "",
+        "lados": "",
+        "data_do_fato": "12/12/2026",
+        "veredito": "PASSA",
+        "motivo": "O fato central está totalmente confirmado por múltiplas fontes e é recente.",
+        "ajustes": []
+      },
+      "fontes": [
+        {
+          "n": 1,
+          "titulo": "Final do Clausura entre Rosario Central e River Plate pode mudar o pote do Grêmio na Libertadores 2027",
+          "url": "https://m.dongqiudi.com/pt/news/411343",
+          "dominio": "m.dongqiudi.com",
+          "data": "Sun, 13 Dec 2026 14:00:00 GMT",
+          "trecho": "Projeção do Infobae aponta que o Grêmio fica no Pote 1 da Libertadores 2027 se o Rosario Central vencer o Clausura, mas cai ao Pote 2 se o River Plate for",
+          "completo": "",
+          "manchete": false
+        },
+        {
+          "n": 2,
+          "titulo": "River Plate é campeão na Argentina e tira Grêmio do pote 1 da Libertadores | GZH",
+          "url": "https://gauchazh.clicrbs.com.br/esportes/gremio/noticia/2026/12/river-plate-e-campeao-na-argentina-e-tira-gremio-do-pote-1-da-libertadores-cmxl5upzs0243016i6u9an6r4.html",
+          "dominio": "gauchazh.clicrbs.com.br",
+          "data": "Sun, 13 Dec 2026 01:24:21 GMT",
+          "trecho": "Alejandro PAGNI / AFP O River Plate venceu o Rosario Central nos pênaltis neste sábado (12) e conquistou o Torneio Clausura do Campeonato Argentino. Com o título, garantiu vaga na Copa Libertadores. Como está à frente do Grêmio no ranking da Conmebol, ficou com a vaga gremista entre os cabeças de chave. A decisão foi em jogo único, em La Plata. O goleiro Santiago Beltrán defendeu duas cobranças. [...] Os cabeças de chave Os potes da Libertadores são definidos pelo ranking de clubes da Conmebol, e cada um deles tem oito clubes. Agora com o River, o pote 1 tem Palmeiras, Flamengo, Fluminense, Boca Juniors, River Plate, Independiente del Valle, Peñarol e Olimpia. Cada grupo terá um desses times. [...] O Grêmio está na Libertadores como vice-campeão da Copa do Brasil e agora vai ao sorteio no pote 2. Como não pode cair com brasileiros, os possíveis rivais do pote 1 são Boca Juniors, River Pl",
+          "completo": "Alejandro PAGNI / AFP O River Plate venceu o Rosario Central nos pênaltis neste sábado (12) e conquistou o Torneio Clausura do Campeonato Argentino. Com o título, garantiu vaga na Copa Libertadores . Como está à frente do Grêmio no ranking da Conmebol , ficou com a vaga gremista entre os cabeças de chave. A decisão foi em jogo único, em La Plata. O goleiro Santiago Beltrán defendeu duas cobranças. Os cabeças de chave Os potes da Libertadores são definidos pelo ranking de clubes da Conmebol, e cada um deles tem oito clubes. Agora com o River, o pote 1 tem Palmeiras , Flamengo , Fluminense , Boca Juniors , River Plate , Independiente del Valle , Peñarol e Olimpia . Cada grupo terá um desses times. O Grêmio está na Libertadores como vice-campeão da Copa do Brasil e agora vai ao sorteio no pote 2. Como não pode cair com brasileiros, os possíveis rivais do pote 1 são Boca Juniors, River Plate, Independiente del Valle, Peñarol e Olimpia. 📩 Receba as principais notícias do Grêmio direto no seu e-mail. Clique aqui e inscreva-se na newsletter do Tricolor.",
+          "manchete": false
+        },
+        {
+          "n": 3,
+          "titulo": "Grêmio perde vaga no pote 1 da Libertadores após título do River Plate na Argentina",
+          "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNOXFRanB0STZmTEp2ZUhzbmtESWxqT3dVWGJCZDFWTFJhQ29TdDRQcDk2T3hKckJ2allBaElERDE3MS1YOEVublFpWEdPelRkNFRhc25vRFRmQWxrdzRlczJKal8temJCTjh4SWVOU3RiUEZub3paUE13R1hIWVM0NWlaM01oQ29Bc2N3aHAwdUJyNW1uTXZDMGQ1RGNteXc1WGtRNnM2ems2SjhWbUN1LXgzNmZYMnZkMl9OSkx1OXRhRGtKQkVKMzhRSDI3QzRCR3Y3NHBZT2xlTVlzUC03TTFJZEpnbXl40gH3AUFVX3lxTE5lNWF4T2ZzcGhiZEdNZXVicG11RHhZXzJzd1d3QWItUHpGSXR3b1VQdWRpeGIzM0dOVmRvRG1ucVU3eDBkNDJwNmNhS0lNdUdqdnZMYjhfSjUxVTlrQVd2SUpVbUNVZHlwOU1YSXE0SnRXVlduX0I2UWNqeEJQM21wMFdJZ0ZQbWF2RmpuVjJzQTRsRkd1ajMtZEg4NFVOSEpmR1BTR3RDb1pjeW12S25Sb01zTXpiQWJiRmwtcEVMM1k1TTFjRUMzbl94LUhzWUFfS3Q3RDFHYnkwLTA4a0dZQ28wX3pLQkRiNXkyX0RMNDJraDFSVjg?oc=5",
+          "dominio": "ge.globo.com",
+          "data": "2026-12-13",
+          "trecho": "Grêmio perde vaga no pote 1 da Libertadores após título do River Plate na Argentina",
+          "completo": "",
+          "manchete": true
+        },
+        {
+          "n": 4,
+          "titulo": "River Plate conquista Campeonato Argentino nos pênaltis",
+          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNazhHaVB5aEsxZHE0NnhsbUZLOXRFZWJWb0x6b3A0SnZOYnJHczlQMFphNlF5X1RtTjdMUU1ZRVdPeVd0ZUJQcHRrSnNsc3hIYzN0X0xwMi1KaG5MMGkzRmt4Z3ExeUJzemRESk1zN3NTQlZOQW12VzZRcDlZTFl3UmE0RzhXQXhGUkNwS0VoMHpzWFJUMm5hNDcyTndEb1hkeDh6SGJXd2pKdUc1emJfUWpmVVhsQktLdEx4cDR0MzFkQQ?oc=5",
+          "dominio": "cnnbrasil.com.br",
+          "data": "2026-12-13",
+          "trecho": "River Plate conquista Campeonato Argentino nos pênaltis",
+          "completo": "",
+          "manchete": true
+        },
+        {
+          "n": 5,
+          "titulo": "Título do River Plate tira Grêmio do grupo de cabeças de chave da Libertadores de 2027",
+          "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPYTExSVJDMmJJb25leDVhWlh0MmM3OWEtS241TGVScWJJeTFwamFSd0Zad25oMXNiV1NCNklCTDVSZTNYdS1NdnZUTG9nTUVLbmZmVUZJd1ozeHRGS2pmenVKZEhZX0ZqVGw0cjNCX09Wb1pXcE1JVEdybHF3cGlXcmlueS1tLVBRMlg0R29hZzdHMHFWNUY0YUc3bHFzU0h4eHNtY1lPaUhuSU5UM3RfNnpORHhYWkw2ZEdSY09fd1Bjc3RmLWJCZFJpWVZHYUk?oc=5",
+          "dominio": "wh3.com.br",
+          "data": "2026-12-13",
+          "trecho": "Título do River Plate tira Grêmio do grupo de cabeças de chave da Libertadores de 2027",
+          "completo": "",
+          "manchete": true
+        },
+        {
+          "n": 6,
+          "titulo": "River Plate conquista título argentino e coloca Grêmio no pote 2 da Libertadores",
+          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1GTkJRcnVIMDhxNFN2V3RNa0ZwbzRyYzBFcUlGMG15UGlFZkFEOG9wV1k3dm10T2ZxcWVDeW1UQk9qeVhSNmc1LXdnTDBWb3Rad0VyVEJJTFdkS2JhX2kzMWkxTEZpUTJKckRzQnJrOGF3b2s3eUxtaWdVTC1vQQ?oc=5",
+          "dominio": "br.bolavip.com",
+          "data": "2026-12-14",
+          "trecho": "River Plate conquista título argentino e coloca Grêmio no pote 2 da Libertadores",
+          "completo": "",
+          "manchete": true
+        }
+      ],
+      "n": 2,
+      "_pauta": "V261214-1",
+      "_dia": "2026-12-14T14:17:15.948Z"
+    },
+    {
+      "manchete": "CBF anuncia mudanças no regulamento do Brasileirão 2027; veja o que muda",
+      "veiculo": "Diário do Nordeste",
+      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNSFFQMHZGc0x1MzJNZmh4bGNITUg1Z3hKYmRORlVqc2czbEZiUW1TTFBjZ0tDbHBKU1VwWDJ6SkxkdzI1X2lJZGdwSmR1U3huZkgwbF9nNGNJWmZIV2RWYnpRc2hsdHJseWV6bkQ4eWRYVHhjWVAzbC1BZTIxQVZTWGVrd2Q2MFRRdkJldHc2NG9VTXRleGhhelZKVWM0OWtMem5MRzFpWk44V0V1MnZSY2M2WUpWLVJhT2RsbURtZ2xURVcyLUNuTV9QT0U?oc=5",
+      "assunto": "cbf anuncia alteracoes no regulamento do brasileirao para 2027",
+      "editoria": "Brasileirão",
+      "nota": 7,
+      "violencia": false,
+      "checagem": {
+        "afirmacoes": [
+          {
+            "texto": "A CBF anunciou e oficializou mudanças no regulamento do Brasileirão 2027.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2,
+              3,
+              4
+            ],
+            "independentes": 4,
+            "oficial": false,
+            "veiculos": [
+              "CNN Brasil",
+              "lance.com.br",
+              "ge",
+              "ESPN"
+            ],
+            "reconhecidos": 4
+          },
+          {
+            "texto": "As mudanças envolvem novas regras de transferência e desempate.",
+            "status": "FONTE ÚNICA",
+            "fontes": [
+              1
+            ],
+            "independentes": 1,
+            "oficial": false,
+            "veiculos": [
+              "CNN Brasil"
+            ],
+            "reconhecidos": 1
+          },
+          {
+            "texto": "Houve alteração específica nas transferências de jogadores e encerramento de restrições para transferências de atletas.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              3,
+              4
+            ],
+            "independentes": 2,
+            "oficial": false,
+            "veiculos": [
+              "ge",
+              "ESPN"
+            ],
+            "reconhecidos": 2
+          }
+        ],
+        "fato_central": "A CBF anunciou o regulamento do Brasileirão 2027 com mudanças nas regras de transferência e desempate.",
+        "ressalvas": "As matérias são apenas manchetes e não detalham todas as regras específicas do novo regulamento.",
+        "lados": "",
+        "data_do_fato": "15/12/2026",
+        "veredito": "PASSA",
+        "motivo": "O fato central está confirmado por múltiplas fontes na data de hoje.",
+        "ajustes": [
+          "rebaixei \"As mudanças envolvem novas regras de transferência…\" (só 1 veículo independente, sem fonte oficial)"
+        ]
+      },
+      "fontes": [
+        {
+          "n": 1,
+          "titulo": "Brasileirão 2027: CBF anuncia novas regras de transferência e desempate",
+          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQSzctVlVqdFY2aTdKZ2VGTUJWeWdFWk9DelRBMW9oUk5nd2RQUnpnUGUzOF9sSEpuWGhBZ0dTaS1fczhpSXBWc3ZGa29yNUcyRF9uTE9JdkF5Zzhod2NTYUE4aGJyUTdxTjFjTWNhVnBhU2dmbTRIQ1djNXc1cFdjVEFhV0hudFpRLU5RbUVMWU9NRy1wVS15VVNZMVpEUWdsQTlGNFAyTnRoTUJfSERrNVJ6RnFjR0xSMTRwU0Jn?oc=5",
+          "dominio": "cnnbrasil.com.br",
+          "data": "2026-12-15",
+          "trecho": "Brasileirão 2027: CBF anuncia novas regras de transferência e desempate",
+          "completo": "",
+          "manchete": true
+        },
+        {
+          "n": 2,
+          "titulo": "CBF divulga regulamento do Brasileirão 2027; confira mudanças",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOeVZ2cEpIMVFsekRDNzhTdUF2SjlvUnpDUVpkcjlVLUJjeGtETVloc2JtME00OExpdVE2dExISG9zX1VROFFBajdUaXI2YUVCNDhJaXVpeXFoLXQxT011WnZNc3ZhX2J2bmZubGlaYUM0Y0hEVzhSdi1mUy16MzAycWViUnpqclpobTVBXzVFWlVuT3gyY2FIYmNFN3BWdXpBZ3ZQRHpiS2pNMDQ?oc=5",
+          "dominio": "lance.com.br",
+          "data": "2026-12-15",
+          "trecho": "CBF divulga regulamento do Brasileirão 2027; confira mudanças",
+          "completo": "",
+          "manchete": true
+        },
+        {
+          "n": 3,
+          "titulo": "CBF divulga regulamento do Brasileirão com mudança nas transferências de jogadores",
+          "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQaERwSlNNdS05Sy0tNG1FaGlsbmFLVGxTX3BTLXR5akRES0lfbl9faGRmU3hndldFQjh5dWFQYnI5eFNtcmV0ZmNjNkp1amNkQUVoQ0w4MGF4U3ZFdXZ6d0FtUU5aWWhhUGxRZ2dtNUd1MTlXWFRBZ3dtYVVCRnNOYURNLW91Yk9oSUptcUZ3Q1FVa3p3ZnpCNV8wbm40U2ozU1dya1FnNFZfNHBqZjRFMmRmYmtidmlwRDJDSjdVZFZfMFZ2TW01dFlzOUxuRkxIV1pEYVBrUmVQRnE4UHZFV3Q4WXoxWllXc1lRMtIB-wFBVV95cUxOQjRSYnFzU2NwRDFkQnNNWXhvLU51MGpid2xFSkFVREJhUGlBWlJVeENwRzdJZFFkYmRicExzQ0xia19Wa2d1THRzUjBMckpPei1SZUxrWXNxdk01RWJfdlhrMXU2YzR4OHJ3bEhrSHhTQXpINllKQ1lBT0hFVW00ZHBOT21BUEtlS1M2ZFB0SlM0UkU4R2NOaWhxSHVlV0xIQkJqT3BxYmgwUjZOaFJQNUFMU29VU0F2MjVIQnBneUhHVnVuYkZCc0ZhUjVBdmlaQ2FFdnNuU3VqaC1hWlBLUjJxRDZjR0xXcm0tMUtlbXVSYWVlSXdnMnVfOA?oc=5",
+          "dominio": "ge.globo.com",
+          "data": "2026-12-15",
+          "trecho": "CBF divulga regulamento do Brasileirão com mudança nas transferências de jogadores",
+          "completo": "",
+          "manchete": true
+        },
+        {
+          "n": 4,
+          "titulo": "CBF oficializa mudanças no Brasileirão de 2027 e encerra restrições para transferências de atletas",
+          "url": "https://news.google.com/rss/articles/CBMilwJBVV95cUxPajJYRTZDV2VaQ09MWV8ySEh1TFlFcjRxVmJ2blVISTh0dFhvRjdJZkc5Tm5HVlR2Ym85dWpzUE9TOXdzX3V4a19vNHpPUU8xNmlqWkFBRVlxVU1XQUZ4ZV82SGxHWlhrUlhJTjE3VFV5S3k5NTgybG1mc21uNjlDY2IzY1VXSGR2NEJoR25mWElpNzgyYVJYbUNCS1ZtOGRILURLc1JBaXQwRElfLURCdkRYS0t5aV9reHRRZHV4d1hSNVBna0dqbDN2dksyVEVXcnA5MmtJVUxhV3RoelEyUURVY0owRVFudnhFYjlRcXFrT0VkY2hONUxXWGNlU2dsc3J2SXJYS1BpejJRQlhFOEk3aERnWEE?oc=5",
+          "dominio": "espn.com.br",
+          "data": "2026-12-15",
+          "trecho": "CBF oficializa mudanças no Brasileirão de 2027 e encerra restrições para transferências de atletas",
+          "completo": "",
+          "manchete": true
+        }
+      ],
+      "n": 5,
+      "_pauta": "V261215-2",
+      "_dia": "2026-12-15T13:37:14.630Z"
+    },
+    {
+      "manchete": "América do Sul poderá ter até oito seleções na Copa do Mundo",
+      "veiculo": "LANCE!",
+      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPYVk2dmpLQkFTalozZGRHT1Vxc1FsajlXN3prRGM4SGNEMXNTbmZsblNYcDZPM0oxLTVUUjNXQnZFX3pnVUxXRjZsTGQ4MDFhWXJYNzY0Qjl1T0g2Znh3aDk4QnFwQ1ZNNTRNRU5oa3d1aURaSlZTTDBnZlNwZG1fSGtCWEFmdUoxX0lzZTVDRDdkN2E1WjdDeHBCaDdLTUdMLWh3cllLQ2NfSnl0Sm8tU0hFZTZtdVE?oc=5",
+      "assunto": "América do Sul poderá ter até oito seleções na Copa",
+      "editoria": "seleção",
+      "nota": 8,
+      "violencia": false,
+      "checagem": {
+        "afirmacoes": [
+          {
+            "texto": "A América do Sul poderá ter até oito seleções na Copa do Mundo de 2030, segundo decisão aprovada pelo Conselho da Fifa.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2,
+              3
+            ],
+            "independentes": 2,
+            "oficial": false,
+            "veiculos": [
+              "Metrópoles",
+              "ge",
+              "tmc.com.br"
+            ],
+            "reconhecidos": 2
+          },
+          {
+            "texto": "A medida foi aprovada nesta quarta-feira.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2,
+              3
+            ],
+            "independentes": 2,
+            "oficial": false,
+            "veiculos": [
+              "Metrópoles",
+              "ge",
+              "tmc.com.br"
+            ],
+            "reconhecidos": 2
+          },
+          {
+            "texto": "Argentina, Paraguai e Uruguai já têm presença garantida na Copa do Mundo.",
+            "status": "FONTE ÚNICA",
+            "fontes": [
+              1
+            ],
+            "independentes": 1,
+            "oficial": false,
+            "veiculos": [
+              "Metrópoles"
+            ],
+            "reconhecidos": 1
+          }
+        ],
+        "fato_central": "A América do Sul poderá ter até oito seleções classificadas para a Copa do Mundo de 2030, após decisão aprovada pelo Conselho da Fifa nesta quarta-feira.",
+        "ressalvas": "A matéria [1] menciona que Argentina, Paraguai e Uruguai já têm presença garantida, mas esta informação não consta nas matérias [2] e [3].",
+        "lados": "",
+        "data_do_fato": "16/12/2026",
+        "veredito": "PASSA",
+        "motivo": "O fato central está amplamente confirmado pelas matérias fornecidas e é recente.",
+        "ajustes": []
+      },
+      "fontes": [
+        {
+          "n": 1,
+          "titulo": "América do Sul pode ter até oito seleções na Copa do Mundo de 2030",
+          "url": "https://www.metropoles.com/esportes/america-do-sul-pode-ter-ate-oito-selecoes-na-copa-do-mundo-de-2030",
+          "dominio": "metropoles.com",
+          "data": "Wed, 16 Dec 2026 11:00:00 GMT",
+          "trecho": "Medida foi aprovada pela Fifa nesta quarta-feira (16/12); Argentina, Paraguai e Uruguai já têm presença garantida na Copa do Mundo.",
+          "completo": "",
+          "manchete": false
+        },
+        {
+          "n": 2,
+          "titulo": "Fifa muda repescagem, e América do Sul pode ter oito seleções na Copa do Mundo de 2030",
+          "url": "https://ge.globo.com/futebol/copa-do-mundo/noticia/2026/12/16/fifa-amplia-vagas-e-america-do-sul-pode-ter-oito-selecoes-na-copa-do-mundo-de-2030.ghtml",
+          "dominio": "ge.globo.com",
+          "data": "Wed, 16 Dec 2026 11:00:00 GMT",
+          "trecho": "A América do Sul poderá ter até oito seleções classificadas para a Copa do Mundo de 2030. Nesta quarta-feira, o Conselho da Fifa se reuniu no Catar para",
+          "completo": "",
+          "manchete": false
+        },
+        {
+          "n": 3,
+          "titulo": "América do Sul pode ter até oito seleções na Copa de 2030",
+          "url": "https://tmc.com.br/esporte/america-sul-pode-oito-selecoes-copa-2030",
+          "dominio": "tmc.com.br",
+          "data": "Wed, 16 Dec 2026 12:00:00 GMT",
+          "trecho": "A América do Sul pode ter até oito representantes na Copa do Mundo de 2030. A decisão foi aprovada pelo Conselho da Fifa nesta quarta-feira,",
+          "completo": "",
+          "manchete": false
+        }
+      ],
+      "n": 9,
+      "_pauta": "V261216-1",
+      "_dia": "2026-12-16T13:31:41.573Z"
+    },
+    {
+      "manchete": "Corinthians quita transfer ban e evita rebaixamento no Brasileirão; entenda",
+      "veiculo": "CNN Brasil",
+      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOQWw2cldKa0xTNGpTQmdJS2RFNGFKbFRYNlVUZF9SMEVDZmRXRzl4UkREZVZ3T09ER1hyT3FTZkdPcUJjMmdIVXc1M0NfS1NvdUhPSVFnbldFRkJKQ2V1MU5tYTZldnU3WWpSZUJJcENLMTlXQjVCZlFTSGxkYWRnZGtIOWN3Y09SdWNBWXZNa3hsZFM5N1I5VEx6VFhlRHZvVTYwdlJPWXZqcmxiV1NPSnV0RnR5OUdyQjNfVl8tRFZQOVhxa1pPRVlpMnd2UQ?oc=5",
+      "assunto": "Corinthians quita transfer ban e evita riscos no Brasileirão",
+      "editoria": "Brasileirão",
+      "nota": 8,
+      "violencia": false,
+      "checagem": {
+        "afirmacoes": [
+          {
+            "texto": "O Corinthians pagou a dívida com a comissão técnica de Vítor Pereira e derrubou o transfer ban da Fifa.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2,
+              3
+            ],
+            "independentes": 3,
+            "oficial": false,
+            "veiculos": [
+              "ge",
+              "UOL",
+              "Estadão"
+            ],
+            "reconhecidos": 3
+          },
+          {
+            "texto": "O clube depositou cerca de 1 milhão de euros para quitar as pendências da gestão Duilio Monteiro Alves.",
+            "status": "FONTE ÚNICA",
+            "fontes": [
+              1
+            ],
+            "independentes": 1,
+            "oficial": false,
+            "veiculos": [
+              "ge"
+            ],
+            "reconhecidos": 1
+          },
+          {
+            "texto": "A medida evitou a perda de seis pontos no Brasileirão de 2026.",
+            "status": "FONTE ÚNICA",
+            "fontes": [
+              3
+            ],
+            "independentes": 1,
+            "oficial": false,
+            "veiculos": [
+              "Estadão"
+            ],
+            "reconhecidos": 1
+          }
+        ],
+        "fato_central": "O Corinthians quitou pendências financeiras com a comissão técnica de Vítor Pereira e derrubou o transfer ban da Fifa.",
+        "ressalvas": "Detalhes como o valor exato em euros e a punição específica de perda de pontos variam entre as fontes.",
+        "lados": "",
+        "data_do_fato": "16/12/2026",
+        "veredito": "PASSA",
+        "motivo": "O fato central está confirmado por múltiplas matérias recentes e reflete um acontecimento atual.",
+        "ajustes": []
+      },
+      "fontes": [
+        {
+          "n": 1,
+          "titulo": "Corinthians quita pendências com comissão de Vítor Pereira e derruba risco de rebaixamento",
+          "url": "https://ge.globo.com/futebol/times/corinthians/noticia/2026/12/16/corinthians-quita-pendencias-com-comissao-de-vitor-pereira-e-derruba-risco-de-rebaixamento.ghtml",
+          "dominio": "ge.globo.com",
+          "data": "Wed, 16 Dec 2026 13:00:00 GMT",
+          "trecho": "Timão depositou 1 milhão de euros para pagar portugueses que passaram pelo clube na gestão Duilio Monteiro Alves e derrubou transfer ban da Fifa.",
+          "completo": "",
+          "manchete": false
+        },
+        {
+          "n": 2,
+          "titulo": "Corinthians paga comissão técnica de VP, derruba transfer ban e evita queda",
+          "url": "https://www.uol.com.br/esporte/futebol/ultimas-noticias/2026/12/16/corinthians-paga-comissao-tecnica-de-vp-derruba-transfer-ban-e-evita-queda.ghtm",
+          "dominio": "uol.com.br",
+          "data": "Wed, 16 Dec 2026 13:00:00 GMT",
+          "trecho": "O Corinthians pagou a dívida que tinha com membros da comissão técnica do português Vítor Pereira e derrubou os transfer bans que ameaçavam o clube de perda",
+          "completo": "",
+          "manchete": false
+        },
+        {
+          "n": 3,
+          "titulo": "Corinthians paga dívida com comissão técnica de Vítor Pereira e derruba risco de rebaixamento",
+          "url": "https://www.estadao.com.br/esportes/futebol/corinthians-paga-divida-com-comissao-tecnica-de-vitor-pereira-e-derruba-risco-de-rebaixamento-npres",
+          "dominio": "estadao.com.br",
+          "data": "Wed, 16 Dec 2026 12:00:00 GMT",
+          "trecho": "Clube quitou as últimas pendências na Fifa para evitar a perda de seis pontos no Brasileirão de 2026; valor passava dos R$ 5 milhões.",
+          "completo": "",
+          "manchete": false
+        }
+      ],
+      "n": 10,
+      "_pauta": "V261216-1",
+      "_dia": "2026-12-16T13:31:41.573Z"
+    },
+    {
+      "manchete": "CBF passa confiança para Ancelotti e dá tempo até a Copa América; veja valor de multa rescisória",
+      "veiculo": "ge",
+      "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxQTU5zOE8xMXBrYURfek00clJCb2lmcHl3THh1bWNfNmVVMTBaelY1aXNoRnhDS3NydXMtbU1LYUhZSHo4a2l1UEY2SHp6by1VcENWNnlyb1Jza01BN3IyQ2Zac2R5T1NnOC1DZWZNQ3IxanlZMnU3NXhBQTNYSURlcmhmaGJiRzdtZThETUZ3S1JORDlGeFNUeEVWMVRxT2ZmR0ZJRmdmbWxGVW5YMThqSGstZzNzNkN6Y25iRGd6RmZqUGtmcDljTjhkVmk5cTEtYkp2WVRSSXhvdXBSak5jRHNTSG9mZDJjc2FFdmNYM2M5OUQ4dHhJUkw5VF8?oc=5",
+      "assunto": "CBF garante permanência de Ancelotti e define valor de multa",
+      "editoria": "seleção",
+      "nota": 7,
+      "violencia": false,
+      "checagem": {
+        "afirmacoes": [
+          {
+            "texto": "A CBF mantém confiança em Carlo Ancelotti e define prazo e avaliação até a Copa América.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2,
+              3,
+              4
+            ],
+            "independentes": 4,
+            "oficial": false,
+            "veiculos": [
+              "Terra",
+              "ge",
+              "bahiaeconomica.com.br",
+              "bnewssaopaulo.com.br"
+            ],
+            "reconhecidos": 2
+          },
+          {
+            "texto": "Há um valor de multa rescisória definido.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2,
+              3
+            ],
+            "independentes": 3,
+            "oficial": false,
+            "veiculos": [
+              "Terra",
+              "ge",
+              "bahiaeconomica.com.br"
+            ],
+            "reconhecidos": 2
+          }
+        ],
+        "fato_central": "A CBF passa confiança para o técnico Carlo Ancelotti, mantendo o trabalho avaliado até a Copa América.",
+        "ressalvas": "O texto da matéria principal não detalha o valor exato da multa rescisória apesar de citá-la.",
+        "lados": "",
+        "data_do_fato": "17/12/2026",
+        "veredito": "PASSA",
+        "motivo": "O fato central está amplamente confirmado pelas matérias recentes do dia 17/12/2026.",
+        "ajustes": []
+      },
+      "fontes": [
+        {
+          "n": 1,
+          "titulo": "Cai antes da Copa? Jornalista aponta momento em que Ancelotti será reavaliado e sua multa rescisória",
+          "url": "https://www.terra.com.br/esportes/brasil/cai-antes-da-copa-jornalista-aponta-momento-em-que-ancelotti-sera-reavaliado-e-sua-multa-rescisoria,20948aca8bdedecef0eb7e9dc9b35cc6nyto926c.html",
+          "dominio": "terra.com.br",
+          "data": "Thu, 17 Dec 2026 12:00:00 GMT",
+          "trecho": "Carlo Ancelotti segue prestigiado pela direção da Confederação Brasileira de Futebol (CBF), mas a confiança no trabalho do italiano não significa ausência",
+          "completo": "",
+          "manchete": false
+        },
+        {
+          "n": 2,
+          "titulo": "CBF passa confiança para Ancelotti e dá tempo até a Copa América; veja valor de multa rescisória",
+          "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxQTU5zOE8xMXBrYURfek00clJCb2lmcHl3THh1bWNfNmVVMTBaelY1aXNoRnhDS3NydXMtbU1LYUhZSHo4a2l1UEY2SHp6by1VcENWNnlyb1Jza01BN3IyQ2Zac2R5T1NnOC1DZWZNQ3IxanlZMnU3NXhBQTNYSURlcmhmaGJiRzdtZThETUZ3S1JORDlGeFNUeEVWMVRxT2ZmR0ZJRmdmbWxGVW5YMThqSGstZzNzNkN6Y25iRGd6RmZqUGtmcDljTjhkVmk5cTEtYkp2WVRSSXhvdXBSak5jRHNTSG9mZDJjc2FFdmNYM2M5OUQ4dHhJUkw5VF8?oc=5",
+          "dominio": "ge.globo.com",
+          "data": "2026-12-17",
+          "trecho": "CBF passa confiança para Ancelotti e dá tempo até a Copa América; veja valor de multa rescisória",
+          "completo": "",
+          "manchete": true
+        },
+        {
+          "n": 3,
+          "titulo": "ANCELOTTI SEGUE PRESTIGIADO NA CBF; VEJA VALOR DA MULTA RESCISÓRIA",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxObkxMaDk5RTgybWdmM3RMS3RlSGRSMVR1ZEM0bXRVbEU4MFBDXy10akw1eXNZOVVOenRiVXFNZXdrSWJldHZ5aVdzMEpWMmJmU3ZMVTQxbmFJcXduRkItQnQ2a1JKVG14aVViWWM4NFU0Y3JTWWtqN2lPbG9VaW93a3BFTUdrdklQNjllWFJpejBzUjJmOGFTV1ExQV92SHR4bHNWM2pPT256bk1NcjFN?oc=5",
+          "dominio": "bahiaeconomica.com.br",
+          "data": "2026-12-17",
+          "trecho": "ANCELOTTI SEGUE PRESTIGIADO NA CBF; VEJA VALOR DA MULTA RESCISÓRIA",
+          "completo": "",
+          "manchete": true
+        },
+        {
+          "n": 4,
+          "titulo": "CBF mantém confiança em Ancelotti e define prazo até a Copa América",
+          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNVTByMXdCREowd3FWMXRDejhZbDRWVWRKQWxSeHNBRERSUmZIdGxZWFo4dWRIUWcwd3pPLXItXzhYaVJFU2hDU043d1lfTzliNFE2ZHRHTzFLYjFLNXV2UHhucDltSUtySU1SV3NmM0dZYTl2cTlDMDhoUzJQRnpuOWpuZEM3dTdobExaamcyWjJ2U3VRYXpYZ1psMF9VTTZjTU9lN0FfYlN2N3M0VGd5clNiM2EzcVRHZjlGWmZ0TVbSAcYBQVVfeXFMTVNOcjlWaFlPUHN5UTFWV0d0eXhZVzEzRl91aUJram50SzRWTUtsMWpLZjI1UWhNQWZ2MmJKY1dkeWxQeW1rOW5EMzF2RG8xaXZCWE5BVWduSUxpWngtYmI5Q3FIenRHc2tvbnp5OXFNWmtfdTVuYzUtb21ZSHpIQ2JpLVBEN1JaV2lMc1k1UkRSYzBmMlRoU1ctcEc3RVBZclF6ZF9JeW5UdGhVYk5pdDlBaFB1WlhIQlJBdlJxT3BUV0NfUXJ3?oc=5",
+          "dominio": "bnewssaopaulo.com.br",
+          "data": "2026-12-17",
+          "trecho": "CBF mantém confiança em Ancelotti e define prazo até a Copa América",
+          "completo": "",
+          "manchete": true
+        }
+      ],
+      "n": 16,
+      "_pauta": "V261217-1",
+      "_dia": "2026-12-17T13:37:12.105Z"
+    },
+    {
+      "manchete": "Brasileirão de 2027 terá VAR para escanteios e impedimento semiautomático",
+      "veiculo": "Enfoque MS",
+      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQNWtBb3ZxbkpVTGhyX3BQQWtyY2tscGtwV0NKdWkwc1MzU21FbEp5V0lGRXZFRldRUnZoMXNoRFNoUk5aNWpGT3NyRURMY0xVeXFucWlMYkxDc1Jqb2wtWXdvUzNNNnR5bVhWdEZwaE1uakhGWEp2N2tqQURtWW1UcWNGQ05XaXdDWk5zNWJOMEIyX0pqS0tmUzVDcVNrZUhtT2dsNFZR?oc=5",
+      "assunto": "Brasileirão de 2027 terá VAR para escanteios e impedimento semiautomático",
+      "editoria": "arbitragem",
+      "nota": 8,
+      "violencia": false,
+      "checagem": {
+        "afirmacoes": [
+          {
+            "texto": "O Campeonato Brasileiro de 2027 terá revisão de escanteios pelo VAR e impedimento semiautomático em todas as partidas, segundo anúncio da CBF.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2,
+              3
+            ],
+            "independentes": 3,
+            "oficial": false,
+            "veiculos": [
+              "campograndenews.com.br",
+              "enfoquems.com.br",
+              "Terra"
+            ],
+            "reconhecidos": 1
+          },
+          {
+            "texto": "A CBF também anunciou mudanças nas transferências, no limite de estrangeiros e nas punições financeiras aos clubes.",
+            "status": "FONTE ÚNICA",
+            "fontes": [
+              1,
+              2
+            ],
+            "independentes": 2,
+            "oficial": false,
+            "veiculos": [
+              "campograndenews.com.br",
+              "enfoquems.com.br"
+            ],
+            "reconhecidos": 0
+          }
+        ],
+        "fato_central": "O Campeonato Brasileiro de 2027 terá revisão de escanteios pelo VAR e impedimento semiautomático, conforme anunciado pela CBF.",
+        "ressalvas": "",
+        "lados": "",
+        "data_do_fato": "19/12/2026",
+        "veredito": "PASSA",
+        "motivo": "O fato central está confirmado por múltiplas fontes e é recente.",
+        "ajustes": [
+          "rebaixei \"A CBF também anunciou mudanças nas transferências,…\" (só 0 veículo reconhecido entre campograndenews.com.br, enfoquems.com.br)"
+        ]
+      },
+      "fontes": [
+        {
+          "n": 1,
+          "titulo": "Brasileirão terá VAR nos escanteios e novas regras para transferências",
+          "url": "https://www.campograndenews.com.br/esportes/brasileirao-tera-var-nos-escanteios-e-novas-regras-para-transferencias",
+          "dominio": "campograndenews.com.br",
+          "data": "Sat, 19 Dec 2026 03:00:00 GMT",
+          "trecho": "O Campeonato Brasileiro de 2027 terá revisão de escanteios pelo VAR (árbitro de vídeo), impedimento semiautomático em todas as partidas, pausas de três",
+          "completo": "",
+          "manchete": false
+        },
+        {
+          "n": 2,
+          "titulo": "Brasileirão de 2027 terá VAR para escanteios e impedimento semiautomático",
+          "url": "https://www.enfoquems.com.br/brasileirao-de-2027-tera-var-para-escanteios-e-impedimento-semiautomatico",
+          "dominio": "enfoquems.com.br",
+          "data": "Sat, 19 Dec 2026 12:00:00 GMT",
+          "trecho": "CBF também anunciou mudanças nas transferências, no limite de estrangeiros e nas punições financeiras aos clubes. O Campeonato Brasileiro de 2027 terá",
+          "completo": "",
+          "manchete": false
+        },
+        {
+          "n": 3,
+          "titulo": "VAR poderá corrigir escanteio no Brasileirão-2027; veja mudanças",
+          "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQd0ZpazBaZXpDYXRmdEgxemxQQXN4NjlicHhxOTVfdHdrWi1GU21CaFdLY25UenpnbGpuYk5hWE9xeEUwZ2ozNVlFbm0tMm5FMjh0VUcxVkpJZzZhM282UU1XRU1kd0VudEwyQy1XR0E0TEdwbjVkTDJRajN3NW5LT055U0RYd0k1cWRfYmY1WWo3eDlCOGhvaFVXQmVKdkRNdExvSFR1cjRlemtEWVdBd1padGIwT0xFSFhocXd1MTdib1o2SGRpa1FkdWt3ZlE1NnZ2MWRUVVR5aG9yRTJYR3lTUHdFZw?oc=5",
+          "dominio": "terra.com.br",
+          "data": "2026-12-18",
+          "trecho": "VAR poderá corrigir escanteio no Brasileirão-2027; veja mudanças",
+          "completo": "",
+          "manchete": true
+        },
+        {
+          "n": 4,
+          "titulo": "Brasileirão 2027 terá VAR em revisões de escanteios e pausas para hidratação",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQSG9LSjZZTXNnQnFYMzljblZFQW9KSWxoYmQ3NDZzaHpWQ21Oel92ZnVSMFI0a0FBOVpwbE8wRDY5X0ZMRHNzOEsxcDNsU1ZYaTlGNnQxWnJDaE00aDFRRThkR1IweXRMc3pUczZ3bzhPWk0wekxvWnBvaVBMdnZHRDNZbTZvaFRkUkpkYmxqcHNjdGZFdVVBOWU0T0lBMEMwXzU5VENTWVZYdXRWQ0E?oc=5",
+          "dominio": "colunadofla.com",
+          "data": "2026-12-19",
+          "trecho": "Brasileirão 2027 terá VAR em revisões de escanteios e pausas para hidratação",
+          "completo": "",
+          "manchete": true
+        }
+      ],
+      "n": 21,
+      "_pauta": "V261219-2",
+      "_dia": "2026-12-19T13:49:59.632Z"
+    },
+    {
+      "manchete": "Raphinha fecha o ano com 43 gols pelo Barcelona e supera Kane",
+      "veiculo": "TV Sim Brasil",
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPMXhqcVJtb25pWXhIZURJdndZTElnMlhaejktQ1oyTUFzSENrVHhzbWlzT1p6V2xVU3NydzgzRVNhX1M3RGNZZWpYdUd0LVBCWWFPdFVYR2hMNVZSTDRfNjJmd0tkVkY4NDNzYW9aSnRMRTlFNkc4SFFDdWk5SGgtcnkzbzRUMEhvbkd0OHBSUC1va2RFclhBRzFvTGpZUElmX2wwY3NSMVkzc1RqZS1z?oc=5",
+      "assunto": "Raphinha fecha ano com 43 gols e supera Kane no Barcelona",
+      "editoria": "futebol internacional",
+      "nota": 8,
+      "violencia": false,
+      "checagem": {
+        "afirmacoes": [
+          {
+            "texto": "Raphinha encerrou o ano de 2026 com 43 gols em 41 jogos pelo Barcelona, superando Harry Kane no critério restrito a clubes.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2
+            ],
+            "independentes": 2,
+            "oficial": false,
+            "veiculos": [
+              "ge",
+              "tvsimbrasil.com.br"
+            ],
+            "reconhecidos": 1
+          },
+          {
+            "texto": "Raphinha marcou duas vezes contra a Real Sociedad no sábado, partida que terminou em 3 a 0.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2
+            ],
+            "independentes": 2,
+            "oficial": false,
+            "veiculos": [
+              "ge",
+              "tvsimbrasil.com.br"
+            ],
+            "reconhecidos": 1
+          },
+          {
+            "texto": "Harry Kane marcou 41 gols em 42 partidas pelo Bayern de Munique em 2026 e está fora de ação desde 20 de novembro devido a uma lesão no tornozelo.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2
+            ],
+            "independentes": 2,
+            "oficial": false,
+            "veiculos": [
+              "ge",
+              "tvsimbrasil.com.br"
+            ],
+            "reconhecidos": 1
+          },
+          {
+            "texto": "Kylian Mbappé soma 36 gols em 43 jogos pelo Real Madrid e ainda tem uma partida a disputar contra o La Coruña.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2
+            ],
+            "independentes": 2,
+            "oficial": false,
+            "veiculos": [
+              "ge",
+              "tvsimbrasil.com.br"
+            ],
+            "reconhecidos": 1
+          },
+          {
+            "texto": "Considerando os gols por seleções no ano, o cenário se inverte a favor de Harry Kane e Kylian Mbappé.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2
+            ],
+            "independentes": 2,
+            "oficial": false,
+            "veiculos": [
+              "ge",
+              "tvsimbrasil.com.br"
+            ],
+            "reconhecidos": 1
+          }
+        ],
+        "fato_central": "Raphinha fechou o ano de 2026 com 43 gols pelo Barcelona e superou Harry Kane no critério de gols por clubes, segundo o ge e o TV Sim Brasil.",
+        "ressalvas": "",
+        "lados": "",
+        "data_do_fato": "19/12/2026",
+        "veredito": "PASSA",
+        "motivo": "A notícia é recente, o fato central está totalmente confirmado por múltiplas fontes e os dados numéricos coincidem exatamente com o apurado.",
+        "ajustes": []
+      },
+      "fontes": [
+        {
+          "n": 1,
+          "titulo": "Raphinha fecha 2026 com 43 gols pelo Barcelona e supera Harry Kane | Ge",
+          "url": "https://ge.globo.com/futebol/futebol-internacional/noticia/2026/12/20/raphinha-fecha-2026-com-43-gols-pelo-barcelona-e-supera-harry-kane-veja-numeros.ghtml",
+          "dominio": "ge.globo.com",
+          "data": "Sun, 20 Dec 2026 04:00:01 GMT",
+          "trecho": "Adicionar Raphinha encerrou com chave de ouro neste sábado o melhor ano da carreira - o Barcelona só volta a jogar em 2 de janeiro. Foram impressionantes 43 gols em 41 jogos, números que o fizeram superar Harry Kane quando o critério diz respeito somente ao futebol de clubes. Contra a Real Sociedad, encaminhou a vitória por 3 a 0 ao marcar duas vezes nos quatro primeiros minutos do jogo (veja acima). [...] Raphinha beija a camisa do Barcelona após marcar contra a Real Sociedad — Foto: JOSEP LAGO / AFP Fora de ação desde 20 de novembro, quando rompeu ligamento do tornozelo esquerdo, Kane fez 42 partidas pelo Bayern de Munique em 2026 e marcou 41 gols. Raphinha também supera Mbappé, este com folga. O camisa 10 do Real Madrid fez 36 gols em 43 jogos e ainda tem uma partida a disputar em 2026. Neste domingo, ele e seus companheiros enfrentam o La Coruña, fora de casa, às 17h de Brasília. [..",
+          "completo": "Barcelona 3 x 0 Real Sociedad Melhores momentos 17ª rodada Campeonato Espanhol Barcelona 3 x 0 Real Sociedad Melhores momentos 17ª rodada Campeonato Espanhol Adicione o ge aos Favoritos do Google Adicionar Raphinha encerrou com chave de ouro neste sábado o melhor ano da carreira - o Barcelona só volta a jogar em 2 de janeiro. Foram impressionantes 43 gols em 41 jogos, números que o fizeram superar Harry Kane quando o critério diz respeito somente ao futebol de clubes. Contra a Real Sociedad, encaminhou a vitória por 3 a 0 ao marcar duas vezes nos quatro primeiros minutos do jogo (veja acima) . Raphinha beija a camisa do Barcelona após marcar contra a Real Sociedad — Foto: JOSEP LAGO / AFP Fora de ação desde 20 de novembro, quando rompeu ligamento do tornozelo esquerdo, Kane fez 42 partidas pelo Bayern de Munique em 2026 e marcou 41 gols. Raphinha também supera Mbappé, este com folga. O camisa 10 do Real Madrid fez 36 gols em 43 jogos e ainda tem uma partida a disputar em 2026. Neste domingo, ele e seus companheiros enfrentam o La Coruña, fora de casa, às 17h de Brasília. Champions League: Raphinha marca, e Barcelona vence Manchester City Champions League: Raphinha marca, e Barcelona vence Manchester City Raphinha, de 30 anos, viveu um fim de ano espetacular. Marcou de forma consecutiva últimos seis jogos disputados, com 10 gols em tal recorte. Neste sábado, contra a Real Sociedad, foram dois. Málaga (um), Manchester City (um), Celta (dois), Atlético de Madrid (um) e La Coruña (três) são as outras vítimas. Málaga 0 x 6 Barcelona Melhores momentos 16ª rodada Campeonato Espanhol 2026/2027 Málaga 0 x 6 Barcelona Melhores momentos 16ª rodada Campeonato Espanhol 2026/2027 Na cola de Evaristo de Macedo e Neymar Raphinha chegou a 104 gols com a camisa do Barcelona em 199 partidas. Ele está a apenas um de igualar Neymar e Evaristo de Macedo, que dividem o posto de segundo maior artilheiro brasileiro do clube. À frente dos três está apenas Rivaldo, com 130 gols. Na atual temporada, Raphinha soma 29 gols em 22 partidas. Raphinha comemora um de seus gols pelo Barcelona contra a Real Sociedad — Foto: JOSEP LAGO / AFP Panorama muda com gols por seleções computados Se Raphinha superou os dois melhores centroavantes do mundo em 2026 na estatística restrita ao futebol de clubes, tal panorama se inverte quando se adiciona à conta os gols marcados por seleções. Aos 45 min do 1º tempo - gol de pênalti de Raphinha do Brasil contra a Austrália Aos 45 min do 1º tempo - gol de pênalti de Raphinha do Brasil contra a Austrália O camisa 10 do Barcelona só fez um gol pelo Brasil em 2026, na vitória por 4 a 2 sobre a Austrália, em amistoso realizado em setembro. Nos dois jogos disputados na Copa do Mundo, passou em branco. Harry Kane teve ano espetacular pela Inglaterra: 15 gols em mesmo número de jogos, seis na Copa do Mundo, oito em duelos pela Liga das Nações e um em amistosos. Raphinha finaliza em amistoso entre Brasil e Austrália — Foto: Rafael Ribeiro / CBF Mbappé foi um pouco inferior a Kane, com 12 gols em 14 jogos, mas apresentou números incríveis na Copa do Mundo, competição que terminou como artilheiro, com 10 gols em oito partidas.",
+          "manchete": false
+        },
+        {
+          "n": 2,
+          "titulo": "Raphinha fecha 2026 com 43 gols e supera Harry Kane",
+          "url": "https://tvsimbrasil.com.br/brasil/esportes/noticia/2026/12/20/raphinha-fecha-ano-43-gols-barcelona-supera-kane",
+          "dominio": "tvsimbrasil.com.br",
+          "data": "Sun, 20 Dec 2026 05:14:08 GMT",
+          "trecho": "Raphinha fechou o ano de 2026 com 43 gols em 41 jogos pelo Barcelona, mais do que qualquer outro atacante do futebol europeu no critério restrito a clubes. No sábado (19 de dezembro), marcou duas vezes ainda no primeiro tempo contra a Real Sociedad. Harry Kane, do Bayern de Munique, soma 41 gols em 42 partidas, mas está fora de ação desde 20 de novembro, quando rompeu o ligamento do tornozelo esquerdo. [...] Como fica a disputa entre os artilheiros Mbappé fez 12 gols em 14 jogos pela França e foi o artilheiro do Mundial, com 10 gols em oito partidas. Publicidade Pela seleção brasileira, Raphinha fez apenas um gol em 2026, na vitória por 4 a 2 sobre a Austrália, em amistoso de setembro. Nos dois jogos que disputou na Copa do Mundo, não balançou as redes. No acumulado pelo Barcelona, o atacante chegou a 104 gols em 199 partidas, depois de ultrapassar a marca de 100 gols pelo clube no iníci",
+          "completo": "Raphinha fechou o ano de 2026 com 43 gols em 41 jogos pelo Barcelona, mais do que qualquer outro atacante do futebol europeu no critério restrito a clubes. No sábado (19 de dezembro), marcou duas vezes ainda no primeiro tempo contra a Real Sociedad. Harry Kane, do Bayern de Munique, soma 41 gols em 42 partidas, mas está fora de ação desde 20 de novembro, quando rompeu o ligamento do tornozelo esquerdo. Kylian Mbappé, do Real Madrid, aparece logo atrás, com 36 gols em 43 jogos. Ele ainda tem uma partida a disputar no domingo, contra o La Coruña, fora de casa. O Barcelona ainda jogou boa parte da partida de sábado com um jogador a menos, mas isso não impediu dois gols do atacante logo no início e o placar elástico no fim. Como fica a disputa entre os artilheiros A disputa pelo posto de maior artilheiro do ano entre clubes termina com Raphinha na frente, seguido por Kane e Mbappé. A lesão do inglês desde novembro e o jogo que ainda falta ao francês no domingo podem mexer na diferença. O cenário muda quando a disputa inclui também o futebol de seleções: aí o quadro se inverte a favor dos rivais do brasileiro. Kane marcou 15 gols em 15 partidas pela Inglaterra em 2026, seis deles na própria Copa do Mundo. Mbappé fez 12 gols em 14 jogos pela França e foi o artilheiro do Mundial, com 10 gols em oito partidas. Publicidade Pela seleção brasileira, Raphinha fez apenas um gol em 2026 , na vitória por 4 a 2 sobre a Austrália, em amistoso de setembro. Nos dois jogos que disputou na Copa do Mundo, não balançou as redes. No acumulado pelo Barcelona, o atacante chegou a 104 gols em 199 partidas , depois de ultrapassar a marca de 100 gols pelo clube no início do mês. Ele está a um gol de igualar Neymar e Evaristo de Macedo, hoje empatados como segundo maior artilheiro brasileiro da história do clube. Rivaldo lidera o ranking, com 130 gols. Aos 16 ou 17 anos, enquanto defendia o Audax, time de base paulista ligado a uma rede de farmácias, Raphinha chegou a pensar em desistir da carreira. \"O que eu não quero é continuar aqui\", disse o atacante sobre aquela fase, segundo relato reproduzido no verbete da Wikipédia dedicado à sua trajetória. O pai dele, Rafael, descreveu o mesmo período: \"Você imagina, o cara ser escorraçado com 16 ou 17 anos e longe de casa?\" Raphinha chegou ao Barcelona em 13 de julho de 2022 e hoje é um dos principais nomes do ataque catalão, com contrato renovado até 2030 depois de virar artilheiro do time. O que acontece agora O Barcelona só volta a jogar em 2 de janeiro, com a temporada europeia já em recesso de fim de ano. O Real Madrid de Mbappé entra em campo no domingo, às 17h de Brasília, contra o La Coruña. É a última chance do francês de reduzir, ainda em 2026, a diferença para Raphinha no topo da artilharia do ano.",
+          "manchete": false
+        }
+      ],
+      "n": 25,
+      "_pauta": "V261220-2",
+      "_dia": "2026-12-20T13:37:15.733Z"
+    },
+    {
+      "manchete": "Botafogo acerta com Rodrigo Caetano para ser novo CEO de futebol",
+      "veiculo": "O Dia",
+      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQSVZMTkVxOVJhUWl3aXYxS0dyVVRyYnFfdnZraDBOQW1LMWYxdThPd0RiUy12WXhYdWtpcl8xR285UjZYSHhRcFlnWFZKajNjbEVuamJwRWNHaEYyb2xzWUxUTW0xUm91NGhRU20zcGQ2aDlPSjNZSVBvT3pEODR3ekZGSkZ0NWpsTnRDUkc1SUhHVjFOMW9ubVBmT0xFRFBsV0VmSjZWWjZ5MmVtQTk4ei1CZVRIZEhaZ1RKWFZBUC1YNU3SAcgBQVVfeXFMTno2OFF4RmYzRmhvUUJhdkZ6Um9Ucl9Xc3AyZ2JQdFlSb3Y3MVVLdmNPandDMHYtcFdrUTRSaTZ3YXF2U0MzQ05wakFSQ2ZYS1VSWUlua01MaHFyajU0emVnMUtWc1FvTWN3Z2VtbHk0Q3paUFMtd0dya2wxUlEwYzg3dkpmaFlPS3lCd01KZ3NvQzFoSmJmbGlOMWFEeUlJM2ZuUDJXN25JaHNyX1NSQUpvQkxWcmdQd1pVd1k0dzEwd1RUZ2w0Zjk?oc=5",
+      "assunto": "Botafogo acerta com Rodrigo Caetano para novo CEO de futebol",
+      "editoria": "mercado da bola",
+      "nota": 8,
+      "violencia": false,
+      "checagem": {
+        "afirmacoes": [
+          {
+            "texto": "O Botafogo acertou com Rodrigo Caetano para ser o novo CEO de futebol do clube.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              3,
+              4,
+              5,
+              6
+            ],
+            "independentes": 5,
+            "oficial": false,
+            "veiculos": [
+              "ig.com.br",
+              "O Globo",
+              "CNN Brasil",
+              "Terra",
+              "otempo.com.br"
+            ],
+            "reconhecidos": 4
+          },
+          {
+            "texto": "Rodrigo Caetano é ex-coordenador da CBF e estava livre no mercado.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2,
+              4
+            ],
+            "independentes": 3,
+            "oficial": false,
+            "veiculos": [
+              "ig.com.br",
+              "ESPN",
+              "CNN Brasil"
+            ],
+            "reconhecidos": 2
+          }
+        ],
+        "fato_central": "O Botafogo acertou a contratação de Rodrigo Caetano para ser o novo CEO de futebol, segundo matérias publicadas em 20 de dezembro de 2026.",
+        "ressalvas": "Nenhuma ressalva relevante informada.",
+        "lados": "",
+        "data_do_fato": "20/12/2026",
+        "veredito": "PASSA",
+        "motivo": "O fato central está confirmado por múltiplas fontes e é recente.",
+        "ajustes": []
+      },
+      "fontes": [
+        {
+          "n": 1,
+          "titulo": "Botafogo acerta com Rodrigo Caetano para ser novo CEO de futebol",
+          "url": "https://odia.ig.com.br/esporte/botafogo/2026/12/7333430-botafogo-acerta-com-rodrigo-caetano-para-ser-novo-ceo-de-futebol.html",
+          "dominio": "odia.ig.com.br",
+          "data": "Sun, 20 Dec 2026 11:00:00 GMT",
+          "trecho": "O Botafogo tem um novo \"homem-forte\" no futebol. Rodrigo Caetano, ex-coordenador da CBF, acertou para ser o CEO do futebol do clube carioca.",
+          "completo": "",
+          "manchete": false
+        },
+        {
+          "n": 2,
+          "titulo": "Rodrigo Caetano abre conversas com Botafogo para cargo no departamento de futebol; veja bastidores",
+          "url": "https://www.espn.com.br/futebol/botafogo/artigo/_/id/17656159/botafogo-rodrigo-caetano-abre-conversas-por-cargo-departamento-futebol-veja-bastidores",
+          "dominio": "espn.com.br",
+          "data": "Sat, 19 Dec 2026 13:00:00 GMT",
+          "trecho": "Livre no mercado após deixar a CBF, Rodrigo Caetano abriu conversas com o Botafogo para ser o executivo de futebol do clube em 2027. Segundo apurou a ESPN,",
+          "completo": "",
+          "manchete": false
+        },
+        {
+          "n": 3,
+          "titulo": "Botafogo acerta contratação de Rodrigo Caetano como CEO do futebol",
+          "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOa2FNaFZPV3dGell3RFY1X1Z0ZVNnSjI5MUl6YmFhNHVHaENTbzVWV29aZUFRbG0xV3lYdjNsQlc3c1ZMWDUzNXJfYkVpREwzVDE4MWw5X19mUHEwMS10SlF0TEJpeXIzd1V4X3VncExvZ0EtU1R3OWYxWm1yRlJaeVFUa3VNSG5oanJRSTRLS1V4TXFBa2Mxb01pTVdPdnBjMldYNHQtTjl2bjktaUMwVkNmcnV5d1ZLcERHMGF6UkV0NmJwM20wd3oxYmhiZjZLMnVaWlJSZGxVd9IB6AFBVV95cUxOLWZESkwwS2NtZU5JZF9WNWk2Q08yRjFGS3ZuQVlfaVM3eThnbnpDYjdsdHc0NnFnQ0ZIX2RXbmRvdm1XcHFheEtRM09TSzlQdVFFbzlMTDVGSXpFYUdKMVJWYkhka2MyNmlUNlFpVFcyRFNEd2FidFdDaDhnRXNRVUc5UTJ5MUV6QkVzdnFmV0RWekMxTVNWTlRnUmRTN1Q0bDhtb3ZwTHZpZTQwZW9RV2NISURuV01qV0xqanpzX3pMbjdJLXVEQW9hWEpRakM2YktMZTM1cGlZLTFoT18xNWd5dWJGUHJV?oc=5",
+          "dominio": "oglobo.globo.com",
+          "data": "2026-12-19",
+          "trecho": "Botafogo acerta contratação de Rodrigo Caetano como CEO do futebol",
+          "completo": "",
+          "manchete": true
+        },
+        {
+          "n": 4,
+          "titulo": "Após deixar a CBF, Rodrigo Caetano acerta chegada ao Botafogo",
+          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNSzBreVJfbmRGWVQ1T0hlcy1jTDc4LWtlZ2Z0VjZQY3FMMWo1YmFRbENNM1BZQ25JaVMtVERnT25PZ19uaGZGdGh4WEJja09ablBwTDIxSkY4NVZ0bk9Rd3V0TV9KWGVmZHl6UVV0RHk2RTFzUk1SSmFEX3ZXMVA4bjVsNU9reGY4WTZZLTUxQ3NnSm5kWmZ6dVcwRUlHTktqcWVaSDJHYTk0NE1NZlEyakJpQlNaX2c1N2JlTjlR?oc=5",
+          "dominio": "cnnbrasil.com.br",
+          "data": "2026-12-19",
+          "trecho": "Após deixar a CBF, Rodrigo Caetano acerta chegada ao Botafogo",
+          "completo": "",
+          "manchete": true
+        },
+        {
+          "n": 5,
+          "titulo": "Rodrigo Caetano aceita projeto e assume o futebol do Botafogo",
+          "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNbm9uRlRpZVlnRHpycjJ5c0dQSXRMZVJOYWdRQ01PTDJkVGdkT0djd0pYRVZGQ041SlFvbEZmejNjTkZPd1Y4eUlmd2JFU1VwMUFENnZQdEI1Yk5CMXZzZWh3Q244cnY2MWZwSXBQNm9wUXRMM0FLTkFyb0hDR09CYlJLR2NxZmdGNjJIejRSdFlZUTFTZl9kU1FNWkk2OXZDS2w3OFdZUGt2M3hZTTA4ZFpOMTNsMmNWYVdHSGczdWUtVDV6WkpxWFItQzhPRnNSUVBjX3lSbFVsNG1CaXdVOFRvdkg?oc=5",
+          "dominio": "terra.com.br",
+          "data": "2026-12-19",
+          "trecho": "Rodrigo Caetano aceita projeto e assume o futebol do Botafogo",
+          "completo": "",
+          "manchete": true
+        },
+        {
+          "n": 6,
+          "titulo": "Botafogo acerta contratação de Rodrigo Caetano, ex-alvo do Atlético",
+          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOcG55WTFnTUV3MTN1cWUzWVFKc3NBbUR5eE5UYlJ0R0JqTUQzSnhkWEFQaGc0Q09rdlk2d2k0THhOWVQwTHVFNF9GY1VVYTJLUFcyVU9IVWc1Skt1Qkxpa0JwZTV3MWFEM1BqTjlTTDhLQW1rbHNhU2hIS1JEaDV1SjQxczZQZVF0d3JyZkRMTW0zbW91blNmV19FTFBoM2kyR3ROTjVnTndUS0pxcWVURFlSR1NXczRJbEtaZDd2OHhfZlQzdUE?oc=5",
+          "dominio": "otempo.com.br",
+          "data": "2026-12-19",
+          "trecho": "Botafogo acerta contratação de Rodrigo Caetano, ex-alvo do Atlético",
+          "completo": "",
+          "manchete": true
+        }
+      ],
+      "n": 27,
+      "_pauta": "V261220-2",
+      "_dia": "2026-12-20T13:37:15.733Z"
+    },
+    {
+      "n": 29,
+      "manchete": "Premier League: resultados da semana",
+      "veiculo": "ESPN",
+      "link": "https://www.espn.com.br/futebol/resultados",
+      "assunto": "Premier League — resultados da semana",
+      "editoria": "resultados",
+      "nota": 10,
+      "violencia": false,
+      "fontes": [
+        {
+          "n": 1,
+          "dominio": "espn.com.br",
+          "url": "https://www.espn.com.br/futebol/resultados",
+          "titulo": "Resultados de Premier League — ESPN",
+          "data": "2026-12-20",
+          "trecho": "AFC Bournemouth 1 x 1 Conventry City; Leeds United 3 x 0 Fulham; Liverpool 2 x 1 Tottenham Hotspur",
+          "completo": ""
+        }
+      ],
+      "checagem": {
+        "fato_central": "Premier League (20/12): AFC Bournemouth 1 x 1 Conventry City; Leeds United 3 x 0 Fulham; Liverpool 2 x 1 Tottenham Hotspur",
+        "ressalvas": "",
+        "lados": "",
+        "data_do_fato": "2026-12-20",
+        "veredito": "PASSA",
+        "motivo": "",
+        "afirmacoes": [
+          {
+            "texto": "AFC Bournemouth 1 x 1 Conventry City",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1
+            ]
+          },
+          {
+            "texto": "Leeds United 3 x 0 Fulham",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1
+            ]
+          },
+          {
+            "texto": "Liverpool 2 x 1 Tottenham Hotspur",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "n": 30,
+      "manchete": "LaLiga: resultados da semana",
+      "veiculo": "ESPN",
+      "link": "https://www.espn.com.br/futebol/resultados",
+      "assunto": "LaLiga — resultados da semana",
+      "editoria": "resultados",
+      "nota": 10,
+      "violencia": false,
+      "fontes": [
+        {
+          "n": 1,
+          "dominio": "espn.com.br",
+          "url": "https://www.espn.com.br/futebol/resultados",
+          "titulo": "Resultados de LaLiga — ESPN",
+          "data": "2026-12-20",
+          "trecho": "Valencia 0 x 2 Espanyol; Osasuna 1 x 3 Villareal; Barcelona 3 x 0 Real Sociedad",
+          "completo": ""
+        }
+      ],
+      "checagem": {
+        "fato_central": "LaLiga (20/12): Valencia 0 x 2 Espanyol; Osasuna 1 x 3 Villareal; Barcelona 3 x 0 Real Sociedad",
+        "ressalvas": "",
+        "lados": "",
+        "data_do_fato": "2026-12-20",
+        "veredito": "PASSA",
+        "motivo": "",
+        "afirmacoes": [
+          {
+            "texto": "Valencia 0 x 2 Espanyol",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1
+            ]
+          },
+          {
+            "texto": "Osasuna 1 x 3 Villareal",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1
+            ]
+          },
+          {
+            "texto": "Barcelona 3 x 0 Real Sociedad",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "n": 31,
+      "manchete": "Italiano: resultados da semana",
+      "veiculo": "ESPN",
+      "link": "https://www.espn.com.br/futebol/resultados",
+      "assunto": "Italiano — resultados da semana",
+      "editoria": "resultados",
+      "nota": 10,
+      "violencia": false,
+      "fontes": [
+        {
+          "n": 1,
+          "dominio": "espn.com.br",
+          "url": "https://www.espn.com.br/futebol/resultados",
+          "titulo": "Resultados de Italiano — ESPN",
+          "data": "2026-12-20",
+          "trecho": "Sassuolo 4 x 1 Parma; AC Milan 1 x 1 Como; AS Roma 0 x 3 Juventus",
+          "completo": ""
+        }
+      ],
+      "checagem": {
+        "fato_central": "Italiano (20/12): Sassuolo 4 x 1 Parma; AC Milan 1 x 1 Como; AS Roma 0 x 3 Juventus",
+        "ressalvas": "",
+        "lados": "",
+        "data_do_fato": "2026-12-20",
+        "veredito": "PASSA",
+        "motivo": "",
+        "afirmacoes": [
+          {
+            "texto": "Sassuolo 4 x 1 Parma",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1
+            ]
+          },
+          {
+            "texto": "AC Milan 1 x 1 Como",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1
+            ]
+          },
+          {
+            "texto": "AS Roma 0 x 3 Juventus",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "roteiro": {
+    "gancho_fala": "O Palmeiras acumulou títulos, o Corinthians quitou dívidas, e a semana teve novidades na Seleção.",
+    "gancho_tela": "Resumo da Semana",
+    "cenas": [
+      {
+        "noticia": 1,
+        "tela": "Palmeiras 4 títulos",
+        "editoria": "copas",
+        "destaque": "quatro títulos",
+        "imagens": [
+          "football stadium night",
+          "soccer trophy",
+          "team celebration"
+        ],
+        "imagem_ia": "a football stadium at night with floodlights, empty stands and a trophy silhouette on the field",
+        "contexto": "semifinal intercontinental",
+        "imagem_prompt": "football stadium night",
+        "fala": "O Palmeiras encerrou a temporada de dois mil e vinte e seis conquistando quatro títulos. O Verdão também disputou a Copa Intercontinental, mas acabou eliminado na semifinal pelo Mamelodi Sundowns. A equipe agora se prepara para os novos desafios do próximo ano. E na briga da América, o ranking mudou.",
+        "capitulo": "Palmeiras com quatro títulos em 2026"
+      },
+      {
+        "noticia": 2,
+        "tela": "River Plate conquista",
+        "editoria": "copas",
+        "destaque": "Clausura",
+        "imagens": [
+          "soccer penalty kick",
+          "football stadium night",
+          "crowd cheering"
+        ],
+        "imagem_ia": "a football pitch with the penalty spot illuminated, fans cheering in the background",
+        "contexto": "vencendo nos pênaltis",
+        "imagem_prompt": "soccer penalty kick",
+        "fala": "O River Plate venceu o Rosario Central nos pênaltis e conquistou o título do Torneio Clausura do Campeonato Argentino. Com esse resultado, o Grêmio foi colocado no pote dois e perdeu a vaga no pote um da Libertadores. A definição mexe diretamente com os rumos dos brasileiros na competição. E no mercado da bola...",
+        "capitulo": "River Plate campeão e Grêmio no pote 2"
+      },
+      {
+        "noticia": 10,
+        "tela": "Corinthians derruba transfer ban",
+        "editoria": "Brasileirão",
+        "destaque": "Dívida paga",
+        "imagens": [
+          "soccer referee whistle",
+          "stadium grass green"
+        ],
+        "imagem_ia": "a football stadium pitch from the stands, green grass under stadium lights, empty seats around",
+        "modelo": "tribunal",
+        "nome": "Corinthians",
+        "para": "Fifa",
+        "imagem_prompt": "soccer referee whistle",
+        "contexto": "",
+        "carimbo": "DECISÃO",
+        "de": "",
+        "liga": "",
+        "itens": [],
+        "detalhes": [],
+        "fala": "O Corinthians quitou as pendências financeiras com a comissão técnica de Vítor Pereira e conseguiu derrubar o transfer ban da Fifa. A medida alivia os bastidores do clube para a montagem do elenco da próxima temporada. E a Seleção Brasileira ganhou novidades importantes.",
+        "capitulo": "Corinthians quita dívida e cai transfer "
+      },
+      {
+        "noticia": 16,
+        "tela": "CBF mantém confiança em Ancelotti",
+        "editoria": "seleção",
+        "destaque": "Copa América",
+        "imagens": [
+          "soccer tactics whiteboard",
+          "soccer coach bench"
+        ],
+        "imagem_ia": "a tactical strategy whiteboard inside a soccer locker room",
+        "modelo": "",
+        "imagem_prompt": "soccer tactics whiteboard",
+        "contexto": "",
+        "fala": "A CBF confirmou total confiança no técnico Carlo Ancelotti e definiu que o trabalho será avaliado até a Copa América. A entidade manteve o respaldo ao treinador estrangeiro apesar das especulações sobre o cargo. E o calendário internacional também trouxe mudanças para o continente.",
+        "capitulo": "CBF garante confiança em Carlo Ancelotti"
+      },
+      {
+        "noticia": 9,
+        "tela": "Até oito vagas na Copa",
+        "editoria": "seleção",
+        "destaque": "oito vagas",
+        "imagens": [
+          "world cup trophy stadium",
+          "soccer ball field"
+        ],
+        "imagem_ia": "a soccer stadium with a large scoreboard showing a match, night view with bright floodlights, generic grass pitch",
+        "modelo": "",
+        "imagem_prompt": "world cup trophy stadium",
+        "contexto": "",
+        "fala": "O Conselho da Fifa aprovou nesta quarta-feira uma decisão histórica para o futebol sul-americano. A América do Sul poderá ter até oito seleções classificadas para a Copa do Mundo de dois mil e trinta. A ampliação aumenta a briga nas Eliminatórias. E o futebol brasileiro também teve novidades no regulamento.",
+        "capitulo": "Fifa aprova até oito vagas para a Améric"
+      },
+      {
+        "noticia": 5,
+        "tela": "Regulamento do Brasileirão 2027",
+        "editoria": "Brasileirão",
+        "destaque": "Mudanças oficiais",
+        "imagens": [
+          "soccer referee holding yellow card"
+        ],
+        "imagem_ia": "soccer referee holding yellow card",
+        "contexto": "Novas regras para o campeonato nacional",
+        "imagem_prompt": "soccer referee holding yellow card",
+        "fala": "A CBF anunciou e oficializou mudanças no regulamento do Brasileirão dois mil e vinte e sete. Houve alteração específica nas transferências de jogadores e encerramento de restrições para transferências de atletas. As matérias divulgadas funcionam como manchetes e ainda não detalham todas as regras específicas. E a arbitragem também foi pauta.",
+        "capitulo": "CBF muda regras do Brasileirão 2027"
+      },
+      {
+        "noticia": 21,
+        "tela": "Brasileirão 2027 terá VAR em escanteios",
+        "editoria": "arbitragem",
+        "destaque": "VAR no escanteio",
+        "imagens": [
+          "referee watching video monitor var",
+          "soccer field VAR screen"
+        ],
+        "imagem_ia": "A referee reviewing a VAR monitor on the sidelines of a stadium, bright floodlights, no identifiable faces.",
+        "modelo": "arbitragem",
+        "nome": "Brasileirão",
+        "para": "2027",
+        "imagem_prompt": "referee watching video monitor var",
+        "contexto": "",
+        "carimbo": "VAR",
+        "de": "",
+        "liga": "",
+        "itens": [],
+        "detalhes": [],
+        "fala": "Novidade confirmada pela CBF para o Campeonato Brasileiro de dois mil e vinte e sete. Todas as partidas da competição vão contar com revisão de escanteios pelo VAR e o sistema de impedimento semiautomático. As tecnologias chegam para tentar reduzir as polêmicas de campo. E a bola continua rolando no mercado.",
+        "capitulo": "Brasileirão 2027 terá VAR e impedimento"
+      },
+      {
+        "noticia": 27,
+        "tela": "Botafogo acerta com Rodrigo Caetano",
+        "editoria": "mercado da bola",
+        "destaque": "Novo CEO",
+        "imagens": [
+          "modern office boardroom meeting",
+          "soccer stadium executive box",
+          "football management clipboard"
+        ],
+        "imagem_ia": "a modern executive boardroom overlooking a green football stadium pitch, bright daylight.",
+        "modelo": "contratacao",
+        "nome": "Rodrigo Caetano",
+        "para": "Botafogo",
+        "imagem_prompt": "modern office boardroom meeting",
+        "contexto": "",
+        "carimbo": "ACERTADO",
+        "de": "",
+        "liga": "",
+        "itens": [],
+        "detalhes": [],
+        "fala": "No Botafogo, novidade importante na diretoria de futebol do clube. Rodrigo Caetano, ex-coordenador da CBF e que estava livre no mercado, acertou a contratação para ser o novo CEO de futebol. A chegada visa estruturar o planejamento alvinegro. E no futebol internacional, destaque absoluto.",
+        "capitulo": "Botafogo acerta com Rodrigo Caetano"
+      },
+      {
+        "noticia": 25,
+        "tela": "Raphinha supera Kane em gols por clubes",
+        "editoria": "futebol internacional",
+        "destaque": "43 gols",
+        "imagens": [
+          "soccer ball net goal",
+          "stadium crowd night",
+          "striker celebrating goal"
+        ],
+        "imagem_ia": "a football player celebrating a goal in a packed stadium at night, blurred background, dynamic action shot.",
+        "imagem_prompt": "soccer ball net goal",
+        "contexto": "",
+        "modelo": "",
+        "fala": "Raphinha fechou o ano de dois mil e vinte e seis com quarenta e três gols em quarenta e um jogos pelo Barcelona. O atacante brasileiro superou o concorrente Harry Kane no critério restrito a gols por clubes. A marca coroa uma temporada excelente do jogador na Europa. O resumo da semana fica por aqui.",
+        "capitulo": "Raphinha supera Harry Kane em gols"
+      },
+      {
+        "noticia": 29,
+        "editoria": "resultados",
+        "tela": "Premier League",
+        "destaque": "",
+        "imagens": [],
+        "imagem_prompt": "scoreboard",
+        "imagem_ia": "",
+        "fala": "Agora, os placares que marcaram a semana. Na Premier League: AFC Bournemouth um, Conventry City um. Leeds United três, Fulham zero. Liverpool dois, Tottenham Hotspur um.",
+        "placar": {
+          "competicao": "Premier League",
+          "liga": "eng.1",
+          "dia": "2026-12-20",
+          "jogos": [
+            {
+              "id": "401878740",
+              "liga": "eng.1",
+              "competicao": "Premier League",
+              "inicio": "2026-12-19T15:00:00.000Z",
+              "dia": "2026-12-19",
+              "estado": "post",
+              "situacao": "STATUS_FULL_TIME",
+              "detalhe": "Finalizado",
+              "adiado": false,
+              "final": true,
+              "mandante": "AFC Bournemouth",
+              "visitante": "Conventry City",
+              "gols_mandante": 1,
+              "gols_visitante": 1,
+              "penaltis": null
+            },
+            {
+              "id": "401879201",
+              "liga": "eng.1",
+              "competicao": "Premier League",
+              "inicio": "2026-12-19T15:00:00.000Z",
+              "dia": "2026-12-19",
+              "estado": "post",
+              "situacao": "STATUS_FULL_TIME",
+              "detalhe": "Finalizado",
+              "adiado": false,
+              "final": true,
+              "mandante": "Leeds United",
+              "visitante": "Fulham",
+              "gols_mandante": 3,
+              "gols_visitante": 0,
+              "penaltis": null
+            },
+            {
+              "id": "401879200",
+              "liga": "eng.1",
+              "competicao": "Premier League",
+              "inicio": "2026-12-19T17:30:00.000Z",
+              "dia": "2026-12-19",
+              "estado": "post",
+              "situacao": "STATUS_FULL_TIME",
+              "detalhe": "Finalizado",
+              "adiado": false,
+              "final": true,
+              "mandante": "Liverpool",
+              "visitante": "Tottenham Hotspur",
+              "gols_mandante": 2,
+              "gols_visitante": 1,
+              "penaltis": null
+            }
+          ]
+        },
+        "capitulo": "Placares: Premier League"
+      },
+      {
+        "noticia": 30,
+        "editoria": "resultados",
+        "tela": "LaLiga",
+        "destaque": "",
+        "imagens": [],
+        "imagem_prompt": "scoreboard",
+        "imagem_ia": "",
+        "fala": "Na LaLiga: Valencia zero, Espanyol dois. Osasuna um, Villareal três. Barcelona três, Real Sociedad zero.",
+        "placar": {
+          "competicao": "LaLiga",
+          "liga": "esp.1",
+          "dia": "2026-12-20",
+          "jogos": [
+            {
+              "id": "401882757",
+              "liga": "esp.1",
+              "competicao": "LaLiga",
+              "inicio": "2026-12-19T15:15:00.000Z",
+              "dia": "2026-12-19",
+              "estado": "post",
+              "situacao": "STATUS_FULL_TIME",
+              "detalhe": "Finalizado",
+              "adiado": false,
+              "final": true,
+              "mandante": "Valencia",
+              "visitante": "Espanyol",
+              "gols_mandante": 0,
+              "gols_visitante": 2,
+              "penaltis": null
+            },
+            {
+              "id": "401882760",
+              "liga": "esp.1",
+              "competicao": "LaLiga",
+              "inicio": "2026-12-19T17:30:00.000Z",
+              "dia": "2026-12-19",
+              "estado": "post",
+              "situacao": "STATUS_FULL_TIME",
+              "detalhe": "Finalizado",
+              "adiado": false,
+              "final": true,
+              "mandante": "Osasuna",
+              "visitante": "Villareal",
+              "gols_mandante": 1,
+              "gols_visitante": 3,
+              "penaltis": null
+            },
+            {
+              "id": "401882762",
+              "liga": "esp.1",
+              "competicao": "LaLiga",
+              "inicio": "2026-12-19T20:00:00.000Z",
+              "dia": "2026-12-19",
+              "estado": "post",
+              "situacao": "STATUS_FULL_TIME",
+              "detalhe": "Finalizado",
+              "adiado": false,
+              "final": true,
+              "mandante": "Barcelona",
+              "visitante": "Real Sociedad",
+              "gols_mandante": 3,
+              "gols_visitante": 0,
+              "penaltis": null
+            }
+          ]
+        },
+        "capitulo": "Placares: LaLiga"
+      },
+      {
+        "noticia": 31,
+        "editoria": "resultados",
+        "tela": "Italiano",
+        "destaque": "",
+        "imagens": [],
+        "imagem_prompt": "scoreboard",
+        "imagem_ia": "",
+        "fala": "No Italiano: Sassuolo quatro, Parma um. AC Milan um, Como um. AS Roma zero, Juventus três.",
+        "placar": {
+          "competicao": "Italiano",
+          "liga": "ita.1",
+          "dia": "2026-12-20",
+          "jogos": [
+            {
+              "id": "401874973",
+              "liga": "ita.1",
+              "competicao": "Italiano",
+              "inicio": "2026-12-19T14:00:00.000Z",
+              "dia": "2026-12-19",
+              "estado": "post",
+              "situacao": "STATUS_FULL_TIME",
+              "detalhe": "Finalizado",
+              "adiado": false,
+              "final": true,
+              "mandante": "Sassuolo",
+              "visitante": "Parma",
+              "gols_mandante": 4,
+              "gols_visitante": 1,
+              "penaltis": null
+            },
+            {
+              "id": "401875044",
+              "liga": "ita.1",
+              "competicao": "Italiano",
+              "inicio": "2026-12-19T17:00:00.000Z",
+              "dia": "2026-12-19",
+              "estado": "post",
+              "situacao": "STATUS_FULL_TIME",
+              "detalhe": "Finalizado",
+              "adiado": false,
+              "final": true,
+              "mandante": "AC Milan",
+              "visitante": "Como",
+              "gols_mandante": 1,
+              "gols_visitante": 1,
+              "penaltis": null
+            },
+            {
+              "id": "401874813",
+              "liga": "ita.1",
+              "competicao": "Italiano",
+              "inicio": "2026-12-19T19:45:00.000Z",
+              "dia": "2026-12-19",
+              "estado": "post",
+              "situacao": "STATUS_FULL_TIME",
+              "detalhe": "Finalizado",
+              "adiado": false,
+              "final": true,
+              "mandante": "AS Roma",
+              "visitante": "Juventus",
+              "gols_mandante": 0,
+              "gols_visitante": 3,
+              "penaltis": null
+            }
+          ]
+        },
+        "capitulo": "Placares: Italiano"
+      }
+    ],
+    "fechamento_fala": "Esse foi o resumo da semana. Todo dia tem giro da bola no VARzeiro, e no domingo tem resumo. Se inscreve no canal e conta nos comentários: qual foi o assunto mais importante da semana?",
+    "fechamento_tela": "Inscreva-se no *VARzeiro*",
+    "serie": "Resumo da semana",
+    "titulo": "Resumo da semana: Palmeiras com 4 títulos e mudanças no Brasileirão | VARzeiro",
+    "capa_texto": "Palmeiras e Brasileirão",
+    "descricao": "Confira o resumo completo da semana no futebol com os fatos checados do Palmeiras, Corinthians, Seleção, CBF e mercado da bola.",
+    "pergunta": "Qual foi o assunto mais importante da semana? 👇",
+    "hashtags": [
+      "futebol",
+      "resumodasemana",
+      "brasileirao",
+      "palmeiras"
+    ]
+  },
+  "duracao_estimada": 221,
+  "alertas": [
+    "duração estimada de 198 s, fora da faixa de 240 a 540 s"
+  ],
+  "giros": [
+    "V261214-1",
+    "V261215-2",
+    "V261216-1",
+    "V261217-1",
+    "V261219-2",
+    "V261220-2"
+  ],
+  "historico": [
+    {
+      "ts": "2026-12-20T17:07:18.583Z",
+      "acao": "roteiro escrito"
+    },
+    {
+      "ts": "2026-12-20T17:29:31.885Z",
+      "acao": "para subir à mão (faltam os segredos do YouTube (docs/youtube-automatico.md))"
+    }
+  ],
+  "video": {
+    "produzido_em": "2026-12-20T17:29:31.885Z",
+    "duracao": 216.8,
+    "minutos_producao": 21.9,
+    "voz": "Gemini (Puck) + Kokoro (reserva: acabou a cota grátis de voz do Gemini de hoje (HTTP 429 {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded you)",
+    "trilha": {
+      "arquivo": "propria-documentario.mp3",
+      "id": "propria-documentario",
+      "titulo": "Documentário — piano de feltro e cordas, sem bateria forte (80 bpm)",
+      "autor": "Robô Jararaca (ferramentas/compor.py)",
+      "licenca": "própria",
+      "fonte": "composta por código, sem amostras de terceiros; copiada do Jararaca (mesmo dono)",
+      "adicionada_em": "2026-11-24T00:00:00.000Z"
+    },
+    "capitulos": [
+      {
+        "inicio": 0,
+        "titulo": "Palmeiras com quatro títulos em 2026"
+      },
+      {
+        "inicio": 27.569,
+        "titulo": "River Plate campeão e Grêmio no pote 2"
+      },
+      {
+        "inicio": 47.84,
+        "titulo": "Corinthians quita dívida e cai transfer"
+      },
+      {
+        "inicio": 63.50000000000001,
+        "titulo": "CBF garante confiança em Carlo Ancelotti"
+      },
+      {
+        "inicio": 79.67200000000003,
+        "titulo": "Fifa aprova até oito vagas para a Améric"
+      },
+      {
+        "inicio": 96.74000000000004,
+        "titulo": "CBF muda regras do Brasileirão 2027"
+      },
+      {
+        "inicio": 116.62400000000002,
+        "titulo": "Brasileirão 2027 terá VAR e impedimento"
+      },
+      {
+        "inicio": 134.865,
+        "titulo": "Botafogo acerta com Rodrigo Caetano"
+      },
+      {
+        "inicio": 151.25,
+        "titulo": "Raphinha supera Harry Kane em gols"
+      },
+      {
+        "inicio": 173.54700000000003,
+        "titulo": "Placares: Premier League"
+      },
+      {
+        "inicio": 186.40300000000002,
+        "titulo": "Placares: LaLiga e Placares: Italiano"
+      }
+    ],
+    "problemas": [],
+    "creditos": [
+      "Pixabay / fokus_media",
+      "Ahmed Rabea / CC BY-SA 2.0",
+      "MY2200 / CC BY-SA 2.0",
+      "Pixabay / JoeSports",
+      "Markus Spiske / CC0",
+      "Abhijit Tembhekar / CC BY 2.0",
+      "Pixabay / xtrovarts",
+      "Mr.ちゅらさん / CC BY 4.0",
+      "Hesamarabreferee / CC BY-SA 4.0",
+      "Jackshots256 / CC BY-SA 4.0",
+      "Pixabay / u_oyqnmcyp8n",
+      "Ian Hughes / CC BY 2.0",
+      "Pixabay / senolsengul",
+      "Pixabay / planet_fox"
+    ]
+  },
+  "descricao_youtube": "Confira o resumo completo da semana no futebol com os fatos checados do Palmeiras, Corinthians, Seleção, CBF e mercado da bola.\n\nCapítulos:\n0:00 Palmeiras com quatro títulos em 2026\n0:27 River Plate campeão e Grêmio no pote 2\n0:47 Corinthians quita dívida e cai transfer\n1:03 CBF garante confiança em Carlo Ancelotti\n1:19 Fifa aprova até oito vagas para a Améric\n1:36 CBF muda regras do Brasileirão 2027\n1:56 Brasileirão 2027 terá VAR e impedimento\n2:14 Botafogo acerta com Rodrigo Caetano\n2:31 Raphinha supera Harry Kane em gols\n2:53 Placares: Premier League\n3:06 Placares: LaLiga e Placares: Italiano\n\nFontes (cada notícia foi checada em 2 veículos ou fonte oficial):\n• UOL: https://news.google.com/rss/articles/CBMivgFBVV95cUxNT29lNFluNHA2aUZ5RHl4ZnFQN2cwMU1lNGlleUNBUU1VUmlhanVJVE5Nd19PVjNkT0JFcEE0VFZrYnoxNnJBNy0wcy0xOUx1QlZ6RkpDV2VQaU9YWnl3NVZxb2FyLVNqMER3U0FBd2NlTmJRMGlwS21LMzBCS2hJQllkU0xQeXNFdU15eHpjZDZIeFZqQlZaMlZKeGFkY2VSQkY5cEFFcjd5YVYtOTlmZTh4cnBjMUpjWmpybXNR0gG-AUFVX3lxTE1Pb2U0WW40cDZpRnlEeXhmcVA3ZzAxTWU0aWV5Q0FRTVVSaWFqdUlUTk13X09WM2RPQkVwQTRUVmtiejE2ckE3LTBzLTE5THVCVnpGSkNXZVBpT1haeXc1VnFvYXItU2owRHdTQUF3Y2VOYlEwaXBLbUszMEJLaElCWWRTTFB5c0V1TXl4emNkNkh4VmpCVloyVkp4YWRjZVJCRjlwQUVyN3lhVi05OWZlOHhycGMxSmNaanJtc1E?oc=5\n• Terra: https://news.google.com/rss/articles/CBMilAJBVV95cUxPNEs4R2JsV0RjQ2tSMmxkSmVJTTBseGcwYWpaanZ2Z2p1Z3NfNFEza2NCc0Zqc3Zjd1hSTjdNZ1lKa3JBTVBldFlpVlh1dG1TZGdzNTctTDJ6SGRiUW5UMWVFbXpEYlJlMjBuVlBWYnNEVTE0OFd3RU9zeU00blAwaERSV0F5VHJUcURMNGI0RkxlRVJWUUVPYlZwWUhuNThDMGVXQ1dYbUNiSk0zSnNkb1VZbjJncGJoM21STEwyRnFxN2pwRnRQN3lxYUZyN1pGSmVBLW1uVkhIdVZaT1ZiVm00X2ZyblBoWjNFeW1kbUFVQVh1Y3kzOFhuSldMV1lBN2hmRDhWSS1OdmYwNXJzcXVRei0?oc=5\n• clicrbs.com.br: https://gauchazh.clicrbs.com.br/esportes/gremio/noticia/2026/12/river-plate-e-campeao-na-argentina-e-tira-gremio-do-pote-1-da-libertadores-cmxl5upzs0243016i6u9an6r4.html\n• ge: https://news.google.com/rss/articles/CBMi6AFBVV95cUxNOXFRanB0STZmTEp2ZUhzbmtESWxqT3dVWGJCZDFWTFJhQ29TdDRQcDk2T3hKckJ2allBaElERDE3MS1YOEVublFpWEdPelRkNFRhc25vRFRmQWxrdzRlczJKal8temJCTjh4SWVOU3RiUEZub3paUE13R1hIWVM0NWlaM01oQ29Bc2N3aHAwdUJyNW1uTXZDMGQ1RGNteXc1WGtRNnM2ems2SjhWbUN1LXgzNmZYMnZkMl9OSkx1OXRhRGtKQkVKMzhRSDI3QzRCR3Y3NHBZT2xlTVlzUC03TTFJZEpnbXl40gH3AUFVX3lxTE5lNWF4T2ZzcGhiZEdNZXVicG11RHhZXzJzd1d3QWItUHpGSXR3b1VQdWRpeGIzM0dOVmRvRG1ucVU3eDBkNDJwNmNhS0lNdUdqdnZMYjhfSjUxVTlrQVd2SUpVbUNVZHlwOU1YSXE0SnRXVlduX0I2UWNqeEJQM21wMFdJZ0ZQbWF2RmpuVjJzQTRsRkd1ajMtZEg4NFVOSEpmR1BTR3RDb1pjeW12S25Sb01zTXpiQWJiRmwtcEVMM1k1TTFjRUMzbl94LUhzWUFfS3Q3RDFHYnkwLTA4a0dZQ28wX3pLQkRiNXkyX0RMNDJraDFSVjg?oc=5\n• CNN Brasil: https://news.google.com/rss/articles/CBMiwgFBVV95cUxNazhHaVB5aEsxZHE0NnhsbUZLOXRFZWJWb0x6b3A0SnZOYnJHczlQMFphNlF5X1RtTjdMUU1ZRVdPeVd0ZUJQcHRrSnNsc3hIYzN0X0xwMi1KaG5MMGkzRmt4Z3ExeUJzemRESk1zN3NTQlZOQW12VzZRcDlZTFl3UmE0RzhXQXhGUkNwS0VoMHpzWFJUMm5hNDcyTndEb1hkeDh6SGJXd2pKdUc1emJfUWpmVVhsQktLdEx4cDR0MzFkQQ?oc=5\n• Metrópoles: https://www.metropoles.com/esportes/america-do-sul-pode-ter-ate-oito-selecoes-na-copa-do-mundo-de-2030\n• Estadão: https://www.estadao.com.br/esportes/futebol/corinthians-paga-divida-com-comissao-tecnica-de-vitor-pereira-e-derruba-risco-de-rebaixamento-npres\n• otempo.com.br: https://news.google.com/rss/articles/CBMixgFBVV95cUxOcG55WTFnTUV3MTN1cWUzWVFKc3NBbUR5eE5UYlJ0R0JqTUQzSnhkWEFQaGc0Q09rdlk2d2k0THhOWVQwTHVFNF9GY1VVYTJLUFcyVU9IVWc1Skt1Qkxpa0JwZTV3MWFEM1BqTjlTTDhLQW1rbHNhU2hIS1JEaDV1SjQxczZQZVF0d3JyZkRMTW0zbW91blNmV19FTFBoM2kyR3ROTjVnTndUS0pxcWVURFlSR1NXczRJbEtaZDd2OHhfZlQzdUE?oc=5\n\nPlacares: ESPN (dados públicos), cartões só com texto, sem escudos. Vídeo narrado por IA. Imagens ilustrativas, sem ligação com os clubes.\n\nQual foi o assunto mais importante da semana? 👇\n\n#futebol #resumodasemana #brasileirao #palmeiras #varzeiro"
+}
