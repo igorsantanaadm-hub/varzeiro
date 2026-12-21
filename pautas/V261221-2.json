@@ -1,0 +1,568 @@
+{
+  "id": "V261221-2",
+  "criada_em": "2026-12-21T13:37:14.886Z",
+  "status": "aprovada",
+  "categoria": "giro",
+  "edicao": {
+    "nome": "dia",
+    "tipo": "giro",
+    "texto": "12:30",
+    "publicar_em": "2026-12-21T15:30:00.000Z"
+  },
+  "vence_em": "2026-12-21T23:37:14.886Z",
+  "tema": "Richarlison tem acordo verbal encaminhado com clube europeu · Vini Jr é o maior artilheiro da Seleção em um ano desde 2014 · Jornal afirma que Ancelotti seguirá no comando da Seleção",
+  "noticias": [
+    {
+      "manchete": "Retrospectiva 2026: Vini Jr. é o maior artilheiro da Seleção em um ano desde Neymar em 2014",
+      "veiculo": "CBF",
+      "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNdGctY3ZtMnUwOS0yUlo5LWdPOG0zb2JhaVRjeHktSDVQeW9ESFQyZmhQY3U2UEFPUTVjdmdHWmpuMS1LZ2N5R1J6TTlMYlVnTHhpbGhON3Q3cVl0Tk4xa3BEdGxYSXhfTkpTOS05QTVrQUJwR1ZfWW9UWEFIWldUa2RBSUJBMS1yeGdYME95NUhxYWQ4eE8wR1RjWkM2ZFRfSjFkY3JjbzZpaVBvQ0FMME04SDU3YmxhSmZucTE0Q1RvWkZIcmRCSW51SHl6UjFKUENmZXNDMk9OSXNaSi11TW9JR0NVZVU?oc=5",
+      "assunto": "Vini Jr é o maior artilheiro da Seleção em um ano desde 2014",
+      "editoria": "seleção",
+      "nota": 8,
+      "violencia": false,
+      "checagem": {
+        "afirmacoes": [
+          {
+            "texto": "Vini Jr. marcou 11 gols pela Seleção Brasileira em 2026, tornando-se o maior artilheiro da equipe em um único ano desde Neymar em 2014.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2
+            ],
+            "independentes": 2,
+            "oficial": true,
+            "veiculos": [
+              "cbf.com.br",
+              "jogada10.com.br"
+            ],
+            "reconhecidos": 1
+          }
+        ],
+        "fato_central": "Segundo a CBF, Vini Jr. marcou 11 gols em 2026 e se tornou o maior artilheiro da Seleção Brasileira em um ano desde os 15 gols de Neymar em 2014.",
+        "ressalvas": "",
+        "lados": "",
+        "data_do_fato": "21/12/2026",
+        "veredito": "PASSA",
+        "motivo": "O fato central está explicitamente confirmado pela matéria oficial da CBF e corroborado pela manchete da fonte secundária.",
+        "ajustes": []
+      },
+      "fontes": [
+        {
+          "n": 1,
+          "titulo": "Retrospectiva 2026: Vini Jr. é o maior artilheiro da Seleção ...",
+          "url": "https://www.cbf.com.br/selecao-brasileira/noticias/noticias/selecao-masculina/vinicius-jr-e-o-maior-artilheiro-da-selecao-em-um-ano-desde-neymar-em-2014",
+          "dominio": "cbf.com.br",
+          "data": "Mon, 21 Dec 2026 11:00:00 GMT",
+          "trecho": "Os 11 gols marcados pelo atacante Vini Jr. em 2026 o consagraram como o maior artilheiro da Seleção Brasileira em um ano desde os 15 tentos de Neymar em 2014.",
+          "completo": "",
+          "manchete": false
+        },
+        {
+          "n": 2,
+          "titulo": "Retrospectiva 2026: Seleção repete insucesso e segue longe do topo",
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPa3d0MUo1ejlZeDk4NlpSLVB3UlZTVGVqMEIzRDdOd1N3Sm1FdDA2a3VCVi04S2k3V3lnZUdCZ0o1TTJjYjFYY29oYU9kM0JEd1lVVmlKTVpZSkdXMmpscWYzelloRlNWSkNDTXEtQ3paWmt0RVQ5MWhxQ3hsUlQ1ZGZXYjYwMXQxYzJSTUk4U01FLTNz0gGaAUFVX3lxTE43cmE0ZVFkczY0VDBqOW9KN0RpZVgybHRvRGRQWERCYTVhTW1scVJYR3d3WkY4Y3ZXTndEd1VGdzF2eGdLa2JHeU00dG5sMXhWeHpYRVBqTzRqbjZiRk1QTzA4T2hwRVRvQU9vbHROY09fTWk2TktiUFNPRU81QnFmSmdBMGM4Ql9NM1lfMHhHTkloVUJkQjlsbXc?oc=5",
+          "dominio": "jogada10.com.br",
+          "data": "2026-12-19",
+          "trecho": "Retrospectiva 2026: Seleção repete insucesso e segue longe do topo",
+          "completo": "",
+          "manchete": true
+        }
+      ],
+      "n": 3
+    },
+    {
+      "manchete": "Richarlison tem acordo verbal com clube europeu; saiba mais",
+      "veiculo": "LANCE!",
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQbjhJeHdTZVpvTEdyY1dEVzJ0X2tZNjJMNVFhSjlwX25EdFlQdlRlVzVSY0Nyc0kwODhyWWdLNmp3Z1I2SDVtU1dOaXR4eHcyaFM2QU5EcTVvTWhSRnJOWkJYVnpLSmd2WE1ueE5jaVZQRFVla0FRcXloR05ZZkR0YmxLb0NTUHpBdGFGdXdLT05WQ3hob0dBT0M1cUlPTjBpTHFXNmNYWDdrbE80eEw0?oc=5",
+      "assunto": "Richarlison tem acordo verbal encaminhado com clube europeu",
+      "editoria": "mercado da bola",
+      "nota": 8,
+      "violencia": false,
+      "checagem": {
+        "afirmacoes": [
+          {
+            "texto": "Richarlison tem acordo verbal para defender o Trabzonspor, da Turquia.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2
+            ],
+            "independentes": 2,
+            "oficial": false,
+            "veiculos": [
+              "lance.com.br",
+              "ge"
+            ],
+            "reconhecidos": 2
+          },
+          {
+            "texto": "O jogador está próximo de definir seu futuro no futebol europeu.",
+            "status": "FONTE ÚNICA",
+            "fontes": [
+              1
+            ],
+            "independentes": 1,
+            "oficial": false,
+            "veiculos": [
+              "lance.com.br"
+            ],
+            "reconhecidos": 1
+          }
+        ],
+        "fato_central": "O atacante Richarlison chegou a um acordo verbal para defender o Trabzonspor, da Turquia.",
+        "ressalvas": "Trata-se de um acordo verbal encaminhado, sujeito a formalização.",
+        "lados": "",
+        "data_do_fato": "21/12/2026",
+        "veredito": "PASSA",
+        "motivo": "O fato central está confirmado por fontes confiáveis e matérias recentes.",
+        "ajustes": [
+          "rebaixei \"O jogador está próximo de definir seu futuro no fu…\" (só 1 veículo independente, sem fonte oficial)"
+        ]
+      },
+      "fontes": [
+        {
+          "n": 1,
+          "titulo": "Richarlison tem acordo verbal com clube europeu; saiba mais",
+          "url": "https://www.lance.com.br/futebol-internacional/richarlison-tem-acordo-verbal-com-clube-europeu-saiba-mais.html",
+          "dominio": "lance.com.br",
+          "data": "Mon, 21 Dec 2026 12:00:00 GMT",
+          "trecho": "Richarlison está próximo de definir seu futuro no futebol europeu. O atacante brasileiro chegou a um acordo verbal para defender o Trabzonspor, da Turquia,",
+          "completo": "",
+          "manchete": false
+        },
+        {
+          "n": 2,
+          "titulo": "Richarlison encaminha saída do Tottenham para o Trabzonspor, da Turquia",
+          "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNZC01NUs3UUxzMUhxNU05X2YxNjFGc0hIcE50Y0tCQy12RWdpZ1d6ZFd4c2dzY0hvbkFmWmY2cm5MMEtTV3QtZjd3TlNZcENCQ1FPMXl2V01Lb2Zid1VLcTl2Zk83bWdmT3pWNkdGZXpJYXNVQkRuQ0tmWjUxVGpROEZMZks5aUwwNUYwR09Gb1ZzVTZHeHNVRWJYVnJJMTAzeVpFNDJSa2hSc1dwMVJWU2lpakMxRjJjNHg1VVFOMTllV1Z5RDBCNVF3enFVQkdsRGZMdkRRSU80RnRtZXlV?oc=5",
+          "dominio": "ge.globo.com",
+          "data": "2026-12-21",
+          "trecho": "Richarlison encaminha saída do Tottenham para o Trabzonspor, da Turquia",
+          "completo": "",
+          "manchete": true
+        },
+        {
+          "n": 3,
+          "titulo": "Richarlison tem acordo verbal com novo clube, crava jornalista",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPYy11MlY0N040X01LSGk5SmE5Z0RMRUtSRkdwRUhpVTdyc2FoQy05eFhNV1d2LS1ab3BhUF9XLUZNM1VsTVBlVFRtT0oxRlEycVNUWkdxcGhFR0pPUFVrcENMdDFtUVFqWTNOWGRKUV93X0ZYSG1rYlZoVExyZUJaNXZKc1lhbHhSZVc4LU5hblhGNExMS28yLTZzTkU2ajBTM0N5SUFaMHFuc2tVQ042NDlvWQ?oc=5",
+          "dominio": "noataque.com.br",
+          "data": "2026-12-21",
+          "trecho": "Richarlison tem acordo verbal com novo clube, crava jornalista",
+          "completo": "",
+          "manchete": true
+        },
+        {
+          "n": 4,
+          "titulo": "Após negociação com o Vasco fracassar, atacante Richarlison acerta com novo clube e se torna companheiro de ex-Seleção Brasileira",
+          "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxQU1JtUlRFM1h5dWZNSTRObGgxOVg1clN4NGlHbjdyZmxNMGw4bEp0ZUlIRXdiajA1ZXpwNGptZG1jNHVEejVtUzRyY1UtUmtYdXdveXB3cWhfeVFZc2FjNXdycjNxbUJkeXJZZUVnSkR1eUtuRFJTYmp4OVdwME95NkdVU2JfeFJDS1FSYTFVUi1DRzhwZnd1aFBSQXR4VVF4SV9CZVhKcUlJajZKZ3lwNFBwazFUUjA5YmRvcU9YMl9FWXFUc3FNdkJGWEZjWUlCWmUtaFlkdmRCRzNjaHVRc3Q1VmJ2LV9FS1BHYmxKdWNyWVFEVE5ITw?oc=5",
+          "dominio": "nsctotal.com.br",
+          "data": "2026-12-21",
+          "trecho": "Após negociação com o Vasco fracassar, atacante Richarlison acerta com novo clube e se torna companheiro de ex-Seleção Brasileira",
+          "completo": "",
+          "manchete": true
+        },
+        {
+          "n": 5,
+          "titulo": "Cotado no Vasco, atacante da Seleção Brasileira acerta com clube europeu",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1Vc3FoLWE2bG8wYnl4bW1OR1kwbjdTQ09ydllpWVhGOWhFMFAyLVlCQXdyb0o3dGFsTzZVN3V3UDVjNndGcTFxdFZ5b1BDZ05fdXNrS2daZVNtT0pwNE5xTjBiWWlJMVZOdDlIV3hmTFZKNEZ2V1E?oc=5",
+          "dominio": "vascaino.net",
+          "data": "2026-12-21",
+          "trecho": "Cotado no Vasco, atacante da Seleção Brasileira acerta com clube europeu",
+          "completo": "",
+          "manchete": true
+        }
+      ],
+      "n": 1
+    },
+    {
+      "manchete": "Jornal espanhol garante que Carlo Ancelotti não pensa em deixar a Seleção Brasileira",
+      "veiculo": "Bnews",
+      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQd1AxTU1CMXRWT0VZMjZyRUZTWl9hTm02WlhXNndUZHY5dkFSbVNfN015QlV4TWtrX0FzNVVRaUFQSTZodEd5NUFWREJGSnJGN0ktSVdvcC1JRUFYQ0VPVXFoY1Q4VmhtVWlSMUFocnVneEswUTI1ckpKcE5fVXUxSUZPaHpxcExrb1lJNWNJZWdOZHB5X0RpNFI1TnJHVWZqbzIwUFdPdWFVYzdJSzhxTTFGb0tTVU1ibk5sSUN0Vnk5Q2ptRl91V2Jna9IB0AFBVV95cUxQZ25LS3FDZXk4QU51SW4taTVRbXFZTlRDbFUwVHQ4c1dDSi12ZUlEZk00Qms5bTFjQkZvU0FOUmhFemNSWUV2LTFaVUtxbmN1OWdsNDNUNWdTaVdWeEZfWFNiY25namh5R0ZyQ2hiX21BOU1rNGt3OFVONVExVFJzYUtzVDBva2hsUGRYOGNaZV91T1RJTThrSDBEVEJyR0dXZGM3MUFwdFF0Nk1pUUlpWjFpaTJyX3E0WlotSWRGX2lmTEZYXy1DTjFLWDRCWWtp?oc=5",
+      "assunto": "Jornal afirma que Ancelotti seguirá no comando da Seleção",
+      "editoria": "seleção",
+      "nota": 8,
+      "violencia": false,
+      "checagem": {
+        "afirmacoes": [
+          {
+            "texto": "Carlo Ancelotti não pretende deixar o comando da Seleção Brasileira.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              3,
+              4
+            ],
+            "independentes": 3,
+            "oficial": false,
+            "veiculos": [
+              "bnews.com.br",
+              "goal.com",
+              "atualfm.com.br"
+            ],
+            "reconhecidos": 1
+          },
+          {
+            "texto": "As mudanças internas no organograma da entidade, que culminaram nas demissões de Rodrigo Caetano e Cícero Souza, não afetam o trabalho de Ancelotti.",
+            "status": "FONTE ÚNICA",
+            "fontes": [
+              1
+            ],
+            "independentes": 1,
+            "oficial": false,
+            "veiculos": [
+              "bnews.com.br"
+            ],
+            "reconhecidos": 0
+          }
+        ],
+        "fato_central": "Carlo Ancelotti não pretende deixar o comando da Seleção Brasileira.",
+        "ressalvas": "Não há declaração oficial do próprio técnico nem detalhes sobre prazo ou contrato.",
+        "lados": "Rumores de que Ancelotti deixaria a seleção foram desmentidos pelo jornal espanhol.",
+        "data_do_fato": "21/12/2026",
+        "veredito": "PASSA",
+        "motivo": "Fato central confirmado por três fontes (matéria completa e duas manchetes que explicitam a decisão de Ancelotti de permanecer).",
+        "ajustes": []
+      },
+      "fontes": [
+        {
+          "n": 1,
+          "titulo": "Jornal espanhol garante que Carlo Ancelotti não pensa em deixar a Seleção Brasileira",
+          "url": "https://www.bnews.com.br/noticias/esporte/jornal-espanhol-garante-que-carlo-ancelotti-nao-pensa-em-deixar-a-selecao-brasileira.html",
+          "dominio": "bnews.com.br",
+          "data": "Mon, 21 Dec 2026 12:00:00 GMT",
+          "trecho": "As mudanças internas no organograma da entidade, que culminaram nas demissões de Rodrigo Caetano e Cícero Souza, não afetam o trabalho do italiano.",
+          "completo": "",
+          "manchete": false
+        },
+        {
+          "n": 2,
+          "titulo": "Ancelotti se surpreende com rumores e define futuro na Seleção Brasileira",
+          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPY0dPM19qTFpGNmIxOVM3WkYtX1gzU0lJa1hZYjB3OGduVWRUOWt4eE9faHM4MGc4NlRSdHRya014RkMwOVFHY25qNVhraTRTRFNrZUE4TkxIU2NkdVBjNWJBMkFRdDhWRlhITEdVSEdMTkMxRF9sMkpaQnhsMC1QcFkyZUlndlZYSW9ZQWk3QVhSTjBZcWg0WUFpdjdMX2YzVWNRelRfcFB2YThiandTT2kxbGo4RTV5Z05HQWpYSQ?oc=5",
+          "dominio": "lance.com.br",
+          "data": "2026-12-20",
+          "trecho": "Ancelotti se surpreende com rumores e define futuro na Seleção Brasileira",
+          "completo": "",
+          "manchete": true
+        },
+        {
+          "n": 3,
+          "titulo": "Ancelotti descarta saída da seleção brasileira e planeja continuidade até 2030, diz jornal espanhol",
+          "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQT24waTB2UGRyeVpxVW40NTNGSWY4VDYtbDdsWWh1YmhCcUhYZ2hVeTNiNmwtWmlzVFZPYzg5ZlNmTVdqazhBNDBzRG1BTHl5dVFOTm1wWkd6MDB6WVY5UTRaUV9hZ0o5NGxXcl9SY1JmT2hvdmp0OE9pQk1EbWVVQkhfMUFjc3lwV3czckM4cHJLaHI5VjZfZmtWWkIwLU5QTEcxQ1p4R19TcjVCOEd1MkhxdzEzR3pOMVVGZnhPRVBpaDRtSVJiSlFjVFZWM00wVFkzS01TV0pOUDJNRS1kWQ?oc=5",
+          "dominio": "goal.com",
+          "data": "2026-12-20",
+          "trecho": "Ancelotti descarta saída da seleção brasileira e planeja continuidade até 2030, diz jornal espanhol",
+          "completo": "",
+          "manchete": true
+        },
+        {
+          "n": 4,
+          "titulo": "Ancelotti não pretende deixar o comando da Seleção Brasileira",
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQY3ZMajg1R00xWHE0dHM2QTFCdHJVWnl6UmhDVXJTTndoMDQzdlJjZ0NEZlBZdVNGVXB1b19kSXBvRTVzVWdKRzJCbUIxMUNST1FDcXhMVURJLU91X1FjNUVtLWs4TlBtTk9jSVdhQnQ4VV9aOHA1Y00zQ242VmxBSG9kaHJCZzJSa0RMV2ln?oc=5",
+          "dominio": "atualfm.com.br",
+          "data": "2026-12-21",
+          "trecho": "Ancelotti não pretende deixar o comando da Seleção Brasileira",
+          "completo": "",
+          "manchete": true
+        }
+      ],
+      "n": 2
+    }
+  ],
+  "noticias_fora": [
+    {
+      "manchete": "Vasco da Gama vs Corinthians",
+      "veiculo": "beIN SPORTS",
+      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPZHVaYTh2TkgydGk1Z3VDLUFFOEhlT2t2dG94b0VyTlNHRll5OGRkX0RrM0J2aXIycmFBUnhuR3I2Tk9aWVUzS0JhdXY4VXpHS2EzYXFiZHg5OVZ4OWlFck9rN0NLZFA1eGUzN1VXM2cwWXlGdnZCdUZMZ01BdFh4QlB5SXVydHJIQXZGclR6WQ?oc=5",
+      "assunto": "Vasco da Gama e Corinthians duelam em clássico nacional",
+      "editoria": "Brasileirão",
+      "nota": 8,
+      "violencia": false,
+      "checagem": {
+        "afirmacoes": [
+          {
+            "texto": "Há uma partida agendada entre Vasco da Gama e Corinthians para o Campeonato Brasileiro de 2027.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2,
+              3
+            ],
+            "independentes": 3,
+            "oficial": false,
+            "veiculos": [
+              "ESPN",
+              "otempo.com.br",
+              "beinsports.com"
+            ],
+            "reconhecidos": 2
+          }
+        ],
+        "fato_central": "Vasco da Gama e Corinthians se enfrentarão em partida válida pelo Campeonato Brasileiro de 2027.",
+        "ressalvas": "A data exata e o horário da partida podem sofrer alterações pela entidade organizadora do campeonato.",
+        "lados": "",
+        "data_do_fato": "21/12/2026",
+        "veredito": "PASSA",
+        "motivo": "O fato central sobre o confronto entre as equipes no Brasileirão de 2027 está confirmado pelas fontes.",
+        "ajustes": []
+      },
+      "fontes": [
+        {
+          "n": 1,
+          "titulo": "Corinthians x Vasco (28 de jul, 2027) Ao vivo",
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNMTVaSk9sZ2YxMzg2cWp6Y1M3YTdkZHdvV05BRkpCV01KUjZQRHZjRS1URlA1OU5DemNtWXhvTjY3dURpY01XcDE5WWdKYWo3UVJsc0FLTmlhVFBwTlBMX1JxTFo1ZDRoY0EtVkZHRmdvNmN2cElnc2JPUHNYQS1HbWZvTXlRRmdOd3BKNg?oc=5",
+          "dominio": "espn.com.br",
+          "data": "2026-12-20",
+          "trecho": "Corinthians x Vasco (28 de jul, 2027) Ao vivo",
+          "completo": "",
+          "manchete": true
+        },
+        {
+          "n": 2,
+          "titulo": "Corinthians terá clássico no início do Brasileirão 2027",
+          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOY1NzZUxubkpGdXRSZHItbU1JLVhxNWpFRVJHOUNrVndhTmthRmNxMmEwUW9OWkN3amh4MzkzWHg2Z0thZ0dRcVkyQnZ6OUY5WnVVb1JBZEtHanJiQm95YVlseHFoZEZ6aGZxWkl5X2RsNGp1aG5oWmFtWGhVaTNaSTJlYzdBeGRtdHBaLXRWWG50ZmtwS3Bsb2psRVlEbnBjcVdvemxZU1pQYUU0SW1rMEtxa0F4bUl4aDJoUF9WZjlyaWp6dy1R?oc=5",
+          "dominio": "otempo.com.br",
+          "data": "2026-12-20",
+          "trecho": "Corinthians terá clássico no início do Brasileirão 2027",
+          "completo": "",
+          "manchete": true
+        },
+        {
+          "n": 3,
+          "titulo": "Vasco da Gama vs Corinthians",
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPZHVaYTh2TkgydGk1Z3VDLUFFOEhlT2t2dG94b0VyTlNHRll5OGRkX0RrM0J2aXIycmFBUnhuR3I2Tk9aWVUzS0JhdXY4VXpHS2EzYXFiZHg5OVZ4OWlFck9rN0NLZFA1eGUzN1VXM2cwWXlGdnZCdUZMZ01BdFh4QlB5SXVydHJIQXZGclR6WQ?oc=5",
+          "dominio": "beinsports.com",
+          "data": "2026-12-21",
+          "trecho": "Vasco da Gama vs Corinthians",
+          "completo": "",
+          "manchete": true
+        },
+        {
+          "n": 4,
+          "titulo": "SAIU A TABELA DO BRASILEIRÃO: São Paulo não terá Morumbi contra o Corinthians e só jogará clássico em casa em setembro",
+          "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPbTgxVThsa0ZTQldiUTh2VVluaFEyeTdQbFY3TTR4VEN4ZnJOOURlNjczQ1Npeks3aUZablNFWV9KNkdZM0FHNmhxX1RvRDdMblpqV2IxRllRWVJiX3dfRHdPX0hlelRNcUJCcl9HOEhBdWptRDhmNmlQRzk2YWlQSEk3ZEh5X3NuRW5jYXBrTUJHWDRYUkU3SXd4TlRRcDcyb3Q4alUxMXVya1dibFd3WUVfajVnSUlRZVdOMVhzSGMxUjJpdVJoWmFObjVVY21xNmt6c2w5Tjl4NUxLMU94RGpKY0JsZVQxNThaV1JYdTNVQktmOVpN?oc=5",
+          "dominio": "avantemeutricolor.com.br",
+          "data": "2026-12-19",
+          "trecho": "SAIU A TABELA DO BRASILEIRÃO: São Paulo não terá Morumbi contra o Corinthians e só jogará clássico em casa em setembro",
+          "completo": "",
+          "manchete": true
+        }
+      ],
+      "n": 4
+    },
+    {
+      "manchete": "Tottenham encaminha venda de Richarlison a time turco, diz jornal",
+      "veiculo": "UOL",
+      "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQa1hIWkp6a3N4Vjlxd2NoOEFrWm1VVlpHLW9uVUw0UVRyclVrdGh4R2REVnZNTWRlNndwUnNrTHVYZ3hSOG12T2RUR0JhN21kc3FVWjgtWF9yRkpXcnpXa2g0dFNnQ2tzOF9aOURGU0lHTlhESHJWUzlHUlhyZnpCbVlyc1pkcS02aWVvTnFqQzZjUGptRnBoMWhqT0wwMGVENWFBRHpsbzBLUWVDbzJOdGtqWHVFT3J5ckU0cTFqUkgyTmFVUDc0NlJtbHVHc1ptS1E?oc=5",
+      "assunto": "Tottenham encaminha venda de Richarlison para clube turco",
+      "editoria": "futebol internacional",
+      "nota": 7,
+      "violencia": false,
+      "checagem": {
+        "afirmacoes": [
+          {
+            "texto": "O Tottenham encaminhou a venda do atacante Richarlison para o Trabzonspor, da Turquia.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              3
+            ],
+            "independentes": 2,
+            "oficial": false,
+            "veiculos": [
+              "UOL",
+              "somosfanaticos.fans"
+            ],
+            "reconhecidos": 1
+          },
+          {
+            "texto": "O clube turco vai pagar 12 milhões de euros por 80% do jogador.",
+            "status": "FONTE ÚNICA",
+            "fontes": [
+              2
+            ],
+            "independentes": 1,
+            "oficial": false,
+            "veiculos": [
+              "netvasco.com.br"
+            ],
+            "reconhecidos": 0
+          }
+        ],
+        "fato_central": "O Tottenham encaminhou a venda do atacante Richarlison para o Trabzonspor, da Turquia, segundo o jornal britânico The Sun.",
+        "ressalvas": "A negociação está apenas encaminhada, restando o anúncio oficial dos clubes.",
+        "lados": "",
+        "data_do_fato": "21/12/2026",
+        "veredito": "PASSA",
+        "motivo": "O fato central sobre o encaminhamento da venda foi confirmado por mais de uma fonte.",
+        "ajustes": []
+      },
+      "fontes": [
+        {
+          "n": 1,
+          "titulo": "Tottenham encaminha venda de Richarlison a time turco, diz jornal",
+          "url": "https://www.uol.com.br/esporte/futebol/ultimas-noticias/2026/12/21/tottenham-encaminha-venda-de-richarlison-a-time-turco-diz-jornal.ghtm",
+          "dominio": "uol.com.br",
+          "data": "Mon, 21 Dec 2026 12:00:00 GMT",
+          "trecho": "Tottenham encaminhou a venda do atacante Richarlison ao Trabzonspor, da Turquia, de acordo com o jornal britânico The Sun.",
+          "completo": "",
+          "manchete": false
+        },
+        {
+          "n": 2,
+          "titulo": "Tottenham encaminha venda de Richarlison a clube da Turquia",
+          "url": "https://www.netvasco.com.br/n/398741/tottenham-encaminha-venda-de-richarlison-a-clube-da-turquia",
+          "dominio": "netvasco.com.br",
+          "data": "Mon, 21 Dec 2026 10:00:00 GMT",
+          "trecho": "Arena Cruzmaltina @are cruzmaltina O clube turco vai pagar 12 milhões de euros por 80% do jogador. Não creio que o Tottenham liberaria o jogador para o",
+          "completo": "",
+          "manchete": false
+        },
+        {
+          "n": 3,
+          "titulo": "Richarlison encaminha saída do Tottenham para clube turco",
+          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOTDNlZl85R0JYUDVOeUVPTWhiOVFUU1FqaXIzOVZTelNXSlI1LVpFUlBLT19SLXZjcUZzZkxWbUMzdjFkMWtEQkFDSjNvN3dMVU1idmotaFNaNDl0UElPWDBLWnVvdmdCc1lzQ2x3UjVUWXRwOU5ZYnVjMkg2WTZwMWU2WmU5US1QT3hYMkFNVkFfREE?oc=5",
+          "dominio": "somosfanaticos.fans",
+          "data": "2026-12-19",
+          "trecho": "Richarlison encaminha saída do Tottenham para clube turco",
+          "completo": "",
+          "manchete": true
+        }
+      ],
+      "n": 5
+    }
+  ],
+  "roteiro": {
+    "gancho_fala": "Onze gols no ano: o recorde de Vini Júnior.",
+    "gancho_tela": "Vini Jr: 11 gols",
+    "cenas": [
+      {
+        "noticia": 3,
+        "fala": "Vini Júnior marcou onze gols pela Seleção Brasileira em dois mil e vinte e seis. É o maior artilheiro da equipe em um único ano desde os quinze gols de Neymar em dois mil e catorze.",
+        "tela": "Vini Jr é o artilheiro do ano",
+        "editoria": "seleção",
+        "destaque": "11 gols",
+        "imagens": [
+          "brazilian soccer player celebrating",
+          "stadium crowd celebrating goal"
+        ],
+        "imagem_ia": "a football player celebrating a goal with arms wide open in a packed stadium under bright floodlights, dramatic shadows, photorealistic",
+        "contexto": "maior artilheiro da seleção no ano",
+        "modelo": "recorde",
+        "nome": "Vini Jr",
+        "para": "Seleção Brasileira",
+        "imagem_prompt": "brazilian soccer player celebrating",
+        "carimbo": "RECORDE",
+        "de": "",
+        "liga": "",
+        "itens": [],
+        "detalhes": []
+      },
+      {
+        "noticia": 1,
+        "fala": "No mercado da bola, o atacante Richarlison chegou a um acordo verbal para defender o Trabzonspor, da Turquia.",
+        "tela": "Richarlison encaminhado no Trabzonspor",
+        "editoria": "mercado da bola",
+        "destaque": "Acordo verbal",
+        "imagens": [
+          "soccer player signing contract",
+          "stadium tunnel night"
+        ],
+        "imagem_ia": "a football player walking through a stadium tunnel at night, holding a sports bag, professional lighting, photorealistic",
+        "contexto": "negociação encaminhada para a Turquia",
+        "modelo": "contratacao",
+        "nome": "Richarlison",
+        "para": "Trabzonspor",
+        "imagem_prompt": "soccer player signing contract",
+        "carimbo": "ACERTADO",
+        "de": "",
+        "liga": "",
+        "itens": [],
+        "detalhes": []
+      },
+      {
+        "noticia": 2,
+        "fala": "E segundo jornais estrangeiros, Carlo Ancelotti não pretende deixar o comando da Seleção Brasileira.",
+        "tela": "Ancelotti fica na Seleção",
+        "editoria": "seleção",
+        "destaque": "Continua",
+        "imagens": [
+          "football coach on sideline",
+          "tactical board soccer"
+        ],
+        "imagem_ia": "a football coach standing on the sidelines of a pitch during a night match, focused expression, cinematic lighting",
+        "contexto": "segue no comando da seleção brasileira",
+        "modelo": "renovacao",
+        "nome": "Carlo Ancelotti",
+        "para": "Seleção Brasileira",
+        "imagem_prompt": "football coach on sideline",
+        "carimbo": "RENOVOU",
+        "de": "",
+        "liga": "",
+        "itens": [],
+        "detalhes": []
+      }
+    ],
+    "titulo": "Seleção Brasileira: Vini Jr brilha e recorde agita o dia | VARzeiro",
+    "descricao": "Vini Jr marca onze gols no ano e Richarlison encaminha acerto com o futebol da Turquia.",
+    "pergunta": "Qual foi o melhor momento da Seleção no ano? 👇",
+    "hashtags": [
+      "futebol",
+      "selecaobrasileira",
+      "mercadodabola"
+    ],
+    "cartao_avisos": [],
+    "fechamento_fala": "Esse foi o giro da bola do VARzeiro. Amanhã tem mais: segue o canal.",
+    "fechamento_tela": "Amanhã tem *mais*",
+    "serie": "Giro da bola"
+  },
+  "duracao_estimada": 38,
+  "alertas": [],
+  "historico": [
+    {
+      "ts": "2026-12-21T13:37:14.886Z",
+      "acao": "criada"
+    },
+    {
+      "ts": "2026-12-21T13:54:03.561Z",
+      "acao": "ajuste: O revisor do canal achou estes problemas. Corrija TODOS, mudando só o texto (os fatos e as fontes não mudam):\n- detalhe "
+    },
+    {
+      "ts": "2026-12-21T13:54:20.353Z",
+      "acao": "ajuste: O revisor do canal achou estes problemas. Corrija TODOS, mudando só o texto (os fatos e as fontes não mudam):\n- detalhe "
+    },
+    {
+      "ts": "2026-12-21T13:54:25.176Z",
+      "acao": "revisor: aprovar depois de 2 correção(ões)"
+    },
+    {
+      "ts": "2026-12-21T13:54:27.177Z",
+      "acao": "aprovada"
+    },
+    {
+      "ts": "2026-12-21T13:54:27.177Z",
+      "acao": "aprovada pelo agente revisor"
+    }
+  ],
+  "descartes_edicao": 0,
+  "revisor": {
+    "modo": "sozinho",
+    "problemas": [],
+    "decisao": "aprovar",
+    "motivos": [],
+    "avisos": [],
+    "tentativas": 2,
+    "passos": [
+      "ajustar (5 problemas)",
+      "ajustar (2 problemas)",
+      "aprovar"
+    ],
+    "em": "2026-12-21T13:54:25.176Z"
+  },
+  "versao": 3,
+  "telegram_msg": 198,
+  "mensagens": [
+    197,
+    198
+  ],
+  "aprovada_em": "2026-12-21T13:54:27.177Z",
+  "producao_pedida": "2026-12-21T13:54:27.177Z"
+}

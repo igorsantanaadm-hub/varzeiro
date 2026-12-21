@@ -1,9 +1,9 @@
 {
-  "atualizado_em": "2026-12-21T10:24:33.746Z",
+  "atualizado_em": "2026-12-21T13:54:28.740Z",
   "cotas": [
     {
       "nome": "Texto (Gemini)",
-      "usado": 2,
+      "usado": 22,
       "limite": null,
       "unidade": "pedidos",
       "zera_em": "2026-12-22T08:00:00.000Z",
@@ -21,7 +21,7 @@
     },
     {
       "nome": "Busca (Tavily)",
-      "usado": 93,
+      "usado": 112,
       "limite": 1000,
       "unidade": "créditos",
       "zera_em": "2027-01-01T00:00:00.000Z",
@@ -30,7 +30,7 @@
     },
     {
       "nome": "IA reserva (Groq)",
-      "usado": 0,
+      "usado": 1,
       "limite": 1000,
       "unidade": "pedidos",
       "zera_em": null,
