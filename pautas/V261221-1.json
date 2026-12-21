@@ -1,0 +1,982 @@
+{
+  "id": "V261221-1",
+  "criada_em": "2026-12-21T10:20:15.269Z",
+  "status": "aprovada",
+  "categoria": "placar",
+  "edicao": {
+    "nome": "placar",
+    "tipo": "placar",
+    "texto": "08:00",
+    "publicar_em": "2026-12-21T11:00:00.000Z"
+  },
+  "vence_em": "2026-12-21T14:20:15.269Z",
+  "tema": "Placar de ontem: Premier League · LaLiga · Italiano · Alemão",
+  "placar": {
+    "dia": "2026-12-20",
+    "fonte": "espn",
+    "incompleto": false,
+    "falhas": [],
+    "jogos": [
+      {
+        "id": "401878739",
+        "liga": "eng.1",
+        "competicao": "Premier League",
+        "inicio": "2026-12-20T14:00:00.000Z",
+        "dia": "2026-12-20",
+        "estado": "post",
+        "situacao": "STATUS_FULL_TIME",
+        "detalhe": "Finalizado",
+        "adiado": false,
+        "final": true,
+        "mandante": "Brighton & Hove Albion",
+        "visitante": "Ipswich Town",
+        "gols_mandante": 4,
+        "gols_visitante": 0,
+        "penaltis": null
+      },
+      {
+        "id": "401879198",
+        "liga": "eng.1",
+        "competicao": "Premier League",
+        "inicio": "2026-12-20T14:00:00.000Z",
+        "dia": "2026-12-20",
+        "estado": "post",
+        "situacao": "STATUS_FULL_TIME",
+        "detalhe": "Finalizado",
+        "adiado": false,
+        "final": true,
+        "mandante": "Nottingham Forest",
+        "visitante": "Everton",
+        "gols_mandante": 2,
+        "gols_visitante": 1,
+        "penaltis": null
+      },
+      {
+        "id": "401878738",
+        "liga": "eng.1",
+        "competicao": "Premier League",
+        "inicio": "2026-12-20T14:00:00.000Z",
+        "dia": "2026-12-20",
+        "estado": "post",
+        "situacao": "STATUS_FULL_TIME",
+        "detalhe": "Finalizado",
+        "adiado": false,
+        "final": true,
+        "mandante": "Sunderland",
+        "visitante": "Crystal Palace",
+        "gols_mandante": 2,
+        "gols_visitante": 2,
+        "penaltis": null
+      },
+      {
+        "id": "401879204",
+        "liga": "eng.1",
+        "competicao": "Premier League",
+        "inicio": "2026-12-20T16:30:00.000Z",
+        "dia": "2026-12-20",
+        "estado": "post",
+        "situacao": "STATUS_FULL_TIME",
+        "detalhe": "Finalizado",
+        "adiado": false,
+        "final": true,
+        "mandante": "Arsenal",
+        "visitante": "Manchester United",
+        "gols_mandante": 3,
+        "gols_visitante": 2,
+        "penaltis": null
+      },
+      {
+        "id": "401882759",
+        "liga": "esp.1",
+        "competicao": "LaLiga",
+        "inicio": "2026-12-20T13:00:00.000Z",
+        "dia": "2026-12-20",
+        "estado": "post",
+        "situacao": "STATUS_FULL_TIME",
+        "detalhe": "Finalizado",
+        "adiado": false,
+        "final": true,
+        "mandante": "Rayo Vallecano",
+        "visitante": "Málaga",
+        "gols_mandante": 3,
+        "gols_visitante": 2,
+        "penaltis": null
+      },
+      {
+        "id": "401882764",
+        "liga": "esp.1",
+        "competicao": "LaLiga",
+        "inicio": "2026-12-20T15:15:00.000Z",
+        "dia": "2026-12-20",
+        "estado": "post",
+        "situacao": "STATUS_FULL_TIME",
+        "detalhe": "Finalizado",
+        "adiado": false,
+        "final": true,
+        "mandante": "Celta de Vigo",
+        "visitante": "Atlético de Madrid",
+        "gols_mandante": 0,
+        "gols_visitante": 2,
+        "penaltis": null
+      },
+      {
+        "id": "401882766",
+        "liga": "esp.1",
+        "competicao": "LaLiga",
+        "inicio": "2026-12-20T17:30:00.000Z",
+        "dia": "2026-12-20",
+        "estado": "post",
+        "situacao": "STATUS_FULL_TIME",
+        "detalhe": "Finalizado",
+        "adiado": false,
+        "final": true,
+        "mandante": "Alavés",
+        "visitante": "Elche",
+        "gols_mandante": 2,
+        "gols_visitante": 0,
+        "penaltis": null
+      },
+      {
+        "id": "401882761",
+        "liga": "esp.1",
+        "competicao": "LaLiga",
+        "inicio": "2026-12-20T17:30:00.000Z",
+        "dia": "2026-12-20",
+        "estado": "post",
+        "situacao": "STATUS_FULL_TIME",
+        "detalhe": "Finalizado",
+        "adiado": false,
+        "final": true,
+        "mandante": "Getafe",
+        "visitante": "Levante",
+        "gols_mandante": 1,
+        "gols_visitante": 0,
+        "penaltis": null
+      },
+      {
+        "id": "401882763",
+        "liga": "esp.1",
+        "competicao": "LaLiga",
+        "inicio": "2026-12-20T20:00:00.000Z",
+        "dia": "2026-12-20",
+        "estado": "post",
+        "situacao": "STATUS_FULL_TIME",
+        "detalhe": "Finalizado",
+        "adiado": false,
+        "final": true,
+        "mandante": "Deportivo La Coruña",
+        "visitante": "Real Madrid",
+        "gols_mandante": 0,
+        "gols_visitante": 3,
+        "penaltis": null
+      },
+      {
+        "id": "401874836",
+        "liga": "ita.1",
+        "competicao": "Italiano",
+        "inicio": "2026-12-20T11:30:00.000Z",
+        "dia": "2026-12-20",
+        "estado": "post",
+        "situacao": "STATUS_FULL_TIME",
+        "detalhe": "Finalizado",
+        "adiado": false,
+        "final": true,
+        "mandante": "Fiorentina",
+        "visitante": "Bolonha",
+        "gols_mandante": 1,
+        "gols_visitante": 3,
+        "penaltis": null
+      },
+      {
+        "id": "401874785",
+        "liga": "ita.1",
+        "competicao": "Italiano",
+        "inicio": "2026-12-20T14:00:00.000Z",
+        "dia": "2026-12-20",
+        "estado": "post",
+        "situacao": "STATUS_FULL_TIME",
+        "detalhe": "Finalizado",
+        "adiado": false,
+        "final": true,
+        "mandante": "Torino",
+        "visitante": "Cagliari",
+        "gols_mandante": 1,
+        "gols_visitante": 0,
+        "penaltis": null
+      },
+      {
+        "id": "401875118",
+        "liga": "ita.1",
+        "competicao": "Italiano",
+        "inicio": "2026-12-20T14:00:00.000Z",
+        "dia": "2026-12-20",
+        "estado": "post",
+        "situacao": "STATUS_FULL_TIME",
+        "detalhe": "Finalizado",
+        "adiado": false,
+        "final": true,
+        "mandante": "Venezia",
+        "visitante": "Monza",
+        "gols_mandante": 1,
+        "gols_visitante": 2,
+        "penaltis": null
+      },
+      {
+        "id": "401875045",
+        "liga": "ita.1",
+        "competicao": "Italiano",
+        "inicio": "2026-12-20T17:00:00.000Z",
+        "dia": "2026-12-20",
+        "estado": "post",
+        "situacao": "STATUS_FULL_TIME",
+        "detalhe": "Finalizado",
+        "adiado": false,
+        "final": true,
+        "mandante": "Genoa",
+        "visitante": "Udinese",
+        "gols_mandante": 0,
+        "gols_visitante": 2,
+        "penaltis": null
+      },
+      {
+        "id": "401874777",
+        "liga": "ita.1",
+        "competicao": "Italiano",
+        "inicio": "2026-12-20T19:45:00.000Z",
+        "dia": "2026-12-20",
+        "estado": "post",
+        "situacao": "STATUS_FULL_TIME",
+        "detalhe": "Finalizado",
+        "adiado": false,
+        "final": true,
+        "mandante": "Atalanta",
+        "visitante": "Napoli",
+        "gols_mandante": 2,
+        "gols_visitante": 2,
+        "penaltis": null
+      },
+      {
+        "id": "401884697",
+        "liga": "ger.1",
+        "competicao": "Alemão",
+        "inicio": "2026-12-20T14:30:00.000Z",
+        "dia": "2026-12-20",
+        "estado": "post",
+        "situacao": "STATUS_FULL_TIME",
+        "detalhe": "Finalizado",
+        "adiado": false,
+        "final": true,
+        "mandante": "Freiburg",
+        "visitante": "VfB Stuttgart",
+        "gols_mandante": 2,
+        "gols_visitante": 1,
+        "penaltis": null
+      },
+      {
+        "id": "401884694",
+        "liga": "ger.1",
+        "competicao": "Alemão",
+        "inicio": "2026-12-20T16:30:00.000Z",
+        "dia": "2026-12-20",
+        "estado": "post",
+        "situacao": "STATUS_FULL_TIME",
+        "detalhe": "Finalizado",
+        "adiado": false,
+        "final": true,
+        "mandante": "Union Berlin",
+        "visitante": "Hoffenheim",
+        "gols_mandante": 1,
+        "gols_visitante": 5,
+        "penaltis": null
+      },
+      {
+        "id": "401884693",
+        "liga": "ger.1",
+        "competicao": "Alemão",
+        "inicio": "2026-12-20T18:30:00.000Z",
+        "dia": "2026-12-20",
+        "estado": "post",
+        "situacao": "STATUS_FULL_TIME",
+        "detalhe": "Finalizado",
+        "adiado": false,
+        "final": true,
+        "mandante": "Schalke 04",
+        "visitante": "Borussia Monchengladbach",
+        "gols_mandante": 2,
+        "gols_visitante": 1,
+        "penaltis": null
+      }
+    ],
+    "cortados": [],
+    "em_andamento": 0
+  },
+  "limites": {
+    "duracao_min_seg": 10,
+    "duracao_max_seg": 90
+  },
+  "noticias": [
+    {
+      "n": 1,
+      "manchete": "Premier League: resultados de 20/12",
+      "veiculo": "ESPN",
+      "link": "https://www.espn.com.br/futebol/resultados",
+      "assunto": "Premier League — resultados de 20/12",
+      "editoria": "resultados",
+      "nota": 10,
+      "violencia": false,
+      "fontes": [
+        {
+          "n": 1,
+          "dominio": "espn.com.br",
+          "url": "https://www.espn.com.br/futebol/resultados",
+          "titulo": "Resultados de Premier League — ESPN",
+          "data": "2026-12-20",
+          "trecho": "Brighton & Hove Albion 4 x 0 Ipswich Town; Nottingham Forest 2 x 1 Everton; Sunderland 2 x 2 Crystal Palace; Arsenal 3 x 2 Manchester United",
+          "completo": ""
+        }
+      ],
+      "checagem": {
+        "fato_central": "Premier League (20/12): Brighton & Hove Albion 4 x 0 Ipswich Town; Nottingham Forest 2 x 1 Everton; Sunderland 2 x 2 Crystal Palace; Arsenal 3 x 2 Manchester United",
+        "ressalvas": "",
+        "lados": "",
+        "data_do_fato": "2026-12-20",
+        "veredito": "PASSA",
+        "motivo": "",
+        "afirmacoes": [
+          {
+            "texto": "Brighton & Hove Albion 4 x 0 Ipswich Town",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1
+            ]
+          },
+          {
+            "texto": "Nottingham Forest 2 x 1 Everton",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1
+            ]
+          },
+          {
+            "texto": "Sunderland 2 x 2 Crystal Palace",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1
+            ]
+          },
+          {
+            "texto": "Arsenal 3 x 2 Manchester United",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "n": 2,
+      "manchete": "LaLiga: resultados de 20/12",
+      "veiculo": "ESPN",
+      "link": "https://www.espn.com.br/futebol/resultados",
+      "assunto": "LaLiga — resultados de 20/12",
+      "editoria": "resultados",
+      "nota": 10,
+      "violencia": false,
+      "fontes": [
+        {
+          "n": 1,
+          "dominio": "espn.com.br",
+          "url": "https://www.espn.com.br/futebol/resultados",
+          "titulo": "Resultados de LaLiga — ESPN",
+          "data": "2026-12-20",
+          "trecho": "Rayo Vallecano 3 x 2 Málaga; Celta de Vigo 0 x 2 Atlético de Madrid; Alavés 2 x 0 Elche; Getafe 1 x 0 Levante; Deportivo La Coruña 0 x 3 Real Madrid",
+          "completo": ""
+        }
+      ],
+      "checagem": {
+        "fato_central": "LaLiga (20/12): Rayo Vallecano 3 x 2 Málaga; Celta de Vigo 0 x 2 Atlético de Madrid; Alavés 2 x 0 Elche; Getafe 1 x 0 Levante; Deportivo La Coruña 0 x 3 Real Madrid",
+        "ressalvas": "",
+        "lados": "",
+        "data_do_fato": "2026-12-20",
+        "veredito": "PASSA",
+        "motivo": "",
+        "afirmacoes": [
+          {
+            "texto": "Rayo Vallecano 3 x 2 Málaga",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1
+            ]
+          },
+          {
+            "texto": "Celta de Vigo 0 x 2 Atlético de Madrid",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1
+            ]
+          },
+          {
+            "texto": "Alavés 2 x 0 Elche",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1
+            ]
+          },
+          {
+            "texto": "Getafe 1 x 0 Levante",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1
+            ]
+          },
+          {
+            "texto": "Deportivo La Coruña 0 x 3 Real Madrid",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "n": 3,
+      "manchete": "Italiano: resultados de 20/12",
+      "veiculo": "ESPN",
+      "link": "https://www.espn.com.br/futebol/resultados",
+      "assunto": "Italiano — resultados de 20/12",
+      "editoria": "resultados",
+      "nota": 10,
+      "violencia": false,
+      "fontes": [
+        {
+          "n": 1,
+          "dominio": "espn.com.br",
+          "url": "https://www.espn.com.br/futebol/resultados",
+          "titulo": "Resultados de Italiano — ESPN",
+          "data": "2026-12-20",
+          "trecho": "Fiorentina 1 x 3 Bolonha; Torino 1 x 0 Cagliari; Venezia 1 x 2 Monza; Genoa 0 x 2 Udinese; Atalanta 2 x 2 Napoli",
+          "completo": ""
+        }
+      ],
+      "checagem": {
+        "fato_central": "Italiano (20/12): Fiorentina 1 x 3 Bolonha; Torino 1 x 0 Cagliari; Venezia 1 x 2 Monza; Genoa 0 x 2 Udinese; Atalanta 2 x 2 Napoli",
+        "ressalvas": "",
+        "lados": "",
+        "data_do_fato": "2026-12-20",
+        "veredito": "PASSA",
+        "motivo": "",
+        "afirmacoes": [
+          {
+            "texto": "Fiorentina 1 x 3 Bolonha",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1
+            ]
+          },
+          {
+            "texto": "Torino 1 x 0 Cagliari",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1
+            ]
+          },
+          {
+            "texto": "Venezia 1 x 2 Monza",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1
+            ]
+          },
+          {
+            "texto": "Genoa 0 x 2 Udinese",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1
+            ]
+          },
+          {
+            "texto": "Atalanta 2 x 2 Napoli",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "n": 4,
+      "manchete": "Alemão: resultados de 20/12",
+      "veiculo": "ESPN",
+      "link": "https://www.espn.com.br/futebol/resultados",
+      "assunto": "Alemão — resultados de 20/12",
+      "editoria": "resultados",
+      "nota": 10,
+      "violencia": false,
+      "fontes": [
+        {
+          "n": 1,
+          "dominio": "espn.com.br",
+          "url": "https://www.espn.com.br/futebol/resultados",
+          "titulo": "Resultados de Alemão — ESPN",
+          "data": "2026-12-20",
+          "trecho": "Freiburg 2 x 1 VfB Stuttgart; Union Berlin 1 x 5 Hoffenheim; Schalke 04 2 x 1 Borussia Monchengladbach",
+          "completo": ""
+        }
+      ],
+      "checagem": {
+        "fato_central": "Alemão (20/12): Freiburg 2 x 1 VfB Stuttgart; Union Berlin 1 x 5 Hoffenheim; Schalke 04 2 x 1 Borussia Monchengladbach",
+        "ressalvas": "",
+        "lados": "",
+        "data_do_fato": "2026-12-20",
+        "veredito": "PASSA",
+        "motivo": "",
+        "afirmacoes": [
+          {
+            "texto": "Freiburg 2 x 1 VfB Stuttgart",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1
+            ]
+          },
+          {
+            "texto": "Union Berlin 1 x 5 Hoffenheim",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1
+            ]
+          },
+          {
+            "texto": "Schalke 04 2 x 1 Borussia Monchengladbach",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "noticias_fora": [],
+  "roteiro": {
+    "gancho_fala": "Arsenal vence Manchester United por três a dois.",
+    "gancho_tela": "Placar de ontem",
+    "gancho_jogo": "401879204",
+    "cenas": [
+      {
+        "noticia": 1,
+        "editoria": "resultados",
+        "tela": "Premier League",
+        "destaque": "",
+        "imagens": [],
+        "imagem_prompt": "scoreboard",
+        "imagem_ia": "",
+        "fala": "Na Premier League: Brighton & Hove Albion quatro, Ipswich Town zero. Nottingham Forest dois, Everton um. Sunderland dois, Crystal Palace dois. Arsenal três, Manchester United dois.",
+        "placar": {
+          "competicao": "Premier League",
+          "liga": "eng.1",
+          "dia": "2026-12-20",
+          "jogos": [
+            {
+              "id": "401878739",
+              "liga": "eng.1",
+              "competicao": "Premier League",
+              "inicio": "2026-12-20T14:00:00.000Z",
+              "dia": "2026-12-20",
+              "estado": "post",
+              "situacao": "STATUS_FULL_TIME",
+              "detalhe": "Finalizado",
+              "adiado": false,
+              "final": true,
+              "mandante": "Brighton & Hove Albion",
+              "visitante": "Ipswich Town",
+              "gols_mandante": 4,
+              "gols_visitante": 0,
+              "penaltis": null
+            },
+            {
+              "id": "401879198",
+              "liga": "eng.1",
+              "competicao": "Premier League",
+              "inicio": "2026-12-20T14:00:00.000Z",
+              "dia": "2026-12-20",
+              "estado": "post",
+              "situacao": "STATUS_FULL_TIME",
+              "detalhe": "Finalizado",
+              "adiado": false,
+              "final": true,
+              "mandante": "Nottingham Forest",
+              "visitante": "Everton",
+              "gols_mandante": 2,
+              "gols_visitante": 1,
+              "penaltis": null
+            },
+            {
+              "id": "401878738",
+              "liga": "eng.1",
+              "competicao": "Premier League",
+              "inicio": "2026-12-20T14:00:00.000Z",
+              "dia": "2026-12-20",
+              "estado": "post",
+              "situacao": "STATUS_FULL_TIME",
+              "detalhe": "Finalizado",
+              "adiado": false,
+              "final": true,
+              "mandante": "Sunderland",
+              "visitante": "Crystal Palace",
+              "gols_mandante": 2,
+              "gols_visitante": 2,
+              "penaltis": null
+            },
+            {
+              "id": "401879204",
+              "liga": "eng.1",
+              "competicao": "Premier League",
+              "inicio": "2026-12-20T16:30:00.000Z",
+              "dia": "2026-12-20",
+              "estado": "post",
+              "situacao": "STATUS_FULL_TIME",
+              "detalhe": "Finalizado",
+              "adiado": false,
+              "final": true,
+              "mandante": "Arsenal",
+              "visitante": "Manchester United",
+              "gols_mandante": 3,
+              "gols_visitante": 2,
+              "penaltis": null
+            }
+          ]
+        }
+      },
+      {
+        "noticia": 2,
+        "editoria": "resultados",
+        "tela": "LaLiga",
+        "destaque": "",
+        "imagens": [],
+        "imagem_prompt": "scoreboard",
+        "imagem_ia": "",
+        "fala": "Na LaLiga: Rayo Vallecano três, Málaga dois. Celta de Vigo zero, Atlético de Madrid dois. Alavés dois, Elche zero. Getafe um, Levante zero. Deportivo La Coruña zero, Real Madrid três.",
+        "placar": {
+          "competicao": "LaLiga",
+          "liga": "esp.1",
+          "dia": "2026-12-20",
+          "jogos": [
+            {
+              "id": "401882759",
+              "liga": "esp.1",
+              "competicao": "LaLiga",
+              "inicio": "2026-12-20T13:00:00.000Z",
+              "dia": "2026-12-20",
+              "estado": "post",
+              "situacao": "STATUS_FULL_TIME",
+              "detalhe": "Finalizado",
+              "adiado": false,
+              "final": true,
+              "mandante": "Rayo Vallecano",
+              "visitante": "Málaga",
+              "gols_mandante": 3,
+              "gols_visitante": 2,
+              "penaltis": null
+            },
+            {
+              "id": "401882764",
+              "liga": "esp.1",
+              "competicao": "LaLiga",
+              "inicio": "2026-12-20T15:15:00.000Z",
+              "dia": "2026-12-20",
+              "estado": "post",
+              "situacao": "STATUS_FULL_TIME",
+              "detalhe": "Finalizado",
+              "adiado": false,
+              "final": true,
+              "mandante": "Celta de Vigo",
+              "visitante": "Atlético de Madrid",
+              "gols_mandante": 0,
+              "gols_visitante": 2,
+              "penaltis": null
+            },
+            {
+              "id": "401882766",
+              "liga": "esp.1",
+              "competicao": "LaLiga",
+              "inicio": "2026-12-20T17:30:00.000Z",
+              "dia": "2026-12-20",
+              "estado": "post",
+              "situacao": "STATUS_FULL_TIME",
+              "detalhe": "Finalizado",
+              "adiado": false,
+              "final": true,
+              "mandante": "Alavés",
+              "visitante": "Elche",
+              "gols_mandante": 2,
+              "gols_visitante": 0,
+              "penaltis": null
+            },
+            {
+              "id": "401882761",
+              "liga": "esp.1",
+              "competicao": "LaLiga",
+              "inicio": "2026-12-20T17:30:00.000Z",
+              "dia": "2026-12-20",
+              "estado": "post",
+              "situacao": "STATUS_FULL_TIME",
+              "detalhe": "Finalizado",
+              "adiado": false,
+              "final": true,
+              "mandante": "Getafe",
+              "visitante": "Levante",
+              "gols_mandante": 1,
+              "gols_visitante": 0,
+              "penaltis": null
+            },
+            {
+              "id": "401882763",
+              "liga": "esp.1",
+              "competicao": "LaLiga",
+              "inicio": "2026-12-20T20:00:00.000Z",
+              "dia": "2026-12-20",
+              "estado": "post",
+              "situacao": "STATUS_FULL_TIME",
+              "detalhe": "Finalizado",
+              "adiado": false,
+              "final": true,
+              "mandante": "Deportivo La Coruña",
+              "visitante": "Real Madrid",
+              "gols_mandante": 0,
+              "gols_visitante": 3,
+              "penaltis": null
+            }
+          ]
+        }
+      },
+      {
+        "noticia": 3,
+        "editoria": "resultados",
+        "tela": "Italiano",
+        "destaque": "",
+        "imagens": [],
+        "imagem_prompt": "scoreboard",
+        "imagem_ia": "",
+        "fala": "No Italiano: Fiorentina um, Bolonha três. Torino um, Cagliari zero. Venezia um, Monza dois. Genoa zero, Udinese dois. Atalanta dois, Napoli dois.",
+        "placar": {
+          "competicao": "Italiano",
+          "liga": "ita.1",
+          "dia": "2026-12-20",
+          "jogos": [
+            {
+              "id": "401874836",
+              "liga": "ita.1",
+              "competicao": "Italiano",
+              "inicio": "2026-12-20T11:30:00.000Z",
+              "dia": "2026-12-20",
+              "estado": "post",
+              "situacao": "STATUS_FULL_TIME",
+              "detalhe": "Finalizado",
+              "adiado": false,
+              "final": true,
+              "mandante": "Fiorentina",
+              "visitante": "Bolonha",
+              "gols_mandante": 1,
+              "gols_visitante": 3,
+              "penaltis": null
+            },
+            {
+              "id": "401874785",
+              "liga": "ita.1",
+              "competicao": "Italiano",
+              "inicio": "2026-12-20T14:00:00.000Z",
+              "dia": "2026-12-20",
+              "estado": "post",
+              "situacao": "STATUS_FULL_TIME",
+              "detalhe": "Finalizado",
+              "adiado": false,
+              "final": true,
+              "mandante": "Torino",
+              "visitante": "Cagliari",
+              "gols_mandante": 1,
+              "gols_visitante": 0,
+              "penaltis": null
+            },
+            {
+              "id": "401875118",
+              "liga": "ita.1",
+              "competicao": "Italiano",
+              "inicio": "2026-12-20T14:00:00.000Z",
+              "dia": "2026-12-20",
+              "estado": "post",
+              "situacao": "STATUS_FULL_TIME",
+              "detalhe": "Finalizado",
+              "adiado": false,
+              "final": true,
+              "mandante": "Venezia",
+              "visitante": "Monza",
+              "gols_mandante": 1,
+              "gols_visitante": 2,
+              "penaltis": null
+            },
+            {
+              "id": "401875045",
+              "liga": "ita.1",
+              "competicao": "Italiano",
+              "inicio": "2026-12-20T17:00:00.000Z",
+              "dia": "2026-12-20",
+              "estado": "post",
+              "situacao": "STATUS_FULL_TIME",
+              "detalhe": "Finalizado",
+              "adiado": false,
+              "final": true,
+              "mandante": "Genoa",
+              "visitante": "Udinese",
+              "gols_mandante": 0,
+              "gols_visitante": 2,
+              "penaltis": null
+            },
+            {
+              "id": "401874777",
+              "liga": "ita.1",
+              "competicao": "Italiano",
+              "inicio": "2026-12-20T19:45:00.000Z",
+              "dia": "2026-12-20",
+              "estado": "post",
+              "situacao": "STATUS_FULL_TIME",
+              "detalhe": "Finalizado",
+              "adiado": false,
+              "final": true,
+              "mandante": "Atalanta",
+              "visitante": "Napoli",
+              "gols_mandante": 2,
+              "gols_visitante": 2,
+              "penaltis": null
+            }
+          ]
+        }
+      },
+      {
+        "noticia": 4,
+        "editoria": "resultados",
+        "tela": "Alemão",
+        "destaque": "",
+        "imagens": [],
+        "imagem_prompt": "scoreboard",
+        "imagem_ia": "",
+        "fala": "No Alemão: Freiburg dois, VfB Stuttgart um. Union Berlin um, Hoffenheim cinco. Schalke dois, Borussia Monchengladbach um.",
+        "placar": {
+          "competicao": "Alemão",
+          "liga": "ger.1",
+          "dia": "2026-12-20",
+          "jogos": [
+            {
+              "id": "401884697",
+              "liga": "ger.1",
+              "competicao": "Alemão",
+              "inicio": "2026-12-20T14:30:00.000Z",
+              "dia": "2026-12-20",
+              "estado": "post",
+              "situacao": "STATUS_FULL_TIME",
+              "detalhe": "Finalizado",
+              "adiado": false,
+              "final": true,
+              "mandante": "Freiburg",
+              "visitante": "VfB Stuttgart",
+              "gols_mandante": 2,
+              "gols_visitante": 1,
+              "penaltis": null
+            },
+            {
+              "id": "401884694",
+              "liga": "ger.1",
+              "competicao": "Alemão",
+              "inicio": "2026-12-20T16:30:00.000Z",
+              "dia": "2026-12-20",
+              "estado": "post",
+              "situacao": "STATUS_FULL_TIME",
+              "detalhe": "Finalizado",
+              "adiado": false,
+              "final": true,
+              "mandante": "Union Berlin",
+              "visitante": "Hoffenheim",
+              "gols_mandante": 1,
+              "gols_visitante": 5,
+              "penaltis": null
+            },
+            {
+              "id": "401884693",
+              "liga": "ger.1",
+              "competicao": "Alemão",
+              "inicio": "2026-12-20T18:30:00.000Z",
+              "dia": "2026-12-20",
+              "estado": "post",
+              "situacao": "STATUS_FULL_TIME",
+              "detalhe": "Finalizado",
+              "adiado": false,
+              "final": true,
+              "mandante": "Schalke 04",
+              "visitante": "Borussia Monchengladbach",
+              "gols_mandante": 2,
+              "gols_visitante": 1,
+              "penaltis": null
+            }
+          ]
+        }
+      }
+    ],
+    "fechamento_fala": "Esses foram os placares de ontem. Ao meio-dia tem o giro da bola: segue o VARzeiro.",
+    "fechamento_tela": "Meio-dia tem *giro*",
+    "serie": "Placar de ontem",
+    "titulo": "Placar de ontem (20/12): Premier League, LaLiga, Italiano e mais | VARzeiro",
+    "descricao": "Os resultados de 20/12, competição por competição. Fonte: ESPN.",
+    "pergunta": "Qual resultado mais te surpreendeu? 👇",
+    "hashtags": [
+      "futebol",
+      "placar",
+      "PremierLeague",
+      "LaLiga"
+    ]
+  },
+  "duracao_estimada": 49,
+  "alertas": [],
+  "historico": [
+    {
+      "ts": "2026-12-21T10:20:15.269Z",
+      "acao": "criada (placar, espn)"
+    },
+    {
+      "ts": "2026-12-21T10:21:13.454Z",
+      "acao": "revisor (placar): aprovar"
+    },
+    {
+      "ts": "2026-12-21T10:21:14.041Z",
+      "acao": "aprovada"
+    },
+    {
+      "ts": "2026-12-21T10:21:14.041Z",
+      "acao": "aprovada pelo agente revisor"
+    }
+  ],
+  "revisor": {
+    "modo": "sozinho",
+    "problemas": [
+      "revisor: abertura: Abertura é uma lista de assuntos; comece pelo fato mais forte do giro."
+    ],
+    "conferencia": [],
+    "decisao": "aprovar",
+    "motivos": [],
+    "avisos": [
+      "a IA comentou (os placares conferem com a ESPN): revisor: abertura: Abertura é uma lista de assuntos; comece pelo fato mais forte do giro."
+    ],
+    "tentativas": 0,
+    "passos": [
+      "aprovar"
+    ],
+    "em": "2026-12-21T10:21:13.454Z"
+  },
+  "telegram_msg": 192,
+  "mensagens": [
+    192
+  ],
+  "aprovada_em": "2026-12-21T10:21:14.041Z",
+  "producao_pedida": "2026-12-21T10:21:14.041Z"
+}
