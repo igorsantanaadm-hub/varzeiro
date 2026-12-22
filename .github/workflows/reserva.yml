@@ -1,0 +1,73 @@
+name: Estoque de reserva
+
+# Uma vez por dia: se faltam vídeos no estoque (config.yml → reserva), faz UM vídeo que não envelhece (robo/atemporal.js).
+# Ele passa pela checagem e pelo editor e fica guardado; só sai se um horário do giro ficar vazio. Estoque completo: termina na hora.
+on:
+  schedule:
+    - cron: '47 17 * * *'    # 14h47 de Brasília: depois do giro do meio-dia e antes dos jogos
+  workflow_dispatch:
+
+permissions:
+  contents: write           # para salvar a pauta e o registro dos temas
+  actions: write            # para chamar a produção do vídeo
+
+concurrency:
+  group: giro-dados
+  cancel-in-progress: false
+
+jobs:
+  reserva:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - name: Baixar o código (sempre a versão mais nova, com os últimos cliques salvos)
+        uses: actions/checkout@v4
+        with:
+          ref: ${{ github.ref_name }}
+
+      - name: Preparar o Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+
+      - name: Recuperar as dependências guardadas (sem npm)
+        # 14/12/2026: o servidor do GitHub congelava nos passos que chamam o npm (ci/test) e a rodada ficava presa
+        # 30 min. node_modules vem do cache; sem cache, ferramentas/instalar.sh (curl, sem npm).
+        uses: actions/cache@v4
+        with:
+          path: node_modules
+          key: node-modules-${{ runner.os }}-node22-${{ hashFiles('package-lock.json') }}
+      - name: Instalar dependências
+        timeout-minutes: 5   # 11/12/2026: o GitHub às vezes trava aqui; sem isso a fila fica presa 30 min
+        run: bash ferramentas/instalar.sh || npm ci --no-audit --no-fund || npm install --no-audit --no-fund
+
+      - name: Testar as regras (se falhar, o robô não roda)
+        timeout-minutes: 5   # 11/12/2026: o GitHub às vezes trava aqui; sem isso a fila fica presa 30 min
+        run: node robo/teste.js
+
+      - name: Completar o estoque
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}              # reserva da IA (grátis): entra se o Gemini falhar
+          TAVILY_API_KEY: ${{ secrets.TAVILY_API_KEY }}
+          TELEGRAM_TOKEN: ${{ secrets.TELEGRAM_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}                # agente revisor: chamar a produção do vídeo
+        run: node robo/atemporal.js
+
+      - name: Salvar o giro e a memória
+        id: salvar
+        if: always()
+        run: |
+          git config user.name "robo-varzeiro"
+          git config user.email "robo-varzeiro@users.noreply.github.com"
+          git add pautas dados 2>/dev/null || true
+          # 20/12/2026: até 4 tentativas (outro robô pode ter salvo no meio; a rede do GitHub às vezes cai no push)
+          git diff --cached --quiet || (git commit -m "reserva: $(TZ=America/Sao_Paulo date +%d/%m\ %Hh%M)" && for i in 1 2 3 4; do git pull --rebase --autostash && git push && exit 0; git rebase --abort 2>/dev/null || true; sleep $((i * 5)); done; exit 1)
+
+      - name: Avisar no Telegram se não conseguiu salvar
+        if: failure() && steps.salvar.outcome == 'failure'
+        env:
+          TELEGRAM_TOKEN: ${{ secrets.TELEGRAM_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+        run: node robo/aviso.js "salvar no repositório (pautas)" "O robô trabalhou, mas não conseguiu gravar o resultado no GitHub (git push). Abra a aba Actions e veja o passo 'Salvar'."

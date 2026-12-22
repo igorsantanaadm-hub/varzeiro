@@ -202,9 +202,9 @@ async function pesquisar(consulta, cfg = {}, dominios) {
   USO.tavily += 1;
   const resp = await c.buscar('https://api.tavily.com/search', {
     method: 'POST', headers: { 'content-type': 'application/json', authorization: 'Bearer ' + c.segredo('TAVILY_API_KEY') },
-    body: JSON.stringify({ query: q, topic: 'news',
+    body: JSON.stringify({ query: q, topic: cfg.atemporal ? 'general' : 'news',   // estoque: sem limite de data
       // 02/12/2026: janela por start_date (AAAA-MM-DD), como no Jararaca v12.4: o 'days' saiu da documentação da Tavily
-      start_date: new Date(Date.now() - (cfg.dias_busca || 2) * 86400000).toISOString().slice(0, 10), search_depth: 'basic', max_results: 8,
+      ...(cfg.atemporal ? {} : { start_date: new Date(Date.now() - (cfg.dias_busca || 2) * 86400000).toISOString().slice(0, 10) }), search_depth: 'basic', max_results: 8,
       include_answer: false, include_raw_content: true, ...(dominios && dominios.length ? { include_domains: dominios } : {}) }),
   }, 90000);
   cotas.contar('tavily', 1, cotas.apelido('tavily', process.env.TAVILY_API_KEY));

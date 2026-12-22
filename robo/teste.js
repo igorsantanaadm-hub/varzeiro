@@ -1731,7 +1731,7 @@ import('../cloudflare/largada.mjs').then(L => {
   });
   return filmagemComDefeito();
 }).then(() => {
-  return testesConferencia();
+  return testesReserva().then(testesConferencia);
 }).then(() => {
   return testesModelos();
 }).then(() => {
@@ -1978,4 +1978,102 @@ async function testesBancos(ta) {
     c.buscar = buscarDeVerdade; ft.BANCOS.openverse = openverseDeVerdade; ft.BANCOS.wikimedia = wikiDeVerdade;
     fs.rmSync(pasta, { recursive: true, force: true });
   }
+}
+
+// ------------------------------------------------------------------ 🧯 estoque de reserva (22/12/2026: robo/reserva.js e robo/atemporal.js)
+async function testesReserva() {
+  const rsv = require('./reserva'), at = require('./atemporal'), P = require('./prompts'), pd = require('./producao'), pt = require('./pautas'), s = require('./servicos');
+  const cfg = c.lerConfig(), t = (n, f) => { f(); console.log('✅ reserva: ' + n); }, ta = async (n, f) => { await f(); console.log('✅ reserva: ' + n); };
+  const cfgA = r.cfgDoFormato(cfg, { formato: 'atemporal' });
+  const SLOT = '2026-12-22T15:30:00.000Z', agora = new Date('2026-12-22T17:05:00.000Z');
+  const nova = (id, x = {}) => Object.assign({ id, reserva: true, categoria: 'atemporal', status: 'video_aprovado', video: { duracao: 40 }, criada_em: '2026-12-20T10:00:00Z',
+    vence_em: '2027-02-01T10:00:00Z', edicao: { nome: 'reserva', texto: 'reserva', publicar_em: null, formato: 'atemporal' }, roteiro: { titulo: 'O tema', cenas: [] }, historico: [] }, x);
+  const velha = nova('V261219-9', { criada_em: '2026-12-19T10:00:00Z' });
+  const giro = x => Object.assign({ id: 'V261222-1', status: 'aprovada', edicao: { publicar_em: SLOT } }, x);
+
+  t('horário vazio usa a mais antiga; publicado, agendado ou fora da janela não usa', () => {
+    const plano = (pautas, quando = agora) => rsv.plano(cfg, pautas, quando);
+    assert.deepStrictEqual(plano([nova('V261220-9'), velha]).map(x => [x.slot, x.pauta.id]), [[SLOT, 'V261219-9']]);
+    assert.strictEqual(plano([velha, giro({ redes: { instagram: { quando: SLOT } } })]).length, 0, 'já saiu');
+    assert.strictEqual(plano([velha, giro({ agendado: agora.toISOString() })]).length, 0, 'está agendado');
+    assert.strictEqual(plano([velha, giro()]).length, 1, 'pauta parada sem vídeo não cobre o horário');
+    assert.strictEqual(plano([velha], new Date(Date.parse(SLOT) + 30 * 60000)).length, 0, 'cedo demais: a notícia ainda pode sair');
+    assert.strictEqual(plano([velha], new Date(Date.parse(SLOT) + 5 * 3600000)).length, 0, 'tarde demais');
+    assert.deepStrictEqual(plano([]), [{ slot: SLOT, pauta: null }], 'estoque vazio só fica no log');
+    assert.strictEqual(plano([nova('x', { vence_em: '2026-12-21T00:00:00Z' })])[0].pauta, null, 'vencida não sai');
+    assert.strictEqual(rsv.plano(Object.assign({}, cfg, { reserva: { ativo: false } }), [velha], agora).length, 0);
+  });
+  t('só os horários do giro contam, e o despertador é aceito pela Cloudflare', () => {
+    assert.strictEqual(rsv.horarios(cfg, agora).length, 1);
+    const d = rsv.despertadores(cfg, new Date('2026-12-22T06:00:00Z'));
+    assert.ok(d.length >= 1 && d.every(x => /^V\d{6}-\d+$/.test(x.id)), JSON.stringify(d));
+  });
+  t('estoque completo não pede mais; em produção também conta; usada vira post normal', () => {
+    assert.strictEqual(rsv.faltaReserva(cfg, [1, 2].map(i => nova('a' + i)), agora), true);
+    assert.strictEqual(rsv.faltaReserva(cfg, [1, 2, 3].map(i => nova('a' + i, { status: 'aprovada', video: null })), agora), false);
+    const p = rsv.usar(nova('a'), SLOT, agora);
+    assert.ok(!p.reserva && p.agendado === agora.toISOString() && p.edicao.publicar_em === SLOT && p.edicao.formato === 'atemporal');
+    assert.strictEqual(rsv.plano(cfg, [p, velha], agora).length, 0, 'a mesma falha não gasta duas reservas');
+  });
+  t('na produção a reserva fica por último, e o editor nunca a agenda sozinho', () => {
+    const base = { status: 'aprovada', video: null, vence_em: '2027-02-01T10:00:00Z' };
+    const fila = pd.filaDeProducao([nova('R', Object.assign({ aprovada_em: '2026-12-20T00:00:00Z' }, base)), Object.assign({ id: 'N', aprovada_em: '2026-12-22T00:00:00Z' }, base)], agora);
+    assert.deepStrictEqual(fila.map(p => p.id), ['N', 'R']);
+    assert.strictEqual(k.planoDoRevisor(nova('R', { revisor_agendar: agora.toISOString() }), cfg, agora), null);
+  });
+  t('temas: nunca usados primeiro; barrado espera 30 dias e usado 120', () => {
+    const T = [{ tema: 'a' }, { tema: 'b' }, { tema: 'c' }], reg = (tema, data, resultado) => ({ tema, data, resultado });
+    const ids = regs => at.escolherTemas(T, regs, agora).map(x => x.tema).join('');
+    assert.strictEqual(ids([]), 'abc');
+    assert.strictEqual(ids([reg('a', '2026-12-10T00:00:00Z', 'barrada')]), 'bc');
+    assert.strictEqual(ids([reg('a', '2026-11-10T00:00:00Z', 'barrada'), reg('b', '2026-11-10T00:00:00Z', 'aprovada')]), 'ca');
+    const todos = at.lerTemas();
+    assert.ok(todos.length >= 20 && new Set(todos.map(x => x.tema)).size === todos.length);
+    for (const x of todos) assert.ok(x.tema && x.busca && cfg.editorias.includes(x.editoria), 'tema com problema: ' + JSON.stringify(x));
+  });
+
+  const cenaIA = i => ({ fala: 'Esta é a parte de número ' + ['um', 'dois', 'três', 'quatro', 'cinco'][i] + ', com uma informação nova sobre o tema que todo mundo entende bem.',
+    tela: 'Parte *nova*', destaque: 'Regra', contexto: 'o que ela diz', imagens: ['old book'], imagem_ia: 'an old book on a table' });
+  const doIA = () => ({ gancho_fala: 'Quase ninguém sabe disso.', gancho_tela: 'A *origem*', partes: [0, 1, 2, 3, 4].map(cenaIA), titulo: 'O tema', descricao: 'Sobre o tema.', pergunta: 'Sabia?', hashtags: ['tema'] });
+  const noticias = [{ n: 1, manchete: 'O tema?', assunto: 'O tema?', editoria: cfg.editorias[0], fato: 'x', checagem: { afirmacoes: [] }, fontes: [{ titulo: 'x', trecho: 'y', dominio: 'a.com', url: 'https://a.com' }] }];
+  t('roteiro: 4 partes do mesmo tema, com nome próprio e despedida sem dia nem horário', () => {
+    const k2 = at.arrumarAtemporal(doIA(), noticias, cfgA);
+    assert.strictEqual(k2.cenas.length, 4); assert.strictEqual(k2.serie, 'Curiosidade da bola'); assert.ok(k2.cenas.every(x => x.noticia === 1));
+    assert.strictEqual(k2.fechamento_fala || k2.fechamento, r.SERIES.atemporal.fala);
+    assert.deepStrictEqual(r.travas(k2, noticias, cfgA).filter(a => /notícia\(s\)|não diz de qual|proibida/.test(a)), []);
+    k2.cenas[1].fala += ' Isso mudou este ano.'; 
+    assert.ok(r.travas(k2, noticias, cfgA).some(a => /palavra proibida \(envelhece/.test(a)));
+    assert.ok(!r.travas(k2, noticias, cfg).some(a => /envelhece/.test(a)), 'no giro normal "este ano" pode');
+    const leg = r.legendaRede({ id: 'x', categoria: 'atemporal', roteiro: k2, noticias });
+    assert.ok(/Neste vídeo/.test(leg) && !/Neste giro|Cada notícia/.test(leg), leg);
+  });
+  t('o que envelhece é barrado; data histórica não', () => {
+    for (const x of ['Hoje a taxa é outra', 'neste mês', 'em 2026', 'dois mil e vinte e seis', 'no ano passado', 'na semana que vem']) assert.ok(r.oQueEnvelhece([x]).length, x);
+    for (const x of ['em mil novecentos e setenta', 'em 1970', 'quarenta e cinco dias', 'todo ano', 'esta regra vale para todos']) assert.deepStrictEqual(r.oQueEnvelhece([x]), [], x);
+  });
+  t('a checagem do estoque só perde a exigência de ser recente', () => {
+    assert.ok(P.CHECAGEM.includes('e é de fato recente') && !P.CHECAGEM_ATEMPORAL.includes('e é de fato recente') && P.CHECAGEM_ATEMPORAL.includes('continua valendo'));
+    assert.strictEqual(cfg.atemporal, undefined, 'o giro normal não muda');
+    assert.strictEqual(r.cfgDoFormato(cfg, { edicao: { nome: 'x' } }).atemporal, undefined);
+  });
+  await ta('busca do estoque sem limite de data; a do giro continua só com notícia recente', async () => {
+    const antes = c.buscar, chave = process.env.TAVILY_API_KEY, corpos = []; process.env.TAVILY_API_KEY = 'x';
+    c.buscar = async (u, o) => { corpos.push(JSON.parse(o.body)); return { ok: true, status: 200, json: async () => ({ results: [] }), text: async () => '{}' }; };
+    try { await s.pesquisar('selic', cfgA); await s.pesquisar('selic', cfg); }
+    finally { c.buscar = antes; if (chave === undefined) delete process.env.TAVILY_API_KEY; else process.env.TAVILY_API_KEY = chave; }
+    assert.ok(corpos[0].topic === 'general' && !corpos[0].days && !corpos[0].start_date);
+    assert.ok(corpos[1].topic === 'news' && (corpos[1].days || corpos[1].start_date));
+  });
+  await ta('escrever usa o formato do estoque (também quando o editor manda refazer)', async () => {
+    const antes = s.gemini; let sistema = '';
+    s.gemini = async (_c, sis) => { sistema = sis; return doIA(); };
+    try { const k2 = await pt.escrever(cfg, noticias, { nome: 'reserva', publicar_em: null, formato: 'atemporal' }); assert.strictEqual(k2.cenas.length, 4); }
+    finally { s.gemini = antes; }
+    assert.ok(sistema === P.ROTEIRO_ATEMPORAL.replace(/\{MIN\}/g, 35).replace(/\{MAX\}/g, 75) && !/\{M/.test(sistema));
+  });
+  await ta('cliques: cobre o horário uma vez só, avisa e marca o despertador', async () => {
+    const avisos = [], salvas = [], marcados = [], m = { pautas: [velha, nova('V261220-9')], salvar: p => salvas.push(p.id), avisar: async x => avisos.push(x), buffer: async () => {}, marcar: async id => marcados.push(id) };
+    await k.cobrirHorarios(cfg, agora, m); await k.cobrirHorarios(cfg, agora, m);
+    assert.deepStrictEqual(salvas, ['V261219-9']); assert.ok(avisos.length === 1 && /sobraram: 1/.test(avisos[0]) && marcados.length);
+  });
 }

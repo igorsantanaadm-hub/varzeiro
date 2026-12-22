@@ -299,6 +299,7 @@ async function reconferir(cfg, pauta) {
 // ------------------------------------------------------------------ o agente da pauta
 // Revisa, corrige, corta e decide. Grava tudo em pauta.revisor (fica no histórico do giro).
 async function revisarPauta(cfg, pauta) {
+  cfg = r.cfgDoFormato(cfg, pauta);   // vídeo do estoque: 1 tema, duração própria
   const { refazerRoteiro } = require('./pautas');
   let tentativas = 0;
   const passos = [];

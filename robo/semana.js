@@ -52,7 +52,7 @@ const dentro = (p, agora, dias) => {
   const t = Date.parse(p.criada_em || '');
   return Number.isFinite(t) && t <= agora.getTime() && t >= agora.getTime() - dias * 86400000;
 };
-const ehGiro = p => !p.placar && (!(p.edicao || {}).tipo || p.edicao.tipo === 'giro');
+const ehGiro = p => !p.placar && p.categoria !== 'atemporal' && (!(p.edicao || {}).tipo || p.edicao.tipo === 'giro');
 
 // Giros da semana que foram ao ar, do mais antigo ao mais novo
 function girosDaSemana(pautas, agora = new Date(), dias = 7) {

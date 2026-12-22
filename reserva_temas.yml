@@ -1,0 +1,77 @@
+# 🧯 Temas do estoque de reserva (Curiosidade da bola) — pode acrescentar, trocar a ordem ou apagar pelo site do GitHub.
+# O robô pega o primeiro que ainda não usou. Escreva em forma de PERGUNTA e só o que não envelhece
+# (nada de valor de hoje, recorde ou quem ocupa um cargo). A resposta quem dá é a checagem, com 2 veículos ou fonte oficial.
+# busca = o que procurar (até umas 8 palavras) · editoria = uma das editorias do config.yml
+temas:
+  - tema: "De onde veio a ideia dos cartões amarelo e vermelho?"
+    busca: "origem cartão amarelo vermelho Ken Aston semáforo"
+    editoria: arbitragem
+  - tema: "Por que a Seleção Brasileira joga de amarelo?"
+    busca: "história camisa amarela seleção brasileira concurso Aldyr Schlee"
+    editoria: seleção
+  - tema: "Que cachorro encontrou a taça da Copa roubada?"
+    busca: "taça Jules Rimet roubada 1966 cachorro Pickles"
+    editoria: copas
+  - tema: "Por que se chama gol olímpico?"
+    busca: "origem do nome gol olímpico 1924"
+    editoria: futebol internacional
+  - tema: "Por que o futebol feminino já foi proibido no Brasil?"
+    busca: "futebol feminino proibido no Brasil decreto 1941 história"
+    editoria: seleção
+  - tema: "Quem inventou o pênalti?"
+    busca: "quem inventou o pênalti William McCrum história"
+    editoria: arbitragem
+  - tema: "O que foi o Maracanazo?"
+    busca: "Maracanazo 1950 história Uruguai Brasil"
+    editoria: copas
+  - tema: "Por que fazer três gols se chama hat-trick?"
+    busca: "origem do termo hat-trick futebol críquete"
+    editoria: futebol internacional
+  - tema: "O que foi a Guerra do Futebol?"
+    busca: "guerra do futebol 1969 Honduras El Salvador história"
+    editoria: futebol internacional
+  - tema: "Teve jogo de futebol no meio da Primeira Guerra?"
+    busca: "trégua de Natal 1914 futebol trincheiras"
+    editoria: futebol internacional
+  - tema: "De onde vem a palavra gandula?"
+    busca: "origem da palavra gandula Bernardo Gandulla"
+    editoria: Brasileirão
+  - tema: "Quando as substituições passaram a valer na Copa?"
+    busca: "primeira substituição Copa do Mundo 1970 história"
+    editoria: copas
+  - tema: "Como nasceu a disputa por pênaltis?"
+    busca: "história origem disputa por pênaltis substituiu moeda sorteio"
+    editoria: arbitragem
+  - tema: "Por que uma partida tem 90 minutos?"
+    busca: "por que o futebol tem 90 minutos origem história"
+    editoria: futebol internacional
+  - tema: "O que era o gol de ouro?"
+    busca: "o que era gol de ouro regra por que acabou"
+    editoria: arbitragem
+  - tema: "Quem trouxe o futebol para o Brasil?"
+    busca: "Charles Miller origem do futebol no Brasil história"
+    editoria: Brasileirão
+  - tema: "Por que a bola da Copa ficou preta e branca?"
+    busca: "bola Telstar 1970 preta e branca televisão história"
+    editoria: copas
+  - tema: "Quem criou o gol de bicicleta?"
+    busca: "origem gol de bicicleta Leônidas da Silva Chile chilena"
+    editoria: futebol internacional
+  - tema: "Por que não teve Copa do Mundo em 1942 e 1946?"
+    busca: "por que não houve Copa do Mundo 1942 1946"
+    editoria: copas
+  - tema: "Desde quando as camisas têm número?"
+    busca: "quando surgiram números nas camisas de futebol história"
+    editoria: futebol internacional
+  - tema: "O que foi a Batalha de Santiago?"
+    busca: "Batalha de Santiago Copa 1962 Chile Itália"
+    editoria: copas
+  - tema: "Desde quando o goleiro só usa a mão dentro da área?"
+    busca: "regra goleiro mão na área 1912 história"
+    editoria: arbitragem
+  - tema: "Como o impedimento mudou o futebol?"
+    busca: "história da regra do impedimento 1925 mudança"
+    editoria: arbitragem
+  - tema: "Por que um time tem 11 jogadores?"
+    busca: "por que time de futebol tem 11 jogadores origem"
+    editoria: futebol internacional

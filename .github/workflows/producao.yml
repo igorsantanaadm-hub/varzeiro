@@ -125,7 +125,7 @@ jobs:
         with:
           name: video-${{ env.VIDEO_ID }}
           path: ${{ env.VIDEO_MP4 }}
-          retention-days: 7
+          retention-days: ${{ env.VIDEO_DIAS || 7 }}   # reserva: 50 dias
           if-no-files-found: warn
 
       - name: Salvar a pauta e o registro do vídeo
