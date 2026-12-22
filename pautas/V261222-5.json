@@ -1,7 +1,7 @@
 {
   "id": "V261222-5",
   "criada_em": "2026-12-22T18:53:11.434Z",
-  "status": "video_aprovado",
+  "status": "com_video",
   "categoria": "atemporal",
   "reserva": true,
   "edicao": {
@@ -947,7 +947,7 @@
         "contexto": "Tempo de duração da proibição legal.",
         "imagens": [
           "soccer referee whistle",
-          "vintage leather soccer ball"
+          "soccer ball in goal net"
         ],
         "imagem_ia": "A shiny metal referee whistle lying on the turf next to a soccer ball.",
         "noticia": 1,
@@ -1000,6 +1000,10 @@
     {
       "ts": "2026-12-22T19:48:55.038Z",
       "acao": "vídeo aprovado pelo agente revisor"
+    },
+    {
+      "ts": "2026-12-22T21:02:35.408Z",
+      "acao": "refazer vídeo a pedido do Igor (bola dourada com texto religioso)"
     }
   ],
   "revisor": {
@@ -1022,7 +1026,7 @@
   },
   "versao": 3,
   "aprovada_em": "2026-12-22T18:53:11.434Z",
-  "producao_pedida": "2026-12-22T18:53:11.434Z",
+  "producao_pedida": "2026-12-22T21:02:35.408Z",
   "video": {
     "produzido_em": "2026-12-22T19:48:55.031Z",
     "duracao": 50.458333,
@@ -1155,5 +1159,8 @@
   "mensagens": [
     227
   ],
-  "revisor_agendar": "2026-12-22T19:48:55.038Z"
+  "revisor_agendar": "2026-12-22T19:48:55.038Z",
+  "imagens_recusadas": [
+    "openverse:85862c31-2c58-45c2-a9be-629d5430e020"
+  ]
 }
