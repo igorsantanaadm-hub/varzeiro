@@ -255,6 +255,18 @@
     {
       "ts": "2026-12-22T10:23:06.918Z",
       "acao": "vídeo aprovado pelo agente revisor"
+    },
+    {
+      "ts": "2026-12-22T10:23:28.541Z",
+      "acao": "agendado para 2026-12-22T11:00:00.000Z"
+    },
+    {
+      "ts": "2026-12-22T10:23:31.140Z",
+      "acao": "youtube agendado pelo Buffer"
+    },
+    {
+      "ts": "2026-12-22T10:23:31.822Z",
+      "acao": "tiktok agendado pelo Buffer"
     }
   ],
   "revisor": {
@@ -313,5 +325,19 @@
     "creditos": [],
     "aprovado_em": "2026-12-22T10:23:06.917Z"
   },
-  "revisor_agendar": "2026-12-22T10:23:06.918Z"
+  "agendado": "2026-12-22T11:00:00.000Z",
+  "buffer_auto": {
+    "youtube": {
+      "id": "6b2a4fa3291f9aacef5cdb00",
+      "quando": "2026-12-22T11:00:00.000Z",
+      "conta": "Varzeiro",
+      "criado_em": "2026-12-22T10:23:31.140Z"
+    },
+    "tiktok": {
+      "id": "6b2a4fa383c0b5e7d6babd47",
+      "quando": "2026-12-22T11:00:00.000Z",
+      "conta": "canal.varzeiro",
+      "criado_em": "2026-12-22T10:23:31.822Z"
+    }
+  }
 }
