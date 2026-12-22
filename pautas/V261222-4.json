@@ -1,0 +1,762 @@
+{
+  "id": "V261222-4",
+  "criada_em": "2026-12-22T13:53:36.257Z",
+  "status": "aprovada",
+  "categoria": "atemporal",
+  "reserva": true,
+  "edicao": {
+    "nome": "reserva",
+    "texto": "reserva",
+    "publicar_em": null,
+    "formato": "atemporal"
+  },
+  "vence_em": "2027-02-05T13:53:36.257Z",
+  "tema": "Que cachorro encontrou a taça da Copa roubada?",
+  "noticias": [
+    {
+      "manchete": "Que cachorro encontrou a taça da Copa roubada?",
+      "veiculo": "clicrbs.com.br",
+      "link": "https://atl.clicrbs.com.br/comportamento/em-alta/noticia/2026/06/15-curiosidades-sobre-a-copa-do-mundo-que-vao-deixar-qualquer-conversa-de-jogo-mais-interessante-cmqjwb99401ow012tvrnv3g2v.html",
+      "assunto": "taça Jules Rimet roubada 1966 cachorro Pickles",
+      "editoria": "copas",
+      "nota": 10,
+      "violencia": false,
+      "checagem": {
+        "afirmacoes": [
+          {
+            "texto": "A Taça Jules Rimet foi encontrada em 1966 por um cachorro chamado Pickles durante um passeio com seu dono.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2,
+              3,
+              4,
+              5
+            ],
+            "independentes": 5,
+            "oficial": false,
+            "veiculos": [
+              "clicrbs.com.br",
+              "aquiesportes.com.br",
+              "atarde.com.br",
+              "semanariotransmontano.com",
+              "Estadão"
+            ],
+            "reconhecidos": 2
+          },
+          {
+            "texto": "O troféu havia sido roubado meses antes do início da Copa do Mundo de 1966, durante uma exposição em Londres.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              4,
+              5
+            ],
+            "independentes": 3,
+            "oficial": false,
+            "veiculos": [
+              "clicrbs.com.br",
+              "semanariotransmontano.com",
+              "Estadão"
+            ],
+            "reconhecidos": 2
+          },
+          {
+            "texto": "A taça foi localizada embrulhada em papéis de jornal em um arbusto ou jardim em Londres.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              4,
+              5
+            ],
+            "independentes": 2,
+            "oficial": false,
+            "veiculos": [
+              "semanariotransmontano.com",
+              "Estadão"
+            ],
+            "reconhecidos": 1
+          },
+          {
+            "texto": "O cachorro Pickles virou celebridade após o episódio, ganhando prêmio e participando de programas de TV.",
+            "status": "FONTE ÚNICA",
+            "fontes": [
+              1
+            ],
+            "independentes": 1,
+            "oficial": false,
+            "veiculos": [
+              "clicrbs.com.br"
+            ],
+            "reconhecidos": 1
+          },
+          {
+            "texto": "A Taça Jules Rimet também foi roubada em 1983 da sede da CBF, no Rio de Janeiro, e nunca mais foi recuperada.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              5
+            ],
+            "independentes": 2,
+            "oficial": false,
+            "veiculos": [
+              "clicrbs.com.br",
+              "Estadão"
+            ],
+            "reconhecidos": 2
+          }
+        ],
+        "fato_central": "A Taça Jules Rimet roubada em 1966 foi encontrada por um cachorro chamado Pickles, que a localizou embrulhada em jornais em um arbusto em Londres.",
+        "ressalvas": "",
+        "lados": "",
+        "data_do_fato": "março de 1966",
+        "veredito": "PASSA",
+        "motivo": "O fato central sobre o cachorro Pickles encontrar a taça Jules Rimet em 1966 é amplamente confirmado pelas matérias.",
+        "ajustes": []
+      },
+      "fontes": [
+        {
+          "n": 1,
+          "titulo": "15 curiosidades sobre a Copa do Mundo para os amantes de futebol",
+          "url": "https://atl.clicrbs.com.br/comportamento/em-alta/noticia/2026/06/15-curiosidades-sobre-a-copa-do-mundo-que-vao-deixar-qualquer-conversa-de-jogo-mais-interessante-cmqjwb99401ow012tvrnv3g2v.html",
+          "dominio": "atl.clicrbs.com.br",
+          "data": "",
+          "trecho": "2. Um cachorro já salvou a Copa do Mundo Em 1966, poucos meses antes do início do Mundial na Inglaterra, a Taça Jules Rimet foi roubada durante uma exposição em Londres. O troféu desapareceu por sete dias até ser encontrado por um cachorro chamado Pickles, que farejava a região durante um passeio com seu dono. O animal virou celebridade no país, ganhou prêmio e até participou de programas de TV após ajudar a recuperar o símbolo mais importante do futebol mundial. [...] 6. A taça da Copa já foi roubada duas vezes A primeira aconteceu em Londres, em 1966. O troféu foi encontrado por um cachorro chamado Pickles durante um passeio, como já te contamos. Já em 1983, a Taça Jules Rimet desapareceu da sede da CBF e nunca mais foi recuperada. 7. O primeiro campeão foi o Uruguai A estreia da Copa do Mundo aconteceu em 1930, com apenas 13 seleções. Na final, os donos da casa derrotaram a Argentina ",
+          "completo": "A Copa do Mundo de 2026 já está movimentando torcedores nos Estados Unidos, México e Canadá. Enquanto a disputa pelo título domina as conversas, existe um universo de fatos curiosos que ajuda a explicar por que o torneio é um dos maiores eventos do planeta. Entre recordes improváveis, personagens inesperados e momentos que mudaram a história do futebol, a ATL reuniu 15 curiosidades sobre a Copa do Mundo para você entrar ainda mais no clima do Mundial. 1. A Copa de 2026 é a maior de todas Pela primeira vez, 48 seleções participam do torneio. O aumento em relação às antigas 32 equipes fez a competição chegar à marca de 104 partidas, um recorde na história dos Mundiais. FIFA/Fotos Públicas 2. Um cachorro já salvou a Copa do Mundo Em 1966, poucos meses antes do início do Mundial na Inglaterra, a Taça Jules Rimet foi roubada durante uma exposição em Londres. O troféu desapareceu por sete dias até ser encontrado por um cachorro chamado Pickles, que farejava a região durante um passeio com seu dono. O animal virou celebridade no país, ganhou prêmio e até participou de programas de TV após ajudar a recuperar o símbolo mais importante do futebol mundial. A taça foi o primeiro troféu oficial da Copa do Mundo, e junto a ela foi estipulada uma regra de que primeira seleção que vencesse três Copas do Mundo ficaria com o troféu em definitivo, feito alcançado pelo Brasil em 1970. Reprodução 3. O México entrou para a história Com a edição de 2026, o país se tornou o primeiro a receber uma Copa masculina pela terceira vez. As outras foram em 1970 e 1986, dois torneios que marcaram gerações de fãs de futebol. 4. O Estádio Azteca alcançou um feito único Nenhum outro estádio recebeu jogos em três Copas diferentes. O lendário palco da Cidade do México já foi cenário de conquistas de Pelé e Maradona e agora volta a fazer parte da história do torneio. 5. O Brasil nunca ficou de fora Entre todas as seleções do planeta, apenas uma participou de todas as edições da Copa do Mundo: o Brasil. A equipe também segue como a maior campeã da competição, com cinco títulos. Marcelo Camargo/Agência Brasil 6. A taça da Copa já foi roubada duas vezes A primeira aconteceu em Londres, em 1966. O troféu foi encontrado por um cachorro chamado Pickles durante um passeio, como já te contamos. Já em 1983, a Taça Jules Rimet desapareceu da sede da CBF e nunca mais foi recuperada. 7. O primeiro campeão foi o Uruguai A estreia da Copa do Mundo aconteceu em 1930, com apenas 13 seleções. Na final, os donos da casa derrotaram a Argentina e levantaram a primeira taça da história. 8. A maior goleada não envolve o famoso 7 a 1 O placar mais elástico de um Mundial aconteceu em 1982. A Hungria venceu El Salvador por 10 a 1, resultado que continua imbatível mais de quatro décadas depois. 9. O jogo com mais gols teve 12 bolas na rede Suíça e Áustria protagonizaram uma partida histórica na Copa de 1954. O confronto terminou em 7 a 5 e segue como o duelo mais movimentado da competição. 10. Pelé continua dono de um recorde impressionante O Rei do Futebol é o jogador mais jovem a marcar um gol em Copas. Ele tinha apenas 17 anos quando balançou as redes no Mundial de 1958. 11. Um francês marcou 13 gols em uma única edição O atacante Just Fontaine fez algo que parece impossível nos dias atuais. Na Copa de 1958, ele anotou 13 gols em apenas seis partidas e segue como recordista em uma única edição. 12. Um polvo previu resultados da Copa Durante o Mundial de 2010, na África do Sul, um polvo chamado Paul virou fenômeno mundial ao acertar os resultados dos jogos da Alemanha e até a seleção campeã do torneio. Antes das partidas, ele escolhia entre caixas com as bandeiras das equipes. O índice de acertos chamou tanta atenção que o animal se tornou uma das figuras mais comentadas daquela Copa. Reprodução 13. A primeira Copa transmitida em cores foi em 1970 Muita gente associa aquela seleção brasileira tricampeã às imagens coloridas que marcaram época. O Mundial do México foi o primeiro exibido dessa forma para grande parte do mundo. 14. O gol mais rápido saiu antes de muita gente sentar no sofá Na disputa pelo terceiro lugar da Copa de 2002, o turco Hakan Şükür marcou contra a Coreia do Sul com apenas 11 segundos de jogo. 15. A tecnologia virou protagonista no futebol A bola oficial da Copa de 2026 conta com sensores capazes de enviar dados em tempo real para auxiliar o VAR. Cada toque gera informações que ajudam a analisar lances com mais precisão. A Copa guarda histórias que sobrevivem ao apito final Títulos, gols e campeões fazem parte da memória coletiva do futebol, mas são essas curiosidades que ajudam a transformar a Copa do Mundo em um evento que atravessa gerações. Entre recordes improváveis, personagens inesperados e novas tecnologias, cada edição acrescenta mais um capítulo a uma história que começou em 1930 e continua sendo escrita em 2026. Meta description: Conheça 15 curiosidades sobre a Copa do Mundo, incluindo recordes históricos, histórias inusitadas e fatos mar",
+          "manchete": false
+        },
+        {
+          "n": 2,
+          "titulo": "Curiosidades da Copa do Mundo: 20 Recordes e Fatos",
+          "url": "https://aquiesportes.com.br/futebol/copa-2026/copa-recordes-e-curiosidades",
+          "dominio": "aquiesportes.com.br",
+          "data": "",
+          "trecho": "20 recordes e curiosidades da Copa do Mundo em destaque: Hungria 10×1 El Salvador (1982) é a maior goleada da história; Miroslav Klose é o maior artilheiro (16 gols); Just Fontaine tem o recorde numa única edição (13 gols em 1958); Pelé foi o campeão mais jovem (17 anos, 1958); Brasil é o único país presente em todas as 22 edições; México será o 1º país a sediar 3 Copas (1970, 1986, 2026); e o cão Pickles achou a Jules Rimet roubada em 1966. [...] Curiosidades da Copa do Mundo Sobre o Troféu Você sabia? A Taça Jules Rimet roubada em 1966 foi encontrada por um cão chamado Pickles! Após o roubo durante uma exposição pública em Londres (4 meses antes da Copa), Pickles farejou um pacote embrulhado em jornal embaixo de uma cerca em Beulah Hill (sul de Londres). O cão e seu dono ficaram famosos no mundo todo — Pickles recebeu medalha de prata e ano de comida grátis.",
+          "completo": "20 recordes e curiosidades da Copa do Mundo em destaque: Hungria 10×1 El Salvador (1982) é a maior goleada da história; Miroslav Klose é o maior artilheiro (16 gols); Just Fontaine tem o recorde numa única edição (13 gols em 1958); Pelé foi o campeão mais jovem (17 anos, 1958); Brasil é o único país presente em todas as 22 edições; México será o 1º país a sediar 3 Copas (1970, 1986, 2026); e o cão Pickles achou a Jules Rimet roubada em 1966. A Copa do Mundo é o maior evento do futebol mundial, organizado pela FIFA a cada quatro anos. A primeira edição foi em 1930, no Uruguai, com 13 seleções. Desde então, o torneio acumula recordes e curiosidades da Copa do Mundo que surpreendem até os fãs mais antigos — desde o cão Pickles encontrando a Jules Rimet roubada até o gol mais rápido da história (11 segundos, de Hakan Şükür em 2002). Neste artigo, você descobrirá dados sobre número de participantes, países-sede, artilheiros, troféu e as principais mudanças para 2026. Mais informações em Olympics.com e Wikipedia . Índice Quantas Seleções Participam da Copa do Mundo? A Copa do Mundo já teve diferentes números de participantes ao longo da história. Em 1930, eram 13 seleções. De 1934 a 1978, o número variou entre 13 e 16 (1950 teve apenas 13 devido a desistências). De 1982 a 1994, foram 24 equipes. De 1998 a 2022, o torneio contou com 32 seleções. Em 2026, serão 48 seleções — a maior expansão da história. O aumento para 48 times foi anunciado em 2017 pelo presidente da FIFA, Gianni Infantino. A medida visa dar mais oportunidades a países de todos os continentes — pela primeira vez todas as 6 confederações têm vaga garantida na fase final. Em 2026, serão 104 jogos no total, contra 64 das edições anteriores (+62,5%). A distribuição de vagas por continente em 2026 é: UEFA (Europa) 16, CAF (África) 9, AFC (Ásia) 8, CONMEBOL (América do Sul) 6, CONCACAF (América do Norte/Central/Caribe) 6 (incluindo os 3 anfitriões), OFC (Oceania) 1 e mais 2 vagas via repescagem intercontinental. Evolução das Copas do Mundo (1930-2026) A Copa do Mundo cresceu progressivamente desde 1930. A tabela abaixo mostra a evolução do número de seleções, jogos e total de gols nas principais edições marcantes: Ano Sede Seleções Jogos Total de Gols --- --- --- --- --- 1930 Uruguai 13 18 70 1950 Brasil 13 22 88 1954 Suíça 16 26 140 1958 Suécia 16 35 126 1982 Espanha 24 52 146 1998 França 32 64 171 2014 Brasil 32 64 171 2022 Catar 32 64 172 (recorde) 2026 EUA/MEX/CAN 48 104 a definir Qual País Já Sediou Mais Copas do Mundo? O México será o primeiro país do mundo a sediar três edições da Copa do Mundo: 1970, 1986 e 2026 — feito inédito na história. Até agora, o recorde era compartilhado com Itália, França e Alemanha, que sediaram duas vezes cada. O México também é o único país a sediar duas finais de Copa (1970 e 1986, ambas no Estádio Azteca). Em 2026, a Copa será disputada em três países pela primeira vez : Estados Unidos, Canadá e México — superando o modelo co-anfitrião de Japão/Coreia em 2002. Serão 16 cidades-sede: 11 nos EUA, 3 no México e 2 no Canadá. O jogo de abertura será no Estádio Azteca, na Cidade do México (México x África do Sul, 11/06 às 16h Brasília), e a final no MetLife Stadium, em Nova York/Nova Jersey (19/07). Os Estados Unidos já sediaram a Copa em 1994, e o Canadá será sede pela primeira vez. A edição de 2026 terá 39 dias de duração, de 11 de junho a 19 de julho, contra 29 dias do Catar em 2022 — também recorde de extensão. Recordes de Gols: Quem São os Maiores Artilheiros? O maior artilheiro da história da Copa do Mundo é o alemão Miroslav Klose , com 16 gols em quatro edições (2002, 2006, 2010 e 2014). Ele superou o brasileiro Ronaldo Fenômeno , que tem 15 gols. O alemão Gerd Müller tem 14, e o francês Just Fontaine tem 13. O recorde de gols em uma única edição é de Just Fontaine, com 13 gols em 1958 — média impressionante de 2,17 gols por jogo (em 6 partidas), recorde absoluto provavelmente inalcançável. Na era moderna, o maior artilheiro em uma Copa foi o brasileiro Ronaldo, com 8 gols em 2002. O húngaro Sándor Kocsis marcou 11 em 1954. O jogador mais jovem a marcar em uma Copa foi o brasileiro Pelé , com 17 anos e 239 dias, em 1958 (na vitória 7×3 sobre a França nas semifinais). O mais velho a marcar foi o camaronês Roger Milla , com 42 anos e 39 dias, em 1994 (contra a Rússia). Tabela de Recordes em Destaque Os principais recordes da Copa do Mundo em uma tabela organizada por categoria: Categoria Recorde Detentor Ano --- --- --- --- Maior artilheiro histórico 16 gols Miroslav Klose (Alemanha) 2002-2014 Mais gols em uma edição 13 gols em 6 jogos Just Fontaine (França) 1958 Campeão mais jovem 17 anos Pelé (Brasil) 1958 Jogador mais velho a marcar 42 anos e 39 dias Roger Milla (Camarões) 1994 Gol mais rápido 11 segundos Hakan Şükür (Turquia) 2002 (3º lugar) Maior goleada Hungria 10×1 El Salvador Hungria 1982 Maior público em uma partida ~200.000 pessoas Brasil x Uruguai (Maracanã) 1950 Mais gols numa edição 172 gols em 64 jogo",
+          "manchete": false
+        },
+        {
+          "n": 3,
+          "titulo": "Assassinato, casamento e roubo: 25 curiosidades das Copas do Mundo",
+          "url": "https://atarde.com.br/copa-do-mundo/assassinato-casamento-e-roubo-25-curiosidades-das-copas-do-mundo-1388105",
+          "dominio": "atarde.com.br",
+          "data": "",
+          "trecho": "Assassinato, casamento e roubo: 25 curiosidades das Copas do Mundo Curiosidades das Copas do Mundo 6. Um cachorro encontrou a Taça da Copa roubada A Taça Jules Rimet desapareceu em 1966, meses antes da Copa da Inglaterra após ser roubada durante uma exposição em Londres. A polícia não conseguia localizar a taça até que um cachorro chamado Pickles encontrou o objeto enrolado em jornais, escondido em um jardim. O animal virou celebridade nacional, apareceu na televisão, recebeu medalhas, participou de eventos oficiais e virou símbolo da Copa do Mundo daquele ano.",
+          "completo": "Menu ![Rádio OUÇA A RÁDIO](https://atardefm.com.br/) Rádio Pesquisa ![Logo A TARDE](/) ![Ícone CLUBE A TARDE](https://clube.atarde.com.br/) ASSINE icon Salvos Pesquisa Busca interna do iBahia Menu HOME COPA DO MUNDO COPA A TARDE Assassinato, casamento e roubo: 25 curiosidades das Copas do Mundo Entre troféus encontrados por cachorros e seleção desistindo por querer jogar descalça, os cem anos ![Marina Branco](/autor/29/marina-branco) Por Marina Branco Atualizada em OUÇA COMPARTILHE ![Compartilhar no Whatsapp](https://api.whatsapp.com/send?text=A%20TARDE%3A%20https%3A%2F%2Fatarde.com.br%2Fcopa-do-mundo%2Fassassinato-casamento-e-roubo-25-curiosidades-das-copas-do-mundo-1388105) ![Compartilhar no Facebook](https://www.facebook.com/sharer.php?u=https%3A%2F%2Fatarde.com.br%2F %2F1388105) ![](https://twitter.com/intent/tweet?text=Assassinato%2C%20casamento%20e%20roubo%3A%2025%20curiosidades%20das%20Copas%20do%20Mundo&url=%0D%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20https%3A%2F%2Fatarde.com.br%2F %2F1388105%0D%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20) ![Compartilhar no Email](/cdn-cgi/l/email-protection 8eb1fdfbece4ebedfab3cfaedacfdccacbb4aecffdfdeffdfde7e0effae1a2aeedeffdefe3ebe0fae1aeebaefce1fbece1b4aebcbbaeedfbfce7e1fde7eaefeaebfdaeeaeffdaecde1feeffdaeeae1aec3fbe0eae1a8ece1eaf7b3e6fafafefdb4a1a1effaeffceaeba0ede1e3a0ecfca1d1a1bfbdb6b6bfbebb \"Compartilhar no E-mail\") Siga o A TARDE no Google ![Google icon](https://profile.google.com/cp/CgsvZy8xMjFsMHhwbQ?pf=1) Nos adicione às suas fontes preferidas ![Favorite icon](https://www.google.com/preferences/source?q=atarde.com.br) Taça da Copa do Mundo - Foto: Divulgação I Fifa A Copa do Mundo não é feita só de títulos, gols e finais épicas. Em quase 100 anos de torneio, o Mundial acumulou histórias absurdas, episódios políticos, lendas urbanas, tragédias, confusões diplomáticas e acontecimentos tão improváveis que parecem roteiro de filme. Nas Copas, as torcidas já testemunharam troféu roubado e encontrado por um cachorro, gol contra virando assassinato, jogador marcando gol sem chuteira, brasileiro casando durante o jogo seleção desistindo porque não podia jogar descalça, príncipe invadindo o gramado, terremoto ameaçando cancelar uma Copa e até um polvo \"prevendo\" resultados. Tudo sobre Copa do mundo em primeira mão! ![Compartilhar no Whatsapp Entre no canal do WhatsApp.](https://whatsapp.com/channel/0029Va5p1Fx8V0tiGjOMVH0C) Curiosidades das Copas do Mundo 1. A final de duas bolas A final da primeira Copa do Mundo, em 1930, começou antes mesmo do apito inicial envolvida em discussão, quando Uruguai e Argentina não chegaram a um acordo sobre qual bola seria utilizada na decisão. Os argentinos defendiam uma bola menor e mais leve. Os uruguaios queriam um modelo diferente, considerado mais pesado. A solução foi quase diplomática: primeiro tempo com bola argentina, segundo tempo com bola uruguaia. No final das contas, os times provaram que a briga valia a pena. A Argentina foi para o intervalo vencendo por 2 a 1, e depois da troca de bola, o Uruguai virou para 4 a 2 e conquistou o primeiro título mundial da história. 2. Árbitro brasileiro encerrou um jogo seis minutos antes do fim Na Copa de 1930, o árbitro brasileiro Gilberto de Almeida Rego protagonizou uma das maiores confusões da história dos Mundiais. Durante Argentina x França, ele recebeu orientação errada do cronometrista e encerrou a partida faltando seis minutos para o tempo regulamentar. Os argentinos comemoraram, foram para o vestiário e alguns jogadores chegaram até a tomar banho, e só depois perceberam o erro. Após cerca de meia hora de discussão, os atletas precisaram voltar ao campo para jogar os minutos restantes. 3. Índia desistiu da Copa porque os jogadores queriam atuar descalços A Copa de 1950 quase teve a participação da Índia, mas a seleção acabou desistindo do torneio em uma situação inacreditável. Na época, muitos atletas indianos tinham o costume de jogar descalços, algo relativamente comum no futebol local. Quando a FIFA informou que o uso de chuteiras seria obrigatório, a federação indiana preferiu abandonar a competição, e o episódio virou uma das histórias mais famosas das primeiras Copas. 4. O \"Maracanazo\" teve quase 200 mil pessoas no estádio O público oficial registrado no Maracanã para a final entre Brasil e Uruguai foi superior a 173 mil pessoas, mas estimativas apontam quase 200 mil torcedores presentes. É, até hoje, o maior público da história do futebol. O silêncio após o gol de Ghiggia virou um dos momentos mais simbólicos da história esportiva brasileira, e há relatos de pessoas chorando nas arquibancadas, desmaiando nas ruas e até entrando em estado de choque após a derrota. Maracanazo - Foto: Museu do Futebol 5. Copa de 1962 quase foi cancelada por causa de um terremoto Dois anos antes da Copa do Chile, disputada em 1962, o país sofreu um dos terremotos m",
+          "manchete": false
+        },
+        {
+          "n": 4,
+          "titulo": "Mundial de 1966: Eusébio, Pickles e o golo fantasma",
+          "url": "https://www.semanariotransmontano.com/4656-mundial-de-1966-lagrimas-de-eusebio-o-cao-que-achou-o-trofeu-e-o-regresso-do-futebol-a-casa",
+          "dominio": "semanariotransmontano.com",
+          "data": "",
+          "trecho": "Mundial de 1966: lágrimas de Eusébio, o cão que achou o troféu e o regresso do futebol a casa O Mundial de 1966 ficou marcado por páginas que cruzaram história, surpresa e emoção: a Inglaterra conquistou o único título mundial do seu palmarés, Eusébio assinou uma campanha goleadora inesquecível, e fora de campo um cão chamado Pickles acabou por recuperar a Taça Jules Rimet. Décadas depois, aquele torneio continua a ser lembrado por golos, reviravoltas e polémicas que alimentam conversas até hoje. [...] Pickles e a Taça Jules Rimet Antes do arranque do torneio houve outro episódio que correu as páginas dos jornais: a Taça Jules Rimet foi roubada de uma vitrina no Central Hall de Westminster. A taça acabou por ser recuperada graças a um cão, o Pickles, que a encontrou enrolada em jornal num arbusto em Londres. O episódio passou a integrar a mitologia do Mundial.",
+          "completo": "Saltar para o conteúdo ![Semanário Transmontano](https://www.semanariotransmontano.com/ \"Semanário Transmontano\") Mundial de 1966: lágrimas de Eusébio, o cão que achou o troféu e o regresso do futebol a casa • Escrito por Tiago Carvalho • Duração da leitura : 4 minutos Mundial de 1966: lágrimas de Eusébio, o cão que achou o troféu e o regresso do futebol a casa © Semanário Transmontano - Mundial de 1966: lágrimas de Eusébio, o cão que achou o troféu e o regresso do futebol a casa Correio em Facebook Correio em Flipboard Partilhar em LinkedIn Correio em Reddit Partilhar em Telegram Partilhar em X Enviar através de Whatsapp Mostrar resumo Ocultar resumo Fase de grupos e primeiras impressões Quartos de final: Goodison Park e a reviravolta histórica A final, Geoff Hurst e o “golo fantasma” Eusébio: goleador e imagem do torneio Pickles e a Taça Jules Rimet Resultados principais O Mundial de 1966 ficou marcado por páginas que cruzaram história, surpresa e emoção: a Inglaterra conquistou o único título mundial do seu palmarés, Eusébio assinou uma campanha goleadora inesquecível, e fora de campo um cão chamado Pickles acabou por recuperar a Taça Jules Rimet. Décadas depois, aquele torneio continua a ser lembrado por golos, reviravoltas e polémicas que alimentam conversas até hoje. Fase de grupos e primeiras impressões A competição abriu a 11 de julho com um empate sem golos entre Inglaterra e Uruguai em Wembley, e a fase de grupos decorreu até 20 de julho, apurando oito equipas para os quartos de final. A Alemanha Ocidental e a Argentina dominaram os seus grupos, com um jovem nome a começar a sobressair: Franz Beckenbauer . A catedral do futebol: Estádio Azteca, palco da mão de Maradona e da cabeçada de Pelé Putin diz que reforçará a cooperação com Moçambique, com foco em áreas estratégicas Portugal venceu os três encontros da fase inicial, destacando-se o triunfo por 3-1 sobre o Brasil bicampeão. A seleção brasileira vinha de uma preparação confusa, com uma lista extensa de convocados, e teve ainda a polémica em torno do estado físico de Pelé após um jogo intenso frente à Bulgária — segundo a Federação Brasileira de Futebol, essas entradas terão condicionado o seu rendimento no seguimento do torneio. Uma surpresa que marcou aquela fase foi a Coreia do Norte: eliminou a Itália por 1-0 e tornou-se a primeira equipa fora da Europa e da América do Sul a alcançar os quartos de final. Quartos de final: Goodison Park e a reviravolta histórica Os quartos disputaram-se a 23 de julho. A Alemanha Ocidental goleou o Uruguai por 4-0, num jogo também marcado por duas expulsões da equipa uruguaia. Jogadores e adeptos celebram reviravolta num estádio antigo A reviravolta histórica de Portugal frente à Coreia do Norte em Goodison Park. Mas a partida que entrou para a memória coletiva foi Portugal-Coreia do Norte, em Goodison Park. Os asiáticos adiantaram-se por 3-0 ainda na primeira parte e deixaram cerca de 40 mil espectadores em choque. Na segunda parte, Eusébio assumiu-se como figura decisiva: marcou quatro golos nesse jogo e liderou a reviravolta que terminou em 5-3 a favor de Portugal. Nas meias-finais, Inglaterra eliminou Portugal por 2-1, enquanto a Alemanha Ocidental venceu a União Soviética por 2-1. Portugal garantiu depois o terceiro lugar ao bater os soviéticos, alcançando assim o melhor resultado da sua história em Mundiais. A final, Geoff Hurst e o “golo fantasma” Mais de 96 mil espectadores encheram Wembley a 30 de julho para a final entre Inglaterra e Alemanha Ocidental — um jogo que se tornaria um dos mais debatidos da história do torneio. Os ingleses venceram por 4-2 após prolongamento e Geoff Hurst assinou um hat-trick. Multidão num estádio antigo durante uma final em Wembley Mais de 96 mil espectadores assistiram à final entre Inglaterra e Alemanha Ocidental. O episódio mais discutido foi o célebre “ golo fantasma ”, cujo lance foi alvo de dúvidas durante décadas; análises e tecnologia posteriores chegaram a sugerir que a bola poderá não ter ultrapassado por completo a linha de golo. Ainda assim, esse golo manteve-se e contribuiu para o único título mundial da Inglaterra. Eusébio: goleador e imagem do torneio Eusébio terminou a prova com nove golos em seis jogos, números que o elevaram a artilheiro do torneio e sustentaram o seu lugar de destaque na história do futebol português. Quatro desses golos foram apontados no encontro com a Coreia do Norte. A imagem do avançado em lágrimas após a eliminação frente à Inglaterra ficou entre as mais perduráveis daquela edição, simbolizando o peso emocional e o legado da sua prestação no Mundial de 1966. Pickles e a Taça Jules Rimet Antes do arranque do torneio houve outro episódio que correu as páginas dos jornais: a Taça Jules Rimet foi roubada de uma vitrina no Central Hall de Westminster. A taça acabou por ser recuperada graças a um cão, o Pickles , que a encontrou enrolada em jornal num arbusto em Londres. O episódio passou a integrar a mitologia do Mundial. Resultados",
+          "manchete": false
+        },
+        {
+          "n": 5,
+          "titulo": "Taça Jules Rimet foi roubada duas vezes e recuperada apenas uma; conheça história - Estadão",
+          "url": "https://www.estadao.com.br/esportes/futebol/taca-jules-rimet-foi-roubada-duas-vezes-e-recuperada-apenas-uma-conheca-a-historia",
+          "dominio": "estadao.com.br",
+          "data": "",
+          "trecho": "Em 20 de março de 1966, quatro meses da Copa do Mundo na Inglaterra, a taça desapareceu de uma exposição em Londres. Uma força tarefa de policiais ingleses trabalhou para solucionar o caso. Um pedido de resgate chegou a ser enviado, mas um cachorrinho chamado Pickles achou o troféu embrulhado em papéis de jornal em um jardim. O suspeito Edward Betchley declarou que realizou o roubo a mando de outra pessoa e passou apenas dois anos preso por extorsão.",
+          "completo": "Gerando resumo Em 1928, o Congresso da Fifa decidiu que a equipe campeã da Copa do Mundo de 1930 , a primeira da história, seria recompensada com uma taça. O então presidente da Fifa, Jules Rimet , ordenou que o troféu fosse feito em ouro e que sua posse definitiva ficasse com o vencedor de três edições da Copa. À época, os dirigentes consideravam o feito praticamente impossível. O Brasil precisou apenas de 40 anos para fazê-lo. Depois das conquistas de 1958 e 1962, o Brasil se tornou tricampeão no México. A taça veio definitivamente para o Brasil e passou a exposta na sede da Confederação Brasileira de Futebol (CBF) , na Rua da Alfândega, 70, centro do Rio de Janeiro. Na noite do dia 19 de dezembro de 1983, a taça foi roubada. Além da importância para a história do futebol, a taça também possuía um grande valor comercial. Na época do roubo, o troféu era avaliado em R$ 189 mil. Taça Jules Rimet, troféu dado aos primeiros campeões da Copa do Mundo da Fifa O roubo foi planejado por Sérgio Peralta, representante do Atlético-MG na CBF e que tinha grande conhecimento do prédio. Ele foi condenado a nove anos de prisão e morreu em agosto de 2003. O ourives Juan Carlos Hernandez, responsável pela fundição da taça, foi condenado a três anos de prisão. O roubo à sede da CBF não foi o primeiro na história da Jules Rimet. Em 20 de março de 1966, quatro meses da Copa do Mundo na Inglaterra, a taça desapareceu de uma exposição em Londres. Uma força tarefa de policiais ingleses trabalhou para solucionar o caso. Um pedido de resgate chegou a ser enviado, mas um cachorrinho chamado Pickles achou o troféu embrulhado em papéis de jornal em um jardim. O suspeito Edward Betchley declarou que realizou o roubo a mando de outra pessoa e passou apenas dois anos preso por extorsão. O roubo nunca chegou a ser totalmente esclarecido. Carlos Alberto Torres levanta a taça Jules Rimet no tri do Brasil - a partir daquele momento, o troféu passaria a ser posse do País Taça atual O troféu atual da Copa do Mundo é a Taça Fifa, criada pelo artista italiano Silvio Gazzaniga. Ela tem 36 centímetros de altura e pesa 4,97 quilos. Sua base é feita de malaquita – um metal semiprecioso – e a imagem que mostra dois jogadores celebrando da vitória e o globo terrestre foi produzida em ouro 18 quilates. Atualmente, os campeões não recebem a posse definitiva do troféu. Para ganhar uma réplica, cada país precisa vencer a competição três vezes.",
+          "manchete": false
+        }
+      ],
+      "n": 1
+    },
+    {
+      "manchete": "Que cachorro encontrou a taça da Copa roubada?",
+      "veiculo": "clicrbs.com.br",
+      "link": "https://atl.clicrbs.com.br/comportamento/em-alta/noticia/2026/06/15-curiosidades-sobre-a-copa-do-mundo-que-vao-deixar-qualquer-conversa-de-jogo-mais-interessante-cmqjwb99401ow012tvrnv3g2v.html",
+      "assunto": "taça Jules Rimet roubada 1966 cachorro Pickles",
+      "editoria": "copas",
+      "nota": 10,
+      "violencia": false,
+      "checagem": {
+        "afirmacoes": [
+          {
+            "texto": "A Taça Jules Rimet foi encontrada em 1966 por um cachorro chamado Pickles durante um passeio com seu dono.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2,
+              3,
+              4,
+              5
+            ],
+            "independentes": 5,
+            "oficial": false,
+            "veiculos": [
+              "clicrbs.com.br",
+              "aquiesportes.com.br",
+              "atarde.com.br",
+              "semanariotransmontano.com",
+              "Estadão"
+            ],
+            "reconhecidos": 2
+          },
+          {
+            "texto": "O troféu havia sido roubado meses antes do início da Copa do Mundo de 1966, durante uma exposição em Londres.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              4,
+              5
+            ],
+            "independentes": 3,
+            "oficial": false,
+            "veiculos": [
+              "clicrbs.com.br",
+              "semanariotransmontano.com",
+              "Estadão"
+            ],
+            "reconhecidos": 2
+          },
+          {
+            "texto": "A taça foi localizada embrulhada em papéis de jornal em um arbusto ou jardim em Londres.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              4,
+              5
+            ],
+            "independentes": 2,
+            "oficial": false,
+            "veiculos": [
+              "semanariotransmontano.com",
+              "Estadão"
+            ],
+            "reconhecidos": 1
+          },
+          {
+            "texto": "O cachorro Pickles virou celebridade após o episódio, ganhando prêmio e participando de programas de TV.",
+            "status": "FONTE ÚNICA",
+            "fontes": [
+              1
+            ],
+            "independentes": 1,
+            "oficial": false,
+            "veiculos": [
+              "clicrbs.com.br"
+            ],
+            "reconhecidos": 1
+          },
+          {
+            "texto": "A Taça Jules Rimet também foi roubada em 1983 da sede da CBF, no Rio de Janeiro, e nunca mais foi recuperada.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              5
+            ],
+            "independentes": 2,
+            "oficial": false,
+            "veiculos": [
+              "clicrbs.com.br",
+              "Estadão"
+            ],
+            "reconhecidos": 2
+          }
+        ],
+        "fato_central": "A Taça Jules Rimet roubada em 1966 foi encontrada por um cachorro chamado Pickles, que a localizou embrulhada em jornais em um arbusto em Londres.",
+        "ressalvas": "",
+        "lados": "",
+        "data_do_fato": "março de 1966",
+        "veredito": "PASSA",
+        "motivo": "O fato central sobre o cachorro Pickles encontrar a taça Jules Rimet em 1966 é amplamente confirmado pelas matérias.",
+        "ajustes": []
+      },
+      "fontes": [
+        {
+          "n": 1,
+          "titulo": "15 curiosidades sobre a Copa do Mundo para os amantes de futebol",
+          "url": "https://atl.clicrbs.com.br/comportamento/em-alta/noticia/2026/06/15-curiosidades-sobre-a-copa-do-mundo-que-vao-deixar-qualquer-conversa-de-jogo-mais-interessante-cmqjwb99401ow012tvrnv3g2v.html",
+          "dominio": "atl.clicrbs.com.br",
+          "data": "",
+          "trecho": "2. Um cachorro já salvou a Copa do Mundo Em 1966, poucos meses antes do início do Mundial na Inglaterra, a Taça Jules Rimet foi roubada durante uma exposição em Londres. O troféu desapareceu por sete dias até ser encontrado por um cachorro chamado Pickles, que farejava a região durante um passeio com seu dono. O animal virou celebridade no país, ganhou prêmio e até participou de programas de TV após ajudar a recuperar o símbolo mais importante do futebol mundial. [...] 6. A taça da Copa já foi roubada duas vezes A primeira aconteceu em Londres, em 1966. O troféu foi encontrado por um cachorro chamado Pickles durante um passeio, como já te contamos. Já em 1983, a Taça Jules Rimet desapareceu da sede da CBF e nunca mais foi recuperada. 7. O primeiro campeão foi o Uruguai A estreia da Copa do Mundo aconteceu em 1930, com apenas 13 seleções. Na final, os donos da casa derrotaram a Argentina ",
+          "completo": "A Copa do Mundo de 2026 já está movimentando torcedores nos Estados Unidos, México e Canadá. Enquanto a disputa pelo título domina as conversas, existe um universo de fatos curiosos que ajuda a explicar por que o torneio é um dos maiores eventos do planeta. Entre recordes improváveis, personagens inesperados e momentos que mudaram a história do futebol, a ATL reuniu 15 curiosidades sobre a Copa do Mundo para você entrar ainda mais no clima do Mundial. 1. A Copa de 2026 é a maior de todas Pela primeira vez, 48 seleções participam do torneio. O aumento em relação às antigas 32 equipes fez a competição chegar à marca de 104 partidas, um recorde na história dos Mundiais. FIFA/Fotos Públicas 2. Um cachorro já salvou a Copa do Mundo Em 1966, poucos meses antes do início do Mundial na Inglaterra, a Taça Jules Rimet foi roubada durante uma exposição em Londres. O troféu desapareceu por sete dias até ser encontrado por um cachorro chamado Pickles, que farejava a região durante um passeio com seu dono. O animal virou celebridade no país, ganhou prêmio e até participou de programas de TV após ajudar a recuperar o símbolo mais importante do futebol mundial. A taça foi o primeiro troféu oficial da Copa do Mundo, e junto a ela foi estipulada uma regra de que primeira seleção que vencesse três Copas do Mundo ficaria com o troféu em definitivo, feito alcançado pelo Brasil em 1970. Reprodução 3. O México entrou para a história Com a edição de 2026, o país se tornou o primeiro a receber uma Copa masculina pela terceira vez. As outras foram em 1970 e 1986, dois torneios que marcaram gerações de fãs de futebol. 4. O Estádio Azteca alcançou um feito único Nenhum outro estádio recebeu jogos em três Copas diferentes. O lendário palco da Cidade do México já foi cenário de conquistas de Pelé e Maradona e agora volta a fazer parte da história do torneio. 5. O Brasil nunca ficou de fora Entre todas as seleções do planeta, apenas uma participou de todas as edições da Copa do Mundo: o Brasil. A equipe também segue como a maior campeã da competição, com cinco títulos. Marcelo Camargo/Agência Brasil 6. A taça da Copa já foi roubada duas vezes A primeira aconteceu em Londres, em 1966. O troféu foi encontrado por um cachorro chamado Pickles durante um passeio, como já te contamos. Já em 1983, a Taça Jules Rimet desapareceu da sede da CBF e nunca mais foi recuperada. 7. O primeiro campeão foi o Uruguai A estreia da Copa do Mundo aconteceu em 1930, com apenas 13 seleções. Na final, os donos da casa derrotaram a Argentina e levantaram a primeira taça da história. 8. A maior goleada não envolve o famoso 7 a 1 O placar mais elástico de um Mundial aconteceu em 1982. A Hungria venceu El Salvador por 10 a 1, resultado que continua imbatível mais de quatro décadas depois. 9. O jogo com mais gols teve 12 bolas na rede Suíça e Áustria protagonizaram uma partida histórica na Copa de 1954. O confronto terminou em 7 a 5 e segue como o duelo mais movimentado da competição. 10. Pelé continua dono de um recorde impressionante O Rei do Futebol é o jogador mais jovem a marcar um gol em Copas. Ele tinha apenas 17 anos quando balançou as redes no Mundial de 1958. 11. Um francês marcou 13 gols em uma única edição O atacante Just Fontaine fez algo que parece impossível nos dias atuais. Na Copa de 1958, ele anotou 13 gols em apenas seis partidas e segue como recordista em uma única edição. 12. Um polvo previu resultados da Copa Durante o Mundial de 2010, na África do Sul, um polvo chamado Paul virou fenômeno mundial ao acertar os resultados dos jogos da Alemanha e até a seleção campeã do torneio. Antes das partidas, ele escolhia entre caixas com as bandeiras das equipes. O índice de acertos chamou tanta atenção que o animal se tornou uma das figuras mais comentadas daquela Copa. Reprodução 13. A primeira Copa transmitida em cores foi em 1970 Muita gente associa aquela seleção brasileira tricampeã às imagens coloridas que marcaram época. O Mundial do México foi o primeiro exibido dessa forma para grande parte do mundo. 14. O gol mais rápido saiu antes de muita gente sentar no sofá Na disputa pelo terceiro lugar da Copa de 2002, o turco Hakan Şükür marcou contra a Coreia do Sul com apenas 11 segundos de jogo. 15. A tecnologia virou protagonista no futebol A bola oficial da Copa de 2026 conta com sensores capazes de enviar dados em tempo real para auxiliar o VAR. Cada toque gera informações que ajudam a analisar lances com mais precisão. A Copa guarda histórias que sobrevivem ao apito final Títulos, gols e campeões fazem parte da memória coletiva do futebol, mas são essas curiosidades que ajudam a transformar a Copa do Mundo em um evento que atravessa gerações. Entre recordes improváveis, personagens inesperados e novas tecnologias, cada edição acrescenta mais um capítulo a uma história que começou em 1930 e continua sendo escrita em 2026. Meta description: Conheça 15 curiosidades sobre a Copa do Mundo, incluindo recordes históricos, histórias inusitadas e fatos mar",
+          "manchete": false
+        },
+        {
+          "n": 2,
+          "titulo": "Curiosidades da Copa do Mundo: 20 Recordes e Fatos",
+          "url": "https://aquiesportes.com.br/futebol/copa-2026/copa-recordes-e-curiosidades",
+          "dominio": "aquiesportes.com.br",
+          "data": "",
+          "trecho": "20 recordes e curiosidades da Copa do Mundo em destaque: Hungria 10×1 El Salvador (1982) é a maior goleada da história; Miroslav Klose é o maior artilheiro (16 gols); Just Fontaine tem o recorde numa única edição (13 gols em 1958); Pelé foi o campeão mais jovem (17 anos, 1958); Brasil é o único país presente em todas as 22 edições; México será o 1º país a sediar 3 Copas (1970, 1986, 2026); e o cão Pickles achou a Jules Rimet roubada em 1966. [...] Curiosidades da Copa do Mundo Sobre o Troféu Você sabia? A Taça Jules Rimet roubada em 1966 foi encontrada por um cão chamado Pickles! Após o roubo durante uma exposição pública em Londres (4 meses antes da Copa), Pickles farejou um pacote embrulhado em jornal embaixo de uma cerca em Beulah Hill (sul de Londres). O cão e seu dono ficaram famosos no mundo todo — Pickles recebeu medalha de prata e ano de comida grátis.",
+          "completo": "20 recordes e curiosidades da Copa do Mundo em destaque: Hungria 10×1 El Salvador (1982) é a maior goleada da história; Miroslav Klose é o maior artilheiro (16 gols); Just Fontaine tem o recorde numa única edição (13 gols em 1958); Pelé foi o campeão mais jovem (17 anos, 1958); Brasil é o único país presente em todas as 22 edições; México será o 1º país a sediar 3 Copas (1970, 1986, 2026); e o cão Pickles achou a Jules Rimet roubada em 1966. A Copa do Mundo é o maior evento do futebol mundial, organizado pela FIFA a cada quatro anos. A primeira edição foi em 1930, no Uruguai, com 13 seleções. Desde então, o torneio acumula recordes e curiosidades da Copa do Mundo que surpreendem até os fãs mais antigos — desde o cão Pickles encontrando a Jules Rimet roubada até o gol mais rápido da história (11 segundos, de Hakan Şükür em 2002). Neste artigo, você descobrirá dados sobre número de participantes, países-sede, artilheiros, troféu e as principais mudanças para 2026. Mais informações em Olympics.com e Wikipedia . Índice Quantas Seleções Participam da Copa do Mundo? A Copa do Mundo já teve diferentes números de participantes ao longo da história. Em 1930, eram 13 seleções. De 1934 a 1978, o número variou entre 13 e 16 (1950 teve apenas 13 devido a desistências). De 1982 a 1994, foram 24 equipes. De 1998 a 2022, o torneio contou com 32 seleções. Em 2026, serão 48 seleções — a maior expansão da história. O aumento para 48 times foi anunciado em 2017 pelo presidente da FIFA, Gianni Infantino. A medida visa dar mais oportunidades a países de todos os continentes — pela primeira vez todas as 6 confederações têm vaga garantida na fase final. Em 2026, serão 104 jogos no total, contra 64 das edições anteriores (+62,5%). A distribuição de vagas por continente em 2026 é: UEFA (Europa) 16, CAF (África) 9, AFC (Ásia) 8, CONMEBOL (América do Sul) 6, CONCACAF (América do Norte/Central/Caribe) 6 (incluindo os 3 anfitriões), OFC (Oceania) 1 e mais 2 vagas via repescagem intercontinental. Evolução das Copas do Mundo (1930-2026) A Copa do Mundo cresceu progressivamente desde 1930. A tabela abaixo mostra a evolução do número de seleções, jogos e total de gols nas principais edições marcantes: Ano Sede Seleções Jogos Total de Gols --- --- --- --- --- 1930 Uruguai 13 18 70 1950 Brasil 13 22 88 1954 Suíça 16 26 140 1958 Suécia 16 35 126 1982 Espanha 24 52 146 1998 França 32 64 171 2014 Brasil 32 64 171 2022 Catar 32 64 172 (recorde) 2026 EUA/MEX/CAN 48 104 a definir Qual País Já Sediou Mais Copas do Mundo? O México será o primeiro país do mundo a sediar três edições da Copa do Mundo: 1970, 1986 e 2026 — feito inédito na história. Até agora, o recorde era compartilhado com Itália, França e Alemanha, que sediaram duas vezes cada. O México também é o único país a sediar duas finais de Copa (1970 e 1986, ambas no Estádio Azteca). Em 2026, a Copa será disputada em três países pela primeira vez : Estados Unidos, Canadá e México — superando o modelo co-anfitrião de Japão/Coreia em 2002. Serão 16 cidades-sede: 11 nos EUA, 3 no México e 2 no Canadá. O jogo de abertura será no Estádio Azteca, na Cidade do México (México x África do Sul, 11/06 às 16h Brasília), e a final no MetLife Stadium, em Nova York/Nova Jersey (19/07). Os Estados Unidos já sediaram a Copa em 1994, e o Canadá será sede pela primeira vez. A edição de 2026 terá 39 dias de duração, de 11 de junho a 19 de julho, contra 29 dias do Catar em 2022 — também recorde de extensão. Recordes de Gols: Quem São os Maiores Artilheiros? O maior artilheiro da história da Copa do Mundo é o alemão Miroslav Klose , com 16 gols em quatro edições (2002, 2006, 2010 e 2014). Ele superou o brasileiro Ronaldo Fenômeno , que tem 15 gols. O alemão Gerd Müller tem 14, e o francês Just Fontaine tem 13. O recorde de gols em uma única edição é de Just Fontaine, com 13 gols em 1958 — média impressionante de 2,17 gols por jogo (em 6 partidas), recorde absoluto provavelmente inalcançável. Na era moderna, o maior artilheiro em uma Copa foi o brasileiro Ronaldo, com 8 gols em 2002. O húngaro Sándor Kocsis marcou 11 em 1954. O jogador mais jovem a marcar em uma Copa foi o brasileiro Pelé , com 17 anos e 239 dias, em 1958 (na vitória 7×3 sobre a França nas semifinais). O mais velho a marcar foi o camaronês Roger Milla , com 42 anos e 39 dias, em 1994 (contra a Rússia). Tabela de Recordes em Destaque Os principais recordes da Copa do Mundo em uma tabela organizada por categoria: Categoria Recorde Detentor Ano --- --- --- --- Maior artilheiro histórico 16 gols Miroslav Klose (Alemanha) 2002-2014 Mais gols em uma edição 13 gols em 6 jogos Just Fontaine (França) 1958 Campeão mais jovem 17 anos Pelé (Brasil) 1958 Jogador mais velho a marcar 42 anos e 39 dias Roger Milla (Camarões) 1994 Gol mais rápido 11 segundos Hakan Şükür (Turquia) 2002 (3º lugar) Maior goleada Hungria 10×1 El Salvador Hungria 1982 Maior público em uma partida ~200.000 pessoas Brasil x Uruguai (Maracanã) 1950 Mais gols numa edição 172 gols em 64 jogo",
+          "manchete": false
+        },
+        {
+          "n": 3,
+          "titulo": "Assassinato, casamento e roubo: 25 curiosidades das Copas do Mundo",
+          "url": "https://atarde.com.br/copa-do-mundo/assassinato-casamento-e-roubo-25-curiosidades-das-copas-do-mundo-1388105",
+          "dominio": "atarde.com.br",
+          "data": "",
+          "trecho": "Assassinato, casamento e roubo: 25 curiosidades das Copas do Mundo Curiosidades das Copas do Mundo 6. Um cachorro encontrou a Taça da Copa roubada A Taça Jules Rimet desapareceu em 1966, meses antes da Copa da Inglaterra após ser roubada durante uma exposição em Londres. A polícia não conseguia localizar a taça até que um cachorro chamado Pickles encontrou o objeto enrolado em jornais, escondido em um jardim. O animal virou celebridade nacional, apareceu na televisão, recebeu medalhas, participou de eventos oficiais e virou símbolo da Copa do Mundo daquele ano.",
+          "completo": "Menu ![Rádio OUÇA A RÁDIO](https://atardefm.com.br/) Rádio Pesquisa ![Logo A TARDE](/) ![Ícone CLUBE A TARDE](https://clube.atarde.com.br/) ASSINE icon Salvos Pesquisa Busca interna do iBahia Menu HOME COPA DO MUNDO COPA A TARDE Assassinato, casamento e roubo: 25 curiosidades das Copas do Mundo Entre troféus encontrados por cachorros e seleção desistindo por querer jogar descalça, os cem anos ![Marina Branco](/autor/29/marina-branco) Por Marina Branco Atualizada em OUÇA COMPARTILHE ![Compartilhar no Whatsapp](https://api.whatsapp.com/send?text=A%20TARDE%3A%20https%3A%2F%2Fatarde.com.br%2Fcopa-do-mundo%2Fassassinato-casamento-e-roubo-25-curiosidades-das-copas-do-mundo-1388105) ![Compartilhar no Facebook](https://www.facebook.com/sharer.php?u=https%3A%2F%2Fatarde.com.br%2F %2F1388105) ![](https://twitter.com/intent/tweet?text=Assassinato%2C%20casamento%20e%20roubo%3A%2025%20curiosidades%20das%20Copas%20do%20Mundo&url=%0D%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20https%3A%2F%2Fatarde.com.br%2F %2F1388105%0D%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20) ![Compartilhar no Email](/cdn-cgi/l/email-protection 8eb1fdfbece4ebedfab3cfaedacfdccacbb4aecffdfdeffdfde7e0effae1a2aeedeffdefe3ebe0fae1aeebaefce1fbece1b4aebcbbaeedfbfce7e1fde7eaefeaebfdaeeaeffdaecde1feeffdaeeae1aec3fbe0eae1a8ece1eaf7b3e6fafafefdb4a1a1effaeffceaeba0ede1e3a0ecfca1d1a1bfbdb6b6bfbebb \"Compartilhar no E-mail\") Siga o A TARDE no Google ![Google icon](https://profile.google.com/cp/CgsvZy8xMjFsMHhwbQ?pf=1) Nos adicione às suas fontes preferidas ![Favorite icon](https://www.google.com/preferences/source?q=atarde.com.br) Taça da Copa do Mundo - Foto: Divulgação I Fifa A Copa do Mundo não é feita só de títulos, gols e finais épicas. Em quase 100 anos de torneio, o Mundial acumulou histórias absurdas, episódios políticos, lendas urbanas, tragédias, confusões diplomáticas e acontecimentos tão improváveis que parecem roteiro de filme. Nas Copas, as torcidas já testemunharam troféu roubado e encontrado por um cachorro, gol contra virando assassinato, jogador marcando gol sem chuteira, brasileiro casando durante o jogo seleção desistindo porque não podia jogar descalça, príncipe invadindo o gramado, terremoto ameaçando cancelar uma Copa e até um polvo \"prevendo\" resultados. Tudo sobre Copa do mundo em primeira mão! ![Compartilhar no Whatsapp Entre no canal do WhatsApp.](https://whatsapp.com/channel/0029Va5p1Fx8V0tiGjOMVH0C) Curiosidades das Copas do Mundo 1. A final de duas bolas A final da primeira Copa do Mundo, em 1930, começou antes mesmo do apito inicial envolvida em discussão, quando Uruguai e Argentina não chegaram a um acordo sobre qual bola seria utilizada na decisão. Os argentinos defendiam uma bola menor e mais leve. Os uruguaios queriam um modelo diferente, considerado mais pesado. A solução foi quase diplomática: primeiro tempo com bola argentina, segundo tempo com bola uruguaia. No final das contas, os times provaram que a briga valia a pena. A Argentina foi para o intervalo vencendo por 2 a 1, e depois da troca de bola, o Uruguai virou para 4 a 2 e conquistou o primeiro título mundial da história. 2. Árbitro brasileiro encerrou um jogo seis minutos antes do fim Na Copa de 1930, o árbitro brasileiro Gilberto de Almeida Rego protagonizou uma das maiores confusões da história dos Mundiais. Durante Argentina x França, ele recebeu orientação errada do cronometrista e encerrou a partida faltando seis minutos para o tempo regulamentar. Os argentinos comemoraram, foram para o vestiário e alguns jogadores chegaram até a tomar banho, e só depois perceberam o erro. Após cerca de meia hora de discussão, os atletas precisaram voltar ao campo para jogar os minutos restantes. 3. Índia desistiu da Copa porque os jogadores queriam atuar descalços A Copa de 1950 quase teve a participação da Índia, mas a seleção acabou desistindo do torneio em uma situação inacreditável. Na época, muitos atletas indianos tinham o costume de jogar descalços, algo relativamente comum no futebol local. Quando a FIFA informou que o uso de chuteiras seria obrigatório, a federação indiana preferiu abandonar a competição, e o episódio virou uma das histórias mais famosas das primeiras Copas. 4. O \"Maracanazo\" teve quase 200 mil pessoas no estádio O público oficial registrado no Maracanã para a final entre Brasil e Uruguai foi superior a 173 mil pessoas, mas estimativas apontam quase 200 mil torcedores presentes. É, até hoje, o maior público da história do futebol. O silêncio após o gol de Ghiggia virou um dos momentos mais simbólicos da história esportiva brasileira, e há relatos de pessoas chorando nas arquibancadas, desmaiando nas ruas e até entrando em estado de choque após a derrota. Maracanazo - Foto: Museu do Futebol 5. Copa de 1962 quase foi cancelada por causa de um terremoto Dois anos antes da Copa do Chile, disputada em 1962, o país sofreu um dos terremotos m",
+          "manchete": false
+        },
+        {
+          "n": 4,
+          "titulo": "Mundial de 1966: Eusébio, Pickles e o golo fantasma",
+          "url": "https://www.semanariotransmontano.com/4656-mundial-de-1966-lagrimas-de-eusebio-o-cao-que-achou-o-trofeu-e-o-regresso-do-futebol-a-casa",
+          "dominio": "semanariotransmontano.com",
+          "data": "",
+          "trecho": "Mundial de 1966: lágrimas de Eusébio, o cão que achou o troféu e o regresso do futebol a casa O Mundial de 1966 ficou marcado por páginas que cruzaram história, surpresa e emoção: a Inglaterra conquistou o único título mundial do seu palmarés, Eusébio assinou uma campanha goleadora inesquecível, e fora de campo um cão chamado Pickles acabou por recuperar a Taça Jules Rimet. Décadas depois, aquele torneio continua a ser lembrado por golos, reviravoltas e polémicas que alimentam conversas até hoje. [...] Pickles e a Taça Jules Rimet Antes do arranque do torneio houve outro episódio que correu as páginas dos jornais: a Taça Jules Rimet foi roubada de uma vitrina no Central Hall de Westminster. A taça acabou por ser recuperada graças a um cão, o Pickles, que a encontrou enrolada em jornal num arbusto em Londres. O episódio passou a integrar a mitologia do Mundial.",
+          "completo": "Saltar para o conteúdo ![Semanário Transmontano](https://www.semanariotransmontano.com/ \"Semanário Transmontano\") Mundial de 1966: lágrimas de Eusébio, o cão que achou o troféu e o regresso do futebol a casa • Escrito por Tiago Carvalho • Duração da leitura : 4 minutos Mundial de 1966: lágrimas de Eusébio, o cão que achou o troféu e o regresso do futebol a casa © Semanário Transmontano - Mundial de 1966: lágrimas de Eusébio, o cão que achou o troféu e o regresso do futebol a casa Correio em Facebook Correio em Flipboard Partilhar em LinkedIn Correio em Reddit Partilhar em Telegram Partilhar em X Enviar através de Whatsapp Mostrar resumo Ocultar resumo Fase de grupos e primeiras impressões Quartos de final: Goodison Park e a reviravolta histórica A final, Geoff Hurst e o “golo fantasma” Eusébio: goleador e imagem do torneio Pickles e a Taça Jules Rimet Resultados principais O Mundial de 1966 ficou marcado por páginas que cruzaram história, surpresa e emoção: a Inglaterra conquistou o único título mundial do seu palmarés, Eusébio assinou uma campanha goleadora inesquecível, e fora de campo um cão chamado Pickles acabou por recuperar a Taça Jules Rimet. Décadas depois, aquele torneio continua a ser lembrado por golos, reviravoltas e polémicas que alimentam conversas até hoje. Fase de grupos e primeiras impressões A competição abriu a 11 de julho com um empate sem golos entre Inglaterra e Uruguai em Wembley, e a fase de grupos decorreu até 20 de julho, apurando oito equipas para os quartos de final. A Alemanha Ocidental e a Argentina dominaram os seus grupos, com um jovem nome a começar a sobressair: Franz Beckenbauer . A catedral do futebol: Estádio Azteca, palco da mão de Maradona e da cabeçada de Pelé Putin diz que reforçará a cooperação com Moçambique, com foco em áreas estratégicas Portugal venceu os três encontros da fase inicial, destacando-se o triunfo por 3-1 sobre o Brasil bicampeão. A seleção brasileira vinha de uma preparação confusa, com uma lista extensa de convocados, e teve ainda a polémica em torno do estado físico de Pelé após um jogo intenso frente à Bulgária — segundo a Federação Brasileira de Futebol, essas entradas terão condicionado o seu rendimento no seguimento do torneio. Uma surpresa que marcou aquela fase foi a Coreia do Norte: eliminou a Itália por 1-0 e tornou-se a primeira equipa fora da Europa e da América do Sul a alcançar os quartos de final. Quartos de final: Goodison Park e a reviravolta histórica Os quartos disputaram-se a 23 de julho. A Alemanha Ocidental goleou o Uruguai por 4-0, num jogo também marcado por duas expulsões da equipa uruguaia. Jogadores e adeptos celebram reviravolta num estádio antigo A reviravolta histórica de Portugal frente à Coreia do Norte em Goodison Park. Mas a partida que entrou para a memória coletiva foi Portugal-Coreia do Norte, em Goodison Park. Os asiáticos adiantaram-se por 3-0 ainda na primeira parte e deixaram cerca de 40 mil espectadores em choque. Na segunda parte, Eusébio assumiu-se como figura decisiva: marcou quatro golos nesse jogo e liderou a reviravolta que terminou em 5-3 a favor de Portugal. Nas meias-finais, Inglaterra eliminou Portugal por 2-1, enquanto a Alemanha Ocidental venceu a União Soviética por 2-1. Portugal garantiu depois o terceiro lugar ao bater os soviéticos, alcançando assim o melhor resultado da sua história em Mundiais. A final, Geoff Hurst e o “golo fantasma” Mais de 96 mil espectadores encheram Wembley a 30 de julho para a final entre Inglaterra e Alemanha Ocidental — um jogo que se tornaria um dos mais debatidos da história do torneio. Os ingleses venceram por 4-2 após prolongamento e Geoff Hurst assinou um hat-trick. Multidão num estádio antigo durante uma final em Wembley Mais de 96 mil espectadores assistiram à final entre Inglaterra e Alemanha Ocidental. O episódio mais discutido foi o célebre “ golo fantasma ”, cujo lance foi alvo de dúvidas durante décadas; análises e tecnologia posteriores chegaram a sugerir que a bola poderá não ter ultrapassado por completo a linha de golo. Ainda assim, esse golo manteve-se e contribuiu para o único título mundial da Inglaterra. Eusébio: goleador e imagem do torneio Eusébio terminou a prova com nove golos em seis jogos, números que o elevaram a artilheiro do torneio e sustentaram o seu lugar de destaque na história do futebol português. Quatro desses golos foram apontados no encontro com a Coreia do Norte. A imagem do avançado em lágrimas após a eliminação frente à Inglaterra ficou entre as mais perduráveis daquela edição, simbolizando o peso emocional e o legado da sua prestação no Mundial de 1966. Pickles e a Taça Jules Rimet Antes do arranque do torneio houve outro episódio que correu as páginas dos jornais: a Taça Jules Rimet foi roubada de uma vitrina no Central Hall de Westminster. A taça acabou por ser recuperada graças a um cão, o Pickles , que a encontrou enrolada em jornal num arbusto em Londres. O episódio passou a integrar a mitologia do Mundial. Resultados",
+          "manchete": false
+        },
+        {
+          "n": 5,
+          "titulo": "Taça Jules Rimet foi roubada duas vezes e recuperada apenas uma; conheça história - Estadão",
+          "url": "https://www.estadao.com.br/esportes/futebol/taca-jules-rimet-foi-roubada-duas-vezes-e-recuperada-apenas-uma-conheca-a-historia",
+          "dominio": "estadao.com.br",
+          "data": "",
+          "trecho": "Em 20 de março de 1966, quatro meses da Copa do Mundo na Inglaterra, a taça desapareceu de uma exposição em Londres. Uma força tarefa de policiais ingleses trabalhou para solucionar o caso. Um pedido de resgate chegou a ser enviado, mas um cachorrinho chamado Pickles achou o troféu embrulhado em papéis de jornal em um jardim. O suspeito Edward Betchley declarou que realizou o roubo a mando de outra pessoa e passou apenas dois anos preso por extorsão.",
+          "completo": "Gerando resumo Em 1928, o Congresso da Fifa decidiu que a equipe campeã da Copa do Mundo de 1930 , a primeira da história, seria recompensada com uma taça. O então presidente da Fifa, Jules Rimet , ordenou que o troféu fosse feito em ouro e que sua posse definitiva ficasse com o vencedor de três edições da Copa. À época, os dirigentes consideravam o feito praticamente impossível. O Brasil precisou apenas de 40 anos para fazê-lo. Depois das conquistas de 1958 e 1962, o Brasil se tornou tricampeão no México. A taça veio definitivamente para o Brasil e passou a exposta na sede da Confederação Brasileira de Futebol (CBF) , na Rua da Alfândega, 70, centro do Rio de Janeiro. Na noite do dia 19 de dezembro de 1983, a taça foi roubada. Além da importância para a história do futebol, a taça também possuía um grande valor comercial. Na época do roubo, o troféu era avaliado em R$ 189 mil. Taça Jules Rimet, troféu dado aos primeiros campeões da Copa do Mundo da Fifa O roubo foi planejado por Sérgio Peralta, representante do Atlético-MG na CBF e que tinha grande conhecimento do prédio. Ele foi condenado a nove anos de prisão e morreu em agosto de 2003. O ourives Juan Carlos Hernandez, responsável pela fundição da taça, foi condenado a três anos de prisão. O roubo à sede da CBF não foi o primeiro na história da Jules Rimet. Em 20 de março de 1966, quatro meses da Copa do Mundo na Inglaterra, a taça desapareceu de uma exposição em Londres. Uma força tarefa de policiais ingleses trabalhou para solucionar o caso. Um pedido de resgate chegou a ser enviado, mas um cachorrinho chamado Pickles achou o troféu embrulhado em papéis de jornal em um jardim. O suspeito Edward Betchley declarou que realizou o roubo a mando de outra pessoa e passou apenas dois anos preso por extorsão. O roubo nunca chegou a ser totalmente esclarecido. Carlos Alberto Torres levanta a taça Jules Rimet no tri do Brasil - a partir daquele momento, o troféu passaria a ser posse do País Taça atual O troféu atual da Copa do Mundo é a Taça Fifa, criada pelo artista italiano Silvio Gazzaniga. Ela tem 36 centímetros de altura e pesa 4,97 quilos. Sua base é feita de malaquita – um metal semiprecioso – e a imagem que mostra dois jogadores celebrando da vitória e o globo terrestre foi produzida em ouro 18 quilates. Atualmente, os campeões não recebem a posse definitiva do troféu. Para ganhar uma réplica, cada país precisa vencer a competição três vezes.",
+          "manchete": false
+        }
+      ],
+      "n": 1
+    },
+    {
+      "manchete": "Que cachorro encontrou a taça da Copa roubada?",
+      "veiculo": "clicrbs.com.br",
+      "link": "https://atl.clicrbs.com.br/comportamento/em-alta/noticia/2026/06/15-curiosidades-sobre-a-copa-do-mundo-que-vao-deixar-qualquer-conversa-de-jogo-mais-interessante-cmqjwb99401ow012tvrnv3g2v.html",
+      "assunto": "taça Jules Rimet roubada 1966 cachorro Pickles",
+      "editoria": "copas",
+      "nota": 10,
+      "violencia": false,
+      "checagem": {
+        "afirmacoes": [
+          {
+            "texto": "A Taça Jules Rimet foi encontrada em 1966 por um cachorro chamado Pickles durante um passeio com seu dono.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2,
+              3,
+              4,
+              5
+            ],
+            "independentes": 5,
+            "oficial": false,
+            "veiculos": [
+              "clicrbs.com.br",
+              "aquiesportes.com.br",
+              "atarde.com.br",
+              "semanariotransmontano.com",
+              "Estadão"
+            ],
+            "reconhecidos": 2
+          },
+          {
+            "texto": "O troféu havia sido roubado meses antes do início da Copa do Mundo de 1966, durante uma exposição em Londres.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              4,
+              5
+            ],
+            "independentes": 3,
+            "oficial": false,
+            "veiculos": [
+              "clicrbs.com.br",
+              "semanariotransmontano.com",
+              "Estadão"
+            ],
+            "reconhecidos": 2
+          },
+          {
+            "texto": "A taça foi localizada embrulhada em papéis de jornal em um arbusto ou jardim em Londres.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              4,
+              5
+            ],
+            "independentes": 2,
+            "oficial": false,
+            "veiculos": [
+              "semanariotransmontano.com",
+              "Estadão"
+            ],
+            "reconhecidos": 1
+          },
+          {
+            "texto": "O cachorro Pickles virou celebridade após o episódio, ganhando prêmio e participando de programas de TV.",
+            "status": "FONTE ÚNICA",
+            "fontes": [
+              1
+            ],
+            "independentes": 1,
+            "oficial": false,
+            "veiculos": [
+              "clicrbs.com.br"
+            ],
+            "reconhecidos": 1
+          },
+          {
+            "texto": "A Taça Jules Rimet também foi roubada em 1983 da sede da CBF, no Rio de Janeiro, e nunca mais foi recuperada.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              5
+            ],
+            "independentes": 2,
+            "oficial": false,
+            "veiculos": [
+              "clicrbs.com.br",
+              "Estadão"
+            ],
+            "reconhecidos": 2
+          }
+        ],
+        "fato_central": "A Taça Jules Rimet roubada em 1966 foi encontrada por um cachorro chamado Pickles, que a localizou embrulhada em jornais em um arbusto em Londres.",
+        "ressalvas": "",
+        "lados": "",
+        "data_do_fato": "março de 1966",
+        "veredito": "PASSA",
+        "motivo": "O fato central sobre o cachorro Pickles encontrar a taça Jules Rimet em 1966 é amplamente confirmado pelas matérias.",
+        "ajustes": []
+      },
+      "fontes": [
+        {
+          "n": 1,
+          "titulo": "15 curiosidades sobre a Copa do Mundo para os amantes de futebol",
+          "url": "https://atl.clicrbs.com.br/comportamento/em-alta/noticia/2026/06/15-curiosidades-sobre-a-copa-do-mundo-que-vao-deixar-qualquer-conversa-de-jogo-mais-interessante-cmqjwb99401ow012tvrnv3g2v.html",
+          "dominio": "atl.clicrbs.com.br",
+          "data": "",
+          "trecho": "2. Um cachorro já salvou a Copa do Mundo Em 1966, poucos meses antes do início do Mundial na Inglaterra, a Taça Jules Rimet foi roubada durante uma exposição em Londres. O troféu desapareceu por sete dias até ser encontrado por um cachorro chamado Pickles, que farejava a região durante um passeio com seu dono. O animal virou celebridade no país, ganhou prêmio e até participou de programas de TV após ajudar a recuperar o símbolo mais importante do futebol mundial. [...] 6. A taça da Copa já foi roubada duas vezes A primeira aconteceu em Londres, em 1966. O troféu foi encontrado por um cachorro chamado Pickles durante um passeio, como já te contamos. Já em 1983, a Taça Jules Rimet desapareceu da sede da CBF e nunca mais foi recuperada. 7. O primeiro campeão foi o Uruguai A estreia da Copa do Mundo aconteceu em 1930, com apenas 13 seleções. Na final, os donos da casa derrotaram a Argentina ",
+          "completo": "A Copa do Mundo de 2026 já está movimentando torcedores nos Estados Unidos, México e Canadá. Enquanto a disputa pelo título domina as conversas, existe um universo de fatos curiosos que ajuda a explicar por que o torneio é um dos maiores eventos do planeta. Entre recordes improváveis, personagens inesperados e momentos que mudaram a história do futebol, a ATL reuniu 15 curiosidades sobre a Copa do Mundo para você entrar ainda mais no clima do Mundial. 1. A Copa de 2026 é a maior de todas Pela primeira vez, 48 seleções participam do torneio. O aumento em relação às antigas 32 equipes fez a competição chegar à marca de 104 partidas, um recorde na história dos Mundiais. FIFA/Fotos Públicas 2. Um cachorro já salvou a Copa do Mundo Em 1966, poucos meses antes do início do Mundial na Inglaterra, a Taça Jules Rimet foi roubada durante uma exposição em Londres. O troféu desapareceu por sete dias até ser encontrado por um cachorro chamado Pickles, que farejava a região durante um passeio com seu dono. O animal virou celebridade no país, ganhou prêmio e até participou de programas de TV após ajudar a recuperar o símbolo mais importante do futebol mundial. A taça foi o primeiro troféu oficial da Copa do Mundo, e junto a ela foi estipulada uma regra de que primeira seleção que vencesse três Copas do Mundo ficaria com o troféu em definitivo, feito alcançado pelo Brasil em 1970. Reprodução 3. O México entrou para a história Com a edição de 2026, o país se tornou o primeiro a receber uma Copa masculina pela terceira vez. As outras foram em 1970 e 1986, dois torneios que marcaram gerações de fãs de futebol. 4. O Estádio Azteca alcançou um feito único Nenhum outro estádio recebeu jogos em três Copas diferentes. O lendário palco da Cidade do México já foi cenário de conquistas de Pelé e Maradona e agora volta a fazer parte da história do torneio. 5. O Brasil nunca ficou de fora Entre todas as seleções do planeta, apenas uma participou de todas as edições da Copa do Mundo: o Brasil. A equipe também segue como a maior campeã da competição, com cinco títulos. Marcelo Camargo/Agência Brasil 6. A taça da Copa já foi roubada duas vezes A primeira aconteceu em Londres, em 1966. O troféu foi encontrado por um cachorro chamado Pickles durante um passeio, como já te contamos. Já em 1983, a Taça Jules Rimet desapareceu da sede da CBF e nunca mais foi recuperada. 7. O primeiro campeão foi o Uruguai A estreia da Copa do Mundo aconteceu em 1930, com apenas 13 seleções. Na final, os donos da casa derrotaram a Argentina e levantaram a primeira taça da história. 8. A maior goleada não envolve o famoso 7 a 1 O placar mais elástico de um Mundial aconteceu em 1982. A Hungria venceu El Salvador por 10 a 1, resultado que continua imbatível mais de quatro décadas depois. 9. O jogo com mais gols teve 12 bolas na rede Suíça e Áustria protagonizaram uma partida histórica na Copa de 1954. O confronto terminou em 7 a 5 e segue como o duelo mais movimentado da competição. 10. Pelé continua dono de um recorde impressionante O Rei do Futebol é o jogador mais jovem a marcar um gol em Copas. Ele tinha apenas 17 anos quando balançou as redes no Mundial de 1958. 11. Um francês marcou 13 gols em uma única edição O atacante Just Fontaine fez algo que parece impossível nos dias atuais. Na Copa de 1958, ele anotou 13 gols em apenas seis partidas e segue como recordista em uma única edição. 12. Um polvo previu resultados da Copa Durante o Mundial de 2010, na África do Sul, um polvo chamado Paul virou fenômeno mundial ao acertar os resultados dos jogos da Alemanha e até a seleção campeã do torneio. Antes das partidas, ele escolhia entre caixas com as bandeiras das equipes. O índice de acertos chamou tanta atenção que o animal se tornou uma das figuras mais comentadas daquela Copa. Reprodução 13. A primeira Copa transmitida em cores foi em 1970 Muita gente associa aquela seleção brasileira tricampeã às imagens coloridas que marcaram época. O Mundial do México foi o primeiro exibido dessa forma para grande parte do mundo. 14. O gol mais rápido saiu antes de muita gente sentar no sofá Na disputa pelo terceiro lugar da Copa de 2002, o turco Hakan Şükür marcou contra a Coreia do Sul com apenas 11 segundos de jogo. 15. A tecnologia virou protagonista no futebol A bola oficial da Copa de 2026 conta com sensores capazes de enviar dados em tempo real para auxiliar o VAR. Cada toque gera informações que ajudam a analisar lances com mais precisão. A Copa guarda histórias que sobrevivem ao apito final Títulos, gols e campeões fazem parte da memória coletiva do futebol, mas são essas curiosidades que ajudam a transformar a Copa do Mundo em um evento que atravessa gerações. Entre recordes improváveis, personagens inesperados e novas tecnologias, cada edição acrescenta mais um capítulo a uma história que começou em 1930 e continua sendo escrita em 2026. Meta description: Conheça 15 curiosidades sobre a Copa do Mundo, incluindo recordes históricos, histórias inusitadas e fatos mar",
+          "manchete": false
+        },
+        {
+          "n": 2,
+          "titulo": "Curiosidades da Copa do Mundo: 20 Recordes e Fatos",
+          "url": "https://aquiesportes.com.br/futebol/copa-2026/copa-recordes-e-curiosidades",
+          "dominio": "aquiesportes.com.br",
+          "data": "",
+          "trecho": "20 recordes e curiosidades da Copa do Mundo em destaque: Hungria 10×1 El Salvador (1982) é a maior goleada da história; Miroslav Klose é o maior artilheiro (16 gols); Just Fontaine tem o recorde numa única edição (13 gols em 1958); Pelé foi o campeão mais jovem (17 anos, 1958); Brasil é o único país presente em todas as 22 edições; México será o 1º país a sediar 3 Copas (1970, 1986, 2026); e o cão Pickles achou a Jules Rimet roubada em 1966. [...] Curiosidades da Copa do Mundo Sobre o Troféu Você sabia? A Taça Jules Rimet roubada em 1966 foi encontrada por um cão chamado Pickles! Após o roubo durante uma exposição pública em Londres (4 meses antes da Copa), Pickles farejou um pacote embrulhado em jornal embaixo de uma cerca em Beulah Hill (sul de Londres). O cão e seu dono ficaram famosos no mundo todo — Pickles recebeu medalha de prata e ano de comida grátis.",
+          "completo": "20 recordes e curiosidades da Copa do Mundo em destaque: Hungria 10×1 El Salvador (1982) é a maior goleada da história; Miroslav Klose é o maior artilheiro (16 gols); Just Fontaine tem o recorde numa única edição (13 gols em 1958); Pelé foi o campeão mais jovem (17 anos, 1958); Brasil é o único país presente em todas as 22 edições; México será o 1º país a sediar 3 Copas (1970, 1986, 2026); e o cão Pickles achou a Jules Rimet roubada em 1966. A Copa do Mundo é o maior evento do futebol mundial, organizado pela FIFA a cada quatro anos. A primeira edição foi em 1930, no Uruguai, com 13 seleções. Desde então, o torneio acumula recordes e curiosidades da Copa do Mundo que surpreendem até os fãs mais antigos — desde o cão Pickles encontrando a Jules Rimet roubada até o gol mais rápido da história (11 segundos, de Hakan Şükür em 2002). Neste artigo, você descobrirá dados sobre número de participantes, países-sede, artilheiros, troféu e as principais mudanças para 2026. Mais informações em Olympics.com e Wikipedia . Índice Quantas Seleções Participam da Copa do Mundo? A Copa do Mundo já teve diferentes números de participantes ao longo da história. Em 1930, eram 13 seleções. De 1934 a 1978, o número variou entre 13 e 16 (1950 teve apenas 13 devido a desistências). De 1982 a 1994, foram 24 equipes. De 1998 a 2022, o torneio contou com 32 seleções. Em 2026, serão 48 seleções — a maior expansão da história. O aumento para 48 times foi anunciado em 2017 pelo presidente da FIFA, Gianni Infantino. A medida visa dar mais oportunidades a países de todos os continentes — pela primeira vez todas as 6 confederações têm vaga garantida na fase final. Em 2026, serão 104 jogos no total, contra 64 das edições anteriores (+62,5%). A distribuição de vagas por continente em 2026 é: UEFA (Europa) 16, CAF (África) 9, AFC (Ásia) 8, CONMEBOL (América do Sul) 6, CONCACAF (América do Norte/Central/Caribe) 6 (incluindo os 3 anfitriões), OFC (Oceania) 1 e mais 2 vagas via repescagem intercontinental. Evolução das Copas do Mundo (1930-2026) A Copa do Mundo cresceu progressivamente desde 1930. A tabela abaixo mostra a evolução do número de seleções, jogos e total de gols nas principais edições marcantes: Ano Sede Seleções Jogos Total de Gols --- --- --- --- --- 1930 Uruguai 13 18 70 1950 Brasil 13 22 88 1954 Suíça 16 26 140 1958 Suécia 16 35 126 1982 Espanha 24 52 146 1998 França 32 64 171 2014 Brasil 32 64 171 2022 Catar 32 64 172 (recorde) 2026 EUA/MEX/CAN 48 104 a definir Qual País Já Sediou Mais Copas do Mundo? O México será o primeiro país do mundo a sediar três edições da Copa do Mundo: 1970, 1986 e 2026 — feito inédito na história. Até agora, o recorde era compartilhado com Itália, França e Alemanha, que sediaram duas vezes cada. O México também é o único país a sediar duas finais de Copa (1970 e 1986, ambas no Estádio Azteca). Em 2026, a Copa será disputada em três países pela primeira vez : Estados Unidos, Canadá e México — superando o modelo co-anfitrião de Japão/Coreia em 2002. Serão 16 cidades-sede: 11 nos EUA, 3 no México e 2 no Canadá. O jogo de abertura será no Estádio Azteca, na Cidade do México (México x África do Sul, 11/06 às 16h Brasília), e a final no MetLife Stadium, em Nova York/Nova Jersey (19/07). Os Estados Unidos já sediaram a Copa em 1994, e o Canadá será sede pela primeira vez. A edição de 2026 terá 39 dias de duração, de 11 de junho a 19 de julho, contra 29 dias do Catar em 2022 — também recorde de extensão. Recordes de Gols: Quem São os Maiores Artilheiros? O maior artilheiro da história da Copa do Mundo é o alemão Miroslav Klose , com 16 gols em quatro edições (2002, 2006, 2010 e 2014). Ele superou o brasileiro Ronaldo Fenômeno , que tem 15 gols. O alemão Gerd Müller tem 14, e o francês Just Fontaine tem 13. O recorde de gols em uma única edição é de Just Fontaine, com 13 gols em 1958 — média impressionante de 2,17 gols por jogo (em 6 partidas), recorde absoluto provavelmente inalcançável. Na era moderna, o maior artilheiro em uma Copa foi o brasileiro Ronaldo, com 8 gols em 2002. O húngaro Sándor Kocsis marcou 11 em 1954. O jogador mais jovem a marcar em uma Copa foi o brasileiro Pelé , com 17 anos e 239 dias, em 1958 (na vitória 7×3 sobre a França nas semifinais). O mais velho a marcar foi o camaronês Roger Milla , com 42 anos e 39 dias, em 1994 (contra a Rússia). Tabela de Recordes em Destaque Os principais recordes da Copa do Mundo em uma tabela organizada por categoria: Categoria Recorde Detentor Ano --- --- --- --- Maior artilheiro histórico 16 gols Miroslav Klose (Alemanha) 2002-2014 Mais gols em uma edição 13 gols em 6 jogos Just Fontaine (França) 1958 Campeão mais jovem 17 anos Pelé (Brasil) 1958 Jogador mais velho a marcar 42 anos e 39 dias Roger Milla (Camarões) 1994 Gol mais rápido 11 segundos Hakan Şükür (Turquia) 2002 (3º lugar) Maior goleada Hungria 10×1 El Salvador Hungria 1982 Maior público em uma partida ~200.000 pessoas Brasil x Uruguai (Maracanã) 1950 Mais gols numa edição 172 gols em 64 jogo",
+          "manchete": false
+        },
+        {
+          "n": 3,
+          "titulo": "Assassinato, casamento e roubo: 25 curiosidades das Copas do Mundo",
+          "url": "https://atarde.com.br/copa-do-mundo/assassinato-casamento-e-roubo-25-curiosidades-das-copas-do-mundo-1388105",
+          "dominio": "atarde.com.br",
+          "data": "",
+          "trecho": "Assassinato, casamento e roubo: 25 curiosidades das Copas do Mundo Curiosidades das Copas do Mundo 6. Um cachorro encontrou a Taça da Copa roubada A Taça Jules Rimet desapareceu em 1966, meses antes da Copa da Inglaterra após ser roubada durante uma exposição em Londres. A polícia não conseguia localizar a taça até que um cachorro chamado Pickles encontrou o objeto enrolado em jornais, escondido em um jardim. O animal virou celebridade nacional, apareceu na televisão, recebeu medalhas, participou de eventos oficiais e virou símbolo da Copa do Mundo daquele ano.",
+          "completo": "Menu ![Rádio OUÇA A RÁDIO](https://atardefm.com.br/) Rádio Pesquisa ![Logo A TARDE](/) ![Ícone CLUBE A TARDE](https://clube.atarde.com.br/) ASSINE icon Salvos Pesquisa Busca interna do iBahia Menu HOME COPA DO MUNDO COPA A TARDE Assassinato, casamento e roubo: 25 curiosidades das Copas do Mundo Entre troféus encontrados por cachorros e seleção desistindo por querer jogar descalça, os cem anos ![Marina Branco](/autor/29/marina-branco) Por Marina Branco Atualizada em OUÇA COMPARTILHE ![Compartilhar no Whatsapp](https://api.whatsapp.com/send?text=A%20TARDE%3A%20https%3A%2F%2Fatarde.com.br%2Fcopa-do-mundo%2Fassassinato-casamento-e-roubo-25-curiosidades-das-copas-do-mundo-1388105) ![Compartilhar no Facebook](https://www.facebook.com/sharer.php?u=https%3A%2F%2Fatarde.com.br%2F %2F1388105) ![](https://twitter.com/intent/tweet?text=Assassinato%2C%20casamento%20e%20roubo%3A%2025%20curiosidades%20das%20Copas%20do%20Mundo&url=%0D%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20https%3A%2F%2Fatarde.com.br%2F %2F1388105%0D%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20) ![Compartilhar no Email](/cdn-cgi/l/email-protection 8eb1fdfbece4ebedfab3cfaedacfdccacbb4aecffdfdeffdfde7e0effae1a2aeedeffdefe3ebe0fae1aeebaefce1fbece1b4aebcbbaeedfbfce7e1fde7eaefeaebfdaeeaeffdaecde1feeffdaeeae1aec3fbe0eae1a8ece1eaf7b3e6fafafefdb4a1a1effaeffceaeba0ede1e3a0ecfca1d1a1bfbdb6b6bfbebb \"Compartilhar no E-mail\") Siga o A TARDE no Google ![Google icon](https://profile.google.com/cp/CgsvZy8xMjFsMHhwbQ?pf=1) Nos adicione às suas fontes preferidas ![Favorite icon](https://www.google.com/preferences/source?q=atarde.com.br) Taça da Copa do Mundo - Foto: Divulgação I Fifa A Copa do Mundo não é feita só de títulos, gols e finais épicas. Em quase 100 anos de torneio, o Mundial acumulou histórias absurdas, episódios políticos, lendas urbanas, tragédias, confusões diplomáticas e acontecimentos tão improváveis que parecem roteiro de filme. Nas Copas, as torcidas já testemunharam troféu roubado e encontrado por um cachorro, gol contra virando assassinato, jogador marcando gol sem chuteira, brasileiro casando durante o jogo seleção desistindo porque não podia jogar descalça, príncipe invadindo o gramado, terremoto ameaçando cancelar uma Copa e até um polvo \"prevendo\" resultados. Tudo sobre Copa do mundo em primeira mão! ![Compartilhar no Whatsapp Entre no canal do WhatsApp.](https://whatsapp.com/channel/0029Va5p1Fx8V0tiGjOMVH0C) Curiosidades das Copas do Mundo 1. A final de duas bolas A final da primeira Copa do Mundo, em 1930, começou antes mesmo do apito inicial envolvida em discussão, quando Uruguai e Argentina não chegaram a um acordo sobre qual bola seria utilizada na decisão. Os argentinos defendiam uma bola menor e mais leve. Os uruguaios queriam um modelo diferente, considerado mais pesado. A solução foi quase diplomática: primeiro tempo com bola argentina, segundo tempo com bola uruguaia. No final das contas, os times provaram que a briga valia a pena. A Argentina foi para o intervalo vencendo por 2 a 1, e depois da troca de bola, o Uruguai virou para 4 a 2 e conquistou o primeiro título mundial da história. 2. Árbitro brasileiro encerrou um jogo seis minutos antes do fim Na Copa de 1930, o árbitro brasileiro Gilberto de Almeida Rego protagonizou uma das maiores confusões da história dos Mundiais. Durante Argentina x França, ele recebeu orientação errada do cronometrista e encerrou a partida faltando seis minutos para o tempo regulamentar. Os argentinos comemoraram, foram para o vestiário e alguns jogadores chegaram até a tomar banho, e só depois perceberam o erro. Após cerca de meia hora de discussão, os atletas precisaram voltar ao campo para jogar os minutos restantes. 3. Índia desistiu da Copa porque os jogadores queriam atuar descalços A Copa de 1950 quase teve a participação da Índia, mas a seleção acabou desistindo do torneio em uma situação inacreditável. Na época, muitos atletas indianos tinham o costume de jogar descalços, algo relativamente comum no futebol local. Quando a FIFA informou que o uso de chuteiras seria obrigatório, a federação indiana preferiu abandonar a competição, e o episódio virou uma das histórias mais famosas das primeiras Copas. 4. O \"Maracanazo\" teve quase 200 mil pessoas no estádio O público oficial registrado no Maracanã para a final entre Brasil e Uruguai foi superior a 173 mil pessoas, mas estimativas apontam quase 200 mil torcedores presentes. É, até hoje, o maior público da história do futebol. O silêncio após o gol de Ghiggia virou um dos momentos mais simbólicos da história esportiva brasileira, e há relatos de pessoas chorando nas arquibancadas, desmaiando nas ruas e até entrando em estado de choque após a derrota. Maracanazo - Foto: Museu do Futebol 5. Copa de 1962 quase foi cancelada por causa de um terremoto Dois anos antes da Copa do Chile, disputada em 1962, o país sofreu um dos terremotos m",
+          "manchete": false
+        },
+        {
+          "n": 4,
+          "titulo": "Mundial de 1966: Eusébio, Pickles e o golo fantasma",
+          "url": "https://www.semanariotransmontano.com/4656-mundial-de-1966-lagrimas-de-eusebio-o-cao-que-achou-o-trofeu-e-o-regresso-do-futebol-a-casa",
+          "dominio": "semanariotransmontano.com",
+          "data": "",
+          "trecho": "Mundial de 1966: lágrimas de Eusébio, o cão que achou o troféu e o regresso do futebol a casa O Mundial de 1966 ficou marcado por páginas que cruzaram história, surpresa e emoção: a Inglaterra conquistou o único título mundial do seu palmarés, Eusébio assinou uma campanha goleadora inesquecível, e fora de campo um cão chamado Pickles acabou por recuperar a Taça Jules Rimet. Décadas depois, aquele torneio continua a ser lembrado por golos, reviravoltas e polémicas que alimentam conversas até hoje. [...] Pickles e a Taça Jules Rimet Antes do arranque do torneio houve outro episódio que correu as páginas dos jornais: a Taça Jules Rimet foi roubada de uma vitrina no Central Hall de Westminster. A taça acabou por ser recuperada graças a um cão, o Pickles, que a encontrou enrolada em jornal num arbusto em Londres. O episódio passou a integrar a mitologia do Mundial.",
+          "completo": "Saltar para o conteúdo ![Semanário Transmontano](https://www.semanariotransmontano.com/ \"Semanário Transmontano\") Mundial de 1966: lágrimas de Eusébio, o cão que achou o troféu e o regresso do futebol a casa • Escrito por Tiago Carvalho • Duração da leitura : 4 minutos Mundial de 1966: lágrimas de Eusébio, o cão que achou o troféu e o regresso do futebol a casa © Semanário Transmontano - Mundial de 1966: lágrimas de Eusébio, o cão que achou o troféu e o regresso do futebol a casa Correio em Facebook Correio em Flipboard Partilhar em LinkedIn Correio em Reddit Partilhar em Telegram Partilhar em X Enviar através de Whatsapp Mostrar resumo Ocultar resumo Fase de grupos e primeiras impressões Quartos de final: Goodison Park e a reviravolta histórica A final, Geoff Hurst e o “golo fantasma” Eusébio: goleador e imagem do torneio Pickles e a Taça Jules Rimet Resultados principais O Mundial de 1966 ficou marcado por páginas que cruzaram história, surpresa e emoção: a Inglaterra conquistou o único título mundial do seu palmarés, Eusébio assinou uma campanha goleadora inesquecível, e fora de campo um cão chamado Pickles acabou por recuperar a Taça Jules Rimet. Décadas depois, aquele torneio continua a ser lembrado por golos, reviravoltas e polémicas que alimentam conversas até hoje. Fase de grupos e primeiras impressões A competição abriu a 11 de julho com um empate sem golos entre Inglaterra e Uruguai em Wembley, e a fase de grupos decorreu até 20 de julho, apurando oito equipas para os quartos de final. A Alemanha Ocidental e a Argentina dominaram os seus grupos, com um jovem nome a começar a sobressair: Franz Beckenbauer . A catedral do futebol: Estádio Azteca, palco da mão de Maradona e da cabeçada de Pelé Putin diz que reforçará a cooperação com Moçambique, com foco em áreas estratégicas Portugal venceu os três encontros da fase inicial, destacando-se o triunfo por 3-1 sobre o Brasil bicampeão. A seleção brasileira vinha de uma preparação confusa, com uma lista extensa de convocados, e teve ainda a polémica em torno do estado físico de Pelé após um jogo intenso frente à Bulgária — segundo a Federação Brasileira de Futebol, essas entradas terão condicionado o seu rendimento no seguimento do torneio. Uma surpresa que marcou aquela fase foi a Coreia do Norte: eliminou a Itália por 1-0 e tornou-se a primeira equipa fora da Europa e da América do Sul a alcançar os quartos de final. Quartos de final: Goodison Park e a reviravolta histórica Os quartos disputaram-se a 23 de julho. A Alemanha Ocidental goleou o Uruguai por 4-0, num jogo também marcado por duas expulsões da equipa uruguaia. Jogadores e adeptos celebram reviravolta num estádio antigo A reviravolta histórica de Portugal frente à Coreia do Norte em Goodison Park. Mas a partida que entrou para a memória coletiva foi Portugal-Coreia do Norte, em Goodison Park. Os asiáticos adiantaram-se por 3-0 ainda na primeira parte e deixaram cerca de 40 mil espectadores em choque. Na segunda parte, Eusébio assumiu-se como figura decisiva: marcou quatro golos nesse jogo e liderou a reviravolta que terminou em 5-3 a favor de Portugal. Nas meias-finais, Inglaterra eliminou Portugal por 2-1, enquanto a Alemanha Ocidental venceu a União Soviética por 2-1. Portugal garantiu depois o terceiro lugar ao bater os soviéticos, alcançando assim o melhor resultado da sua história em Mundiais. A final, Geoff Hurst e o “golo fantasma” Mais de 96 mil espectadores encheram Wembley a 30 de julho para a final entre Inglaterra e Alemanha Ocidental — um jogo que se tornaria um dos mais debatidos da história do torneio. Os ingleses venceram por 4-2 após prolongamento e Geoff Hurst assinou um hat-trick. Multidão num estádio antigo durante uma final em Wembley Mais de 96 mil espectadores assistiram à final entre Inglaterra e Alemanha Ocidental. O episódio mais discutido foi o célebre “ golo fantasma ”, cujo lance foi alvo de dúvidas durante décadas; análises e tecnologia posteriores chegaram a sugerir que a bola poderá não ter ultrapassado por completo a linha de golo. Ainda assim, esse golo manteve-se e contribuiu para o único título mundial da Inglaterra. Eusébio: goleador e imagem do torneio Eusébio terminou a prova com nove golos em seis jogos, números que o elevaram a artilheiro do torneio e sustentaram o seu lugar de destaque na história do futebol português. Quatro desses golos foram apontados no encontro com a Coreia do Norte. A imagem do avançado em lágrimas após a eliminação frente à Inglaterra ficou entre as mais perduráveis daquela edição, simbolizando o peso emocional e o legado da sua prestação no Mundial de 1966. Pickles e a Taça Jules Rimet Antes do arranque do torneio houve outro episódio que correu as páginas dos jornais: a Taça Jules Rimet foi roubada de uma vitrina no Central Hall de Westminster. A taça acabou por ser recuperada graças a um cão, o Pickles , que a encontrou enrolada em jornal num arbusto em Londres. O episódio passou a integrar a mitologia do Mundial. Resultados",
+          "manchete": false
+        },
+        {
+          "n": 5,
+          "titulo": "Taça Jules Rimet foi roubada duas vezes e recuperada apenas uma; conheça história - Estadão",
+          "url": "https://www.estadao.com.br/esportes/futebol/taca-jules-rimet-foi-roubada-duas-vezes-e-recuperada-apenas-uma-conheca-a-historia",
+          "dominio": "estadao.com.br",
+          "data": "",
+          "trecho": "Em 20 de março de 1966, quatro meses da Copa do Mundo na Inglaterra, a taça desapareceu de uma exposição em Londres. Uma força tarefa de policiais ingleses trabalhou para solucionar o caso. Um pedido de resgate chegou a ser enviado, mas um cachorrinho chamado Pickles achou o troféu embrulhado em papéis de jornal em um jardim. O suspeito Edward Betchley declarou que realizou o roubo a mando de outra pessoa e passou apenas dois anos preso por extorsão.",
+          "completo": "Gerando resumo Em 1928, o Congresso da Fifa decidiu que a equipe campeã da Copa do Mundo de 1930 , a primeira da história, seria recompensada com uma taça. O então presidente da Fifa, Jules Rimet , ordenou que o troféu fosse feito em ouro e que sua posse definitiva ficasse com o vencedor de três edições da Copa. À época, os dirigentes consideravam o feito praticamente impossível. O Brasil precisou apenas de 40 anos para fazê-lo. Depois das conquistas de 1958 e 1962, o Brasil se tornou tricampeão no México. A taça veio definitivamente para o Brasil e passou a exposta na sede da Confederação Brasileira de Futebol (CBF) , na Rua da Alfândega, 70, centro do Rio de Janeiro. Na noite do dia 19 de dezembro de 1983, a taça foi roubada. Além da importância para a história do futebol, a taça também possuía um grande valor comercial. Na época do roubo, o troféu era avaliado em R$ 189 mil. Taça Jules Rimet, troféu dado aos primeiros campeões da Copa do Mundo da Fifa O roubo foi planejado por Sérgio Peralta, representante do Atlético-MG na CBF e que tinha grande conhecimento do prédio. Ele foi condenado a nove anos de prisão e morreu em agosto de 2003. O ourives Juan Carlos Hernandez, responsável pela fundição da taça, foi condenado a três anos de prisão. O roubo à sede da CBF não foi o primeiro na história da Jules Rimet. Em 20 de março de 1966, quatro meses da Copa do Mundo na Inglaterra, a taça desapareceu de uma exposição em Londres. Uma força tarefa de policiais ingleses trabalhou para solucionar o caso. Um pedido de resgate chegou a ser enviado, mas um cachorrinho chamado Pickles achou o troféu embrulhado em papéis de jornal em um jardim. O suspeito Edward Betchley declarou que realizou o roubo a mando de outra pessoa e passou apenas dois anos preso por extorsão. O roubo nunca chegou a ser totalmente esclarecido. Carlos Alberto Torres levanta a taça Jules Rimet no tri do Brasil - a partir daquele momento, o troféu passaria a ser posse do País Taça atual O troféu atual da Copa do Mundo é a Taça Fifa, criada pelo artista italiano Silvio Gazzaniga. Ela tem 36 centímetros de altura e pesa 4,97 quilos. Sua base é feita de malaquita – um metal semiprecioso – e a imagem que mostra dois jogadores celebrando da vitória e o globo terrestre foi produzida em ouro 18 quilates. Atualmente, os campeões não recebem a posse definitiva do troféu. Para ganhar uma réplica, cada país precisa vencer a competição três vezes.",
+          "manchete": false
+        }
+      ],
+      "n": 1
+    },
+    {
+      "manchete": "Que cachorro encontrou a taça da Copa roubada?",
+      "veiculo": "clicrbs.com.br",
+      "link": "https://atl.clicrbs.com.br/comportamento/em-alta/noticia/2026/06/15-curiosidades-sobre-a-copa-do-mundo-que-vao-deixar-qualquer-conversa-de-jogo-mais-interessante-cmqjwb99401ow012tvrnv3g2v.html",
+      "assunto": "taça Jules Rimet roubada 1966 cachorro Pickles",
+      "editoria": "copas",
+      "nota": 10,
+      "violencia": false,
+      "checagem": {
+        "afirmacoes": [
+          {
+            "texto": "A Taça Jules Rimet foi encontrada em 1966 por um cachorro chamado Pickles durante um passeio com seu dono.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2,
+              3,
+              4,
+              5
+            ],
+            "independentes": 5,
+            "oficial": false,
+            "veiculos": [
+              "clicrbs.com.br",
+              "aquiesportes.com.br",
+              "atarde.com.br",
+              "semanariotransmontano.com",
+              "Estadão"
+            ],
+            "reconhecidos": 2
+          },
+          {
+            "texto": "O troféu havia sido roubado meses antes do início da Copa do Mundo de 1966, durante uma exposição em Londres.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              4,
+              5
+            ],
+            "independentes": 3,
+            "oficial": false,
+            "veiculos": [
+              "clicrbs.com.br",
+              "semanariotransmontano.com",
+              "Estadão"
+            ],
+            "reconhecidos": 2
+          },
+          {
+            "texto": "A taça foi localizada embrulhada em papéis de jornal em um arbusto ou jardim em Londres.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              4,
+              5
+            ],
+            "independentes": 2,
+            "oficial": false,
+            "veiculos": [
+              "semanariotransmontano.com",
+              "Estadão"
+            ],
+            "reconhecidos": 1
+          },
+          {
+            "texto": "O cachorro Pickles virou celebridade após o episódio, ganhando prêmio e participando de programas de TV.",
+            "status": "FONTE ÚNICA",
+            "fontes": [
+              1
+            ],
+            "independentes": 1,
+            "oficial": false,
+            "veiculos": [
+              "clicrbs.com.br"
+            ],
+            "reconhecidos": 1
+          },
+          {
+            "texto": "A Taça Jules Rimet também foi roubada em 1983 da sede da CBF, no Rio de Janeiro, e nunca mais foi recuperada.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              5
+            ],
+            "independentes": 2,
+            "oficial": false,
+            "veiculos": [
+              "clicrbs.com.br",
+              "Estadão"
+            ],
+            "reconhecidos": 2
+          }
+        ],
+        "fato_central": "A Taça Jules Rimet roubada em 1966 foi encontrada por um cachorro chamado Pickles, que a localizou embrulhada em jornais em um arbusto em Londres.",
+        "ressalvas": "",
+        "lados": "",
+        "data_do_fato": "março de 1966",
+        "veredito": "PASSA",
+        "motivo": "O fato central sobre o cachorro Pickles encontrar a taça Jules Rimet em 1966 é amplamente confirmado pelas matérias.",
+        "ajustes": []
+      },
+      "fontes": [
+        {
+          "n": 1,
+          "titulo": "15 curiosidades sobre a Copa do Mundo para os amantes de futebol",
+          "url": "https://atl.clicrbs.com.br/comportamento/em-alta/noticia/2026/06/15-curiosidades-sobre-a-copa-do-mundo-que-vao-deixar-qualquer-conversa-de-jogo-mais-interessante-cmqjwb99401ow012tvrnv3g2v.html",
+          "dominio": "atl.clicrbs.com.br",
+          "data": "",
+          "trecho": "2. Um cachorro já salvou a Copa do Mundo Em 1966, poucos meses antes do início do Mundial na Inglaterra, a Taça Jules Rimet foi roubada durante uma exposição em Londres. O troféu desapareceu por sete dias até ser encontrado por um cachorro chamado Pickles, que farejava a região durante um passeio com seu dono. O animal virou celebridade no país, ganhou prêmio e até participou de programas de TV após ajudar a recuperar o símbolo mais importante do futebol mundial. [...] 6. A taça da Copa já foi roubada duas vezes A primeira aconteceu em Londres, em 1966. O troféu foi encontrado por um cachorro chamado Pickles durante um passeio, como já te contamos. Já em 1983, a Taça Jules Rimet desapareceu da sede da CBF e nunca mais foi recuperada. 7. O primeiro campeão foi o Uruguai A estreia da Copa do Mundo aconteceu em 1930, com apenas 13 seleções. Na final, os donos da casa derrotaram a Argentina ",
+          "completo": "A Copa do Mundo de 2026 já está movimentando torcedores nos Estados Unidos, México e Canadá. Enquanto a disputa pelo título domina as conversas, existe um universo de fatos curiosos que ajuda a explicar por que o torneio é um dos maiores eventos do planeta. Entre recordes improváveis, personagens inesperados e momentos que mudaram a história do futebol, a ATL reuniu 15 curiosidades sobre a Copa do Mundo para você entrar ainda mais no clima do Mundial. 1. A Copa de 2026 é a maior de todas Pela primeira vez, 48 seleções participam do torneio. O aumento em relação às antigas 32 equipes fez a competição chegar à marca de 104 partidas, um recorde na história dos Mundiais. FIFA/Fotos Públicas 2. Um cachorro já salvou a Copa do Mundo Em 1966, poucos meses antes do início do Mundial na Inglaterra, a Taça Jules Rimet foi roubada durante uma exposição em Londres. O troféu desapareceu por sete dias até ser encontrado por um cachorro chamado Pickles, que farejava a região durante um passeio com seu dono. O animal virou celebridade no país, ganhou prêmio e até participou de programas de TV após ajudar a recuperar o símbolo mais importante do futebol mundial. A taça foi o primeiro troféu oficial da Copa do Mundo, e junto a ela foi estipulada uma regra de que primeira seleção que vencesse três Copas do Mundo ficaria com o troféu em definitivo, feito alcançado pelo Brasil em 1970. Reprodução 3. O México entrou para a história Com a edição de 2026, o país se tornou o primeiro a receber uma Copa masculina pela terceira vez. As outras foram em 1970 e 1986, dois torneios que marcaram gerações de fãs de futebol. 4. O Estádio Azteca alcançou um feito único Nenhum outro estádio recebeu jogos em três Copas diferentes. O lendário palco da Cidade do México já foi cenário de conquistas de Pelé e Maradona e agora volta a fazer parte da história do torneio. 5. O Brasil nunca ficou de fora Entre todas as seleções do planeta, apenas uma participou de todas as edições da Copa do Mundo: o Brasil. A equipe também segue como a maior campeã da competição, com cinco títulos. Marcelo Camargo/Agência Brasil 6. A taça da Copa já foi roubada duas vezes A primeira aconteceu em Londres, em 1966. O troféu foi encontrado por um cachorro chamado Pickles durante um passeio, como já te contamos. Já em 1983, a Taça Jules Rimet desapareceu da sede da CBF e nunca mais foi recuperada. 7. O primeiro campeão foi o Uruguai A estreia da Copa do Mundo aconteceu em 1930, com apenas 13 seleções. Na final, os donos da casa derrotaram a Argentina e levantaram a primeira taça da história. 8. A maior goleada não envolve o famoso 7 a 1 O placar mais elástico de um Mundial aconteceu em 1982. A Hungria venceu El Salvador por 10 a 1, resultado que continua imbatível mais de quatro décadas depois. 9. O jogo com mais gols teve 12 bolas na rede Suíça e Áustria protagonizaram uma partida histórica na Copa de 1954. O confronto terminou em 7 a 5 e segue como o duelo mais movimentado da competição. 10. Pelé continua dono de um recorde impressionante O Rei do Futebol é o jogador mais jovem a marcar um gol em Copas. Ele tinha apenas 17 anos quando balançou as redes no Mundial de 1958. 11. Um francês marcou 13 gols em uma única edição O atacante Just Fontaine fez algo que parece impossível nos dias atuais. Na Copa de 1958, ele anotou 13 gols em apenas seis partidas e segue como recordista em uma única edição. 12. Um polvo previu resultados da Copa Durante o Mundial de 2010, na África do Sul, um polvo chamado Paul virou fenômeno mundial ao acertar os resultados dos jogos da Alemanha e até a seleção campeã do torneio. Antes das partidas, ele escolhia entre caixas com as bandeiras das equipes. O índice de acertos chamou tanta atenção que o animal se tornou uma das figuras mais comentadas daquela Copa. Reprodução 13. A primeira Copa transmitida em cores foi em 1970 Muita gente associa aquela seleção brasileira tricampeã às imagens coloridas que marcaram época. O Mundial do México foi o primeiro exibido dessa forma para grande parte do mundo. 14. O gol mais rápido saiu antes de muita gente sentar no sofá Na disputa pelo terceiro lugar da Copa de 2002, o turco Hakan Şükür marcou contra a Coreia do Sul com apenas 11 segundos de jogo. 15. A tecnologia virou protagonista no futebol A bola oficial da Copa de 2026 conta com sensores capazes de enviar dados em tempo real para auxiliar o VAR. Cada toque gera informações que ajudam a analisar lances com mais precisão. A Copa guarda histórias que sobrevivem ao apito final Títulos, gols e campeões fazem parte da memória coletiva do futebol, mas são essas curiosidades que ajudam a transformar a Copa do Mundo em um evento que atravessa gerações. Entre recordes improváveis, personagens inesperados e novas tecnologias, cada edição acrescenta mais um capítulo a uma história que começou em 1930 e continua sendo escrita em 2026. Meta description: Conheça 15 curiosidades sobre a Copa do Mundo, incluindo recordes históricos, histórias inusitadas e fatos mar",
+          "manchete": false
+        },
+        {
+          "n": 2,
+          "titulo": "Curiosidades da Copa do Mundo: 20 Recordes e Fatos",
+          "url": "https://aquiesportes.com.br/futebol/copa-2026/copa-recordes-e-curiosidades",
+          "dominio": "aquiesportes.com.br",
+          "data": "",
+          "trecho": "20 recordes e curiosidades da Copa do Mundo em destaque: Hungria 10×1 El Salvador (1982) é a maior goleada da história; Miroslav Klose é o maior artilheiro (16 gols); Just Fontaine tem o recorde numa única edição (13 gols em 1958); Pelé foi o campeão mais jovem (17 anos, 1958); Brasil é o único país presente em todas as 22 edições; México será o 1º país a sediar 3 Copas (1970, 1986, 2026); e o cão Pickles achou a Jules Rimet roubada em 1966. [...] Curiosidades da Copa do Mundo Sobre o Troféu Você sabia? A Taça Jules Rimet roubada em 1966 foi encontrada por um cão chamado Pickles! Após o roubo durante uma exposição pública em Londres (4 meses antes da Copa), Pickles farejou um pacote embrulhado em jornal embaixo de uma cerca em Beulah Hill (sul de Londres). O cão e seu dono ficaram famosos no mundo todo — Pickles recebeu medalha de prata e ano de comida grátis.",
+          "completo": "20 recordes e curiosidades da Copa do Mundo em destaque: Hungria 10×1 El Salvador (1982) é a maior goleada da história; Miroslav Klose é o maior artilheiro (16 gols); Just Fontaine tem o recorde numa única edição (13 gols em 1958); Pelé foi o campeão mais jovem (17 anos, 1958); Brasil é o único país presente em todas as 22 edições; México será o 1º país a sediar 3 Copas (1970, 1986, 2026); e o cão Pickles achou a Jules Rimet roubada em 1966. A Copa do Mundo é o maior evento do futebol mundial, organizado pela FIFA a cada quatro anos. A primeira edição foi em 1930, no Uruguai, com 13 seleções. Desde então, o torneio acumula recordes e curiosidades da Copa do Mundo que surpreendem até os fãs mais antigos — desde o cão Pickles encontrando a Jules Rimet roubada até o gol mais rápido da história (11 segundos, de Hakan Şükür em 2002). Neste artigo, você descobrirá dados sobre número de participantes, países-sede, artilheiros, troféu e as principais mudanças para 2026. Mais informações em Olympics.com e Wikipedia . Índice Quantas Seleções Participam da Copa do Mundo? A Copa do Mundo já teve diferentes números de participantes ao longo da história. Em 1930, eram 13 seleções. De 1934 a 1978, o número variou entre 13 e 16 (1950 teve apenas 13 devido a desistências). De 1982 a 1994, foram 24 equipes. De 1998 a 2022, o torneio contou com 32 seleções. Em 2026, serão 48 seleções — a maior expansão da história. O aumento para 48 times foi anunciado em 2017 pelo presidente da FIFA, Gianni Infantino. A medida visa dar mais oportunidades a países de todos os continentes — pela primeira vez todas as 6 confederações têm vaga garantida na fase final. Em 2026, serão 104 jogos no total, contra 64 das edições anteriores (+62,5%). A distribuição de vagas por continente em 2026 é: UEFA (Europa) 16, CAF (África) 9, AFC (Ásia) 8, CONMEBOL (América do Sul) 6, CONCACAF (América do Norte/Central/Caribe) 6 (incluindo os 3 anfitriões), OFC (Oceania) 1 e mais 2 vagas via repescagem intercontinental. Evolução das Copas do Mundo (1930-2026) A Copa do Mundo cresceu progressivamente desde 1930. A tabela abaixo mostra a evolução do número de seleções, jogos e total de gols nas principais edições marcantes: Ano Sede Seleções Jogos Total de Gols --- --- --- --- --- 1930 Uruguai 13 18 70 1950 Brasil 13 22 88 1954 Suíça 16 26 140 1958 Suécia 16 35 126 1982 Espanha 24 52 146 1998 França 32 64 171 2014 Brasil 32 64 171 2022 Catar 32 64 172 (recorde) 2026 EUA/MEX/CAN 48 104 a definir Qual País Já Sediou Mais Copas do Mundo? O México será o primeiro país do mundo a sediar três edições da Copa do Mundo: 1970, 1986 e 2026 — feito inédito na história. Até agora, o recorde era compartilhado com Itália, França e Alemanha, que sediaram duas vezes cada. O México também é o único país a sediar duas finais de Copa (1970 e 1986, ambas no Estádio Azteca). Em 2026, a Copa será disputada em três países pela primeira vez : Estados Unidos, Canadá e México — superando o modelo co-anfitrião de Japão/Coreia em 2002. Serão 16 cidades-sede: 11 nos EUA, 3 no México e 2 no Canadá. O jogo de abertura será no Estádio Azteca, na Cidade do México (México x África do Sul, 11/06 às 16h Brasília), e a final no MetLife Stadium, em Nova York/Nova Jersey (19/07). Os Estados Unidos já sediaram a Copa em 1994, e o Canadá será sede pela primeira vez. A edição de 2026 terá 39 dias de duração, de 11 de junho a 19 de julho, contra 29 dias do Catar em 2022 — também recorde de extensão. Recordes de Gols: Quem São os Maiores Artilheiros? O maior artilheiro da história da Copa do Mundo é o alemão Miroslav Klose , com 16 gols em quatro edições (2002, 2006, 2010 e 2014). Ele superou o brasileiro Ronaldo Fenômeno , que tem 15 gols. O alemão Gerd Müller tem 14, e o francês Just Fontaine tem 13. O recorde de gols em uma única edição é de Just Fontaine, com 13 gols em 1958 — média impressionante de 2,17 gols por jogo (em 6 partidas), recorde absoluto provavelmente inalcançável. Na era moderna, o maior artilheiro em uma Copa foi o brasileiro Ronaldo, com 8 gols em 2002. O húngaro Sándor Kocsis marcou 11 em 1954. O jogador mais jovem a marcar em uma Copa foi o brasileiro Pelé , com 17 anos e 239 dias, em 1958 (na vitória 7×3 sobre a França nas semifinais). O mais velho a marcar foi o camaronês Roger Milla , com 42 anos e 39 dias, em 1994 (contra a Rússia). Tabela de Recordes em Destaque Os principais recordes da Copa do Mundo em uma tabela organizada por categoria: Categoria Recorde Detentor Ano --- --- --- --- Maior artilheiro histórico 16 gols Miroslav Klose (Alemanha) 2002-2014 Mais gols em uma edição 13 gols em 6 jogos Just Fontaine (França) 1958 Campeão mais jovem 17 anos Pelé (Brasil) 1958 Jogador mais velho a marcar 42 anos e 39 dias Roger Milla (Camarões) 1994 Gol mais rápido 11 segundos Hakan Şükür (Turquia) 2002 (3º lugar) Maior goleada Hungria 10×1 El Salvador Hungria 1982 Maior público em uma partida ~200.000 pessoas Brasil x Uruguai (Maracanã) 1950 Mais gols numa edição 172 gols em 64 jogo",
+          "manchete": false
+        },
+        {
+          "n": 3,
+          "titulo": "Assassinato, casamento e roubo: 25 curiosidades das Copas do Mundo",
+          "url": "https://atarde.com.br/copa-do-mundo/assassinato-casamento-e-roubo-25-curiosidades-das-copas-do-mundo-1388105",
+          "dominio": "atarde.com.br",
+          "data": "",
+          "trecho": "Assassinato, casamento e roubo: 25 curiosidades das Copas do Mundo Curiosidades das Copas do Mundo 6. Um cachorro encontrou a Taça da Copa roubada A Taça Jules Rimet desapareceu em 1966, meses antes da Copa da Inglaterra após ser roubada durante uma exposição em Londres. A polícia não conseguia localizar a taça até que um cachorro chamado Pickles encontrou o objeto enrolado em jornais, escondido em um jardim. O animal virou celebridade nacional, apareceu na televisão, recebeu medalhas, participou de eventos oficiais e virou símbolo da Copa do Mundo daquele ano.",
+          "completo": "Menu ![Rádio OUÇA A RÁDIO](https://atardefm.com.br/) Rádio Pesquisa ![Logo A TARDE](/) ![Ícone CLUBE A TARDE](https://clube.atarde.com.br/) ASSINE icon Salvos Pesquisa Busca interna do iBahia Menu HOME COPA DO MUNDO COPA A TARDE Assassinato, casamento e roubo: 25 curiosidades das Copas do Mundo Entre troféus encontrados por cachorros e seleção desistindo por querer jogar descalça, os cem anos ![Marina Branco](/autor/29/marina-branco) Por Marina Branco Atualizada em OUÇA COMPARTILHE ![Compartilhar no Whatsapp](https://api.whatsapp.com/send?text=A%20TARDE%3A%20https%3A%2F%2Fatarde.com.br%2Fcopa-do-mundo%2Fassassinato-casamento-e-roubo-25-curiosidades-das-copas-do-mundo-1388105) ![Compartilhar no Facebook](https://www.facebook.com/sharer.php?u=https%3A%2F%2Fatarde.com.br%2F %2F1388105) ![](https://twitter.com/intent/tweet?text=Assassinato%2C%20casamento%20e%20roubo%3A%2025%20curiosidades%20das%20Copas%20do%20Mundo&url=%0D%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20https%3A%2F%2Fatarde.com.br%2F %2F1388105%0D%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20) ![Compartilhar no Email](/cdn-cgi/l/email-protection 8eb1fdfbece4ebedfab3cfaedacfdccacbb4aecffdfdeffdfde7e0effae1a2aeedeffdefe3ebe0fae1aeebaefce1fbece1b4aebcbbaeedfbfce7e1fde7eaefeaebfdaeeaeffdaecde1feeffdaeeae1aec3fbe0eae1a8ece1eaf7b3e6fafafefdb4a1a1effaeffceaeba0ede1e3a0ecfca1d1a1bfbdb6b6bfbebb \"Compartilhar no E-mail\") Siga o A TARDE no Google ![Google icon](https://profile.google.com/cp/CgsvZy8xMjFsMHhwbQ?pf=1) Nos adicione às suas fontes preferidas ![Favorite icon](https://www.google.com/preferences/source?q=atarde.com.br) Taça da Copa do Mundo - Foto: Divulgação I Fifa A Copa do Mundo não é feita só de títulos, gols e finais épicas. Em quase 100 anos de torneio, o Mundial acumulou histórias absurdas, episódios políticos, lendas urbanas, tragédias, confusões diplomáticas e acontecimentos tão improváveis que parecem roteiro de filme. Nas Copas, as torcidas já testemunharam troféu roubado e encontrado por um cachorro, gol contra virando assassinato, jogador marcando gol sem chuteira, brasileiro casando durante o jogo seleção desistindo porque não podia jogar descalça, príncipe invadindo o gramado, terremoto ameaçando cancelar uma Copa e até um polvo \"prevendo\" resultados. Tudo sobre Copa do mundo em primeira mão! ![Compartilhar no Whatsapp Entre no canal do WhatsApp.](https://whatsapp.com/channel/0029Va5p1Fx8V0tiGjOMVH0C) Curiosidades das Copas do Mundo 1. A final de duas bolas A final da primeira Copa do Mundo, em 1930, começou antes mesmo do apito inicial envolvida em discussão, quando Uruguai e Argentina não chegaram a um acordo sobre qual bola seria utilizada na decisão. Os argentinos defendiam uma bola menor e mais leve. Os uruguaios queriam um modelo diferente, considerado mais pesado. A solução foi quase diplomática: primeiro tempo com bola argentina, segundo tempo com bola uruguaia. No final das contas, os times provaram que a briga valia a pena. A Argentina foi para o intervalo vencendo por 2 a 1, e depois da troca de bola, o Uruguai virou para 4 a 2 e conquistou o primeiro título mundial da história. 2. Árbitro brasileiro encerrou um jogo seis minutos antes do fim Na Copa de 1930, o árbitro brasileiro Gilberto de Almeida Rego protagonizou uma das maiores confusões da história dos Mundiais. Durante Argentina x França, ele recebeu orientação errada do cronometrista e encerrou a partida faltando seis minutos para o tempo regulamentar. Os argentinos comemoraram, foram para o vestiário e alguns jogadores chegaram até a tomar banho, e só depois perceberam o erro. Após cerca de meia hora de discussão, os atletas precisaram voltar ao campo para jogar os minutos restantes. 3. Índia desistiu da Copa porque os jogadores queriam atuar descalços A Copa de 1950 quase teve a participação da Índia, mas a seleção acabou desistindo do torneio em uma situação inacreditável. Na época, muitos atletas indianos tinham o costume de jogar descalços, algo relativamente comum no futebol local. Quando a FIFA informou que o uso de chuteiras seria obrigatório, a federação indiana preferiu abandonar a competição, e o episódio virou uma das histórias mais famosas das primeiras Copas. 4. O \"Maracanazo\" teve quase 200 mil pessoas no estádio O público oficial registrado no Maracanã para a final entre Brasil e Uruguai foi superior a 173 mil pessoas, mas estimativas apontam quase 200 mil torcedores presentes. É, até hoje, o maior público da história do futebol. O silêncio após o gol de Ghiggia virou um dos momentos mais simbólicos da história esportiva brasileira, e há relatos de pessoas chorando nas arquibancadas, desmaiando nas ruas e até entrando em estado de choque após a derrota. Maracanazo - Foto: Museu do Futebol 5. Copa de 1962 quase foi cancelada por causa de um terremoto Dois anos antes da Copa do Chile, disputada em 1962, o país sofreu um dos terremotos m",
+          "manchete": false
+        },
+        {
+          "n": 4,
+          "titulo": "Mundial de 1966: Eusébio, Pickles e o golo fantasma",
+          "url": "https://www.semanariotransmontano.com/4656-mundial-de-1966-lagrimas-de-eusebio-o-cao-que-achou-o-trofeu-e-o-regresso-do-futebol-a-casa",
+          "dominio": "semanariotransmontano.com",
+          "data": "",
+          "trecho": "Mundial de 1966: lágrimas de Eusébio, o cão que achou o troféu e o regresso do futebol a casa O Mundial de 1966 ficou marcado por páginas que cruzaram história, surpresa e emoção: a Inglaterra conquistou o único título mundial do seu palmarés, Eusébio assinou uma campanha goleadora inesquecível, e fora de campo um cão chamado Pickles acabou por recuperar a Taça Jules Rimet. Décadas depois, aquele torneio continua a ser lembrado por golos, reviravoltas e polémicas que alimentam conversas até hoje. [...] Pickles e a Taça Jules Rimet Antes do arranque do torneio houve outro episódio que correu as páginas dos jornais: a Taça Jules Rimet foi roubada de uma vitrina no Central Hall de Westminster. A taça acabou por ser recuperada graças a um cão, o Pickles, que a encontrou enrolada em jornal num arbusto em Londres. O episódio passou a integrar a mitologia do Mundial.",
+          "completo": "Saltar para o conteúdo ![Semanário Transmontano](https://www.semanariotransmontano.com/ \"Semanário Transmontano\") Mundial de 1966: lágrimas de Eusébio, o cão que achou o troféu e o regresso do futebol a casa • Escrito por Tiago Carvalho • Duração da leitura : 4 minutos Mundial de 1966: lágrimas de Eusébio, o cão que achou o troféu e o regresso do futebol a casa © Semanário Transmontano - Mundial de 1966: lágrimas de Eusébio, o cão que achou o troféu e o regresso do futebol a casa Correio em Facebook Correio em Flipboard Partilhar em LinkedIn Correio em Reddit Partilhar em Telegram Partilhar em X Enviar através de Whatsapp Mostrar resumo Ocultar resumo Fase de grupos e primeiras impressões Quartos de final: Goodison Park e a reviravolta histórica A final, Geoff Hurst e o “golo fantasma” Eusébio: goleador e imagem do torneio Pickles e a Taça Jules Rimet Resultados principais O Mundial de 1966 ficou marcado por páginas que cruzaram história, surpresa e emoção: a Inglaterra conquistou o único título mundial do seu palmarés, Eusébio assinou uma campanha goleadora inesquecível, e fora de campo um cão chamado Pickles acabou por recuperar a Taça Jules Rimet. Décadas depois, aquele torneio continua a ser lembrado por golos, reviravoltas e polémicas que alimentam conversas até hoje. Fase de grupos e primeiras impressões A competição abriu a 11 de julho com um empate sem golos entre Inglaterra e Uruguai em Wembley, e a fase de grupos decorreu até 20 de julho, apurando oito equipas para os quartos de final. A Alemanha Ocidental e a Argentina dominaram os seus grupos, com um jovem nome a começar a sobressair: Franz Beckenbauer . A catedral do futebol: Estádio Azteca, palco da mão de Maradona e da cabeçada de Pelé Putin diz que reforçará a cooperação com Moçambique, com foco em áreas estratégicas Portugal venceu os três encontros da fase inicial, destacando-se o triunfo por 3-1 sobre o Brasil bicampeão. A seleção brasileira vinha de uma preparação confusa, com uma lista extensa de convocados, e teve ainda a polémica em torno do estado físico de Pelé após um jogo intenso frente à Bulgária — segundo a Federação Brasileira de Futebol, essas entradas terão condicionado o seu rendimento no seguimento do torneio. Uma surpresa que marcou aquela fase foi a Coreia do Norte: eliminou a Itália por 1-0 e tornou-se a primeira equipa fora da Europa e da América do Sul a alcançar os quartos de final. Quartos de final: Goodison Park e a reviravolta histórica Os quartos disputaram-se a 23 de julho. A Alemanha Ocidental goleou o Uruguai por 4-0, num jogo também marcado por duas expulsões da equipa uruguaia. Jogadores e adeptos celebram reviravolta num estádio antigo A reviravolta histórica de Portugal frente à Coreia do Norte em Goodison Park. Mas a partida que entrou para a memória coletiva foi Portugal-Coreia do Norte, em Goodison Park. Os asiáticos adiantaram-se por 3-0 ainda na primeira parte e deixaram cerca de 40 mil espectadores em choque. Na segunda parte, Eusébio assumiu-se como figura decisiva: marcou quatro golos nesse jogo e liderou a reviravolta que terminou em 5-3 a favor de Portugal. Nas meias-finais, Inglaterra eliminou Portugal por 2-1, enquanto a Alemanha Ocidental venceu a União Soviética por 2-1. Portugal garantiu depois o terceiro lugar ao bater os soviéticos, alcançando assim o melhor resultado da sua história em Mundiais. A final, Geoff Hurst e o “golo fantasma” Mais de 96 mil espectadores encheram Wembley a 30 de julho para a final entre Inglaterra e Alemanha Ocidental — um jogo que se tornaria um dos mais debatidos da história do torneio. Os ingleses venceram por 4-2 após prolongamento e Geoff Hurst assinou um hat-trick. Multidão num estádio antigo durante uma final em Wembley Mais de 96 mil espectadores assistiram à final entre Inglaterra e Alemanha Ocidental. O episódio mais discutido foi o célebre “ golo fantasma ”, cujo lance foi alvo de dúvidas durante décadas; análises e tecnologia posteriores chegaram a sugerir que a bola poderá não ter ultrapassado por completo a linha de golo. Ainda assim, esse golo manteve-se e contribuiu para o único título mundial da Inglaterra. Eusébio: goleador e imagem do torneio Eusébio terminou a prova com nove golos em seis jogos, números que o elevaram a artilheiro do torneio e sustentaram o seu lugar de destaque na história do futebol português. Quatro desses golos foram apontados no encontro com a Coreia do Norte. A imagem do avançado em lágrimas após a eliminação frente à Inglaterra ficou entre as mais perduráveis daquela edição, simbolizando o peso emocional e o legado da sua prestação no Mundial de 1966. Pickles e a Taça Jules Rimet Antes do arranque do torneio houve outro episódio que correu as páginas dos jornais: a Taça Jules Rimet foi roubada de uma vitrina no Central Hall de Westminster. A taça acabou por ser recuperada graças a um cão, o Pickles , que a encontrou enrolada em jornal num arbusto em Londres. O episódio passou a integrar a mitologia do Mundial. Resultados",
+          "manchete": false
+        },
+        {
+          "n": 5,
+          "titulo": "Taça Jules Rimet foi roubada duas vezes e recuperada apenas uma; conheça história - Estadão",
+          "url": "https://www.estadao.com.br/esportes/futebol/taca-jules-rimet-foi-roubada-duas-vezes-e-recuperada-apenas-uma-conheca-a-historia",
+          "dominio": "estadao.com.br",
+          "data": "",
+          "trecho": "Em 20 de março de 1966, quatro meses da Copa do Mundo na Inglaterra, a taça desapareceu de uma exposição em Londres. Uma força tarefa de policiais ingleses trabalhou para solucionar o caso. Um pedido de resgate chegou a ser enviado, mas um cachorrinho chamado Pickles achou o troféu embrulhado em papéis de jornal em um jardim. O suspeito Edward Betchley declarou que realizou o roubo a mando de outra pessoa e passou apenas dois anos preso por extorsão.",
+          "completo": "Gerando resumo Em 1928, o Congresso da Fifa decidiu que a equipe campeã da Copa do Mundo de 1930 , a primeira da história, seria recompensada com uma taça. O então presidente da Fifa, Jules Rimet , ordenou que o troféu fosse feito em ouro e que sua posse definitiva ficasse com o vencedor de três edições da Copa. À época, os dirigentes consideravam o feito praticamente impossível. O Brasil precisou apenas de 40 anos para fazê-lo. Depois das conquistas de 1958 e 1962, o Brasil se tornou tricampeão no México. A taça veio definitivamente para o Brasil e passou a exposta na sede da Confederação Brasileira de Futebol (CBF) , na Rua da Alfândega, 70, centro do Rio de Janeiro. Na noite do dia 19 de dezembro de 1983, a taça foi roubada. Além da importância para a história do futebol, a taça também possuía um grande valor comercial. Na época do roubo, o troféu era avaliado em R$ 189 mil. Taça Jules Rimet, troféu dado aos primeiros campeões da Copa do Mundo da Fifa O roubo foi planejado por Sérgio Peralta, representante do Atlético-MG na CBF e que tinha grande conhecimento do prédio. Ele foi condenado a nove anos de prisão e morreu em agosto de 2003. O ourives Juan Carlos Hernandez, responsável pela fundição da taça, foi condenado a três anos de prisão. O roubo à sede da CBF não foi o primeiro na história da Jules Rimet. Em 20 de março de 1966, quatro meses da Copa do Mundo na Inglaterra, a taça desapareceu de uma exposição em Londres. Uma força tarefa de policiais ingleses trabalhou para solucionar o caso. Um pedido de resgate chegou a ser enviado, mas um cachorrinho chamado Pickles achou o troféu embrulhado em papéis de jornal em um jardim. O suspeito Edward Betchley declarou que realizou o roubo a mando de outra pessoa e passou apenas dois anos preso por extorsão. O roubo nunca chegou a ser totalmente esclarecido. Carlos Alberto Torres levanta a taça Jules Rimet no tri do Brasil - a partir daquele momento, o troféu passaria a ser posse do País Taça atual O troféu atual da Copa do Mundo é a Taça Fifa, criada pelo artista italiano Silvio Gazzaniga. Ela tem 36 centímetros de altura e pesa 4,97 quilos. Sua base é feita de malaquita – um metal semiprecioso – e a imagem que mostra dois jogadores celebrando da vitória e o globo terrestre foi produzida em ouro 18 quilates. Atualmente, os campeões não recebem a posse definitiva do troféu. Para ganhar uma réplica, cada país precisa vencer a competição três vezes.",
+          "manchete": false
+        }
+      ],
+      "n": 1
+    }
+  ],
+  "noticias_fora": [],
+  "roteiro": {
+    "gancho_fala": "Um cachorro achou a taça da Copa no arbusto.",
+    "gancho_tela": "A taça achada por um *cachorro*",
+    "titulo": "Que cachorro encontrou a taça da Copa roubada? | VARzeiro",
+    "descricao": "Descubra como um cachorro chamado Pickles achou a Taça Jules Rimet em Londres em mil novecentos e sessenta e seis.",
+    "pergunta": "Você sabia dessa história do cachorro? 👇",
+    "hashtags": [
+      "copadomundo",
+      "futebol",
+      "curiosidades"
+    ],
+    "cenas": [
+      {
+        "fala": "A taça Jules Rimet sumiu em mil novecentos e sessenta e seis, antes do mundial na Inglaterra, durante uma exposição pública em Londres.",
+        "tela": "O sumiço da taça em *mil novecentos e sessenta e seis*",
+        "destaque": "1966",
+        "contexto": "Ano do sumiço da taça na Inglaterra.",
+        "imagens": [
+          "vintage leather soccer ball",
+          "empty stadium stands",
+          "old football goal"
+        ],
+        "imagem_ia": "A black and white close up of a vintage leather soccer ball resting on old grass in a stadium.",
+        "noticia": 1,
+        "editoria": "copas",
+        "imagem_prompt": "vintage leather soccer ball",
+        "modelo": ""
+      },
+      {
+        "fala": "Meses depois, um cão chamado Pickles surpreendeu a todos durante um simples passeio de rotina com o seu tutor.",
+        "tela": "Passeio do cão *Pickles*",
+        "destaque": "Pickles",
+        "contexto": "Nome do cão responsável pela descoberta histórica.",
+        "imagens": [
+          "classic leather soccer ball",
+          "corner flag on pitch",
+          "stadium floodlights off"
+        ],
+        "imagem_ia": "A classic leather soccer ball sitting near a corner flag on an empty football pitch.",
+        "noticia": 1,
+        "editoria": "copas",
+        "imagem_prompt": "classic leather soccer ball",
+        "modelo": ""
+      },
+      {
+        "fala": "O animal fuçou um arbusto e encontrou o troféu mundial perfeitamente embrulhado em papéis de jornal velho.",
+        "tela": "Troféu no *arbusto*",
+        "destaque": "Jornais",
+        "contexto": "Material que envolvia o troféu escondido.",
+        "imagens": [
+          "soccer field grass",
+          "whistle on grass",
+          "football goal net"
+        ],
+        "imagem_ia": "A metal referee whistle lying on green soccer field grass near the goal net.",
+        "noticia": 1,
+        "editoria": "copas",
+        "imagem_prompt": "soccer field grass",
+        "modelo": ""
+      },
+      {
+        "fala": "Graças ao faro do pet, o troféu voltou a salvo para a competição, mas anos mais tarde a peça sumiria de vez no Rio de Janeiro.",
+        "tela": "O fim da *taça*",
+        "destaque": "Rio de Janeiro",
+        "contexto": "Local do desaparecimento definitivo do troféu.",
+        "imagens": [
+          "worn out soccer ball",
+          "goalposts and net",
+          "soccer cleats on grass"
+        ],
+        "imagem_ia": "A worn out soccer ball resting on the penalty spot of a green grass field.",
+        "noticia": 1,
+        "editoria": "copas",
+        "imagem_prompt": "worn out soccer ball",
+        "modelo": ""
+      }
+    ],
+    "cartao_avisos": [],
+    "fechamento_fala": "Curtiu a história? Segue o VARzeiro.",
+    "fechamento_tela": "Segue o *VARzeiro*",
+    "serie": "Curiosidade da bola",
+    "formato": "atemporal"
+  },
+  "duracao_estimada": 42,
+  "alertas": [],
+  "historico": [
+    {
+      "ts": "2026-12-22T13:53:36.257Z",
+      "acao": "criada para o estoque de reserva"
+    },
+    {
+      "ts": "2026-12-22T13:54:30.095Z",
+      "acao": "ajuste: O revisor do canal achou estes problemas. Corrija TODOS, mudando só o texto (os fatos e as fontes não mudam):\n- duração "
+    },
+    {
+      "ts": "2026-12-22T13:54:53.073Z",
+      "acao": "ajuste: O revisor do canal achou estes problemas. Corrija TODOS, mudando só o texto (os fatos e as fontes não mudam):\n- duração "
+    },
+    {
+      "ts": "2026-12-22T13:54:57.672Z",
+      "acao": "revisor: aprovar depois de 2 correção(ões)"
+    },
+    {
+      "ts": "2026-12-22T13:53:36.257Z",
+      "acao": "aprovada"
+    },
+    {
+      "ts": "2026-12-22T13:54:57.674Z",
+      "acao": "aprovada pelo agente revisor"
+    }
+  ],
+  "revisor": {
+    "modo": "sozinho",
+    "problemas": [],
+    "decisao": "aprovar",
+    "motivos": [],
+    "avisos": [],
+    "tentativas": 2,
+    "passos": [
+      "ajustar (4 problemas)",
+      "ajustar (4 problemas)",
+      "aprovar"
+    ],
+    "em": "2026-12-22T13:54:57.672Z"
+  },
+  "versao": 3,
+  "aprovada_em": "2026-12-22T13:53:36.257Z",
+  "producao_pedida": "2026-12-22T13:53:36.257Z"
+}
