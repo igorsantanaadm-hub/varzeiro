@@ -1434,6 +1434,8 @@ t('acervo: imagem aprovada volta no refazer; termos novos mudam a chave; giro ve
   assert.deepStrictEqual(r1, { noticias: [p.roteiro.cenas[2].noticia], ids: ['pixabay:c', 'pixabay:d'] });
   const r2 = pr.imagensReclamadas(p, { motivos: ['no vídeo: 00:21 o número da tela está errado'], trocas: [{ cena: 1, termos: 'x' }] }, porCena);
   assert.deepStrictEqual(r2.ids, ['openverse:a'], 'erro de texto não troca imagem; a troca pedida sim');
+  const r3 = pr.imagensReclamadas(Object.assign({}, p, { categoria: 'atemporal' }), { motivos: [], trocas: [{ cena: 1, termos: 'x' }] }, porCena);
+  assert.deepStrictEqual(r3, { noticias: [], ids: ['openverse:a'] }, 'estoque: troca só a imagem recusada, não as das outras partes');
   assert.deepStrictEqual(pr.creditosDasImagens([[{ credito: 'A / CC0' }, { credito: '', ia: true }], [{ credito: 'A / CC0' }, null]]), ['A / CC0']);
   // os créditos vão na legenda das redes
   const comCredito = Object.assign(pautaTeste(), { video: { creditos: ['Eurico Zimbres / CC BY-SA 2.5', 'Foto: Saulo Cruz/Agência Senado'] } });
@@ -1944,6 +1946,15 @@ async function testesBancos(ta) {
         assert.strictEqual(f.banco, 'wikimedia');
         assert.strictEqual(pedidos[0].noticia.fato, p.noticias.find(n => n.n === p.roteiro.cenas[2].noticia).checagem.fato_central, 'compara com a notícia');
         assert.strictEqual(pedidos[0].descricao, 'soccer stadium');
+        // 22/12/2026: conferência fora do ar → foto de banco que ninguém olhou não entra (nem baixa); com a conferência desligada no config, entra
+        const falsa = im.conferirCandidata, ordemBancos = Object.assign({}, cfgX, { ordem_imagens: ['openverse', 'wikimedia'] });
+        im.conferirCandidata = async () => ({ aprovada: true, problemas: [], conferida: false });
+        const tentar = cf => pr.imagemDaCena(p, p.roteiro.cenas[2], 0, 'soccer stadium', path.join(pasta, 'n.jpg'), new Set(), cf);
+        assert.strictEqual(await tentar(ordemBancos), null, 'sem conferir, fica de fora');
+        assert.ok(await tentar(Object.assign({}, ordemBancos, { conferir_imagens: false })), 'só entra se a conferência foi desligada de propósito');
+        im.conferirCandidata = falsa; im.CONFERENCIA.desligada = true;
+        const antes = pedidos.length; assert.strictEqual(await tentar(ordemBancos), null); assert.strictEqual(pedidos.length, antes);
+        im.CONFERENCIA.desligada = false;
         // cota esgotada há pouco e nada nos bancos: não chama a Cloudflare, devolve null (a produção usa a foto genérica)
         ft.BANCOS.wikimedia = async () => [];
         const env = { a: process.env.CF_ACCOUNT_ID, t: process.env.CF_API_TOKEN };

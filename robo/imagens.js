@@ -147,13 +147,14 @@ async function conferirImagem(arquivo, contexto, cfg) {
 }
 
 // Confere uma imagem candidata (de banco ou de IA). Devolve { aprovada, problemas, conferida }.
-// conferida = false quando a conferência está desligada, fora do ar ou no teto do vídeo (a imagem passa sem olhar).
+// conferida = false quando a conferência está desligada, fora do ar ou no teto do vídeo. Quem chama decide: foto de banco
+// sem conferir não entra (producao.imagemDaCena); a de IA, que segue o nosso pedido, entra.
 async function conferirCandidata(arquivo, contexto, { cfg, conferir = conferirImagem } = {}) {
   cfg = cfg || c.lerConfig();
   if (cfg.conferir_imagens === false || CONFERENCIA.desligada) return { aprovada: true, problemas: [], conferida: false };
   const teto = Number(cfg.conferencias_max) || 40;
   if (CONFERENCIA.feitas >= teto) {
-    if (CONFERENCIA.feitas === teto) c.log('conferência das imagens: chegou ao teto deste vídeo (conferencias_max); o resto passa sem conferir');
+    if (CONFERENCIA.feitas === teto) c.log('conferência das imagens: chegou ao teto deste vídeo (conferencias_max); o resto das fotos de banco fica de fora');
     CONFERENCIA.feitas++;
     return { aprovada: true, problemas: [], conferida: false };
   }
@@ -162,7 +163,7 @@ async function conferirCandidata(arquivo, contexto, { cfg, conferir = conferirIm
     return Object.assign({ conferida: true }, await conferir(arquivo, contexto, cfg));
   } catch (e) {
     CONFERENCIA.desligada = true;   // não insiste nas próximas imagens deste vídeo
-    c.log('conferência das imagens indisponível (' + e.message.slice(0, 120) + '): o vídeo segue sem ela');
+    c.log('conferência das imagens indisponível (' + e.message.slice(0, 120) + '): foto de banco fica de fora no resto deste vídeo');
     return { aprovada: true, problemas: [], conferida: false };
   }
 }

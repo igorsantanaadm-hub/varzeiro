@@ -124,10 +124,15 @@ async function imagemDaCena(pauta, cena, n, termo, destino, usadas, cfg = c.lerC
   const conta = { feitas: 0 };
   const conferir = (arquivo, cand) => imagensIA.conferirCandidata(arquivo,
     { tipo: cand.tipo, descricao: termo, noticia: ctx.noticia, credito: cand.credito }, { cfg });
+  // Foto de banco que ninguém conferiu não entra (22/12/2026). Com as duas IAs sem cota, a busca "classic leather soccer ball" trouxe
+  // uma personagem 3D de decote para um vídeo sobre futebol feminino. Na dúvida fica de fora: a cena vira cartão ou segue com a foto anterior.
+  const exigir = cfg.conferir_imagens !== false;
   for (const fonte of ordemImagens(cfg, n)) {
     if (fonte !== 'ia') {
+      if (exigir && imagensIA.CONFERENCIA.desligada) continue;   // conferência fora do ar: nem baixa
       const f = await fotosBanco.buscarImagem({ termo, destino, evitar: usadas, banco: fonte, contexto: ctx, conferir, conta,
         maxConferencias: Number(cfg.conferencias_por_imagem) || 6 });
+      if (f && exigir && !f.conferida) { c.log('2/4   ' + fonte + ': ninguém conferiu a imagem (' + f.id + '); fica de fora'); continue; }
       if (f) { c.log('2/4   ' + fonte + (f.conferida ? ' (conferida)' : '') + ': ' + (f.credito || f.id)); return f; }
       continue;
     }
@@ -344,7 +349,8 @@ function imagensReclamadas(pauta, decisao, imagensPorCena) {
   const cenas = rv.cenasComImagemRuim(pauta.roteiro, decisao.motivos || [], (decisao.trocas || []).map(x => x.cena).concat(decisao.semImagem || []));
   const noticias = cenas.map(i => ((pauta.roteiro.cenas || [])[i - 1] || {}).noticia).filter(x => x != null);
   const ids = [].concat(...cenas.map(i => ((imagensPorCena || [])[i - 1] || []).map(f => f.id))).filter(Boolean);
-  return { noticias: [...new Set(noticias)], ids: [...new Set(ids)] };
+  // estoque: as 4 partes são da MESMA notícia; pedir imagem nova "da notícia" trocaria todas. Lá bastam os ids recusados (22/12/2026).
+  return { noticias: pauta.categoria === 'atemporal' ? [] : [...new Set(noticias)], ids: [...new Set(ids)] };
 }
 
 // ------------------------------------------------------------------ fila de produção
