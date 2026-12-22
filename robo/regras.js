@@ -361,6 +361,8 @@ function travas(roteiro, noticias, cfg) {
   if (!cenas.length) alertas.push('roteiro sem cenas');
   // cartões por tipo de notícia (15/12/2026): o que o código tirou do cartão ou não achou na ESPN (só aviso)
   for (const a of roteiro.cartao_avisos || []) alertas.push(a);
+  // estoque de reserva: na tela o número vai em algarismo (por extenso estoura o selo: "mil novecentos e cinquenta e q")
+  if (cfg.atemporal) for (const [i, x] of (roteiro.cenas || []).entries()) if (/\b(mil|cem|cento|\w+centos|quinhentos|\w+enta|vinte|trinta) e \b|\bmil \w+centos\b/.test(norm(x.destaque) + ' ')) alertas.push('cena ' + (i + 1) + ': número por extenso no destaque da tela: escreva em algarismos');
   // estoque de reserva: nada que envelheça o vídeo
   if (cfg.atemporal) for (const p of oQueEnvelhece(falas(roteiro).concat(telas(roteiro), [roteiro.descricao, roteiro.pergunta]))) alertas.push('palavra proibida (envelhece o vídeo): "' + p + '"');
   // palavras proibidas (opinião e imputação de crime)
