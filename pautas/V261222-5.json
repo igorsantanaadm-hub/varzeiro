@@ -952,7 +952,8 @@
         "noticia": 1,
         "editoria": "seleção",
         "imagem_prompt": "soccer referee whistle",
-        "modelo": ""
+        "modelo": "",
+        "sem_imagem": true
       }
     ],
     "cartao_avisos": [],
@@ -1007,6 +1008,10 @@
     {
       "ts": "2026-12-22T21:11:00.903Z",
       "acao": "revisor: refazer vídeo (no vídeo: 00:12 Rosto de pessoa reconhecível na imagem de calçado esportivo.)"
+    },
+    {
+      "ts": "2026-12-22T21:26:46.949Z",
+      "acao": "revisor: refazer vídeo (no vídeo: No segundo 37 aparece um estádio lotado com rostos reconhecíveis de pessoas e uniforme de clube real.)"
     }
   ],
   "revisor": {
@@ -1029,7 +1034,7 @@
   },
   "versao": 3,
   "aprovada_em": "2026-12-22T18:53:11.434Z",
-  "producao_pedida": "2026-12-22T21:11:00.903Z",
+  "producao_pedida": "2026-12-22T21:26:46.949Z",
   "video": {
     "produzido_em": "2026-12-22T19:48:55.031Z",
     "duracao": 50.458333,
@@ -1166,20 +1171,19 @@
   "imagens_recusadas": [
     "openverse:85862c31-2c58-45c2-a9be-629d5430e020",
     "pixabayv:202749",
-    "wikimedia:File:Football kit 01.jpg"
+    "wikimedia:File:Football kit 01.jpg",
+    "pixabayv:359930",
+    "openverse:9d0b044d-6f14-4582-abed-d7e378b4c921"
   ],
   "revisor_video": {
-    "refeitos": 1,
+    "refeitos": 2,
     "motivos": [
-      "no vídeo: 00:12 Rosto de pessoa reconhecível na imagem de calçado esportivo."
+      "no vídeo: No segundo 37 aparece um estádio lotado com rostos reconhecíveis de pessoas e uniforme de clube real."
     ],
-    "trocas": [
-      {
-        "cena": 1,
-        "termos": "retro soccer boots vintage shoes"
-      }
-    ],
-    "sem_imagem": []
+    "trocas": [],
+    "sem_imagem": [
+      4
+    ]
   },
   "imagens_refazer": [
     1
