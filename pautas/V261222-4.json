@@ -1,7 +1,7 @@
 {
   "id": "V261222-4",
   "criada_em": "2026-12-22T13:53:36.257Z",
-  "status": "video_aprovado",
+  "status": "descartada",
   "categoria": "atemporal",
   "reserva": true,
   "edicao": {
@@ -752,6 +752,10 @@
     {
       "ts": "2026-12-22T14:13:43.918Z",
       "acao": "vídeo aprovado pelo agente revisor"
+    },
+    {
+      "ts": "2026-12-22T18:52:56.184Z",
+      "acao": "reserva descartada a pedido do Igor (dizia \"meses depois\" sem base nos fatos)"
     }
   ],
   "revisor": {
