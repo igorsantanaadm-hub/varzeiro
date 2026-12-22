@@ -1,9 +1,9 @@
 {
-  "atualizado_em": "2026-12-22T18:58:06.851Z",
+  "atualizado_em": "2026-12-22T19:10:03.632Z",
   "cotas": [
     {
       "nome": "Texto (Gemini)",
-      "usado": 84,
+      "usado": 92,
       "limite": null,
       "unidade": "pedidos",
       "zera_em": "2026-12-23T08:00:00.000Z",
@@ -12,7 +12,7 @@
     },
     {
       "nome": "Voz (Gemini TTS)",
-      "usado": 5,
+      "usado": 6,
       "limite": null,
       "unidade": "pedidos",
       "zera_em": "2026-12-23T08:00:00.000Z",
@@ -30,7 +30,7 @@
     },
     {
       "nome": "IA reserva (Groq)",
-      "usado": 28,
+      "usado": 42,
       "limite": 1000,
       "unidade": "pedidos",
       "zera_em": null,
@@ -39,7 +39,7 @@
     },
     {
       "nome": "Fotos (Pixabay)",
-      "usado": 30,
+      "usado": 37,
       "limite": null,
       "unidade": "pedidos",
       "zera_em": null,
@@ -49,7 +49,7 @@
   ],
   "producao": {
     "ultima_ok": "2026-12-22T14:13:45.204Z",
-    "falhas_seguidas": 0,
-    "ultimo_erro": ""
+    "falhas_seguidas": 1,
+    "ultimo_erro": "Telegram (sendVideo): sem conexão (fetch failed)"
   }
 }
