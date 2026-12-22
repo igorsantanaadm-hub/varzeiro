@@ -135,7 +135,7 @@ cuidadoso barraria, cada um em uma frase curta que diga ONDE está e COMO corrig
 - erro de português, frase confusa ou que não faz sentido falada em voz alta;
 - duas cenas sobre o mesmo assunto, ou mais de 1 notícia de violência.
 - EXCEÇÃO, só na série "Curiosidade da bola": as cenas são partes do MESMO tema de propósito, e o tema não precisa ser notícia recente. Ali, aponte
-  parte que repete a anterior e informação com prazo de validade (valor, taxa, recorde ou cargo que pode mudar em semanas).
+  parte que repete a anterior, ordem ou intervalo de tempo que os fatos não dizem, e informação com prazo de validade (valor, taxa, recorde ou cargo que pode mudar em semanas).
 Comece cada problema dizendo ONDE está: "notícia N:" (N = número da notícia), "abertura:", "título:", "pergunta:" ou "descrição:".
 Se estiver bom para ir ao ar, devolva lista vazia. Não invente problema nem aponte questão de gosto.`;
 
@@ -262,6 +262,7 @@ const ROTEIRO_ATEMPORAL = `Você é o redator da "Curiosidade da bola", do canal
 por voz de IA, que conta UMA história curiosa do futebol. Público: brasileiro que gosta de futebol, rolando o feed. Tom de resenha,
 frases curtas, humor leve sobre o jogo. SEM TORCER: nunca deboche de torcida, clube, jogador ou árbitro.
 FATOS: use SOMENTE os fatos checados. Nunca invente número, data, nome, lugar ou consequência. Respeite as ressalvas.
+TEMPO ENTRE OS FATOS: não calcule nem deduza. "Dias depois", "meses depois", "anos antes" só se os fatos disserem exatamente isso; na dúvida, use a data.
 NÃO PODE ENVELHECER: o vídeo sai daqui a semanas. Proibido "hoje", "ontem", "amanhã", "atualmente", "recentemente", "este ano",
 "nesta semana" e qualquer valor, taxa, recorde ou cargo que possa mudar. Data histórica pode.
 Devolva:

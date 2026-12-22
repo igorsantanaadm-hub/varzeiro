@@ -237,6 +237,16 @@ const SERIES = {
   atemporal: { nome: 'Curiosidade da bola', fala: 'Curtiu a história? Segue o VARzeiro.', tela: 'Segue o *VARzeiro*' },
 };
 const PARTES_ATEMPORAL = 4;
+// "meses depois", "anos antes": só vale se os fatos checados dizem a mesma coisa (V261222-4 dizia "meses depois" de um roubo que os fatos
+// só situavam "meses antes da Copa"). Puro, testável. "não aparece nas matérias" = grave: sem correção, o tema é trocado.
+const TEMPO = /\b(horas|dias|semanas|meses|anos)(?: \w+)? (depois|mais tarde|antes)\b/g;
+const relacoesDeTempo = t => [...norm(t).matchAll(TEMPO)].map(m => [m[0], m[1] + (m[2] === 'antes' ? ' antes' : ' depois')]);
+function tempoSemBase(roteiro, noticias) {
+  const fatos = (noticias || []).flatMap(n => [n.fato].concat(((n.checagem || {}).afirmacoes || []).map(a => a.texto))).filter(Boolean).join(' . ');
+  const tem = new Set(relacoesDeTempo(fatos).map(x => x[1]));
+  return (roteiro.cenas || []).flatMap((x, i) => relacoesDeTempo(x.fala + ' . ' + x.tela).filter(m => !tem.has(m[1]))
+    .map(m => 'cena ' + (i + 1) + ': "' + m[0] + '" não aparece nas matérias: tire, ou diga a data que está nos fatos'));
+}
 // 🧯 estoque de reserva: 1 tema em 4 partes, busca sem limite de data e trava contra palavra que envelhece o vídeo
 const cfgAtemporal = cfg => { const v = cfg.reserva || {};
   return Object.assign({}, cfg, { atemporal: true, noticias_por_giro: 1, noticias_minimo: 1, cenas_por_noticia: PARTES_ATEMPORAL, materias_texto_completo: 5,
@@ -363,7 +373,8 @@ function travas(roteiro, noticias, cfg) {
   // cartões por tipo de notícia (15/12/2026): o que o código tirou do cartão ou não achou na ESPN (só aviso)
   for (const a of roteiro.cartao_avisos || []) alertas.push(a);
   // estoque de reserva: na tela o número vai em algarismo (por extenso estoura o selo: "mil novecentos e cinquenta e q")
-  if (cfg.atemporal) for (const [i, x] of (roteiro.cenas || []).entries()) if (/\b(mil|cem|cento|\w+centos|quinhentos|\w+enta|vinte|trinta) e \b|\bmil \w+centos\b/.test(norm(x.destaque) + ' ')) alertas.push('cena ' + (i + 1) + ': número por extenso no destaque da tela: escreva em algarismos');
+  if (cfg.atemporal) for (const [i, x] of (roteiro.cenas || []).entries()) if (/\b(mil|cem|cento|\w+centos|quinhentos|\w+enta|vinte|trinta) e \b|\bmil \w+centos\b/.test(norm(x.destaque + ' . ' + x.tela) + ' ')) alertas.push('cena ' + (i + 1) + ': número por extenso no destaque ou na tela: escreva em algarismos');
+  if (cfg.atemporal) alertas.push(...tempoSemBase(roteiro, noticias));
   // estoque de reserva: nada que envelheça o vídeo
   if (cfg.atemporal) for (const p of oQueEnvelhece(falas(roteiro).concat(telas(roteiro), [roteiro.descricao, roteiro.pergunta]))) alertas.push('palavra proibida (envelhece o vídeo): "' + p + '"');
   // palavras proibidas (opinião e imputação de crime)

@@ -2044,7 +2044,12 @@ async function testesReserva() {
     assert.strictEqual(v.cartaoDaCena(cfgA, Object.assign({}, k2.cenas[0], { editoria: 'arbitragem' })), null, 'no estoque, a parte tem foto');
     k2.cenas[2].destaque = 'mil novecentos e cinquenta e q';
     assert.ok(r.travas(k2, noticias, cfgA).some(a => /cena 3: número por extenso/.test(a)), 'destaque por extenso (visto em V261222-2)');
-    k2.cenas[2].destaque = 'mil dias'; assert.ok(!r.travas(k2, noticias, cfgA).some(a => /por extenso no destaque/.test(a)));
+    // caso real V261222-4: o roubo foi "meses antes da Copa"; "meses depois do roubo" ninguém disse
+    const F = [Object.assign({}, noticias[0], { checagem: { afirmacoes: [{ status: 'CONFIRMADO', texto: 'O troféu foi roubado meses antes do início da Copa de 1966.' }] } })];
+    const tempo = fala => r.travas(Object.assign({}, k2, { cenas: [Object.assign({}, k2.cenas[0], { fala })] }), F, cfgA).filter(a => /não aparece nas matérias: tire/.test(a)).length;
+    assert.strictEqual(tempo('Meses depois, um cão chamado Pickles achou a taça.'), 1);
+    assert.strictEqual(tempo('A taça sumiu meses antes da Copa.'), 0); assert.strictEqual(tempo('Reunião a cada quarenta e cinco dias.'), 0);
+    k2.cenas[2].destaque = 'mil dias'; assert.ok(!r.travas(k2, noticias, cfgA).some(a => /por extenso/.test(a)));
     k2.cenas[1].fala += ' Isso mudou este ano.'; 
     assert.ok(r.travas(k2, noticias, cfgA).some(a => /palavra proibida \(envelhece/.test(a)));
     assert.ok(!r.travas(k2, noticias, cfg).some(a => /envelhece/.test(a)), 'no giro normal "este ano" pode');
