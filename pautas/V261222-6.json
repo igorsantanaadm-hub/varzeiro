@@ -1,7 +1,7 @@
 {
   "id": "V261222-6",
   "criada_em": "2026-12-22T22:27:42.586Z",
-  "status": "aprovada",
+  "status": "video_aprovado",
   "categoria": "atemporal",
   "reserva": true,
   "edicao": {
@@ -890,6 +890,18 @@
     {
       "ts": "2026-12-22T22:41:34.883Z",
       "acao": "revisor: refazer vídeo (no vídeo: A imagem do minuto 12 mostra uma bola de futebol com marca e cores de seleção atual em vez de contexto histórico. · no vídeo: A imagem do mi)"
+    },
+    {
+      "ts": "2026-12-22T22:48:49.308Z",
+      "acao": "vídeo produzido"
+    },
+    {
+      "ts": "2026-12-22T22:48:49.312Z",
+      "acao": "vídeo aprovado"
+    },
+    {
+      "ts": "2026-12-22T22:48:49.313Z",
+      "acao": "vídeo aprovado pelo agente revisor"
     }
   ],
   "revisor": {
@@ -931,12 +943,122 @@
     ],
     "sem_imagem": []
   },
-  "imagens_refazer": [
-    1
-  ],
   "imagens_recusadas": [
     "pixabayv:129524",
     "pixabayv:133080",
     "pixabay:1866738"
-  ]
+  ],
+  "video": {
+    "produzido_em": "2026-12-22T22:48:49.308Z",
+    "duracao": 39.083333,
+    "tamanho_mb": 12,
+    "file_id": "BAACAgEAAxkDAAPoayr-UWgMz5p3AAGmsrc_Sxkqaxj5AAK6CQACTnZZRZZVORVbaqPmPQQ",
+    "telegram_msg": 232,
+    "prompts": [
+      "vintage soccer ball pitch",
+      "stadium grass field",
+      "classic soccer match stadium grass",
+      "empty soccer goalpost",
+      "classic soccer stadium",
+      "vintage crowded soccer stadium old photo",
+      "vintage crowded soccer stadium old photo"
+    ],
+    "minutos_producao": 6.1,
+    "voz": "Gemini (Puck)",
+    "trilha": {
+      "arquivo": "propria-documentario.mp3",
+      "id": "propria-documentario",
+      "titulo": "Documentário — piano de feltro e cordas, sem bateria forte (80 bpm)",
+      "autor": "Robô Jararaca (ferramentas/compor.py)",
+      "licenca": "própria",
+      "fonte": "composta por código, sem amostras de terceiros; copiada do Jararaca (mesmo dono)",
+      "adicionada_em": "2026-11-24T00:00:00.000Z"
+    },
+    "problemas": [],
+    "avisos_fabrica": [
+      "começa com a tela preta",
+      "termina com a tela preta"
+    ],
+    "versao": 1,
+    "imagens": [
+      [
+        {
+          "id": "pixabayv:14110",
+          "banco": "video",
+          "credito": "Pixabay / jorono",
+          "ia": false,
+          "video": true,
+          "do_acervo": false
+        },
+        {
+          "id": "pixabay:4994688",
+          "banco": "pixabay",
+          "credito": "Pixabay / congerdesign",
+          "ia": false,
+          "video": false,
+          "do_acervo": false
+        }
+      ],
+      [
+        {
+          "id": "pixabayv:158633",
+          "banco": "video",
+          "credito": "Pixabay / LumJakupi",
+          "ia": false,
+          "video": true,
+          "do_acervo": false
+        }
+      ],
+      [
+        {
+          "id": "pixabayv:122965",
+          "banco": "video",
+          "credito": "Pixabay / Boal",
+          "ia": false,
+          "video": true,
+          "do_acervo": false
+        },
+        {
+          "id": "wikimedia:File:CNU Christopher Newport University soccer women's Captains Classic Virginia Kean University (16248442789).jpg",
+          "banco": "wikimedia",
+          "credito": "c w / CC BY 2.0",
+          "ia": false,
+          "video": false,
+          "do_acervo": false
+        }
+      ],
+      [
+        {
+          "id": "pixabayv:239973",
+          "banco": "video",
+          "credito": "Pixabay / Valentin_Aleksandrov",
+          "ia": false,
+          "video": true,
+          "do_acervo": false
+        },
+        {
+          "id": "wikimedia:File:Vintage Sport Billy FIFA Soccer Character Watch By Bradley, Swiss-Made, Analog (Mechanical - Hand Wind), Measures 30mm x 36mm, Original Red Plastic Band (14411167854).jpg",
+          "banco": "wikimedia",
+          "credito": "Joe Haupt from USA / CC BY-SA 2.0",
+          "ia": false,
+          "video": false,
+          "do_acervo": false
+        }
+      ]
+    ],
+    "creditos": [
+      "Pixabay / jorono",
+      "Pixabay / congerdesign",
+      "Pixabay / LumJakupi",
+      "Pixabay / Boal",
+      "c w / CC BY 2.0",
+      "Pixabay / Valentin_Aleksandrov",
+      "Joe Haupt from USA / CC BY-SA 2.0"
+    ],
+    "aprovado_em": "2026-12-22T22:48:49.312Z"
+  },
+  "mensagens": [
+    232
+  ],
+  "revisor_agendar": "2026-12-22T22:48:49.313Z"
 }
