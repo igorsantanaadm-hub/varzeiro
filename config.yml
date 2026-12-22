@@ -152,6 +152,19 @@ veiculos_reconhecidos_minimo: 1
 fontes_ignoradas:
   - bcharts.com.br
 
+# ---------------------------------------------------------------- estoque de reserva (22/12/2026)
+# Notícia não se guarda. O estoque é de vídeos que não envelhecem ("Curiosidade da bola", temas em reserva_temas.yml), checados e
+# aprovados pelo editor. Se 90 min depois do horário (12h30; placar e fechamento não contam: sem jogo é normal não sair)
+# não saiu nem está agendado nada, sai a reserva mais antiga. Faz no máximo 1 por dia, até completar.
+reserva:
+  ativo: true                     # false = sem estoque e sem conferência
+  minimo: 3                       # quantas ficam guardadas
+  espera_min: 90                  # minutos depois do horário (a notícia atrasada ainda pode sair antes)
+  janela_horas: 4                 # passou disso, o horário fica sem post
+  validade_dias: 45
+  duracao_min_seg: 35
+  duracao_max_seg: 75
+
 # ---------------------------------------------------------------- vídeo
 duracao_min_seg: 30               # a duração varia com o dia: dia fraco, vídeo curto (decisão de 25/11/2026)
 duracao_max_seg: 75

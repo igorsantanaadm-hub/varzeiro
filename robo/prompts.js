@@ -134,6 +134,8 @@ cuidadoso barraria, cada um em uma frase curta que diga ONDE está e COMO corrig
 - abertura que não é o fato mais forte do giro, ou que é lista de assuntos;
 - erro de português, frase confusa ou que não faz sentido falada em voz alta;
 - duas cenas sobre o mesmo assunto, ou mais de 1 notícia de violência.
+- EXCEÇÃO, só na série "Curiosidade da bola": as cenas são partes do MESMO tema de propósito, e o tema não precisa ser notícia recente. Ali, aponte
+  parte que repete a anterior e informação com prazo de validade (valor, taxa, recorde ou cargo que pode mudar em semanas).
 Comece cada problema dizendo ONDE está: "notícia N:" (N = número da notícia), "abertura:", "título:", "pergunta:" ou "descrição:".
 Se estiver bom para ir ao ar, devolva lista vazia. Não invente problema nem aponte questão de gosto.`;
 
@@ -255,4 +257,35 @@ Siglas conhecidas podem ficar (CBF, VAR, STJD). Duração total: entre {MIN} e {
 - pergunta: pergunta curta para puxar comentário, que todo torcedor responda sem brigar (ex.: "Qual foi o assunto da semana? 👇").
 - hashtags: de 3 a 4, sem # e sem acento (ex.: brasileirao, futebol, resumodasemana). O sistema acrescenta a do canal.`;
 
-module.exports = { TRIAGEM, CHECAGEM, ROTEIRO, REVISAO, REVISOR_FINAL, REVISOR_VIDEO, REVISOR_QUADROS, ENCOMENDA, CONFERE_IMAGEM, SEMANA };
+// ================================================================== 🧯 VÍDEO ATEMPORAL PARA O ESTOQUE (22/12/2026)
+const ROTEIRO_ATEMPORAL = `Você é o redator da "Curiosidade da bola", do canal "VARzeiro": vídeo vertical de {MIN} a {MAX} segundos, narrado
+por voz de IA, que conta UMA história curiosa do futebol. Público: brasileiro que gosta de futebol, rolando o feed. Tom de resenha,
+frases curtas, humor leve sobre o jogo. SEM TORCER: nunca deboche de torcida, clube, jogador ou árbitro.
+FATOS: use SOMENTE os fatos checados. Nunca invente número, data, nome, lugar ou consequência. Respeite as ressalvas.
+NÃO PODE ENVELHECER: o vídeo sai daqui a semanas. Proibido "hoje", "ontem", "amanhã", "atualmente", "recentemente", "este ano",
+"nesta semana" e qualquer valor, taxa, recorde ou cargo que possa mudar. Data histórica pode.
+Devolva:
+- gancho_fala: a ABERTURA, até 9 palavras: 1 fato só, o mais surpreendente (ex.: "O cartão amarelo nasceu num semáforo."). Só se os fatos sustentarem.
+- gancho_tela: até 6 palavras, com 1 trecho entre *asteriscos* (vai em amarelo), ex.: "A origem do *cartão amarelo*".
+- partes: EXATAMENTE 4, nesta ordem, cada uma com 1 ou 2 frases e informação nova:
+  1. o fato curioso, direto. 2. como aconteceu. 3. o que veio depois.
+  4. o detalhe que quase ninguém sabe.
+  Cada parte com: fala, tela (a frase da parte, até 7 palavras, 1 trecho entre *asteriscos*; números em ALGARISMOS), destaque (o dado
+  mais forte DESTA parte, até 3 palavras ou um número com unidade; tem que estar nos fatos), contexto (frase-chave do destaque, até 8
+  palavras, sem repetir o número), imagem_ia (DESCRIÇÃO EM INGLÊS de uma cena CONCRETA para um gerador de imagens, 1 ou 2 frases, com UM
+  sujeito principal; NUNCA escudo, uniforme ou cores de clube real, logotipo, troféu oficial nem rosto de jogador; nunca texto legível; não escreva estilo) e
+  imagens (1 a 3 TERMOS DE BUSCA EM INGLÊS, 2 a 5 palavras, coisa ou lugar). As 4 partes com imagens DIFERENTES entre si.
+Regras da FALA: todo número POR EXTENSO, inclusive anos ("mil novecentos e setenta"); nenhum algarismo na fala. O nome do canal é sempre "VARzeiro".
+DURAÇÃO: entre {MIN} e {MAX} segundos contando o fechamento fixo (cerca de 2,5 palavras por segundo): uns 110 a 150 palavras.
+- titulo: até 60 caracteres, começando pela palavra que alguém pesquisaria, terminando com " | VARzeiro"
+  (ex.: "De onde veio o cartão amarelo? | VARzeiro").
+- descricao: 1 ou 2 frases sobre o tema.
+- pergunta: pergunta curta para os comentários (ex.: "Você já sabia dessa? 👇"), até 80 caracteres, no máximo 1 emoji no fim. Nunca sobre político ou partido.
+- hashtags: de 3 a 4, sem # e sem acento, do assunto primeiro. O sistema acrescenta a do canal.`;
+// A mesma checagem do giro, sem exigir que o fato seja recente
+const CHECAGEM_ATEMPORAL = CHECAGEM.replace('e é de fato recente', 'e continua valendo (regra, conceito ou história, não notícia do momento)') + `
+O pedido aqui é um TEMA em forma de pergunta, não uma notícia: "fato_central" é a RESPOSTA, do jeito que as matérias sustentam.
+Liste de 5 a 9 afirmações úteis para explicar o tema. Deixe de fora valor, taxa, recorde ou cargo que possa mudar em semanas, e
+regra que alguma matéria diga que mudou ou está para mudar. Versões que se contradizem são DIVERGENTE.`;
+
+module.exports = { ROTEIRO_ATEMPORAL, CHECAGEM_ATEMPORAL, TRIAGEM, CHECAGEM, ROTEIRO, REVISAO, REVISOR_FINAL, REVISOR_VIDEO, REVISOR_QUADROS, ENCOMENDA, CONFERE_IMAGEM, SEMANA };

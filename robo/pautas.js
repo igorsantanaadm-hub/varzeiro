@@ -204,7 +204,7 @@ async function checar(cfg, x, fontes) {
     veredito: { type: 'STRING', enum: ['PASSA', 'NÃO PUBLICAR'] }, motivo: { type: 'STRING' },
   }, required: ['afirmacoes', 'fato_central', 'ressalvas', 'lados', 'data_do_fato', 'veredito', 'motivo'] };
   const pedido = 'HOJE: ' + c.dataBR() + '\nMANCHETE: ' + x.titulo + ' (' + x.veiculo + ')\nAssunto: ' + x.assunto + '\n\nMATÉRIAS ENCONTRADAS:\n' + texto;
-  return r.aplicarRegras(await s.gemini(cfg, P.CHECAGEM, pedido, schema, 0.1, 'Checagem'), fontes, cfg.veiculos_extras || [],
+  return r.aplicarRegras(await s.gemini(cfg, cfg.atemporal ? P.CHECAGEM_ATEMPORAL : P.CHECAGEM, pedido, schema, 0.1, 'Checagem'), fontes, cfg.veiculos_extras || [],
     cfg.veiculos_reconhecidos_minimo != null ? cfg.veiculos_reconhecidos_minimo : 1);
 }
 
@@ -220,6 +220,7 @@ function blocoNoticias(noticias) {
 }
 
 async function escrever(cfg, noticias, edicao, extra) {
+  if (edicao && edicao.formato === 'atemporal') return require('./atemporal').escreverAtemporal(r.cfgDoFormato(cfg, edicao), noticias, extra);
   const schema = { type: 'OBJECT', properties: {
     gancho_fala: { type: 'STRING' }, gancho_tela: { type: 'STRING' },
     cenas: { type: 'ARRAY', items: { type: 'OBJECT', properties: {
@@ -322,6 +323,7 @@ async function revisar(cfg, roteiro, noticias) {
 // Ajuste pedido pelo Telegram (novo gancho, mais curto, instrução livre): reescreve e reconfere.
 // Os fatos e as fontes nunca mudam: só o texto.
 async function refazerRoteiro(cfg, pauta, instrucao) {
+  cfg = r.cfgDoFormato(cfg, pauta);   // vídeo do estoque: 1 tema, duração própria
   const todas = (pauta.noticias || []).concat(pauta.noticias_fora || []);   // pode trazer de volta uma que ficou de fora
   const novo = await escrever(cfg, todas, pauta.edicao,
     'ROTEIRO ATUAL (JSON):\n' + JSON.stringify(pauta.roteiro) + '\n\nPEDIDO DE AJUSTE DO DONO DO CANAL: ' + instrucao +
@@ -341,7 +343,7 @@ async function refazerRoteiro(cfg, pauta, instrucao) {
 function formatarPauta(p) {
   const k = p.roteiro;
   const l = [];
-  l.push('📰 VARZEIRO — ' + (k.serie || 'edição da ' + p.edicao.nome) + ' (' + ag.diaHoraBR(p.edicao.publicar_em) + ') · ' + p.id);
+  l.push('📰 VARZEIRO — ' + (k.serie || 'edição da ' + p.edicao.nome) + ' (' + (p.edicao.publicar_em ? ag.diaHoraBR(p.edicao.publicar_em) : 'reserva') + ') · ' + p.id);
   l.push('⏳ Vale até ' + ag.diaHoraBR(p.vence_em) + ' (depois disso vira notícia velha e o robô não publica)');
   for (const n of p.noticias) {
     l.push('');

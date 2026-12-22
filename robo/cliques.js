@@ -12,6 +12,7 @@ const path = require('path');
 const c = require('./comum');
 const r = require('./regras');
 const ag = require('./agenda');
+const rsv = require('./reserva');
 
 // ------------------------------------------------------------------ recepção da Cloudflare (igual ao Jararaca)
 // Endereço gravado pelo workflow "Instalar a recepção". Sem ele, o robô lê o Telegram direto (getUpdates).
@@ -234,7 +235,8 @@ function aplicarAcao(pauta, acao, hora, agora = new Date().toISOString(), ctx = 
       if (sozinho) pauta.revisor_agendar = agora;
       return { salvar: true, botoes: 'nenhum', botoesMensagem: 'pronta',
         mensagem: '✅ Vídeo de ' + pauta.id + ' aprovado às ' + hora + '.\n\n' +
-          (sozinho ? '🕗 Vai sair sozinho no horário da edição (aviso a seguir). Os botões abaixo mudam isso, se quiser.\n\n'
+          (pauta.reserva ? '🧯 É reserva: fica guardada e só sai se um horário ficar vazio. Os botões abaixo publicam antes, se quiser.\n\n'
+            : sozinho ? '🕗 Vai sair sozinho no horário da edição (aviso a seguir). Os botões abaixo mudam isso, se quiser.\n\n'
             : '📲 Publicar agora ou agendar? (Instagram e Facebook direto; YouTube e TikTok pelo Buffer, no mesmo horário)\n\n') +
           '✍️ LEGENDA DO INSTAGRAM E DO FACEBOOK (vai assim; YouTube e TikTok têm a versão de cada rede):\n' + require('./meta').legendaDaPauta(pauta),
         registros: [{ arquivo: 'videos', dados: { video_id: pauta.id, data: agora, status: 'aprovado', titulo: pauta.roteiro.titulo,
@@ -509,6 +511,7 @@ async function agendadasVencidas() {
 // Se esse horário passa da validade do giro (ex.: a produção atrasou e a edição já foi), publica na hora.
 // Puro, testável: { agendar: iso } | { publicarAgora: true } | { vencida: true } | null (nada a fazer)
 function planoDoRevisor(pauta, cfg, ocupadosLista, agora = new Date()) {
+  if (pauta.reserva) return null;   // estoque: só sai quando um horário fica vazio (robo/reserva.js)
   if (!pauta.revisor_agendar || pauta.status !== 'video_aprovado' || pauta.agendado || publicadaTudo(pauta)) return null;
   if (vencida(pauta, agora)) return { vencida: true };
   const iso = horarioDaEdicao(pauta, cfg, ocupadosLista, agora);
@@ -541,6 +544,23 @@ async function agendarPeloRevisor(cfg) {
       }
     } catch (e) { await c.avisarErro('revisor — agendar ' + p.id, e); process.exitCode = 1; }
   }
+}
+
+// ------------------------------------------------------------------ estoque de reserva (22/12/2026, robo/reserva.js)
+// Horário de hoje passou e nada saiu nem está agendado? Coloca a reserva mais antiga para sair agora.
+// m = peças trocáveis no teste; no robô, as de verdade.
+async function cobrirHorarios(cfg, agora = new Date(), m = {}) {
+  const salvar = m.salvar || salvarPauta, avisar = m.avisar || (t => c.telegram(t)), buffer = m.buffer || pacoteBuffer;
+  const marcar = m.marcar || avisarAgenda, pautas = m.pautas || todasPautas();
+  for (const { slot, pauta } of rsv.plano(cfg, pautas, agora)) {
+    if (!pauta) { c.log('⚠️ nada saiu no horário de ' + ag.diaHoraBR(slot) + ' e o estoque de reserva está vazio'); continue; }
+    rsv.usar(pauta, slot, agora);
+    salvar(pauta);
+    await avisar('🧯 Nada saiu no horário de ' + ag.diaHoraBR(slot) + '. Publicando a reserva ' + pauta.id + ': ' + pauta.roteiro.titulo +
+      '\nReservas que sobraram: ' + rsv.prontas(pautas, agora).length);
+    try { await buffer(pauta, null); } catch (e) { await c.avisarErro('reserva — Buffer ' + pauta.id, e); }
+  }
+  for (const d of rsv.despertadores(cfg, agora)) await marcar(d.id, d.quando);   // a próxima conferência no minuto certo
 }
 
 // um workflow (a produção, os cliques) está rodando ou na fila do GitHub? (para não pedir de novo à toa)
@@ -688,6 +708,9 @@ async function principal() {
   // vídeos aprovados pelo agente revisor: agendar no horário da edição
   await agendarPeloRevisor(cfg);
 
+  // horário que passou sem nada: entra a reserva (ela sai logo abaixo). Erro aqui não pode parar a publicação normal.
+  try { await cobrirHorarios(cfg); } catch (e) { await c.avisarErro('estoque de reserva', e); process.exitCode = 1; }
+
   // publicações agendadas cujo horário chegou
   await agendadasVencidas();
 
@@ -727,7 +750,7 @@ async function confirmar() {
 }
 
 module.exports = { lerCallback, lerComando, aplicarAcao, trocarImagem, registrosNoticias, resumoFila, pautaDaMensagem, lerHorarioEscrito,
-  motivoNaoPublica, vencida, horarioDaEdicao, bufferJaSaiu, workflowRodando, textoBuffer, planoDoRevisor, principal, confirmar, BOTOES, SUBMENU, PRONTA, CANCELAR, AGENDA, BUFFER };
+  motivoNaoPublica, vencida, horarioDaEdicao, bufferJaSaiu, workflowRodando, textoBuffer, planoDoRevisor, cobrirHorarios, principal, confirmar, BOTOES, SUBMENU, PRONTA, CANCELAR, AGENDA, BUFFER };
 
 // roda só depois de exportar: assim um módulo que pede este de volta (require circular) já acha as funções
 if (require.main === module) {

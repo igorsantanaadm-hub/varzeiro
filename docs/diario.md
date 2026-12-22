@@ -154,3 +154,9 @@
 - `robo/fabrica.js`, igual em todos os canais: primeiro/último quadro preto, imagem parada por 5 s ou mais, volume e pico medidos no MP4. ~10 s por vídeo.
 - Não barra nada: vira a linha "🏭 Só aviso" no Telegram e `avisos_fabrica` na pauta. Depois de uma semana de medidas, decidir o que passa a refazer o vídeo.
 - Calibrado com 6 Reels reais do Jararaca (nenhum alarme) e 3 vídeos com defeito de propósito (todos pegos); zoom lento não conta como parado.
+
+## 22/12/2026 — estoque de reserva (pedido do Igor)
+- Notícia vence em horas, então a reserva é outro formato: "Curiosidade da bola", vídeo que não envelhece. Temas em `reserva_temas.yml`.
+- Mesma checagem (2 veículos ou fonte oficial), mesmo editor; trava nova barra "hoje", "este ano", 2026 etc. Na dúvida, troca de tema.
+- Sai só se o horário (12h30; placar e fechamento não contam) ficou vazio 90 min depois. Máximo de 1 feita por dia, até 3 guardadas, validade de 45 dias.
+- Desligar: `reserva.ativo: false` no config.yml.

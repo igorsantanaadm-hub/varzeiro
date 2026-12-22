@@ -233,7 +233,19 @@ const SERIES = {
   dia: { nome: 'Giro da bola', fala: 'Esse foi o giro da bola do VARzeiro. Amanhã tem mais: segue o canal.', tela: 'Amanhã tem *mais*' },
   placar: { nome: 'Placar de ontem', fala: 'Esses foram os placares de ontem. Ao meio-dia tem o giro da bola: segue o VARzeiro.', tela: 'Meio-dia tem *giro*' },
   fechamento: { nome: 'Fechamento da noite', fala: 'Esse foi o fechamento do VARzeiro. Amanhã cedo tem o placar completo: segue o canal.', tela: 'Amanhã cedo tem *placar*' },
+  // 🧯 vídeo atemporal do estoque de reserva (22/12/2026): a despedida não fala em dia nem horário
+  atemporal: { nome: 'Curiosidade da bola', fala: 'Curtiu a história? Segue o VARzeiro.', tela: 'Segue o *VARzeiro*' },
 };
+const PARTES_ATEMPORAL = 4;
+// 🧯 estoque de reserva: 1 tema em 4 partes, busca sem limite de data e trava contra palavra que envelhece o vídeo
+const cfgAtemporal = cfg => { const v = cfg.reserva || {};
+  return Object.assign({}, cfg, { atemporal: true, noticias_por_giro: 1, noticias_minimo: 1, cenas_por_noticia: PARTES_ATEMPORAL, materias_texto_completo: 5,
+    modelos: false, duracao_min_seg: v.duracao_min_seg || 35, duracao_max_seg: v.duracao_max_seg || 75 }); };
+// "hoje", "este ano", "2026"...: o vídeo pode sair semanas depois (puro, testável). O ano escrito por extenso na fala também conta.
+const ENVELHECE = /\b(hoje|ontem|amanha|atualmente|recentemente|agora ha pouco|acaba de|(?:n?est[ea]|ess[ea]) (?:semana|mes|ano)|(?:semana|mes|ano) (?:passad[oa]|que vem)|nos ultimos dias|nos proximos dias|202[6-9]|dois mil e vinte e (?:seis|sete|oito|nove))\b/g;
+const oQueEnvelhece = textos => [...new Set((norm(textos.filter(Boolean).join(' ')).match(ENVELHECE) || []))];
+// "x" é a edição ou a pauta (que guarda a edição): só muda quando ela é do estoque
+function cfgDoFormato(cfg, x) { const ed = x && x.edicao ? x.edicao : x; return ed && ed.formato === 'atemporal' ? cfgAtemporal(cfg) : cfg; }
 const serieDaEdicao = tipo => SERIES[tipo] || SERIES.dia;
 
 // "Flamengo 2 x 1 Palmeiras" (+ pênaltis): a linha de um resultado no Telegram, na legenda e na checagem
@@ -349,6 +361,8 @@ function travas(roteiro, noticias, cfg) {
   if (!cenas.length) alertas.push('roteiro sem cenas');
   // cartões por tipo de notícia (15/12/2026): o que o código tirou do cartão ou não achou na ESPN (só aviso)
   for (const a of roteiro.cartao_avisos || []) alertas.push(a);
+  // estoque de reserva: nada que envelheça o vídeo
+  if (cfg.atemporal) for (const p of oQueEnvelhece(falas(roteiro).concat(telas(roteiro), [roteiro.descricao, roteiro.pergunta]))) alertas.push('palavra proibida (envelhece o vídeo): "' + p + '"');
   // palavras proibidas (opinião e imputação de crime)
   const tudo = norm(falas(roteiro).concat(telas(roteiro), [roteiro.descricao, roteiro.pergunta]).join(' '));
   for (const p of cfg.palavras_proibidas || []) {
@@ -409,7 +423,7 @@ function legendaRede(pauta, rede) {
   const placar = pauta.categoria === 'placar';
   if (rede !== 'youtube') linhas.push(String(k.titulo || '').trim(), '');
   linhas.push(String(k.descricao || '').trim(), '');
-  linhas.push(placar ? '⚽ Resultados:' : '⚽ Neste giro:');
+  linhas.push(placar ? '⚽ Resultados:' : pauta.categoria === 'atemporal' ? '⚽ Neste vídeo:' : '⚽ Neste giro:');
   for (const c of k.cenas || []) {
     if (!c.placar) { linhas.push('• ' + semAsterisco(c.tela)); continue; }
     linhas.push('• ' + c.placar.competicao + ':');
@@ -424,7 +438,8 @@ function legendaRede(pauta, rede) {
   const creditos = ((pauta.video && pauta.video.creditos) || []).filter(Boolean).slice(0, 8);
   if (creditos.length) linhas.push('Imagens: ' + creditos.join(' · '));
   const aviso = placar ? (pauta.placar && pauta.placar.fonte === 'noticias' ? AVISO_PLACAR.replace('Resultados da ESPN (dados públicos)', 'Resultados confirmados em 2 veículos')
-    : AVISO_PLACAR) + (pauta.placar && pauta.placar.incompleto ? ' A lista pode estar incompleta.' : '') : AVISO_IA;
+    : AVISO_PLACAR) + (pauta.placar && pauta.placar.incompleto ? ' A lista pode estar incompleta.' : '')
+    : pauta.categoria === 'atemporal' ? AVISO_IA.replace('Cada notícia foi checada', 'As informações foram checadas') : AVISO_IA;
   linhas.push('', (REDES_SEM_MARCA_IA.includes(rede) ? AVISO_IA_META + ' ' : '') + aviso, '', hashtagsFinais(k.hashtags).join(' '));
   let texto = linhas.join('\n');
   if (rede === 'youtube') texto = texto.replace(/[<>]/g, '');   // o YouTube recusa descrição com < ou >
@@ -434,6 +449,6 @@ function legendaRede(pauta, rede) {
 module.exports = { emTitleCase, nomesProprios, capitalizacaoNormal, maiusculasDasTelas,
   norm, palavras, host, limpa, naoConta, ehOficial, ehReconhecido, RECONHECIDOS, grupoSite, nomeVeiculo, emPortugues, chaves, mesmoAssunto, relevantes,
   dec, lerRss, naoENoticia, ehLance, intercalar, STATUS, aplicarRegras, fontesUsadas, escolherNoticias,
-  PALAVRAS_POR_SEG, FECHAMENTO_FALA, FECHAMENTO_TELA, SERIES, serieDaEdicao, nomeDoCanal, estimarDuracao, numeros, travas,
+  PALAVRAS_POR_SEG, FECHAMENTO_FALA, FECHAMENTO_TELA, SERIES, serieDaEdicao, PARTES_ATEMPORAL, oQueEnvelhece, cfgDoFormato, nomeDoCanal, estimarDuracao, numeros, travas,
   legendaRede, hashtagsFinais, linhaPlacar, AVISO_PLACAR, fontesDoGiro, fontesParaMostrar, AVISO_IA, AVISO_IA_META,
 };
