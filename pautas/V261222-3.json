@@ -1,7 +1,7 @@
 {
   "id": "V261222-3",
   "criada_em": "2026-12-22T13:37:15.048Z",
-  "status": "aprovada",
+  "status": "video_aprovado",
   "categoria": "giro",
   "edicao": {
     "nome": "dia",
@@ -729,6 +729,18 @@
     {
       "ts": "2026-12-22T13:45:44.128Z",
       "acao": "aprovada pelo agente revisor"
+    },
+    {
+      "ts": "2026-12-22T13:47:59.135Z",
+      "acao": "vídeo produzido"
+    },
+    {
+      "ts": "2026-12-22T13:47:59.140Z",
+      "acao": "vídeo aprovado"
+    },
+    {
+      "ts": "2026-12-22T13:47:59.142Z",
+      "acao": "vídeo aprovado pelo agente revisor"
     }
   ],
   "descartes_edicao": 0,
@@ -752,8 +764,45 @@
   "telegram_msg": 219,
   "mensagens": [
     218,
-    219
+    219,
+    221
   ],
   "aprovada_em": "2026-12-22T13:45:44.128Z",
-  "producao_pedida": "2026-12-22T13:45:44.128Z"
+  "producao_pedida": "2026-12-22T13:45:44.128Z",
+  "video": {
+    "produzido_em": "2026-12-22T13:47:59.135Z",
+    "duracao": 39.916667,
+    "tamanho_mb": 2.5,
+    "file_id": "BAACAgEAAxkDAAPdayp_jk0BLf2Xkns3yUvX60m2hl4AAnYIAAJOdlFF2IiKEwiKnzg9BA",
+    "telegram_msg": 221,
+    "prompts": [],
+    "minutos_producao": 1.2,
+    "voz": "Gemini (Puck)",
+    "trilha": {
+      "arquivo": "propria-documentario.mp3",
+      "id": "propria-documentario",
+      "titulo": "Documentário — piano de feltro e cordas, sem bateria forte (80 bpm)",
+      "autor": "Robô Jararaca (ferramentas/compor.py)",
+      "licenca": "própria",
+      "fonte": "composta por código, sem amostras de terceiros; copiada do Jararaca (mesmo dono)",
+      "adicionada_em": "2026-11-24T00:00:00.000Z"
+    },
+    "problemas": [],
+    "avisos_fabrica": [
+      "começa com a tela preta",
+      "termina com a tela preta",
+      "imagem parada por 8,2 s (a partir de 5,5 s)",
+      "imagem parada por 8,8 s (a partir de 15,0 s)",
+      "imagem parada por 6,8 s (a partir de 24,5 s)"
+    ],
+    "versao": 1,
+    "imagens": [
+      [],
+      [],
+      []
+    ],
+    "creditos": [],
+    "aprovado_em": "2026-12-22T13:47:59.140Z"
+  },
+  "revisor_agendar": "2026-12-22T13:47:59.142Z"
 }
