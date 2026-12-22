@@ -1,0 +1,816 @@
+{
+  "id": "V261222-2",
+  "criada_em": "2026-12-22T12:31:20.423Z",
+  "status": "aprovada",
+  "categoria": "atemporal",
+  "reserva": true,
+  "edicao": {
+    "nome": "reserva",
+    "texto": "reserva",
+    "publicar_em": null,
+    "formato": "atemporal"
+  },
+  "vence_em": "2027-02-05T12:31:20.423Z",
+  "tema": "Por que a Seleção Brasileira joga de amarelo?",
+  "noticias": [
+    {
+      "manchete": "Por que a Seleção Brasileira joga de amarelo?",
+      "veiculo": "autoridades.org",
+      "link": "https://autoridades.org/aldyr-schlee",
+      "assunto": "história camisa amarela seleção brasileira concurso Aldyr Schlee",
+      "editoria": "seleção",
+      "nota": 10,
+      "violencia": false,
+      "checagem": {
+        "afirmacoes": [
+          {
+            "texto": "A Seleção Brasileira adotou a camisa amarela após um concurso realizado em 1953 pelo jornal Correio da Manhã em parceria com a CBD para substituir o uniforme branco marcado pela derrota na final da Copa do Mundo de 1950.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2,
+              3,
+              4,
+              5
+            ],
+            "independentes": 5,
+            "oficial": false,
+            "veiculos": [
+              "autoridades.org",
+              "revistabula.com",
+              "lance.com.br",
+              "Folha",
+              "O Globo"
+            ],
+            "reconhecidos": 3
+          },
+          {
+            "texto": "O autor do projeto vencedor que deu origem à camisa amarela foi o desenhista gaúcho Aldyr Garcia Schlee, natural de Jaguarão.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2,
+              4,
+              5
+            ],
+            "independentes": 4,
+            "oficial": false,
+            "veiculos": [
+              "autoridades.org",
+              "revistabula.com",
+              "Folha",
+              "O Globo"
+            ],
+            "reconhecidos": 2
+          },
+          {
+            "texto": "O regulamento do concurso exigia que o novo uniforme incorporasse obrigatoriamente as quatro cores da bandeira nacional.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              2,
+              3,
+              4,
+              5
+            ],
+            "independentes": 4,
+            "oficial": false,
+            "veiculos": [
+              "revistabula.com",
+              "lance.com.br",
+              "Folha",
+              "O Globo"
+            ],
+            "reconhecidos": 3
+          },
+          {
+            "texto": "A combinação vencedora criada por Schlee consistia em camisa amarela com detalhes verdes, calção azul e meias brancas.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2,
+              4,
+              5
+            ],
+            "independentes": 4,
+            "oficial": false,
+            "veiculos": [
+              "autoridades.org",
+              "revistabula.com",
+              "Folha",
+              "O Globo"
+            ],
+            "reconhecidos": 2
+          },
+          {
+            "texto": "A estreia oficial da nova camisa amarela em uma Copa do Mundo ocorreu no mundial de 1954, realizado na Suíça.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              4
+            ],
+            "independentes": 2,
+            "oficial": false,
+            "veiculos": [
+              "autoridades.org",
+              "Folha"
+            ],
+            "reconhecidos": 1
+          }
+        ],
+        "fato_central": "A Seleção Brasileira joga de amarelo devido a um concurso realizado em 1953 pelo jornal Correio da Manhã e pela CBD, que visava substituir o uniforme branco marcado pela derrota na Copa do Mundo de 1950, sendo o modelo vencedor desenhado pelo gaúcho Aldyr Garcia Schlee.",
+        "ressalvas": "",
+        "lados": "",
+        "data_do_fato": "15/12/1953",
+        "veredito": "PASSA",
+        "motivo": "O tema aborda um fato histórico consolidado, amplamente corroborado pelas fontes apresentadas e sem elementos de mudança temporal recente.",
+        "ajustes": []
+      },
+      "fontes": [
+        {
+          "n": 1,
+          "titulo": "Aldyr Garcia Schlee: biografia e projetos | Autoridades",
+          "url": "https://autoridades.org/aldyr-schlee",
+          "dominio": "autoridades.org",
+          "data": "",
+          "trecho": "O resultado saiu no Correio da Manhã em 15 de dezembro de 1953: o uniforme novo da seleção brasileira tinha autor, e o autor era um desenhista de Pelotas chamado Aldyr Garcia Schlee. A camisa amarela, o calção azul e as meias brancas passaram a vestir o time em 1954. Quem chega hoje pelo nome de camisa canarinho quase sempre para nesse desenho. A vida pública dele não para aí. [...] O concurso da camisa amarela O concurso do Correio da Manhã pedia um uniforme com as cores da bandeira. Schlee, que já desenhava esporte em Pelotas, inscreveu um modelo de camisa amarela com detalhes verdes, calção azul e meias brancas. A análise correu em novembro de 1953. No dia do resultado, 15 de dezembro, ele tinha 19 anos. A Confederação Brasileira de Desportos oficializou o uniforme, e o conjunto ficou. O amarelo virou o sinal pelo qual o time brasileiro é reconhecido em qualquer estádio.",
+          "completo": "O resultado saiu no Correio da Manhã em 15 de dezembro de 1953: o uniforme novo da seleção brasileira tinha autor, e o autor era um desenhista de Pelotas chamado Aldyr Garcia Schlee. A camisa amarela, o calção azul e as meias brancas passaram a vestir o time em 1954. Quem chega hoje pelo nome de camisa canarinho quase sempre para nesse desenho. A vida pública dele não para aí. Schlee nasceu na fronteira, escreveu nos dois lados dela e passou décadas como jornalista, tradutor e professor de direito internacional. Torcia pela Celeste, a seleção do Uruguai, pelo Nacional de Montevidéu e pelo Brasil de Pelotas. O desenho que o tornou reconhecível fora do Rio Grande do Sul era, para ele, uma parte pequena de um ofício maior. Quem é Aldyr Garcia Schlee Aldyr Garcia Schlee nasceu em 22 de novembro de 1934, em Jaguarão, cidade gaúcha ligada a Río Branco, no Uruguai, pela ponte sobre o rio Jaguarão. Filho de um imigrante alemão e de uma mulher da própria fronteira, cresceu entre o português e o espanhol, com o alemão da família por perto. Essa mistura não ficou na conversa de casa. Entrou nos contos, nas traduções e no hábito de publicar primeiro de um lado da linha e depois do outro. Aos 15 anos foi para Pelotas estudar. Ali começou a desenhar e a fazer caricatura para jornais locais, inclusive os esquemas de gol das rodadas. Jaguarão continuou sendo a medida das histórias: o outro lado da ponte, a cidade uruguaia vizinha, o pampa em que a divisa existe no mapa e some na fala do dia a dia. Morreu em Pelotas, em 15 de novembro de 2018, aos 83 anos, depois de lutar contra um câncer de pele desde 2012. Pelotas, Jaguarão e a Universidade Federal de Pelotas decretaram luto oficial de três dias. Marlene Rosenthal Schlee, companheira desde 1956 e organizadora de Os melhores contos de Aldyr Garcia Schlee , edição comemorativa dos 80 anos do autor, tinha morrido em 2017. Deixou os filhos Sylvia, Andrey e Aldyr. Nos últimos anos vivia num sítio em Capão do Leão, município vizinho de Pelotas. O passatempo era o futebol de botão, com um time que vestia a camisa do Cruzeiro, de Porto Alegre, na escalação dos anos 1960. O concurso da camisa amarela O concurso do Correio da Manhã pedia um uniforme com as cores da bandeira. Schlee, que já desenhava esporte em Pelotas, inscreveu um modelo de camisa amarela com detalhes verdes, calção azul e meias brancas. A análise correu em novembro de 1953. No dia do resultado, 15 de dezembro, ele tinha 19 anos. A Confederação Brasileira de Desportos oficializou o uniforme, e o conjunto ficou. O amarelo virou o sinal pelo qual o time brasileiro é reconhecido em qualquer estádio. O prêmio incluiu dinheiro e um estágio no próprio Correio da Manhã, no Rio de Janeiro. Na redação, conviveu com gente do jornalismo da época, entre eles Nélson Rodrigues, Antônio Callado, Millôr Fernandes e Samuel Wainer. O estágio abriu a porta do ofício. A camisa, sozinha, não explica o que ele fez com essa porta. Décadas depois, ele criticava as transformações que os modelos novos impunham ao desenho original. A combinação que reconhecia como sua era o conjunto inteiro: camisa amarela com verde na gola e nos punhos, calção azul e meias brancas. O amarelo usado solto, fora desse conjunto, já não era assunto dele. No dia seguinte à morte, em 16 de novembro de 2018, Brasil e Uruguai fizeram um minuto de silêncio em sua memória antes do amistoso em Londres. Do Última Hora à cátedra em Pelotas O jornalismo veio antes da circulação larga dos livros. Schlee trabalhou no Última Hora de Porto Alegre como planejador gráfico, repórter e redator, e criou a Gazeta Pelotense. Em 1963 ganhou o Prêmio Esso pela reportagem sobre o xisto betuminoso no Rio Grande do Sul, a rocha de que se extrai petróleo de xisto. O prêmio marca um repórter de tema duro, não um desenhista lembrado só pelo esporte. Fundou a faculdade de jornalismo da Universidade Católica de Pelotas. Depois do golpe de 1964 foi expulso dessa faculdade, preso, e respondeu a IPMs. A cátedra longa veio na Faculdade de Direito da Universidade Federal de Pelotas, onde lecionou direito internacional por mais de trinta anos e também foi pró-reitor de extensão e cultura. Era doutor em ciências humanas. A sala de aula e a redação explicam o escritor tanto quanto o concurso de 1953. Os livros da linha divisória O grosso da obra são contos. Estreou com Contos de sempre , de 1983, pela Mercado Aberto. Uma terra só , de 1984, pela Melhoramentos, levou o primeiro lugar da Bienal Nestlé de Literatura. Linha divisória , de 1998, também pela Melhoramentos, e Contos de verdades , de 2000, pela Mercado Aberto, seguem o mesmo chão: gente comum, divisa, idioma misturado. Ele recebeu a Bienal Nestlé duas vezes e o Prêmio Açorianos de Literatura cinco vezes. Em novembro de 2015, no Palácio do Planalto, em Brasília, foi feito comendador da Ordem do Mérito Cultural. Dois livros mostram bem o recorte. O dia em que o Papa foi a Melo saiu primeiro em espanhol, em 1991, pela Banda Oriental, de Montev",
+          "manchete": false
+        },
+        {
+          "n": 2,
+          "titulo": "A camisa amarela da seleção brasileira foi criada por um torcedor do Uruguai",
+          "url": "https://www.revistabula.com/170925-aldyr-schlee-camisa-amarela-torcedor-uruguai",
+          "dominio": "revistabula.com",
+          "data": "",
+          "trecho": "Em 15 de dezembro de 1953, Aldyr Garcia Schlee abriu o jornal “Correio da Manhã” e encontrou seu desenho anunciado como vencedor de um concurso. A camisa amarela, com verde na gola e nos punhos, ainda era uma proposta no papel. Tornar-se um dos objetos mais reconhecíveis do Brasil levaria tempo, partidas e uma quantidade de emoções que nenhum regulamento seria capaz de prever. [...] Schlee quase desistiu. Numa entrevista publicada em 2018, explicou que, ao ler as exigências, imaginara as quatro cores concentradas na camiseta. O problema lhe pareceu excessivo. A solução apareceu quando percebeu que podia distribuir as cores pelo conjunto. Amarelo e verde ficaram na camisa; azul e branco encontraram lugar nas outras peças. A combinação que hoje parece inevitável dependeu de alguém entender de outra maneira uma instrução. [...] A história ganha justamente quando se conserva essa distância. ",
+          "completo": "Em 15 de dezembro de 1953, Aldyr Garcia Schlee abriu o jornal “Correio da Manhã” e encontrou seu desenho anunciado como vencedor de um concurso. A camisa amarela, com verde na gola e nos punhos, ainda era uma proposta no papel. Tornar-se um dos objetos mais reconhecíveis do Brasil levaria tempo, partidas e uma quantidade de emoções que nenhum regulamento seria capaz de prever. O autor guardava uma particularidade que costuma exigir uma segunda leitura. Era brasileiro, nascido em Jaguarão, no Rio Grande do Sul, e torcia pela seleção do Uruguai. Em entrevista ao GloboEsporte.com, em 2007, declarou sua preferência pela Celeste sem o constrangimento que se poderia esperar de alguém apresentado como pai da amarelinha. Também era torcedor do Nacional, de Montevidéu. A geografia ajuda a desfazer o aparente absurdo. Jaguarão fica na fronteira, diante da cidade uruguaia de Rio Branco. Schlee contou que acompanhava o futebol, quando menino, pelos jornais uruguaios e argentinos que chegavam à região. Sua formação afetiva não obedecia ao desenho que um mapa político sugeriria. A proximidade cotidiana oferecia outras maneiras de escolher um time, reconhecer uma voz, acompanhar um campeonato. O concurso de 1953 foi promovido pelo “Correio da Manhã” com a Confederação Brasileira de Desportos, a CBD. A seleção ainda carregava a derrota para o Uruguai no Maracanã, em 1950, e a troca do uniforme branco fazia parte da tentativa de renovar sua imagem. O regulamento exigia as quatro cores da bandeira brasileira. Cabia aos candidatos descobrir como fazê-las funcionar num jogador. Schlee quase desistiu. Numa entrevista publicada em 2018, explicou que, ao ler as exigências, imaginara as quatro cores concentradas na camiseta. O problema lhe pareceu excessivo. A solução apareceu quando percebeu que podia distribuir as cores pelo conjunto. Amarelo e verde ficaram na camisa; azul e branco encontraram lugar nas outras peças. A combinação que hoje parece inevitável dependeu de alguém entender de outra maneira uma instrução. Há uma diferença importante entre desenhar um uniforme e reconhecer nele um país. O primeiro trabalho envolve proporção, contraste, escolha de áreas e legibilidade. O segundo depende de usos que escapam ao desenhista. Uma camiseta não nasce carregada das partidas que ainda não aconteceram. É o público que, depois, passa a enxergar nelas algo além de tecido e cor. Na lembrança de Schlee, a execução tinha pouco de improviso. O desenho foi feito num cartão de 30 por 40 centímetros. Para a figura do jogador, partiu de uma fotografia de Índio, do São Cristóvão, publicada na revista “Esporte Ilustrado”. Alterou cabelo e bigode e trabalhou a musculatura, as sombras e o fundo. O símbolo nacional teve, portanto, modelo, suporte, acabamento e decisões bastante materiais. O rapaz já trabalhava com desenho. Em entrevista ao Portal Imprensa, recordou a atividade em jornais de Pelotas e a produção de rótulos e logotipos. A vitória abriu caminho para um estágio no “Correio da Manhã”. A camisa costuma ocupar tanto espaço na apresentação de sua biografia que é fácil perder de vista esse profissional, interessado também na organização visual de uma página de jornal. Schlee seria ainda escritor, tradutor e professor de direito. São ocupações que ampliam a figura achatada pela curiosidade futebolística. Reduzi-lo ao torcedor uruguaio que desenhou a camisa brasileira produz uma boa anedota, mas deixa de fora a familiaridade com palavras, imagens e ambientes de fronteira que tornava aquela combinação menos improvável em sua própria vida. A consagração do uniforme tampouco pareceu garantida ao criador. Ao GloboEsporte.com, ele disse ter imaginado que a camisa não sobreviveria ao fracasso brasileiro na Copa de 1954. Décadas depois, ao falar ao Portal Imprensa, atribuiu sua transformação em símbolo à qualidade e às conquistas do futebol do país. Havia orgulho pelo trabalho, sem a pretensão de ter desenhado sozinho tudo o que viria a significar. A história ganha justamente quando se conserva essa distância. Schlee conseguiu atender a um concurso brasileiro sem precisar mudar de torcida. A camisa passou a representar milhões de pessoas que nunca souberam seu nome. Ele continuou capaz de reconhecê-la em campo e desejar a vitória dos homens vestidos de azul-celeste.",
+          "manchete": false
+        },
+        {
+          "n": 3,
+          "titulo": "Por que a Seleção Brasileira usa camisa amarela?",
+          "url": "https://www.lance.com.br/lancepedia/por-que-a-selecao-brasileira-usa-camisa-amarela.html",
+          "dominio": "lance.com.br",
+          "data": "",
+          "trecho": "Por que a Seleção Brasileira usa camisa amarela? O Concurso do Correio da Manhã e o Gênio de Aldyr Schlee A regra era rígida: o design precisava incorporar as cores da bandeira de forma harmoniosa. Entre centenas de propostas — algumas visualmente caóticas com listras verdes e amarelas —, o vencedor foi um jovem de apenas 19 anos chamado Aldyr Garcia Schlee, um gaúcho de Jaguarão. Aldyr conseguiu o equilíbrio perfeito: uma camisa amarela (canário) com detalhes verdes na gola e punhos, calções azuis com listras brancas e meiões brancos. [...] A estreia oficial da nova vestimenta ocorreu na Copa do Mundo de 1954, na Suíça. Embora o Brasil não tenha vencido aquele mundial, a semente estava plantada. Foi em 1958, na Suécia, que o amarelo começou a ganhar contornos de lenda. Curiosamente, na final daquela Copa, o Brasil precisou jogar de azul (cor de Nossa Senhora Aparecida, sugerida pelo che",
+          "completo": "![logo Lance!](https://www.lance.com.br)X ![Logo Lance!](https://www.lance.com.br) Copa do MundoSeleção BrasileiraTabelasVídeosLance! Jogos Por que a Seleção Brasileira usa camisa amarela? Saiba como o trauma de 1950 mudou para sempre a cor da Seleção Brasileira. PorLance!•São Paulo (SP) 19/05/2026 07:31 ![Favorite o Lance! no Google](https://www.google.com/preferences/source?q=https://www.lance.com.br/) Seleção Brasileira: a transição do branco para o amarelo em 1954 transformou o uniforme nacional em um símbolo global de mística, sorte e sucesso. (Foto: Arquivo) Seleção Brasileira: a transição do branco para o amarelo em 1954 transformou o uniforme nacional em um símbolo global de mística, sorte e sucesso. (Foto: Arquivo) Ver Resumo da matéria por IA A Seleção Brasileira usava uniforme branco até 1950, quando a derrota no Maracanã gerou um trauma coletivo. Após a derrota, um concurso em 1953 criou um novo uniforme incorporando as cores da bandeira nacional. A camisa amarela foi escolhida por simbolizar renovação e energia, tornando-se um ícone do futebol brasileiro. Resumo supervisionado pelo jornalista! O futebol, para o brasileiro, nunca foi apenas um esporte; é um componente vital da identidade nacional, uma forma de expressão que transcende as quatro linhas. Dentro desse contexto, poucos símbolos são tão poderosos e reconhecíveis em qualquer canto do planeta quanto a camisa amarela da Seleção Brasileira . No entanto, o que muitos torcedores das novas gerações podem não saber é que essa cor, hoje sinônimo de excelência e pentacampeonatos, nem sempre foi a escolha oficial da Confederação Brasileira de Desportos (CBD). O Lance! explica por que a Seleção Brasileira usa camisa amarela? continua após a publicidade RELACIONADAS - ![Cafu ergue a taça da Copa do Mundo de 2002 (Foto: Antonio Scorza/AFP) A história da seleção brasileira em Copas: cinco títulos mundiais e recordes Lancepédia Há 3 meses](/lancepedia/a-historia-da-selecao-brasileira-em-copas-do-mundo.html) - ![Brasil x Alemanha - Copa do Mundo 2014 Todas as cidades onde a Seleção Brasileira já jogou em Copas do Mundo Lancepédia Há 3 meses](/lancepedia/todas-as-cidades-onde-a-selecao-brasileira-jogou-copas-do-mundo.html) - ![ATENCAO EDITORES! FOTOS EMBARGADAS PARA VEêCULOS DE FORA DO BRASIL - Sami Khedira da Alemanha comeora com seus companheiros mais um gol de equipe durante partida contra o Brasil no estadio Mineirao pelas semi-finais da Copa do Mundo 2014 Maiores distncias percorridas por uma seleção durante uma única Copa do Mundo Lancepédia Há 3 meses](/lancepedia/maiores-distancias-percorridas-por-uma-selecao.html) ➡️ Siga o Lance! no WhatsApp e acompanhe em tempo real as principais notícias do esporte Nas primeiras décadas de sua existência, o selecionado brasileiro entrava em campo vestindo branco . Era um uniforme sóbrio, com detalhes em azul nos punhos e golas, que acompanhou o Brasil em suas primeiras incursões internacionais. Contudo, essa vestimenta ficou marcada por um dos maiores traumas coletivos da história do país: a derrota para o Uruguai na final da Copa do Mundo de 1950, em pleno Maracanã. O \" Maracanazo \" não apenas silenciou um estádio com 200 mil pessoas, mas também gerou um sentimento de que o uniforme branco estava \"amaldiçoado\" ou, no mínimo, era desprovido de patriotismo. O impacto daquela derrota foi tão profundo que o Brasil passou os anos seguintes em busca de uma nova pele. Havia um consenso de que o branco não representava a vibração e as cores da bandeira nacional. O desejo de mudança era técnico, mas também psicológico; era preciso romper com o passado de decepção para construir um futuro de glórias. Foi a partir dessa necessidade de reinvenção que surgiu um dos concursos mais famosos da história do design esportivo, destinado a criar uma identidade que unisse o país em torno de suas verdadeiras cores. continua após a publicidade A transição para o amarelo não foi um movimento aleatório, mas um processo democrático e artístico que envolveu a opinião pública da época. O objetivo era claro: o novo uniforme deveria conter, obrigatoriamente, as quatro cores da bandeira (verde, amarelo, azul e branco). O resultado desse esforço não apenas deu ao Brasil sua \"Amarelinha\", mas também criou uma mística que seria consolidada pelos pés de Pelé, Garrincha e tantos outros craques. A camisa amarela tornou-se uma armadura, um símbolo de sorte que transformou o complexo de vira-lata em orgulho de ser o melhor do mundo. Hoje, em 2026, olhar para a camisa amarela é ver mais do que um uniforme de futebol; é observar um pedaço da história do design e da sociologia brasileira. Ela sobreviveu a crises, mudanças de patrocinadores e transformações estéticas, mantendo-se como a representação máxima do \"futebol arte\". Para compreender por que o Brasil usa amarelo, é preciso entender que essa escolha foi o primeiro passo para a construção da maior potência do futebol mundial, uma mudança que provou que, às vezes, trocar de pele é o segredo p",
+          "manchete": false
+        },
+        {
+          "n": 4,
+          "titulo": "Camisa amarela da seleção brasileira surgiu após trauma do Maracanazo - 15/07/2020 - Esporte - Folha",
+          "url": "https://www1.folha.uol.com.br/esporte/2020/07/camisa-amarela-da-selecao-brasileira-surgiu-apos-trauma-do-maracanazo.shtml",
+          "dominio": "folha.uol.com.br",
+          "data": "",
+          "trecho": "Camisa amarela da seleção brasileira surgiu após trauma do Maracanazo Cor foi escolhida em um concurso do Correio da Manhã vencido por Aldyr Schlee Venceu uma combinação que trazia a camisa predominantemente amarela com detalhes verdes e calções azuis com detalhes brancos. A ironia do vencedor estava em sua origem: o gaúcho Aldyr Schlee nasceu em Jaguarão, na fronteira com o Uruguai, e sempre ficou dividido com relação à torcida pelas duas seleções. Por isso ele contava que não havia ficado triste com o triunfo uruguaio em 1950, no Maracanã. [...] \"Fiz mais de cem desenhos. Fiz duas faixas com um \"X\". Fiz um \"V\" como o do Vélez Sarsfield [da Argentina]. Cheguei à conclusão de que a camisa tinha que ser toda amarela”, afirmou Schlee ao jornalista inglês Alex Bellos, que escreveu o livro \"Futebol, o Brasil em campo\", cuja capa está ilustrada com os croquis desenhados pelo gaúcho. [...] Par",
+          "completo": "Acesse seus artigos salvos em Minha Folha , sua área personalizada Acesse os artigos do assunto seguido na Minha Folha , sua área personalizada Recurso exclusivo para assinantes assine ou faça login Assinantes podem liberar 5 acessos por dia para conteúdos da Folha Assinantes podem liberar 5 acessos por dia para conteúdos da Folha Assinantes podem liberar 5 acessos por dia para conteúdos da Folha Últimas notícias Gostaria de receber as principais notícias do Brasil e do mundo? Contraste Edições Siga a folha Camisa amarela da seleção brasileira surgiu após trauma do Maracanazo Cor foi escolhida em um concurso do Correio da Manhã vencido por Aldyr Schlee Recurso exclusivo para assinantes assine ou faça login Assinantes podem liberar 5 acessos por dia para conteúdos da Folha Assinantes podem liberar 5 acessos por dia para conteúdos da Folha Assinantes podem liberar 5 acessos por dia para conteúdos da Folha Símbolo do futebol brasileiro e de seu reconhecimento global como país apaixonado pelo esporte, a camisa amarela da seleção, consagrada como pentacampeã mundial, nasceu de um trauma nacional que completa 70 anos nesta quinta-feira (16). Em 16 de julho de 1950, o Brasil perdeu para o Uruguai por 2 a 1 de virada, no último jogo das equipes na Copa do Mundo realizada no país e ficou com o vice-campeonato, em um Maracanã que reuniu mais de 200 mil pessoas. O episódio entrou para a história do futebol como o Maracanazo. Foi a última vez que a seleção utilizou uniforme branco, sua cor oficial até então, em Mundiais. Em 1953, um concurso realizado pelo jornal carioca Correio da Manhã, em parceria com a então Confederação Brasileira de Desportos, determinaria as novas cores da indumentária brasileira. Os postulantes deveriam propor o kit completo: camisas, calções e meiões. Como surgiu a camisa amarela da seleção brasileira Como surgiu a camisa amarela da seleção brasileira Compartilhe Loading O Correio da Manhã considerava o branco \"inexpressivo\", opaco diante da variedade de cores mais vivas da bandeira nacional. Por isso, entre as regras estabelecidas pelo periódico, havia a necessidade de incluir nos desenhos as quatro cores presentes no estandarte brasileiro. A campanha do jornal, que procurava renovar a identificação do torcedor brasileiro com sua seleção, reuniu mais de 300 participantes. Venceu uma combinação que trazia a camisa predominantemente amarela com detalhes verdes e calções azuis com detalhes brancos. A ironia do vencedor estava em sua origem: o gaúcho Aldyr Schlee nasceu em Jaguarão, na fronteira com o Uruguai, e sempre ficou dividido com relação à torcida pelas duas seleções. Por isso ele contava que não havia ficado triste com o triunfo uruguaio em 1950, no Maracanã. Na época do concurso, Schlee vivia em Pelotas, no interior do Rio Grande do Sul, e trabalhava como desenhista em um jornal local, ilustrando lances e gols de partidas de futebol para as páginas de esportes do veículo. \"Fiz mais de cem desenhos. Fiz duas faixas com um \"X\". Fiz um \"V\" como o do Vélez Sarsfield [da Argentina]. Cheguei à conclusão de que a camisa tinha que ser toda amarela”, afirmou Schlee ao jornalista inglês Alex Bellos, que escreveu o livro \"Futebol, o Brasil em campo\", cuja capa está ilustrada com os croquis desenhados pelo gaúcho. Para a versão final do desenho, Aldyr Schlee utilizou o amarelo-ouro para a camisa e o azul-cobalto para o calção. Não eram exatamente as tonalidades da bandeira nacional, mas o seu projeto foi aceito pelo júri do Correio da Manhã e da CBD e venceu o concurso. Aldyr Schlee em meio a várias camisas amarelas da seleção brasileira, que ganharam essa cor graças ao gaúcho Aldyr Schlee em meio a várias camisas amarelas da seleção brasileira, que ganharam essa cor graças ao gaúcho Além de um prêmio em dinheiro, cerca de 4 mil cruzeiros à época, o vencedor ganhou também um estágio no jornal. A novidade estreou em Copas do Mundo já na edição do ano seguinte, em 1954, na Suíça. A seleção brasileira caiu nas quartas de final para a Hungria. Sua consagração como símbolo do futebol brasileiro viria em 1962, quando Mauro Ramos de Oliveira ergueu a taça Jules Rimet, vestindo camisa amarela, após vitória do Brasil sobre a Tchecoslováquia na final, em Santiago. No Mundial anterior, a Fifa determinou que, na decisão, só uma das duas seleções poderia vestir amarelo. Como os suecos eram os anfitriões da competição, jogaram com seu uniforme principal, enquanto o Brasil precisou improvisar, conseguindo às pressas um novo jogo de camisas. Chefe da delegação brasileira, Paulo Machado de Carvalho determinou que a camisa da decisão fosse azul, uma referência ao manto de Nossa Senhora Aparecida, de quem o dirigente era devoto. Com essa cor, a equipe comandada por Vicente Feola bateu a Suécia por 5 a 2 e conquistou o primeiro título mundial. A Copa do Mundo de 1958, entre as que foram vencidas pela seleção brasileira, foi a única em que a equipe não vestiu amarelo na final. Criador da camisa amarela, Aldyr Schlee mo",
+          "manchete": false
+        },
+        {
+          "n": 5,
+          "titulo": "Como a camisa amarela virou uniforme da seleção brasileira, após trauma do 'Maracanazo'",
+          "url": "https://oglobo.globo.com/blogs/blog-do-acervo/post/2022/12/simbolo-nacional-como-a-camisa-amarela-virou-uniforme-da-selecao-brasileira.ghtml",
+          "dominio": "oglobo.globo.com",
+          "data": "",
+          "trecho": "Como a camisa amarela virou uniforme da seleção brasileira, após trauma do 'Maracanazo' O gaúcho Aldyr Schlee tinha dois grandes amores na vida, o desenho e o futebol, quando soube de um concurso promovido pela Confederação Brasileira de Desportos (CBD) em parceria com o diário Correio da Manhã para escolher um novo uniforme para a seleção brasileira, em 1952. Aos 18 anos, morador de Jaguarão, na fronteira com o Uruguai, o jovem ilustrador era, na verdade, torcedor do país vizinho, mas não hesitou antes de participar da disputa, que recebeu mais de 300 inscrições. [...] A competição para escolher a \"nova\" vestimenta do escrete brasileiro, há 70 anos, atraiu a adesão de integrantes da imprensa, de organizações esportivas e até da Escola Nacional de Belas Artes. Aldyr Garcia Schlee trabalhava fazendo ilustrações para o \"Diário da Manhã\", em Pelotas, no Rio Grande do Sul. O rapaz crescera d",
+          "completo": "Como a camisa amarela virou uniforme da seleção brasileira, após trauma do 'Maracanazo' Traje branco e azul foi abandonado após a derrota traumática para o Uruguai na Copa de 1950, mas criador da Canarinho era um gaúcho que torcia para o país vizinho; entenda Por William Helal Filho Atualizado Zico celebra gol do Brasil contra Argentina na Copa de 1982, na Espanha — Foto: Anibal Philot/Agência O GLOBO O gaúcho Aldyr Schlee tinha dois grandes amores na vida, o desenho e o futebol, quando soube de um concurso promovido pela Confederação Brasileira de Desportos (CBD) em parceria com o diário Correio da Manhã para escolher um novo uniforme para a seleção brasileira, em 1952. Aos 18 anos, morador de Jaguarão, na fronteira com o Uruguai, o jovem ilustrador era, na verdade, torcedor do país vizinho, mas não hesitou antes de participar da disputa, que recebeu mais de 300 inscrições. - Bola de Cristal: As finais mais prováveis da Copa do Mundo do Catar - Simulador da Copa: E se você pudesse decidir os resultados do Mundial? Ironicamente, foi depois da histórica derrota do Brasil para o Uruguai na final da Copa do Mundo de 1950, no Maracanã, que a CBD, antecessora da Confederação Brasileira de Futebol (CBF), decidira mudar o uniforme da seleção. Após aquele traumático 2 a 1, até hoje conhecido como \"Maracanazo\", os cartolas do futebol nacional decidiram aposentar a insossa camisa branca e o calção azul usados até então para adotar um figurino mais próximo do colorido vibrante da bandeira nacional. Nos últimos anos, a Canarinho foi sugada pela polarização política e virou \"uniforme\" dos apoiadores do presidente Jair Bolsonaro (PL). Conforme a seleção avança na Copa do Mundo do Catar, entretanto, a camisa volta a ser usada por diferentes grupos, independentemente de convicções ideológicas. Mas você sabe como o amarelo se tornou a cor oficial do time que hoje busca o hexacampeonato? A competição para escolher a \"nova\" vestimenta do escrete brasileiro, há 70 anos, atraiu a adesão de integrantes da imprensa, de organizações esportivas e até da Escola Nacional de Belas Artes. Aldyr Garcia Schlee trabalhava fazendo ilustrações para o \"Diário da Manhã\", em Pelotas, no Rio Grande do Sul. O rapaz crescera desenhando gols que ouvia no rádio. Jamais se esquecera da festa nas ruas de Jaguarão após a vitória do Uruguai no Maracanã, no domingo de 16 de julho de 1950. Camisa da seleção: O gaúcho Aldyr Schlee, criador da Canarinho, aos 80 anos — Foto: Guito Moreto/Agência O GLOBO Situado a 389km de Porto Alegre, o município gaúcho fica a uma ponte de distância do país vizinho. Há mais de 70 anos, as transmissões da Radio Nacional só eram realizadas à noite. Já as emissoras do Uruguai podiam ser ouvidas a qualquer hora. Os jornais e revistas brasileiros levavam dias para chegar, enquanto o \"El País\" produzido em Montevideo estava nas bancas locais praticamente todos os dias. Por várias razões, era muito comum que moradores de Jaguarão torcessem para a Celeste. \" Sou meio uruguaio. Tenho muitos parentes uruguaios, e a gente dependia do Uruguai pra tudo. Desde atendimento odontológico até informações esportivas, que eram essenciais pra mim\", explicou Schlee numa entrevista ao GLOBO em 2014, quando o ilustrador tinha 79 anos e era professor aposentado da Universidade Federal de Pelotas (UFPEL). \"Eu me tornei torcedor do clube Nacional, do Uruguai, e torço para a seleção do Uruguai até hoje\", contou o ilustrador, que morreu em 2018. Ao saber do concurso, em 1952, Schlee se debruçou sobre a prancheta em casa e rabiscou dezenas de rascunhos até chegar à versão que enviaria à organização do certame. Seu objetivo, desde o início, era usar todas as cores da bandeira brasileira \"sem que uma brigasse com a outra\". A combinação de camisa amarelo-ouro com detalhes em verde e calção azul-cobalto com frisos brancos conquistou a comissão julgadora e causou uma revolução visual no universo do futebol. Pelé comemora gol com a camisa da seleção na Copa de 1970, no México — Foto: Divulgação/Fifa \" A estética do vestuário masculino na época era muito sisuda. Os homens não costumavam usar cores em suas vestimentas, e a camisa amarela causou um impacto muito forte\", relembrou o ilustrador em uma entrevista em junho de 2002, às vésperas da semifinal da Copa do Mundo daquele ano. \"Vi que era possível arriscar, desde que cumprisse o regulamento e criasse um visual agradável\". - Desempregados: As seleções que demitiram treinadores após derrotas no Catar - Bola de Cristal II: O favorito em cada confronto nas quartas de final da Copa A escolha do uniforme aconteceu no dia 16 de dezembro de 1953. \"A diretoria da CBD e a comissão julgadora do concurso escolheram e aprovaram o modelo que já obtivera preferência na primeira fase do certame e que resume a camisa amarelo-ouro, com gola e punhos verdes, calção azul-cobalto e meias brancas com frisos verde-amarelo na dobra\", informou O GLOBO em sua edição do dia seguinte. \"O modelo impressionou tanto pela distribuição da",
+          "manchete": false
+        }
+      ],
+      "n": 1
+    },
+    {
+      "manchete": "Por que a Seleção Brasileira joga de amarelo?",
+      "veiculo": "autoridades.org",
+      "link": "https://autoridades.org/aldyr-schlee",
+      "assunto": "história camisa amarela seleção brasileira concurso Aldyr Schlee",
+      "editoria": "seleção",
+      "nota": 10,
+      "violencia": false,
+      "checagem": {
+        "afirmacoes": [
+          {
+            "texto": "A Seleção Brasileira adotou a camisa amarela após um concurso realizado em 1953 pelo jornal Correio da Manhã em parceria com a CBD para substituir o uniforme branco marcado pela derrota na final da Copa do Mundo de 1950.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2,
+              3,
+              4,
+              5
+            ],
+            "independentes": 5,
+            "oficial": false,
+            "veiculos": [
+              "autoridades.org",
+              "revistabula.com",
+              "lance.com.br",
+              "Folha",
+              "O Globo"
+            ],
+            "reconhecidos": 3
+          },
+          {
+            "texto": "O autor do projeto vencedor que deu origem à camisa amarela foi o desenhista gaúcho Aldyr Garcia Schlee, natural de Jaguarão.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2,
+              4,
+              5
+            ],
+            "independentes": 4,
+            "oficial": false,
+            "veiculos": [
+              "autoridades.org",
+              "revistabula.com",
+              "Folha",
+              "O Globo"
+            ],
+            "reconhecidos": 2
+          },
+          {
+            "texto": "O regulamento do concurso exigia que o novo uniforme incorporasse obrigatoriamente as quatro cores da bandeira nacional.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              2,
+              3,
+              4,
+              5
+            ],
+            "independentes": 4,
+            "oficial": false,
+            "veiculos": [
+              "revistabula.com",
+              "lance.com.br",
+              "Folha",
+              "O Globo"
+            ],
+            "reconhecidos": 3
+          },
+          {
+            "texto": "A combinação vencedora criada por Schlee consistia em camisa amarela com detalhes verdes, calção azul e meias brancas.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2,
+              4,
+              5
+            ],
+            "independentes": 4,
+            "oficial": false,
+            "veiculos": [
+              "autoridades.org",
+              "revistabula.com",
+              "Folha",
+              "O Globo"
+            ],
+            "reconhecidos": 2
+          },
+          {
+            "texto": "A estreia oficial da nova camisa amarela em uma Copa do Mundo ocorreu no mundial de 1954, realizado na Suíça.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              4
+            ],
+            "independentes": 2,
+            "oficial": false,
+            "veiculos": [
+              "autoridades.org",
+              "Folha"
+            ],
+            "reconhecidos": 1
+          }
+        ],
+        "fato_central": "A Seleção Brasileira joga de amarelo devido a um concurso realizado em 1953 pelo jornal Correio da Manhã e pela CBD, que visava substituir o uniforme branco marcado pela derrota na Copa do Mundo de 1950, sendo o modelo vencedor desenhado pelo gaúcho Aldyr Garcia Schlee.",
+        "ressalvas": "",
+        "lados": "",
+        "data_do_fato": "15/12/1953",
+        "veredito": "PASSA",
+        "motivo": "O tema aborda um fato histórico consolidado, amplamente corroborado pelas fontes apresentadas e sem elementos de mudança temporal recente.",
+        "ajustes": []
+      },
+      "fontes": [
+        {
+          "n": 1,
+          "titulo": "Aldyr Garcia Schlee: biografia e projetos | Autoridades",
+          "url": "https://autoridades.org/aldyr-schlee",
+          "dominio": "autoridades.org",
+          "data": "",
+          "trecho": "O resultado saiu no Correio da Manhã em 15 de dezembro de 1953: o uniforme novo da seleção brasileira tinha autor, e o autor era um desenhista de Pelotas chamado Aldyr Garcia Schlee. A camisa amarela, o calção azul e as meias brancas passaram a vestir o time em 1954. Quem chega hoje pelo nome de camisa canarinho quase sempre para nesse desenho. A vida pública dele não para aí. [...] O concurso da camisa amarela O concurso do Correio da Manhã pedia um uniforme com as cores da bandeira. Schlee, que já desenhava esporte em Pelotas, inscreveu um modelo de camisa amarela com detalhes verdes, calção azul e meias brancas. A análise correu em novembro de 1953. No dia do resultado, 15 de dezembro, ele tinha 19 anos. A Confederação Brasileira de Desportos oficializou o uniforme, e o conjunto ficou. O amarelo virou o sinal pelo qual o time brasileiro é reconhecido em qualquer estádio.",
+          "completo": "O resultado saiu no Correio da Manhã em 15 de dezembro de 1953: o uniforme novo da seleção brasileira tinha autor, e o autor era um desenhista de Pelotas chamado Aldyr Garcia Schlee. A camisa amarela, o calção azul e as meias brancas passaram a vestir o time em 1954. Quem chega hoje pelo nome de camisa canarinho quase sempre para nesse desenho. A vida pública dele não para aí. Schlee nasceu na fronteira, escreveu nos dois lados dela e passou décadas como jornalista, tradutor e professor de direito internacional. Torcia pela Celeste, a seleção do Uruguai, pelo Nacional de Montevidéu e pelo Brasil de Pelotas. O desenho que o tornou reconhecível fora do Rio Grande do Sul era, para ele, uma parte pequena de um ofício maior. Quem é Aldyr Garcia Schlee Aldyr Garcia Schlee nasceu em 22 de novembro de 1934, em Jaguarão, cidade gaúcha ligada a Río Branco, no Uruguai, pela ponte sobre o rio Jaguarão. Filho de um imigrante alemão e de uma mulher da própria fronteira, cresceu entre o português e o espanhol, com o alemão da família por perto. Essa mistura não ficou na conversa de casa. Entrou nos contos, nas traduções e no hábito de publicar primeiro de um lado da linha e depois do outro. Aos 15 anos foi para Pelotas estudar. Ali começou a desenhar e a fazer caricatura para jornais locais, inclusive os esquemas de gol das rodadas. Jaguarão continuou sendo a medida das histórias: o outro lado da ponte, a cidade uruguaia vizinha, o pampa em que a divisa existe no mapa e some na fala do dia a dia. Morreu em Pelotas, em 15 de novembro de 2018, aos 83 anos, depois de lutar contra um câncer de pele desde 2012. Pelotas, Jaguarão e a Universidade Federal de Pelotas decretaram luto oficial de três dias. Marlene Rosenthal Schlee, companheira desde 1956 e organizadora de Os melhores contos de Aldyr Garcia Schlee , edição comemorativa dos 80 anos do autor, tinha morrido em 2017. Deixou os filhos Sylvia, Andrey e Aldyr. Nos últimos anos vivia num sítio em Capão do Leão, município vizinho de Pelotas. O passatempo era o futebol de botão, com um time que vestia a camisa do Cruzeiro, de Porto Alegre, na escalação dos anos 1960. O concurso da camisa amarela O concurso do Correio da Manhã pedia um uniforme com as cores da bandeira. Schlee, que já desenhava esporte em Pelotas, inscreveu um modelo de camisa amarela com detalhes verdes, calção azul e meias brancas. A análise correu em novembro de 1953. No dia do resultado, 15 de dezembro, ele tinha 19 anos. A Confederação Brasileira de Desportos oficializou o uniforme, e o conjunto ficou. O amarelo virou o sinal pelo qual o time brasileiro é reconhecido em qualquer estádio. O prêmio incluiu dinheiro e um estágio no próprio Correio da Manhã, no Rio de Janeiro. Na redação, conviveu com gente do jornalismo da época, entre eles Nélson Rodrigues, Antônio Callado, Millôr Fernandes e Samuel Wainer. O estágio abriu a porta do ofício. A camisa, sozinha, não explica o que ele fez com essa porta. Décadas depois, ele criticava as transformações que os modelos novos impunham ao desenho original. A combinação que reconhecia como sua era o conjunto inteiro: camisa amarela com verde na gola e nos punhos, calção azul e meias brancas. O amarelo usado solto, fora desse conjunto, já não era assunto dele. No dia seguinte à morte, em 16 de novembro de 2018, Brasil e Uruguai fizeram um minuto de silêncio em sua memória antes do amistoso em Londres. Do Última Hora à cátedra em Pelotas O jornalismo veio antes da circulação larga dos livros. Schlee trabalhou no Última Hora de Porto Alegre como planejador gráfico, repórter e redator, e criou a Gazeta Pelotense. Em 1963 ganhou o Prêmio Esso pela reportagem sobre o xisto betuminoso no Rio Grande do Sul, a rocha de que se extrai petróleo de xisto. O prêmio marca um repórter de tema duro, não um desenhista lembrado só pelo esporte. Fundou a faculdade de jornalismo da Universidade Católica de Pelotas. Depois do golpe de 1964 foi expulso dessa faculdade, preso, e respondeu a IPMs. A cátedra longa veio na Faculdade de Direito da Universidade Federal de Pelotas, onde lecionou direito internacional por mais de trinta anos e também foi pró-reitor de extensão e cultura. Era doutor em ciências humanas. A sala de aula e a redação explicam o escritor tanto quanto o concurso de 1953. Os livros da linha divisória O grosso da obra são contos. Estreou com Contos de sempre , de 1983, pela Mercado Aberto. Uma terra só , de 1984, pela Melhoramentos, levou o primeiro lugar da Bienal Nestlé de Literatura. Linha divisória , de 1998, também pela Melhoramentos, e Contos de verdades , de 2000, pela Mercado Aberto, seguem o mesmo chão: gente comum, divisa, idioma misturado. Ele recebeu a Bienal Nestlé duas vezes e o Prêmio Açorianos de Literatura cinco vezes. Em novembro de 2015, no Palácio do Planalto, em Brasília, foi feito comendador da Ordem do Mérito Cultural. Dois livros mostram bem o recorte. O dia em que o Papa foi a Melo saiu primeiro em espanhol, em 1991, pela Banda Oriental, de Montev",
+          "manchete": false
+        },
+        {
+          "n": 2,
+          "titulo": "A camisa amarela da seleção brasileira foi criada por um torcedor do Uruguai",
+          "url": "https://www.revistabula.com/170925-aldyr-schlee-camisa-amarela-torcedor-uruguai",
+          "dominio": "revistabula.com",
+          "data": "",
+          "trecho": "Em 15 de dezembro de 1953, Aldyr Garcia Schlee abriu o jornal “Correio da Manhã” e encontrou seu desenho anunciado como vencedor de um concurso. A camisa amarela, com verde na gola e nos punhos, ainda era uma proposta no papel. Tornar-se um dos objetos mais reconhecíveis do Brasil levaria tempo, partidas e uma quantidade de emoções que nenhum regulamento seria capaz de prever. [...] Schlee quase desistiu. Numa entrevista publicada em 2018, explicou que, ao ler as exigências, imaginara as quatro cores concentradas na camiseta. O problema lhe pareceu excessivo. A solução apareceu quando percebeu que podia distribuir as cores pelo conjunto. Amarelo e verde ficaram na camisa; azul e branco encontraram lugar nas outras peças. A combinação que hoje parece inevitável dependeu de alguém entender de outra maneira uma instrução. [...] A história ganha justamente quando se conserva essa distância. ",
+          "completo": "Em 15 de dezembro de 1953, Aldyr Garcia Schlee abriu o jornal “Correio da Manhã” e encontrou seu desenho anunciado como vencedor de um concurso. A camisa amarela, com verde na gola e nos punhos, ainda era uma proposta no papel. Tornar-se um dos objetos mais reconhecíveis do Brasil levaria tempo, partidas e uma quantidade de emoções que nenhum regulamento seria capaz de prever. O autor guardava uma particularidade que costuma exigir uma segunda leitura. Era brasileiro, nascido em Jaguarão, no Rio Grande do Sul, e torcia pela seleção do Uruguai. Em entrevista ao GloboEsporte.com, em 2007, declarou sua preferência pela Celeste sem o constrangimento que se poderia esperar de alguém apresentado como pai da amarelinha. Também era torcedor do Nacional, de Montevidéu. A geografia ajuda a desfazer o aparente absurdo. Jaguarão fica na fronteira, diante da cidade uruguaia de Rio Branco. Schlee contou que acompanhava o futebol, quando menino, pelos jornais uruguaios e argentinos que chegavam à região. Sua formação afetiva não obedecia ao desenho que um mapa político sugeriria. A proximidade cotidiana oferecia outras maneiras de escolher um time, reconhecer uma voz, acompanhar um campeonato. O concurso de 1953 foi promovido pelo “Correio da Manhã” com a Confederação Brasileira de Desportos, a CBD. A seleção ainda carregava a derrota para o Uruguai no Maracanã, em 1950, e a troca do uniforme branco fazia parte da tentativa de renovar sua imagem. O regulamento exigia as quatro cores da bandeira brasileira. Cabia aos candidatos descobrir como fazê-las funcionar num jogador. Schlee quase desistiu. Numa entrevista publicada em 2018, explicou que, ao ler as exigências, imaginara as quatro cores concentradas na camiseta. O problema lhe pareceu excessivo. A solução apareceu quando percebeu que podia distribuir as cores pelo conjunto. Amarelo e verde ficaram na camisa; azul e branco encontraram lugar nas outras peças. A combinação que hoje parece inevitável dependeu de alguém entender de outra maneira uma instrução. Há uma diferença importante entre desenhar um uniforme e reconhecer nele um país. O primeiro trabalho envolve proporção, contraste, escolha de áreas e legibilidade. O segundo depende de usos que escapam ao desenhista. Uma camiseta não nasce carregada das partidas que ainda não aconteceram. É o público que, depois, passa a enxergar nelas algo além de tecido e cor. Na lembrança de Schlee, a execução tinha pouco de improviso. O desenho foi feito num cartão de 30 por 40 centímetros. Para a figura do jogador, partiu de uma fotografia de Índio, do São Cristóvão, publicada na revista “Esporte Ilustrado”. Alterou cabelo e bigode e trabalhou a musculatura, as sombras e o fundo. O símbolo nacional teve, portanto, modelo, suporte, acabamento e decisões bastante materiais. O rapaz já trabalhava com desenho. Em entrevista ao Portal Imprensa, recordou a atividade em jornais de Pelotas e a produção de rótulos e logotipos. A vitória abriu caminho para um estágio no “Correio da Manhã”. A camisa costuma ocupar tanto espaço na apresentação de sua biografia que é fácil perder de vista esse profissional, interessado também na organização visual de uma página de jornal. Schlee seria ainda escritor, tradutor e professor de direito. São ocupações que ampliam a figura achatada pela curiosidade futebolística. Reduzi-lo ao torcedor uruguaio que desenhou a camisa brasileira produz uma boa anedota, mas deixa de fora a familiaridade com palavras, imagens e ambientes de fronteira que tornava aquela combinação menos improvável em sua própria vida. A consagração do uniforme tampouco pareceu garantida ao criador. Ao GloboEsporte.com, ele disse ter imaginado que a camisa não sobreviveria ao fracasso brasileiro na Copa de 1954. Décadas depois, ao falar ao Portal Imprensa, atribuiu sua transformação em símbolo à qualidade e às conquistas do futebol do país. Havia orgulho pelo trabalho, sem a pretensão de ter desenhado sozinho tudo o que viria a significar. A história ganha justamente quando se conserva essa distância. Schlee conseguiu atender a um concurso brasileiro sem precisar mudar de torcida. A camisa passou a representar milhões de pessoas que nunca souberam seu nome. Ele continuou capaz de reconhecê-la em campo e desejar a vitória dos homens vestidos de azul-celeste.",
+          "manchete": false
+        },
+        {
+          "n": 3,
+          "titulo": "Por que a Seleção Brasileira usa camisa amarela?",
+          "url": "https://www.lance.com.br/lancepedia/por-que-a-selecao-brasileira-usa-camisa-amarela.html",
+          "dominio": "lance.com.br",
+          "data": "",
+          "trecho": "Por que a Seleção Brasileira usa camisa amarela? O Concurso do Correio da Manhã e o Gênio de Aldyr Schlee A regra era rígida: o design precisava incorporar as cores da bandeira de forma harmoniosa. Entre centenas de propostas — algumas visualmente caóticas com listras verdes e amarelas —, o vencedor foi um jovem de apenas 19 anos chamado Aldyr Garcia Schlee, um gaúcho de Jaguarão. Aldyr conseguiu o equilíbrio perfeito: uma camisa amarela (canário) com detalhes verdes na gola e punhos, calções azuis com listras brancas e meiões brancos. [...] A estreia oficial da nova vestimenta ocorreu na Copa do Mundo de 1954, na Suíça. Embora o Brasil não tenha vencido aquele mundial, a semente estava plantada. Foi em 1958, na Suécia, que o amarelo começou a ganhar contornos de lenda. Curiosamente, na final daquela Copa, o Brasil precisou jogar de azul (cor de Nossa Senhora Aparecida, sugerida pelo che",
+          "completo": "![logo Lance!](https://www.lance.com.br)X ![Logo Lance!](https://www.lance.com.br) Copa do MundoSeleção BrasileiraTabelasVídeosLance! Jogos Por que a Seleção Brasileira usa camisa amarela? Saiba como o trauma de 1950 mudou para sempre a cor da Seleção Brasileira. PorLance!•São Paulo (SP) 19/05/2026 07:31 ![Favorite o Lance! no Google](https://www.google.com/preferences/source?q=https://www.lance.com.br/) Seleção Brasileira: a transição do branco para o amarelo em 1954 transformou o uniforme nacional em um símbolo global de mística, sorte e sucesso. (Foto: Arquivo) Seleção Brasileira: a transição do branco para o amarelo em 1954 transformou o uniforme nacional em um símbolo global de mística, sorte e sucesso. (Foto: Arquivo) Ver Resumo da matéria por IA A Seleção Brasileira usava uniforme branco até 1950, quando a derrota no Maracanã gerou um trauma coletivo. Após a derrota, um concurso em 1953 criou um novo uniforme incorporando as cores da bandeira nacional. A camisa amarela foi escolhida por simbolizar renovação e energia, tornando-se um ícone do futebol brasileiro. Resumo supervisionado pelo jornalista! O futebol, para o brasileiro, nunca foi apenas um esporte; é um componente vital da identidade nacional, uma forma de expressão que transcende as quatro linhas. Dentro desse contexto, poucos símbolos são tão poderosos e reconhecíveis em qualquer canto do planeta quanto a camisa amarela da Seleção Brasileira . No entanto, o que muitos torcedores das novas gerações podem não saber é que essa cor, hoje sinônimo de excelência e pentacampeonatos, nem sempre foi a escolha oficial da Confederação Brasileira de Desportos (CBD). O Lance! explica por que a Seleção Brasileira usa camisa amarela? continua após a publicidade RELACIONADAS - ![Cafu ergue a taça da Copa do Mundo de 2002 (Foto: Antonio Scorza/AFP) A história da seleção brasileira em Copas: cinco títulos mundiais e recordes Lancepédia Há 3 meses](/lancepedia/a-historia-da-selecao-brasileira-em-copas-do-mundo.html) - ![Brasil x Alemanha - Copa do Mundo 2014 Todas as cidades onde a Seleção Brasileira já jogou em Copas do Mundo Lancepédia Há 3 meses](/lancepedia/todas-as-cidades-onde-a-selecao-brasileira-jogou-copas-do-mundo.html) - ![ATENCAO EDITORES! FOTOS EMBARGADAS PARA VEêCULOS DE FORA DO BRASIL - Sami Khedira da Alemanha comeora com seus companheiros mais um gol de equipe durante partida contra o Brasil no estadio Mineirao pelas semi-finais da Copa do Mundo 2014 Maiores distncias percorridas por uma seleção durante uma única Copa do Mundo Lancepédia Há 3 meses](/lancepedia/maiores-distancias-percorridas-por-uma-selecao.html) ➡️ Siga o Lance! no WhatsApp e acompanhe em tempo real as principais notícias do esporte Nas primeiras décadas de sua existência, o selecionado brasileiro entrava em campo vestindo branco . Era um uniforme sóbrio, com detalhes em azul nos punhos e golas, que acompanhou o Brasil em suas primeiras incursões internacionais. Contudo, essa vestimenta ficou marcada por um dos maiores traumas coletivos da história do país: a derrota para o Uruguai na final da Copa do Mundo de 1950, em pleno Maracanã. O \" Maracanazo \" não apenas silenciou um estádio com 200 mil pessoas, mas também gerou um sentimento de que o uniforme branco estava \"amaldiçoado\" ou, no mínimo, era desprovido de patriotismo. O impacto daquela derrota foi tão profundo que o Brasil passou os anos seguintes em busca de uma nova pele. Havia um consenso de que o branco não representava a vibração e as cores da bandeira nacional. O desejo de mudança era técnico, mas também psicológico; era preciso romper com o passado de decepção para construir um futuro de glórias. Foi a partir dessa necessidade de reinvenção que surgiu um dos concursos mais famosos da história do design esportivo, destinado a criar uma identidade que unisse o país em torno de suas verdadeiras cores. continua após a publicidade A transição para o amarelo não foi um movimento aleatório, mas um processo democrático e artístico que envolveu a opinião pública da época. O objetivo era claro: o novo uniforme deveria conter, obrigatoriamente, as quatro cores da bandeira (verde, amarelo, azul e branco). O resultado desse esforço não apenas deu ao Brasil sua \"Amarelinha\", mas também criou uma mística que seria consolidada pelos pés de Pelé, Garrincha e tantos outros craques. A camisa amarela tornou-se uma armadura, um símbolo de sorte que transformou o complexo de vira-lata em orgulho de ser o melhor do mundo. Hoje, em 2026, olhar para a camisa amarela é ver mais do que um uniforme de futebol; é observar um pedaço da história do design e da sociologia brasileira. Ela sobreviveu a crises, mudanças de patrocinadores e transformações estéticas, mantendo-se como a representação máxima do \"futebol arte\". Para compreender por que o Brasil usa amarelo, é preciso entender que essa escolha foi o primeiro passo para a construção da maior potência do futebol mundial, uma mudança que provou que, às vezes, trocar de pele é o segredo p",
+          "manchete": false
+        },
+        {
+          "n": 4,
+          "titulo": "Camisa amarela da seleção brasileira surgiu após trauma do Maracanazo - 15/07/2020 - Esporte - Folha",
+          "url": "https://www1.folha.uol.com.br/esporte/2020/07/camisa-amarela-da-selecao-brasileira-surgiu-apos-trauma-do-maracanazo.shtml",
+          "dominio": "folha.uol.com.br",
+          "data": "",
+          "trecho": "Camisa amarela da seleção brasileira surgiu após trauma do Maracanazo Cor foi escolhida em um concurso do Correio da Manhã vencido por Aldyr Schlee Venceu uma combinação que trazia a camisa predominantemente amarela com detalhes verdes e calções azuis com detalhes brancos. A ironia do vencedor estava em sua origem: o gaúcho Aldyr Schlee nasceu em Jaguarão, na fronteira com o Uruguai, e sempre ficou dividido com relação à torcida pelas duas seleções. Por isso ele contava que não havia ficado triste com o triunfo uruguaio em 1950, no Maracanã. [...] \"Fiz mais de cem desenhos. Fiz duas faixas com um \"X\". Fiz um \"V\" como o do Vélez Sarsfield [da Argentina]. Cheguei à conclusão de que a camisa tinha que ser toda amarela”, afirmou Schlee ao jornalista inglês Alex Bellos, que escreveu o livro \"Futebol, o Brasil em campo\", cuja capa está ilustrada com os croquis desenhados pelo gaúcho. [...] Par",
+          "completo": "Acesse seus artigos salvos em Minha Folha , sua área personalizada Acesse os artigos do assunto seguido na Minha Folha , sua área personalizada Recurso exclusivo para assinantes assine ou faça login Assinantes podem liberar 5 acessos por dia para conteúdos da Folha Assinantes podem liberar 5 acessos por dia para conteúdos da Folha Assinantes podem liberar 5 acessos por dia para conteúdos da Folha Últimas notícias Gostaria de receber as principais notícias do Brasil e do mundo? Contraste Edições Siga a folha Camisa amarela da seleção brasileira surgiu após trauma do Maracanazo Cor foi escolhida em um concurso do Correio da Manhã vencido por Aldyr Schlee Recurso exclusivo para assinantes assine ou faça login Assinantes podem liberar 5 acessos por dia para conteúdos da Folha Assinantes podem liberar 5 acessos por dia para conteúdos da Folha Assinantes podem liberar 5 acessos por dia para conteúdos da Folha Símbolo do futebol brasileiro e de seu reconhecimento global como país apaixonado pelo esporte, a camisa amarela da seleção, consagrada como pentacampeã mundial, nasceu de um trauma nacional que completa 70 anos nesta quinta-feira (16). Em 16 de julho de 1950, o Brasil perdeu para o Uruguai por 2 a 1 de virada, no último jogo das equipes na Copa do Mundo realizada no país e ficou com o vice-campeonato, em um Maracanã que reuniu mais de 200 mil pessoas. O episódio entrou para a história do futebol como o Maracanazo. Foi a última vez que a seleção utilizou uniforme branco, sua cor oficial até então, em Mundiais. Em 1953, um concurso realizado pelo jornal carioca Correio da Manhã, em parceria com a então Confederação Brasileira de Desportos, determinaria as novas cores da indumentária brasileira. Os postulantes deveriam propor o kit completo: camisas, calções e meiões. Como surgiu a camisa amarela da seleção brasileira Como surgiu a camisa amarela da seleção brasileira Compartilhe Loading O Correio da Manhã considerava o branco \"inexpressivo\", opaco diante da variedade de cores mais vivas da bandeira nacional. Por isso, entre as regras estabelecidas pelo periódico, havia a necessidade de incluir nos desenhos as quatro cores presentes no estandarte brasileiro. A campanha do jornal, que procurava renovar a identificação do torcedor brasileiro com sua seleção, reuniu mais de 300 participantes. Venceu uma combinação que trazia a camisa predominantemente amarela com detalhes verdes e calções azuis com detalhes brancos. A ironia do vencedor estava em sua origem: o gaúcho Aldyr Schlee nasceu em Jaguarão, na fronteira com o Uruguai, e sempre ficou dividido com relação à torcida pelas duas seleções. Por isso ele contava que não havia ficado triste com o triunfo uruguaio em 1950, no Maracanã. Na época do concurso, Schlee vivia em Pelotas, no interior do Rio Grande do Sul, e trabalhava como desenhista em um jornal local, ilustrando lances e gols de partidas de futebol para as páginas de esportes do veículo. \"Fiz mais de cem desenhos. Fiz duas faixas com um \"X\". Fiz um \"V\" como o do Vélez Sarsfield [da Argentina]. Cheguei à conclusão de que a camisa tinha que ser toda amarela”, afirmou Schlee ao jornalista inglês Alex Bellos, que escreveu o livro \"Futebol, o Brasil em campo\", cuja capa está ilustrada com os croquis desenhados pelo gaúcho. Para a versão final do desenho, Aldyr Schlee utilizou o amarelo-ouro para a camisa e o azul-cobalto para o calção. Não eram exatamente as tonalidades da bandeira nacional, mas o seu projeto foi aceito pelo júri do Correio da Manhã e da CBD e venceu o concurso. Aldyr Schlee em meio a várias camisas amarelas da seleção brasileira, que ganharam essa cor graças ao gaúcho Aldyr Schlee em meio a várias camisas amarelas da seleção brasileira, que ganharam essa cor graças ao gaúcho Além de um prêmio em dinheiro, cerca de 4 mil cruzeiros à época, o vencedor ganhou também um estágio no jornal. A novidade estreou em Copas do Mundo já na edição do ano seguinte, em 1954, na Suíça. A seleção brasileira caiu nas quartas de final para a Hungria. Sua consagração como símbolo do futebol brasileiro viria em 1962, quando Mauro Ramos de Oliveira ergueu a taça Jules Rimet, vestindo camisa amarela, após vitória do Brasil sobre a Tchecoslováquia na final, em Santiago. No Mundial anterior, a Fifa determinou que, na decisão, só uma das duas seleções poderia vestir amarelo. Como os suecos eram os anfitriões da competição, jogaram com seu uniforme principal, enquanto o Brasil precisou improvisar, conseguindo às pressas um novo jogo de camisas. Chefe da delegação brasileira, Paulo Machado de Carvalho determinou que a camisa da decisão fosse azul, uma referência ao manto de Nossa Senhora Aparecida, de quem o dirigente era devoto. Com essa cor, a equipe comandada por Vicente Feola bateu a Suécia por 5 a 2 e conquistou o primeiro título mundial. A Copa do Mundo de 1958, entre as que foram vencidas pela seleção brasileira, foi a única em que a equipe não vestiu amarelo na final. Criador da camisa amarela, Aldyr Schlee mo",
+          "manchete": false
+        },
+        {
+          "n": 5,
+          "titulo": "Como a camisa amarela virou uniforme da seleção brasileira, após trauma do 'Maracanazo'",
+          "url": "https://oglobo.globo.com/blogs/blog-do-acervo/post/2022/12/simbolo-nacional-como-a-camisa-amarela-virou-uniforme-da-selecao-brasileira.ghtml",
+          "dominio": "oglobo.globo.com",
+          "data": "",
+          "trecho": "Como a camisa amarela virou uniforme da seleção brasileira, após trauma do 'Maracanazo' O gaúcho Aldyr Schlee tinha dois grandes amores na vida, o desenho e o futebol, quando soube de um concurso promovido pela Confederação Brasileira de Desportos (CBD) em parceria com o diário Correio da Manhã para escolher um novo uniforme para a seleção brasileira, em 1952. Aos 18 anos, morador de Jaguarão, na fronteira com o Uruguai, o jovem ilustrador era, na verdade, torcedor do país vizinho, mas não hesitou antes de participar da disputa, que recebeu mais de 300 inscrições. [...] A competição para escolher a \"nova\" vestimenta do escrete brasileiro, há 70 anos, atraiu a adesão de integrantes da imprensa, de organizações esportivas e até da Escola Nacional de Belas Artes. Aldyr Garcia Schlee trabalhava fazendo ilustrações para o \"Diário da Manhã\", em Pelotas, no Rio Grande do Sul. O rapaz crescera d",
+          "completo": "Como a camisa amarela virou uniforme da seleção brasileira, após trauma do 'Maracanazo' Traje branco e azul foi abandonado após a derrota traumática para o Uruguai na Copa de 1950, mas criador da Canarinho era um gaúcho que torcia para o país vizinho; entenda Por William Helal Filho Atualizado Zico celebra gol do Brasil contra Argentina na Copa de 1982, na Espanha — Foto: Anibal Philot/Agência O GLOBO O gaúcho Aldyr Schlee tinha dois grandes amores na vida, o desenho e o futebol, quando soube de um concurso promovido pela Confederação Brasileira de Desportos (CBD) em parceria com o diário Correio da Manhã para escolher um novo uniforme para a seleção brasileira, em 1952. Aos 18 anos, morador de Jaguarão, na fronteira com o Uruguai, o jovem ilustrador era, na verdade, torcedor do país vizinho, mas não hesitou antes de participar da disputa, que recebeu mais de 300 inscrições. - Bola de Cristal: As finais mais prováveis da Copa do Mundo do Catar - Simulador da Copa: E se você pudesse decidir os resultados do Mundial? Ironicamente, foi depois da histórica derrota do Brasil para o Uruguai na final da Copa do Mundo de 1950, no Maracanã, que a CBD, antecessora da Confederação Brasileira de Futebol (CBF), decidira mudar o uniforme da seleção. Após aquele traumático 2 a 1, até hoje conhecido como \"Maracanazo\", os cartolas do futebol nacional decidiram aposentar a insossa camisa branca e o calção azul usados até então para adotar um figurino mais próximo do colorido vibrante da bandeira nacional. Nos últimos anos, a Canarinho foi sugada pela polarização política e virou \"uniforme\" dos apoiadores do presidente Jair Bolsonaro (PL). Conforme a seleção avança na Copa do Mundo do Catar, entretanto, a camisa volta a ser usada por diferentes grupos, independentemente de convicções ideológicas. Mas você sabe como o amarelo se tornou a cor oficial do time que hoje busca o hexacampeonato? A competição para escolher a \"nova\" vestimenta do escrete brasileiro, há 70 anos, atraiu a adesão de integrantes da imprensa, de organizações esportivas e até da Escola Nacional de Belas Artes. Aldyr Garcia Schlee trabalhava fazendo ilustrações para o \"Diário da Manhã\", em Pelotas, no Rio Grande do Sul. O rapaz crescera desenhando gols que ouvia no rádio. Jamais se esquecera da festa nas ruas de Jaguarão após a vitória do Uruguai no Maracanã, no domingo de 16 de julho de 1950. Camisa da seleção: O gaúcho Aldyr Schlee, criador da Canarinho, aos 80 anos — Foto: Guito Moreto/Agência O GLOBO Situado a 389km de Porto Alegre, o município gaúcho fica a uma ponte de distância do país vizinho. Há mais de 70 anos, as transmissões da Radio Nacional só eram realizadas à noite. Já as emissoras do Uruguai podiam ser ouvidas a qualquer hora. Os jornais e revistas brasileiros levavam dias para chegar, enquanto o \"El País\" produzido em Montevideo estava nas bancas locais praticamente todos os dias. Por várias razões, era muito comum que moradores de Jaguarão torcessem para a Celeste. \" Sou meio uruguaio. Tenho muitos parentes uruguaios, e a gente dependia do Uruguai pra tudo. Desde atendimento odontológico até informações esportivas, que eram essenciais pra mim\", explicou Schlee numa entrevista ao GLOBO em 2014, quando o ilustrador tinha 79 anos e era professor aposentado da Universidade Federal de Pelotas (UFPEL). \"Eu me tornei torcedor do clube Nacional, do Uruguai, e torço para a seleção do Uruguai até hoje\", contou o ilustrador, que morreu em 2018. Ao saber do concurso, em 1952, Schlee se debruçou sobre a prancheta em casa e rabiscou dezenas de rascunhos até chegar à versão que enviaria à organização do certame. Seu objetivo, desde o início, era usar todas as cores da bandeira brasileira \"sem que uma brigasse com a outra\". A combinação de camisa amarelo-ouro com detalhes em verde e calção azul-cobalto com frisos brancos conquistou a comissão julgadora e causou uma revolução visual no universo do futebol. Pelé comemora gol com a camisa da seleção na Copa de 1970, no México — Foto: Divulgação/Fifa \" A estética do vestuário masculino na época era muito sisuda. Os homens não costumavam usar cores em suas vestimentas, e a camisa amarela causou um impacto muito forte\", relembrou o ilustrador em uma entrevista em junho de 2002, às vésperas da semifinal da Copa do Mundo daquele ano. \"Vi que era possível arriscar, desde que cumprisse o regulamento e criasse um visual agradável\". - Desempregados: As seleções que demitiram treinadores após derrotas no Catar - Bola de Cristal II: O favorito em cada confronto nas quartas de final da Copa A escolha do uniforme aconteceu no dia 16 de dezembro de 1953. \"A diretoria da CBD e a comissão julgadora do concurso escolheram e aprovaram o modelo que já obtivera preferência na primeira fase do certame e que resume a camisa amarelo-ouro, com gola e punhos verdes, calção azul-cobalto e meias brancas com frisos verde-amarelo na dobra\", informou O GLOBO em sua edição do dia seguinte. \"O modelo impressionou tanto pela distribuição da",
+          "manchete": false
+        }
+      ],
+      "n": 1
+    },
+    {
+      "manchete": "Por que a Seleção Brasileira joga de amarelo?",
+      "veiculo": "autoridades.org",
+      "link": "https://autoridades.org/aldyr-schlee",
+      "assunto": "história camisa amarela seleção brasileira concurso Aldyr Schlee",
+      "editoria": "seleção",
+      "nota": 10,
+      "violencia": false,
+      "checagem": {
+        "afirmacoes": [
+          {
+            "texto": "A Seleção Brasileira adotou a camisa amarela após um concurso realizado em 1953 pelo jornal Correio da Manhã em parceria com a CBD para substituir o uniforme branco marcado pela derrota na final da Copa do Mundo de 1950.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2,
+              3,
+              4,
+              5
+            ],
+            "independentes": 5,
+            "oficial": false,
+            "veiculos": [
+              "autoridades.org",
+              "revistabula.com",
+              "lance.com.br",
+              "Folha",
+              "O Globo"
+            ],
+            "reconhecidos": 3
+          },
+          {
+            "texto": "O autor do projeto vencedor que deu origem à camisa amarela foi o desenhista gaúcho Aldyr Garcia Schlee, natural de Jaguarão.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2,
+              4,
+              5
+            ],
+            "independentes": 4,
+            "oficial": false,
+            "veiculos": [
+              "autoridades.org",
+              "revistabula.com",
+              "Folha",
+              "O Globo"
+            ],
+            "reconhecidos": 2
+          },
+          {
+            "texto": "O regulamento do concurso exigia que o novo uniforme incorporasse obrigatoriamente as quatro cores da bandeira nacional.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              2,
+              3,
+              4,
+              5
+            ],
+            "independentes": 4,
+            "oficial": false,
+            "veiculos": [
+              "revistabula.com",
+              "lance.com.br",
+              "Folha",
+              "O Globo"
+            ],
+            "reconhecidos": 3
+          },
+          {
+            "texto": "A combinação vencedora criada por Schlee consistia em camisa amarela com detalhes verdes, calção azul e meias brancas.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2,
+              4,
+              5
+            ],
+            "independentes": 4,
+            "oficial": false,
+            "veiculos": [
+              "autoridades.org",
+              "revistabula.com",
+              "Folha",
+              "O Globo"
+            ],
+            "reconhecidos": 2
+          },
+          {
+            "texto": "A estreia oficial da nova camisa amarela em uma Copa do Mundo ocorreu no mundial de 1954, realizado na Suíça.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              4
+            ],
+            "independentes": 2,
+            "oficial": false,
+            "veiculos": [
+              "autoridades.org",
+              "Folha"
+            ],
+            "reconhecidos": 1
+          }
+        ],
+        "fato_central": "A Seleção Brasileira joga de amarelo devido a um concurso realizado em 1953 pelo jornal Correio da Manhã e pela CBD, que visava substituir o uniforme branco marcado pela derrota na Copa do Mundo de 1950, sendo o modelo vencedor desenhado pelo gaúcho Aldyr Garcia Schlee.",
+        "ressalvas": "",
+        "lados": "",
+        "data_do_fato": "15/12/1953",
+        "veredito": "PASSA",
+        "motivo": "O tema aborda um fato histórico consolidado, amplamente corroborado pelas fontes apresentadas e sem elementos de mudança temporal recente.",
+        "ajustes": []
+      },
+      "fontes": [
+        {
+          "n": 1,
+          "titulo": "Aldyr Garcia Schlee: biografia e projetos | Autoridades",
+          "url": "https://autoridades.org/aldyr-schlee",
+          "dominio": "autoridades.org",
+          "data": "",
+          "trecho": "O resultado saiu no Correio da Manhã em 15 de dezembro de 1953: o uniforme novo da seleção brasileira tinha autor, e o autor era um desenhista de Pelotas chamado Aldyr Garcia Schlee. A camisa amarela, o calção azul e as meias brancas passaram a vestir o time em 1954. Quem chega hoje pelo nome de camisa canarinho quase sempre para nesse desenho. A vida pública dele não para aí. [...] O concurso da camisa amarela O concurso do Correio da Manhã pedia um uniforme com as cores da bandeira. Schlee, que já desenhava esporte em Pelotas, inscreveu um modelo de camisa amarela com detalhes verdes, calção azul e meias brancas. A análise correu em novembro de 1953. No dia do resultado, 15 de dezembro, ele tinha 19 anos. A Confederação Brasileira de Desportos oficializou o uniforme, e o conjunto ficou. O amarelo virou o sinal pelo qual o time brasileiro é reconhecido em qualquer estádio.",
+          "completo": "O resultado saiu no Correio da Manhã em 15 de dezembro de 1953: o uniforme novo da seleção brasileira tinha autor, e o autor era um desenhista de Pelotas chamado Aldyr Garcia Schlee. A camisa amarela, o calção azul e as meias brancas passaram a vestir o time em 1954. Quem chega hoje pelo nome de camisa canarinho quase sempre para nesse desenho. A vida pública dele não para aí. Schlee nasceu na fronteira, escreveu nos dois lados dela e passou décadas como jornalista, tradutor e professor de direito internacional. Torcia pela Celeste, a seleção do Uruguai, pelo Nacional de Montevidéu e pelo Brasil de Pelotas. O desenho que o tornou reconhecível fora do Rio Grande do Sul era, para ele, uma parte pequena de um ofício maior. Quem é Aldyr Garcia Schlee Aldyr Garcia Schlee nasceu em 22 de novembro de 1934, em Jaguarão, cidade gaúcha ligada a Río Branco, no Uruguai, pela ponte sobre o rio Jaguarão. Filho de um imigrante alemão e de uma mulher da própria fronteira, cresceu entre o português e o espanhol, com o alemão da família por perto. Essa mistura não ficou na conversa de casa. Entrou nos contos, nas traduções e no hábito de publicar primeiro de um lado da linha e depois do outro. Aos 15 anos foi para Pelotas estudar. Ali começou a desenhar e a fazer caricatura para jornais locais, inclusive os esquemas de gol das rodadas. Jaguarão continuou sendo a medida das histórias: o outro lado da ponte, a cidade uruguaia vizinha, o pampa em que a divisa existe no mapa e some na fala do dia a dia. Morreu em Pelotas, em 15 de novembro de 2018, aos 83 anos, depois de lutar contra um câncer de pele desde 2012. Pelotas, Jaguarão e a Universidade Federal de Pelotas decretaram luto oficial de três dias. Marlene Rosenthal Schlee, companheira desde 1956 e organizadora de Os melhores contos de Aldyr Garcia Schlee , edição comemorativa dos 80 anos do autor, tinha morrido em 2017. Deixou os filhos Sylvia, Andrey e Aldyr. Nos últimos anos vivia num sítio em Capão do Leão, município vizinho de Pelotas. O passatempo era o futebol de botão, com um time que vestia a camisa do Cruzeiro, de Porto Alegre, na escalação dos anos 1960. O concurso da camisa amarela O concurso do Correio da Manhã pedia um uniforme com as cores da bandeira. Schlee, que já desenhava esporte em Pelotas, inscreveu um modelo de camisa amarela com detalhes verdes, calção azul e meias brancas. A análise correu em novembro de 1953. No dia do resultado, 15 de dezembro, ele tinha 19 anos. A Confederação Brasileira de Desportos oficializou o uniforme, e o conjunto ficou. O amarelo virou o sinal pelo qual o time brasileiro é reconhecido em qualquer estádio. O prêmio incluiu dinheiro e um estágio no próprio Correio da Manhã, no Rio de Janeiro. Na redação, conviveu com gente do jornalismo da época, entre eles Nélson Rodrigues, Antônio Callado, Millôr Fernandes e Samuel Wainer. O estágio abriu a porta do ofício. A camisa, sozinha, não explica o que ele fez com essa porta. Décadas depois, ele criticava as transformações que os modelos novos impunham ao desenho original. A combinação que reconhecia como sua era o conjunto inteiro: camisa amarela com verde na gola e nos punhos, calção azul e meias brancas. O amarelo usado solto, fora desse conjunto, já não era assunto dele. No dia seguinte à morte, em 16 de novembro de 2018, Brasil e Uruguai fizeram um minuto de silêncio em sua memória antes do amistoso em Londres. Do Última Hora à cátedra em Pelotas O jornalismo veio antes da circulação larga dos livros. Schlee trabalhou no Última Hora de Porto Alegre como planejador gráfico, repórter e redator, e criou a Gazeta Pelotense. Em 1963 ganhou o Prêmio Esso pela reportagem sobre o xisto betuminoso no Rio Grande do Sul, a rocha de que se extrai petróleo de xisto. O prêmio marca um repórter de tema duro, não um desenhista lembrado só pelo esporte. Fundou a faculdade de jornalismo da Universidade Católica de Pelotas. Depois do golpe de 1964 foi expulso dessa faculdade, preso, e respondeu a IPMs. A cátedra longa veio na Faculdade de Direito da Universidade Federal de Pelotas, onde lecionou direito internacional por mais de trinta anos e também foi pró-reitor de extensão e cultura. Era doutor em ciências humanas. A sala de aula e a redação explicam o escritor tanto quanto o concurso de 1953. Os livros da linha divisória O grosso da obra são contos. Estreou com Contos de sempre , de 1983, pela Mercado Aberto. Uma terra só , de 1984, pela Melhoramentos, levou o primeiro lugar da Bienal Nestlé de Literatura. Linha divisória , de 1998, também pela Melhoramentos, e Contos de verdades , de 2000, pela Mercado Aberto, seguem o mesmo chão: gente comum, divisa, idioma misturado. Ele recebeu a Bienal Nestlé duas vezes e o Prêmio Açorianos de Literatura cinco vezes. Em novembro de 2015, no Palácio do Planalto, em Brasília, foi feito comendador da Ordem do Mérito Cultural. Dois livros mostram bem o recorte. O dia em que o Papa foi a Melo saiu primeiro em espanhol, em 1991, pela Banda Oriental, de Montev",
+          "manchete": false
+        },
+        {
+          "n": 2,
+          "titulo": "A camisa amarela da seleção brasileira foi criada por um torcedor do Uruguai",
+          "url": "https://www.revistabula.com/170925-aldyr-schlee-camisa-amarela-torcedor-uruguai",
+          "dominio": "revistabula.com",
+          "data": "",
+          "trecho": "Em 15 de dezembro de 1953, Aldyr Garcia Schlee abriu o jornal “Correio da Manhã” e encontrou seu desenho anunciado como vencedor de um concurso. A camisa amarela, com verde na gola e nos punhos, ainda era uma proposta no papel. Tornar-se um dos objetos mais reconhecíveis do Brasil levaria tempo, partidas e uma quantidade de emoções que nenhum regulamento seria capaz de prever. [...] Schlee quase desistiu. Numa entrevista publicada em 2018, explicou que, ao ler as exigências, imaginara as quatro cores concentradas na camiseta. O problema lhe pareceu excessivo. A solução apareceu quando percebeu que podia distribuir as cores pelo conjunto. Amarelo e verde ficaram na camisa; azul e branco encontraram lugar nas outras peças. A combinação que hoje parece inevitável dependeu de alguém entender de outra maneira uma instrução. [...] A história ganha justamente quando se conserva essa distância. ",
+          "completo": "Em 15 de dezembro de 1953, Aldyr Garcia Schlee abriu o jornal “Correio da Manhã” e encontrou seu desenho anunciado como vencedor de um concurso. A camisa amarela, com verde na gola e nos punhos, ainda era uma proposta no papel. Tornar-se um dos objetos mais reconhecíveis do Brasil levaria tempo, partidas e uma quantidade de emoções que nenhum regulamento seria capaz de prever. O autor guardava uma particularidade que costuma exigir uma segunda leitura. Era brasileiro, nascido em Jaguarão, no Rio Grande do Sul, e torcia pela seleção do Uruguai. Em entrevista ao GloboEsporte.com, em 2007, declarou sua preferência pela Celeste sem o constrangimento que se poderia esperar de alguém apresentado como pai da amarelinha. Também era torcedor do Nacional, de Montevidéu. A geografia ajuda a desfazer o aparente absurdo. Jaguarão fica na fronteira, diante da cidade uruguaia de Rio Branco. Schlee contou que acompanhava o futebol, quando menino, pelos jornais uruguaios e argentinos que chegavam à região. Sua formação afetiva não obedecia ao desenho que um mapa político sugeriria. A proximidade cotidiana oferecia outras maneiras de escolher um time, reconhecer uma voz, acompanhar um campeonato. O concurso de 1953 foi promovido pelo “Correio da Manhã” com a Confederação Brasileira de Desportos, a CBD. A seleção ainda carregava a derrota para o Uruguai no Maracanã, em 1950, e a troca do uniforme branco fazia parte da tentativa de renovar sua imagem. O regulamento exigia as quatro cores da bandeira brasileira. Cabia aos candidatos descobrir como fazê-las funcionar num jogador. Schlee quase desistiu. Numa entrevista publicada em 2018, explicou que, ao ler as exigências, imaginara as quatro cores concentradas na camiseta. O problema lhe pareceu excessivo. A solução apareceu quando percebeu que podia distribuir as cores pelo conjunto. Amarelo e verde ficaram na camisa; azul e branco encontraram lugar nas outras peças. A combinação que hoje parece inevitável dependeu de alguém entender de outra maneira uma instrução. Há uma diferença importante entre desenhar um uniforme e reconhecer nele um país. O primeiro trabalho envolve proporção, contraste, escolha de áreas e legibilidade. O segundo depende de usos que escapam ao desenhista. Uma camiseta não nasce carregada das partidas que ainda não aconteceram. É o público que, depois, passa a enxergar nelas algo além de tecido e cor. Na lembrança de Schlee, a execução tinha pouco de improviso. O desenho foi feito num cartão de 30 por 40 centímetros. Para a figura do jogador, partiu de uma fotografia de Índio, do São Cristóvão, publicada na revista “Esporte Ilustrado”. Alterou cabelo e bigode e trabalhou a musculatura, as sombras e o fundo. O símbolo nacional teve, portanto, modelo, suporte, acabamento e decisões bastante materiais. O rapaz já trabalhava com desenho. Em entrevista ao Portal Imprensa, recordou a atividade em jornais de Pelotas e a produção de rótulos e logotipos. A vitória abriu caminho para um estágio no “Correio da Manhã”. A camisa costuma ocupar tanto espaço na apresentação de sua biografia que é fácil perder de vista esse profissional, interessado também na organização visual de uma página de jornal. Schlee seria ainda escritor, tradutor e professor de direito. São ocupações que ampliam a figura achatada pela curiosidade futebolística. Reduzi-lo ao torcedor uruguaio que desenhou a camisa brasileira produz uma boa anedota, mas deixa de fora a familiaridade com palavras, imagens e ambientes de fronteira que tornava aquela combinação menos improvável em sua própria vida. A consagração do uniforme tampouco pareceu garantida ao criador. Ao GloboEsporte.com, ele disse ter imaginado que a camisa não sobreviveria ao fracasso brasileiro na Copa de 1954. Décadas depois, ao falar ao Portal Imprensa, atribuiu sua transformação em símbolo à qualidade e às conquistas do futebol do país. Havia orgulho pelo trabalho, sem a pretensão de ter desenhado sozinho tudo o que viria a significar. A história ganha justamente quando se conserva essa distância. Schlee conseguiu atender a um concurso brasileiro sem precisar mudar de torcida. A camisa passou a representar milhões de pessoas que nunca souberam seu nome. Ele continuou capaz de reconhecê-la em campo e desejar a vitória dos homens vestidos de azul-celeste.",
+          "manchete": false
+        },
+        {
+          "n": 3,
+          "titulo": "Por que a Seleção Brasileira usa camisa amarela?",
+          "url": "https://www.lance.com.br/lancepedia/por-que-a-selecao-brasileira-usa-camisa-amarela.html",
+          "dominio": "lance.com.br",
+          "data": "",
+          "trecho": "Por que a Seleção Brasileira usa camisa amarela? O Concurso do Correio da Manhã e o Gênio de Aldyr Schlee A regra era rígida: o design precisava incorporar as cores da bandeira de forma harmoniosa. Entre centenas de propostas — algumas visualmente caóticas com listras verdes e amarelas —, o vencedor foi um jovem de apenas 19 anos chamado Aldyr Garcia Schlee, um gaúcho de Jaguarão. Aldyr conseguiu o equilíbrio perfeito: uma camisa amarela (canário) com detalhes verdes na gola e punhos, calções azuis com listras brancas e meiões brancos. [...] A estreia oficial da nova vestimenta ocorreu na Copa do Mundo de 1954, na Suíça. Embora o Brasil não tenha vencido aquele mundial, a semente estava plantada. Foi em 1958, na Suécia, que o amarelo começou a ganhar contornos de lenda. Curiosamente, na final daquela Copa, o Brasil precisou jogar de azul (cor de Nossa Senhora Aparecida, sugerida pelo che",
+          "completo": "![logo Lance!](https://www.lance.com.br)X ![Logo Lance!](https://www.lance.com.br) Copa do MundoSeleção BrasileiraTabelasVídeosLance! Jogos Por que a Seleção Brasileira usa camisa amarela? Saiba como o trauma de 1950 mudou para sempre a cor da Seleção Brasileira. PorLance!•São Paulo (SP) 19/05/2026 07:31 ![Favorite o Lance! no Google](https://www.google.com/preferences/source?q=https://www.lance.com.br/) Seleção Brasileira: a transição do branco para o amarelo em 1954 transformou o uniforme nacional em um símbolo global de mística, sorte e sucesso. (Foto: Arquivo) Seleção Brasileira: a transição do branco para o amarelo em 1954 transformou o uniforme nacional em um símbolo global de mística, sorte e sucesso. (Foto: Arquivo) Ver Resumo da matéria por IA A Seleção Brasileira usava uniforme branco até 1950, quando a derrota no Maracanã gerou um trauma coletivo. Após a derrota, um concurso em 1953 criou um novo uniforme incorporando as cores da bandeira nacional. A camisa amarela foi escolhida por simbolizar renovação e energia, tornando-se um ícone do futebol brasileiro. Resumo supervisionado pelo jornalista! O futebol, para o brasileiro, nunca foi apenas um esporte; é um componente vital da identidade nacional, uma forma de expressão que transcende as quatro linhas. Dentro desse contexto, poucos símbolos são tão poderosos e reconhecíveis em qualquer canto do planeta quanto a camisa amarela da Seleção Brasileira . No entanto, o que muitos torcedores das novas gerações podem não saber é que essa cor, hoje sinônimo de excelência e pentacampeonatos, nem sempre foi a escolha oficial da Confederação Brasileira de Desportos (CBD). O Lance! explica por que a Seleção Brasileira usa camisa amarela? continua após a publicidade RELACIONADAS - ![Cafu ergue a taça da Copa do Mundo de 2002 (Foto: Antonio Scorza/AFP) A história da seleção brasileira em Copas: cinco títulos mundiais e recordes Lancepédia Há 3 meses](/lancepedia/a-historia-da-selecao-brasileira-em-copas-do-mundo.html) - ![Brasil x Alemanha - Copa do Mundo 2014 Todas as cidades onde a Seleção Brasileira já jogou em Copas do Mundo Lancepédia Há 3 meses](/lancepedia/todas-as-cidades-onde-a-selecao-brasileira-jogou-copas-do-mundo.html) - ![ATENCAO EDITORES! FOTOS EMBARGADAS PARA VEêCULOS DE FORA DO BRASIL - Sami Khedira da Alemanha comeora com seus companheiros mais um gol de equipe durante partida contra o Brasil no estadio Mineirao pelas semi-finais da Copa do Mundo 2014 Maiores distncias percorridas por uma seleção durante uma única Copa do Mundo Lancepédia Há 3 meses](/lancepedia/maiores-distancias-percorridas-por-uma-selecao.html) ➡️ Siga o Lance! no WhatsApp e acompanhe em tempo real as principais notícias do esporte Nas primeiras décadas de sua existência, o selecionado brasileiro entrava em campo vestindo branco . Era um uniforme sóbrio, com detalhes em azul nos punhos e golas, que acompanhou o Brasil em suas primeiras incursões internacionais. Contudo, essa vestimenta ficou marcada por um dos maiores traumas coletivos da história do país: a derrota para o Uruguai na final da Copa do Mundo de 1950, em pleno Maracanã. O \" Maracanazo \" não apenas silenciou um estádio com 200 mil pessoas, mas também gerou um sentimento de que o uniforme branco estava \"amaldiçoado\" ou, no mínimo, era desprovido de patriotismo. O impacto daquela derrota foi tão profundo que o Brasil passou os anos seguintes em busca de uma nova pele. Havia um consenso de que o branco não representava a vibração e as cores da bandeira nacional. O desejo de mudança era técnico, mas também psicológico; era preciso romper com o passado de decepção para construir um futuro de glórias. Foi a partir dessa necessidade de reinvenção que surgiu um dos concursos mais famosos da história do design esportivo, destinado a criar uma identidade que unisse o país em torno de suas verdadeiras cores. continua após a publicidade A transição para o amarelo não foi um movimento aleatório, mas um processo democrático e artístico que envolveu a opinião pública da época. O objetivo era claro: o novo uniforme deveria conter, obrigatoriamente, as quatro cores da bandeira (verde, amarelo, azul e branco). O resultado desse esforço não apenas deu ao Brasil sua \"Amarelinha\", mas também criou uma mística que seria consolidada pelos pés de Pelé, Garrincha e tantos outros craques. A camisa amarela tornou-se uma armadura, um símbolo de sorte que transformou o complexo de vira-lata em orgulho de ser o melhor do mundo. Hoje, em 2026, olhar para a camisa amarela é ver mais do que um uniforme de futebol; é observar um pedaço da história do design e da sociologia brasileira. Ela sobreviveu a crises, mudanças de patrocinadores e transformações estéticas, mantendo-se como a representação máxima do \"futebol arte\". Para compreender por que o Brasil usa amarelo, é preciso entender que essa escolha foi o primeiro passo para a construção da maior potência do futebol mundial, uma mudança que provou que, às vezes, trocar de pele é o segredo p",
+          "manchete": false
+        },
+        {
+          "n": 4,
+          "titulo": "Camisa amarela da seleção brasileira surgiu após trauma do Maracanazo - 15/07/2020 - Esporte - Folha",
+          "url": "https://www1.folha.uol.com.br/esporte/2020/07/camisa-amarela-da-selecao-brasileira-surgiu-apos-trauma-do-maracanazo.shtml",
+          "dominio": "folha.uol.com.br",
+          "data": "",
+          "trecho": "Camisa amarela da seleção brasileira surgiu após trauma do Maracanazo Cor foi escolhida em um concurso do Correio da Manhã vencido por Aldyr Schlee Venceu uma combinação que trazia a camisa predominantemente amarela com detalhes verdes e calções azuis com detalhes brancos. A ironia do vencedor estava em sua origem: o gaúcho Aldyr Schlee nasceu em Jaguarão, na fronteira com o Uruguai, e sempre ficou dividido com relação à torcida pelas duas seleções. Por isso ele contava que não havia ficado triste com o triunfo uruguaio em 1950, no Maracanã. [...] \"Fiz mais de cem desenhos. Fiz duas faixas com um \"X\". Fiz um \"V\" como o do Vélez Sarsfield [da Argentina]. Cheguei à conclusão de que a camisa tinha que ser toda amarela”, afirmou Schlee ao jornalista inglês Alex Bellos, que escreveu o livro \"Futebol, o Brasil em campo\", cuja capa está ilustrada com os croquis desenhados pelo gaúcho. [...] Par",
+          "completo": "Acesse seus artigos salvos em Minha Folha , sua área personalizada Acesse os artigos do assunto seguido na Minha Folha , sua área personalizada Recurso exclusivo para assinantes assine ou faça login Assinantes podem liberar 5 acessos por dia para conteúdos da Folha Assinantes podem liberar 5 acessos por dia para conteúdos da Folha Assinantes podem liberar 5 acessos por dia para conteúdos da Folha Últimas notícias Gostaria de receber as principais notícias do Brasil e do mundo? Contraste Edições Siga a folha Camisa amarela da seleção brasileira surgiu após trauma do Maracanazo Cor foi escolhida em um concurso do Correio da Manhã vencido por Aldyr Schlee Recurso exclusivo para assinantes assine ou faça login Assinantes podem liberar 5 acessos por dia para conteúdos da Folha Assinantes podem liberar 5 acessos por dia para conteúdos da Folha Assinantes podem liberar 5 acessos por dia para conteúdos da Folha Símbolo do futebol brasileiro e de seu reconhecimento global como país apaixonado pelo esporte, a camisa amarela da seleção, consagrada como pentacampeã mundial, nasceu de um trauma nacional que completa 70 anos nesta quinta-feira (16). Em 16 de julho de 1950, o Brasil perdeu para o Uruguai por 2 a 1 de virada, no último jogo das equipes na Copa do Mundo realizada no país e ficou com o vice-campeonato, em um Maracanã que reuniu mais de 200 mil pessoas. O episódio entrou para a história do futebol como o Maracanazo. Foi a última vez que a seleção utilizou uniforme branco, sua cor oficial até então, em Mundiais. Em 1953, um concurso realizado pelo jornal carioca Correio da Manhã, em parceria com a então Confederação Brasileira de Desportos, determinaria as novas cores da indumentária brasileira. Os postulantes deveriam propor o kit completo: camisas, calções e meiões. Como surgiu a camisa amarela da seleção brasileira Como surgiu a camisa amarela da seleção brasileira Compartilhe Loading O Correio da Manhã considerava o branco \"inexpressivo\", opaco diante da variedade de cores mais vivas da bandeira nacional. Por isso, entre as regras estabelecidas pelo periódico, havia a necessidade de incluir nos desenhos as quatro cores presentes no estandarte brasileiro. A campanha do jornal, que procurava renovar a identificação do torcedor brasileiro com sua seleção, reuniu mais de 300 participantes. Venceu uma combinação que trazia a camisa predominantemente amarela com detalhes verdes e calções azuis com detalhes brancos. A ironia do vencedor estava em sua origem: o gaúcho Aldyr Schlee nasceu em Jaguarão, na fronteira com o Uruguai, e sempre ficou dividido com relação à torcida pelas duas seleções. Por isso ele contava que não havia ficado triste com o triunfo uruguaio em 1950, no Maracanã. Na época do concurso, Schlee vivia em Pelotas, no interior do Rio Grande do Sul, e trabalhava como desenhista em um jornal local, ilustrando lances e gols de partidas de futebol para as páginas de esportes do veículo. \"Fiz mais de cem desenhos. Fiz duas faixas com um \"X\". Fiz um \"V\" como o do Vélez Sarsfield [da Argentina]. Cheguei à conclusão de que a camisa tinha que ser toda amarela”, afirmou Schlee ao jornalista inglês Alex Bellos, que escreveu o livro \"Futebol, o Brasil em campo\", cuja capa está ilustrada com os croquis desenhados pelo gaúcho. Para a versão final do desenho, Aldyr Schlee utilizou o amarelo-ouro para a camisa e o azul-cobalto para o calção. Não eram exatamente as tonalidades da bandeira nacional, mas o seu projeto foi aceito pelo júri do Correio da Manhã e da CBD e venceu o concurso. Aldyr Schlee em meio a várias camisas amarelas da seleção brasileira, que ganharam essa cor graças ao gaúcho Aldyr Schlee em meio a várias camisas amarelas da seleção brasileira, que ganharam essa cor graças ao gaúcho Além de um prêmio em dinheiro, cerca de 4 mil cruzeiros à época, o vencedor ganhou também um estágio no jornal. A novidade estreou em Copas do Mundo já na edição do ano seguinte, em 1954, na Suíça. A seleção brasileira caiu nas quartas de final para a Hungria. Sua consagração como símbolo do futebol brasileiro viria em 1962, quando Mauro Ramos de Oliveira ergueu a taça Jules Rimet, vestindo camisa amarela, após vitória do Brasil sobre a Tchecoslováquia na final, em Santiago. No Mundial anterior, a Fifa determinou que, na decisão, só uma das duas seleções poderia vestir amarelo. Como os suecos eram os anfitriões da competição, jogaram com seu uniforme principal, enquanto o Brasil precisou improvisar, conseguindo às pressas um novo jogo de camisas. Chefe da delegação brasileira, Paulo Machado de Carvalho determinou que a camisa da decisão fosse azul, uma referência ao manto de Nossa Senhora Aparecida, de quem o dirigente era devoto. Com essa cor, a equipe comandada por Vicente Feola bateu a Suécia por 5 a 2 e conquistou o primeiro título mundial. A Copa do Mundo de 1958, entre as que foram vencidas pela seleção brasileira, foi a única em que a equipe não vestiu amarelo na final. Criador da camisa amarela, Aldyr Schlee mo",
+          "manchete": false
+        },
+        {
+          "n": 5,
+          "titulo": "Como a camisa amarela virou uniforme da seleção brasileira, após trauma do 'Maracanazo'",
+          "url": "https://oglobo.globo.com/blogs/blog-do-acervo/post/2022/12/simbolo-nacional-como-a-camisa-amarela-virou-uniforme-da-selecao-brasileira.ghtml",
+          "dominio": "oglobo.globo.com",
+          "data": "",
+          "trecho": "Como a camisa amarela virou uniforme da seleção brasileira, após trauma do 'Maracanazo' O gaúcho Aldyr Schlee tinha dois grandes amores na vida, o desenho e o futebol, quando soube de um concurso promovido pela Confederação Brasileira de Desportos (CBD) em parceria com o diário Correio da Manhã para escolher um novo uniforme para a seleção brasileira, em 1952. Aos 18 anos, morador de Jaguarão, na fronteira com o Uruguai, o jovem ilustrador era, na verdade, torcedor do país vizinho, mas não hesitou antes de participar da disputa, que recebeu mais de 300 inscrições. [...] A competição para escolher a \"nova\" vestimenta do escrete brasileiro, há 70 anos, atraiu a adesão de integrantes da imprensa, de organizações esportivas e até da Escola Nacional de Belas Artes. Aldyr Garcia Schlee trabalhava fazendo ilustrações para o \"Diário da Manhã\", em Pelotas, no Rio Grande do Sul. O rapaz crescera d",
+          "completo": "Como a camisa amarela virou uniforme da seleção brasileira, após trauma do 'Maracanazo' Traje branco e azul foi abandonado após a derrota traumática para o Uruguai na Copa de 1950, mas criador da Canarinho era um gaúcho que torcia para o país vizinho; entenda Por William Helal Filho Atualizado Zico celebra gol do Brasil contra Argentina na Copa de 1982, na Espanha — Foto: Anibal Philot/Agência O GLOBO O gaúcho Aldyr Schlee tinha dois grandes amores na vida, o desenho e o futebol, quando soube de um concurso promovido pela Confederação Brasileira de Desportos (CBD) em parceria com o diário Correio da Manhã para escolher um novo uniforme para a seleção brasileira, em 1952. Aos 18 anos, morador de Jaguarão, na fronteira com o Uruguai, o jovem ilustrador era, na verdade, torcedor do país vizinho, mas não hesitou antes de participar da disputa, que recebeu mais de 300 inscrições. - Bola de Cristal: As finais mais prováveis da Copa do Mundo do Catar - Simulador da Copa: E se você pudesse decidir os resultados do Mundial? Ironicamente, foi depois da histórica derrota do Brasil para o Uruguai na final da Copa do Mundo de 1950, no Maracanã, que a CBD, antecessora da Confederação Brasileira de Futebol (CBF), decidira mudar o uniforme da seleção. Após aquele traumático 2 a 1, até hoje conhecido como \"Maracanazo\", os cartolas do futebol nacional decidiram aposentar a insossa camisa branca e o calção azul usados até então para adotar um figurino mais próximo do colorido vibrante da bandeira nacional. Nos últimos anos, a Canarinho foi sugada pela polarização política e virou \"uniforme\" dos apoiadores do presidente Jair Bolsonaro (PL). Conforme a seleção avança na Copa do Mundo do Catar, entretanto, a camisa volta a ser usada por diferentes grupos, independentemente de convicções ideológicas. Mas você sabe como o amarelo se tornou a cor oficial do time que hoje busca o hexacampeonato? A competição para escolher a \"nova\" vestimenta do escrete brasileiro, há 70 anos, atraiu a adesão de integrantes da imprensa, de organizações esportivas e até da Escola Nacional de Belas Artes. Aldyr Garcia Schlee trabalhava fazendo ilustrações para o \"Diário da Manhã\", em Pelotas, no Rio Grande do Sul. O rapaz crescera desenhando gols que ouvia no rádio. Jamais se esquecera da festa nas ruas de Jaguarão após a vitória do Uruguai no Maracanã, no domingo de 16 de julho de 1950. Camisa da seleção: O gaúcho Aldyr Schlee, criador da Canarinho, aos 80 anos — Foto: Guito Moreto/Agência O GLOBO Situado a 389km de Porto Alegre, o município gaúcho fica a uma ponte de distância do país vizinho. Há mais de 70 anos, as transmissões da Radio Nacional só eram realizadas à noite. Já as emissoras do Uruguai podiam ser ouvidas a qualquer hora. Os jornais e revistas brasileiros levavam dias para chegar, enquanto o \"El País\" produzido em Montevideo estava nas bancas locais praticamente todos os dias. Por várias razões, era muito comum que moradores de Jaguarão torcessem para a Celeste. \" Sou meio uruguaio. Tenho muitos parentes uruguaios, e a gente dependia do Uruguai pra tudo. Desde atendimento odontológico até informações esportivas, que eram essenciais pra mim\", explicou Schlee numa entrevista ao GLOBO em 2014, quando o ilustrador tinha 79 anos e era professor aposentado da Universidade Federal de Pelotas (UFPEL). \"Eu me tornei torcedor do clube Nacional, do Uruguai, e torço para a seleção do Uruguai até hoje\", contou o ilustrador, que morreu em 2018. Ao saber do concurso, em 1952, Schlee se debruçou sobre a prancheta em casa e rabiscou dezenas de rascunhos até chegar à versão que enviaria à organização do certame. Seu objetivo, desde o início, era usar todas as cores da bandeira brasileira \"sem que uma brigasse com a outra\". A combinação de camisa amarelo-ouro com detalhes em verde e calção azul-cobalto com frisos brancos conquistou a comissão julgadora e causou uma revolução visual no universo do futebol. Pelé comemora gol com a camisa da seleção na Copa de 1970, no México — Foto: Divulgação/Fifa \" A estética do vestuário masculino na época era muito sisuda. Os homens não costumavam usar cores em suas vestimentas, e a camisa amarela causou um impacto muito forte\", relembrou o ilustrador em uma entrevista em junho de 2002, às vésperas da semifinal da Copa do Mundo daquele ano. \"Vi que era possível arriscar, desde que cumprisse o regulamento e criasse um visual agradável\". - Desempregados: As seleções que demitiram treinadores após derrotas no Catar - Bola de Cristal II: O favorito em cada confronto nas quartas de final da Copa A escolha do uniforme aconteceu no dia 16 de dezembro de 1953. \"A diretoria da CBD e a comissão julgadora do concurso escolheram e aprovaram o modelo que já obtivera preferência na primeira fase do certame e que resume a camisa amarelo-ouro, com gola e punhos verdes, calção azul-cobalto e meias brancas com frisos verde-amarelo na dobra\", informou O GLOBO em sua edição do dia seguinte. \"O modelo impressionou tanto pela distribuição da",
+          "manchete": false
+        }
+      ],
+      "n": 1
+    },
+    {
+      "manchete": "Por que a Seleção Brasileira joga de amarelo?",
+      "veiculo": "autoridades.org",
+      "link": "https://autoridades.org/aldyr-schlee",
+      "assunto": "história camisa amarela seleção brasileira concurso Aldyr Schlee",
+      "editoria": "seleção",
+      "nota": 10,
+      "violencia": false,
+      "checagem": {
+        "afirmacoes": [
+          {
+            "texto": "A Seleção Brasileira adotou a camisa amarela após um concurso realizado em 1953 pelo jornal Correio da Manhã em parceria com a CBD para substituir o uniforme branco marcado pela derrota na final da Copa do Mundo de 1950.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2,
+              3,
+              4,
+              5
+            ],
+            "independentes": 5,
+            "oficial": false,
+            "veiculos": [
+              "autoridades.org",
+              "revistabula.com",
+              "lance.com.br",
+              "Folha",
+              "O Globo"
+            ],
+            "reconhecidos": 3
+          },
+          {
+            "texto": "O autor do projeto vencedor que deu origem à camisa amarela foi o desenhista gaúcho Aldyr Garcia Schlee, natural de Jaguarão.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2,
+              4,
+              5
+            ],
+            "independentes": 4,
+            "oficial": false,
+            "veiculos": [
+              "autoridades.org",
+              "revistabula.com",
+              "Folha",
+              "O Globo"
+            ],
+            "reconhecidos": 2
+          },
+          {
+            "texto": "O regulamento do concurso exigia que o novo uniforme incorporasse obrigatoriamente as quatro cores da bandeira nacional.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              2,
+              3,
+              4,
+              5
+            ],
+            "independentes": 4,
+            "oficial": false,
+            "veiculos": [
+              "revistabula.com",
+              "lance.com.br",
+              "Folha",
+              "O Globo"
+            ],
+            "reconhecidos": 3
+          },
+          {
+            "texto": "A combinação vencedora criada por Schlee consistia em camisa amarela com detalhes verdes, calção azul e meias brancas.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2,
+              4,
+              5
+            ],
+            "independentes": 4,
+            "oficial": false,
+            "veiculos": [
+              "autoridades.org",
+              "revistabula.com",
+              "Folha",
+              "O Globo"
+            ],
+            "reconhecidos": 2
+          },
+          {
+            "texto": "A estreia oficial da nova camisa amarela em uma Copa do Mundo ocorreu no mundial de 1954, realizado na Suíça.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              4
+            ],
+            "independentes": 2,
+            "oficial": false,
+            "veiculos": [
+              "autoridades.org",
+              "Folha"
+            ],
+            "reconhecidos": 1
+          }
+        ],
+        "fato_central": "A Seleção Brasileira joga de amarelo devido a um concurso realizado em 1953 pelo jornal Correio da Manhã e pela CBD, que visava substituir o uniforme branco marcado pela derrota na Copa do Mundo de 1950, sendo o modelo vencedor desenhado pelo gaúcho Aldyr Garcia Schlee.",
+        "ressalvas": "",
+        "lados": "",
+        "data_do_fato": "15/12/1953",
+        "veredito": "PASSA",
+        "motivo": "O tema aborda um fato histórico consolidado, amplamente corroborado pelas fontes apresentadas e sem elementos de mudança temporal recente.",
+        "ajustes": []
+      },
+      "fontes": [
+        {
+          "n": 1,
+          "titulo": "Aldyr Garcia Schlee: biografia e projetos | Autoridades",
+          "url": "https://autoridades.org/aldyr-schlee",
+          "dominio": "autoridades.org",
+          "data": "",
+          "trecho": "O resultado saiu no Correio da Manhã em 15 de dezembro de 1953: o uniforme novo da seleção brasileira tinha autor, e o autor era um desenhista de Pelotas chamado Aldyr Garcia Schlee. A camisa amarela, o calção azul e as meias brancas passaram a vestir o time em 1954. Quem chega hoje pelo nome de camisa canarinho quase sempre para nesse desenho. A vida pública dele não para aí. [...] O concurso da camisa amarela O concurso do Correio da Manhã pedia um uniforme com as cores da bandeira. Schlee, que já desenhava esporte em Pelotas, inscreveu um modelo de camisa amarela com detalhes verdes, calção azul e meias brancas. A análise correu em novembro de 1953. No dia do resultado, 15 de dezembro, ele tinha 19 anos. A Confederação Brasileira de Desportos oficializou o uniforme, e o conjunto ficou. O amarelo virou o sinal pelo qual o time brasileiro é reconhecido em qualquer estádio.",
+          "completo": "O resultado saiu no Correio da Manhã em 15 de dezembro de 1953: o uniforme novo da seleção brasileira tinha autor, e o autor era um desenhista de Pelotas chamado Aldyr Garcia Schlee. A camisa amarela, o calção azul e as meias brancas passaram a vestir o time em 1954. Quem chega hoje pelo nome de camisa canarinho quase sempre para nesse desenho. A vida pública dele não para aí. Schlee nasceu na fronteira, escreveu nos dois lados dela e passou décadas como jornalista, tradutor e professor de direito internacional. Torcia pela Celeste, a seleção do Uruguai, pelo Nacional de Montevidéu e pelo Brasil de Pelotas. O desenho que o tornou reconhecível fora do Rio Grande do Sul era, para ele, uma parte pequena de um ofício maior. Quem é Aldyr Garcia Schlee Aldyr Garcia Schlee nasceu em 22 de novembro de 1934, em Jaguarão, cidade gaúcha ligada a Río Branco, no Uruguai, pela ponte sobre o rio Jaguarão. Filho de um imigrante alemão e de uma mulher da própria fronteira, cresceu entre o português e o espanhol, com o alemão da família por perto. Essa mistura não ficou na conversa de casa. Entrou nos contos, nas traduções e no hábito de publicar primeiro de um lado da linha e depois do outro. Aos 15 anos foi para Pelotas estudar. Ali começou a desenhar e a fazer caricatura para jornais locais, inclusive os esquemas de gol das rodadas. Jaguarão continuou sendo a medida das histórias: o outro lado da ponte, a cidade uruguaia vizinha, o pampa em que a divisa existe no mapa e some na fala do dia a dia. Morreu em Pelotas, em 15 de novembro de 2018, aos 83 anos, depois de lutar contra um câncer de pele desde 2012. Pelotas, Jaguarão e a Universidade Federal de Pelotas decretaram luto oficial de três dias. Marlene Rosenthal Schlee, companheira desde 1956 e organizadora de Os melhores contos de Aldyr Garcia Schlee , edição comemorativa dos 80 anos do autor, tinha morrido em 2017. Deixou os filhos Sylvia, Andrey e Aldyr. Nos últimos anos vivia num sítio em Capão do Leão, município vizinho de Pelotas. O passatempo era o futebol de botão, com um time que vestia a camisa do Cruzeiro, de Porto Alegre, na escalação dos anos 1960. O concurso da camisa amarela O concurso do Correio da Manhã pedia um uniforme com as cores da bandeira. Schlee, que já desenhava esporte em Pelotas, inscreveu um modelo de camisa amarela com detalhes verdes, calção azul e meias brancas. A análise correu em novembro de 1953. No dia do resultado, 15 de dezembro, ele tinha 19 anos. A Confederação Brasileira de Desportos oficializou o uniforme, e o conjunto ficou. O amarelo virou o sinal pelo qual o time brasileiro é reconhecido em qualquer estádio. O prêmio incluiu dinheiro e um estágio no próprio Correio da Manhã, no Rio de Janeiro. Na redação, conviveu com gente do jornalismo da época, entre eles Nélson Rodrigues, Antônio Callado, Millôr Fernandes e Samuel Wainer. O estágio abriu a porta do ofício. A camisa, sozinha, não explica o que ele fez com essa porta. Décadas depois, ele criticava as transformações que os modelos novos impunham ao desenho original. A combinação que reconhecia como sua era o conjunto inteiro: camisa amarela com verde na gola e nos punhos, calção azul e meias brancas. O amarelo usado solto, fora desse conjunto, já não era assunto dele. No dia seguinte à morte, em 16 de novembro de 2018, Brasil e Uruguai fizeram um minuto de silêncio em sua memória antes do amistoso em Londres. Do Última Hora à cátedra em Pelotas O jornalismo veio antes da circulação larga dos livros. Schlee trabalhou no Última Hora de Porto Alegre como planejador gráfico, repórter e redator, e criou a Gazeta Pelotense. Em 1963 ganhou o Prêmio Esso pela reportagem sobre o xisto betuminoso no Rio Grande do Sul, a rocha de que se extrai petróleo de xisto. O prêmio marca um repórter de tema duro, não um desenhista lembrado só pelo esporte. Fundou a faculdade de jornalismo da Universidade Católica de Pelotas. Depois do golpe de 1964 foi expulso dessa faculdade, preso, e respondeu a IPMs. A cátedra longa veio na Faculdade de Direito da Universidade Federal de Pelotas, onde lecionou direito internacional por mais de trinta anos e também foi pró-reitor de extensão e cultura. Era doutor em ciências humanas. A sala de aula e a redação explicam o escritor tanto quanto o concurso de 1953. Os livros da linha divisória O grosso da obra são contos. Estreou com Contos de sempre , de 1983, pela Mercado Aberto. Uma terra só , de 1984, pela Melhoramentos, levou o primeiro lugar da Bienal Nestlé de Literatura. Linha divisória , de 1998, também pela Melhoramentos, e Contos de verdades , de 2000, pela Mercado Aberto, seguem o mesmo chão: gente comum, divisa, idioma misturado. Ele recebeu a Bienal Nestlé duas vezes e o Prêmio Açorianos de Literatura cinco vezes. Em novembro de 2015, no Palácio do Planalto, em Brasília, foi feito comendador da Ordem do Mérito Cultural. Dois livros mostram bem o recorte. O dia em que o Papa foi a Melo saiu primeiro em espanhol, em 1991, pela Banda Oriental, de Montev",
+          "manchete": false
+        },
+        {
+          "n": 2,
+          "titulo": "A camisa amarela da seleção brasileira foi criada por um torcedor do Uruguai",
+          "url": "https://www.revistabula.com/170925-aldyr-schlee-camisa-amarela-torcedor-uruguai",
+          "dominio": "revistabula.com",
+          "data": "",
+          "trecho": "Em 15 de dezembro de 1953, Aldyr Garcia Schlee abriu o jornal “Correio da Manhã” e encontrou seu desenho anunciado como vencedor de um concurso. A camisa amarela, com verde na gola e nos punhos, ainda era uma proposta no papel. Tornar-se um dos objetos mais reconhecíveis do Brasil levaria tempo, partidas e uma quantidade de emoções que nenhum regulamento seria capaz de prever. [...] Schlee quase desistiu. Numa entrevista publicada em 2018, explicou que, ao ler as exigências, imaginara as quatro cores concentradas na camiseta. O problema lhe pareceu excessivo. A solução apareceu quando percebeu que podia distribuir as cores pelo conjunto. Amarelo e verde ficaram na camisa; azul e branco encontraram lugar nas outras peças. A combinação que hoje parece inevitável dependeu de alguém entender de outra maneira uma instrução. [...] A história ganha justamente quando se conserva essa distância. ",
+          "completo": "Em 15 de dezembro de 1953, Aldyr Garcia Schlee abriu o jornal “Correio da Manhã” e encontrou seu desenho anunciado como vencedor de um concurso. A camisa amarela, com verde na gola e nos punhos, ainda era uma proposta no papel. Tornar-se um dos objetos mais reconhecíveis do Brasil levaria tempo, partidas e uma quantidade de emoções que nenhum regulamento seria capaz de prever. O autor guardava uma particularidade que costuma exigir uma segunda leitura. Era brasileiro, nascido em Jaguarão, no Rio Grande do Sul, e torcia pela seleção do Uruguai. Em entrevista ao GloboEsporte.com, em 2007, declarou sua preferência pela Celeste sem o constrangimento que se poderia esperar de alguém apresentado como pai da amarelinha. Também era torcedor do Nacional, de Montevidéu. A geografia ajuda a desfazer o aparente absurdo. Jaguarão fica na fronteira, diante da cidade uruguaia de Rio Branco. Schlee contou que acompanhava o futebol, quando menino, pelos jornais uruguaios e argentinos que chegavam à região. Sua formação afetiva não obedecia ao desenho que um mapa político sugeriria. A proximidade cotidiana oferecia outras maneiras de escolher um time, reconhecer uma voz, acompanhar um campeonato. O concurso de 1953 foi promovido pelo “Correio da Manhã” com a Confederação Brasileira de Desportos, a CBD. A seleção ainda carregava a derrota para o Uruguai no Maracanã, em 1950, e a troca do uniforme branco fazia parte da tentativa de renovar sua imagem. O regulamento exigia as quatro cores da bandeira brasileira. Cabia aos candidatos descobrir como fazê-las funcionar num jogador. Schlee quase desistiu. Numa entrevista publicada em 2018, explicou que, ao ler as exigências, imaginara as quatro cores concentradas na camiseta. O problema lhe pareceu excessivo. A solução apareceu quando percebeu que podia distribuir as cores pelo conjunto. Amarelo e verde ficaram na camisa; azul e branco encontraram lugar nas outras peças. A combinação que hoje parece inevitável dependeu de alguém entender de outra maneira uma instrução. Há uma diferença importante entre desenhar um uniforme e reconhecer nele um país. O primeiro trabalho envolve proporção, contraste, escolha de áreas e legibilidade. O segundo depende de usos que escapam ao desenhista. Uma camiseta não nasce carregada das partidas que ainda não aconteceram. É o público que, depois, passa a enxergar nelas algo além de tecido e cor. Na lembrança de Schlee, a execução tinha pouco de improviso. O desenho foi feito num cartão de 30 por 40 centímetros. Para a figura do jogador, partiu de uma fotografia de Índio, do São Cristóvão, publicada na revista “Esporte Ilustrado”. Alterou cabelo e bigode e trabalhou a musculatura, as sombras e o fundo. O símbolo nacional teve, portanto, modelo, suporte, acabamento e decisões bastante materiais. O rapaz já trabalhava com desenho. Em entrevista ao Portal Imprensa, recordou a atividade em jornais de Pelotas e a produção de rótulos e logotipos. A vitória abriu caminho para um estágio no “Correio da Manhã”. A camisa costuma ocupar tanto espaço na apresentação de sua biografia que é fácil perder de vista esse profissional, interessado também na organização visual de uma página de jornal. Schlee seria ainda escritor, tradutor e professor de direito. São ocupações que ampliam a figura achatada pela curiosidade futebolística. Reduzi-lo ao torcedor uruguaio que desenhou a camisa brasileira produz uma boa anedota, mas deixa de fora a familiaridade com palavras, imagens e ambientes de fronteira que tornava aquela combinação menos improvável em sua própria vida. A consagração do uniforme tampouco pareceu garantida ao criador. Ao GloboEsporte.com, ele disse ter imaginado que a camisa não sobreviveria ao fracasso brasileiro na Copa de 1954. Décadas depois, ao falar ao Portal Imprensa, atribuiu sua transformação em símbolo à qualidade e às conquistas do futebol do país. Havia orgulho pelo trabalho, sem a pretensão de ter desenhado sozinho tudo o que viria a significar. A história ganha justamente quando se conserva essa distância. Schlee conseguiu atender a um concurso brasileiro sem precisar mudar de torcida. A camisa passou a representar milhões de pessoas que nunca souberam seu nome. Ele continuou capaz de reconhecê-la em campo e desejar a vitória dos homens vestidos de azul-celeste.",
+          "manchete": false
+        },
+        {
+          "n": 3,
+          "titulo": "Por que a Seleção Brasileira usa camisa amarela?",
+          "url": "https://www.lance.com.br/lancepedia/por-que-a-selecao-brasileira-usa-camisa-amarela.html",
+          "dominio": "lance.com.br",
+          "data": "",
+          "trecho": "Por que a Seleção Brasileira usa camisa amarela? O Concurso do Correio da Manhã e o Gênio de Aldyr Schlee A regra era rígida: o design precisava incorporar as cores da bandeira de forma harmoniosa. Entre centenas de propostas — algumas visualmente caóticas com listras verdes e amarelas —, o vencedor foi um jovem de apenas 19 anos chamado Aldyr Garcia Schlee, um gaúcho de Jaguarão. Aldyr conseguiu o equilíbrio perfeito: uma camisa amarela (canário) com detalhes verdes na gola e punhos, calções azuis com listras brancas e meiões brancos. [...] A estreia oficial da nova vestimenta ocorreu na Copa do Mundo de 1954, na Suíça. Embora o Brasil não tenha vencido aquele mundial, a semente estava plantada. Foi em 1958, na Suécia, que o amarelo começou a ganhar contornos de lenda. Curiosamente, na final daquela Copa, o Brasil precisou jogar de azul (cor de Nossa Senhora Aparecida, sugerida pelo che",
+          "completo": "![logo Lance!](https://www.lance.com.br)X ![Logo Lance!](https://www.lance.com.br) Copa do MundoSeleção BrasileiraTabelasVídeosLance! Jogos Por que a Seleção Brasileira usa camisa amarela? Saiba como o trauma de 1950 mudou para sempre a cor da Seleção Brasileira. PorLance!•São Paulo (SP) 19/05/2026 07:31 ![Favorite o Lance! no Google](https://www.google.com/preferences/source?q=https://www.lance.com.br/) Seleção Brasileira: a transição do branco para o amarelo em 1954 transformou o uniforme nacional em um símbolo global de mística, sorte e sucesso. (Foto: Arquivo) Seleção Brasileira: a transição do branco para o amarelo em 1954 transformou o uniforme nacional em um símbolo global de mística, sorte e sucesso. (Foto: Arquivo) Ver Resumo da matéria por IA A Seleção Brasileira usava uniforme branco até 1950, quando a derrota no Maracanã gerou um trauma coletivo. Após a derrota, um concurso em 1953 criou um novo uniforme incorporando as cores da bandeira nacional. A camisa amarela foi escolhida por simbolizar renovação e energia, tornando-se um ícone do futebol brasileiro. Resumo supervisionado pelo jornalista! O futebol, para o brasileiro, nunca foi apenas um esporte; é um componente vital da identidade nacional, uma forma de expressão que transcende as quatro linhas. Dentro desse contexto, poucos símbolos são tão poderosos e reconhecíveis em qualquer canto do planeta quanto a camisa amarela da Seleção Brasileira . No entanto, o que muitos torcedores das novas gerações podem não saber é que essa cor, hoje sinônimo de excelência e pentacampeonatos, nem sempre foi a escolha oficial da Confederação Brasileira de Desportos (CBD). O Lance! explica por que a Seleção Brasileira usa camisa amarela? continua após a publicidade RELACIONADAS - ![Cafu ergue a taça da Copa do Mundo de 2002 (Foto: Antonio Scorza/AFP) A história da seleção brasileira em Copas: cinco títulos mundiais e recordes Lancepédia Há 3 meses](/lancepedia/a-historia-da-selecao-brasileira-em-copas-do-mundo.html) - ![Brasil x Alemanha - Copa do Mundo 2014 Todas as cidades onde a Seleção Brasileira já jogou em Copas do Mundo Lancepédia Há 3 meses](/lancepedia/todas-as-cidades-onde-a-selecao-brasileira-jogou-copas-do-mundo.html) - ![ATENCAO EDITORES! FOTOS EMBARGADAS PARA VEêCULOS DE FORA DO BRASIL - Sami Khedira da Alemanha comeora com seus companheiros mais um gol de equipe durante partida contra o Brasil no estadio Mineirao pelas semi-finais da Copa do Mundo 2014 Maiores distncias percorridas por uma seleção durante uma única Copa do Mundo Lancepédia Há 3 meses](/lancepedia/maiores-distancias-percorridas-por-uma-selecao.html) ➡️ Siga o Lance! no WhatsApp e acompanhe em tempo real as principais notícias do esporte Nas primeiras décadas de sua existência, o selecionado brasileiro entrava em campo vestindo branco . Era um uniforme sóbrio, com detalhes em azul nos punhos e golas, que acompanhou o Brasil em suas primeiras incursões internacionais. Contudo, essa vestimenta ficou marcada por um dos maiores traumas coletivos da história do país: a derrota para o Uruguai na final da Copa do Mundo de 1950, em pleno Maracanã. O \" Maracanazo \" não apenas silenciou um estádio com 200 mil pessoas, mas também gerou um sentimento de que o uniforme branco estava \"amaldiçoado\" ou, no mínimo, era desprovido de patriotismo. O impacto daquela derrota foi tão profundo que o Brasil passou os anos seguintes em busca de uma nova pele. Havia um consenso de que o branco não representava a vibração e as cores da bandeira nacional. O desejo de mudança era técnico, mas também psicológico; era preciso romper com o passado de decepção para construir um futuro de glórias. Foi a partir dessa necessidade de reinvenção que surgiu um dos concursos mais famosos da história do design esportivo, destinado a criar uma identidade que unisse o país em torno de suas verdadeiras cores. continua após a publicidade A transição para o amarelo não foi um movimento aleatório, mas um processo democrático e artístico que envolveu a opinião pública da época. O objetivo era claro: o novo uniforme deveria conter, obrigatoriamente, as quatro cores da bandeira (verde, amarelo, azul e branco). O resultado desse esforço não apenas deu ao Brasil sua \"Amarelinha\", mas também criou uma mística que seria consolidada pelos pés de Pelé, Garrincha e tantos outros craques. A camisa amarela tornou-se uma armadura, um símbolo de sorte que transformou o complexo de vira-lata em orgulho de ser o melhor do mundo. Hoje, em 2026, olhar para a camisa amarela é ver mais do que um uniforme de futebol; é observar um pedaço da história do design e da sociologia brasileira. Ela sobreviveu a crises, mudanças de patrocinadores e transformações estéticas, mantendo-se como a representação máxima do \"futebol arte\". Para compreender por que o Brasil usa amarelo, é preciso entender que essa escolha foi o primeiro passo para a construção da maior potência do futebol mundial, uma mudança que provou que, às vezes, trocar de pele é o segredo p",
+          "manchete": false
+        },
+        {
+          "n": 4,
+          "titulo": "Camisa amarela da seleção brasileira surgiu após trauma do Maracanazo - 15/07/2020 - Esporte - Folha",
+          "url": "https://www1.folha.uol.com.br/esporte/2020/07/camisa-amarela-da-selecao-brasileira-surgiu-apos-trauma-do-maracanazo.shtml",
+          "dominio": "folha.uol.com.br",
+          "data": "",
+          "trecho": "Camisa amarela da seleção brasileira surgiu após trauma do Maracanazo Cor foi escolhida em um concurso do Correio da Manhã vencido por Aldyr Schlee Venceu uma combinação que trazia a camisa predominantemente amarela com detalhes verdes e calções azuis com detalhes brancos. A ironia do vencedor estava em sua origem: o gaúcho Aldyr Schlee nasceu em Jaguarão, na fronteira com o Uruguai, e sempre ficou dividido com relação à torcida pelas duas seleções. Por isso ele contava que não havia ficado triste com o triunfo uruguaio em 1950, no Maracanã. [...] \"Fiz mais de cem desenhos. Fiz duas faixas com um \"X\". Fiz um \"V\" como o do Vélez Sarsfield [da Argentina]. Cheguei à conclusão de que a camisa tinha que ser toda amarela”, afirmou Schlee ao jornalista inglês Alex Bellos, que escreveu o livro \"Futebol, o Brasil em campo\", cuja capa está ilustrada com os croquis desenhados pelo gaúcho. [...] Par",
+          "completo": "Acesse seus artigos salvos em Minha Folha , sua área personalizada Acesse os artigos do assunto seguido na Minha Folha , sua área personalizada Recurso exclusivo para assinantes assine ou faça login Assinantes podem liberar 5 acessos por dia para conteúdos da Folha Assinantes podem liberar 5 acessos por dia para conteúdos da Folha Assinantes podem liberar 5 acessos por dia para conteúdos da Folha Últimas notícias Gostaria de receber as principais notícias do Brasil e do mundo? Contraste Edições Siga a folha Camisa amarela da seleção brasileira surgiu após trauma do Maracanazo Cor foi escolhida em um concurso do Correio da Manhã vencido por Aldyr Schlee Recurso exclusivo para assinantes assine ou faça login Assinantes podem liberar 5 acessos por dia para conteúdos da Folha Assinantes podem liberar 5 acessos por dia para conteúdos da Folha Assinantes podem liberar 5 acessos por dia para conteúdos da Folha Símbolo do futebol brasileiro e de seu reconhecimento global como país apaixonado pelo esporte, a camisa amarela da seleção, consagrada como pentacampeã mundial, nasceu de um trauma nacional que completa 70 anos nesta quinta-feira (16). Em 16 de julho de 1950, o Brasil perdeu para o Uruguai por 2 a 1 de virada, no último jogo das equipes na Copa do Mundo realizada no país e ficou com o vice-campeonato, em um Maracanã que reuniu mais de 200 mil pessoas. O episódio entrou para a história do futebol como o Maracanazo. Foi a última vez que a seleção utilizou uniforme branco, sua cor oficial até então, em Mundiais. Em 1953, um concurso realizado pelo jornal carioca Correio da Manhã, em parceria com a então Confederação Brasileira de Desportos, determinaria as novas cores da indumentária brasileira. Os postulantes deveriam propor o kit completo: camisas, calções e meiões. Como surgiu a camisa amarela da seleção brasileira Como surgiu a camisa amarela da seleção brasileira Compartilhe Loading O Correio da Manhã considerava o branco \"inexpressivo\", opaco diante da variedade de cores mais vivas da bandeira nacional. Por isso, entre as regras estabelecidas pelo periódico, havia a necessidade de incluir nos desenhos as quatro cores presentes no estandarte brasileiro. A campanha do jornal, que procurava renovar a identificação do torcedor brasileiro com sua seleção, reuniu mais de 300 participantes. Venceu uma combinação que trazia a camisa predominantemente amarela com detalhes verdes e calções azuis com detalhes brancos. A ironia do vencedor estava em sua origem: o gaúcho Aldyr Schlee nasceu em Jaguarão, na fronteira com o Uruguai, e sempre ficou dividido com relação à torcida pelas duas seleções. Por isso ele contava que não havia ficado triste com o triunfo uruguaio em 1950, no Maracanã. Na época do concurso, Schlee vivia em Pelotas, no interior do Rio Grande do Sul, e trabalhava como desenhista em um jornal local, ilustrando lances e gols de partidas de futebol para as páginas de esportes do veículo. \"Fiz mais de cem desenhos. Fiz duas faixas com um \"X\". Fiz um \"V\" como o do Vélez Sarsfield [da Argentina]. Cheguei à conclusão de que a camisa tinha que ser toda amarela”, afirmou Schlee ao jornalista inglês Alex Bellos, que escreveu o livro \"Futebol, o Brasil em campo\", cuja capa está ilustrada com os croquis desenhados pelo gaúcho. Para a versão final do desenho, Aldyr Schlee utilizou o amarelo-ouro para a camisa e o azul-cobalto para o calção. Não eram exatamente as tonalidades da bandeira nacional, mas o seu projeto foi aceito pelo júri do Correio da Manhã e da CBD e venceu o concurso. Aldyr Schlee em meio a várias camisas amarelas da seleção brasileira, que ganharam essa cor graças ao gaúcho Aldyr Schlee em meio a várias camisas amarelas da seleção brasileira, que ganharam essa cor graças ao gaúcho Além de um prêmio em dinheiro, cerca de 4 mil cruzeiros à época, o vencedor ganhou também um estágio no jornal. A novidade estreou em Copas do Mundo já na edição do ano seguinte, em 1954, na Suíça. A seleção brasileira caiu nas quartas de final para a Hungria. Sua consagração como símbolo do futebol brasileiro viria em 1962, quando Mauro Ramos de Oliveira ergueu a taça Jules Rimet, vestindo camisa amarela, após vitória do Brasil sobre a Tchecoslováquia na final, em Santiago. No Mundial anterior, a Fifa determinou que, na decisão, só uma das duas seleções poderia vestir amarelo. Como os suecos eram os anfitriões da competição, jogaram com seu uniforme principal, enquanto o Brasil precisou improvisar, conseguindo às pressas um novo jogo de camisas. Chefe da delegação brasileira, Paulo Machado de Carvalho determinou que a camisa da decisão fosse azul, uma referência ao manto de Nossa Senhora Aparecida, de quem o dirigente era devoto. Com essa cor, a equipe comandada por Vicente Feola bateu a Suécia por 5 a 2 e conquistou o primeiro título mundial. A Copa do Mundo de 1958, entre as que foram vencidas pela seleção brasileira, foi a única em que a equipe não vestiu amarelo na final. Criador da camisa amarela, Aldyr Schlee mo",
+          "manchete": false
+        },
+        {
+          "n": 5,
+          "titulo": "Como a camisa amarela virou uniforme da seleção brasileira, após trauma do 'Maracanazo'",
+          "url": "https://oglobo.globo.com/blogs/blog-do-acervo/post/2022/12/simbolo-nacional-como-a-camisa-amarela-virou-uniforme-da-selecao-brasileira.ghtml",
+          "dominio": "oglobo.globo.com",
+          "data": "",
+          "trecho": "Como a camisa amarela virou uniforme da seleção brasileira, após trauma do 'Maracanazo' O gaúcho Aldyr Schlee tinha dois grandes amores na vida, o desenho e o futebol, quando soube de um concurso promovido pela Confederação Brasileira de Desportos (CBD) em parceria com o diário Correio da Manhã para escolher um novo uniforme para a seleção brasileira, em 1952. Aos 18 anos, morador de Jaguarão, na fronteira com o Uruguai, o jovem ilustrador era, na verdade, torcedor do país vizinho, mas não hesitou antes de participar da disputa, que recebeu mais de 300 inscrições. [...] A competição para escolher a \"nova\" vestimenta do escrete brasileiro, há 70 anos, atraiu a adesão de integrantes da imprensa, de organizações esportivas e até da Escola Nacional de Belas Artes. Aldyr Garcia Schlee trabalhava fazendo ilustrações para o \"Diário da Manhã\", em Pelotas, no Rio Grande do Sul. O rapaz crescera d",
+          "completo": "Como a camisa amarela virou uniforme da seleção brasileira, após trauma do 'Maracanazo' Traje branco e azul foi abandonado após a derrota traumática para o Uruguai na Copa de 1950, mas criador da Canarinho era um gaúcho que torcia para o país vizinho; entenda Por William Helal Filho Atualizado Zico celebra gol do Brasil contra Argentina na Copa de 1982, na Espanha — Foto: Anibal Philot/Agência O GLOBO O gaúcho Aldyr Schlee tinha dois grandes amores na vida, o desenho e o futebol, quando soube de um concurso promovido pela Confederação Brasileira de Desportos (CBD) em parceria com o diário Correio da Manhã para escolher um novo uniforme para a seleção brasileira, em 1952. Aos 18 anos, morador de Jaguarão, na fronteira com o Uruguai, o jovem ilustrador era, na verdade, torcedor do país vizinho, mas não hesitou antes de participar da disputa, que recebeu mais de 300 inscrições. - Bola de Cristal: As finais mais prováveis da Copa do Mundo do Catar - Simulador da Copa: E se você pudesse decidir os resultados do Mundial? Ironicamente, foi depois da histórica derrota do Brasil para o Uruguai na final da Copa do Mundo de 1950, no Maracanã, que a CBD, antecessora da Confederação Brasileira de Futebol (CBF), decidira mudar o uniforme da seleção. Após aquele traumático 2 a 1, até hoje conhecido como \"Maracanazo\", os cartolas do futebol nacional decidiram aposentar a insossa camisa branca e o calção azul usados até então para adotar um figurino mais próximo do colorido vibrante da bandeira nacional. Nos últimos anos, a Canarinho foi sugada pela polarização política e virou \"uniforme\" dos apoiadores do presidente Jair Bolsonaro (PL). Conforme a seleção avança na Copa do Mundo do Catar, entretanto, a camisa volta a ser usada por diferentes grupos, independentemente de convicções ideológicas. Mas você sabe como o amarelo se tornou a cor oficial do time que hoje busca o hexacampeonato? A competição para escolher a \"nova\" vestimenta do escrete brasileiro, há 70 anos, atraiu a adesão de integrantes da imprensa, de organizações esportivas e até da Escola Nacional de Belas Artes. Aldyr Garcia Schlee trabalhava fazendo ilustrações para o \"Diário da Manhã\", em Pelotas, no Rio Grande do Sul. O rapaz crescera desenhando gols que ouvia no rádio. Jamais se esquecera da festa nas ruas de Jaguarão após a vitória do Uruguai no Maracanã, no domingo de 16 de julho de 1950. Camisa da seleção: O gaúcho Aldyr Schlee, criador da Canarinho, aos 80 anos — Foto: Guito Moreto/Agência O GLOBO Situado a 389km de Porto Alegre, o município gaúcho fica a uma ponte de distância do país vizinho. Há mais de 70 anos, as transmissões da Radio Nacional só eram realizadas à noite. Já as emissoras do Uruguai podiam ser ouvidas a qualquer hora. Os jornais e revistas brasileiros levavam dias para chegar, enquanto o \"El País\" produzido em Montevideo estava nas bancas locais praticamente todos os dias. Por várias razões, era muito comum que moradores de Jaguarão torcessem para a Celeste. \" Sou meio uruguaio. Tenho muitos parentes uruguaios, e a gente dependia do Uruguai pra tudo. Desde atendimento odontológico até informações esportivas, que eram essenciais pra mim\", explicou Schlee numa entrevista ao GLOBO em 2014, quando o ilustrador tinha 79 anos e era professor aposentado da Universidade Federal de Pelotas (UFPEL). \"Eu me tornei torcedor do clube Nacional, do Uruguai, e torço para a seleção do Uruguai até hoje\", contou o ilustrador, que morreu em 2018. Ao saber do concurso, em 1952, Schlee se debruçou sobre a prancheta em casa e rabiscou dezenas de rascunhos até chegar à versão que enviaria à organização do certame. Seu objetivo, desde o início, era usar todas as cores da bandeira brasileira \"sem que uma brigasse com a outra\". A combinação de camisa amarelo-ouro com detalhes em verde e calção azul-cobalto com frisos brancos conquistou a comissão julgadora e causou uma revolução visual no universo do futebol. Pelé comemora gol com a camisa da seleção na Copa de 1970, no México — Foto: Divulgação/Fifa \" A estética do vestuário masculino na época era muito sisuda. Os homens não costumavam usar cores em suas vestimentas, e a camisa amarela causou um impacto muito forte\", relembrou o ilustrador em uma entrevista em junho de 2002, às vésperas da semifinal da Copa do Mundo daquele ano. \"Vi que era possível arriscar, desde que cumprisse o regulamento e criasse um visual agradável\". - Desempregados: As seleções que demitiram treinadores após derrotas no Catar - Bola de Cristal II: O favorito em cada confronto nas quartas de final da Copa A escolha do uniforme aconteceu no dia 16 de dezembro de 1953. \"A diretoria da CBD e a comissão julgadora do concurso escolheram e aprovaram o modelo que já obtivera preferência na primeira fase do certame e que resume a camisa amarelo-ouro, com gola e punhos verdes, calção azul-cobalto e meias brancas com frisos verde-amarelo na dobra\", informou O GLOBO em sua edição do dia seguinte. \"O modelo impressionou tanto pela distribuição da",
+          "manchete": false
+        }
+      ],
+      "n": 1
+    }
+  ],
+  "noticias_fora": [],
+  "roteiro": {
+    "gancho_fala": "A camisa amarela nasceu por causa de um trauma.",
+    "gancho_tela": "A origem da *camisa amarela*",
+    "titulo": "Por que a Seleção Brasileira joga de amarelo? | VARzeiro",
+    "descricao": "Descubra como o uniforme mais famoso do futebol brasileiro foi criado apos um concurso historico.",
+    "pergunta": "Voce sabia dessa historia da amarelinha? 🇧🇷",
+    "hashtags": [
+      "futebol",
+      "selecaobrasileira",
+      "copadomundo"
+    ],
+    "cenas": [
+      {
+        "fala": "O Brasil jogava com uniforme branco até o ano de mil novecentos e cinquenta, quando perdeu a final da Copa do Mundo.",
+        "tela": "O Brasil jogava de *branco*",
+        "destaque": "mil novecentos e cinquenta",
+        "contexto": "Ano da derrota na final da Copa do Mundo.",
+        "imagens": [
+          "vintage soccer match",
+          "old football game",
+          "historic stadium"
+        ],
+        "imagem_ia": "A vintage photograph of a soccer team wearing plain white jerseys on an old grass field.",
+        "noticia": 1,
+        "editoria": "seleção",
+        "imagem_prompt": "vintage soccer match",
+        "modelo": ""
+      },
+      {
+        "fala": "Para trocar o visual, um concurso exigiu que o novo uniforme usasse as quatro cores da bandeira nacional.",
+        "tela": "As cores da *bandeira nacional*",
+        "destaque": "quatro cores",
+        "contexto": "Exigência obrigatória no regulamento do concurso.",
+        "imagens": [
+          "old newspaper page",
+          "vintage printing press",
+          "retro journalism"
+        ],
+        "imagem_ia": "A close up of an old printing press with newspaper pages detailing a soccer contest.",
+        "noticia": 1,
+        "editoria": "seleção",
+        "imagem_prompt": "old newspaper page",
+        "modelo": ""
+      },
+      {
+        "fala": "O desenhista gaúcho Aldyr Garcia Schlee criou a combinação vencedora com camisa amarela, detalhes verdes, calção azul e meias brancas.",
+        "tela": "O projeto *vencedor*",
+        "destaque": "Aldyr Garcia Schlee",
+        "contexto": "Desenhista gaúcho criador da combinação escolhida.",
+        "imagens": [
+          "fashion sketch",
+          "drawing desk",
+          "designer tools"
+        ],
+        "imagem_ia": "A desk with a colored sketch of a soccer uniform design next to pencils and ruler.",
+        "noticia": 1,
+        "editoria": "seleção",
+        "imagem_prompt": "fashion sketch",
+        "modelo": ""
+      },
+      {
+        "fala": "A estreia oficial da nova camisa amarela em uma Copa do Mundo ocorreu no mundial de mil novecentos e cinquenta e quatro, na Suíça.",
+        "tela": "Estreia na *Copa do Mundo*",
+        "destaque": "mil novecentos e cinquenta e q",
+        "contexto": "Primeira aparição da amarelinha em copas na Suíça.",
+        "imagens": [
+          "swiss Alps landscape",
+          "snowy mountains",
+          "vintage stadium"
+        ],
+        "imagem_ia": "A wide shot of a historic European stadium surrounded by green hills under a bright sky.",
+        "noticia": 1,
+        "editoria": "seleção",
+        "imagem_prompt": "swiss Alps landscape",
+        "modelo": ""
+      }
+    ],
+    "cartao_avisos": [],
+    "fechamento_fala": "Curtiu a história? Segue o VARzeiro.",
+    "fechamento_tela": "Segue o *VARzeiro*",
+    "serie": "Curiosidade da bola",
+    "formato": "atemporal"
+  },
+  "duracao_estimada": 41,
+  "alertas": [],
+  "historico": [
+    {
+      "ts": "2026-12-22T12:31:20.423Z",
+      "acao": "criada para o estoque de reserva"
+    },
+    {
+      "ts": "2026-12-22T12:33:23.931Z",
+      "acao": "ajuste: O revisor do canal achou estes problemas. Corrija TODOS, mudando só o texto (os fatos e as fontes não mudam):\n- revisor:"
+    },
+    {
+      "ts": "2026-12-22T12:35:32.642Z",
+      "acao": "ajuste: O revisor do canal achou estes problemas. Corrija TODOS, mudando só o texto (os fatos e as fontes não mudam):\n- revisor:"
+    },
+    {
+      "ts": "2026-12-22T12:35:37.579Z",
+      "acao": "revisor: aprovar depois de 2 correção(ões)"
+    },
+    {
+      "ts": "2026-12-22T12:31:20.423Z",
+      "acao": "aprovada"
+    },
+    {
+      "ts": "2026-12-22T12:35:37.581Z",
+      "acao": "aprovada pelo agente revisor"
+    }
+  ],
+  "revisor": {
+    "modo": "sozinho",
+    "problemas": [
+      "revisor: cena 2 (notícia 1): a cena 2 repete a informação sobre a troca de uniforme já explicada na cena 1 e no contexto de curiosidade.",
+      "revisor: cena 3 (notícia 1): a cena 3 repete dados biográficos e de criação já citados na introdução e nas cenas anteriores."
+    ],
+    "decisao": "aprovar",
+    "motivos": [],
+    "avisos": [
+      "ficou assim (forma, não conteúdo): revisor: cena 2 (notícia 1): a cena 2 repete a informação sobre a troca de uniforme já explicada na cena 1 e no contexto de curiosidade.",
+      "ficou assim (forma, não conteúdo): revisor: cena 3 (notícia 1): a cena 3 repete dados biográficos e de criação já citados na introdução e nas cenas anteriores."
+    ],
+    "tentativas": 2,
+    "passos": [
+      "ajustar (1 problema)",
+      "ajustar (2 problemas)",
+      "aprovar"
+    ],
+    "em": "2026-12-22T12:35:37.579Z"
+  },
+  "versao": 3,
+  "aprovada_em": "2026-12-22T12:31:20.423Z",
+  "producao_pedida": "2026-12-22T12:31:20.423Z"
+}
