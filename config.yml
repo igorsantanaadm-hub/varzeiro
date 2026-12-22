@@ -128,6 +128,11 @@ fontes:
     busca: 'arbitragem VAR pênalti'
   - nome: Google News – Futebol internacional
     busca: 'Champions League OR "Premier League" OR "La Liga"'
+  # 21/12/2026: feeds a mais (pedido do Igor)
+  - nome: UOL Esporte
+    url: https://rss.uol.com.br/feed/esporte.xml
+  - nome: ge – Futebol
+    busca: 'site:ge.globo.com futebol'
 
 # Veículos reconhecidos a mais (o robô já conhece a grande imprensa; veja RECONHECIDOS em robo/regras.js).
 # Uma notícia só é confirmada com pelo menos 1 veículo reconhecido ou fonte oficial. Escreva o endereço sem www.
