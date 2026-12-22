@@ -259,6 +259,14 @@
     {
       "ts": "2026-12-22T02:23:14.347Z",
       "acao": "agendado para 2026-12-22T02:50:00.000Z"
+    },
+    {
+      "ts": "2026-12-22T02:50:43.019Z",
+      "acao": "publicado no instagram"
+    },
+    {
+      "ts": "2026-12-22T02:50:50.734Z",
+      "acao": "publicado no facebook"
     }
   ],
   "revisor": {
@@ -313,5 +321,16 @@
     "creditos": [],
     "aprovado_em": "2026-12-22T02:22:51.971Z"
   },
-  "agendado": "2026-12-22T02:50:00.000Z"
+  "redes": {
+    "instagram": {
+      "id": "17942174679413833",
+      "permalink": "https://www.instagram.com/reel/DhPBQ5PNkIc/",
+      "quando": "2026-12-22T02:50:38+0000"
+    },
+    "facebook": {
+      "id": "1564428352207984",
+      "permalink": "https://www.facebook.com/reel/1564428352207984/",
+      "quando": "2026-12-22T02:50:50.734Z"
+    }
+  }
 }
