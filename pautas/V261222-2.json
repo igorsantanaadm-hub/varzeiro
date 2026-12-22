@@ -1,7 +1,7 @@
 {
   "id": "V261222-2",
   "criada_em": "2026-12-22T12:31:20.423Z",
-  "status": "aprovada",
+  "status": "video_aprovado",
   "categoria": "atemporal",
   "reserva": true,
   "edicao": {
@@ -788,6 +788,22 @@
     {
       "ts": "2026-12-22T12:35:37.581Z",
       "acao": "aprovada pelo agente revisor"
+    },
+    {
+      "ts": "2026-12-22T12:46:49.732Z",
+      "acao": "revisor: refazer vídeo (no vídeo: No segundo 25, o texto na tela está cortado exibindo 'mil novecentos e cinquenta e q'.)"
+    },
+    {
+      "ts": "2026-12-22T12:51:12.006Z",
+      "acao": "vídeo produzido"
+    },
+    {
+      "ts": "2026-12-22T12:51:12.011Z",
+      "acao": "vídeo aprovado"
+    },
+    {
+      "ts": "2026-12-22T12:51:12.014Z",
+      "acao": "vídeo aprovado pelo agente revisor"
     }
   ],
   "revisor": {
@@ -812,5 +828,70 @@
   },
   "versao": 3,
   "aprovada_em": "2026-12-22T12:31:20.423Z",
-  "producao_pedida": "2026-12-22T12:31:20.423Z"
+  "producao_pedida": "2026-12-22T12:46:49.732Z",
+  "revisor_video": {
+    "refeitos": 1,
+    "motivos": [
+      "no vídeo: No segundo 25, o texto na tela está cortado exibindo 'mil novecentos e cinquenta e q'."
+    ],
+    "trocas": [],
+    "sem_imagem": []
+  },
+  "imagens_recusadas": [],
+  "video": {
+    "produzido_em": "2026-12-22T12:51:12.006Z",
+    "duracao": 35.458333,
+    "tamanho_mb": 4,
+    "file_id": "BAACAgEAAxkDAAPZaypyP3buEP4H9bcL0vgm9MkhXGYAAnIIAAJOdlFFGG7O3NXtlgABPQQ",
+    "telegram_msg": 217,
+    "prompts": [
+      "vintage soccer match",
+      "old newspaper page",
+      "fashion sketch",
+      "swiss Alps landscape"
+    ],
+    "minutos_producao": 3.3,
+    "voz": "Gemini (Puck)",
+    "trilha": {
+      "arquivo": "propria-pulso.mp3",
+      "id": "propria-pulso",
+      "titulo": "Pulso — eletrônico, baixo pulsando, bumbo reto (110 bpm)",
+      "autor": "Robô Jararaca (ferramentas/compor.py)",
+      "licenca": "própria",
+      "fonte": "composta por código, sem amostras de terceiros; copiada do Jararaca (mesmo dono)",
+      "adicionada_em": "2026-11-24T00:00:00.000Z"
+    },
+    "problemas": [],
+    "avisos_fabrica": [
+      "começa com a tela preta",
+      "termina com a tela preta",
+      "imagem parada por 8,0 s (a partir de 16,8 s)",
+      "imagem parada por 7,7 s (a partir de 26,0 s)",
+      "volume em -16,2 LUFS (o certo é -14)"
+    ],
+    "versao": 1,
+    "imagens": [
+      [
+        {
+          "id": "pixabayv:202759",
+          "banco": "video",
+          "credito": "Pixabay / Matthias_Groeneveld",
+          "ia": false,
+          "video": true,
+          "do_acervo": true
+        }
+      ],
+      [],
+      [],
+      []
+    ],
+    "creditos": [
+      "Pixabay / Matthias_Groeneveld"
+    ],
+    "aprovado_em": "2026-12-22T12:51:12.011Z"
+  },
+  "mensagens": [
+    217
+  ],
+  "revisor_agendar": "2026-12-22T12:51:12.014Z"
 }
