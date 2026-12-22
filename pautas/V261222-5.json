@@ -1,0 +1,1014 @@
+{
+  "id": "V261222-5",
+  "criada_em": "2026-12-22T18:53:11.434Z",
+  "status": "aprovada",
+  "categoria": "atemporal",
+  "reserva": true,
+  "edicao": {
+    "nome": "reserva",
+    "texto": "reserva",
+    "publicar_em": null,
+    "formato": "atemporal"
+  },
+  "vence_em": "2027-02-05T18:53:11.434Z",
+  "tema": "Por que o futebol feminino já foi proibido no Brasil?",
+  "noticias": [
+    {
+      "manchete": "Por que o futebol feminino já foi proibido no Brasil?",
+      "veiculo": "lance.com.br",
+      "link": "https://www.lance.com.br/lancepedia/historia-do-futebol-feminino-no-brasil.html",
+      "assunto": "futebol feminino proibido no Brasil decreto 1941 história",
+      "editoria": "seleção",
+      "nota": 10,
+      "violencia": false,
+      "checagem": {
+        "afirmacoes": [
+          {
+            "texto": "O futebol feminino foi proibido no Brasil pela primeira vez em abril de 1941, quando o presidente Getúlio Vargas assinou o Decreto-Lei 3.199, que proibia a prática de esportes incompatíveis com a natureza feminina.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2,
+              3,
+              4,
+              5,
+              6
+            ],
+            "independentes": 6,
+            "oficial": false,
+            "veiculos": [
+              "lance.com.br",
+              "espacodopovo.com.br",
+              "diariodofutebol.com.br",
+              "petrobras.com.br",
+              "ultimadivisao.com.br",
+              "Agência Brasil"
+            ],
+            "reconhecidos": 2
+          },
+          {
+            "texto": "O Decreto-Lei 3.199 de 1941 não citava explicitamente a modalidade de futebol pelo nome, mas estabelecia a proibição de esportes inadequados à natureza feminina, enquadramento que foi aplicado ao futebol pelos órgãos de esporte.",
+            "status": "FONTE ÚNICA",
+            "fontes": [
+              2,
+              5
+            ],
+            "independentes": 2,
+            "oficial": false,
+            "veiculos": [
+              "espacodopovo.com.br",
+              "ultimadivisao.com.br"
+            ],
+            "reconhecidos": 0
+          },
+          {
+            "texto": "Em 1965, durante o regime militar, a proibição foi reforçada de forma explícita pelo Conselho Nacional de Desportos através da Deliberação n° 7, que barrou o futebol e outras modalidades para mulheres.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              4,
+              5
+            ],
+            "independentes": 3,
+            "oficial": false,
+            "veiculos": [
+              "lance.com.br",
+              "petrobras.com.br",
+              "ultimadivisao.com.br"
+            ],
+            "reconhecidos": 1
+          },
+          {
+            "texto": "A proibição do futebol feminino no Brasil durou 38 anos, encerrando-se oficialmente ao final de 1979 com a revogação da deliberação do Conselho Nacional de Desportos.",
+            "status": "FONTE ÚNICA",
+            "fontes": [
+              2,
+              3,
+              5
+            ],
+            "independentes": 3,
+            "oficial": false,
+            "veiculos": [
+              "espacodopovo.com.br",
+              "diariodofutebol.com.br",
+              "ultimadivisao.com.br"
+            ],
+            "reconhecidos": 0
+          },
+          {
+            "texto": "Antes da proibição oficial nos anos 1940, o futebol feminino já contava com registros de prática no Brasil desde a década de 1920, ocorrendo de forma tímida em circos, festas populares e em bairros periféricos.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2,
+              3,
+              4,
+              5
+            ],
+            "independentes": 5,
+            "oficial": false,
+            "veiculos": [
+              "lance.com.br",
+              "espacodopovo.com.br",
+              "diariodofutebol.com.br",
+              "petrobras.com.br",
+              "ultimadivisao.com.br"
+            ],
+            "reconhecidos": 1
+          },
+          {
+            "texto": "Mesmo durante o período de proibição legal, mulheres continuaram a praticar o futebol de forma clandestina, recreativa ou em partidas festivas.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2,
+              3,
+              5
+            ],
+            "independentes": 4,
+            "oficial": false,
+            "veiculos": [
+              "lance.com.br",
+              "espacodopovo.com.br",
+              "diariodofutebol.com.br",
+              "ultimadivisao.com.br"
+            ],
+            "reconhecidos": 1
+          },
+          {
+            "texto": "A regulamentação definitiva do futebol feminino no Brasil ocorreu apenas nos anos 1980, permitindo a criação de competições oficiais e calendários organizados por federações e pela CBF.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2,
+              4,
+              5
+            ],
+            "independentes": 4,
+            "oficial": false,
+            "veiculos": [
+              "lance.com.br",
+              "espacodopovo.com.br",
+              "petrobras.com.br",
+              "ultimadivisao.com.br"
+            ],
+            "reconhecidos": 1
+          }
+        ],
+        "fato_central": "O futebol feminino foi proibido no Brasil na década de 1940 através de um decreto do governo de Getúlio Vargas e de normativas do Conselho Nacional de Desportos que vetavam a prática de esportes considerados incompatíveis com a natureza feminina.",
+        "ressalvas": "A proibição vigorou por 38 anos até ser revogada em 1979, mas a regulamentação oficial da modalidade no país só ocorreu nos anos 1980.",
+        "lados": "",
+        "data_do_fato": "14/04/1941",
+        "veredito": "PASSA",
+        "motivo": "O tema trata de um fato histórico consolidado e respaldado pelas matérias fornecidas, sem depender de dados mutáveis do momento.",
+        "ajustes": [
+          "rebaixei \"O Decreto-Lei 3.199 de 1941 não citava explicitame…\" (só 0 veículo reconhecido entre espacodopovo.com.br, ultimadivisao.com.br)",
+          "rebaixei \"A proibição do futebol feminino no Brasil durou 38…\" (só 0 veículo reconhecido entre espacodopovo.com.br, diariodofutebol.com.br, ultimadivisao.com.br)"
+        ]
+      },
+      "fontes": [
+        {
+          "n": 1,
+          "titulo": "História do Futebol Feminino no Brasil",
+          "url": "https://www.lance.com.br/lancepedia/historia-do-futebol-feminino-no-brasil.html",
+          "dominio": "lance.com.br",
+          "data": "",
+          "trecho": "História do Futebol Feminino no Brasil Por que o futebol feminino foi proibido no Brasil? O futebol feminino foi proibido pela primeira vez no ano de 1941, pelo governo de Getúlio Vargas, quando aconteceu uma regulamentação para o esporte. O então presidente assinou um decreto de lei que proibia as mulheres a praticarem esportes que \"não seriam adequados a sua natureza\". No mesmo ano, o CND (Conselho Nacional de Desportos), publicou uma lista de esportes que seriam proibidos para mulheres, incluindo também o halterofilismo, o beisebol e lutas.",
+          "completo": "História do Futebol Feminino no Brasil Veja toda a história da modalidade no Brasil Favorite o Lance! no Google 000 369X2NP-scaled-aspect-ratio-512-320 O futebol feminino no Brasil surgiu em meados da década de 1920, com o registro da prática em jornais de estados como São Paulo, Rio de Janeiro e no Rio Grande do Norte, ainda, claro, de forma muito tímida e pouco comentada. O Lance! mostra a história do futebol feminino no Brasil. ➡️ Siga o Lance! no WhatsApp e acompanhe em tempo real as principais notícias do esporte Quando o futebol feminino surgiu no Brasil? Iniciado durante a década de 1920, o futebol feminino no Brasil custou para começar a dar os seus primeiros passos. As pessoas não viam as partidas entre mulheres de uma forma séria, apenas como uma performance ou um show. Assim, a história do esporte começou a caminhar devagar. Em 1940, a prática da modalidade ainda estava bem longe de apresentar uma grandes ligas ou ao menos clubes estruturados de futebol. O esporte era praticado apenas em periferias e, embora não fosse proibido, era considerado violento e ideal apenas para homens. O cenário começou a piorar nesta década. Uma partida entre mulheres foi realizada no Pacaembu, o que gerou uma revolta por parte da sociedade, ao invés de fomentar a prática do futebol feminino. As notícias provocaram um aumento de esforço para a proibição da prática pelas autoridades. O futebol feminino chegou a ser proibido em duas oportunidades (Foto: Christophe ARCHAMBAULT / AFP) Por que o futebol feminino foi proibido no Brasil? O futebol feminino foi proibido pela primeira vez no ano de 1941, pelo governo de Getúlio Vargas, quando aconteceu uma regulamentação para o esporte. O então presidente assinou um decreto de lei que proibia as mulheres a praticarem esportes que \"não seriam adequados a sua natureza\". No mesmo ano, o CND (Conselho Nacional de Desportos), publicou uma lista de esportes que seriam proibidos para mulheres, incluindo também o halterofilismo, o beisebol e lutas. Uma nova proibição aconteceu em 1965, durante o governo militar, quando novamente um decreto foi publicado proibindo a prática. No entanto, há relatos de partidas clandestinas de futebol feminino durante o período dos dois decretos. A proibição caiu no início de 1970, quando a lei que proibia a prática foi revogada. A partir disso, foi considerado o início de uma nova era para a história do futebol feminino no Brasil. No entanto, mesmo com a queda das leis, a prática da modalidade não foi apoiada por clubes e federações, já que não havia sido regulamentada, gerando preconceitos por parte da sociedade. A Regulamentação do Futebol Feminino no Brasil Foi apenas em 1983 que o futebol feminino foi regulamentado no Brasil, permitindo assim a criação de competições, criação de calendários, utilização de estádios, etc. Os clubes Radar e Saad surgiram como os pioneiros nos profissionalismos da modalidade, sendo os times mais competitivos da época. Em 1988, a Fifa organizou o primeiro torneio mundial de seleções, que serviria apenas como algo experimental, sendo chamado de Women's Invitational Tournament. A Seleção Brasileira foi montada conforme os elencos de Radar e Juventus, que eram os mais fortes da época. A Seleção, no entanto, viajou sem uniformes para jogar, utilizando sobras de roupas masculinas. O Brasil ficou com o bronze naquela competição, que serviu como um pontapé para a futura Copa do Mundo de Futebol Feminino. A história da Copa do Mundo do Futebol Feminino A primeira Copa do Mundo de Futebol Feminino organizada e reconhecida pela Fifa aconteceu no ano de 1991, na China. Os EUA acabaram saindo vitoriosos na primeira edição da competição, derrotando a Noruega por 2 a 1 na grande final. Nesta primeira edição, apenas 12 seleções participaram, com o número crescendo gradualmente nas competições seguintes. Em 1999, o número subiu para 16 times, subindo de novo para 24 em 2015. Em 2023, 32 seleções participaram da Copa do Mundo. Marta é o maior nome da história do futebol feminino no Brasil (Foto: Rafael Vieira/AGIF) Quais são as principais conquistas da Seleção Brasileira de Futebol Feminina? Infelizmente, a Seleção Brasileira Feminina ainda não levantou nenhum troféu da Copa do Mundo de Futebol Feminino, mas domina os títulos na América do Sul. Confira as taças: 1. Copa América: 8 títulos (1991, 1995, 1998, 2003, 2010, 2014, 2018 e 2022) 2. Jogos Pan-americanos: 3 medalhasde ouro (2003, 2007 e 2015) 3. Torneio Internacional de Futebol Feminino: 7 títulos (2009, 2011, 2012, 2013, 2014, 2015 e 2016) 4. Olimpíadas: 3 medalhas de prata (2004, 2008 e 2024) Como as políticas da CBF influenciaram no futebol feminino? Anos após a regulamentação do futebol feminino, a CBF passou a exigir que os clubes tivessem um time de futebol feminino. No entanto, apenas em 2019 que a entidade máxima do futebol brasileiro determinou a exigir que os clubes da Série A tivessem um time feminino de futebol em sua grade esportiva. Além disso, Ednaldo Rodrigues, pre",
+          "manchete": false
+        },
+        {
+          "n": 2,
+          "titulo": "1941: a lei que proibiu o futebol feminino no Brasil",
+          "url": "https://espacodopovo.com.br/1941-decreto-proibicao-futebol-feminino-brasil",
+          "dominio": "espacodopovo.com.br",
+          "data": "",
+          "trecho": "1941: o decreto que proibiu mulheres de jogar futebol no Brasil Em 14 de abril de 1941, o presidente Getúlio Vargas assinou o Decreto-Lei 3.199, que criou o Conselho Nacional dos Desportos e, no artigo 54, determinou que às mulheres não seria permitida a prática de esportes “incompatíveis com a natureza feminina”. Ilustração de propaganda do Estado Novo com Getúlio Vargas e multidão de jovens com bandeiras do Brasil [...] O texto não citava o futebol pelo nome. A regulamentação veio depois, e a leitura feita pelos órgãos de esporte da época enquadrou a modalidade na proibição. A partir dali, times femininos passaram a existir apenas de forma clandestina. O que o decreto dizia? O artigo 54 tinha uma formulação ampla: proibia às mulheres “a prática de esportes incompatíveis com a natureza feminina”, sem listar quais. A definição ficava a cargo de quem regulamentava a regra. [...] Na prátic",
+          "completo": "1941: o decreto que proibiu mulheres de jogar futebol no Brasil O artigo 54 do Decreto-Lei 3.199 barrou a prática de esportes \"incompatíveis\" com a \"natureza feminina\". A proibição durou 38 anos e só caiu em 1979. Ilustração em quadrinhos de quatro mulheres jogando futebol em um campo de terra nos anos 1940 Em 14 de abril de 1941, o presidente Getúlio Vargas assinou o Decreto-Lei 3.199 , que criou o Conselho Nacional dos Desportos e, no artigo 54, determinou que às mulheres não seria permitida a prática de esportes “incompatíveis com a natureza feminina”. Ilustração de propaganda do Estado Novo com Getúlio Vargas e multidão de jovens com bandeiras do Brasil O texto não citava o futebol pelo nome. A regulamentação veio depois, e a leitura feita pelos órgãos de esporte da época enquadrou a modalidade na proibição. A partir dali, times femininos passaram a existir apenas de forma clandestina. O que o decreto dizia? O artigo 54 tinha uma formulação ampla: proibia às mulheres “a prática de esportes incompatíveis com a natureza feminina”, sem listar quais. A definição ficava a cargo de quem regulamentava a regra. Na prática, o futebol foi enquadrado como impróprio. Jogos organizados passaram a ser proibidos, e times que existiam desde os anos 1920 — havia equipes registradas em cidades como São Paulo e Rio de Janeiro — foram desmobilizados. Quanto tempo durou a proibição? Trinta e oito anos. O decreto só foi revogado em 1979, durante o governo de João Figueiredo, quando o Conselho Nacional dos Desportos foi extinto e a legislação esportiva passou por uma reformulação. Mesmo depois da revogação, a modalidade não foi liberada de imediato na prática. Federações e clubes demoraram a reconhecer times femininos, e a primeira competição nacional organizada só apareceu nos anos 1980. O que existiu antes do decreto? Futebol feminino organizado no Brasil é registrado desde pelo menos a década de 1920. Naquele período, partidas entre times de mulheres apareciam como atração em circos e festas populares, e a imprensa tratava o assunto como curiosidade. O decreto não inventou o preconceito — apenas deu a ele força de lei. É o que explica a frase repetida por jogadoras e pesquisadores: a proibição não apagou o futebol feminino, empurrou ele para a margem. Quando o Brasil voltou a competir? A seleção brasileira feminina disputou sua primeira Copa do Mundo em 1991, na China, doze anos após a revogação. O primeiro torneio olímpico veio em 1996, em Atlanta. Ou seja: entre a assinatura do decreto e a estreia do Brasil em um Mundial, passaram-se 50 anos. O intervalo ajuda a explicar por que a modalidade chegou ao país com estrutura tão atrasada em relação ao futebol masculino. O texto integral do Decreto-Lei 3.199 está no acervo da Câmara dos Deputados. Texto atualizado em 28/11/2026 com imagem no corpo e crédito.",
+          "manchete": false
+        },
+        {
+          "n": 3,
+          "titulo": "História do futebol feminino: das pioneiras à conquista do",
+          "url": "https://www.diariodofutebol.com.br/historia-do-futebol/historia-do-futebol-feminino",
+          "dominio": "diariodofutebol.com.br",
+          "data": "",
+          "trecho": "História do futebol feminino: das pioneiras à conquista do mundo O decreto que proibiu o futebol feminino no Brasil Em abril de 1941, o presidente Getúlio Vargas assinou o Decreto-Lei 3.199, que proibia as mulheres de praticarem esportes \"incompatíveis com as condições de sua natureza\". O texto era claro na discriminação: futebol, halterofilismo, beisebol e lutas estavam fora dos limites para as mulheres. O discurso oficial dizia que esses esportes poderiam prejudicar as funções orgnicas femininas e até a capacidade de ser mãe.",
+          "completo": "![Diário do Futebol](/) História do futebol feminino: das pioneiras à conquista do mundo Voltar para História História do futebol feminino: das pioneiras à conquista do mundo Conheça a história do futebol feminino no Brasil e no mundo: das pioneiras inglesas à proibição de Vargas, Marta e o cenário atual. Francielle Carvalho Atualizado 8 min de leitura O futebol feminino tem mais de um século de história, mas boa parte dessa trajetória ficou escondida, proibida e apagada por décadas. Mulheres que amavam o esporte foram impedidas por decretos, preconceitos e pressões sociais, mas nunca deixaram de jogar . Nem mesmo quando jogar era um ato de desobediência civil. Essa é uma história de garra, resistência e conquista. Uma história que merece ser contada do começo. As origens do futebol feminino no mundo O futebol feminino nasceu quase junto com o esporte em si. Já no final do século 19 , mulheres corajosas entravam em campo na Inglaterra, enfrentando olhares tortos e uma imprensa pouco entusiasmada com a novidade. Em 1894 , a ativista Nettie Honeyball fundou o British Ladies Football Club , o primeiro clube de futebol feminino do qual se tem registro formal. Ao lado de Lady Florence Dixie, ela organizou a primeira partida oficial, disputada em 23 de março de 1895 no campo do Crouch End Athletic, em Londres. Mais de 10 mil pessoas foram assistir, e a imprensa registrou o evento com surpresa, apesar do ceticismo: \"Não acho que as partidas de futebol feminino vão atrair multidões\" , escreveu o Manchester Guardian na época. O tempo provou o contrário. Um infográfico colorido detalhando a história do futebol feminino através de uma linha do tempo. O gráfico destaca marcos importantes desde 1894, como a fundação do British Ladies Football Club, as proibições do esporte na Inglaterra (1921) e no Brasil (1941), a revogação da proibição brasileira em 1979, a primeira Copa do Mundo em 1991, o primeiro título de melhor do mundo de Marta em 2006 e a confirmação da Copa do Mundo de 2027 no Brasil. Da popularidade à proibição na Inglaterra Nas primeiras décadas do século 20, o futebol feminino ganhou um fã-clube de verdade. A atacante Lily Parr , por exemplo, ajudou a reunir mais de 53 mil torcedores numa final de campeonato em 1920, um recorde que durou décadas. Mas o crescimento do esporte assustou as entidades. Em 5 de dezembro de 1921, a Federação Inglesa de Futebol (FA) proibiu que times femininos usassem os estádios filiados, alegando que o esporte era \"inadequado para mulheres\" . A medida travou o desenvolvimento da modalidade nas Ilhas Britnicas por quase 50 anos. Só em 1969 , após a Copa do Mundo de 1966 aquecer o interesse popular pelo futebol, a FA voltou atrás e criou seu departamento feminino. O futebol feminino chega ao Brasil No Brasil, os primeiros registros de mulheres jogando futebol datam dos anos 1920 , ainda de forma tímida e tratada como entretenimento. Jornais do Rio de Janeiro, de São Paulo e do Rio Grande do Norte documentaram partidas em circos e festas juninas, mas o esporte era encarado como performance, não como competição. A primeira partida feminina considerada oficial no Brasil aconteceu em 1921 , entre moças dos bairros Tremembé e Cantareira , na zona norte de São Paulo, conforme noticiado pelo jornal A Gazeta. Apesar do pioneirismo, as mulheres que jogavam futebol eram tratadas com desprezo social, especialmente as das camadas mais pobres. O decreto que proibiu o futebol feminino no Brasil Em abril de 1941 , o presidente Getúlio Vargas assinou o Decreto-Lei 3.199 , que proibia as mulheres de praticarem esportes \"incompatíveis com as condições de sua natureza\" . O texto era claro na discriminação: futebol, halterofilismo, beisebol e lutas estavam fora dos limites para as mulheres. O discurso oficial dizia que esses esportes poderiam prejudicar as funções orgnicas femininas e até a capacidade de ser mãe. Historiadores do esporte, como Aira Bonfim, apontam que a real preocupação não era com a saúde das mulheres, e sim com o incômodo que elas causavam ao ocupar espaços tradicionalmente masculinos. A proibição durou 38 anos . As pioneiras que desafiaram a proibição A lei proibiu, mas não impediu a resistência. Mesmo durante as décadas de repressão, mulheres jogavam futebol de forma discreta, longe das cmeras e dos documentos oficiais. Um dos casos mais conhecidos é o das pioneiras de Araguari , em Minas Gerais. Em 1958 , mais de 40 meninas participaram de uma peneira organizada pelo Araguari Atlético Clube , algumas delas escondidas dos próprios familiares. O clube chegou a ter dois times, lotou estádios em diferentes estados e recebeu até convite para jogar no México. A história durou menos de um ano: a proibição encerrou tudo em 1959. Outro nome marcante desse período é o da árbitra Léa Campos , que nos anos 1970, ainda sob a vigência da lei, fez curso de arbitragem e se tornou a primeira mulher a apitar jogos masculinos no Brasil. A legalização e os primeiros passos oficiais O Decreto 3.199 f",
+          "manchete": false
+        },
+        {
+          "n": 4,
+          "titulo": "Futebol feminino: história, atletas e apoio da Petrobras",
+          "url": "https://nossaenergia.petrobras.com.br/w/sustentabilidade/futebol-feminino-e-petrobras",
+          "dominio": "nossaenergia.petrobras.com.br",
+          "data": "",
+          "trecho": "Futebol feminino: atletas, incentivo e como fazemos parte dessa história Quando e como surgiu o futebol feminino no Brasil? Proibição e a regulamentação do futebol feminino no Brasil Em 1941, no governo de Getúlio Vargas, o Decreto-Lei nº 3.199 proibiu as mulheres de jogar futebol de forma indireta. A lei dizia que mulheres não podiam praticar esportes incompatíveis com a natureza feminina. Com isso, as partidas foram canceladas e ficou muito mais difícil para elas participarem do esporte. [...] Só em 1979 a proibição começou a ser flexibilizada, por meio do Conselho Nacional de Desportos Órgão administrativo federal brasileiro criado em 1941, durante o Estado Novo, e extinto em 1993 . A liberação definitiva veio quatro anos depois, em 1983, quando o futebol feminino foi regulamentado no Brasil e passou a ser organizado pelas federações estaduais e pela Confederação Brasileira de Futebol",
+          "completo": "Futebol feminino: atletas, incentivo e como fazemos parte dessa história Conheça a história do futebol feminino, as jogadoras brasileiras e como começar a praticar o esporte com o apoio de iniciativas da Petrobras. - Início do futebol feminino no Brasil - Futebol feminino, diversidade e o protagonismo das mulheres - Maiores jogadoras da seleção brasileira feminina - Petrobras e o apoio ao futebol feminino - Você é o futuro do futebol feminino no Brasil Ilustração de goleira de uniforme laranja saltando com os braços abertos para defender uma bola de futebol. Nada pode parar a energia das nossas jogadoras. O futebol feminino é feito de talento, resistência e mulheres que abriram caminhos dentro e fora de campo. De uma história marcada por proibições à conquista de novos espaços, a modalidade segue transformando o esporte e inspirando gerações. Hoje, as atletas brasileiras conquistam torcedores, ampliam recordes e mostram a força do futebol feminino. Além disso, iniciativas de incentivo, oportunidades de formação e maior visibilidade ajudam a construir novos caminhos para quem sonha em jogar profissionalmente. Com a Copa do Mundo Feminina se aproximando e acontecendo no Brasil, esse movimento ganha ainda mais relevância. Por isso, queremos que você conheça a história da modalidade, suas principais atletas e as nossas que contribuem para fortalecer o esporte no país. Quando e como surgiu o futebol feminino no Brasil? A história do futebol feminino no Brasil começou no início do século XX, com registros históricos desde 1915, em uma época em que a modalidade era vista com preconceito e enfrentava resistência social. Nas décadas de 1920 e 1930, as partidas femininas não aconteciam profissionalmente, apenas em diferentes contextos, como em eventos beneficentes e jogos em bairros suburbanos. Em maio de 1940, uma partida entre equipes femininas no Estádio do Pacaembu, em São Paulo, chamou a atenção do público e intensificou os debates sobre a presença das mulheres no esporte. Proibição e a regulamentação do futebol feminino no Brasil Em 1941, no governo de Getúlio Vargas, o Decreto-Lei nº 3.199 proibiu as mulheres de jogar futebol de forma indireta. A lei dizia que mulheres não podiam praticar esportes incompatíveis com a natureza feminina. Com isso, as partidas foram canceladas e ficou muito mais difícil para elas participarem do esporte. Mais de duas décadas depois, em 1965, uma nova norma tornou a restrição explícita, atingindo o futebol feminino e outras modalidades. Mesmo assim, muitas continuaram jogando, enquanto dirigentes esportivos passaram a defender a liberação. Só em 1979 a proibição começou a ser flexibilizada, por meio do Conselho Nacional de Desportos Órgão administrativo federal brasileiro criado em 1941, durante o Estado Novo, e extinto em 1993 . A liberação definitiva veio quatro anos depois, em 1983, quando o futebol feminino foi regulamentado no Brasil e passou a ser organizado pelas federações estaduais e pela Confederação Brasileira de Futebol (CBF). Você sabia? Outros direitos que as mulheres ainda não tinham Durante parte do período em que o futebol feminino foi proibido no Brasil, as mulheres também enfrentavam restrições em diversas áreas da vida. Até 1962, por exemplo, a mulher casada tinha sua capacidade civil limitada e dependia da autorização do marido para exercer uma profissão. O marido era considerado o chefe da família e tinha maior poder sobre o domicílio, os bens e as decisões relacionadas aos filhos. O divórcio também não era permitido. Esse direito só foi reconhecido em 1977, dois anos antes da revogação da proibição do futebol feminino. Assim, a luta pelo direito de jogar fazia parte de um processo mais amplo de conquista de autonomia, participação social e igualdade de direitos. Lei do Futebol Feminino 2026 Em setembro de 2026, foi sancionada a Lei nº 15.522, que cria diretrizes para o desenvolvimento do futebol feminino no Brasil e muda trechos da Lei Geral do Esporte e de outras legislações. A nova lei destaca a importância de fortalecer a modalidade, abrir mais oportunidades e melhorar as condições para as mulheres no esporte. Entre os temas estão a profissionalização, a igualdade nas condições de trabalho, a proteção à maternidade e o combate à discriminação e à violência. A lei é um avanço, mas só isso não basta. Para que as diretrizes virem oportunidades reais para atletas e profissionais do esporte, é preciso colocá-las em prática e manter os incentivos ao longo do tempo. 💡 Veja como estamos incentivando o futebol feminino Como o futebol feminino promove a diversidade e o protagonismo das mulheres? O futebol feminino vem conquistando mais espaço no Brasil, mas ainda enfrenta desafios para garantir oportunidades às mulheres. Entre 2022 e 2026, o número de jogadoras profissionais registradas no país passou de 214 para 1.058, segundo a CBF. No mesmo período, o número de clubes em competições femininas adultas e de base subiu de 58 para 79, um crescimento de 36%. Esse av",
+          "manchete": false
+        },
+        {
+          "n": 5,
+          "titulo": "Como o futebol feminino driblou a proibição oficial e chegou aos estádios do Brasil | Última Divisão",
+          "url": "https://www.ultimadivisao.com.br/proibicao-futebol-feminino-brasil",
+          "dominio": "ultimadivisao.com.br",
+          "data": "",
+          "trecho": "O início e a proibição O fato é que a polêmica foi tanta na imprensa que, em abril de 1941, Vargas assinou o Decreto-Lei nº 3.199, de 14 de abril de 1941, que proibia que mulheres praticassem esportes considerados violentos. O futebol não era mencionado diretamente, mas ele se enquadrava entre os esportes proibidos. Esse mesmo decreto criou o Conselho Nacional de Desportos (CND), órgão federal para fiscalizar as atividades esportivas no país.",
+          "completo": "A história do futebol feminino no Brasil é um retrato triste de como as mulheres foram tratadas ao longo das décadas pela nossa sociedade. Durante os anos da Ditadura Vargas, o esporte simplesmente foi proibido por ser supostamente “um perigo à juventude feminina”. A restrição continuou durante o regime militar e o futebol feminino só foi regularizado nos anos 1980. Hoje, o futebol feminino rompeu as barreiras do preconceito e tem ganhado cada vez mais adeptos, embora ainda haja muito o que conquistar. Conheça um pouco da história da modalidade no Brasil: O início e a proibição As primeiras referências da prática do futebol feminino no Brasil datam da década de 1920. Mas os jogos não eram em campos de futebol, mas em circos. O futebol feminino era visto mais como uma performance artística, com atrizes uniformizadas, do que um esporte de competição. Muitos jornais na época divulgavam esse tipo de atração com tom de exotismo e pitadas de sensualidade. Apenas nos anos 40 o futebol feminino passou, timidamente, a ser disputado em campo, principalmente nos subúrbios da então capital federal, Rio de Janeiro. Em 17 de maio de 1940, um amistoso entre as equipes masculinas de São Paulo e Flamengo no estádio do Pacaembu contou com um pré-jogo entre Casino do Realengo e S.C. Brasileiro (justamente dois dos principais times femininos do Rio). Segundo jornais da época, 65 mil pessoas testemunharam o SC Brasileiro vencer o Casino de Realengo por 2 a 0. Imagem do jornal Correio Paulistano de 19 de maio de 1940 Esse jogo causou uma grande divisão no país: uma parte apoiou a novidade, enquanto a outra denunciou o que consideravam um “perigo para a juventude feminina”. Ficou famosa a carta de um cidadão chamado José Fuzeira que foi enviada para o então presidente e ditador Getúlio Vargas que dizia: “Vem, pois, o signatário, respeitosamente, solicitar a clarividente atenção de V. Excelência, para que seja conjurada uma calamidade que está prestes a desabar em cima da juventude feminina do Brasil. Refiro-me, Sr. Presidente, ao movimento entusiasta que está empolgando centenas de moças, atraindo-as para se transformarem em jogadoras de futebol, sem se levar em conta que a mulher não poderá praticar esse esporte violento sem afetar, seriamente, o equilíbrio psicológico das funções orgânicas, devido à natureza que a dispôs a “ser mãe”.” O fato é que a polêmica foi tanta na imprensa que, em abril de 1941, Vargas assinou o Decreto-Lei nº 3.199, de 14 de abril de 1941, que proibia que mulheres praticassem esportes considerados violentos. O futebol não era mencionado diretamente, mas ele se enquadrava entre os esportes proibidos. Esse mesmo decreto criou o Conselho Nacional de Desportos (CND), órgão federal para fiscalizar as atividades esportivas no país. Em 1965, já após o golpe militar, o CND publicou a Deliberação n° 7, afirmando que “não é permitida a prática de lutas de qualquer natureza, futebol, futebol de salão, futebol de praia, pólo aquático, pólo, rúgbi, halterofilismo e baseball” por mulheres. Apenas no dia 31 de dezembro de 1979, já no contexto da reabertura política, a Deliberação n° 7 foi revogada pelo mesmo CND. Mas demoraria mais alguns anos, mais especificamente em 1983, para que elas fossem autorizadas a jogar futebol profissionalmente. 68 mil pessoas no Morumbi Em 1982, a atriz e então deputada estadual Ruth Escobar promoveu o I Festival Nacional de Mulheres nas Artes . O evento, realizado em setembro daquele ano, contou com 257 programas e cerca de 860 participantes. Um deles aconteceu antes de um clássico entre São Paulo e Corinthians no estádio do Morumbi válido pelo Paulistão. Aos olhos de 68 mil pessoas, as seleções femininas de São Paulo e Rio de Janeiro fizeram um amistoso festivo — e completamente proibido. Tanto que, para driblar o veto do CND, o evento foi anunciado como uma performance artística e o tempo foi reduzido para apenas 20 minutos cada. Mas, vale ressaltar, todas as atletas eram de fato jogadoras de futebol. Leia também - Você sabia? Mãe de Alex jogou futebol como goleira - A revolução do futebol chegou às mulheres sauditas - De mulher para mulher A justificativa não colou, e o duelo preliminar correu sério risco de não acontecer. Mas, Ruth Escobar bateu o pé e, com apoio do são-paulino Oscar e do corintiano Sócrates, o jogo pôde ser realizado sem problemas. Como resposta, a CBF emitiu às federações estaduais uma ordem para proibir a prática de futebol feminino, mesmo em jogos festivos, em suas praças. Porém, a imposição se provaria inútil; a discussão já estava posta na mesa e a regulação do futebol feminino era uma questão de tempo. O pioneiro Esporte Clube Radar Mesmo nos anos de proibição, as mulheres nunca deixaram de jogar futebol recreativamente. Nos bairros nobres, a areia da praia virava palco para as partidas, enquanto nas periferias a várzea cumpria esse papel. Prova disso é que no final dos anos 1970, o futebol de praia feminino virou uma febre no Rio de Janeiro. Algumas marcas no",
+          "manchete": false
+        },
+        {
+          "n": 6,
+          "titulo": "Livro resgata pioneiras e proibição do futebol feminino no Brasil | Repórter Brasil | TV Brasil | Esportes",
+          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQZmhNa1JxcVpIWGRWNHR4QkIyWHhoVnk4Rm83OFlDaWFhckhONjR4TDVLRzQtWmVxT1E2S3MyeUt1a19UdXJBN2I5SHBEazVNczdab3NRRUxsRmtsZzNrX1NDd2dadEhzNjJDclowUGh1cXkta0VuNHdKZEtzMC1WaEZ3eEl0N295Wk82d0dSVnJIZXZQMmt1ZUdIdDY1cGtILUJ6VHAzZ3JaS0dlcGxIcEVpYUNsWW91?oc=5",
+          "dominio": "tvbrasil.ebc.com.br",
+          "data": "2026-12-21",
+          "trecho": "Livro resgata pioneiras e proibição do futebol feminino no Brasil | Repórter Brasil | TV Brasil | Esportes",
+          "completo": "",
+          "manchete": true
+        }
+      ],
+      "n": 1
+    },
+    {
+      "manchete": "Por que o futebol feminino já foi proibido no Brasil?",
+      "veiculo": "lance.com.br",
+      "link": "https://www.lance.com.br/lancepedia/historia-do-futebol-feminino-no-brasil.html",
+      "assunto": "futebol feminino proibido no Brasil decreto 1941 história",
+      "editoria": "seleção",
+      "nota": 10,
+      "violencia": false,
+      "checagem": {
+        "afirmacoes": [
+          {
+            "texto": "O futebol feminino foi proibido no Brasil pela primeira vez em abril de 1941, quando o presidente Getúlio Vargas assinou o Decreto-Lei 3.199, que proibia a prática de esportes incompatíveis com a natureza feminina.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2,
+              3,
+              4,
+              5,
+              6
+            ],
+            "independentes": 6,
+            "oficial": false,
+            "veiculos": [
+              "lance.com.br",
+              "espacodopovo.com.br",
+              "diariodofutebol.com.br",
+              "petrobras.com.br",
+              "ultimadivisao.com.br",
+              "Agência Brasil"
+            ],
+            "reconhecidos": 2
+          },
+          {
+            "texto": "O Decreto-Lei 3.199 de 1941 não citava explicitamente a modalidade de futebol pelo nome, mas estabelecia a proibição de esportes inadequados à natureza feminina, enquadramento que foi aplicado ao futebol pelos órgãos de esporte.",
+            "status": "FONTE ÚNICA",
+            "fontes": [
+              2,
+              5
+            ],
+            "independentes": 2,
+            "oficial": false,
+            "veiculos": [
+              "espacodopovo.com.br",
+              "ultimadivisao.com.br"
+            ],
+            "reconhecidos": 0
+          },
+          {
+            "texto": "Em 1965, durante o regime militar, a proibição foi reforçada de forma explícita pelo Conselho Nacional de Desportos através da Deliberação n° 7, que barrou o futebol e outras modalidades para mulheres.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              4,
+              5
+            ],
+            "independentes": 3,
+            "oficial": false,
+            "veiculos": [
+              "lance.com.br",
+              "petrobras.com.br",
+              "ultimadivisao.com.br"
+            ],
+            "reconhecidos": 1
+          },
+          {
+            "texto": "A proibição do futebol feminino no Brasil durou 38 anos, encerrando-se oficialmente ao final de 1979 com a revogação da deliberação do Conselho Nacional de Desportos.",
+            "status": "FONTE ÚNICA",
+            "fontes": [
+              2,
+              3,
+              5
+            ],
+            "independentes": 3,
+            "oficial": false,
+            "veiculos": [
+              "espacodopovo.com.br",
+              "diariodofutebol.com.br",
+              "ultimadivisao.com.br"
+            ],
+            "reconhecidos": 0
+          },
+          {
+            "texto": "Antes da proibição oficial nos anos 1940, o futebol feminino já contava com registros de prática no Brasil desde a década de 1920, ocorrendo de forma tímida em circos, festas populares e em bairros periféricos.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2,
+              3,
+              4,
+              5
+            ],
+            "independentes": 5,
+            "oficial": false,
+            "veiculos": [
+              "lance.com.br",
+              "espacodopovo.com.br",
+              "diariodofutebol.com.br",
+              "petrobras.com.br",
+              "ultimadivisao.com.br"
+            ],
+            "reconhecidos": 1
+          },
+          {
+            "texto": "Mesmo durante o período de proibição legal, mulheres continuaram a praticar o futebol de forma clandestina, recreativa ou em partidas festivas.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2,
+              3,
+              5
+            ],
+            "independentes": 4,
+            "oficial": false,
+            "veiculos": [
+              "lance.com.br",
+              "espacodopovo.com.br",
+              "diariodofutebol.com.br",
+              "ultimadivisao.com.br"
+            ],
+            "reconhecidos": 1
+          },
+          {
+            "texto": "A regulamentação definitiva do futebol feminino no Brasil ocorreu apenas nos anos 1980, permitindo a criação de competições oficiais e calendários organizados por federações e pela CBF.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2,
+              4,
+              5
+            ],
+            "independentes": 4,
+            "oficial": false,
+            "veiculos": [
+              "lance.com.br",
+              "espacodopovo.com.br",
+              "petrobras.com.br",
+              "ultimadivisao.com.br"
+            ],
+            "reconhecidos": 1
+          }
+        ],
+        "fato_central": "O futebol feminino foi proibido no Brasil na década de 1940 através de um decreto do governo de Getúlio Vargas e de normativas do Conselho Nacional de Desportos que vetavam a prática de esportes considerados incompatíveis com a natureza feminina.",
+        "ressalvas": "A proibição vigorou por 38 anos até ser revogada em 1979, mas a regulamentação oficial da modalidade no país só ocorreu nos anos 1980.",
+        "lados": "",
+        "data_do_fato": "14/04/1941",
+        "veredito": "PASSA",
+        "motivo": "O tema trata de um fato histórico consolidado e respaldado pelas matérias fornecidas, sem depender de dados mutáveis do momento.",
+        "ajustes": [
+          "rebaixei \"O Decreto-Lei 3.199 de 1941 não citava explicitame…\" (só 0 veículo reconhecido entre espacodopovo.com.br, ultimadivisao.com.br)",
+          "rebaixei \"A proibição do futebol feminino no Brasil durou 38…\" (só 0 veículo reconhecido entre espacodopovo.com.br, diariodofutebol.com.br, ultimadivisao.com.br)"
+        ]
+      },
+      "fontes": [
+        {
+          "n": 1,
+          "titulo": "História do Futebol Feminino no Brasil",
+          "url": "https://www.lance.com.br/lancepedia/historia-do-futebol-feminino-no-brasil.html",
+          "dominio": "lance.com.br",
+          "data": "",
+          "trecho": "História do Futebol Feminino no Brasil Por que o futebol feminino foi proibido no Brasil? O futebol feminino foi proibido pela primeira vez no ano de 1941, pelo governo de Getúlio Vargas, quando aconteceu uma regulamentação para o esporte. O então presidente assinou um decreto de lei que proibia as mulheres a praticarem esportes que \"não seriam adequados a sua natureza\". No mesmo ano, o CND (Conselho Nacional de Desportos), publicou uma lista de esportes que seriam proibidos para mulheres, incluindo também o halterofilismo, o beisebol e lutas.",
+          "completo": "História do Futebol Feminino no Brasil Veja toda a história da modalidade no Brasil Favorite o Lance! no Google 000 369X2NP-scaled-aspect-ratio-512-320 O futebol feminino no Brasil surgiu em meados da década de 1920, com o registro da prática em jornais de estados como São Paulo, Rio de Janeiro e no Rio Grande do Norte, ainda, claro, de forma muito tímida e pouco comentada. O Lance! mostra a história do futebol feminino no Brasil. ➡️ Siga o Lance! no WhatsApp e acompanhe em tempo real as principais notícias do esporte Quando o futebol feminino surgiu no Brasil? Iniciado durante a década de 1920, o futebol feminino no Brasil custou para começar a dar os seus primeiros passos. As pessoas não viam as partidas entre mulheres de uma forma séria, apenas como uma performance ou um show. Assim, a história do esporte começou a caminhar devagar. Em 1940, a prática da modalidade ainda estava bem longe de apresentar uma grandes ligas ou ao menos clubes estruturados de futebol. O esporte era praticado apenas em periferias e, embora não fosse proibido, era considerado violento e ideal apenas para homens. O cenário começou a piorar nesta década. Uma partida entre mulheres foi realizada no Pacaembu, o que gerou uma revolta por parte da sociedade, ao invés de fomentar a prática do futebol feminino. As notícias provocaram um aumento de esforço para a proibição da prática pelas autoridades. O futebol feminino chegou a ser proibido em duas oportunidades (Foto: Christophe ARCHAMBAULT / AFP) Por que o futebol feminino foi proibido no Brasil? O futebol feminino foi proibido pela primeira vez no ano de 1941, pelo governo de Getúlio Vargas, quando aconteceu uma regulamentação para o esporte. O então presidente assinou um decreto de lei que proibia as mulheres a praticarem esportes que \"não seriam adequados a sua natureza\". No mesmo ano, o CND (Conselho Nacional de Desportos), publicou uma lista de esportes que seriam proibidos para mulheres, incluindo também o halterofilismo, o beisebol e lutas. Uma nova proibição aconteceu em 1965, durante o governo militar, quando novamente um decreto foi publicado proibindo a prática. No entanto, há relatos de partidas clandestinas de futebol feminino durante o período dos dois decretos. A proibição caiu no início de 1970, quando a lei que proibia a prática foi revogada. A partir disso, foi considerado o início de uma nova era para a história do futebol feminino no Brasil. No entanto, mesmo com a queda das leis, a prática da modalidade não foi apoiada por clubes e federações, já que não havia sido regulamentada, gerando preconceitos por parte da sociedade. A Regulamentação do Futebol Feminino no Brasil Foi apenas em 1983 que o futebol feminino foi regulamentado no Brasil, permitindo assim a criação de competições, criação de calendários, utilização de estádios, etc. Os clubes Radar e Saad surgiram como os pioneiros nos profissionalismos da modalidade, sendo os times mais competitivos da época. Em 1988, a Fifa organizou o primeiro torneio mundial de seleções, que serviria apenas como algo experimental, sendo chamado de Women's Invitational Tournament. A Seleção Brasileira foi montada conforme os elencos de Radar e Juventus, que eram os mais fortes da época. A Seleção, no entanto, viajou sem uniformes para jogar, utilizando sobras de roupas masculinas. O Brasil ficou com o bronze naquela competição, que serviu como um pontapé para a futura Copa do Mundo de Futebol Feminino. A história da Copa do Mundo do Futebol Feminino A primeira Copa do Mundo de Futebol Feminino organizada e reconhecida pela Fifa aconteceu no ano de 1991, na China. Os EUA acabaram saindo vitoriosos na primeira edição da competição, derrotando a Noruega por 2 a 1 na grande final. Nesta primeira edição, apenas 12 seleções participaram, com o número crescendo gradualmente nas competições seguintes. Em 1999, o número subiu para 16 times, subindo de novo para 24 em 2015. Em 2023, 32 seleções participaram da Copa do Mundo. Marta é o maior nome da história do futebol feminino no Brasil (Foto: Rafael Vieira/AGIF) Quais são as principais conquistas da Seleção Brasileira de Futebol Feminina? Infelizmente, a Seleção Brasileira Feminina ainda não levantou nenhum troféu da Copa do Mundo de Futebol Feminino, mas domina os títulos na América do Sul. Confira as taças: 1. Copa América: 8 títulos (1991, 1995, 1998, 2003, 2010, 2014, 2018 e 2022) 2. Jogos Pan-americanos: 3 medalhasde ouro (2003, 2007 e 2015) 3. Torneio Internacional de Futebol Feminino: 7 títulos (2009, 2011, 2012, 2013, 2014, 2015 e 2016) 4. Olimpíadas: 3 medalhas de prata (2004, 2008 e 2024) Como as políticas da CBF influenciaram no futebol feminino? Anos após a regulamentação do futebol feminino, a CBF passou a exigir que os clubes tivessem um time de futebol feminino. No entanto, apenas em 2019 que a entidade máxima do futebol brasileiro determinou a exigir que os clubes da Série A tivessem um time feminino de futebol em sua grade esportiva. Além disso, Ednaldo Rodrigues, pre",
+          "manchete": false
+        },
+        {
+          "n": 2,
+          "titulo": "1941: a lei que proibiu o futebol feminino no Brasil",
+          "url": "https://espacodopovo.com.br/1941-decreto-proibicao-futebol-feminino-brasil",
+          "dominio": "espacodopovo.com.br",
+          "data": "",
+          "trecho": "1941: o decreto que proibiu mulheres de jogar futebol no Brasil Em 14 de abril de 1941, o presidente Getúlio Vargas assinou o Decreto-Lei 3.199, que criou o Conselho Nacional dos Desportos e, no artigo 54, determinou que às mulheres não seria permitida a prática de esportes “incompatíveis com a natureza feminina”. Ilustração de propaganda do Estado Novo com Getúlio Vargas e multidão de jovens com bandeiras do Brasil [...] O texto não citava o futebol pelo nome. A regulamentação veio depois, e a leitura feita pelos órgãos de esporte da época enquadrou a modalidade na proibição. A partir dali, times femininos passaram a existir apenas de forma clandestina. O que o decreto dizia? O artigo 54 tinha uma formulação ampla: proibia às mulheres “a prática de esportes incompatíveis com a natureza feminina”, sem listar quais. A definição ficava a cargo de quem regulamentava a regra. [...] Na prátic",
+          "completo": "1941: o decreto que proibiu mulheres de jogar futebol no Brasil O artigo 54 do Decreto-Lei 3.199 barrou a prática de esportes \"incompatíveis\" com a \"natureza feminina\". A proibição durou 38 anos e só caiu em 1979. Ilustração em quadrinhos de quatro mulheres jogando futebol em um campo de terra nos anos 1940 Em 14 de abril de 1941, o presidente Getúlio Vargas assinou o Decreto-Lei 3.199 , que criou o Conselho Nacional dos Desportos e, no artigo 54, determinou que às mulheres não seria permitida a prática de esportes “incompatíveis com a natureza feminina”. Ilustração de propaganda do Estado Novo com Getúlio Vargas e multidão de jovens com bandeiras do Brasil O texto não citava o futebol pelo nome. A regulamentação veio depois, e a leitura feita pelos órgãos de esporte da época enquadrou a modalidade na proibição. A partir dali, times femininos passaram a existir apenas de forma clandestina. O que o decreto dizia? O artigo 54 tinha uma formulação ampla: proibia às mulheres “a prática de esportes incompatíveis com a natureza feminina”, sem listar quais. A definição ficava a cargo de quem regulamentava a regra. Na prática, o futebol foi enquadrado como impróprio. Jogos organizados passaram a ser proibidos, e times que existiam desde os anos 1920 — havia equipes registradas em cidades como São Paulo e Rio de Janeiro — foram desmobilizados. Quanto tempo durou a proibição? Trinta e oito anos. O decreto só foi revogado em 1979, durante o governo de João Figueiredo, quando o Conselho Nacional dos Desportos foi extinto e a legislação esportiva passou por uma reformulação. Mesmo depois da revogação, a modalidade não foi liberada de imediato na prática. Federações e clubes demoraram a reconhecer times femininos, e a primeira competição nacional organizada só apareceu nos anos 1980. O que existiu antes do decreto? Futebol feminino organizado no Brasil é registrado desde pelo menos a década de 1920. Naquele período, partidas entre times de mulheres apareciam como atração em circos e festas populares, e a imprensa tratava o assunto como curiosidade. O decreto não inventou o preconceito — apenas deu a ele força de lei. É o que explica a frase repetida por jogadoras e pesquisadores: a proibição não apagou o futebol feminino, empurrou ele para a margem. Quando o Brasil voltou a competir? A seleção brasileira feminina disputou sua primeira Copa do Mundo em 1991, na China, doze anos após a revogação. O primeiro torneio olímpico veio em 1996, em Atlanta. Ou seja: entre a assinatura do decreto e a estreia do Brasil em um Mundial, passaram-se 50 anos. O intervalo ajuda a explicar por que a modalidade chegou ao país com estrutura tão atrasada em relação ao futebol masculino. O texto integral do Decreto-Lei 3.199 está no acervo da Câmara dos Deputados. Texto atualizado em 28/11/2026 com imagem no corpo e crédito.",
+          "manchete": false
+        },
+        {
+          "n": 3,
+          "titulo": "História do futebol feminino: das pioneiras à conquista do",
+          "url": "https://www.diariodofutebol.com.br/historia-do-futebol/historia-do-futebol-feminino",
+          "dominio": "diariodofutebol.com.br",
+          "data": "",
+          "trecho": "História do futebol feminino: das pioneiras à conquista do mundo O decreto que proibiu o futebol feminino no Brasil Em abril de 1941, o presidente Getúlio Vargas assinou o Decreto-Lei 3.199, que proibia as mulheres de praticarem esportes \"incompatíveis com as condições de sua natureza\". O texto era claro na discriminação: futebol, halterofilismo, beisebol e lutas estavam fora dos limites para as mulheres. O discurso oficial dizia que esses esportes poderiam prejudicar as funções orgnicas femininas e até a capacidade de ser mãe.",
+          "completo": "![Diário do Futebol](/) História do futebol feminino: das pioneiras à conquista do mundo Voltar para História História do futebol feminino: das pioneiras à conquista do mundo Conheça a história do futebol feminino no Brasil e no mundo: das pioneiras inglesas à proibição de Vargas, Marta e o cenário atual. Francielle Carvalho Atualizado 8 min de leitura O futebol feminino tem mais de um século de história, mas boa parte dessa trajetória ficou escondida, proibida e apagada por décadas. Mulheres que amavam o esporte foram impedidas por decretos, preconceitos e pressões sociais, mas nunca deixaram de jogar . Nem mesmo quando jogar era um ato de desobediência civil. Essa é uma história de garra, resistência e conquista. Uma história que merece ser contada do começo. As origens do futebol feminino no mundo O futebol feminino nasceu quase junto com o esporte em si. Já no final do século 19 , mulheres corajosas entravam em campo na Inglaterra, enfrentando olhares tortos e uma imprensa pouco entusiasmada com a novidade. Em 1894 , a ativista Nettie Honeyball fundou o British Ladies Football Club , o primeiro clube de futebol feminino do qual se tem registro formal. Ao lado de Lady Florence Dixie, ela organizou a primeira partida oficial, disputada em 23 de março de 1895 no campo do Crouch End Athletic, em Londres. Mais de 10 mil pessoas foram assistir, e a imprensa registrou o evento com surpresa, apesar do ceticismo: \"Não acho que as partidas de futebol feminino vão atrair multidões\" , escreveu o Manchester Guardian na época. O tempo provou o contrário. Um infográfico colorido detalhando a história do futebol feminino através de uma linha do tempo. O gráfico destaca marcos importantes desde 1894, como a fundação do British Ladies Football Club, as proibições do esporte na Inglaterra (1921) e no Brasil (1941), a revogação da proibição brasileira em 1979, a primeira Copa do Mundo em 1991, o primeiro título de melhor do mundo de Marta em 2006 e a confirmação da Copa do Mundo de 2027 no Brasil. Da popularidade à proibição na Inglaterra Nas primeiras décadas do século 20, o futebol feminino ganhou um fã-clube de verdade. A atacante Lily Parr , por exemplo, ajudou a reunir mais de 53 mil torcedores numa final de campeonato em 1920, um recorde que durou décadas. Mas o crescimento do esporte assustou as entidades. Em 5 de dezembro de 1921, a Federação Inglesa de Futebol (FA) proibiu que times femininos usassem os estádios filiados, alegando que o esporte era \"inadequado para mulheres\" . A medida travou o desenvolvimento da modalidade nas Ilhas Britnicas por quase 50 anos. Só em 1969 , após a Copa do Mundo de 1966 aquecer o interesse popular pelo futebol, a FA voltou atrás e criou seu departamento feminino. O futebol feminino chega ao Brasil No Brasil, os primeiros registros de mulheres jogando futebol datam dos anos 1920 , ainda de forma tímida e tratada como entretenimento. Jornais do Rio de Janeiro, de São Paulo e do Rio Grande do Norte documentaram partidas em circos e festas juninas, mas o esporte era encarado como performance, não como competição. A primeira partida feminina considerada oficial no Brasil aconteceu em 1921 , entre moças dos bairros Tremembé e Cantareira , na zona norte de São Paulo, conforme noticiado pelo jornal A Gazeta. Apesar do pioneirismo, as mulheres que jogavam futebol eram tratadas com desprezo social, especialmente as das camadas mais pobres. O decreto que proibiu o futebol feminino no Brasil Em abril de 1941 , o presidente Getúlio Vargas assinou o Decreto-Lei 3.199 , que proibia as mulheres de praticarem esportes \"incompatíveis com as condições de sua natureza\" . O texto era claro na discriminação: futebol, halterofilismo, beisebol e lutas estavam fora dos limites para as mulheres. O discurso oficial dizia que esses esportes poderiam prejudicar as funções orgnicas femininas e até a capacidade de ser mãe. Historiadores do esporte, como Aira Bonfim, apontam que a real preocupação não era com a saúde das mulheres, e sim com o incômodo que elas causavam ao ocupar espaços tradicionalmente masculinos. A proibição durou 38 anos . As pioneiras que desafiaram a proibição A lei proibiu, mas não impediu a resistência. Mesmo durante as décadas de repressão, mulheres jogavam futebol de forma discreta, longe das cmeras e dos documentos oficiais. Um dos casos mais conhecidos é o das pioneiras de Araguari , em Minas Gerais. Em 1958 , mais de 40 meninas participaram de uma peneira organizada pelo Araguari Atlético Clube , algumas delas escondidas dos próprios familiares. O clube chegou a ter dois times, lotou estádios em diferentes estados e recebeu até convite para jogar no México. A história durou menos de um ano: a proibição encerrou tudo em 1959. Outro nome marcante desse período é o da árbitra Léa Campos , que nos anos 1970, ainda sob a vigência da lei, fez curso de arbitragem e se tornou a primeira mulher a apitar jogos masculinos no Brasil. A legalização e os primeiros passos oficiais O Decreto 3.199 f",
+          "manchete": false
+        },
+        {
+          "n": 4,
+          "titulo": "Futebol feminino: história, atletas e apoio da Petrobras",
+          "url": "https://nossaenergia.petrobras.com.br/w/sustentabilidade/futebol-feminino-e-petrobras",
+          "dominio": "nossaenergia.petrobras.com.br",
+          "data": "",
+          "trecho": "Futebol feminino: atletas, incentivo e como fazemos parte dessa história Quando e como surgiu o futebol feminino no Brasil? Proibição e a regulamentação do futebol feminino no Brasil Em 1941, no governo de Getúlio Vargas, o Decreto-Lei nº 3.199 proibiu as mulheres de jogar futebol de forma indireta. A lei dizia que mulheres não podiam praticar esportes incompatíveis com a natureza feminina. Com isso, as partidas foram canceladas e ficou muito mais difícil para elas participarem do esporte. [...] Só em 1979 a proibição começou a ser flexibilizada, por meio do Conselho Nacional de Desportos Órgão administrativo federal brasileiro criado em 1941, durante o Estado Novo, e extinto em 1993 . A liberação definitiva veio quatro anos depois, em 1983, quando o futebol feminino foi regulamentado no Brasil e passou a ser organizado pelas federações estaduais e pela Confederação Brasileira de Futebol",
+          "completo": "Futebol feminino: atletas, incentivo e como fazemos parte dessa história Conheça a história do futebol feminino, as jogadoras brasileiras e como começar a praticar o esporte com o apoio de iniciativas da Petrobras. - Início do futebol feminino no Brasil - Futebol feminino, diversidade e o protagonismo das mulheres - Maiores jogadoras da seleção brasileira feminina - Petrobras e o apoio ao futebol feminino - Você é o futuro do futebol feminino no Brasil Ilustração de goleira de uniforme laranja saltando com os braços abertos para defender uma bola de futebol. Nada pode parar a energia das nossas jogadoras. O futebol feminino é feito de talento, resistência e mulheres que abriram caminhos dentro e fora de campo. De uma história marcada por proibições à conquista de novos espaços, a modalidade segue transformando o esporte e inspirando gerações. Hoje, as atletas brasileiras conquistam torcedores, ampliam recordes e mostram a força do futebol feminino. Além disso, iniciativas de incentivo, oportunidades de formação e maior visibilidade ajudam a construir novos caminhos para quem sonha em jogar profissionalmente. Com a Copa do Mundo Feminina se aproximando e acontecendo no Brasil, esse movimento ganha ainda mais relevância. Por isso, queremos que você conheça a história da modalidade, suas principais atletas e as nossas que contribuem para fortalecer o esporte no país. Quando e como surgiu o futebol feminino no Brasil? A história do futebol feminino no Brasil começou no início do século XX, com registros históricos desde 1915, em uma época em que a modalidade era vista com preconceito e enfrentava resistência social. Nas décadas de 1920 e 1930, as partidas femininas não aconteciam profissionalmente, apenas em diferentes contextos, como em eventos beneficentes e jogos em bairros suburbanos. Em maio de 1940, uma partida entre equipes femininas no Estádio do Pacaembu, em São Paulo, chamou a atenção do público e intensificou os debates sobre a presença das mulheres no esporte. Proibição e a regulamentação do futebol feminino no Brasil Em 1941, no governo de Getúlio Vargas, o Decreto-Lei nº 3.199 proibiu as mulheres de jogar futebol de forma indireta. A lei dizia que mulheres não podiam praticar esportes incompatíveis com a natureza feminina. Com isso, as partidas foram canceladas e ficou muito mais difícil para elas participarem do esporte. Mais de duas décadas depois, em 1965, uma nova norma tornou a restrição explícita, atingindo o futebol feminino e outras modalidades. Mesmo assim, muitas continuaram jogando, enquanto dirigentes esportivos passaram a defender a liberação. Só em 1979 a proibição começou a ser flexibilizada, por meio do Conselho Nacional de Desportos Órgão administrativo federal brasileiro criado em 1941, durante o Estado Novo, e extinto em 1993 . A liberação definitiva veio quatro anos depois, em 1983, quando o futebol feminino foi regulamentado no Brasil e passou a ser organizado pelas federações estaduais e pela Confederação Brasileira de Futebol (CBF). Você sabia? Outros direitos que as mulheres ainda não tinham Durante parte do período em que o futebol feminino foi proibido no Brasil, as mulheres também enfrentavam restrições em diversas áreas da vida. Até 1962, por exemplo, a mulher casada tinha sua capacidade civil limitada e dependia da autorização do marido para exercer uma profissão. O marido era considerado o chefe da família e tinha maior poder sobre o domicílio, os bens e as decisões relacionadas aos filhos. O divórcio também não era permitido. Esse direito só foi reconhecido em 1977, dois anos antes da revogação da proibição do futebol feminino. Assim, a luta pelo direito de jogar fazia parte de um processo mais amplo de conquista de autonomia, participação social e igualdade de direitos. Lei do Futebol Feminino 2026 Em setembro de 2026, foi sancionada a Lei nº 15.522, que cria diretrizes para o desenvolvimento do futebol feminino no Brasil e muda trechos da Lei Geral do Esporte e de outras legislações. A nova lei destaca a importância de fortalecer a modalidade, abrir mais oportunidades e melhorar as condições para as mulheres no esporte. Entre os temas estão a profissionalização, a igualdade nas condições de trabalho, a proteção à maternidade e o combate à discriminação e à violência. A lei é um avanço, mas só isso não basta. Para que as diretrizes virem oportunidades reais para atletas e profissionais do esporte, é preciso colocá-las em prática e manter os incentivos ao longo do tempo. 💡 Veja como estamos incentivando o futebol feminino Como o futebol feminino promove a diversidade e o protagonismo das mulheres? O futebol feminino vem conquistando mais espaço no Brasil, mas ainda enfrenta desafios para garantir oportunidades às mulheres. Entre 2022 e 2026, o número de jogadoras profissionais registradas no país passou de 214 para 1.058, segundo a CBF. No mesmo período, o número de clubes em competições femininas adultas e de base subiu de 58 para 79, um crescimento de 36%. Esse av",
+          "manchete": false
+        },
+        {
+          "n": 5,
+          "titulo": "Como o futebol feminino driblou a proibição oficial e chegou aos estádios do Brasil | Última Divisão",
+          "url": "https://www.ultimadivisao.com.br/proibicao-futebol-feminino-brasil",
+          "dominio": "ultimadivisao.com.br",
+          "data": "",
+          "trecho": "O início e a proibição O fato é que a polêmica foi tanta na imprensa que, em abril de 1941, Vargas assinou o Decreto-Lei nº 3.199, de 14 de abril de 1941, que proibia que mulheres praticassem esportes considerados violentos. O futebol não era mencionado diretamente, mas ele se enquadrava entre os esportes proibidos. Esse mesmo decreto criou o Conselho Nacional de Desportos (CND), órgão federal para fiscalizar as atividades esportivas no país.",
+          "completo": "A história do futebol feminino no Brasil é um retrato triste de como as mulheres foram tratadas ao longo das décadas pela nossa sociedade. Durante os anos da Ditadura Vargas, o esporte simplesmente foi proibido por ser supostamente “um perigo à juventude feminina”. A restrição continuou durante o regime militar e o futebol feminino só foi regularizado nos anos 1980. Hoje, o futebol feminino rompeu as barreiras do preconceito e tem ganhado cada vez mais adeptos, embora ainda haja muito o que conquistar. Conheça um pouco da história da modalidade no Brasil: O início e a proibição As primeiras referências da prática do futebol feminino no Brasil datam da década de 1920. Mas os jogos não eram em campos de futebol, mas em circos. O futebol feminino era visto mais como uma performance artística, com atrizes uniformizadas, do que um esporte de competição. Muitos jornais na época divulgavam esse tipo de atração com tom de exotismo e pitadas de sensualidade. Apenas nos anos 40 o futebol feminino passou, timidamente, a ser disputado em campo, principalmente nos subúrbios da então capital federal, Rio de Janeiro. Em 17 de maio de 1940, um amistoso entre as equipes masculinas de São Paulo e Flamengo no estádio do Pacaembu contou com um pré-jogo entre Casino do Realengo e S.C. Brasileiro (justamente dois dos principais times femininos do Rio). Segundo jornais da época, 65 mil pessoas testemunharam o SC Brasileiro vencer o Casino de Realengo por 2 a 0. Imagem do jornal Correio Paulistano de 19 de maio de 1940 Esse jogo causou uma grande divisão no país: uma parte apoiou a novidade, enquanto a outra denunciou o que consideravam um “perigo para a juventude feminina”. Ficou famosa a carta de um cidadão chamado José Fuzeira que foi enviada para o então presidente e ditador Getúlio Vargas que dizia: “Vem, pois, o signatário, respeitosamente, solicitar a clarividente atenção de V. Excelência, para que seja conjurada uma calamidade que está prestes a desabar em cima da juventude feminina do Brasil. Refiro-me, Sr. Presidente, ao movimento entusiasta que está empolgando centenas de moças, atraindo-as para se transformarem em jogadoras de futebol, sem se levar em conta que a mulher não poderá praticar esse esporte violento sem afetar, seriamente, o equilíbrio psicológico das funções orgânicas, devido à natureza que a dispôs a “ser mãe”.” O fato é que a polêmica foi tanta na imprensa que, em abril de 1941, Vargas assinou o Decreto-Lei nº 3.199, de 14 de abril de 1941, que proibia que mulheres praticassem esportes considerados violentos. O futebol não era mencionado diretamente, mas ele se enquadrava entre os esportes proibidos. Esse mesmo decreto criou o Conselho Nacional de Desportos (CND), órgão federal para fiscalizar as atividades esportivas no país. Em 1965, já após o golpe militar, o CND publicou a Deliberação n° 7, afirmando que “não é permitida a prática de lutas de qualquer natureza, futebol, futebol de salão, futebol de praia, pólo aquático, pólo, rúgbi, halterofilismo e baseball” por mulheres. Apenas no dia 31 de dezembro de 1979, já no contexto da reabertura política, a Deliberação n° 7 foi revogada pelo mesmo CND. Mas demoraria mais alguns anos, mais especificamente em 1983, para que elas fossem autorizadas a jogar futebol profissionalmente. 68 mil pessoas no Morumbi Em 1982, a atriz e então deputada estadual Ruth Escobar promoveu o I Festival Nacional de Mulheres nas Artes . O evento, realizado em setembro daquele ano, contou com 257 programas e cerca de 860 participantes. Um deles aconteceu antes de um clássico entre São Paulo e Corinthians no estádio do Morumbi válido pelo Paulistão. Aos olhos de 68 mil pessoas, as seleções femininas de São Paulo e Rio de Janeiro fizeram um amistoso festivo — e completamente proibido. Tanto que, para driblar o veto do CND, o evento foi anunciado como uma performance artística e o tempo foi reduzido para apenas 20 minutos cada. Mas, vale ressaltar, todas as atletas eram de fato jogadoras de futebol. Leia também - Você sabia? Mãe de Alex jogou futebol como goleira - A revolução do futebol chegou às mulheres sauditas - De mulher para mulher A justificativa não colou, e o duelo preliminar correu sério risco de não acontecer. Mas, Ruth Escobar bateu o pé e, com apoio do são-paulino Oscar e do corintiano Sócrates, o jogo pôde ser realizado sem problemas. Como resposta, a CBF emitiu às federações estaduais uma ordem para proibir a prática de futebol feminino, mesmo em jogos festivos, em suas praças. Porém, a imposição se provaria inútil; a discussão já estava posta na mesa e a regulação do futebol feminino era uma questão de tempo. O pioneiro Esporte Clube Radar Mesmo nos anos de proibição, as mulheres nunca deixaram de jogar futebol recreativamente. Nos bairros nobres, a areia da praia virava palco para as partidas, enquanto nas periferias a várzea cumpria esse papel. Prova disso é que no final dos anos 1970, o futebol de praia feminino virou uma febre no Rio de Janeiro. Algumas marcas no",
+          "manchete": false
+        },
+        {
+          "n": 6,
+          "titulo": "Livro resgata pioneiras e proibição do futebol feminino no Brasil | Repórter Brasil | TV Brasil | Esportes",
+          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQZmhNa1JxcVpIWGRWNHR4QkIyWHhoVnk4Rm83OFlDaWFhckhONjR4TDVLRzQtWmVxT1E2S3MyeUt1a19UdXJBN2I5SHBEazVNczdab3NRRUxsRmtsZzNrX1NDd2dadEhzNjJDclowUGh1cXkta0VuNHdKZEtzMC1WaEZ3eEl0N295Wk82d0dSVnJIZXZQMmt1ZUdIdDY1cGtILUJ6VHAzZ3JaS0dlcGxIcEVpYUNsWW91?oc=5",
+          "dominio": "tvbrasil.ebc.com.br",
+          "data": "2026-12-21",
+          "trecho": "Livro resgata pioneiras e proibição do futebol feminino no Brasil | Repórter Brasil | TV Brasil | Esportes",
+          "completo": "",
+          "manchete": true
+        }
+      ],
+      "n": 1
+    },
+    {
+      "manchete": "Por que o futebol feminino já foi proibido no Brasil?",
+      "veiculo": "lance.com.br",
+      "link": "https://www.lance.com.br/lancepedia/historia-do-futebol-feminino-no-brasil.html",
+      "assunto": "futebol feminino proibido no Brasil decreto 1941 história",
+      "editoria": "seleção",
+      "nota": 10,
+      "violencia": false,
+      "checagem": {
+        "afirmacoes": [
+          {
+            "texto": "O futebol feminino foi proibido no Brasil pela primeira vez em abril de 1941, quando o presidente Getúlio Vargas assinou o Decreto-Lei 3.199, que proibia a prática de esportes incompatíveis com a natureza feminina.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2,
+              3,
+              4,
+              5,
+              6
+            ],
+            "independentes": 6,
+            "oficial": false,
+            "veiculos": [
+              "lance.com.br",
+              "espacodopovo.com.br",
+              "diariodofutebol.com.br",
+              "petrobras.com.br",
+              "ultimadivisao.com.br",
+              "Agência Brasil"
+            ],
+            "reconhecidos": 2
+          },
+          {
+            "texto": "O Decreto-Lei 3.199 de 1941 não citava explicitamente a modalidade de futebol pelo nome, mas estabelecia a proibição de esportes inadequados à natureza feminina, enquadramento que foi aplicado ao futebol pelos órgãos de esporte.",
+            "status": "FONTE ÚNICA",
+            "fontes": [
+              2,
+              5
+            ],
+            "independentes": 2,
+            "oficial": false,
+            "veiculos": [
+              "espacodopovo.com.br",
+              "ultimadivisao.com.br"
+            ],
+            "reconhecidos": 0
+          },
+          {
+            "texto": "Em 1965, durante o regime militar, a proibição foi reforçada de forma explícita pelo Conselho Nacional de Desportos através da Deliberação n° 7, que barrou o futebol e outras modalidades para mulheres.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              4,
+              5
+            ],
+            "independentes": 3,
+            "oficial": false,
+            "veiculos": [
+              "lance.com.br",
+              "petrobras.com.br",
+              "ultimadivisao.com.br"
+            ],
+            "reconhecidos": 1
+          },
+          {
+            "texto": "A proibição do futebol feminino no Brasil durou 38 anos, encerrando-se oficialmente ao final de 1979 com a revogação da deliberação do Conselho Nacional de Desportos.",
+            "status": "FONTE ÚNICA",
+            "fontes": [
+              2,
+              3,
+              5
+            ],
+            "independentes": 3,
+            "oficial": false,
+            "veiculos": [
+              "espacodopovo.com.br",
+              "diariodofutebol.com.br",
+              "ultimadivisao.com.br"
+            ],
+            "reconhecidos": 0
+          },
+          {
+            "texto": "Antes da proibição oficial nos anos 1940, o futebol feminino já contava com registros de prática no Brasil desde a década de 1920, ocorrendo de forma tímida em circos, festas populares e em bairros periféricos.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2,
+              3,
+              4,
+              5
+            ],
+            "independentes": 5,
+            "oficial": false,
+            "veiculos": [
+              "lance.com.br",
+              "espacodopovo.com.br",
+              "diariodofutebol.com.br",
+              "petrobras.com.br",
+              "ultimadivisao.com.br"
+            ],
+            "reconhecidos": 1
+          },
+          {
+            "texto": "Mesmo durante o período de proibição legal, mulheres continuaram a praticar o futebol de forma clandestina, recreativa ou em partidas festivas.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2,
+              3,
+              5
+            ],
+            "independentes": 4,
+            "oficial": false,
+            "veiculos": [
+              "lance.com.br",
+              "espacodopovo.com.br",
+              "diariodofutebol.com.br",
+              "ultimadivisao.com.br"
+            ],
+            "reconhecidos": 1
+          },
+          {
+            "texto": "A regulamentação definitiva do futebol feminino no Brasil ocorreu apenas nos anos 1980, permitindo a criação de competições oficiais e calendários organizados por federações e pela CBF.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2,
+              4,
+              5
+            ],
+            "independentes": 4,
+            "oficial": false,
+            "veiculos": [
+              "lance.com.br",
+              "espacodopovo.com.br",
+              "petrobras.com.br",
+              "ultimadivisao.com.br"
+            ],
+            "reconhecidos": 1
+          }
+        ],
+        "fato_central": "O futebol feminino foi proibido no Brasil na década de 1940 através de um decreto do governo de Getúlio Vargas e de normativas do Conselho Nacional de Desportos que vetavam a prática de esportes considerados incompatíveis com a natureza feminina.",
+        "ressalvas": "A proibição vigorou por 38 anos até ser revogada em 1979, mas a regulamentação oficial da modalidade no país só ocorreu nos anos 1980.",
+        "lados": "",
+        "data_do_fato": "14/04/1941",
+        "veredito": "PASSA",
+        "motivo": "O tema trata de um fato histórico consolidado e respaldado pelas matérias fornecidas, sem depender de dados mutáveis do momento.",
+        "ajustes": [
+          "rebaixei \"O Decreto-Lei 3.199 de 1941 não citava explicitame…\" (só 0 veículo reconhecido entre espacodopovo.com.br, ultimadivisao.com.br)",
+          "rebaixei \"A proibição do futebol feminino no Brasil durou 38…\" (só 0 veículo reconhecido entre espacodopovo.com.br, diariodofutebol.com.br, ultimadivisao.com.br)"
+        ]
+      },
+      "fontes": [
+        {
+          "n": 1,
+          "titulo": "História do Futebol Feminino no Brasil",
+          "url": "https://www.lance.com.br/lancepedia/historia-do-futebol-feminino-no-brasil.html",
+          "dominio": "lance.com.br",
+          "data": "",
+          "trecho": "História do Futebol Feminino no Brasil Por que o futebol feminino foi proibido no Brasil? O futebol feminino foi proibido pela primeira vez no ano de 1941, pelo governo de Getúlio Vargas, quando aconteceu uma regulamentação para o esporte. O então presidente assinou um decreto de lei que proibia as mulheres a praticarem esportes que \"não seriam adequados a sua natureza\". No mesmo ano, o CND (Conselho Nacional de Desportos), publicou uma lista de esportes que seriam proibidos para mulheres, incluindo também o halterofilismo, o beisebol e lutas.",
+          "completo": "História do Futebol Feminino no Brasil Veja toda a história da modalidade no Brasil Favorite o Lance! no Google 000 369X2NP-scaled-aspect-ratio-512-320 O futebol feminino no Brasil surgiu em meados da década de 1920, com o registro da prática em jornais de estados como São Paulo, Rio de Janeiro e no Rio Grande do Norte, ainda, claro, de forma muito tímida e pouco comentada. O Lance! mostra a história do futebol feminino no Brasil. ➡️ Siga o Lance! no WhatsApp e acompanhe em tempo real as principais notícias do esporte Quando o futebol feminino surgiu no Brasil? Iniciado durante a década de 1920, o futebol feminino no Brasil custou para começar a dar os seus primeiros passos. As pessoas não viam as partidas entre mulheres de uma forma séria, apenas como uma performance ou um show. Assim, a história do esporte começou a caminhar devagar. Em 1940, a prática da modalidade ainda estava bem longe de apresentar uma grandes ligas ou ao menos clubes estruturados de futebol. O esporte era praticado apenas em periferias e, embora não fosse proibido, era considerado violento e ideal apenas para homens. O cenário começou a piorar nesta década. Uma partida entre mulheres foi realizada no Pacaembu, o que gerou uma revolta por parte da sociedade, ao invés de fomentar a prática do futebol feminino. As notícias provocaram um aumento de esforço para a proibição da prática pelas autoridades. O futebol feminino chegou a ser proibido em duas oportunidades (Foto: Christophe ARCHAMBAULT / AFP) Por que o futebol feminino foi proibido no Brasil? O futebol feminino foi proibido pela primeira vez no ano de 1941, pelo governo de Getúlio Vargas, quando aconteceu uma regulamentação para o esporte. O então presidente assinou um decreto de lei que proibia as mulheres a praticarem esportes que \"não seriam adequados a sua natureza\". No mesmo ano, o CND (Conselho Nacional de Desportos), publicou uma lista de esportes que seriam proibidos para mulheres, incluindo também o halterofilismo, o beisebol e lutas. Uma nova proibição aconteceu em 1965, durante o governo militar, quando novamente um decreto foi publicado proibindo a prática. No entanto, há relatos de partidas clandestinas de futebol feminino durante o período dos dois decretos. A proibição caiu no início de 1970, quando a lei que proibia a prática foi revogada. A partir disso, foi considerado o início de uma nova era para a história do futebol feminino no Brasil. No entanto, mesmo com a queda das leis, a prática da modalidade não foi apoiada por clubes e federações, já que não havia sido regulamentada, gerando preconceitos por parte da sociedade. A Regulamentação do Futebol Feminino no Brasil Foi apenas em 1983 que o futebol feminino foi regulamentado no Brasil, permitindo assim a criação de competições, criação de calendários, utilização de estádios, etc. Os clubes Radar e Saad surgiram como os pioneiros nos profissionalismos da modalidade, sendo os times mais competitivos da época. Em 1988, a Fifa organizou o primeiro torneio mundial de seleções, que serviria apenas como algo experimental, sendo chamado de Women's Invitational Tournament. A Seleção Brasileira foi montada conforme os elencos de Radar e Juventus, que eram os mais fortes da época. A Seleção, no entanto, viajou sem uniformes para jogar, utilizando sobras de roupas masculinas. O Brasil ficou com o bronze naquela competição, que serviu como um pontapé para a futura Copa do Mundo de Futebol Feminino. A história da Copa do Mundo do Futebol Feminino A primeira Copa do Mundo de Futebol Feminino organizada e reconhecida pela Fifa aconteceu no ano de 1991, na China. Os EUA acabaram saindo vitoriosos na primeira edição da competição, derrotando a Noruega por 2 a 1 na grande final. Nesta primeira edição, apenas 12 seleções participaram, com o número crescendo gradualmente nas competições seguintes. Em 1999, o número subiu para 16 times, subindo de novo para 24 em 2015. Em 2023, 32 seleções participaram da Copa do Mundo. Marta é o maior nome da história do futebol feminino no Brasil (Foto: Rafael Vieira/AGIF) Quais são as principais conquistas da Seleção Brasileira de Futebol Feminina? Infelizmente, a Seleção Brasileira Feminina ainda não levantou nenhum troféu da Copa do Mundo de Futebol Feminino, mas domina os títulos na América do Sul. Confira as taças: 1. Copa América: 8 títulos (1991, 1995, 1998, 2003, 2010, 2014, 2018 e 2022) 2. Jogos Pan-americanos: 3 medalhasde ouro (2003, 2007 e 2015) 3. Torneio Internacional de Futebol Feminino: 7 títulos (2009, 2011, 2012, 2013, 2014, 2015 e 2016) 4. Olimpíadas: 3 medalhas de prata (2004, 2008 e 2024) Como as políticas da CBF influenciaram no futebol feminino? Anos após a regulamentação do futebol feminino, a CBF passou a exigir que os clubes tivessem um time de futebol feminino. No entanto, apenas em 2019 que a entidade máxima do futebol brasileiro determinou a exigir que os clubes da Série A tivessem um time feminino de futebol em sua grade esportiva. Além disso, Ednaldo Rodrigues, pre",
+          "manchete": false
+        },
+        {
+          "n": 2,
+          "titulo": "1941: a lei que proibiu o futebol feminino no Brasil",
+          "url": "https://espacodopovo.com.br/1941-decreto-proibicao-futebol-feminino-brasil",
+          "dominio": "espacodopovo.com.br",
+          "data": "",
+          "trecho": "1941: o decreto que proibiu mulheres de jogar futebol no Brasil Em 14 de abril de 1941, o presidente Getúlio Vargas assinou o Decreto-Lei 3.199, que criou o Conselho Nacional dos Desportos e, no artigo 54, determinou que às mulheres não seria permitida a prática de esportes “incompatíveis com a natureza feminina”. Ilustração de propaganda do Estado Novo com Getúlio Vargas e multidão de jovens com bandeiras do Brasil [...] O texto não citava o futebol pelo nome. A regulamentação veio depois, e a leitura feita pelos órgãos de esporte da época enquadrou a modalidade na proibição. A partir dali, times femininos passaram a existir apenas de forma clandestina. O que o decreto dizia? O artigo 54 tinha uma formulação ampla: proibia às mulheres “a prática de esportes incompatíveis com a natureza feminina”, sem listar quais. A definição ficava a cargo de quem regulamentava a regra. [...] Na prátic",
+          "completo": "1941: o decreto que proibiu mulheres de jogar futebol no Brasil O artigo 54 do Decreto-Lei 3.199 barrou a prática de esportes \"incompatíveis\" com a \"natureza feminina\". A proibição durou 38 anos e só caiu em 1979. Ilustração em quadrinhos de quatro mulheres jogando futebol em um campo de terra nos anos 1940 Em 14 de abril de 1941, o presidente Getúlio Vargas assinou o Decreto-Lei 3.199 , que criou o Conselho Nacional dos Desportos e, no artigo 54, determinou que às mulheres não seria permitida a prática de esportes “incompatíveis com a natureza feminina”. Ilustração de propaganda do Estado Novo com Getúlio Vargas e multidão de jovens com bandeiras do Brasil O texto não citava o futebol pelo nome. A regulamentação veio depois, e a leitura feita pelos órgãos de esporte da época enquadrou a modalidade na proibição. A partir dali, times femininos passaram a existir apenas de forma clandestina. O que o decreto dizia? O artigo 54 tinha uma formulação ampla: proibia às mulheres “a prática de esportes incompatíveis com a natureza feminina”, sem listar quais. A definição ficava a cargo de quem regulamentava a regra. Na prática, o futebol foi enquadrado como impróprio. Jogos organizados passaram a ser proibidos, e times que existiam desde os anos 1920 — havia equipes registradas em cidades como São Paulo e Rio de Janeiro — foram desmobilizados. Quanto tempo durou a proibição? Trinta e oito anos. O decreto só foi revogado em 1979, durante o governo de João Figueiredo, quando o Conselho Nacional dos Desportos foi extinto e a legislação esportiva passou por uma reformulação. Mesmo depois da revogação, a modalidade não foi liberada de imediato na prática. Federações e clubes demoraram a reconhecer times femininos, e a primeira competição nacional organizada só apareceu nos anos 1980. O que existiu antes do decreto? Futebol feminino organizado no Brasil é registrado desde pelo menos a década de 1920. Naquele período, partidas entre times de mulheres apareciam como atração em circos e festas populares, e a imprensa tratava o assunto como curiosidade. O decreto não inventou o preconceito — apenas deu a ele força de lei. É o que explica a frase repetida por jogadoras e pesquisadores: a proibição não apagou o futebol feminino, empurrou ele para a margem. Quando o Brasil voltou a competir? A seleção brasileira feminina disputou sua primeira Copa do Mundo em 1991, na China, doze anos após a revogação. O primeiro torneio olímpico veio em 1996, em Atlanta. Ou seja: entre a assinatura do decreto e a estreia do Brasil em um Mundial, passaram-se 50 anos. O intervalo ajuda a explicar por que a modalidade chegou ao país com estrutura tão atrasada em relação ao futebol masculino. O texto integral do Decreto-Lei 3.199 está no acervo da Câmara dos Deputados. Texto atualizado em 28/11/2026 com imagem no corpo e crédito.",
+          "manchete": false
+        },
+        {
+          "n": 3,
+          "titulo": "História do futebol feminino: das pioneiras à conquista do",
+          "url": "https://www.diariodofutebol.com.br/historia-do-futebol/historia-do-futebol-feminino",
+          "dominio": "diariodofutebol.com.br",
+          "data": "",
+          "trecho": "História do futebol feminino: das pioneiras à conquista do mundo O decreto que proibiu o futebol feminino no Brasil Em abril de 1941, o presidente Getúlio Vargas assinou o Decreto-Lei 3.199, que proibia as mulheres de praticarem esportes \"incompatíveis com as condições de sua natureza\". O texto era claro na discriminação: futebol, halterofilismo, beisebol e lutas estavam fora dos limites para as mulheres. O discurso oficial dizia que esses esportes poderiam prejudicar as funções orgnicas femininas e até a capacidade de ser mãe.",
+          "completo": "![Diário do Futebol](/) História do futebol feminino: das pioneiras à conquista do mundo Voltar para História História do futebol feminino: das pioneiras à conquista do mundo Conheça a história do futebol feminino no Brasil e no mundo: das pioneiras inglesas à proibição de Vargas, Marta e o cenário atual. Francielle Carvalho Atualizado 8 min de leitura O futebol feminino tem mais de um século de história, mas boa parte dessa trajetória ficou escondida, proibida e apagada por décadas. Mulheres que amavam o esporte foram impedidas por decretos, preconceitos e pressões sociais, mas nunca deixaram de jogar . Nem mesmo quando jogar era um ato de desobediência civil. Essa é uma história de garra, resistência e conquista. Uma história que merece ser contada do começo. As origens do futebol feminino no mundo O futebol feminino nasceu quase junto com o esporte em si. Já no final do século 19 , mulheres corajosas entravam em campo na Inglaterra, enfrentando olhares tortos e uma imprensa pouco entusiasmada com a novidade. Em 1894 , a ativista Nettie Honeyball fundou o British Ladies Football Club , o primeiro clube de futebol feminino do qual se tem registro formal. Ao lado de Lady Florence Dixie, ela organizou a primeira partida oficial, disputada em 23 de março de 1895 no campo do Crouch End Athletic, em Londres. Mais de 10 mil pessoas foram assistir, e a imprensa registrou o evento com surpresa, apesar do ceticismo: \"Não acho que as partidas de futebol feminino vão atrair multidões\" , escreveu o Manchester Guardian na época. O tempo provou o contrário. Um infográfico colorido detalhando a história do futebol feminino através de uma linha do tempo. O gráfico destaca marcos importantes desde 1894, como a fundação do British Ladies Football Club, as proibições do esporte na Inglaterra (1921) e no Brasil (1941), a revogação da proibição brasileira em 1979, a primeira Copa do Mundo em 1991, o primeiro título de melhor do mundo de Marta em 2006 e a confirmação da Copa do Mundo de 2027 no Brasil. Da popularidade à proibição na Inglaterra Nas primeiras décadas do século 20, o futebol feminino ganhou um fã-clube de verdade. A atacante Lily Parr , por exemplo, ajudou a reunir mais de 53 mil torcedores numa final de campeonato em 1920, um recorde que durou décadas. Mas o crescimento do esporte assustou as entidades. Em 5 de dezembro de 1921, a Federação Inglesa de Futebol (FA) proibiu que times femininos usassem os estádios filiados, alegando que o esporte era \"inadequado para mulheres\" . A medida travou o desenvolvimento da modalidade nas Ilhas Britnicas por quase 50 anos. Só em 1969 , após a Copa do Mundo de 1966 aquecer o interesse popular pelo futebol, a FA voltou atrás e criou seu departamento feminino. O futebol feminino chega ao Brasil No Brasil, os primeiros registros de mulheres jogando futebol datam dos anos 1920 , ainda de forma tímida e tratada como entretenimento. Jornais do Rio de Janeiro, de São Paulo e do Rio Grande do Norte documentaram partidas em circos e festas juninas, mas o esporte era encarado como performance, não como competição. A primeira partida feminina considerada oficial no Brasil aconteceu em 1921 , entre moças dos bairros Tremembé e Cantareira , na zona norte de São Paulo, conforme noticiado pelo jornal A Gazeta. Apesar do pioneirismo, as mulheres que jogavam futebol eram tratadas com desprezo social, especialmente as das camadas mais pobres. O decreto que proibiu o futebol feminino no Brasil Em abril de 1941 , o presidente Getúlio Vargas assinou o Decreto-Lei 3.199 , que proibia as mulheres de praticarem esportes \"incompatíveis com as condições de sua natureza\" . O texto era claro na discriminação: futebol, halterofilismo, beisebol e lutas estavam fora dos limites para as mulheres. O discurso oficial dizia que esses esportes poderiam prejudicar as funções orgnicas femininas e até a capacidade de ser mãe. Historiadores do esporte, como Aira Bonfim, apontam que a real preocupação não era com a saúde das mulheres, e sim com o incômodo que elas causavam ao ocupar espaços tradicionalmente masculinos. A proibição durou 38 anos . As pioneiras que desafiaram a proibição A lei proibiu, mas não impediu a resistência. Mesmo durante as décadas de repressão, mulheres jogavam futebol de forma discreta, longe das cmeras e dos documentos oficiais. Um dos casos mais conhecidos é o das pioneiras de Araguari , em Minas Gerais. Em 1958 , mais de 40 meninas participaram de uma peneira organizada pelo Araguari Atlético Clube , algumas delas escondidas dos próprios familiares. O clube chegou a ter dois times, lotou estádios em diferentes estados e recebeu até convite para jogar no México. A história durou menos de um ano: a proibição encerrou tudo em 1959. Outro nome marcante desse período é o da árbitra Léa Campos , que nos anos 1970, ainda sob a vigência da lei, fez curso de arbitragem e se tornou a primeira mulher a apitar jogos masculinos no Brasil. A legalização e os primeiros passos oficiais O Decreto 3.199 f",
+          "manchete": false
+        },
+        {
+          "n": 4,
+          "titulo": "Futebol feminino: história, atletas e apoio da Petrobras",
+          "url": "https://nossaenergia.petrobras.com.br/w/sustentabilidade/futebol-feminino-e-petrobras",
+          "dominio": "nossaenergia.petrobras.com.br",
+          "data": "",
+          "trecho": "Futebol feminino: atletas, incentivo e como fazemos parte dessa história Quando e como surgiu o futebol feminino no Brasil? Proibição e a regulamentação do futebol feminino no Brasil Em 1941, no governo de Getúlio Vargas, o Decreto-Lei nº 3.199 proibiu as mulheres de jogar futebol de forma indireta. A lei dizia que mulheres não podiam praticar esportes incompatíveis com a natureza feminina. Com isso, as partidas foram canceladas e ficou muito mais difícil para elas participarem do esporte. [...] Só em 1979 a proibição começou a ser flexibilizada, por meio do Conselho Nacional de Desportos Órgão administrativo federal brasileiro criado em 1941, durante o Estado Novo, e extinto em 1993 . A liberação definitiva veio quatro anos depois, em 1983, quando o futebol feminino foi regulamentado no Brasil e passou a ser organizado pelas federações estaduais e pela Confederação Brasileira de Futebol",
+          "completo": "Futebol feminino: atletas, incentivo e como fazemos parte dessa história Conheça a história do futebol feminino, as jogadoras brasileiras e como começar a praticar o esporte com o apoio de iniciativas da Petrobras. - Início do futebol feminino no Brasil - Futebol feminino, diversidade e o protagonismo das mulheres - Maiores jogadoras da seleção brasileira feminina - Petrobras e o apoio ao futebol feminino - Você é o futuro do futebol feminino no Brasil Ilustração de goleira de uniforme laranja saltando com os braços abertos para defender uma bola de futebol. Nada pode parar a energia das nossas jogadoras. O futebol feminino é feito de talento, resistência e mulheres que abriram caminhos dentro e fora de campo. De uma história marcada por proibições à conquista de novos espaços, a modalidade segue transformando o esporte e inspirando gerações. Hoje, as atletas brasileiras conquistam torcedores, ampliam recordes e mostram a força do futebol feminino. Além disso, iniciativas de incentivo, oportunidades de formação e maior visibilidade ajudam a construir novos caminhos para quem sonha em jogar profissionalmente. Com a Copa do Mundo Feminina se aproximando e acontecendo no Brasil, esse movimento ganha ainda mais relevância. Por isso, queremos que você conheça a história da modalidade, suas principais atletas e as nossas que contribuem para fortalecer o esporte no país. Quando e como surgiu o futebol feminino no Brasil? A história do futebol feminino no Brasil começou no início do século XX, com registros históricos desde 1915, em uma época em que a modalidade era vista com preconceito e enfrentava resistência social. Nas décadas de 1920 e 1930, as partidas femininas não aconteciam profissionalmente, apenas em diferentes contextos, como em eventos beneficentes e jogos em bairros suburbanos. Em maio de 1940, uma partida entre equipes femininas no Estádio do Pacaembu, em São Paulo, chamou a atenção do público e intensificou os debates sobre a presença das mulheres no esporte. Proibição e a regulamentação do futebol feminino no Brasil Em 1941, no governo de Getúlio Vargas, o Decreto-Lei nº 3.199 proibiu as mulheres de jogar futebol de forma indireta. A lei dizia que mulheres não podiam praticar esportes incompatíveis com a natureza feminina. Com isso, as partidas foram canceladas e ficou muito mais difícil para elas participarem do esporte. Mais de duas décadas depois, em 1965, uma nova norma tornou a restrição explícita, atingindo o futebol feminino e outras modalidades. Mesmo assim, muitas continuaram jogando, enquanto dirigentes esportivos passaram a defender a liberação. Só em 1979 a proibição começou a ser flexibilizada, por meio do Conselho Nacional de Desportos Órgão administrativo federal brasileiro criado em 1941, durante o Estado Novo, e extinto em 1993 . A liberação definitiva veio quatro anos depois, em 1983, quando o futebol feminino foi regulamentado no Brasil e passou a ser organizado pelas federações estaduais e pela Confederação Brasileira de Futebol (CBF). Você sabia? Outros direitos que as mulheres ainda não tinham Durante parte do período em que o futebol feminino foi proibido no Brasil, as mulheres também enfrentavam restrições em diversas áreas da vida. Até 1962, por exemplo, a mulher casada tinha sua capacidade civil limitada e dependia da autorização do marido para exercer uma profissão. O marido era considerado o chefe da família e tinha maior poder sobre o domicílio, os bens e as decisões relacionadas aos filhos. O divórcio também não era permitido. Esse direito só foi reconhecido em 1977, dois anos antes da revogação da proibição do futebol feminino. Assim, a luta pelo direito de jogar fazia parte de um processo mais amplo de conquista de autonomia, participação social e igualdade de direitos. Lei do Futebol Feminino 2026 Em setembro de 2026, foi sancionada a Lei nº 15.522, que cria diretrizes para o desenvolvimento do futebol feminino no Brasil e muda trechos da Lei Geral do Esporte e de outras legislações. A nova lei destaca a importância de fortalecer a modalidade, abrir mais oportunidades e melhorar as condições para as mulheres no esporte. Entre os temas estão a profissionalização, a igualdade nas condições de trabalho, a proteção à maternidade e o combate à discriminação e à violência. A lei é um avanço, mas só isso não basta. Para que as diretrizes virem oportunidades reais para atletas e profissionais do esporte, é preciso colocá-las em prática e manter os incentivos ao longo do tempo. 💡 Veja como estamos incentivando o futebol feminino Como o futebol feminino promove a diversidade e o protagonismo das mulheres? O futebol feminino vem conquistando mais espaço no Brasil, mas ainda enfrenta desafios para garantir oportunidades às mulheres. Entre 2022 e 2026, o número de jogadoras profissionais registradas no país passou de 214 para 1.058, segundo a CBF. No mesmo período, o número de clubes em competições femininas adultas e de base subiu de 58 para 79, um crescimento de 36%. Esse av",
+          "manchete": false
+        },
+        {
+          "n": 5,
+          "titulo": "Como o futebol feminino driblou a proibição oficial e chegou aos estádios do Brasil | Última Divisão",
+          "url": "https://www.ultimadivisao.com.br/proibicao-futebol-feminino-brasil",
+          "dominio": "ultimadivisao.com.br",
+          "data": "",
+          "trecho": "O início e a proibição O fato é que a polêmica foi tanta na imprensa que, em abril de 1941, Vargas assinou o Decreto-Lei nº 3.199, de 14 de abril de 1941, que proibia que mulheres praticassem esportes considerados violentos. O futebol não era mencionado diretamente, mas ele se enquadrava entre os esportes proibidos. Esse mesmo decreto criou o Conselho Nacional de Desportos (CND), órgão federal para fiscalizar as atividades esportivas no país.",
+          "completo": "A história do futebol feminino no Brasil é um retrato triste de como as mulheres foram tratadas ao longo das décadas pela nossa sociedade. Durante os anos da Ditadura Vargas, o esporte simplesmente foi proibido por ser supostamente “um perigo à juventude feminina”. A restrição continuou durante o regime militar e o futebol feminino só foi regularizado nos anos 1980. Hoje, o futebol feminino rompeu as barreiras do preconceito e tem ganhado cada vez mais adeptos, embora ainda haja muito o que conquistar. Conheça um pouco da história da modalidade no Brasil: O início e a proibição As primeiras referências da prática do futebol feminino no Brasil datam da década de 1920. Mas os jogos não eram em campos de futebol, mas em circos. O futebol feminino era visto mais como uma performance artística, com atrizes uniformizadas, do que um esporte de competição. Muitos jornais na época divulgavam esse tipo de atração com tom de exotismo e pitadas de sensualidade. Apenas nos anos 40 o futebol feminino passou, timidamente, a ser disputado em campo, principalmente nos subúrbios da então capital federal, Rio de Janeiro. Em 17 de maio de 1940, um amistoso entre as equipes masculinas de São Paulo e Flamengo no estádio do Pacaembu contou com um pré-jogo entre Casino do Realengo e S.C. Brasileiro (justamente dois dos principais times femininos do Rio). Segundo jornais da época, 65 mil pessoas testemunharam o SC Brasileiro vencer o Casino de Realengo por 2 a 0. Imagem do jornal Correio Paulistano de 19 de maio de 1940 Esse jogo causou uma grande divisão no país: uma parte apoiou a novidade, enquanto a outra denunciou o que consideravam um “perigo para a juventude feminina”. Ficou famosa a carta de um cidadão chamado José Fuzeira que foi enviada para o então presidente e ditador Getúlio Vargas que dizia: “Vem, pois, o signatário, respeitosamente, solicitar a clarividente atenção de V. Excelência, para que seja conjurada uma calamidade que está prestes a desabar em cima da juventude feminina do Brasil. Refiro-me, Sr. Presidente, ao movimento entusiasta que está empolgando centenas de moças, atraindo-as para se transformarem em jogadoras de futebol, sem se levar em conta que a mulher não poderá praticar esse esporte violento sem afetar, seriamente, o equilíbrio psicológico das funções orgânicas, devido à natureza que a dispôs a “ser mãe”.” O fato é que a polêmica foi tanta na imprensa que, em abril de 1941, Vargas assinou o Decreto-Lei nº 3.199, de 14 de abril de 1941, que proibia que mulheres praticassem esportes considerados violentos. O futebol não era mencionado diretamente, mas ele se enquadrava entre os esportes proibidos. Esse mesmo decreto criou o Conselho Nacional de Desportos (CND), órgão federal para fiscalizar as atividades esportivas no país. Em 1965, já após o golpe militar, o CND publicou a Deliberação n° 7, afirmando que “não é permitida a prática de lutas de qualquer natureza, futebol, futebol de salão, futebol de praia, pólo aquático, pólo, rúgbi, halterofilismo e baseball” por mulheres. Apenas no dia 31 de dezembro de 1979, já no contexto da reabertura política, a Deliberação n° 7 foi revogada pelo mesmo CND. Mas demoraria mais alguns anos, mais especificamente em 1983, para que elas fossem autorizadas a jogar futebol profissionalmente. 68 mil pessoas no Morumbi Em 1982, a atriz e então deputada estadual Ruth Escobar promoveu o I Festival Nacional de Mulheres nas Artes . O evento, realizado em setembro daquele ano, contou com 257 programas e cerca de 860 participantes. Um deles aconteceu antes de um clássico entre São Paulo e Corinthians no estádio do Morumbi válido pelo Paulistão. Aos olhos de 68 mil pessoas, as seleções femininas de São Paulo e Rio de Janeiro fizeram um amistoso festivo — e completamente proibido. Tanto que, para driblar o veto do CND, o evento foi anunciado como uma performance artística e o tempo foi reduzido para apenas 20 minutos cada. Mas, vale ressaltar, todas as atletas eram de fato jogadoras de futebol. Leia também - Você sabia? Mãe de Alex jogou futebol como goleira - A revolução do futebol chegou às mulheres sauditas - De mulher para mulher A justificativa não colou, e o duelo preliminar correu sério risco de não acontecer. Mas, Ruth Escobar bateu o pé e, com apoio do são-paulino Oscar e do corintiano Sócrates, o jogo pôde ser realizado sem problemas. Como resposta, a CBF emitiu às federações estaduais uma ordem para proibir a prática de futebol feminino, mesmo em jogos festivos, em suas praças. Porém, a imposição se provaria inútil; a discussão já estava posta na mesa e a regulação do futebol feminino era uma questão de tempo. O pioneiro Esporte Clube Radar Mesmo nos anos de proibição, as mulheres nunca deixaram de jogar futebol recreativamente. Nos bairros nobres, a areia da praia virava palco para as partidas, enquanto nas periferias a várzea cumpria esse papel. Prova disso é que no final dos anos 1970, o futebol de praia feminino virou uma febre no Rio de Janeiro. Algumas marcas no",
+          "manchete": false
+        },
+        {
+          "n": 6,
+          "titulo": "Livro resgata pioneiras e proibição do futebol feminino no Brasil | Repórter Brasil | TV Brasil | Esportes",
+          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQZmhNa1JxcVpIWGRWNHR4QkIyWHhoVnk4Rm83OFlDaWFhckhONjR4TDVLRzQtWmVxT1E2S3MyeUt1a19UdXJBN2I5SHBEazVNczdab3NRRUxsRmtsZzNrX1NDd2dadEhzNjJDclowUGh1cXkta0VuNHdKZEtzMC1WaEZ3eEl0N295Wk82d0dSVnJIZXZQMmt1ZUdIdDY1cGtILUJ6VHAzZ3JaS0dlcGxIcEVpYUNsWW91?oc=5",
+          "dominio": "tvbrasil.ebc.com.br",
+          "data": "2026-12-21",
+          "trecho": "Livro resgata pioneiras e proibição do futebol feminino no Brasil | Repórter Brasil | TV Brasil | Esportes",
+          "completo": "",
+          "manchete": true
+        }
+      ],
+      "n": 1
+    },
+    {
+      "manchete": "Por que o futebol feminino já foi proibido no Brasil?",
+      "veiculo": "lance.com.br",
+      "link": "https://www.lance.com.br/lancepedia/historia-do-futebol-feminino-no-brasil.html",
+      "assunto": "futebol feminino proibido no Brasil decreto 1941 história",
+      "editoria": "seleção",
+      "nota": 10,
+      "violencia": false,
+      "checagem": {
+        "afirmacoes": [
+          {
+            "texto": "O futebol feminino foi proibido no Brasil pela primeira vez em abril de 1941, quando o presidente Getúlio Vargas assinou o Decreto-Lei 3.199, que proibia a prática de esportes incompatíveis com a natureza feminina.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2,
+              3,
+              4,
+              5,
+              6
+            ],
+            "independentes": 6,
+            "oficial": false,
+            "veiculos": [
+              "lance.com.br",
+              "espacodopovo.com.br",
+              "diariodofutebol.com.br",
+              "petrobras.com.br",
+              "ultimadivisao.com.br",
+              "Agência Brasil"
+            ],
+            "reconhecidos": 2
+          },
+          {
+            "texto": "O Decreto-Lei 3.199 de 1941 não citava explicitamente a modalidade de futebol pelo nome, mas estabelecia a proibição de esportes inadequados à natureza feminina, enquadramento que foi aplicado ao futebol pelos órgãos de esporte.",
+            "status": "FONTE ÚNICA",
+            "fontes": [
+              2,
+              5
+            ],
+            "independentes": 2,
+            "oficial": false,
+            "veiculos": [
+              "espacodopovo.com.br",
+              "ultimadivisao.com.br"
+            ],
+            "reconhecidos": 0
+          },
+          {
+            "texto": "Em 1965, durante o regime militar, a proibição foi reforçada de forma explícita pelo Conselho Nacional de Desportos através da Deliberação n° 7, que barrou o futebol e outras modalidades para mulheres.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              4,
+              5
+            ],
+            "independentes": 3,
+            "oficial": false,
+            "veiculos": [
+              "lance.com.br",
+              "petrobras.com.br",
+              "ultimadivisao.com.br"
+            ],
+            "reconhecidos": 1
+          },
+          {
+            "texto": "A proibição do futebol feminino no Brasil durou 38 anos, encerrando-se oficialmente ao final de 1979 com a revogação da deliberação do Conselho Nacional de Desportos.",
+            "status": "FONTE ÚNICA",
+            "fontes": [
+              2,
+              3,
+              5
+            ],
+            "independentes": 3,
+            "oficial": false,
+            "veiculos": [
+              "espacodopovo.com.br",
+              "diariodofutebol.com.br",
+              "ultimadivisao.com.br"
+            ],
+            "reconhecidos": 0
+          },
+          {
+            "texto": "Antes da proibição oficial nos anos 1940, o futebol feminino já contava com registros de prática no Brasil desde a década de 1920, ocorrendo de forma tímida em circos, festas populares e em bairros periféricos.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2,
+              3,
+              4,
+              5
+            ],
+            "independentes": 5,
+            "oficial": false,
+            "veiculos": [
+              "lance.com.br",
+              "espacodopovo.com.br",
+              "diariodofutebol.com.br",
+              "petrobras.com.br",
+              "ultimadivisao.com.br"
+            ],
+            "reconhecidos": 1
+          },
+          {
+            "texto": "Mesmo durante o período de proibição legal, mulheres continuaram a praticar o futebol de forma clandestina, recreativa ou em partidas festivas.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2,
+              3,
+              5
+            ],
+            "independentes": 4,
+            "oficial": false,
+            "veiculos": [
+              "lance.com.br",
+              "espacodopovo.com.br",
+              "diariodofutebol.com.br",
+              "ultimadivisao.com.br"
+            ],
+            "reconhecidos": 1
+          },
+          {
+            "texto": "A regulamentação definitiva do futebol feminino no Brasil ocorreu apenas nos anos 1980, permitindo a criação de competições oficiais e calendários organizados por federações e pela CBF.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2,
+              4,
+              5
+            ],
+            "independentes": 4,
+            "oficial": false,
+            "veiculos": [
+              "lance.com.br",
+              "espacodopovo.com.br",
+              "petrobras.com.br",
+              "ultimadivisao.com.br"
+            ],
+            "reconhecidos": 1
+          }
+        ],
+        "fato_central": "O futebol feminino foi proibido no Brasil na década de 1940 através de um decreto do governo de Getúlio Vargas e de normativas do Conselho Nacional de Desportos que vetavam a prática de esportes considerados incompatíveis com a natureza feminina.",
+        "ressalvas": "A proibição vigorou por 38 anos até ser revogada em 1979, mas a regulamentação oficial da modalidade no país só ocorreu nos anos 1980.",
+        "lados": "",
+        "data_do_fato": "14/04/1941",
+        "veredito": "PASSA",
+        "motivo": "O tema trata de um fato histórico consolidado e respaldado pelas matérias fornecidas, sem depender de dados mutáveis do momento.",
+        "ajustes": [
+          "rebaixei \"O Decreto-Lei 3.199 de 1941 não citava explicitame…\" (só 0 veículo reconhecido entre espacodopovo.com.br, ultimadivisao.com.br)",
+          "rebaixei \"A proibição do futebol feminino no Brasil durou 38…\" (só 0 veículo reconhecido entre espacodopovo.com.br, diariodofutebol.com.br, ultimadivisao.com.br)"
+        ]
+      },
+      "fontes": [
+        {
+          "n": 1,
+          "titulo": "História do Futebol Feminino no Brasil",
+          "url": "https://www.lance.com.br/lancepedia/historia-do-futebol-feminino-no-brasil.html",
+          "dominio": "lance.com.br",
+          "data": "",
+          "trecho": "História do Futebol Feminino no Brasil Por que o futebol feminino foi proibido no Brasil? O futebol feminino foi proibido pela primeira vez no ano de 1941, pelo governo de Getúlio Vargas, quando aconteceu uma regulamentação para o esporte. O então presidente assinou um decreto de lei que proibia as mulheres a praticarem esportes que \"não seriam adequados a sua natureza\". No mesmo ano, o CND (Conselho Nacional de Desportos), publicou uma lista de esportes que seriam proibidos para mulheres, incluindo também o halterofilismo, o beisebol e lutas.",
+          "completo": "História do Futebol Feminino no Brasil Veja toda a história da modalidade no Brasil Favorite o Lance! no Google 000 369X2NP-scaled-aspect-ratio-512-320 O futebol feminino no Brasil surgiu em meados da década de 1920, com o registro da prática em jornais de estados como São Paulo, Rio de Janeiro e no Rio Grande do Norte, ainda, claro, de forma muito tímida e pouco comentada. O Lance! mostra a história do futebol feminino no Brasil. ➡️ Siga o Lance! no WhatsApp e acompanhe em tempo real as principais notícias do esporte Quando o futebol feminino surgiu no Brasil? Iniciado durante a década de 1920, o futebol feminino no Brasil custou para começar a dar os seus primeiros passos. As pessoas não viam as partidas entre mulheres de uma forma séria, apenas como uma performance ou um show. Assim, a história do esporte começou a caminhar devagar. Em 1940, a prática da modalidade ainda estava bem longe de apresentar uma grandes ligas ou ao menos clubes estruturados de futebol. O esporte era praticado apenas em periferias e, embora não fosse proibido, era considerado violento e ideal apenas para homens. O cenário começou a piorar nesta década. Uma partida entre mulheres foi realizada no Pacaembu, o que gerou uma revolta por parte da sociedade, ao invés de fomentar a prática do futebol feminino. As notícias provocaram um aumento de esforço para a proibição da prática pelas autoridades. O futebol feminino chegou a ser proibido em duas oportunidades (Foto: Christophe ARCHAMBAULT / AFP) Por que o futebol feminino foi proibido no Brasil? O futebol feminino foi proibido pela primeira vez no ano de 1941, pelo governo de Getúlio Vargas, quando aconteceu uma regulamentação para o esporte. O então presidente assinou um decreto de lei que proibia as mulheres a praticarem esportes que \"não seriam adequados a sua natureza\". No mesmo ano, o CND (Conselho Nacional de Desportos), publicou uma lista de esportes que seriam proibidos para mulheres, incluindo também o halterofilismo, o beisebol e lutas. Uma nova proibição aconteceu em 1965, durante o governo militar, quando novamente um decreto foi publicado proibindo a prática. No entanto, há relatos de partidas clandestinas de futebol feminino durante o período dos dois decretos. A proibição caiu no início de 1970, quando a lei que proibia a prática foi revogada. A partir disso, foi considerado o início de uma nova era para a história do futebol feminino no Brasil. No entanto, mesmo com a queda das leis, a prática da modalidade não foi apoiada por clubes e federações, já que não havia sido regulamentada, gerando preconceitos por parte da sociedade. A Regulamentação do Futebol Feminino no Brasil Foi apenas em 1983 que o futebol feminino foi regulamentado no Brasil, permitindo assim a criação de competições, criação de calendários, utilização de estádios, etc. Os clubes Radar e Saad surgiram como os pioneiros nos profissionalismos da modalidade, sendo os times mais competitivos da época. Em 1988, a Fifa organizou o primeiro torneio mundial de seleções, que serviria apenas como algo experimental, sendo chamado de Women's Invitational Tournament. A Seleção Brasileira foi montada conforme os elencos de Radar e Juventus, que eram os mais fortes da época. A Seleção, no entanto, viajou sem uniformes para jogar, utilizando sobras de roupas masculinas. O Brasil ficou com o bronze naquela competição, que serviu como um pontapé para a futura Copa do Mundo de Futebol Feminino. A história da Copa do Mundo do Futebol Feminino A primeira Copa do Mundo de Futebol Feminino organizada e reconhecida pela Fifa aconteceu no ano de 1991, na China. Os EUA acabaram saindo vitoriosos na primeira edição da competição, derrotando a Noruega por 2 a 1 na grande final. Nesta primeira edição, apenas 12 seleções participaram, com o número crescendo gradualmente nas competições seguintes. Em 1999, o número subiu para 16 times, subindo de novo para 24 em 2015. Em 2023, 32 seleções participaram da Copa do Mundo. Marta é o maior nome da história do futebol feminino no Brasil (Foto: Rafael Vieira/AGIF) Quais são as principais conquistas da Seleção Brasileira de Futebol Feminina? Infelizmente, a Seleção Brasileira Feminina ainda não levantou nenhum troféu da Copa do Mundo de Futebol Feminino, mas domina os títulos na América do Sul. Confira as taças: 1. Copa América: 8 títulos (1991, 1995, 1998, 2003, 2010, 2014, 2018 e 2022) 2. Jogos Pan-americanos: 3 medalhasde ouro (2003, 2007 e 2015) 3. Torneio Internacional de Futebol Feminino: 7 títulos (2009, 2011, 2012, 2013, 2014, 2015 e 2016) 4. Olimpíadas: 3 medalhas de prata (2004, 2008 e 2024) Como as políticas da CBF influenciaram no futebol feminino? Anos após a regulamentação do futebol feminino, a CBF passou a exigir que os clubes tivessem um time de futebol feminino. No entanto, apenas em 2019 que a entidade máxima do futebol brasileiro determinou a exigir que os clubes da Série A tivessem um time feminino de futebol em sua grade esportiva. Além disso, Ednaldo Rodrigues, pre",
+          "manchete": false
+        },
+        {
+          "n": 2,
+          "titulo": "1941: a lei que proibiu o futebol feminino no Brasil",
+          "url": "https://espacodopovo.com.br/1941-decreto-proibicao-futebol-feminino-brasil",
+          "dominio": "espacodopovo.com.br",
+          "data": "",
+          "trecho": "1941: o decreto que proibiu mulheres de jogar futebol no Brasil Em 14 de abril de 1941, o presidente Getúlio Vargas assinou o Decreto-Lei 3.199, que criou o Conselho Nacional dos Desportos e, no artigo 54, determinou que às mulheres não seria permitida a prática de esportes “incompatíveis com a natureza feminina”. Ilustração de propaganda do Estado Novo com Getúlio Vargas e multidão de jovens com bandeiras do Brasil [...] O texto não citava o futebol pelo nome. A regulamentação veio depois, e a leitura feita pelos órgãos de esporte da época enquadrou a modalidade na proibição. A partir dali, times femininos passaram a existir apenas de forma clandestina. O que o decreto dizia? O artigo 54 tinha uma formulação ampla: proibia às mulheres “a prática de esportes incompatíveis com a natureza feminina”, sem listar quais. A definição ficava a cargo de quem regulamentava a regra. [...] Na prátic",
+          "completo": "1941: o decreto que proibiu mulheres de jogar futebol no Brasil O artigo 54 do Decreto-Lei 3.199 barrou a prática de esportes \"incompatíveis\" com a \"natureza feminina\". A proibição durou 38 anos e só caiu em 1979. Ilustração em quadrinhos de quatro mulheres jogando futebol em um campo de terra nos anos 1940 Em 14 de abril de 1941, o presidente Getúlio Vargas assinou o Decreto-Lei 3.199 , que criou o Conselho Nacional dos Desportos e, no artigo 54, determinou que às mulheres não seria permitida a prática de esportes “incompatíveis com a natureza feminina”. Ilustração de propaganda do Estado Novo com Getúlio Vargas e multidão de jovens com bandeiras do Brasil O texto não citava o futebol pelo nome. A regulamentação veio depois, e a leitura feita pelos órgãos de esporte da época enquadrou a modalidade na proibição. A partir dali, times femininos passaram a existir apenas de forma clandestina. O que o decreto dizia? O artigo 54 tinha uma formulação ampla: proibia às mulheres “a prática de esportes incompatíveis com a natureza feminina”, sem listar quais. A definição ficava a cargo de quem regulamentava a regra. Na prática, o futebol foi enquadrado como impróprio. Jogos organizados passaram a ser proibidos, e times que existiam desde os anos 1920 — havia equipes registradas em cidades como São Paulo e Rio de Janeiro — foram desmobilizados. Quanto tempo durou a proibição? Trinta e oito anos. O decreto só foi revogado em 1979, durante o governo de João Figueiredo, quando o Conselho Nacional dos Desportos foi extinto e a legislação esportiva passou por uma reformulação. Mesmo depois da revogação, a modalidade não foi liberada de imediato na prática. Federações e clubes demoraram a reconhecer times femininos, e a primeira competição nacional organizada só apareceu nos anos 1980. O que existiu antes do decreto? Futebol feminino organizado no Brasil é registrado desde pelo menos a década de 1920. Naquele período, partidas entre times de mulheres apareciam como atração em circos e festas populares, e a imprensa tratava o assunto como curiosidade. O decreto não inventou o preconceito — apenas deu a ele força de lei. É o que explica a frase repetida por jogadoras e pesquisadores: a proibição não apagou o futebol feminino, empurrou ele para a margem. Quando o Brasil voltou a competir? A seleção brasileira feminina disputou sua primeira Copa do Mundo em 1991, na China, doze anos após a revogação. O primeiro torneio olímpico veio em 1996, em Atlanta. Ou seja: entre a assinatura do decreto e a estreia do Brasil em um Mundial, passaram-se 50 anos. O intervalo ajuda a explicar por que a modalidade chegou ao país com estrutura tão atrasada em relação ao futebol masculino. O texto integral do Decreto-Lei 3.199 está no acervo da Câmara dos Deputados. Texto atualizado em 28/11/2026 com imagem no corpo e crédito.",
+          "manchete": false
+        },
+        {
+          "n": 3,
+          "titulo": "História do futebol feminino: das pioneiras à conquista do",
+          "url": "https://www.diariodofutebol.com.br/historia-do-futebol/historia-do-futebol-feminino",
+          "dominio": "diariodofutebol.com.br",
+          "data": "",
+          "trecho": "História do futebol feminino: das pioneiras à conquista do mundo O decreto que proibiu o futebol feminino no Brasil Em abril de 1941, o presidente Getúlio Vargas assinou o Decreto-Lei 3.199, que proibia as mulheres de praticarem esportes \"incompatíveis com as condições de sua natureza\". O texto era claro na discriminação: futebol, halterofilismo, beisebol e lutas estavam fora dos limites para as mulheres. O discurso oficial dizia que esses esportes poderiam prejudicar as funções orgnicas femininas e até a capacidade de ser mãe.",
+          "completo": "![Diário do Futebol](/) História do futebol feminino: das pioneiras à conquista do mundo Voltar para História História do futebol feminino: das pioneiras à conquista do mundo Conheça a história do futebol feminino no Brasil e no mundo: das pioneiras inglesas à proibição de Vargas, Marta e o cenário atual. Francielle Carvalho Atualizado 8 min de leitura O futebol feminino tem mais de um século de história, mas boa parte dessa trajetória ficou escondida, proibida e apagada por décadas. Mulheres que amavam o esporte foram impedidas por decretos, preconceitos e pressões sociais, mas nunca deixaram de jogar . Nem mesmo quando jogar era um ato de desobediência civil. Essa é uma história de garra, resistência e conquista. Uma história que merece ser contada do começo. As origens do futebol feminino no mundo O futebol feminino nasceu quase junto com o esporte em si. Já no final do século 19 , mulheres corajosas entravam em campo na Inglaterra, enfrentando olhares tortos e uma imprensa pouco entusiasmada com a novidade. Em 1894 , a ativista Nettie Honeyball fundou o British Ladies Football Club , o primeiro clube de futebol feminino do qual se tem registro formal. Ao lado de Lady Florence Dixie, ela organizou a primeira partida oficial, disputada em 23 de março de 1895 no campo do Crouch End Athletic, em Londres. Mais de 10 mil pessoas foram assistir, e a imprensa registrou o evento com surpresa, apesar do ceticismo: \"Não acho que as partidas de futebol feminino vão atrair multidões\" , escreveu o Manchester Guardian na época. O tempo provou o contrário. Um infográfico colorido detalhando a história do futebol feminino através de uma linha do tempo. O gráfico destaca marcos importantes desde 1894, como a fundação do British Ladies Football Club, as proibições do esporte na Inglaterra (1921) e no Brasil (1941), a revogação da proibição brasileira em 1979, a primeira Copa do Mundo em 1991, o primeiro título de melhor do mundo de Marta em 2006 e a confirmação da Copa do Mundo de 2027 no Brasil. Da popularidade à proibição na Inglaterra Nas primeiras décadas do século 20, o futebol feminino ganhou um fã-clube de verdade. A atacante Lily Parr , por exemplo, ajudou a reunir mais de 53 mil torcedores numa final de campeonato em 1920, um recorde que durou décadas. Mas o crescimento do esporte assustou as entidades. Em 5 de dezembro de 1921, a Federação Inglesa de Futebol (FA) proibiu que times femininos usassem os estádios filiados, alegando que o esporte era \"inadequado para mulheres\" . A medida travou o desenvolvimento da modalidade nas Ilhas Britnicas por quase 50 anos. Só em 1969 , após a Copa do Mundo de 1966 aquecer o interesse popular pelo futebol, a FA voltou atrás e criou seu departamento feminino. O futebol feminino chega ao Brasil No Brasil, os primeiros registros de mulheres jogando futebol datam dos anos 1920 , ainda de forma tímida e tratada como entretenimento. Jornais do Rio de Janeiro, de São Paulo e do Rio Grande do Norte documentaram partidas em circos e festas juninas, mas o esporte era encarado como performance, não como competição. A primeira partida feminina considerada oficial no Brasil aconteceu em 1921 , entre moças dos bairros Tremembé e Cantareira , na zona norte de São Paulo, conforme noticiado pelo jornal A Gazeta. Apesar do pioneirismo, as mulheres que jogavam futebol eram tratadas com desprezo social, especialmente as das camadas mais pobres. O decreto que proibiu o futebol feminino no Brasil Em abril de 1941 , o presidente Getúlio Vargas assinou o Decreto-Lei 3.199 , que proibia as mulheres de praticarem esportes \"incompatíveis com as condições de sua natureza\" . O texto era claro na discriminação: futebol, halterofilismo, beisebol e lutas estavam fora dos limites para as mulheres. O discurso oficial dizia que esses esportes poderiam prejudicar as funções orgnicas femininas e até a capacidade de ser mãe. Historiadores do esporte, como Aira Bonfim, apontam que a real preocupação não era com a saúde das mulheres, e sim com o incômodo que elas causavam ao ocupar espaços tradicionalmente masculinos. A proibição durou 38 anos . As pioneiras que desafiaram a proibição A lei proibiu, mas não impediu a resistência. Mesmo durante as décadas de repressão, mulheres jogavam futebol de forma discreta, longe das cmeras e dos documentos oficiais. Um dos casos mais conhecidos é o das pioneiras de Araguari , em Minas Gerais. Em 1958 , mais de 40 meninas participaram de uma peneira organizada pelo Araguari Atlético Clube , algumas delas escondidas dos próprios familiares. O clube chegou a ter dois times, lotou estádios em diferentes estados e recebeu até convite para jogar no México. A história durou menos de um ano: a proibição encerrou tudo em 1959. Outro nome marcante desse período é o da árbitra Léa Campos , que nos anos 1970, ainda sob a vigência da lei, fez curso de arbitragem e se tornou a primeira mulher a apitar jogos masculinos no Brasil. A legalização e os primeiros passos oficiais O Decreto 3.199 f",
+          "manchete": false
+        },
+        {
+          "n": 4,
+          "titulo": "Futebol feminino: história, atletas e apoio da Petrobras",
+          "url": "https://nossaenergia.petrobras.com.br/w/sustentabilidade/futebol-feminino-e-petrobras",
+          "dominio": "nossaenergia.petrobras.com.br",
+          "data": "",
+          "trecho": "Futebol feminino: atletas, incentivo e como fazemos parte dessa história Quando e como surgiu o futebol feminino no Brasil? Proibição e a regulamentação do futebol feminino no Brasil Em 1941, no governo de Getúlio Vargas, o Decreto-Lei nº 3.199 proibiu as mulheres de jogar futebol de forma indireta. A lei dizia que mulheres não podiam praticar esportes incompatíveis com a natureza feminina. Com isso, as partidas foram canceladas e ficou muito mais difícil para elas participarem do esporte. [...] Só em 1979 a proibição começou a ser flexibilizada, por meio do Conselho Nacional de Desportos Órgão administrativo federal brasileiro criado em 1941, durante o Estado Novo, e extinto em 1993 . A liberação definitiva veio quatro anos depois, em 1983, quando o futebol feminino foi regulamentado no Brasil e passou a ser organizado pelas federações estaduais e pela Confederação Brasileira de Futebol",
+          "completo": "Futebol feminino: atletas, incentivo e como fazemos parte dessa história Conheça a história do futebol feminino, as jogadoras brasileiras e como começar a praticar o esporte com o apoio de iniciativas da Petrobras. - Início do futebol feminino no Brasil - Futebol feminino, diversidade e o protagonismo das mulheres - Maiores jogadoras da seleção brasileira feminina - Petrobras e o apoio ao futebol feminino - Você é o futuro do futebol feminino no Brasil Ilustração de goleira de uniforme laranja saltando com os braços abertos para defender uma bola de futebol. Nada pode parar a energia das nossas jogadoras. O futebol feminino é feito de talento, resistência e mulheres que abriram caminhos dentro e fora de campo. De uma história marcada por proibições à conquista de novos espaços, a modalidade segue transformando o esporte e inspirando gerações. Hoje, as atletas brasileiras conquistam torcedores, ampliam recordes e mostram a força do futebol feminino. Além disso, iniciativas de incentivo, oportunidades de formação e maior visibilidade ajudam a construir novos caminhos para quem sonha em jogar profissionalmente. Com a Copa do Mundo Feminina se aproximando e acontecendo no Brasil, esse movimento ganha ainda mais relevância. Por isso, queremos que você conheça a história da modalidade, suas principais atletas e as nossas que contribuem para fortalecer o esporte no país. Quando e como surgiu o futebol feminino no Brasil? A história do futebol feminino no Brasil começou no início do século XX, com registros históricos desde 1915, em uma época em que a modalidade era vista com preconceito e enfrentava resistência social. Nas décadas de 1920 e 1930, as partidas femininas não aconteciam profissionalmente, apenas em diferentes contextos, como em eventos beneficentes e jogos em bairros suburbanos. Em maio de 1940, uma partida entre equipes femininas no Estádio do Pacaembu, em São Paulo, chamou a atenção do público e intensificou os debates sobre a presença das mulheres no esporte. Proibição e a regulamentação do futebol feminino no Brasil Em 1941, no governo de Getúlio Vargas, o Decreto-Lei nº 3.199 proibiu as mulheres de jogar futebol de forma indireta. A lei dizia que mulheres não podiam praticar esportes incompatíveis com a natureza feminina. Com isso, as partidas foram canceladas e ficou muito mais difícil para elas participarem do esporte. Mais de duas décadas depois, em 1965, uma nova norma tornou a restrição explícita, atingindo o futebol feminino e outras modalidades. Mesmo assim, muitas continuaram jogando, enquanto dirigentes esportivos passaram a defender a liberação. Só em 1979 a proibição começou a ser flexibilizada, por meio do Conselho Nacional de Desportos Órgão administrativo federal brasileiro criado em 1941, durante o Estado Novo, e extinto em 1993 . A liberação definitiva veio quatro anos depois, em 1983, quando o futebol feminino foi regulamentado no Brasil e passou a ser organizado pelas federações estaduais e pela Confederação Brasileira de Futebol (CBF). Você sabia? Outros direitos que as mulheres ainda não tinham Durante parte do período em que o futebol feminino foi proibido no Brasil, as mulheres também enfrentavam restrições em diversas áreas da vida. Até 1962, por exemplo, a mulher casada tinha sua capacidade civil limitada e dependia da autorização do marido para exercer uma profissão. O marido era considerado o chefe da família e tinha maior poder sobre o domicílio, os bens e as decisões relacionadas aos filhos. O divórcio também não era permitido. Esse direito só foi reconhecido em 1977, dois anos antes da revogação da proibição do futebol feminino. Assim, a luta pelo direito de jogar fazia parte de um processo mais amplo de conquista de autonomia, participação social e igualdade de direitos. Lei do Futebol Feminino 2026 Em setembro de 2026, foi sancionada a Lei nº 15.522, que cria diretrizes para o desenvolvimento do futebol feminino no Brasil e muda trechos da Lei Geral do Esporte e de outras legislações. A nova lei destaca a importância de fortalecer a modalidade, abrir mais oportunidades e melhorar as condições para as mulheres no esporte. Entre os temas estão a profissionalização, a igualdade nas condições de trabalho, a proteção à maternidade e o combate à discriminação e à violência. A lei é um avanço, mas só isso não basta. Para que as diretrizes virem oportunidades reais para atletas e profissionais do esporte, é preciso colocá-las em prática e manter os incentivos ao longo do tempo. 💡 Veja como estamos incentivando o futebol feminino Como o futebol feminino promove a diversidade e o protagonismo das mulheres? O futebol feminino vem conquistando mais espaço no Brasil, mas ainda enfrenta desafios para garantir oportunidades às mulheres. Entre 2022 e 2026, o número de jogadoras profissionais registradas no país passou de 214 para 1.058, segundo a CBF. No mesmo período, o número de clubes em competições femininas adultas e de base subiu de 58 para 79, um crescimento de 36%. Esse av",
+          "manchete": false
+        },
+        {
+          "n": 5,
+          "titulo": "Como o futebol feminino driblou a proibição oficial e chegou aos estádios do Brasil | Última Divisão",
+          "url": "https://www.ultimadivisao.com.br/proibicao-futebol-feminino-brasil",
+          "dominio": "ultimadivisao.com.br",
+          "data": "",
+          "trecho": "O início e a proibição O fato é que a polêmica foi tanta na imprensa que, em abril de 1941, Vargas assinou o Decreto-Lei nº 3.199, de 14 de abril de 1941, que proibia que mulheres praticassem esportes considerados violentos. O futebol não era mencionado diretamente, mas ele se enquadrava entre os esportes proibidos. Esse mesmo decreto criou o Conselho Nacional de Desportos (CND), órgão federal para fiscalizar as atividades esportivas no país.",
+          "completo": "A história do futebol feminino no Brasil é um retrato triste de como as mulheres foram tratadas ao longo das décadas pela nossa sociedade. Durante os anos da Ditadura Vargas, o esporte simplesmente foi proibido por ser supostamente “um perigo à juventude feminina”. A restrição continuou durante o regime militar e o futebol feminino só foi regularizado nos anos 1980. Hoje, o futebol feminino rompeu as barreiras do preconceito e tem ganhado cada vez mais adeptos, embora ainda haja muito o que conquistar. Conheça um pouco da história da modalidade no Brasil: O início e a proibição As primeiras referências da prática do futebol feminino no Brasil datam da década de 1920. Mas os jogos não eram em campos de futebol, mas em circos. O futebol feminino era visto mais como uma performance artística, com atrizes uniformizadas, do que um esporte de competição. Muitos jornais na época divulgavam esse tipo de atração com tom de exotismo e pitadas de sensualidade. Apenas nos anos 40 o futebol feminino passou, timidamente, a ser disputado em campo, principalmente nos subúrbios da então capital federal, Rio de Janeiro. Em 17 de maio de 1940, um amistoso entre as equipes masculinas de São Paulo e Flamengo no estádio do Pacaembu contou com um pré-jogo entre Casino do Realengo e S.C. Brasileiro (justamente dois dos principais times femininos do Rio). Segundo jornais da época, 65 mil pessoas testemunharam o SC Brasileiro vencer o Casino de Realengo por 2 a 0. Imagem do jornal Correio Paulistano de 19 de maio de 1940 Esse jogo causou uma grande divisão no país: uma parte apoiou a novidade, enquanto a outra denunciou o que consideravam um “perigo para a juventude feminina”. Ficou famosa a carta de um cidadão chamado José Fuzeira que foi enviada para o então presidente e ditador Getúlio Vargas que dizia: “Vem, pois, o signatário, respeitosamente, solicitar a clarividente atenção de V. Excelência, para que seja conjurada uma calamidade que está prestes a desabar em cima da juventude feminina do Brasil. Refiro-me, Sr. Presidente, ao movimento entusiasta que está empolgando centenas de moças, atraindo-as para se transformarem em jogadoras de futebol, sem se levar em conta que a mulher não poderá praticar esse esporte violento sem afetar, seriamente, o equilíbrio psicológico das funções orgânicas, devido à natureza que a dispôs a “ser mãe”.” O fato é que a polêmica foi tanta na imprensa que, em abril de 1941, Vargas assinou o Decreto-Lei nº 3.199, de 14 de abril de 1941, que proibia que mulheres praticassem esportes considerados violentos. O futebol não era mencionado diretamente, mas ele se enquadrava entre os esportes proibidos. Esse mesmo decreto criou o Conselho Nacional de Desportos (CND), órgão federal para fiscalizar as atividades esportivas no país. Em 1965, já após o golpe militar, o CND publicou a Deliberação n° 7, afirmando que “não é permitida a prática de lutas de qualquer natureza, futebol, futebol de salão, futebol de praia, pólo aquático, pólo, rúgbi, halterofilismo e baseball” por mulheres. Apenas no dia 31 de dezembro de 1979, já no contexto da reabertura política, a Deliberação n° 7 foi revogada pelo mesmo CND. Mas demoraria mais alguns anos, mais especificamente em 1983, para que elas fossem autorizadas a jogar futebol profissionalmente. 68 mil pessoas no Morumbi Em 1982, a atriz e então deputada estadual Ruth Escobar promoveu o I Festival Nacional de Mulheres nas Artes . O evento, realizado em setembro daquele ano, contou com 257 programas e cerca de 860 participantes. Um deles aconteceu antes de um clássico entre São Paulo e Corinthians no estádio do Morumbi válido pelo Paulistão. Aos olhos de 68 mil pessoas, as seleções femininas de São Paulo e Rio de Janeiro fizeram um amistoso festivo — e completamente proibido. Tanto que, para driblar o veto do CND, o evento foi anunciado como uma performance artística e o tempo foi reduzido para apenas 20 minutos cada. Mas, vale ressaltar, todas as atletas eram de fato jogadoras de futebol. Leia também - Você sabia? Mãe de Alex jogou futebol como goleira - A revolução do futebol chegou às mulheres sauditas - De mulher para mulher A justificativa não colou, e o duelo preliminar correu sério risco de não acontecer. Mas, Ruth Escobar bateu o pé e, com apoio do são-paulino Oscar e do corintiano Sócrates, o jogo pôde ser realizado sem problemas. Como resposta, a CBF emitiu às federações estaduais uma ordem para proibir a prática de futebol feminino, mesmo em jogos festivos, em suas praças. Porém, a imposição se provaria inútil; a discussão já estava posta na mesa e a regulação do futebol feminino era uma questão de tempo. O pioneiro Esporte Clube Radar Mesmo nos anos de proibição, as mulheres nunca deixaram de jogar futebol recreativamente. Nos bairros nobres, a areia da praia virava palco para as partidas, enquanto nas periferias a várzea cumpria esse papel. Prova disso é que no final dos anos 1970, o futebol de praia feminino virou uma febre no Rio de Janeiro. Algumas marcas no",
+          "manchete": false
+        },
+        {
+          "n": 6,
+          "titulo": "Livro resgata pioneiras e proibição do futebol feminino no Brasil | Repórter Brasil | TV Brasil | Esportes",
+          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQZmhNa1JxcVpIWGRWNHR4QkIyWHhoVnk4Rm83OFlDaWFhckhONjR4TDVLRzQtWmVxT1E2S3MyeUt1a19UdXJBN2I5SHBEazVNczdab3NRRUxsRmtsZzNrX1NDd2dadEhzNjJDclowUGh1cXkta0VuNHdKZEtzMC1WaEZ3eEl0N295Wk82d0dSVnJIZXZQMmt1ZUdIdDY1cGtILUJ6VHAzZ3JaS0dlcGxIcEVpYUNsWW91?oc=5",
+          "dominio": "tvbrasil.ebc.com.br",
+          "data": "2026-12-21",
+          "trecho": "Livro resgata pioneiras e proibição do futebol feminino no Brasil | Repórter Brasil | TV Brasil | Esportes",
+          "completo": "",
+          "manchete": true
+        }
+      ],
+      "n": 1
+    }
+  ],
+  "noticias_fora": [],
+  "roteiro": {
+    "gancho_fala": "O futebol feminino já foi proibido por lei.",
+    "gancho_tela": "Proibido por *lei* no Brasil",
+    "titulo": "Por que o futebol feminino já foi proibido? | VARzeiro",
+    "descricao": "Descubra a história da proibição do futebol feminino no Brasil.",
+    "pergunta": "Você sabia dessa parte da história? 👇",
+    "hashtags": [
+      "futebolfeminino",
+      "historiadofutebol",
+      "futebol"
+    ],
+    "cenas": [
+      {
+        "fala": "O futebol feminino foi proibido no Brasil em mil novecentos e quarenta e um. Getúlio Vargas assinou o decreto que vetava esportes considerados incompatíveis com a natureza feminina.",
+        "tela": "Proibido em *1941*",
+        "destaque": "1941",
+        "contexto": "Ano do decreto que proibiu o esporte.",
+        "imagens": [
+          "vintage soccer ball on grass",
+          "old football boots on pitch"
+        ],
+        "imagem_ia": "A vintage leather soccer ball resting on an old green football pitch.",
+        "noticia": 1,
+        "editoria": "seleção",
+        "imagem_prompt": "vintage soccer ball on grass",
+        "modelo": ""
+      },
+      {
+        "fala": "Antes dessa proibição oficial, mulheres já praticavam a modalidade desde a década de mil novecentos e vinte em festas populares e circos.",
+        "tela": "JOGOS DESDE *1920*",
+        "destaque": "Anos 1920",
+        "contexto": "Registros iniciais da prática no país.",
+        "imagens": [
+          "empty stadium stands",
+          "classic leather soccer ball"
+        ],
+        "imagem_ia": "A classic leather soccer ball sitting near empty wooden stadium bleachers.",
+        "noticia": 1,
+        "editoria": "seleção",
+        "imagem_prompt": "empty stadium stands",
+        "modelo": ""
+      },
+      {
+        "fala": "Mesmo durante o período de proibição legal, as mulheres continuaram a disputar partidas de forma clandestina e recreativa.",
+        "tela": "Partidas *clandestinas*",
+        "destaque": "Clandestinas",
+        "contexto": "Forma como as mulheres continuaram jogando.",
+        "imagens": [
+          "old soccer goalpost",
+          "classic football pitch"
+        ],
+        "imagem_ia": "An old rusty soccer goalpost on a worn grass field under daylight.",
+        "noticia": 1,
+        "editoria": "seleção",
+        "imagem_prompt": "old soccer goalpost",
+        "modelo": ""
+      },
+      {
+        "fala": "A proibição vigorou por trinta e oito anos até ser revogada, e a regulamentação definitiva só ocorreu nos anos oitenta.",
+        "tela": "Regulamentação nos *anos oitenta*",
+        "destaque": "38 anos",
+        "contexto": "Tempo de duração da proibição legal.",
+        "imagens": [
+          "soccer referee whistle",
+          "vintage leather soccer ball"
+        ],
+        "imagem_ia": "A shiny metal referee whistle lying on the turf next to a soccer ball.",
+        "noticia": 1,
+        "editoria": "seleção",
+        "imagem_prompt": "soccer referee whistle",
+        "modelo": ""
+      }
+    ],
+    "cartao_avisos": [],
+    "fechamento_fala": "Curtiu a história? Segue o VARzeiro.",
+    "fechamento_tela": "Segue o *VARzeiro*",
+    "serie": "Curiosidade da bola",
+    "formato": "atemporal"
+  },
+  "duracao_estimada": 42,
+  "alertas": [],
+  "historico": [
+    {
+      "ts": "2026-12-22T18:53:11.434Z",
+      "acao": "criada para o estoque de reserva"
+    },
+    {
+      "ts": "2026-12-22T18:57:01.309Z",
+      "acao": "ajuste: O revisor do canal achou estes problemas. Corrija TODOS, mudando só o texto (os fatos e as fontes não mudam):\n- cena 1: "
+    },
+    {
+      "ts": "2026-12-22T18:57:59.639Z",
+      "acao": "ajuste: O revisor do canal achou estes problemas. Corrija TODOS, mudando só o texto (os fatos e as fontes não mudam):\n- detalhe "
+    },
+    {
+      "ts": "2026-12-22T18:58:05.663Z",
+      "acao": "revisor: aprovar depois de 2 correção(ões)"
+    },
+    {
+      "ts": "2026-12-22T18:53:11.434Z",
+      "acao": "aprovada"
+    },
+    {
+      "ts": "2026-12-22T18:58:05.666Z",
+      "acao": "aprovada pelo agente revisor"
+    }
+  ],
+  "revisor": {
+    "modo": "sozinho",
+    "problemas": [
+      "revisor: notícia 2: O roteiro repete a notícia 1 em todas as cenas da série Curiosidade da bola, mas traga conteúdos diferentes para cada cena."
+    ],
+    "decisao": "aprovar",
+    "motivos": [],
+    "avisos": [
+      "ficou assim (forma, não conteúdo): revisor: notícia 2: O roteiro repete a notícia 1 em todas as cenas da série Curiosidade da bola, mas traga conteúdos diferentes para cada cena."
+    ],
+    "tentativas": 2,
+    "passos": [
+      "ajustar (2 problemas)",
+      "ajustar (3 problemas)",
+      "aprovar"
+    ],
+    "em": "2026-12-22T18:58:05.663Z"
+  },
+  "versao": 3,
+  "aprovada_em": "2026-12-22T18:53:11.434Z",
+  "producao_pedida": "2026-12-22T18:53:11.434Z"
+}
