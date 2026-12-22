@@ -1,0 +1,267 @@
+{
+  "id": "V261221-3",
+  "criada_em": "2026-12-22T02:20:30.195Z",
+  "status": "aprovada",
+  "categoria": "placar",
+  "edicao": {
+    "nome": "fechamento",
+    "tipo": "fechamento",
+    "texto": "23:50",
+    "publicar_em": "2026-12-22T02:50:00.000Z"
+  },
+  "vence_em": "2026-12-22T05:20:30.195Z",
+  "tema": "Fechamento da noite: Premier League · LaLiga",
+  "placar": {
+    "dia": "2026-12-21",
+    "fonte": "espn",
+    "incompleto": false,
+    "falhas": [],
+    "jogos": [
+      {
+        "id": "401879202",
+        "liga": "eng.1",
+        "competicao": "Premier League",
+        "inicio": "2026-12-21T20:00:00.000Z",
+        "dia": "2026-12-21",
+        "estado": "post",
+        "situacao": "STATUS_FULL_TIME",
+        "detalhe": "Finalizado",
+        "adiado": false,
+        "final": true,
+        "mandante": "Chelsea",
+        "visitante": "Aston Villa",
+        "gols_mandante": 0,
+        "gols_visitante": 2,
+        "penaltis": null
+      },
+      {
+        "id": "401882765",
+        "liga": "esp.1",
+        "competicao": "LaLiga",
+        "inicio": "2026-12-21T20:00:00.000Z",
+        "dia": "2026-12-21",
+        "estado": "post",
+        "situacao": "STATUS_FULL_TIME",
+        "detalhe": "Finalizado",
+        "adiado": false,
+        "final": true,
+        "mandante": "Athletic Club",
+        "visitante": "Real Betis",
+        "gols_mandante": 2,
+        "gols_visitante": 1,
+        "penaltis": null
+      }
+    ],
+    "cortados": [],
+    "em_andamento": 0
+  },
+  "limites": {
+    "duracao_min_seg": 10,
+    "duracao_max_seg": 90
+  },
+  "noticias": [
+    {
+      "n": 1,
+      "manchete": "Premier League: resultados de 21/12",
+      "veiculo": "ESPN",
+      "link": "https://www.espn.com.br/futebol/resultados",
+      "assunto": "Premier League — resultados de 21/12",
+      "editoria": "resultados",
+      "nota": 10,
+      "violencia": false,
+      "fontes": [
+        {
+          "n": 1,
+          "dominio": "espn.com.br",
+          "url": "https://www.espn.com.br/futebol/resultados",
+          "titulo": "Resultados de Premier League — ESPN",
+          "data": "2026-12-21",
+          "trecho": "Chelsea 0 x 2 Aston Villa",
+          "completo": ""
+        }
+      ],
+      "checagem": {
+        "fato_central": "Premier League (21/12): Chelsea 0 x 2 Aston Villa",
+        "ressalvas": "",
+        "lados": "",
+        "data_do_fato": "2026-12-21",
+        "veredito": "PASSA",
+        "motivo": "",
+        "afirmacoes": [
+          {
+            "texto": "Chelsea 0 x 2 Aston Villa",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "n": 2,
+      "manchete": "LaLiga: resultados de 21/12",
+      "veiculo": "ESPN",
+      "link": "https://www.espn.com.br/futebol/resultados",
+      "assunto": "LaLiga — resultados de 21/12",
+      "editoria": "resultados",
+      "nota": 10,
+      "violencia": false,
+      "fontes": [
+        {
+          "n": 1,
+          "dominio": "espn.com.br",
+          "url": "https://www.espn.com.br/futebol/resultados",
+          "titulo": "Resultados de LaLiga — ESPN",
+          "data": "2026-12-21",
+          "trecho": "Athletic Club 2 x 1 Real Betis",
+          "completo": ""
+        }
+      ],
+      "checagem": {
+        "fato_central": "LaLiga (21/12): Athletic Club 2 x 1 Real Betis",
+        "ressalvas": "",
+        "lados": "",
+        "data_do_fato": "2026-12-21",
+        "veredito": "PASSA",
+        "motivo": "",
+        "afirmacoes": [
+          {
+            "texto": "Athletic Club 2 x 1 Real Betis",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "noticias_fora": [],
+  "roteiro": {
+    "gancho_fala": "Aston Villa vence Chelsea por dois a zero.",
+    "gancho_tela": "Fechamento da noite",
+    "gancho_jogo": "401879202",
+    "cenas": [
+      {
+        "noticia": 1,
+        "editoria": "resultados",
+        "tela": "Premier League",
+        "destaque": "",
+        "imagens": [],
+        "imagem_prompt": "scoreboard",
+        "imagem_ia": "",
+        "fala": "Na Premier League: Chelsea zero, Aston Villa dois.",
+        "placar": {
+          "competicao": "Premier League",
+          "liga": "eng.1",
+          "dia": "2026-12-21",
+          "jogos": [
+            {
+              "id": "401879202",
+              "liga": "eng.1",
+              "competicao": "Premier League",
+              "inicio": "2026-12-21T20:00:00.000Z",
+              "dia": "2026-12-21",
+              "estado": "post",
+              "situacao": "STATUS_FULL_TIME",
+              "detalhe": "Finalizado",
+              "adiado": false,
+              "final": true,
+              "mandante": "Chelsea",
+              "visitante": "Aston Villa",
+              "gols_mandante": 0,
+              "gols_visitante": 2,
+              "penaltis": null
+            }
+          ]
+        }
+      },
+      {
+        "noticia": 2,
+        "editoria": "resultados",
+        "tela": "LaLiga",
+        "destaque": "",
+        "imagens": [],
+        "imagem_prompt": "scoreboard",
+        "imagem_ia": "",
+        "fala": "Na LaLiga: Athletic Club dois, Real Betis um.",
+        "placar": {
+          "competicao": "LaLiga",
+          "liga": "esp.1",
+          "dia": "2026-12-21",
+          "jogos": [
+            {
+              "id": "401882765",
+              "liga": "esp.1",
+              "competicao": "LaLiga",
+              "inicio": "2026-12-21T20:00:00.000Z",
+              "dia": "2026-12-21",
+              "estado": "post",
+              "situacao": "STATUS_FULL_TIME",
+              "detalhe": "Finalizado",
+              "adiado": false,
+              "final": true,
+              "mandante": "Athletic Club",
+              "visitante": "Real Betis",
+              "gols_mandante": 2,
+              "gols_visitante": 1,
+              "penaltis": null
+            }
+          ]
+        }
+      }
+    ],
+    "fechamento_fala": "Esse foi o fechamento do VARzeiro. Amanhã cedo tem o placar completo: segue o canal.",
+    "fechamento_tela": "Amanhã cedo tem *placar*",
+    "serie": "Fechamento da noite",
+    "titulo": "Fechamento da noite (21/12): Premier League, LaLiga | VARzeiro",
+    "descricao": "Os resultados de 21/12 (jogos já encerrados; os outros vêm no placar de amanhã cedo), competição por competição. Fonte: ESPN.",
+    "pergunta": "Qual resultado mais te surpreendeu? 👇",
+    "hashtags": [
+      "futebol",
+      "placar",
+      "PremierLeague",
+      "LaLiga"
+    ]
+  },
+  "duracao_estimada": 17,
+  "alertas": [],
+  "historico": [
+    {
+      "ts": "2026-12-22T02:20:30.195Z",
+      "acao": "criada (fechamento, espn)"
+    },
+    {
+      "ts": "2026-12-22T02:20:56.956Z",
+      "acao": "revisor (placar): aprovar"
+    },
+    {
+      "ts": "2026-12-22T02:20:57.720Z",
+      "acao": "aprovada"
+    },
+    {
+      "ts": "2026-12-22T02:20:57.720Z",
+      "acao": "aprovada pelo agente revisor"
+    }
+  ],
+  "revisor": {
+    "modo": "sozinho",
+    "problemas": [],
+    "conferencia": [],
+    "decisao": "aprovar",
+    "motivos": [],
+    "avisos": [],
+    "tentativas": 0,
+    "passos": [
+      "aprovar"
+    ],
+    "em": "2026-12-22T02:20:56.956Z"
+  },
+  "telegram_msg": 203,
+  "mensagens": [
+    203
+  ],
+  "aprovada_em": "2026-12-22T02:20:57.720Z",
+  "producao_pedida": "2026-12-22T02:20:57.720Z"
+}
