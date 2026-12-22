@@ -271,7 +271,7 @@ Devolva:
   1. o fato curioso, direto. 2. como aconteceu. 3. o que veio depois.
   4. o detalhe que quase ninguém sabe.
   Cada parte com: fala, tela (a frase da parte, até 7 palavras, 1 trecho entre *asteriscos*; números em ALGARISMOS), destaque (o dado
-  mais forte DESTA parte, até 3 palavras ou um número com unidade; tem que estar nos fatos), contexto (frase-chave do destaque, até 8
+  mais forte DESTA parte, até 3 palavras ou um número com unidade; número e ano SEMPRE em ALGARISMOS, ex.: "1954"; tem que estar nos fatos), contexto (frase-chave do destaque, até 8
   palavras, sem repetir o número), imagem_ia (DESCRIÇÃO EM INGLÊS de uma cena CONCRETA para um gerador de imagens, 1 ou 2 frases, com UM
   sujeito principal; NUNCA escudo, uniforme ou cores de clube real, logotipo, troféu oficial nem rosto de jogador; nunca texto legível; não escreva estilo) e
   imagens (1 a 3 TERMOS DE BUSCA EM INGLÊS, 2 a 5 palavras, coisa ou lugar). As 4 partes com imagens DIFERENTES entre si.

@@ -160,3 +160,6 @@
 - Mesma checagem (2 veículos ou fonte oficial), mesmo editor; trava nova barra "hoje", "este ano", 2026 etc. Na dúvida, troca de tema.
 - Sai só se o horário (12h30; placar e fechamento não contam) ficou vazio 90 min depois. Máximo de 1 feita por dia, até 3 guardadas, validade de 45 dias.
 - Desligar: `reserva.ativo: false` no config.yml.
+
+## 22/12/2026 — reserva: destaque da tela em algarismos
+- A 1ª reserva (V261222-2) trouxe o ano por extenso no selo da tela, cortado. O prompt pede algarismo e o código avisa o editor, que manda corrigir.
