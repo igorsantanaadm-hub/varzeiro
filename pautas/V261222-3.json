@@ -1,0 +1,759 @@
+{
+  "id": "V261222-3",
+  "criada_em": "2026-12-22T13:37:15.048Z",
+  "status": "aprovada",
+  "categoria": "giro",
+  "edicao": {
+    "nome": "dia",
+    "tipo": "giro",
+    "texto": "12:30",
+    "publicar_em": "2026-12-22T15:30:00.000Z"
+  },
+  "vence_em": "2026-12-22T23:37:15.048Z",
+  "tema": "Neymar renova contrato com o Santos até o fim de 2027 · Dez jogadores recebem suspensão de 100 anos por escândalo de apostas · Presidente eleito do Corinthians quer venda de naming rights",
+  "noticias": [
+    {
+      "manchete": "Neymar renova com o Santos até o fim de 2027 e seguirá no clube para a Libertadores",
+      "veiculo": "Agora RN",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5XbHJNazdNQXBQN2N3NGN5bGJFZjEwdnJrUklnaUxnd3ZSV0d0bmtVVG81SVlIaU9yNGgzN3VJdnZweXZncnlBWXhZYzRhWnJlQ1VybjZjVXRCQzdzMUItaXJGb2dNaF9VQ3dWNlhXWnRPSklxajVMa3dwSFFRM0E?oc=5",
+      "assunto": "Neymar renova contrato com o Santos até o fim de 2027",
+      "editoria": "mercado da bola",
+      "nota": 10,
+      "violencia": false,
+      "checagem": {
+        "afirmacoes": [
+          {
+            "texto": "Neymar renovou com o Santos até o fim de dezembro de 2027.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2,
+              3,
+              4,
+              5,
+              6
+            ],
+            "independentes": 5,
+            "oficial": false,
+            "veiculos": [
+              "timesbrasil.com.br",
+              "ESPN",
+              "SBT News",
+              "band.com.br",
+              "agorarn.com.br",
+              "v9vitoriosa.com.br"
+            ],
+            "reconhecidos": 3
+          },
+          {
+            "texto": "Neymar seguirá no clube para disputar a próxima edição da Libertadores.",
+            "status": "FONTE ÚNICA",
+            "fontes": [
+              1,
+              5
+            ],
+            "independentes": 2,
+            "oficial": false,
+            "veiculos": [
+              "timesbrasil.com.br",
+              "agorarn.com.br"
+            ],
+            "reconhecidos": 0
+          },
+          {
+            "texto": "A informação foi confirmada pelo clube nesta segunda-feira (21).",
+            "status": "FONTE ÚNICA",
+            "fontes": [
+              2
+            ],
+            "independentes": 1,
+            "oficial": false,
+            "veiculos": [
+              "ESPN"
+            ],
+            "reconhecidos": 1
+          }
+        ],
+        "fato_central": "Neymar renovou contrato com o Santos até dezembro de 2027 e disputará a Libertadores.",
+        "ressalvas": "",
+        "lados": "",
+        "data_do_fato": "21/12/2026",
+        "veredito": "PASSA",
+        "motivo": "O fato central está amplamente confirmado por múltiplas matérias e fontes com data recente de 22/12/2026.",
+        "ajustes": [
+          "rebaixei \"Neymar seguirá no clube para disputar a próxima ed…\" (só 0 veículo reconhecido entre timesbrasil.com.br, agorarn.com.br)"
+        ]
+      },
+      "fontes": [
+        {
+          "n": 1,
+          "titulo": "Neymar renova com o Santos até dezembro de 2027 e disputará a Libertadores",
+          "url": "https://timesbrasil.com.br/esportes/neymar-renova-com-o-santos-ate-dezembro-de-2027-e-disputara-a-libertadores",
+          "dominio": "timesbrasil.com.br",
+          "data": "Tue, 22 Dec 2026 00:00:00 GMT",
+          "trecho": "KEY POINTS. Neymar renovou com o Santos até 31 de dezembro de 2027 e disputará a próxima edição da Libertadores. Desde seu retorno ao clube, em 2025,",
+          "completo": "",
+          "manchete": false
+        },
+        {
+          "n": 2,
+          "titulo": "Neymar encerra novela e renova com Santos até fim de 2027",
+          "url": "https://www.espn.com.br/futebol/santos/artigo/_/id/17666708/neymar-renova-santos-fim-2027",
+          "dominio": "espn.com.br",
+          "data": "Tue, 22 Dec 2026 00:00:00 GMT",
+          "trecho": "Neymar renovou com o Santos por mais uma temporada. A informação foi confirmada pelo clube nesta segunda-feira (21). O acerto já estava encaminhado,",
+          "completo": "",
+          "manchete": false
+        },
+        {
+          "n": 3,
+          "titulo": "Neymar renova com o Santos até dezembro de 2027",
+          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPUlVMa2NPWkthTEd6QWJiVVNrbmtBM0s0ZDAxN3U1ekRaUng5c2lrdFdvQjdLV002dndiRjRYbWhGcEZ3NG8ta0Z3Q2VjX0dRTWV5elpTYjdaNUczOXNJSjZJd1hEY1lod3hiazFEeFNXRy1tTV9RNUZnUmJGTzRMcUpfdmlGcTJxTHlQdkdmOW1Kb1VaVUE?oc=5",
+          "dominio": "sbtnews.sbt.com.br",
+          "data": "2026-12-21",
+          "trecho": "Neymar renova com o Santos até dezembro de 2027",
+          "completo": "",
+          "manchete": true
+        },
+        {
+          "n": 4,
+          "titulo": "Neymar renova com o Santos até o fim de 2027",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQdkt1WU5RZ1VkYU1jNHJucmxQcGI0d1NsQ2Q0aE1IdUhNT2NuMHpzWmNzakc3VHFmT3pMdElqN2w0dzR6T3RjXzl5ZVMxR1JXQkxvbWg1dkNmbDlPS05nODVuUmpMM2NUbGh1YmVUcGVVS1NZWEZFeXdtTHRQU1FvRXExUkpxeDZLSUFnYnVNa1I5Q2JVZW9mY1FSckYwU1k?oc=5",
+          "dominio": "band.com.br",
+          "data": "2026-12-21",
+          "trecho": "Neymar renova com o Santos até o fim de 2027",
+          "completo": "",
+          "manchete": true
+        },
+        {
+          "n": 5,
+          "titulo": "Neymar renova com o Santos até o fim de 2027 e seguirá no clube para a Libertadores",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5XbHJNazdNQXBQN2N3NGN5bGJFZjEwdnJrUklnaUxnd3ZSV0d0bmtVVG81SVlIaU9yNGgzN3VJdnZweXZncnlBWXhZYzRhWnJlQ1VybjZjVXRCQzdzMUItaXJGb2dNaF9VQ3dWNlhXWnRPSklxajVMa3dwSFFRM0E?oc=5",
+          "dominio": "agorarn.com.br",
+          "data": "2026-12-22",
+          "trecho": "Neymar renova com o Santos até o fim de 2027 e seguirá no clube para a Libertadores",
+          "completo": "",
+          "manchete": true
+        },
+        {
+          "n": 6,
+          "titulo": "Neymar renova com o Santos até dezembro de 2027",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBsVklEbktoUVRxVnV3aEFRX0Iza2xUZkNhaUp3N3dDWWZiMko1bkhucF9UR2xLcEdQSjl5VHpTSTFzNTJBbjZkdjFWZ0ViMlZLZUp0VFVRYzVwdC1wNklya0RkbmxKX2xoRzFLMWFVM3lSZml6cEo3QWVNLVBWZ3M?oc=5",
+          "dominio": "v9vitoriosa.com.br",
+          "data": "2026-12-22",
+          "trecho": "Neymar renova com o Santos até dezembro de 2027",
+          "completo": "",
+          "manchete": true
+        }
+      ],
+      "n": 1
+    },
+    {
+      "manchete": "Dez jogadores pegam 100 anos de suspensão por apostas no México",
+      "veiculo": "www.band.com.br",
+      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOOF9QcGZmVXJPVmlPV2RrNnRDNXFiT05nV2xaMV9vbS02M0FYeUpackwyMmFzbnRHM3NTamxrODN1dnd0RnBNQmE0d2RiZXlJU2cteU1yNVNfT0RISTVYZkVwSlRXMmxya252RTlNeF9jdUp3eDE1anhpTkpmSmQ0NDlvNzJGaWRjcjRiR2kwWFBMbm1YYWhnNFNtWUhla0otR0hpalZUREx1V0pVSmZXX2MydVBEek9SdUVtUjJfSExRVDh1?oc=5",
+      "assunto": "Dez jogadores recebem suspensão de 100 anos por escândalo de apostas",
+      "editoria": "futebol internacional",
+      "nota": 8,
+      "violencia": false,
+      "checagem": {
+        "afirmacoes": [
+          {
+            "texto": "Dez jogadores foram suspensos, somando um total de 100 anos de punição, por envolvimento em apostas esportivas e manipulação de resultados no México.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2
+            ],
+            "independentes": 2,
+            "oficial": false,
+            "veiculos": [
+              "reporterdiario.com.br",
+              "band.com.br"
+            ],
+            "reconhecidos": 1
+          }
+        ],
+        "fato_central": "Dez jogadores pegam 100 anos de suspensão por envolvimento em apostas e manipulação de resultados no México.",
+        "ressalvas": "Não foram divulgados os nomes específicos dos jogadores ou os clubes envolvidos nas matérias.",
+        "lados": "",
+        "data_do_fato": "22/12/2026",
+        "veredito": "PASSA",
+        "motivo": "O fato central é recente e está confirmado por mais de uma fonte.",
+        "ajustes": []
+      },
+      "fontes": [
+        {
+          "n": 1,
+          "titulo": "10 jogadores mexicanos são suspensos por envolvimento em apostas",
+          "url": "https://www.reporterdiario.com.br/noticia/3948360/10-jogadores-mexicanos-sao-suspensos-por-envolvimento-em-apostas",
+          "dominio": "reporterdiario.com.br",
+          "data": "Tue, 22 Dec 2026 13:00:00 GMT",
+          "trecho": "Dez jogadores foram suspensos, somando um total de 100 anos de punição, por envolvimento em apostas esportivas e também manipulação de resultados,",
+          "completo": "",
+          "manchete": false
+        },
+        {
+          "n": 2,
+          "titulo": "Dez jogadores pegam 100 anos de suspensão por apostas no México",
+          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOOF9QcGZmVXJPVmlPV2RrNnRDNXFiT05nV2xaMV9vbS02M0FYeUpackwyMmFzbnRHM3NTamxrODN1dnd0RnBNQmE0d2RiZXlJU2cteU1yNVNfT0RISTVYZkVwSlRXMmxya252RTlNeF9jdUp3eDE1anhpTkpmSmQ0NDlvNzJGaWRjcjRiR2kwWFBMbm1YYWhnNFNtWUhla0otR0hpalZUREx1V0pVSmZXX2MydVBEek9SdUVtUjJfSExRVDh1?oc=5",
+          "dominio": "band.com.br",
+          "data": "2026-12-22",
+          "trecho": "Dez jogadores pegam 100 anos de suspensão por apostas no México",
+          "completo": "",
+          "manchete": true
+        }
+      ],
+      "n": 3
+    },
+    {
+      "manchete": "Presidente eleito do Corinthians quer venda de naming rights da Arena por mais de R$ 1 bilhão",
+      "veiculo": "ge",
+      "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPbTdWbUVZd3ZmdmktcEZYdUdJWW14a2hMRUlNQ3U4TFJLdjhQZEk5VGxHQXNpcUpmekZXZTBOMEFFQ2FTbGNMWTUwTFhNN1ZFNVVMTjJPR1doYVFzZ2RsR19MNXVqOW9SREpMQlVmM3V2ajNmZHBqUGNYV1dvR21pS2oxVUtqQWFqS1RyenpEcVZlTTlHZnVMVUJ2bWtwZVVsbkNWbTY5MTJFVUtxTDBha1kxWFJELTZfdC1IYmxBOHNCdk9tbkp3SHJSUFRuRFFmN3NlWDNXN2MzU1ZlVTlkLTdyRXlPazNzWlE2eFBMSUdOUXJ5eDFV0gGGAkFVX3lxTFBBMDZ0cUVuNmtzalMtR0s4dFVQOFpBUmhEYXBwd3RidTFpbkcxNmZGTDlYLTlEcC1rbzJGOW5zOHFQT0tzVHZPd1ZzaUl1TDZZaThDSTZQTFJTdG5JX1ozaW00M0ViMWZwTlNSclNaTGdJVGh4RXZDUDNDTzFuWGdRVlRpWFBpTVpnYlI4N0lUY2pyVnlIdWhiS1hUMVlCOF91aEM0VTNPZjBiNUlTcEhuakJGcm1uckF5ODZPTjRkZkdMXzFuaTZjbHJCa1VObF9VQVVLN0FIQmdMckwwUE9YVU00ZlQyWWhwTWFVUlkzdG4wRnNCQ1ZVMzV0NGdRaTN6R1hyQWc?oc=5",
+      "assunto": "Presidente eleito do Corinthians quer venda de naming rights",
+      "editoria": "Brasileirão",
+      "nota": 7,
+      "violencia": false,
+      "checagem": {
+        "afirmacoes": [
+          {
+            "texto": "O presidente eleito do Corinthians, Sergio Janikian, afirmou que quer fechar acordo de naming rights de pelo menos R$ 1 bilhão em dez anos para o estádio do clube.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2,
+              3,
+              5
+            ],
+            "independentes": 4,
+            "oficial": false,
+            "veiculos": [
+              "ge",
+              "abcdoabc.com.br",
+              "tribunadejundiai.com.br",
+              "tvsimbrasil.com.br"
+            ],
+            "reconhecidos": 1
+          },
+          {
+            "texto": "Segundo Janikian, a Hypera Pharma apresentou uma proposta ao então presidente Osmar Stabile para pagar R$ 680 milhões em 17 anos pelos naming rights.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              5
+            ],
+            "independentes": 2,
+            "oficial": false,
+            "veiculos": [
+              "ge",
+              "tvsimbrasil.com.br"
+            ],
+            "reconhecidos": 1
+          },
+          {
+            "texto": "O presidente eleito declarou que está conversando com dois grupos econômicos fortes sobre a venda dos naming rights.",
+            "status": "FONTE ÚNICA",
+            "fontes": [
+              1
+            ],
+            "independentes": 1,
+            "oficial": false,
+            "veiculos": [
+              "ge"
+            ],
+            "reconhecidos": 1
+          }
+        ],
+        "fato_central": "O presidente eleito do Corinthians, Sergio Janikian, afirmou que quer negociar os naming rights da Arena por pelo menos R$ 1 bilhão em dez anos e considera insuficiente a proposta de R$ 680 milhões em 17 anos apresentada pela Hypera Pharma.",
+        "ressalvas": "A negociação ainda está no plano de conversas com grupos econômicos e depende de futuros acordos.",
+        "lados": "",
+        "data_do_fato": "21/12/2026",
+        "veredito": "PASSA",
+        "motivo": "O fato central está amplamente confirmado pelas fontes e matérias recentes do dia 22/12/2026.",
+        "ajustes": [
+          "rebaixei \"O presidente eleito declarou que está conversando …\" (só 1 veículo independente, sem fonte oficial)"
+        ]
+      },
+      "fontes": [
+        {
+          "n": 1,
+          "titulo": "Naming rights da Arena Corinthians: Janikian quer R$ 1 bilhão | Ge",
+          "url": "https://ge.globo.com/futebol/times/corinthians/noticia/2026/12/21/presidente-eleito-do-corinthians-quer-venda-de-naming-rights-da-arena-por-mais-de-r-1-bilhao.ghtml",
+          "dominio": "ge.globo.com",
+          "data": "Tue, 22 Dec 2026 00:59:47 GMT",
+          "trecho": "“Comemoração constrangedora”, dispara Roger sobre caso Yuri Alberto e Corinthians “Comemoração constrangedora”, dispara Roger sobre caso Yuri Alberto e Corinthians Adicione o ge aos Favoritos do Google Adicionar O presidente eleito Sergio Janikian reafirmou a intenção de fechar acordo de naming rights de pelo menos R$ 1 bilhão em dez anos para o estádio do Corinthians e disse estar negociando com duas empresas. [...] Em entrevista à Rádio Bandeirantes nesta segunda-feira, Janikian disse que a Hypera Pharma, dona da marca Neo Química que hoje dá nome à Arena, apresentou uma proposta ao presidente Osmar Stabile para pagar R$ 680 milhões em 17 anos. Ele ponderou, contudo, que o valor desejado é muito maior do que esse. [...] Como mostrou o ge, a negociação para quitação da Arena e mudança no contrato de naming rights não avançou, à espera do novo presidente, que assumirá o cargo em 4 de jan",
+          "completo": "“Comemoração constrangedora”, dispara Roger sobre caso Yuri Alberto e Corinthians “Comemoração constrangedora”, dispara Roger sobre caso Yuri Alberto e Corinthians Adicione o ge aos Favoritos do Google Adicionar O presidente eleito Sergio Janikian reafirmou a intenção de fechar acordo de naming rights de pelo menos R$ 1 bilhão em dez anos para o estádio do Corinthians e disse estar negociando com duas empresas. Em entrevista à Rádio Bandeirantes nesta segunda-feira, Janikian disse que a Hypera Pharma, dona da marca Neo Química que hoje dá nome à Arena, apresentou uma proposta ao presidente Osmar Stabile para pagar R$ 680 milhões em 17 anos. Ele ponderou, contudo, que o valor desejado é muito maior do que esse. — Existe essa proposta, mas, no meu entendimento, não é boa para o Corinthians. 'Ah, mas ela vai pagar a Arena'. Não importa. Eu acho que não é boa para o Corinthians, porque é uma proposta de comprometimento de 17 anos de um negócio que eu acho que vale muito mais do que R$ 680 milhões. Eu acho que não pode valer nada menor do que R$ 1 bilhão, nada a menos do que isso, por dez anos. — Nós temos três exemplos aqui em São Paulo, Pacaembu, Palmeiras e Corinthians. Essas duas foram vendidas por valores acima de 1 bilhão. Por que com o Corinthians tem que valer menos? O Corinthians é o que mais gente leva para o estádio. Toda semana tem 40 mil pessoas lá. O Corinthians é a maior audiência da Globo. Por que o nosso tem que valer menos? Eu não acho que é um bom negócio. É que, no Corinthians, a gente se acostumou a apequenar o clube. Eu não vou mais apequenar o clube. Se alguém vier com uma proposta com valor que eu entenda que é o correto, a gente vai aceitar. A Hypera Pharma apresentou a proposta na reta final do mandato, quando o agora licenciado Osmar Stabile ainda estava no cargo, segundo o site Identidade Corinthiana. Seriam R$ 680 milhões ao longo de 17 anos. Neo Química Arena antes de Corinthians x Fluminense — Foto: Marcos Ribolli Conforme apurado pelo ge , a operação seria incluída no acordo que a diretoria vinha negociando há meses com a Caixa Econômica Federal, com quem o Corinthians tem uma dívida de mais de R$ 600 milhões pelo financiamento para construção do estádio. O atual contrato de naming rights, assinado em 2020, prevê repasses de R$ 15 milhões por ano, corrigidos pela inflação, o que hoje dá mais de R$ 20 milhões. Como mostrou o ge , a negociação para quitação da Arena e mudança no contrato de naming rights não avançou, à espera do novo presidente, que assumirá o cargo em 4 de janeiro de 2027. — Não é que eu vou quitar. Eu gostaria muito de poder falar isso, mas eu vou trabalhar incansavelmente para que isso aconteça. Eu tenho plano. E eu acho que esse plano é muito viável, muito factível. Eu já estou conversando com dois grupos econômicos muito fortes — disse Janikian. Ele ressaltou que, mesmo com outra empresa assumindo os naming rights da Arena, a intenção é manter a parceria comercial com a Hypera Pharma. — A Neo Química, a Hypera Pharma, tem muito interesse de continuar com algum tipo de parceria com o Corinthians e o Corinthians da mesma forma tem muito interesse de continuar a parceria com eles. Em qual modelo? A gente não sabe. Nós vamos discutir algumas opções. Se é com Arena, com camisa, com bandeira... Não sei. Existe intenção de ambas as partes de seguir com uma parceria comercial. E eu também tenho outras duas opções muito fortes. + Assista: tudo sobre o Corinthians na Globo, sportv e ge",
+          "manchete": false
+        },
+        {
+          "n": 2,
+          "titulo": "Corinthians: Presidente eleito quer mais de R$ 1 bi por naming rights e rejeita Caixa",
+          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE81Uy11YlFRbm45aGtxWklrSTcyTEtKSkhVSU5Ec3FsMlQtVEVMS2s3V0lJX2k3Q3d3NDZWSlRxQ3E1dmY5cFNzeUlTMW45SThYQjNOVC0xV3FxV0lSbUFWU2VUS08tOGxkc09EVUhQQnhvcjJHelVabXNfUQ?oc=5",
+          "dominio": "abcdoabc.com.br",
+          "data": "2026-12-22",
+          "trecho": "Corinthians: Presidente eleito quer mais de R$ 1 bi por naming rights e rejeita Caixa",
+          "completo": "",
+          "manchete": true
+        },
+        {
+          "n": 3,
+          "titulo": "Presidente do Corinthians quer R$ 1 bilhão por naming rights da Arena",
+          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxObHBhOEl5WXhWZTlCN2FVbExSMHdfZEVldkJUVHNOTVYtQ3BYbXlnS1dmYWJFYk0wVThPRjlmVngzSGpUUTBMTURpdkxFYkdNWTh4UTloZi1lenUwVzNMVG9ZbklONVlabzhYNGhUd0dEanFkMkExYXQzVXZFUVg0X2tEdnNQUWEwY3ZqZnNzdzkzM1RjTGM3RXR6X09hYkh5MGI1YjNGcmJyZXNhbHVuWHBXcHFIUQ?oc=5",
+          "dominio": "tribunadejundiai.com.br",
+          "data": "2026-12-22",
+          "trecho": "Presidente do Corinthians quer R$ 1 bilhão por naming rights da Arena",
+          "completo": "",
+          "manchete": true
+        },
+        {
+          "n": 4,
+          "titulo": "Presidente eleito do Corinthians dialoga com executivo de gigante chinesa por naming rights da Arena",
+          "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQaG9vNHdIRHNyRHNjTTU2YlItaDRIdlNSWTRJcnRMZFR4SUlMTlVvR25scTZHcjlQbDRnMWtYUkdLRlE3dkh6WURsU2REeUF5eUlaWUJyaVlJZzBJXzlBT3NwUHpnUzhFZXBmanJXLVBnOHZ1QTRXMUFYSHhZWDUzcjdOM1F5XzZROUdyQS05cE9wNGhxY2YzdjBhVU5rb3MwOGFESlZZWFdZWkE1LVE1WGxZSmU5SndONzdBSS1pczhlM3hDNlJPYXNxVS13S1RDc2tCZmhJRkdpZjJsdGlud1M3TTBYWFJmY0VhUFNDX2Q?oc=5",
+          "dominio": "meutimao.com.br",
+          "data": "2026-12-22",
+          "trecho": "Presidente eleito do Corinthians dialoga com executivo de gigante chinesa por naming rights da Arena",
+          "completo": "",
+          "manchete": true
+        },
+        {
+          "n": 5,
+          "titulo": "Janikian recusa R$ 680 mi e quer R$ 1 bi por naming rights da Arena",
+          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOck5YV0ZZS09aWW5ubDFobXdNQnNoQ19Jc2dIdFlpY0l0WUdGbWM0Y0NHRFVialI1OENLaWN4UEZKLTNEVDJiUng5elhlX1hFRF9lS1pxT09WRVVtbWN2ckEyQ0dhcm1uZEdfVk84RkF5UlZxSHRCWW9BNG05RFN5YXNmWjcxQ2hneV9kU3l2cVMwMkVILVF6QlB1dTFlY01KU1YxSzdLcWxhMVNKNGFkT3JYYjIwQmwzLWk3Yg?oc=5",
+          "dominio": "tvsimbrasil.com.br",
+          "data": "2026-12-22",
+          "trecho": "Janikian recusa R$ 680 mi e quer R$ 1 bi por naming rights da Arena",
+          "completo": "",
+          "manchete": true
+        }
+      ],
+      "n": 4
+    }
+  ],
+  "noticias_fora": [
+    {
+      "manchete": "Neymar fica no Santos até 2027 e terá nova oportunidade de disputar a Libertadores",
+      "veiculo": "www.deolhonacidade.net",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNbDNEbXF2ZjlKa1hkMmREQjBYVUFGakE0WnZJQm9leW9vYXRQSngtRlRPQTUtVmtMU2YtdjZwNXZPaXJhOE1mN2Q3di1Vd1VhMThxR3d0RjZ4MHRodkRkTEMydEhwUDlpbENUSHZfcFdyak1HakFFVmZ1b05GSmQxaHFBRFlHQUNKVmd5U3MzSG1UQXE3ZTFnbWsyVnFfZGdSRkFoYnZ3VkhoZEV3Uko3REtGSQ?oc=5",
+      "assunto": "Neymar permanece no Santos até 2027 para disputar a Libertadores",
+      "editoria": "mercado da bola",
+      "nota": 10,
+      "violencia": false,
+      "checagem": {
+        "afirmacoes": [
+          {
+            "texto": "Neymar renovou contrato com o Santos até 31 de dezembro de 2027.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2,
+              3,
+              5,
+              6,
+              7
+            ],
+            "independentes": 6,
+            "oficial": false,
+            "veiculos": [
+              "campograndenews.com.br",
+              "deolhonacidade.net",
+              "tvsimbrasil.com.br",
+              "cartacapital.com.br",
+              "SBT News",
+              "Terra"
+            ],
+            "reconhecidos": 3
+          },
+          {
+            "texto": "A renovação garante a ele uma nova oportunidade de disputar a Libertadores pelo clube.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2,
+              5,
+              7
+            ],
+            "independentes": 4,
+            "oficial": false,
+            "veiculos": [
+              "campograndenews.com.br",
+              "deolhonacidade.net",
+              "cartacapital.com.br",
+              "Terra"
+            ],
+            "reconhecidos": 2
+          },
+          {
+            "texto": "O acordo salarial já estava fechado desde o começo do mês.",
+            "status": "FONTE ÚNICA",
+            "fontes": [
+              3
+            ],
+            "independentes": 1,
+            "oficial": false,
+            "veiculos": [
+              "tvsimbrasil.com.br"
+            ],
+            "reconhecidos": 0
+          }
+        ],
+        "fato_central": "Neymar renovou contrato com o Santos até dezembro de 2027 e disputará a Libertadores pelo clube.",
+        "ressalvas": "",
+        "lados": "",
+        "data_do_fato": "21/12/2026",
+        "veredito": "PASSA",
+        "motivo": "A notícia é recente, oficializada pelo clube e confirmada por múltiplas fontes confiáveis.",
+        "ajustes": []
+      },
+      "fontes": [
+        {
+          "n": 1,
+          "titulo": "Neymar renova com o Santos e volta a disputar a Libertadores em 2027",
+          "url": "https://www.campograndenews.com.br/esportes/neymar-renova-com-o-santos-e-volta-a-disputar-a-libertadores-em-2027",
+          "dominio": "campograndenews.com.br",
+          "data": "Tue, 22 Dec 2026 02:00:00 GMT",
+          "trecho": "Neymar da Silva Santos Júnior, de 34 anos, renovou contrato com o Santos até 31 de dezembro de 2027. O clube paulista anunciou a permanência do camisa 10 na",
+          "completo": "",
+          "manchete": false
+        },
+        {
+          "n": 2,
+          "titulo": "Neymar fica no Santos até 2027 e terá nova oportunidade de disputar a Libertadores",
+          "url": "https://www.deolhonacidade.net/neymar-fica-no-santos-ate-2027-e-tera-nova-oportunidade-de-disputar-a-libertadores",
+          "dominio": "deolhonacidade.net",
+          "data": "Tue, 22 Dec 2026 12:00:00 GMT",
+          "trecho": "Atacante estende vínculo com o clube paulista até dezembro do próximo ano. Camisa 10 participou da campanha que levou o Peixe de volta à competição",
+          "completo": "",
+          "manchete": false
+        },
+        {
+          "n": 3,
+          "titulo": "Santos anuncia renovação de contrato de Neymar até 2027",
+          "url": "https://tvsimbrasil.com.br/sp/santos/esportes/noticia/2026/12/21/santos-anuncia-renovacao-contrato-neymar",
+          "dominio": "tvsimbrasil.com.br",
+          "data": "Tue, 22 Dec 2026 00:00:00 GMT",
+          "trecho": "O clube anunciou na segunda-feira (21 de dezembro) a renovação com Neymar até dezembro de 2027; acordo salarial já estava fechado desde o começo do mês.",
+          "completo": "",
+          "manchete": false
+        },
+        {
+          "n": 4,
+          "titulo": "De Pelé ao maior jejum da carreira: os desafios de Neymar no Santos em 2027",
+          "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOOUM3ZWZ1azltMzIyRDFxTUJvU1JZWGluMlV6YTAzLVlHRVFCQ0tpOFBIT1pPSUVheVBMUG1ud3M4LXN2bFBuM3RFRW5TUjFqM2RwaTFXLV9INzdPRVZDRjQ3WlhCek5XNndCcjFWRzdZUXZheTNWTG5UelJWZkhSeWoySGJuSzIweThGa3FqVFR2ZmRvN3ZQazlHN0I2NTZ6YnFMZzhzRDRVQ2pFWFduR2dENUhYQVR0T3BFRHN2cFktd0Q2T1UtcFVR?oc=5",
+          "dominio": "uol.com.br",
+          "data": "2026-12-22",
+          "trecho": "De Pelé ao maior jejum da carreira: os desafios de Neymar no Santos em 2027",
+          "completo": "",
+          "manchete": true
+        },
+        {
+          "n": 5,
+          "titulo": "Neymar renova com o Santos até 2027 e disputará a Libertadores pelo clube",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNN3JudEpoTGpoTzJSQnFvZTB6ekJpU05VcjhVQ1ZBWkRrVjRWbkVWeUtIeW10ck41ZE5ETnZNb25FdFRiNTFfZGRESmlrOEE5YVFrMWRxcXNDUG1rcFY0Tlk0ZndzdVAxSF9fN2p1SHFOVXBtOFI4c0M0R3RDSHVscEFBbVNCd01pN2lLckhyZ2ptRjc4RXNKeFhNUnktZThMZHBJMTRKTXZIaURBMThjRG95M2s?oc=5",
+          "dominio": "cartacapital.com.br",
+          "data": "2026-12-21",
+          "trecho": "Neymar renova com o Santos até 2027 e disputará a Libertadores pelo clube",
+          "completo": "",
+          "manchete": true
+        },
+        {
+          "n": 6,
+          "titulo": "Neymar renova com o Santos até dezembro de 2027",
+          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPUlVMa2NPWkthTEd6QWJiVVNrbmtBM0s0ZDAxN3U1ekRaUng5c2lrdFdvQjdLV002dndiRjRYbWhGcEZ3NG8ta0Z3Q2VjX0dRTWV5elpTYjdaNUczOXNJSjZJd1hEY1lod3hiazFEeFNXRy1tTV9RNUZnUmJGTzRMcUpfdmlGcTJxTHlQdkdmOW1Kb1VaVUE?oc=5",
+          "dominio": "sbtnews.sbt.com.br",
+          "data": "2026-12-21",
+          "trecho": "Neymar renova com o Santos até dezembro de 2027",
+          "completo": "",
+          "manchete": true
+        },
+        {
+          "n": 7,
+          "titulo": "Neymar renova com o Santos e jogará a Libertadores de 2027 com o clube: 'A história continua'",
+          "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxQM1JleEVOUG41dV84UF85MTg2YlNWUVpXYU1vQ0oyM0RiczVRcjl4RUlKMjBjTzN0N3VacHhzdFlWM0dTdDlVcnNfT1dDZlVwNHdHRWlsRmIzYzRZanhKNjFzX3FpUy1OYU96aWNkMEU2amlNM2pjVjFnZzRBdWY3Q05HNWpBaDhUUmpLd2ZremdMS0VKcHByTTRiUER5MXM4bXhNS041d1oxY1hIaTJLZVZsTENocUtiVGFtd0J4QU1PVUxENndqMGcxeGRWY042UTBkTHp4cVp2SmxVR2ZfQmNtYzg3Y0RPQXFoZTUtTDZTbzhzZHJMUF9FMmt3d3dST0NzSk9zQkM?oc=5",
+          "dominio": "terra.com.br",
+          "data": "2026-12-21",
+          "trecho": "Neymar renova com o Santos e jogará a Libertadores de 2027 com o clube: 'A história continua'",
+          "completo": "",
+          "manchete": true
+        }
+      ],
+      "n": 2
+    },
+    {
+      "manchete": "Supremo mantém condenação de Rubiales por beijo sem consentimento em Jenni Hermoso",
+      "veiculo": "UOL Esporte",
+      "link": "https://www.uol.com.br/esporte/ultimas-noticias/agencia/2026/12/22/supremo-mantem-condenacao-de-rubiales-por-beijo-sem-consentimento-em-jenni-hermoso.htm",
+      "assunto": "Supremo mantém condenação de Rubiales por beijo sem consentimento",
+      "editoria": "futebol internacional",
+      "nota": 6,
+      "violencia": false,
+      "checagem": {
+        "afirmacoes": [
+          {
+            "texto": "O Tribunal Supremo espanhol confirmou a condenação de Luis Rubiales por agressão sexual devido ao beijo não consentido em Jenni Hermoso.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2,
+              4,
+              5,
+              6
+            ],
+            "independentes": 5,
+            "oficial": false,
+            "veiculos": [
+              "democrata.es",
+              "iol.pt",
+              "UOL",
+              "CNN Brasil",
+              "oliberal.com"
+            ],
+            "reconhecidos": 2
+          },
+          {
+            "texto": "O tribunal ratificou a aplicação de uma multa de 10.800 euros a Rubiales.",
+            "status": "FONTE ÚNICA",
+            "fontes": [
+              1,
+              2
+            ],
+            "independentes": 2,
+            "oficial": false,
+            "veiculos": [
+              "democrata.es",
+              "iol.pt"
+            ],
+            "reconhecidos": 0
+          },
+          {
+            "texto": "O valor da multa equivale a cerca de R$ 65 mil.",
+            "status": "FONTE ÚNICA",
+            "fontes": [
+              3
+            ],
+            "independentes": 1,
+            "oficial": false,
+            "veiculos": [
+              "O Globo"
+            ],
+            "reconhecidos": 1
+          }
+        ],
+        "fato_central": "O Tribunal Supremo da Espanha confirmou a condenação de Luis Rubiales por agressão sexual pelo beijo não consentido em Jenni Hermoso, ratificando a multa imposta.",
+        "ressalvas": "A conversão da multa para reais é baseada apenas na manchete do O Globo.",
+        "lados": "",
+        "data_do_fato": "22/12/2026",
+        "veredito": "PASSA",
+        "motivo": "O fato central está amplamente confirmado por múltiplas matérias e fontes confiáveis na data de hoje.",
+        "ajustes": [
+          "rebaixei \"O tribunal ratificou a aplicação de uma multa de 1…\" (só 0 veículo reconhecido entre democrata.es, iol.pt)"
+        ]
+      },
+      "fontes": [
+        {
+          "n": 1,
+          "titulo": "O Supremo confirma a condenação de Rubiales pelo beijo ...",
+          "url": "https://www.democrata.es/pt/tribunais/o-supremo-tribunal-confirma-a-condenacao-de-luis-rubiales-pelo-beijo-nao-consentido-em-jenni-hermoso",
+          "dominio": "democrata.es",
+          "data": "Tue, 22 Dec 2026 11:00:00 GMT",
+          "trecho": "O Tribunal Supremo confirma a condenação de Luis Rubiales por agressão sexual e ratifica a multa de 10.800 euros pelo beijo não consentido em Jenni Hermoso.",
+          "completo": "",
+          "manchete": false
+        },
+        {
+          "n": 2,
+          "titulo": "Supremo espanhol confirma condenação de Luis Rubiales ...",
+          "url": "https://cnnportugal.iol.pt/luis-rubiales/jennifer-hermoso/supremo-espanhol-confirma-condenacao-de-luis-rubiales-por-beijo-a-jennifer-hermoso/20261222/6b2a73650cf294b9345eed03",
+          "dominio": "cnnportugal.iol.pt",
+          "data": "Tue, 22 Dec 2026 12:00:00 GMT",
+          "trecho": "O Tribunal Supremo confirmou assim a condenação definitiva de Luis Rubiales por um delito de agressão sexual, pelo qual terá de pagar uma multa de 10.800 euros",
+          "completo": "",
+          "manchete": false
+        },
+        {
+          "n": 3,
+          "titulo": "Condenado por beijo sem consentimento em Jenni Hermoso, Luis Rubiales terá que pagar multa de R$ 65 mil",
+          "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxNZlNBOUlUV0JtaFQwN2NEUzRobTdqTzNLdUhjUFIzY1RTVm84VklpYVE1SUg0bkZza3NxR2ZqUUFMbWNYRGVqZ2UycDdnWWwwN0tNSDh0SDh3NHJFNGNwVHg0eHl6bEc5enVxXzBEdERTU1k0LW9DNXpXcl9uWjNGbGxodGZ2Z0JzNkJDeFFWR2t4LU5HQ2FwdlBMRE43Rkg0SVhkNDFkQ1NWRmI1cF96ZHYwOW82UTJoZW1wdVUwOFJ1X0VMaGVLQXpLdTJUa2dUX3pxWnRxWnNueWNoUUd2WjcxSktYdVNkZUlIYkJFSTE4VUNzdndtM1dVb0k0bUHSAY4CQVVfeXFMT2kzSFpmUDlPbFF0dEZybUdtaEUxNHdiVFhyS2xzelEzYWQ1U3E4VnlSR0xDaHhyMlpOM0RRR2NTRGtaWU1SUmdrZ3M4dVQwY2JaTVI2ZmlWX290Y200X1BXZjFyV2hMVWRJNlFwRkxPRGF0c3RFSFIxVnc2eXZsTVZJUUEwUTM0TTF2b1pkd1BRaENGeXdiWFlIUjdkRGNNZVA5LVVvNTVEVWFIT0lFZGVveTJtMzRVNW4zUE9jdkF5TC1HWUJ6NjZnNGw0em9EVVFjX3hhVGh3NUZIdDlJakFjc3daaW5ITzdMbmFQZkdVeUVUUDZ5TjI5VHJiVVNoQzJKRUhna3U3U2pHWUJR?oc=5",
+          "dominio": "oglobo.globo.com",
+          "data": "2026-12-22",
+          "trecho": "Condenado por beijo sem consentimento em Jenni Hermoso, Luis Rubiales terá que pagar multa de R$ 65 mil",
+          "completo": "",
+          "manchete": true
+        },
+        {
+          "n": 4,
+          "titulo": "Justiça da Espanha mantém condenação de Rubiales por beijo em jogadora",
+          "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOTW9lX0NVT2NDMHIycGFGb2lzdi1Eam1GSFBoZ2RmUWZkb2xyMFkxaHRqQXJKSk5hSlFfTV90Q3dFY0FFNjVDcm9uZUJGeHNCUWotNmFXLVBTaTNpOGJyVVY3VUhxM2dnREdpVHVWV2dUYWlwVW8ybnRiLS1xYk1qQmh6UjRycmpVV1g2aHRMRnpJZ2gxczV1Z2hnalJaT0RKd2lfWTNwODA4ODRQdHB5bUk5Z2Jxak5GaEZLQ2EtZ1lycE5UMzBpUC1UZi1MbE8zZDFCR2FZVGFfZw?oc=5",
+          "dominio": "uol.com.br",
+          "data": "2026-12-22",
+          "trecho": "Justiça da Espanha mantém condenação de Rubiales por beijo em jogadora",
+          "completo": "",
+          "manchete": true
+        },
+        {
+          "n": 5,
+          "titulo": "Supremo da Espanha confirma condenação de Rubiales por beijo em Jenni Hermoso",
+          "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNcEZKc3R5QlRaaDdTOXJMR2dYR09jNDFhc2l6elgyZjVTMlVoaFFFWF9JTGljRnRfdlZBblBGeW4yenh6SG9Sdkw5RW8yeDVUOWZRaFBLdjJsNzhLdDVVSFMtNmZRRHhQalh1RExWck9PYUYzSjBwUjh2dm5mejJldFk1LU9KREVpcVpObWc3YnVHZ21aazVJQjVZZlpKSGExanJ0WW5YQTZHam1xY1FZOWx2T29ycWlVNWtxZDFJcHM3d3dVdjF3bDJ4blU1N2FXNFZyTEU5R1Q0TS1zOHJ1Q2pVbl9kUlpXWkpwaHNuYWtvVG13VGc?oc=5",
+          "dominio": "cnnbrasil.com.br",
+          "data": "2026-12-22",
+          "trecho": "Supremo da Espanha confirma condenação de Rubiales por beijo em Jenni Hermoso",
+          "completo": "",
+          "manchete": true
+        },
+        {
+          "n": 6,
+          "titulo": "Supremo mantém condenação de Rubiales por beijo sem consentimento em Jenni Hermoso",
+          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQN3JoWlJIRV9YSTlNcTZGUmRPaExlY3FlVDhEdHBHcW5LS2NmUzZ6YTFSWUJ4blREWEN5RW96a1M3dnRaeDFodFRLYS1wRFBPaTN5dEJ1UjNmaWVsemVlbEFoWHROU3JqeVA2Y3g0UEhGaG1LczlCZERKWkVMR1ZsOHJFQVdtVm9MNU8wdHNITXNrUk1TcnJhNjFhTUc1Yk1GX3Bab3BLQ09YMUxIbGh2RWNlMmtoNjVkUjUwSlBLS3UxNHRM?oc=5",
+          "dominio": "oliberal.com",
+          "data": "2026-12-22",
+          "trecho": "Supremo mantém condenação de Rubiales por beijo sem consentimento em Jenni Hermoso",
+          "completo": "",
+          "manchete": true
+        }
+      ],
+      "n": 5
+    }
+  ],
+  "roteiro": {
+    "gancho_fala": "Neymar renovou com o Santos até dois mil e vinte e sete.",
+    "gancho_tela": "Neymar Fica!",
+    "cenas": [
+      {
+        "noticia": 1,
+        "fala": "Acerto confirmado. Neymar renovou contrato com o Santos até dezembro de dois mil e vinte e sete e vai jogar a Libertadores pelo clube.",
+        "tela": "Neymar renova até 2027",
+        "editoria": "mercado da bola",
+        "destaque": "Até 2027",
+        "imagens": [
+          "soccer player signing contract",
+          "stadium crowd celebrating",
+          "football field sunset"
+        ],
+        "imagem_ia": "a football player celebrating in a stadium at sunset, back view, wearing a plain white jersey, floodlights on.",
+        "modelo": "renovacao",
+        "nome": "Neymar",
+        "para": "até 2027 smyantos e disputará a Li",
+        "imagem_prompt": "soccer player signing contract",
+        "contexto": "",
+        "carimbo": "RENOVOU",
+        "de": "",
+        "liga": "",
+        "itens": [],
+        "detalhes": []
+      },
+      {
+        "noticia": 3,
+        "fala": "No futebol internacional, dez jogadores pegaram cem anos de suspensão no total por envolvimento em apostas e manipulação de resultados no México.",
+        "tela": "10 jogadores suspensos por 100 anos",
+        "editoria": "futebol internacional",
+        "destaque": "100 anos",
+        "imagens": [
+          "referee showing red card",
+          "soccer stadium empty seats",
+          "yellow and red cards"
+        ],
+        "imagem_ia": "a referee holding a red card in a football stadium, blurred background, green grass.",
+        "modelo": "tribunal",
+        "nome": "Jogadores",
+        "para": "México",
+        "imagem_prompt": "referee showing red card",
+        "contexto": "",
+        "carimbo": "DECISÃO",
+        "de": "",
+        "liga": "",
+        "itens": [],
+        "detalhes": []
+      },
+      {
+        "noticia": 4,
+        "fala": "E no Brasileirão, o presidente eleito do Corinthians, Sergio Janikian, afirmou que quer buscar pelo menos um bilhão de reais em dez anos pelos naming rights da Arena.",
+        "tela": "Corinthians busca R$ 1 bi",
+        "editoria": "Brasileirão",
+        "destaque": "R$ 1 bi",
+        "imagens": [
+          "modern football stadium architecture",
+          "stadium lights night",
+          "soccer pitch green"
+        ],
+        "imagem_ia": "a modern football stadium illuminated at night seen from the stands, glowing lights, empty seats.",
+        "modelo": "dinheiro",
+        "nome": "Corinthians",
+        "para": "10 anos",
+        "imagem_prompt": "modern football stadium architecture",
+        "contexto": "",
+        "carimbo": "FINANÇAS",
+        "de": "",
+        "liga": "",
+        "itens": [],
+        "detalhes": []
+      }
+    ],
+    "titulo": "Mercado da bola: Neymar renova com o Santos até 2027 | VARzeiro",
+    "descricao": "Neymar renovou com o Santos e vai jogar a Libertadores. Dez jogadores pegaram 100 anos de suspensão no México.",
+    "pergunta": "Até onde o Santos chega na Libertadores? 👇",
+    "hashtags": [
+      "neymar",
+      "santos",
+      "futebol",
+      "brasileirao"
+    ],
+    "cartao_avisos": [],
+    "fechamento_fala": "Esse foi o giro da bola do VARzeiro. Amanhã tem mais: segue o canal.",
+    "fechamento_tela": "Amanhã tem *mais*",
+    "serie": "Giro da bola"
+  },
+  "duracao_estimada": 42,
+  "alertas": [
+    "abertura longa (12 palavras; o ideal é até 9)"
+  ],
+  "historico": [
+    {
+      "ts": "2026-12-22T13:37:15.048Z",
+      "acao": "criada"
+    },
+    {
+      "ts": "2026-12-22T13:44:36.064Z",
+      "acao": "ajuste: O revisor do canal achou estes problemas. Corrija TODOS, mudando só o texto (os fatos e as fontes não mudam):\n- abertura"
+    },
+    {
+      "ts": "2026-12-22T13:45:37.151Z",
+      "acao": "ajuste: O revisor do canal achou estes problemas. Corrija TODOS, mudando só o texto (os fatos e as fontes não mudam):\n- abertura"
+    },
+    {
+      "ts": "2026-12-22T13:45:42.061Z",
+      "acao": "revisor: aprovar depois de 2 correção(ões)"
+    },
+    {
+      "ts": "2026-12-22T13:45:44.128Z",
+      "acao": "aprovada"
+    },
+    {
+      "ts": "2026-12-22T13:45:44.128Z",
+      "acao": "aprovada pelo agente revisor"
+    }
+  ],
+  "descartes_edicao": 0,
+  "revisor": {
+    "modo": "sozinho",
+    "problemas": [],
+    "decisao": "aprovar",
+    "motivos": [],
+    "avisos": [
+      "ficou assim (forma, não conteúdo): abertura longa (12 palavras; o ideal é até 9)"
+    ],
+    "tentativas": 2,
+    "passos": [
+      "ajustar (2 problemas)",
+      "ajustar (1 problema)",
+      "aprovar"
+    ],
+    "em": "2026-12-22T13:45:42.061Z"
+  },
+  "versao": 3,
+  "telegram_msg": 219,
+  "mensagens": [
+    218,
+    219
+  ],
+  "aprovada_em": "2026-12-22T13:45:44.128Z",
+  "producao_pedida": "2026-12-22T13:45:44.128Z"
+}
