@@ -816,13 +816,12 @@
         "destaque": "47 min",
         "contexto": "Minuto do gol do Brasil",
         "imagens": [
-          "soccer ball in net",
-          "soccer goal action"
+          "classic soccer match stadium grass"
         ],
-        "imagem_ia": "A close up of a soccer ball hitting the white net of a goal post during a match.",
+        "imagem_ia": "classic soccer match stadium grass",
         "noticia": 1,
         "editoria": "copas",
-        "imagem_prompt": "soccer ball in net",
+        "imagem_prompt": "classic soccer match stadium grass",
         "modelo": ""
       },
       {
@@ -846,13 +845,12 @@
         "destaque": "200 mil",
         "contexto": "Estimativa de público no estádio",
         "imagens": [
-          "packed stadium stands",
-          "soccer pitch crowd"
+          "vintage crowded soccer stadium old photo"
         ],
-        "imagem_ia": "A wide view of packed stadium stands overlooking a green soccer pitch.",
+        "imagem_ia": "vintage crowded soccer stadium old photo",
         "noticia": 1,
         "editoria": "copas",
-        "imagem_prompt": "packed stadium stands",
+        "imagem_prompt": "vintage crowded soccer stadium old photo",
         "modelo": ""
       }
     ],
@@ -888,6 +886,10 @@
     {
       "ts": "2026-12-22T22:31:49.732Z",
       "acao": "aprovada pelo agente revisor"
+    },
+    {
+      "ts": "2026-12-22T22:41:34.883Z",
+      "acao": "revisor: refazer vídeo (no vídeo: A imagem do minuto 12 mostra uma bola de futebol com marca e cores de seleção atual em vez de contexto histórico. · no vídeo: A imagem do mi)"
     }
   ],
   "revisor": {
@@ -910,5 +912,31 @@
   },
   "versao": 3,
   "aprovada_em": "2026-12-22T22:27:42.586Z",
-  "producao_pedida": "2026-12-22T22:27:42.586Z"
+  "producao_pedida": "2026-12-22T22:41:34.883Z",
+  "revisor_video": {
+    "refeitos": 1,
+    "motivos": [
+      "no vídeo: A imagem do minuto 12 mostra uma bola de futebol com marca e cores de seleção atual em vez de contexto histórico.",
+      "no vídeo: A imagem do minuto 28 mostra um estande de partitura em paisagem surreal sem relação com o estádio ou o público."
+    ],
+    "trocas": [
+      {
+        "cena": 2,
+        "termos": "classic soccer match stadium grass"
+      },
+      {
+        "cena": 4,
+        "termos": "vintage crowded soccer stadium old photo"
+      }
+    ],
+    "sem_imagem": []
+  },
+  "imagens_refazer": [
+    1
+  ],
+  "imagens_recusadas": [
+    "pixabayv:129524",
+    "pixabayv:133080",
+    "pixabay:1866738"
+  ]
 }
