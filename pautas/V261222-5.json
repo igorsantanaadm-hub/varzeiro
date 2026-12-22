@@ -1,7 +1,7 @@
 {
   "id": "V261222-5",
   "criada_em": "2026-12-22T18:53:11.434Z",
-  "status": "com_video",
+  "status": "video_aprovado",
   "categoria": "atemporal",
   "reserva": true,
   "edicao": {
@@ -1012,6 +1012,18 @@
     {
       "ts": "2026-12-22T21:26:46.949Z",
       "acao": "revisor: refazer vídeo (no vídeo: No segundo 37 aparece um estádio lotado com rostos reconhecíveis de pessoas e uniforme de clube real.)"
+    },
+    {
+      "ts": "2026-12-22T21:35:49.673Z",
+      "acao": "vídeo produzido"
+    },
+    {
+      "ts": "2026-12-22T21:35:49.677Z",
+      "acao": "vídeo aprovado"
+    },
+    {
+      "ts": "2026-12-22T21:35:49.678Z",
+      "acao": "vídeo aprovado pelo agente revisor"
     }
   ],
   "revisor": {
@@ -1036,28 +1048,24 @@
   "aprovada_em": "2026-12-22T18:53:11.434Z",
   "producao_pedida": "2026-12-22T21:26:46.949Z",
   "video": {
-    "produzido_em": "2026-12-22T19:48:55.031Z",
-    "duracao": 50.458333,
-    "tamanho_mb": 11.1,
-    "file_id": "BAACAgEAAxkDAAPjayrUJs6kgQ-3xVWnusRnlQTLJQ8AAmsJAAJOdllFddz3rvGELIM9BA",
-    "telegram_msg": 227,
+    "produzido_em": "2026-12-22T21:35:49.673Z",
+    "duracao": 40.375,
+    "tamanho_mb": 5.5,
+    "file_id": "BAACAgEAAxkDAAPmayrtNZj_8asQC4co2QwIzPmjnF8AAqsJAAJOdllFIqlK_xRLc_k9BA",
+    "telegram_msg": 230,
     "prompts": [
-      "vintage soccer ball on grass",
-      "old football boots on pitch",
-      "vintage soccer ball on grass",
+      "retro soccer boots vintage shoes",
       "empty stadium stands",
       "classic leather soccer ball",
       "old soccer goalpost",
-      "classic football pitch",
-      "soccer referee whistle",
-      "vintage leather soccer ball"
+      "classic football pitch"
     ],
     "minutos_producao": 7.8,
     "voz": "Gemini (Puck)",
     "trilha": {
-      "arquivo": "propria-documentario.mp3",
-      "id": "propria-documentario",
-      "titulo": "Documentário — piano de feltro e cordas, sem bateria forte (80 bpm)",
+      "arquivo": "propria-pulso.mp3",
+      "id": "propria-pulso",
+      "titulo": "Pulso — eletrônico, baixo pulsando, bumbo reto (110 bpm)",
       "autor": "Robô Jararaca (ferramentas/compor.py)",
       "licenca": "própria",
       "fonte": "composta por código, sem amostras de terceiros; copiada do Jararaca (mesmo dono)",
@@ -1066,52 +1074,29 @@
     "problemas": [],
     "avisos_fabrica": [
       "começa com a tela preta",
-      "termina com a tela preta"
+      "termina com a tela preta",
+      "imagem parada por 10,5 s (a partir de 4,0 s)",
+      "imagem parada por 6,5 s (a partir de 31,7 s)"
     ],
-    "versao": 1,
+    "versao": 2,
     "imagens": [
+      [],
       [
         {
-          "id": "pixabayv:202749",
+          "id": "pixabayv:239973",
           "banco": "video",
-          "credito": "Pixabay / Matthias_Groeneveld",
+          "credito": "Pixabay / Valentin_Aleksandrov",
           "ia": false,
           "video": true,
-          "do_acervo": true
+          "do_acervo": false
         },
         {
-          "id": "wikimedia:File:Football kit 01.jpg",
-          "banco": "wikimedia",
-          "credito": "Anasskoko / CC BY-SA 4.0",
+          "id": "openverse:0684c229-cc5b-4130-bd33-3d525acdd78e",
+          "banco": "openverse",
+          "credito": "Tigist Sapphire / CC BY-SA 2.0",
           "ia": false,
           "video": false,
-          "do_acervo": true
-        },
-        {
-          "id": "pixabay:2778583",
-          "banco": "pixabay",
-          "credito": "Pixabay / derJani",
-          "ia": false,
-          "video": false,
-          "do_acervo": true
-        }
-      ],
-      [
-        {
-          "id": "pixabayv:208387",
-          "banco": "video",
-          "credito": "Pixabay / ThomaLutfpv",
-          "ia": false,
-          "video": true,
-          "do_acervo": true
-        },
-        {
-          "id": "pixabay:2844880",
-          "banco": "pixabay",
-          "credito": "Pixabay / AlLes",
-          "ia": false,
-          "video": false,
-          "do_acervo": true
+          "do_acervo": false
         }
       ],
       [
@@ -1121,53 +1106,32 @@
           "credito": "Pixabay / Boal",
           "ia": false,
           "video": true,
-          "do_acervo": true
+          "do_acervo": false
         },
         {
-          "id": "openverse:153bfaae-b2df-4659-9099-eab5003d798f",
+          "id": "openverse:e1a795fe-ea2a-4fb6-8fc3-25dbba0ae38b",
           "banco": "openverse",
-          "credito": "Southern Arkansas University / CC BY 2.0",
+          "credito": "France1978 / CC BY-SA 2.0",
           "ia": false,
           "video": false,
           "do_acervo": false
         }
       ],
-      [
-        {
-          "id": "pixabayv:359930",
-          "banco": "video",
-          "credito": "Pixabay / u_tdcdmi53de",
-          "ia": false,
-          "video": true,
-          "do_acervo": true
-        },
-        {
-          "id": "openverse:85862c31-2c58-45c2-a9be-629d5430e020",
-          "banco": "openverse",
-          "credito": "Chris Yarzab / CC BY 2.0",
-          "ia": false,
-          "video": false,
-          "do_acervo": true
-        }
-      ]
+      []
     ],
     "creditos": [
-      "Pixabay / Matthias_Groeneveld",
-      "Anasskoko / CC BY-SA 4.0",
-      "Pixabay / derJani",
-      "Pixabay / ThomaLutfpv",
-      "Pixabay / AlLes",
+      "Pixabay / Valentin_Aleksandrov",
+      "Tigist Sapphire / CC BY-SA 2.0",
       "Pixabay / Boal",
-      "Southern Arkansas University / CC BY 2.0",
-      "Pixabay / u_tdcdmi53de",
-      "Chris Yarzab / CC BY 2.0"
+      "France1978 / CC BY-SA 2.0"
     ],
-    "aprovado_em": "2026-12-22T19:48:55.036Z"
+    "aprovado_em": "2026-12-22T21:35:49.677Z"
   },
   "mensagens": [
-    227
+    227,
+    230
   ],
-  "revisor_agendar": "2026-12-22T19:48:55.038Z",
+  "revisor_agendar": "2026-12-22T21:35:49.678Z",
   "imagens_recusadas": [
     "openverse:85862c31-2c58-45c2-a9be-629d5430e020",
     "pixabayv:202749",
@@ -1184,8 +1148,5 @@
     "sem_imagem": [
       4
     ]
-  },
-  "imagens_refazer": [
-    1
-  ]
+  }
 }
