@@ -450,9 +450,9 @@ async function principal() {
     const notaRevisor = decisao ? '\n' + (decisao.acao === 'aprovar' && modoRev === 'sozinho'
       ? (pauta.reserva ? '🧯 Editor aprovou a reserva: fica guardada e só sai se um horário ficar vazio.' : '🤖 Editor aprovou o vídeo: agenda no horário da edição.') + ((decisao.avisos || []).length
         ? '\nℹ️ ' + decisao.avisos.join(' · ').slice(0, 300) : '') : rv.textoDecisao(decisao, modoRev)) : '';
-    const msg = await c.telegramArquivo('sendVideo', { caption: (notaRevisor.trim() + '\n' + legenda).trim().slice(0, 1000), supports_streaming: true,
+    const msg = await c.videoNoTelegram({ caption: (notaRevisor.trim() + '\n' + legenda).trim().slice(0, 1000), supports_streaming: true,
       width: v.LARGURA, height: v.ALTURA, duration: Math.round(res.checagem.duracao),
-      reply_markup: aprovaSozinho ? undefined : BOTOES_VIDEO(pauta.id) }, { video: res.mp4 });
+      reply_markup: aprovaSozinho ? undefined : BOTOES_VIDEO(pauta.id) }, res.mp4, aprovaSozinho);
 
     pauta.status = 'com_video';
     pauta.video = {
@@ -462,7 +462,7 @@ async function principal() {
       imagens: res.imagensPorCena, creditos: res.creditos,   // de onde veio cada imagem; os créditos vão na legenda das redes
     };
     delete pauta.imagens_refazer;   // o pedido de imagem nova foi atendido
-    (pauta.mensagens = pauta.mensagens || []).push(msg.message_id);
+    if (msg.message_id) (pauta.mensagens = pauta.mensagens || []).push(msg.message_id);
     (pauta.historico = pauta.historico || []).push({ ts: new Date().toISOString(), acao: 'vídeo produzido' });
     c.salvarJson(path.join(c.ARQ.pautas, pauta.id + '.json'), pauta);
     c.acrescentarJsonl(c.ARQ.videos, {

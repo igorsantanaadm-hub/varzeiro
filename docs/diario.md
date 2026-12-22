@@ -171,3 +171,7 @@
 ## 22/12/2026 — reserva: intervalo de tempo inventado não passa
 - V261222-4 disse que a taça foi achada "meses depois" do roubo; os fatos só diziam "meses antes da Copa". O editor (IA) não viu.
 - Agora o código compara "dias/meses/anos depois ou antes" com os fatos checados; sem base, manda corrigir ou troca de tema. Vale só no estoque.
+
+## 22/12/2026 — [motor] Telegram fora do ar não joga fora o vídeo pronto
+- A V261222-5 do VARzeiro ficou pronta e aprovada, mas a mensagem do Telegram falhou ("sem conexão") e o vídeo se perdeu.
+- Com o editor aprovando sozinho, o robô anota no log e segue: guarda o vídeo no GitHub e agenda. Se é o Igor que aprova, o erro continua (precisa do botão).
