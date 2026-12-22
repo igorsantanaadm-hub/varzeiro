@@ -402,6 +402,7 @@ async function principal() {
       res.cartoes ? '🔢 ' + res.cartoes + ' notícia(s) em cartão de texto e números (sem foto)' : '',
       res.cotaIA ? '🖼️ A cota de imagens de IA da Cloudflare acabou: só fotos de banco (a IA volta sozinha em algumas horas)' : '',
       res.checagem.problemas.length ? '⚠️ ' + res.checagem.problemas.join(' · ') : '✅ Checagem técnica: tudo certo',
+      (res.checagem.avisos || []).length ? '🏭 Só aviso: ' + res.checagem.avisos.join(' · ') : '',
       (pauta.alertas || []).length ? '⚠️ Da pauta: ' + pauta.alertas.join(' · ') : '',
       pauta.vence_em ? '⏳ Publique até ' + ag.diaHoraBR(pauta.vence_em) : '',
       '', 'Para trocar uma foto, responda esta mensagem com termos em inglês: "cena 2: hospital corridor"'].filter(Boolean).join('\n');
@@ -455,7 +456,7 @@ async function principal() {
     pauta.video = {
       produzido_em: new Date().toISOString(), duracao: res.checagem.duracao, tamanho_mb: res.checagem.tamanho_mb,
       file_id: msg.video && msg.video.file_id, telegram_msg: msg.message_id, prompts: res.prompts,
-      minutos_producao: Number(minutos), voz: res.voz, trilha: res.trilha || null, problemas: res.checagem.problemas, versao: (pauta.video ? pauta.video.versao : 0) + 1,
+      minutos_producao: Number(minutos), voz: res.voz, trilha: res.trilha || null, problemas: res.checagem.problemas, avisos_fabrica: res.checagem.avisos || [], versao: (pauta.video ? pauta.video.versao : 0) + 1,
       imagens: res.imagensPorCena, creditos: res.creditos,   // de onde veio cada imagem; os créditos vão na legenda das redes
     };
     delete pauta.imagens_refazer;   // o pedido de imagem nova foi atendido
