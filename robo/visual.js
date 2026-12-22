@@ -65,7 +65,8 @@ function cartaoDaCena(cfg, cena) {
   return { icone: iconeDoCartao(mapa[ed], [cena.destaque, cena.contexto, cena.tela].join(' ')) };
 }
 // tamanho do número grande do cartão: quanto mais longo o texto, menor (nunca estoura a largura)
-const tamCartao = d => { const n = String(d || '').length; return n <= 8 ? 190 : n <= 12 ? 150 : n <= 18 ? 112 : 88; };
+// 22/12/2026: de 9 a 12 letras cabe em 1 linha; maior que isso, as 2 linhas cabem acima do contexto ("quatro cores" cobria o texto)
+const tamCartao = d => { const n = String(d || '').length; return n <= 8 ? 190 : n <= 12 ? Math.floor(1400 / n) : n <= 18 ? 104 : 88; };
 const CSS_CARTAO = `
 body.cartao{background:radial-gradient(circle at 50% 28%, var(--cor) 0%, rgba(0,0,0,0) 62%), linear-gradient(160deg, ${COR.noite2} 0%, ${COR.noite} 55%, #071428 100%)}
 .icone{position:absolute;left:50%;top:330px;width:240px;height:240px;margin-left:-120px;color:#fff;z-index:1}

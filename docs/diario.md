@@ -163,3 +163,7 @@
 
 ## 22/12/2026 — reserva: destaque da tela em algarismos
 - A 1ª reserva (V261222-2) trouxe o ano por extenso no selo da tela, cortado. O prompt pede algarismo e o código avisa o editor, que manda corrigir.
+
+## 22/12/2026 — [motor] destaque do cartão cobria o texto; reserva com fotos
+- Destaque de 9 a 18 letras ("quatro cores") quebrava em 2 linhas por cima da frase de baixo, também nos giros. Letra ajustada e medida no navegador.
+- Estoque de reserva: nenhuma editoria vira cartão, e o prompt pede sempre imagem de futebol (V261222-2 pediu jornal e Alpes, tudo recusado).

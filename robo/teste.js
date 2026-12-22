@@ -2041,6 +2041,7 @@ async function testesReserva() {
     assert.strictEqual(k2.cenas.length, 4); assert.strictEqual(k2.serie, 'Curiosidade da bola'); assert.ok(k2.cenas.every(x => x.noticia === 1));
     assert.strictEqual(k2.fechamento_fala || k2.fechamento, r.SERIES.atemporal.fala);
     assert.deepStrictEqual(r.travas(k2, noticias, cfgA).filter(a => /notícia\(s\)|não diz de qual|proibida/.test(a)), []);
+    assert.strictEqual(v.cartaoDaCena(cfgA, Object.assign({}, k2.cenas[0], { editoria: 'arbitragem' })), null, 'no estoque, a parte tem foto');
     k2.cenas[2].destaque = 'mil novecentos e cinquenta e q';
     assert.ok(r.travas(k2, noticias, cfgA).some(a => /cena 3: número por extenso/.test(a)), 'destaque por extenso (visto em V261222-2)');
     k2.cenas[2].destaque = 'mil dias'; assert.ok(!r.travas(k2, noticias, cfgA).some(a => /por extenso no destaque/.test(a)));

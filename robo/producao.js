@@ -174,7 +174,7 @@ async function narrarEmPartes(blocos, cfg, pasta, porVez) {
 async function produzir(pauta, pasta, opcoes = {}) {
   const k = pauta.roteiro;
   r.maiusculasDasTelas(k, pauta.noticias || []);   // 18/12/2026: de novo aqui, porque o editor pode ter reescrito a tela
-  const cfg = c.lerConfig();
+  const cfg = r.cfgDoFormato(c.lerConfig(), pauta);
   const blocos = montarBlocos(k);
   const semana = pauta.formato === 'semana';   // resumo longo da semana (robo/semana.js)
 

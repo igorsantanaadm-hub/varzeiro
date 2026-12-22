@@ -240,7 +240,8 @@ const PARTES_ATEMPORAL = 4;
 // 🧯 estoque de reserva: 1 tema em 4 partes, busca sem limite de data e trava contra palavra que envelhece o vídeo
 const cfgAtemporal = cfg => { const v = cfg.reserva || {};
   return Object.assign({}, cfg, { atemporal: true, noticias_por_giro: 1, noticias_minimo: 1, cenas_por_noticia: PARTES_ATEMPORAL, materias_texto_completo: 5,
-    modelos: false, duracao_min_seg: v.duracao_min_seg || 35, duracao_max_seg: v.duracao_max_seg || 75 }); };
+    modelos: false, cartoes: {},   // 4 partes do mesmo tema: com foto, não 4 cartões iguais
+    duracao_min_seg: v.duracao_min_seg || 35, duracao_max_seg: v.duracao_max_seg || 75 }); };
 // "hoje", "este ano", "2026"...: o vídeo pode sair semanas depois (puro, testável). O ano escrito por extenso na fala também conta.
 const ENVELHECE = /\b(hoje|ontem|amanha|atualmente|recentemente|agora ha pouco|acaba de|(?:n?est[ea]|ess[ea]) (?:semana|mes|ano)|(?:semana|mes|ano) (?:passad[oa]|que vem)|nos ultimos dias|nos proximos dias|202[6-9]|dois mil e vinte e (?:seis|sete|oito|nove))\b/g;
 const oQueEnvelhece = textos => [...new Set((norm(textos.filter(Boolean).join(' ')).match(ENVELHECE) || []))];

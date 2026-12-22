@@ -275,6 +275,8 @@ Devolva:
   palavras, sem repetir o número), imagem_ia (DESCRIÇÃO EM INGLÊS de uma cena CONCRETA para um gerador de imagens, 1 ou 2 frases, com UM
   sujeito principal; NUNCA escudo, uniforme ou cores de clube real, logotipo, troféu oficial nem rosto de jogador; nunca texto legível; não escreva estilo) e
   imagens (1 a 3 TERMOS DE BUSCA EM INGLÊS, 2 a 5 palavras, coisa ou lugar). As 4 partes com imagens DIFERENTES entre si.
+  TODA imagem tem de mostrar FUTEBOL (bola, gramado, trave, apito, chuteira, arquibancada vazia, bola antiga de couro), mesmo quando a parte
+  fala de outra coisa: jornal, paisagem ou desenho é recusado na conferência. Ex.: "vintage leather soccer ball", "empty stadium stands".
 Regras da FALA: todo número POR EXTENSO, inclusive anos ("mil novecentos e setenta"); nenhum algarismo na fala. O nome do canal é sempre "VARzeiro".
 DURAÇÃO: entre {MIN} e {MAX} segundos contando o fechamento fixo (cerca de 2,5 palavras por segundo): uns 110 a 150 palavras.
 - titulo: até 60 caracteres, começando pela palavra que alguém pesquisaria, terminando com " | VARzeiro"
