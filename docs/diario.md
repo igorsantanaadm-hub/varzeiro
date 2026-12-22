@@ -167,3 +167,7 @@
 ## 22/12/2026 — [motor] destaque do cartão cobria o texto; reserva com fotos
 - Destaque de 9 a 18 letras ("quatro cores") quebrava em 2 linhas por cima da frase de baixo, também nos giros. Letra ajustada e medida no navegador.
 - Estoque de reserva: nenhuma editoria vira cartão, e o prompt pede sempre imagem de futebol (V261222-2 pediu jornal e Alpes, tudo recusado).
+
+## 22/12/2026 — reserva: intervalo de tempo inventado não passa
+- V261222-4 disse que a taça foi achada "meses depois" do roubo; os fatos só diziam "meses antes da Copa". O editor (IA) não viu.
+- Agora o código compara "dias/meses/anos depois ou antes" com os fatos checados; sem base, manda corrigir ou troca de tema. Vale só no estoque.
