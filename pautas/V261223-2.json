@@ -1,0 +1,970 @@
+{
+  "id": "V261223-2",
+  "criada_em": "2026-12-23T22:13:06.265Z",
+  "status": "aprovada",
+  "categoria": "atemporal",
+  "reserva": true,
+  "edicao": {
+    "nome": "reserva",
+    "texto": "reserva",
+    "publicar_em": null,
+    "formato": "atemporal"
+  },
+  "vence_em": "2027-02-06T22:13:06.265Z",
+  "tema": "Por que fazer três gols se chama hat-trick?",
+  "noticias": [
+    {
+      "manchete": "Por que fazer três gols se chama hat-trick?",
+      "veiculo": "diariodofutebol.com.br",
+      "link": "https://www.diariodofutebol.com.br/historia-do-futebol/jogadores-com-mais-hat-tricks-da-historia",
+      "assunto": "origem do termo hat-trick futebol críquete",
+      "editoria": "futebol internacional",
+      "nota": 10,
+      "violencia": false,
+      "checagem": {
+        "afirmacoes": [
+          {
+            "texto": "Segundo fontes como a FIFA, o termo hat-trick refere-se à façanha de um jogador marcar três gols em uma mesma partida de futebol.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2,
+              3,
+              4,
+              5
+            ],
+            "independentes": 5,
+            "oficial": true,
+            "veiculos": [
+              "diariodofutebol.com.br",
+              "hpg.com.br",
+              "fifa.com",
+              "teclasap.com.br",
+              "otempo.com.br"
+            ],
+            "reconhecidos": 1
+          },
+          {
+            "texto": "A expressão nasceu no críquete britânico do século XIX, em 1858, quando o arremessador H. H. Stephenson eliminou três rebatedores em três lances consecutivos.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2,
+              4,
+              5
+            ],
+            "independentes": 4,
+            "oficial": false,
+            "veiculos": [
+              "diariodofutebol.com.br",
+              "hpg.com.br",
+              "teclasap.com.br",
+              "otempo.com.br"
+            ],
+            "reconhecidos": 1
+          },
+          {
+            "texto": "Como reconhecimento pela façanha inédita no críquete, a torcida ou o clube presenteou o jogador com um chapéu.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2,
+              4,
+              5
+            ],
+            "independentes": 4,
+            "oficial": false,
+            "veiculos": [
+              "diariodofutebol.com.br",
+              "hpg.com.br",
+              "teclasap.com.br",
+              "otempo.com.br"
+            ],
+            "reconhecidos": 1
+          },
+          {
+            "texto": "No futebol, o termo acabou migrando para descrever três gols marcados pelo mesmo atleta em um único jogo, independentemente de serem consecutivos ou do tempo de jogo.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2,
+              4,
+              5
+            ],
+            "independentes": 4,
+            "oficial": false,
+            "veiculos": [
+              "diariodofutebol.com.br",
+              "hpg.com.br",
+              "teclasap.com.br",
+              "otempo.com.br"
+            ],
+            "reconhecidos": 1
+          },
+          {
+            "texto": "Existe a variação chamada hat-trick perfeito, que ocorre quando o jogador marca um gol com o pé direito, um com o pé esquerdo e um de cabeça na mesma partida.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2,
+              4,
+              5
+            ],
+            "independentes": 4,
+            "oficial": false,
+            "veiculos": [
+              "diariodofutebol.com.br",
+              "hpg.com.br",
+              "teclasap.com.br",
+              "otempo.com.br"
+            ],
+            "reconhecidos": 1
+          },
+          {
+            "texto": "Uma tradição associada ao feito no futebol é o artilheiro levar a bola da partida para casa como recordação.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              3,
+              5
+            ],
+            "independentes": 2,
+            "oficial": true,
+            "veiculos": [
+              "fifa.com",
+              "otempo.com.br"
+            ],
+            "reconhecidos": 1
+          }
+        ],
+        "fato_central": "O termo hat-trick, usado no futebol para designar a marcação de três gols em uma única partida, originou-se no críquete britânico do século XIX quando um jogador recebeu um chapéu de presente após realizar um feito consecutivo excepcional.",
+        "ressalvas": "A origem exata e a data de introdução da expressão no futebol não possuem um registro oficial único, sendo tratadas pelo contexto histórico dos esportes britânicos.",
+        "lados": "",
+        "data_do_fato": "",
+        "veredito": "PASSA",
+        "motivo": "O tema aborda a origem etimológica e conceitual de um termo esportivo consolidado, amplamente sustentado pelas fontes históricas e esportivas fornecidas.",
+        "ajustes": []
+      },
+      "fontes": [
+        {
+          "n": 1,
+          "titulo": "Jogadores com Mais Hat-Tricks da História do Futebol: O",
+          "url": "https://www.diariodofutebol.com.br/historia-do-futebol/jogadores-com-mais-hat-tricks-da-historia",
+          "dominio": "diariodofutebol.com.br",
+          "data": "",
+          "trecho": "Jogadores com Mais Hat-Tricks da História do Futebol: O Ranking Definitivo O que é hat-trick no futebol? A palavra veio do críquete britnico do século XIX e chegou ao futebol carregando toda a aura de conquista excepcional que já tinha no esporte de origem. No futebol moderno, um hat-trick pode mudar o resultado de uma partida, salvar uma temporada ou eternizar um nome na memória coletiva de uma torcida inteira. [...] De onde vem o nome \"hat-trick\"? A origem da expressão surpreende muita gente. No críquete inglês do século XIX, quando um jogador conseguia eliminar três batedores em três lances consecutivos, ele recebia um chapéu (hat) como prêmio da torcida ou do clube — daí o \"hat-trick\", que em tradução livre seria algo como \"truque do chapéu\". Quando o futebol se popularizou e o feito de marcar três gols passou a ser celebrado com a mesma intensidade, o termo migrou naturalmente.",
+          "completo": "![Diário do Futebol](/) Jogadores com Mais Hat-Tricks da História do Futebol: O Ranking Definitivo Voltar para História Jogadores com Mais Hat-Tricks da História do Futebol: O Ranking Definitivo Lendas do Futebol Matheus Bastos Atualizado 12 min de leitura Hat-trick é uma daquelas palavras que fazem qualquer torcedor se levantar do sofá. Marcar três gols em uma mesma partida é uma façanha que separa os bons jogadores dos verdadeiros ídolos — e ao longo da história do futebol, alguns craques foram tão consistentes nesse feito que acumularam tripletas como quem coleciona selos. A diferença é que cada uma dessas coleções está gravada para sempre nas páginas do esporte. Mas afinal, quem são os jogadores com mais hat-tricks da história? A resposta não é tão simples quanto parece. O futebol tem mais de 150 anos e os registros das primeiras décadas são fragmentados, o que abre margem para debates. O que é certo é que poucos nomes chegam perto dos números astronômicos que vamos revelar aqui — e alguns deles vão te surpreender. O que é hat-trick no futebol? Jogadores com Mais Hat Tricks da Historia do Futebol.png Antes de mergulhar no ranking, vale um rápido passo atrás: hat-trick é quando um jogador marca três gols em uma mesma partida, independentemente dos minutos ou do adversário. Parece simples, mas a raridade desse feito fica clara quando você percebe quantas partidas grandes atacantes jogam sem conseguir sequer dois gols em sequência. A palavra veio do críquete britnico do século XIX e chegou ao futebol carregando toda a aura de conquista excepcional que já tinha no esporte de origem. No futebol moderno, um hat-trick pode mudar o resultado de uma partida, salvar uma temporada ou eternizar um nome na memória coletiva de uma torcida inteira. Hat-trick perfeito — a variação mais difícil de conseguir Dentro do universo das tripletas, existe uma categoria ainda mais seleta: o hat-trick perfeito. Essa variação ocorre quando o jogador marca um gol com o pé direito, outro com o pé esquerdo e o terceiro de cabeça — tudo no mesmo jogo. Nenhuma ordem específica é exigida, mas a combinação exige uma versatilidade técnica que poucos atletas possuem. Em 2014, Neymar executou um hat-trick perfeito pela Seleção Brasileira num amistoso contra o Japão, em Singapura, provando que o conceito não é apenas teoria de livro. O feito é tão raro que, quando acontece, vira assunto nos estúdios de análise esportiva por dias. Não é só questão de estar em forma — é questão de ter um repertório técnico completo. De onde vem o nome \"hat-trick\"? A origem da expressão surpreende muita gente. No críquete inglês do século XIX, quando um jogador conseguia eliminar três batedores em três lances consecutivos, ele recebia um chapéu (hat) como prêmio da torcida ou do clube — daí o \"hat-trick\", que em tradução livre seria algo como \"truque do chapéu\". Quando o futebol se popularizou e o feito de marcar três gols passou a ser celebrado com a mesma intensidade, o termo migrou naturalmente. A ironia é que hoje nenhum chapéu físico é entregue a quem marca um hat-trick num estádio. O prêmio moderno é bem diferente: glória, manchetes de jornal e um lugar garantido no ranking dos maiores da história. Ranking — os jogadores com mais hat-tricks da história Agora sim, hora de entrar no lado mais fascinante do assunto. O ranking dos jogadores com mais hat-tricks da história mistura nomes lendários e alguns rostos menos conhecidos pelo grande público, especialmente os que atuaram antes da era da televisão e da internet. Uma advertência importante: para as décadas mais antigas, os dados variam conforme a fonte, já que o futebol profissional não tinha o aparato estatístico que existe hoje. O que não muda são as magnitudes impressionantes desses números. Pelé — o Rei absoluto das tripletas Quando o Guinness World Records fala em hat-tricks, o nome de Pelé encabeça a lista. O Rei do Futebol acumulou 92 tripletas ao longo de sua carreira, sendo a esmagadora maioria delas pelo Santos, clube pelo qual jogou durante 18 anos. Pela Seleção Brasileira, foram sete hat-tricks, incluindo o mais emblemático de todos: a tripleta diante da França na semifinal da Copa do Mundo de 1958, quando Pelé tinha apenas 17 anos e se tornou o mais jovem a realizar o feito numa Copa do Mundo. Os números de Pelé também são objeto de discussão entre historiadores do futebol. Parte dos registros inclui jogos amistosos e não-oficiais, o que levanta perguntas sobre comparações com atletas de eras posteriores, onde a distinção entre partidas oficiais e não-oficiais é mais rigorosa. Isso não diminui em nada o legado — apenas contextualiza um feito de uma época em que o futebol funcionava de forma diferente. Josef Bican — o nome que o futebol quase esqueceu Poucos brasileiros conhecem Josef Bican, mas o tcheco é uma das maiores anomalias estatísticas do futebol. Ativo entre as décadas de 1930 e 1950, Bican teria marcado em torno de 137 hat-tricks ao longo da carreira, segundo levantamentos recentes ",
+          "manchete": false
+        },
+        {
+          "n": 2,
+          "titulo": "HAT TRICK: O que é, significado e tradução - HPG",
+          "url": "https://hpg.com.br/hat-trick-o-que-e-significado-e-traducao.html",
+          "dominio": "hpg.com.br",
+          "data": "",
+          "trecho": "HAT TRICK: O que é, significado e tradução No futebol, um hat-trick ocorre quando um jogador marca três gols em um único jogo. A origem do termo remonta ao cricket, onde, no século XIX, um jogador que conseguia eliminar três batedores em três bolas consecutivas recebia um chapéu de presente como reconhecimento da façanha. O termo “hat-trick” foi então adotado por outros esportes e hoje é sinônimo de um desempenho excepcional.",
+          "completo": "HAT TRICK: O que é, significado e tradução O termo “ hat-trick ” é amplamente utilizado no mundo dos esportes, especialmente no futebol, cricket e hóquei, para descrever a realização de três feitos similares em uma única partida. No futebol, um hat-trick ocorre quando um jogador marca três gols em um único jogo. A origem do termo remonta ao cricket, onde, no século XIX, um jogador que conseguia eliminar três batedores em três bolas consecutivas recebia um chapéu de presente como reconhecimento da façanha. O termo “ hat-trick ” foi então adotado por outros esportes e hoje é sinônimo de um desempenho excepcional. O que significa a expressão Head trick? A expressão “ Head trick ” é uma variação menos comum de “hat-trick” e é usada especificamente para descrever a situação em que um jogador marca três gols de cabeça em um único jogo. Essa variação ressalta não apenas a habilidade do jogador em marcar múltiplos gols, mas também a especialização e precisão em uma técnica específica do jogo. Apesar de não ser tão amplamente usada quanto “hat-trick”, a expressão “head trick” destaca um feito técnico significativo e raro no futebol. O que é um gol hat-trick? Um gol hat-trick , ou simplesmente hat-trick, é um feito notável no futebol, onde um jogador marca três gols em uma única partida. Para ser considerado um hat-trick, os três gols devem ser marcados pelo mesmo jogador no mesmo jogo, independentemente de o jogo ser decidido no tempo regular ou em prorrogações. Hat-tricks são celebrados pelos torcedores e jogadores, pois representam um alto nível de habilidade e precisão no esporte. Além disso, marcar um hat-trick frequentemente coloca o jogador em uma posição de destaque e pode influenciar significativamente o resultado do jogo. Qual foi o maior hat-trick do futebol? Definir o “maior” hat-trick do futebol pode ser subjetivo, mas alguns hat-tricks se destacam pela importância ou pela quantidade de gols em jogos decisivos. Um exemplo notável é o hat-trick de Cristiano Ronaldo contra a Suécia em 2013, nas eliminatórias para a Copa do Mundo. Com esses três gols, Ronaldo garantiu a classificação de Portugal para o torneio de 2014 no Brasil. Outro exemplo icônico é o hat-trick de Geoff Hurst na final da Copa do Mundo de 1966, onde a Inglaterra venceu a Alemanha Ocidental por 4-2, tornando-se a única pessoa a marcar um hat-trick em uma final de Copa do Mundo. Quem é o jogador com mais Hat-tricks? Cristiano Ronaldo é amplamente reconhecido como o jogador com mais hat-tricks na história do futebol moderno. Até maio de 2025, ele acumulou mais de 60 hat-tricks em sua carreira, considerando tanto clubes quanto seleções. Este recorde reflete sua longevidade, consistência e habilidade em marcar gols em níveis elevados do futebol. Lionel Messi, outro gigante do futebol contemporâneo, também tem um número impressionante de hat-tricks, frequentemente competindo de perto com Ronaldo em várias estatísticas de gols. Quantos Hat-tricks o Neymar tem na carreira? Neymar, um dos mais talentosos jogadores de futebol da sua geração, tem acumulado vários hat-tricks ao longo de sua carreira. Até maio de 2025, Neymar contabiliza 19 hat-tricks em competições de clubes e seleções. Seus hat-tricks são frequentemente lembrados por sua habilidade técnica, criatividade e agilidade em campo, características que o tornaram uma estrela tanto no Santos quanto no Barcelona e Paris Saint-Germain, além de sua significativa contribuição à seleção brasileira. Qual jogador brasileiro tem mais Hat-tricks? Pelé, considerado por muitos como um dos maiores jogadores de futebol de todos os tempos, é o brasileiro com mais hat-tricks na história. Durante sua carreira, Pelé marcou 92 hat-tricks, um recorde que destaca sua extraordinária capacidade de marcar gols. Jogando a maior parte de sua carreira no Santos e na seleção brasileira, Pelé se destacou por sua técnica incomparável, visão de jogo e habilidade de finalização, deixando um legado duradouro no futebol mundial. Quantos Hat-tricks Neymar tem na sua carreira? Conforme mencionado anteriormente, Neymar tem 19 hat-tricks em sua carreira até maio de 2025. Estes incluem desempenhos notáveis em jogos de clubes e internacionais. Cada hat-trick de Neymar é uma exibição de sua incrível habilidade e versatilidade como atacante, destacando-se tanto na Europa quanto na América do Sul. Sua habilidade de marcar gols em momentos decisivos e contra adversários de alto nível solidifica seu status como um dos melhores jogadores de sua geração. Concluindo, o termo “ hat-trick ” é um dos marcos mais celebrados no esporte, representando um feito de excelência que poucos atletas conseguem alcançar com frequência. No futebol, jogadores como Cristiano Ronaldo, Lionel Messi, Pelé e Neymar elevaram o significado de hat-trick a novas alturas, encantando fãs ao redor do mundo com suas performances memoráveis. Entender a importância e a história por trás do hat-trick nos dá uma apreciação mais profunda da habilidade e do talento necessá",
+          "manchete": false
+        },
+        {
+          "n": 3,
+          "titulo": "Hat trick, 'goat' e estacionar o ônibus: os termos do vocabulário da torcida",
+          "url": "https://www.fifa.com/pt/articles/hat-trick-goat-termos-modernos-do-futebol",
+          "dominio": "fifa.com",
+          "data": "",
+          "trecho": "Hat trick, 'goat' e estacionar o ônibus: os termos do vocabulário da torcida Hat trickHat trick Trata-se da façanha de um jogador que consegue marcar três gols em uma mesma partida. A origem do termo vem do críquete da Inglaterra, no século XIX, quando fãs se reuniram para comprar um chapéu para um atleta que havia anotado três \" deliveries \" (arremesso bem-sucedido) no mesmo jogo. Em língua espanhola, a façanha dos três gols é chamada de \"triplete\". Uma tradição associada à façanha é o goleador levar a bola do jogo para casa como recordação.",
+          "completo": "Hat trick, 'goat' e estacionar o ônibus: os termos do vocabulário da torcida Saltar para o conteúdo principal FIFA Rewards FIFA+ FIFA Store FIFA Collect Português ![Image 1: FIFA](https://www.fifa.com/pt) Torneios e Eventos Jogos e Estatísticas Notícias Rankings Ingressos e Hospitalidade Jogue Inside FIFA Mais Torneios e Eventos Jogos e Estatísticas Notícias Rankings Ingressos e Hospitalidade Mais Volte Hat trick, 'goat' e estacionar o ônibus: os termos do vocabulário da torcida Publicado 12 nov 2022 partilhar O futebol moderno contribuiu para popularizar novas expressões, que vêm mudando a forma como fãs de todo o mundo interagem com o jogo. Image 2: FIFA Tiki taka e box-to-box chegaram ao repertório do futebol nos últimos anos “Ola” e bicicleta nasceram em competições passadas e resistem ao tempo Torcedor também se habituou com expressões táticas como “quebrar a linha” Os torcedores de todo o planeta vão se confraternizar a partir deste mês de novembro, quando a Copa do Mundo FIFA Qatar 2022 vai mexer com as paixões e, inclusive, afetar o modo como os fãs se comunicam e entendem o jogo. Abaixo, algumas expressões clássicas do futebol e outras novidades que chegaram ao vocabulário internacional do jogo nos últimos anos. Hat trick Hat trick O termo em inglês se popularizou entre fãs de futebol do mundo, mesmo entre aqueles que não dominam o idioma. Trata-se da façanha de um jogador que consegue marcar três gols em uma mesma partida. A origem do termo vem do críquete da Inglaterra, no século XIX, quando fãs se reuniram para comprar um chapéu para um atleta que havia anotado três \" deliveries \" (arremesso bem-sucedido) no mesmo jogo. Em língua espanhola, a façanha dos três gols é chamada de \"triplete\". Uma tradição associada à façanha é o goleador levar a bola do jogo para casa como recordação. Audio 1Audio 2Video 1Video 2Audio 3Audio 4Video 3Video 4Video 5 Play Video Learn more Related content Related content Share Video Share Video Playing on Subtitles Language English Settings Quality Automatic Automatic HD Speed Normal Subtitle Options Quality Automatic Speed 0.25 0.5 Normal 1.25 1.5 2 Subtitle Options Font family Default Font color Default Font opacity Default Font size Default Background color Default Background opacity Default Window color Default Window opacity Default Character edge style Default Font family Default Monospaced Serif Proportional Serif Monospaced Sans-Serif Proportional Sans-Serif Font color Default White Yellow Green Cyan Blue Magenta Red Black Font opacity Default 25% 50% 75% 100% Font size Default 50% 75% 100% 150% 200% Background color Default White Yellow Green Cyan Blue Magenta Red Black Background opacity Default 0% 25% 50% 75% 100% Window color Default White Yellow Green Cyan Blue Magenta Red Black Window opacity Default 0% 25% 50% 75% 100% Character edge style Default None Drop Shadow Raised Depressed Uniform Play Play Live Loaded: 0% 0:00 Progress: 0% 0:00 Progress: 0% 00:00 / 01:20 / Duration Time 1:20 Remaining Time -1:20 Watch in VR Watch in VR Mute Mute , selected descriptions off Descriptions Subtitles Subtitles Unavailable Unavailable Unavailable Unavailable Language Language Settings HD Settings Fullscreen Fullscreen This is a modal window. Caption Settings Dialog Beginning of dialog window. Escape will cancel and close the window. Text Color Transparency Background Color Transparency Window Color Transparency Font Size Text Edge Style Font Family Defaults Done Powered by THEOplayer 2023.3.0 English Manuel Neuer Luva de Ouro Copa do Mundo FIFA de 2014, no Brasil Manuel Neuer Luva de Ouro Copa do Mundo FIFA de 2014, no Brasil A Luva de Ouro é dada ao melhor goleiro do torneio. O prêmio foi introduzido com o nome de Prêmio Lev Yashin em 1994 e renomeado em 2010. A Luva de Ouro é dada ao melhor goleiro do torneio. O prêmio foi introduzido com o nome de Prêmio Lev Yashin em 1994 e renomeado em 2010. Close Related Content Close Share Clean sheet Clean sheet Na tradução do inglês, significa \"folha em branco\". No futebol, quer dizer que uma equipe (ou um goleiro) conseguiu terminar uma partida sem deixar que o time adversário marcasse gols. Box-to-box Box-to-box Significa \"área a área\". Essa expressão serve para caracterizar um jogador que atua no meio-campo e que tem característica para atacar e defender, em uma função dinâmica que exige rápida mudança de comportamento. É a função em que o meio-campista ocupa os espaços com inteligência, faz desarmes, disputa bola, tem qualidade de passe e arremata bem de longa distância. Image 3: Manchester City's Spanish manager Pep Guardiola reacts as he leads a training session at the Manchester City training ground in Manchester, north west England, on September 5, 2022, on the eve of their UEFA Champions League Group G football match, away against Sevilla. (Photo by OLI SCARFF / AFP) (Photo by OLI SCARFF/AFP via Getty Images) Tiki taka Tiki taka Estilo de jogo difundido pelo Barcelona nos tempos em que Pep Guardiola era o técnico da e",
+          "manchete": false
+        },
+        {
+          "n": 4,
+          "titulo": "HAT TRICK em português: origem, significado e usos",
+          "url": "https://www.teclasap.com.br/hat-trick",
+          "dominio": "teclasap.com.br",
+          "data": "",
+          "trecho": "HAT TRICK em português: origem, significado e usos completos Resumo A expressão nasceu no críquete britânico do século XIX, quando o arremessador HH Stephenson eliminou três rebatedores em três lances consecutivos e recebeu um chapéu de presente da torcida. A pronúncia é /hæt trɪk/. Há ainda uma distinção importante entre o hat trick convencional e o perfect hat trick, que exige um gol de cabeça, um com o pé direito e um com o pé esquerdo. [...] O que significa HAT TRICK em português? HAT TRICK vs. PERFECT HAT TRICK Portanto, nem todo hat trick em português pode ser classificado como perfect hat trick. Para entender melhor o vocabulário esportivo em inglês, confira o post Futebol em inglês: guia simples e definitivo para fãs de futebol. A origem do HAT TRICK: do críquete ao mundo Por mais estranho que pareça, o hat trick nada tem a ver com futebol em sua origem. A expressão nasceu no crí",
+          "completo": "Tempo de leitura: 13 minutos Hat trick em português by Ulisses Wehby de Carvalho HAT TRICK HAT TRICK em português: origem, significado e usos completos Resumo O hat trick designa três conquistas consecutivas da mesma natureza, sobretudo em contextos esportivos. No futebol, equivale a três gols marcados pelo mesmo jogador na mesma partida. A expressão nasceu no críquete britânico do século XIX, quando o arremessador HH Stephenson eliminou três rebatedores em três lances consecutivos e recebeu um chapéu de presente da torcida. A pronúncia é /hæt trɪk/. Há ainda uma distinção importante entre o hat trick convencional e o perfect hat trick , que exige um gol de cabeça, um com o pé direito e um com o pé esquerdo. HAT TRICK: a trilogia que celebra a excelência nos esportes Sem dúvida, poucas expressões do vocabulário esportivo têm uma origem tão curiosa quanto hat trick . A expressão atravessou mais de um século e meio de história, saltou do campo de críquete para os gramados de futebol e, atualmente, aparece em esportes completamente diferentes, além de contextos políticos, empresariais e culturais. Seja no jornalismo esportivo, nos comentários de transmissão ao vivo ou em conversas informais, o hat trick representa algo inegavelmente especial: a repetição de um feito notável três vezes. Este post explica a origem, os diferentes usos e a pronúncia correta da expressão. O que significa HAT TRICK em português? Em primeiro lugar, é importante entender o significado exato. Segundo o Cambridge Dictionary, a definição é “three successes achieved by the same person” , ou seja, três conquistas alcançadas pela mesma pessoa, especialmente no esporte. Já o Merriam-Webster define como “a series of three consecutive successes” , uma série de três sucessos consecutivos. Em português, o termo é usado praticamente sem tradução: dizemos hat trick mesmo, e a expressão já faz parte do vocabulário esportivo do país. HAT TRICK vs. PERFECT HAT TRICK Além disso, há uma distinção que muitos torcedores desconhecem. No futebol, o hat trick convencional é quando um jogador marca três gols em uma partida, independentemente do método. Já o perfect hat trick é mais exigente: exige um gol com o pé direito, um com o pé esquerdo e um de cabeça, podendo ser em qualquer ordem. Na prática, o perfect hat trick é muito raro e altamente valorizado pela imprensa especializada. Portanto, nem todo hat trick em português pode ser classificado como perfect hat trick . Para entender melhor o vocabulário esportivo em inglês, confira o post Futebol em inglês: guia simples e definitivo para fãs de futebol. A origem do HAT TRICK: do críquete ao mundo Por mais estranho que pareça, o hat trick nada tem a ver com futebol em sua origem. A expressão nasceu no críquete britânico, em 1858, na cidade de Sheffield, durante uma partida entre North e South. O arremessador HH Stephenson eliminou três rebatedores adversários com três arremessos consecutivos, feito até então inédito na modalidade. Como reconhecimento pela façanha, os torcedores fizeram uma coleta no local e presentearam Stephenson com um chapéu de seda. Daí surgiu a expressão que remete ao “truque que vale um chapéu”. Igualmente relevante é observar que, ao longo do tempo, a expressão evoluiu. No críquete, o termo é usado especificamente para três wickets (eliminações) em três lances consecutivos pelo mesmo arremessador. Contudo, a expressão migrou para outros esportes com uma definição ligeiramente ampliada: três conquistas da mesma natureza, mas não necessariamente em sequência imediata. Essa flexibilização semântica é comum em expressões idiomáticas que transitam entre culturas. No Tecla SAP você encontra um post sobre KICK-OFF em português: do pontapé inicial ao mundo dos negócios, outro termo esportivo britânico que ganhou vida própria no idioma. HAT TRICK no futebol: o feito mais aguardado pelos torcedores No futebol, o hat trick tornou-se a façanha mais celebrada que um atacante pode protagonizar. Marcar três gols em uma única partida é, inegavelmente, uma proeza que combina eficiência, técnica e inspiração. Historicamente, o exemplo mais icônico aconteceu na final da Copa do Mundo de 1966, quando o inglês Geoff Hurst marcou três gols contra a Alemanha, garantindo o título para a Inglaterra. Até hoje, Hurst é o único jogador a ter marcado três gols em uma final de Copa do Mundo. Similarmente impressionante foi o desempenho do brasileiro Ronaldo Nazário na Copa do Mundo de 2002, quando marcou dois gols na final contra a Alemanha e encerrou o torneio como artilheiro. Jogadores como Cristiano Ronaldo, Lionel Messi e Robert Lewandowski são lembrados por seus inúmeros hat tricks em ligas europeias. É importante notar que um gol contra não conta para o hat trick do atacante. Por falar em erros, o Tecla SAP tem um post sobre Frango em inglês: a palavra ideal para a mancada do goleiro. ❌ ERROS DE PRONÚNCIA 👉🏼 HALF 🤦🏻‍♂️ Falando em futebol, a palavra half aparece o tempo todo no vocabulário do esporte: fi",
+          "manchete": false
+        },
+        {
+          "n": 5,
+          "titulo": "De onde vem o termo \"hat-trick\"? Entenda a origem",
+          "url": "https://www.otempo.com.br/sports/lancepedia/2025/5/3/de-onde-vem-o-termo-hat-trick-entenda-a-origem",
+          "dominio": "otempo.com.br",
+          "data": "",
+          "trecho": "O termo “hat-trick” tem suas raízes no críquete, esporte tradicional da Inglaterra. Em 1858, o jogador H. H. Stephenson conseguiu eliminar três rebatedores adversários com três lançamentos consecutivos, um feito raro na época. Como forma de reconhecimento, seus colegas e torcedores organizaram uma coleta de dinheiro para presenteá-lo com um chapéu (“hat” em inglês). [...] A combinação de “hat” (chapéu) e “trick” (truque ou feito) passou a ser usada para descrever essa realização excepcional.​ O Lance! te conta de onde vem o termo \"hat-trick\" no futebol. Seguir no Google Com o tempo, a expressão “hat-trick” transcendeu o críquete e foi adotada por outros esportes, incluindo o futebol, para representar a conquista de três feitos notáveis em uma única partida.​ [...] Um termo que transcende o tempo e os esportes O termo “hat-trick” exemplifica como tradições e expressões podem migrar entre ",
+          "completo": "O termo “hat-trick” tem suas raízes no críquete, esporte tradicional da Inglaterra. Em 1858, o jogador H. H. Stephenson conseguiu eliminar três rebatedores adversários com três lançamentos consecutivos, um feito raro na época. Como forma de reconhecimento, seus colegas e torcedores organizaram uma coleta de dinheiro para presenteá-lo com um chapéu (“hat” em inglês). A combinação de “hat” (chapéu) e “trick” (truque ou feito) passou a ser usada para descrever essa realização excepcional.​ O Lance! te conta de onde vem o termo \"hat-trick\" no futebol . Seguir no Google Com o tempo, a expressão “hat-trick” transcendeu o críquete e foi adotada por outros esportes, incluindo o futebol, para representar a conquista de três feitos notáveis em uma única partida.​ De onde vem o termo \"hat-trick\"? No futebol, “hat-trick” refere-se ao feito de um jogador marcar três gols em uma única partida. Não há necessidade de os gols serem consecutivos ou marcados em um intervalo específico de tempo. O importante é que os três gols sejam feitos pelo mesmo jogador durante o tempo regulamentar ou prorrogação de um jogo.​ A expressão ganhou popularidade no futebol britânico e, posteriormente, foi incorporada ao vocabulário esportivo de diversos países, incluindo o Brasil. Embora existam traduções como “triplete” ou “três gols”, “hat-trick” tornou-se o termo mais comum para descrever essa façanha.​ Tipos de hat-trick Além do hat-trick tradicional, existem variações que destacam a maneira como os gols são marcados:​ - Hat-trick perfeito: quando um jogador marca um gol com o pé direito, um com o pé esquerdo e um de cabeça na mesma partida. - Hat-trick natural: quando os três gols são marcados consecutivamente, sem que outro jogador marque entre eles.​ Essas variações são reconhecidas por sua dificuldade adicional e são celebradas como demonstrações de habilidade e versatilidade do jogador.​ Cultura do futebol Marcar um hat-trick é uma das maiores conquistas individuais que um jogador pode alcançar em uma partida de futebol. Além de contribuir significativamente para o resultado do jogo, o feito é frequentemente recompensado com a posse da bola utilizada na partida, como um troféu simbólico.​ Ao longo da história do futebol, diversos jogadores se destacaram por seus hat-tricks memoráveis, consolidando-se como ícones do esporte. A expressão “hat-trick” tornou-se sinônimo de excelência e é celebrada por torcedores e profissionais do futebol em todo o mundo.​ Um termo que transcende o tempo e os esportes O termo “hat-trick” exemplifica como tradições e expressões podem migrar entre esportes e culturas, ganhando novos significados e importância. Originado no críquete como uma forma de homenagear um feito raro, o “hat-trick” encontrou no futebol um novo lar, simbolizando a excelência e o talento de jogadores que conseguem marcar três gols em uma única partida.​ Hoje, o “hat-trick” é mais do que uma estatística; é um marco na carreira de qualquer jogador e um momento de celebração para os fãs do esporte.",
+          "manchete": false
+        },
+        {
+          "n": 6,
+          "titulo": "Hat-trick de Adrian Kempe lidera Los Angeles Kings na vitória por 9-3 sobre o Minnesota Wild",
+          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQbEFHVVhsMVBTRVBlWUpmRGhWMFB6TzBMQldkanVIRmpIcTJ5dGVmd2xfWXNidmFDT1l4VGFJU3cxaWlLMFN1UHJhWjZrMjJtQk1tMERvcmNkVTBuQy1qTlR0YUhpSFlzV2xXa0stLVlacjNMNDJlLXFJZnpoWTZDVFRlYnVwOTh4WHVQMHNvRmYxdDdudmltbUVNbnRsZERwNDNRYVhYMGV3WDlhNEFZWmdoRXJUNHdHY2ZhdWJWQUdrcGVj?oc=5",
+          "dominio": "sofascore.com",
+          "data": "2026-12-23",
+          "trecho": "Hat-trick de Adrian Kempe lidera Los Angeles Kings na vitória por 9-3 sobre o Minnesota Wild",
+          "completo": "",
+          "manchete": true
+        },
+        {
+          "n": 7,
+          "titulo": "Dorgeles Nene faz hat-trick pelo Fenerbahçe na Copa da Turquia",
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQSXNYSkRxNGZYQXliMEVmMWZCR0dHdkl3YXpVcnZReFZGb21vLTNDbGtWUWUyY2FhWHJBLWVHT01qS20tV21aNEZYeFFuSTRHNXIwblRYSkFyOFdRWm9GMXhFcFpyR045Z2dnUVlrNUZhcEgxRC1KbWEzX0NWX2dKT3lITElaVTB4YWpNdzdzTmpmcWhEX0h6Nk1FX1FlLVV6WkVz?oc=5",
+          "dominio": "tufutbolero.com",
+          "data": "2026-12-22",
+          "trecho": "Dorgeles Nene faz hat-trick pelo Fenerbahçe na Copa da Turquia",
+          "completo": "",
+          "manchete": true
+        }
+      ],
+      "n": 1
+    },
+    {
+      "manchete": "Por que fazer três gols se chama hat-trick?",
+      "veiculo": "diariodofutebol.com.br",
+      "link": "https://www.diariodofutebol.com.br/historia-do-futebol/jogadores-com-mais-hat-tricks-da-historia",
+      "assunto": "origem do termo hat-trick futebol críquete",
+      "editoria": "futebol internacional",
+      "nota": 10,
+      "violencia": false,
+      "checagem": {
+        "afirmacoes": [
+          {
+            "texto": "Segundo fontes como a FIFA, o termo hat-trick refere-se à façanha de um jogador marcar três gols em uma mesma partida de futebol.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2,
+              3,
+              4,
+              5
+            ],
+            "independentes": 5,
+            "oficial": true,
+            "veiculos": [
+              "diariodofutebol.com.br",
+              "hpg.com.br",
+              "fifa.com",
+              "teclasap.com.br",
+              "otempo.com.br"
+            ],
+            "reconhecidos": 1
+          },
+          {
+            "texto": "A expressão nasceu no críquete britânico do século XIX, em 1858, quando o arremessador H. H. Stephenson eliminou três rebatedores em três lances consecutivos.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2,
+              4,
+              5
+            ],
+            "independentes": 4,
+            "oficial": false,
+            "veiculos": [
+              "diariodofutebol.com.br",
+              "hpg.com.br",
+              "teclasap.com.br",
+              "otempo.com.br"
+            ],
+            "reconhecidos": 1
+          },
+          {
+            "texto": "Como reconhecimento pela façanha inédita no críquete, a torcida ou o clube presenteou o jogador com um chapéu.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2,
+              4,
+              5
+            ],
+            "independentes": 4,
+            "oficial": false,
+            "veiculos": [
+              "diariodofutebol.com.br",
+              "hpg.com.br",
+              "teclasap.com.br",
+              "otempo.com.br"
+            ],
+            "reconhecidos": 1
+          },
+          {
+            "texto": "No futebol, o termo acabou migrando para descrever três gols marcados pelo mesmo atleta em um único jogo, independentemente de serem consecutivos ou do tempo de jogo.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2,
+              4,
+              5
+            ],
+            "independentes": 4,
+            "oficial": false,
+            "veiculos": [
+              "diariodofutebol.com.br",
+              "hpg.com.br",
+              "teclasap.com.br",
+              "otempo.com.br"
+            ],
+            "reconhecidos": 1
+          },
+          {
+            "texto": "Existe a variação chamada hat-trick perfeito, que ocorre quando o jogador marca um gol com o pé direito, um com o pé esquerdo e um de cabeça na mesma partida.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2,
+              4,
+              5
+            ],
+            "independentes": 4,
+            "oficial": false,
+            "veiculos": [
+              "diariodofutebol.com.br",
+              "hpg.com.br",
+              "teclasap.com.br",
+              "otempo.com.br"
+            ],
+            "reconhecidos": 1
+          },
+          {
+            "texto": "Uma tradição associada ao feito no futebol é o artilheiro levar a bola da partida para casa como recordação.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              3,
+              5
+            ],
+            "independentes": 2,
+            "oficial": true,
+            "veiculos": [
+              "fifa.com",
+              "otempo.com.br"
+            ],
+            "reconhecidos": 1
+          }
+        ],
+        "fato_central": "O termo hat-trick, usado no futebol para designar a marcação de três gols em uma única partida, originou-se no críquete britânico do século XIX quando um jogador recebeu um chapéu de presente após realizar um feito consecutivo excepcional.",
+        "ressalvas": "A origem exata e a data de introdução da expressão no futebol não possuem um registro oficial único, sendo tratadas pelo contexto histórico dos esportes britânicos.",
+        "lados": "",
+        "data_do_fato": "",
+        "veredito": "PASSA",
+        "motivo": "O tema aborda a origem etimológica e conceitual de um termo esportivo consolidado, amplamente sustentado pelas fontes históricas e esportivas fornecidas.",
+        "ajustes": []
+      },
+      "fontes": [
+        {
+          "n": 1,
+          "titulo": "Jogadores com Mais Hat-Tricks da História do Futebol: O",
+          "url": "https://www.diariodofutebol.com.br/historia-do-futebol/jogadores-com-mais-hat-tricks-da-historia",
+          "dominio": "diariodofutebol.com.br",
+          "data": "",
+          "trecho": "Jogadores com Mais Hat-Tricks da História do Futebol: O Ranking Definitivo O que é hat-trick no futebol? A palavra veio do críquete britnico do século XIX e chegou ao futebol carregando toda a aura de conquista excepcional que já tinha no esporte de origem. No futebol moderno, um hat-trick pode mudar o resultado de uma partida, salvar uma temporada ou eternizar um nome na memória coletiva de uma torcida inteira. [...] De onde vem o nome \"hat-trick\"? A origem da expressão surpreende muita gente. No críquete inglês do século XIX, quando um jogador conseguia eliminar três batedores em três lances consecutivos, ele recebia um chapéu (hat) como prêmio da torcida ou do clube — daí o \"hat-trick\", que em tradução livre seria algo como \"truque do chapéu\". Quando o futebol se popularizou e o feito de marcar três gols passou a ser celebrado com a mesma intensidade, o termo migrou naturalmente.",
+          "completo": "![Diário do Futebol](/) Jogadores com Mais Hat-Tricks da História do Futebol: O Ranking Definitivo Voltar para História Jogadores com Mais Hat-Tricks da História do Futebol: O Ranking Definitivo Lendas do Futebol Matheus Bastos Atualizado 12 min de leitura Hat-trick é uma daquelas palavras que fazem qualquer torcedor se levantar do sofá. Marcar três gols em uma mesma partida é uma façanha que separa os bons jogadores dos verdadeiros ídolos — e ao longo da história do futebol, alguns craques foram tão consistentes nesse feito que acumularam tripletas como quem coleciona selos. A diferença é que cada uma dessas coleções está gravada para sempre nas páginas do esporte. Mas afinal, quem são os jogadores com mais hat-tricks da história? A resposta não é tão simples quanto parece. O futebol tem mais de 150 anos e os registros das primeiras décadas são fragmentados, o que abre margem para debates. O que é certo é que poucos nomes chegam perto dos números astronômicos que vamos revelar aqui — e alguns deles vão te surpreender. O que é hat-trick no futebol? Jogadores com Mais Hat Tricks da Historia do Futebol.png Antes de mergulhar no ranking, vale um rápido passo atrás: hat-trick é quando um jogador marca três gols em uma mesma partida, independentemente dos minutos ou do adversário. Parece simples, mas a raridade desse feito fica clara quando você percebe quantas partidas grandes atacantes jogam sem conseguir sequer dois gols em sequência. A palavra veio do críquete britnico do século XIX e chegou ao futebol carregando toda a aura de conquista excepcional que já tinha no esporte de origem. No futebol moderno, um hat-trick pode mudar o resultado de uma partida, salvar uma temporada ou eternizar um nome na memória coletiva de uma torcida inteira. Hat-trick perfeito — a variação mais difícil de conseguir Dentro do universo das tripletas, existe uma categoria ainda mais seleta: o hat-trick perfeito. Essa variação ocorre quando o jogador marca um gol com o pé direito, outro com o pé esquerdo e o terceiro de cabeça — tudo no mesmo jogo. Nenhuma ordem específica é exigida, mas a combinação exige uma versatilidade técnica que poucos atletas possuem. Em 2014, Neymar executou um hat-trick perfeito pela Seleção Brasileira num amistoso contra o Japão, em Singapura, provando que o conceito não é apenas teoria de livro. O feito é tão raro que, quando acontece, vira assunto nos estúdios de análise esportiva por dias. Não é só questão de estar em forma — é questão de ter um repertório técnico completo. De onde vem o nome \"hat-trick\"? A origem da expressão surpreende muita gente. No críquete inglês do século XIX, quando um jogador conseguia eliminar três batedores em três lances consecutivos, ele recebia um chapéu (hat) como prêmio da torcida ou do clube — daí o \"hat-trick\", que em tradução livre seria algo como \"truque do chapéu\". Quando o futebol se popularizou e o feito de marcar três gols passou a ser celebrado com a mesma intensidade, o termo migrou naturalmente. A ironia é que hoje nenhum chapéu físico é entregue a quem marca um hat-trick num estádio. O prêmio moderno é bem diferente: glória, manchetes de jornal e um lugar garantido no ranking dos maiores da história. Ranking — os jogadores com mais hat-tricks da história Agora sim, hora de entrar no lado mais fascinante do assunto. O ranking dos jogadores com mais hat-tricks da história mistura nomes lendários e alguns rostos menos conhecidos pelo grande público, especialmente os que atuaram antes da era da televisão e da internet. Uma advertência importante: para as décadas mais antigas, os dados variam conforme a fonte, já que o futebol profissional não tinha o aparato estatístico que existe hoje. O que não muda são as magnitudes impressionantes desses números. Pelé — o Rei absoluto das tripletas Quando o Guinness World Records fala em hat-tricks, o nome de Pelé encabeça a lista. O Rei do Futebol acumulou 92 tripletas ao longo de sua carreira, sendo a esmagadora maioria delas pelo Santos, clube pelo qual jogou durante 18 anos. Pela Seleção Brasileira, foram sete hat-tricks, incluindo o mais emblemático de todos: a tripleta diante da França na semifinal da Copa do Mundo de 1958, quando Pelé tinha apenas 17 anos e se tornou o mais jovem a realizar o feito numa Copa do Mundo. Os números de Pelé também são objeto de discussão entre historiadores do futebol. Parte dos registros inclui jogos amistosos e não-oficiais, o que levanta perguntas sobre comparações com atletas de eras posteriores, onde a distinção entre partidas oficiais e não-oficiais é mais rigorosa. Isso não diminui em nada o legado — apenas contextualiza um feito de uma época em que o futebol funcionava de forma diferente. Josef Bican — o nome que o futebol quase esqueceu Poucos brasileiros conhecem Josef Bican, mas o tcheco é uma das maiores anomalias estatísticas do futebol. Ativo entre as décadas de 1930 e 1950, Bican teria marcado em torno de 137 hat-tricks ao longo da carreira, segundo levantamentos recentes ",
+          "manchete": false
+        },
+        {
+          "n": 2,
+          "titulo": "HAT TRICK: O que é, significado e tradução - HPG",
+          "url": "https://hpg.com.br/hat-trick-o-que-e-significado-e-traducao.html",
+          "dominio": "hpg.com.br",
+          "data": "",
+          "trecho": "HAT TRICK: O que é, significado e tradução No futebol, um hat-trick ocorre quando um jogador marca três gols em um único jogo. A origem do termo remonta ao cricket, onde, no século XIX, um jogador que conseguia eliminar três batedores em três bolas consecutivas recebia um chapéu de presente como reconhecimento da façanha. O termo “hat-trick” foi então adotado por outros esportes e hoje é sinônimo de um desempenho excepcional.",
+          "completo": "HAT TRICK: O que é, significado e tradução O termo “ hat-trick ” é amplamente utilizado no mundo dos esportes, especialmente no futebol, cricket e hóquei, para descrever a realização de três feitos similares em uma única partida. No futebol, um hat-trick ocorre quando um jogador marca três gols em um único jogo. A origem do termo remonta ao cricket, onde, no século XIX, um jogador que conseguia eliminar três batedores em três bolas consecutivas recebia um chapéu de presente como reconhecimento da façanha. O termo “ hat-trick ” foi então adotado por outros esportes e hoje é sinônimo de um desempenho excepcional. O que significa a expressão Head trick? A expressão “ Head trick ” é uma variação menos comum de “hat-trick” e é usada especificamente para descrever a situação em que um jogador marca três gols de cabeça em um único jogo. Essa variação ressalta não apenas a habilidade do jogador em marcar múltiplos gols, mas também a especialização e precisão em uma técnica específica do jogo. Apesar de não ser tão amplamente usada quanto “hat-trick”, a expressão “head trick” destaca um feito técnico significativo e raro no futebol. O que é um gol hat-trick? Um gol hat-trick , ou simplesmente hat-trick, é um feito notável no futebol, onde um jogador marca três gols em uma única partida. Para ser considerado um hat-trick, os três gols devem ser marcados pelo mesmo jogador no mesmo jogo, independentemente de o jogo ser decidido no tempo regular ou em prorrogações. Hat-tricks são celebrados pelos torcedores e jogadores, pois representam um alto nível de habilidade e precisão no esporte. Além disso, marcar um hat-trick frequentemente coloca o jogador em uma posição de destaque e pode influenciar significativamente o resultado do jogo. Qual foi o maior hat-trick do futebol? Definir o “maior” hat-trick do futebol pode ser subjetivo, mas alguns hat-tricks se destacam pela importância ou pela quantidade de gols em jogos decisivos. Um exemplo notável é o hat-trick de Cristiano Ronaldo contra a Suécia em 2013, nas eliminatórias para a Copa do Mundo. Com esses três gols, Ronaldo garantiu a classificação de Portugal para o torneio de 2014 no Brasil. Outro exemplo icônico é o hat-trick de Geoff Hurst na final da Copa do Mundo de 1966, onde a Inglaterra venceu a Alemanha Ocidental por 4-2, tornando-se a única pessoa a marcar um hat-trick em uma final de Copa do Mundo. Quem é o jogador com mais Hat-tricks? Cristiano Ronaldo é amplamente reconhecido como o jogador com mais hat-tricks na história do futebol moderno. Até maio de 2025, ele acumulou mais de 60 hat-tricks em sua carreira, considerando tanto clubes quanto seleções. Este recorde reflete sua longevidade, consistência e habilidade em marcar gols em níveis elevados do futebol. Lionel Messi, outro gigante do futebol contemporâneo, também tem um número impressionante de hat-tricks, frequentemente competindo de perto com Ronaldo em várias estatísticas de gols. Quantos Hat-tricks o Neymar tem na carreira? Neymar, um dos mais talentosos jogadores de futebol da sua geração, tem acumulado vários hat-tricks ao longo de sua carreira. Até maio de 2025, Neymar contabiliza 19 hat-tricks em competições de clubes e seleções. Seus hat-tricks são frequentemente lembrados por sua habilidade técnica, criatividade e agilidade em campo, características que o tornaram uma estrela tanto no Santos quanto no Barcelona e Paris Saint-Germain, além de sua significativa contribuição à seleção brasileira. Qual jogador brasileiro tem mais Hat-tricks? Pelé, considerado por muitos como um dos maiores jogadores de futebol de todos os tempos, é o brasileiro com mais hat-tricks na história. Durante sua carreira, Pelé marcou 92 hat-tricks, um recorde que destaca sua extraordinária capacidade de marcar gols. Jogando a maior parte de sua carreira no Santos e na seleção brasileira, Pelé se destacou por sua técnica incomparável, visão de jogo e habilidade de finalização, deixando um legado duradouro no futebol mundial. Quantos Hat-tricks Neymar tem na sua carreira? Conforme mencionado anteriormente, Neymar tem 19 hat-tricks em sua carreira até maio de 2025. Estes incluem desempenhos notáveis em jogos de clubes e internacionais. Cada hat-trick de Neymar é uma exibição de sua incrível habilidade e versatilidade como atacante, destacando-se tanto na Europa quanto na América do Sul. Sua habilidade de marcar gols em momentos decisivos e contra adversários de alto nível solidifica seu status como um dos melhores jogadores de sua geração. Concluindo, o termo “ hat-trick ” é um dos marcos mais celebrados no esporte, representando um feito de excelência que poucos atletas conseguem alcançar com frequência. No futebol, jogadores como Cristiano Ronaldo, Lionel Messi, Pelé e Neymar elevaram o significado de hat-trick a novas alturas, encantando fãs ao redor do mundo com suas performances memoráveis. Entender a importância e a história por trás do hat-trick nos dá uma apreciação mais profunda da habilidade e do talento necessá",
+          "manchete": false
+        },
+        {
+          "n": 3,
+          "titulo": "Hat trick, 'goat' e estacionar o ônibus: os termos do vocabulário da torcida",
+          "url": "https://www.fifa.com/pt/articles/hat-trick-goat-termos-modernos-do-futebol",
+          "dominio": "fifa.com",
+          "data": "",
+          "trecho": "Hat trick, 'goat' e estacionar o ônibus: os termos do vocabulário da torcida Hat trickHat trick Trata-se da façanha de um jogador que consegue marcar três gols em uma mesma partida. A origem do termo vem do críquete da Inglaterra, no século XIX, quando fãs se reuniram para comprar um chapéu para um atleta que havia anotado três \" deliveries \" (arremesso bem-sucedido) no mesmo jogo. Em língua espanhola, a façanha dos três gols é chamada de \"triplete\". Uma tradição associada à façanha é o goleador levar a bola do jogo para casa como recordação.",
+          "completo": "Hat trick, 'goat' e estacionar o ônibus: os termos do vocabulário da torcida Saltar para o conteúdo principal FIFA Rewards FIFA+ FIFA Store FIFA Collect Português ![Image 1: FIFA](https://www.fifa.com/pt) Torneios e Eventos Jogos e Estatísticas Notícias Rankings Ingressos e Hospitalidade Jogue Inside FIFA Mais Torneios e Eventos Jogos e Estatísticas Notícias Rankings Ingressos e Hospitalidade Mais Volte Hat trick, 'goat' e estacionar o ônibus: os termos do vocabulário da torcida Publicado 12 nov 2022 partilhar O futebol moderno contribuiu para popularizar novas expressões, que vêm mudando a forma como fãs de todo o mundo interagem com o jogo. Image 2: FIFA Tiki taka e box-to-box chegaram ao repertório do futebol nos últimos anos “Ola” e bicicleta nasceram em competições passadas e resistem ao tempo Torcedor também se habituou com expressões táticas como “quebrar a linha” Os torcedores de todo o planeta vão se confraternizar a partir deste mês de novembro, quando a Copa do Mundo FIFA Qatar 2022 vai mexer com as paixões e, inclusive, afetar o modo como os fãs se comunicam e entendem o jogo. Abaixo, algumas expressões clássicas do futebol e outras novidades que chegaram ao vocabulário internacional do jogo nos últimos anos. Hat trick Hat trick O termo em inglês se popularizou entre fãs de futebol do mundo, mesmo entre aqueles que não dominam o idioma. Trata-se da façanha de um jogador que consegue marcar três gols em uma mesma partida. A origem do termo vem do críquete da Inglaterra, no século XIX, quando fãs se reuniram para comprar um chapéu para um atleta que havia anotado três \" deliveries \" (arremesso bem-sucedido) no mesmo jogo. Em língua espanhola, a façanha dos três gols é chamada de \"triplete\". Uma tradição associada à façanha é o goleador levar a bola do jogo para casa como recordação. Audio 1Audio 2Video 1Video 2Audio 3Audio 4Video 3Video 4Video 5 Play Video Learn more Related content Related content Share Video Share Video Playing on Subtitles Language English Settings Quality Automatic Automatic HD Speed Normal Subtitle Options Quality Automatic Speed 0.25 0.5 Normal 1.25 1.5 2 Subtitle Options Font family Default Font color Default Font opacity Default Font size Default Background color Default Background opacity Default Window color Default Window opacity Default Character edge style Default Font family Default Monospaced Serif Proportional Serif Monospaced Sans-Serif Proportional Sans-Serif Font color Default White Yellow Green Cyan Blue Magenta Red Black Font opacity Default 25% 50% 75% 100% Font size Default 50% 75% 100% 150% 200% Background color Default White Yellow Green Cyan Blue Magenta Red Black Background opacity Default 0% 25% 50% 75% 100% Window color Default White Yellow Green Cyan Blue Magenta Red Black Window opacity Default 0% 25% 50% 75% 100% Character edge style Default None Drop Shadow Raised Depressed Uniform Play Play Live Loaded: 0% 0:00 Progress: 0% 0:00 Progress: 0% 00:00 / 01:20 / Duration Time 1:20 Remaining Time -1:20 Watch in VR Watch in VR Mute Mute , selected descriptions off Descriptions Subtitles Subtitles Unavailable Unavailable Unavailable Unavailable Language Language Settings HD Settings Fullscreen Fullscreen This is a modal window. Caption Settings Dialog Beginning of dialog window. Escape will cancel and close the window. Text Color Transparency Background Color Transparency Window Color Transparency Font Size Text Edge Style Font Family Defaults Done Powered by THEOplayer 2023.3.0 English Manuel Neuer Luva de Ouro Copa do Mundo FIFA de 2014, no Brasil Manuel Neuer Luva de Ouro Copa do Mundo FIFA de 2014, no Brasil A Luva de Ouro é dada ao melhor goleiro do torneio. O prêmio foi introduzido com o nome de Prêmio Lev Yashin em 1994 e renomeado em 2010. A Luva de Ouro é dada ao melhor goleiro do torneio. O prêmio foi introduzido com o nome de Prêmio Lev Yashin em 1994 e renomeado em 2010. Close Related Content Close Share Clean sheet Clean sheet Na tradução do inglês, significa \"folha em branco\". No futebol, quer dizer que uma equipe (ou um goleiro) conseguiu terminar uma partida sem deixar que o time adversário marcasse gols. Box-to-box Box-to-box Significa \"área a área\". Essa expressão serve para caracterizar um jogador que atua no meio-campo e que tem característica para atacar e defender, em uma função dinâmica que exige rápida mudança de comportamento. É a função em que o meio-campista ocupa os espaços com inteligência, faz desarmes, disputa bola, tem qualidade de passe e arremata bem de longa distância. Image 3: Manchester City's Spanish manager Pep Guardiola reacts as he leads a training session at the Manchester City training ground in Manchester, north west England, on September 5, 2022, on the eve of their UEFA Champions League Group G football match, away against Sevilla. (Photo by OLI SCARFF / AFP) (Photo by OLI SCARFF/AFP via Getty Images) Tiki taka Tiki taka Estilo de jogo difundido pelo Barcelona nos tempos em que Pep Guardiola era o técnico da e",
+          "manchete": false
+        },
+        {
+          "n": 4,
+          "titulo": "HAT TRICK em português: origem, significado e usos",
+          "url": "https://www.teclasap.com.br/hat-trick",
+          "dominio": "teclasap.com.br",
+          "data": "",
+          "trecho": "HAT TRICK em português: origem, significado e usos completos Resumo A expressão nasceu no críquete britânico do século XIX, quando o arremessador HH Stephenson eliminou três rebatedores em três lances consecutivos e recebeu um chapéu de presente da torcida. A pronúncia é /hæt trɪk/. Há ainda uma distinção importante entre o hat trick convencional e o perfect hat trick, que exige um gol de cabeça, um com o pé direito e um com o pé esquerdo. [...] O que significa HAT TRICK em português? HAT TRICK vs. PERFECT HAT TRICK Portanto, nem todo hat trick em português pode ser classificado como perfect hat trick. Para entender melhor o vocabulário esportivo em inglês, confira o post Futebol em inglês: guia simples e definitivo para fãs de futebol. A origem do HAT TRICK: do críquete ao mundo Por mais estranho que pareça, o hat trick nada tem a ver com futebol em sua origem. A expressão nasceu no crí",
+          "completo": "Tempo de leitura: 13 minutos Hat trick em português by Ulisses Wehby de Carvalho HAT TRICK HAT TRICK em português: origem, significado e usos completos Resumo O hat trick designa três conquistas consecutivas da mesma natureza, sobretudo em contextos esportivos. No futebol, equivale a três gols marcados pelo mesmo jogador na mesma partida. A expressão nasceu no críquete britânico do século XIX, quando o arremessador HH Stephenson eliminou três rebatedores em três lances consecutivos e recebeu um chapéu de presente da torcida. A pronúncia é /hæt trɪk/. Há ainda uma distinção importante entre o hat trick convencional e o perfect hat trick , que exige um gol de cabeça, um com o pé direito e um com o pé esquerdo. HAT TRICK: a trilogia que celebra a excelência nos esportes Sem dúvida, poucas expressões do vocabulário esportivo têm uma origem tão curiosa quanto hat trick . A expressão atravessou mais de um século e meio de história, saltou do campo de críquete para os gramados de futebol e, atualmente, aparece em esportes completamente diferentes, além de contextos políticos, empresariais e culturais. Seja no jornalismo esportivo, nos comentários de transmissão ao vivo ou em conversas informais, o hat trick representa algo inegavelmente especial: a repetição de um feito notável três vezes. Este post explica a origem, os diferentes usos e a pronúncia correta da expressão. O que significa HAT TRICK em português? Em primeiro lugar, é importante entender o significado exato. Segundo o Cambridge Dictionary, a definição é “three successes achieved by the same person” , ou seja, três conquistas alcançadas pela mesma pessoa, especialmente no esporte. Já o Merriam-Webster define como “a series of three consecutive successes” , uma série de três sucessos consecutivos. Em português, o termo é usado praticamente sem tradução: dizemos hat trick mesmo, e a expressão já faz parte do vocabulário esportivo do país. HAT TRICK vs. PERFECT HAT TRICK Além disso, há uma distinção que muitos torcedores desconhecem. No futebol, o hat trick convencional é quando um jogador marca três gols em uma partida, independentemente do método. Já o perfect hat trick é mais exigente: exige um gol com o pé direito, um com o pé esquerdo e um de cabeça, podendo ser em qualquer ordem. Na prática, o perfect hat trick é muito raro e altamente valorizado pela imprensa especializada. Portanto, nem todo hat trick em português pode ser classificado como perfect hat trick . Para entender melhor o vocabulário esportivo em inglês, confira o post Futebol em inglês: guia simples e definitivo para fãs de futebol. A origem do HAT TRICK: do críquete ao mundo Por mais estranho que pareça, o hat trick nada tem a ver com futebol em sua origem. A expressão nasceu no críquete britânico, em 1858, na cidade de Sheffield, durante uma partida entre North e South. O arremessador HH Stephenson eliminou três rebatedores adversários com três arremessos consecutivos, feito até então inédito na modalidade. Como reconhecimento pela façanha, os torcedores fizeram uma coleta no local e presentearam Stephenson com um chapéu de seda. Daí surgiu a expressão que remete ao “truque que vale um chapéu”. Igualmente relevante é observar que, ao longo do tempo, a expressão evoluiu. No críquete, o termo é usado especificamente para três wickets (eliminações) em três lances consecutivos pelo mesmo arremessador. Contudo, a expressão migrou para outros esportes com uma definição ligeiramente ampliada: três conquistas da mesma natureza, mas não necessariamente em sequência imediata. Essa flexibilização semântica é comum em expressões idiomáticas que transitam entre culturas. No Tecla SAP você encontra um post sobre KICK-OFF em português: do pontapé inicial ao mundo dos negócios, outro termo esportivo britânico que ganhou vida própria no idioma. HAT TRICK no futebol: o feito mais aguardado pelos torcedores No futebol, o hat trick tornou-se a façanha mais celebrada que um atacante pode protagonizar. Marcar três gols em uma única partida é, inegavelmente, uma proeza que combina eficiência, técnica e inspiração. Historicamente, o exemplo mais icônico aconteceu na final da Copa do Mundo de 1966, quando o inglês Geoff Hurst marcou três gols contra a Alemanha, garantindo o título para a Inglaterra. Até hoje, Hurst é o único jogador a ter marcado três gols em uma final de Copa do Mundo. Similarmente impressionante foi o desempenho do brasileiro Ronaldo Nazário na Copa do Mundo de 2002, quando marcou dois gols na final contra a Alemanha e encerrou o torneio como artilheiro. Jogadores como Cristiano Ronaldo, Lionel Messi e Robert Lewandowski são lembrados por seus inúmeros hat tricks em ligas europeias. É importante notar que um gol contra não conta para o hat trick do atacante. Por falar em erros, o Tecla SAP tem um post sobre Frango em inglês: a palavra ideal para a mancada do goleiro. ❌ ERROS DE PRONÚNCIA 👉🏼 HALF 🤦🏻‍♂️ Falando em futebol, a palavra half aparece o tempo todo no vocabulário do esporte: fi",
+          "manchete": false
+        },
+        {
+          "n": 5,
+          "titulo": "De onde vem o termo \"hat-trick\"? Entenda a origem",
+          "url": "https://www.otempo.com.br/sports/lancepedia/2025/5/3/de-onde-vem-o-termo-hat-trick-entenda-a-origem",
+          "dominio": "otempo.com.br",
+          "data": "",
+          "trecho": "O termo “hat-trick” tem suas raízes no críquete, esporte tradicional da Inglaterra. Em 1858, o jogador H. H. Stephenson conseguiu eliminar três rebatedores adversários com três lançamentos consecutivos, um feito raro na época. Como forma de reconhecimento, seus colegas e torcedores organizaram uma coleta de dinheiro para presenteá-lo com um chapéu (“hat” em inglês). [...] A combinação de “hat” (chapéu) e “trick” (truque ou feito) passou a ser usada para descrever essa realização excepcional.​ O Lance! te conta de onde vem o termo \"hat-trick\" no futebol. Seguir no Google Com o tempo, a expressão “hat-trick” transcendeu o críquete e foi adotada por outros esportes, incluindo o futebol, para representar a conquista de três feitos notáveis em uma única partida.​ [...] Um termo que transcende o tempo e os esportes O termo “hat-trick” exemplifica como tradições e expressões podem migrar entre ",
+          "completo": "O termo “hat-trick” tem suas raízes no críquete, esporte tradicional da Inglaterra. Em 1858, o jogador H. H. Stephenson conseguiu eliminar três rebatedores adversários com três lançamentos consecutivos, um feito raro na época. Como forma de reconhecimento, seus colegas e torcedores organizaram uma coleta de dinheiro para presenteá-lo com um chapéu (“hat” em inglês). A combinação de “hat” (chapéu) e “trick” (truque ou feito) passou a ser usada para descrever essa realização excepcional.​ O Lance! te conta de onde vem o termo \"hat-trick\" no futebol . Seguir no Google Com o tempo, a expressão “hat-trick” transcendeu o críquete e foi adotada por outros esportes, incluindo o futebol, para representar a conquista de três feitos notáveis em uma única partida.​ De onde vem o termo \"hat-trick\"? No futebol, “hat-trick” refere-se ao feito de um jogador marcar três gols em uma única partida. Não há necessidade de os gols serem consecutivos ou marcados em um intervalo específico de tempo. O importante é que os três gols sejam feitos pelo mesmo jogador durante o tempo regulamentar ou prorrogação de um jogo.​ A expressão ganhou popularidade no futebol britânico e, posteriormente, foi incorporada ao vocabulário esportivo de diversos países, incluindo o Brasil. Embora existam traduções como “triplete” ou “três gols”, “hat-trick” tornou-se o termo mais comum para descrever essa façanha.​ Tipos de hat-trick Além do hat-trick tradicional, existem variações que destacam a maneira como os gols são marcados:​ - Hat-trick perfeito: quando um jogador marca um gol com o pé direito, um com o pé esquerdo e um de cabeça na mesma partida. - Hat-trick natural: quando os três gols são marcados consecutivamente, sem que outro jogador marque entre eles.​ Essas variações são reconhecidas por sua dificuldade adicional e são celebradas como demonstrações de habilidade e versatilidade do jogador.​ Cultura do futebol Marcar um hat-trick é uma das maiores conquistas individuais que um jogador pode alcançar em uma partida de futebol. Além de contribuir significativamente para o resultado do jogo, o feito é frequentemente recompensado com a posse da bola utilizada na partida, como um troféu simbólico.​ Ao longo da história do futebol, diversos jogadores se destacaram por seus hat-tricks memoráveis, consolidando-se como ícones do esporte. A expressão “hat-trick” tornou-se sinônimo de excelência e é celebrada por torcedores e profissionais do futebol em todo o mundo.​ Um termo que transcende o tempo e os esportes O termo “hat-trick” exemplifica como tradições e expressões podem migrar entre esportes e culturas, ganhando novos significados e importância. Originado no críquete como uma forma de homenagear um feito raro, o “hat-trick” encontrou no futebol um novo lar, simbolizando a excelência e o talento de jogadores que conseguem marcar três gols em uma única partida.​ Hoje, o “hat-trick” é mais do que uma estatística; é um marco na carreira de qualquer jogador e um momento de celebração para os fãs do esporte.",
+          "manchete": false
+        },
+        {
+          "n": 6,
+          "titulo": "Hat-trick de Adrian Kempe lidera Los Angeles Kings na vitória por 9-3 sobre o Minnesota Wild",
+          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQbEFHVVhsMVBTRVBlWUpmRGhWMFB6TzBMQldkanVIRmpIcTJ5dGVmd2xfWXNidmFDT1l4VGFJU3cxaWlLMFN1UHJhWjZrMjJtQk1tMERvcmNkVTBuQy1qTlR0YUhpSFlzV2xXa0stLVlacjNMNDJlLXFJZnpoWTZDVFRlYnVwOTh4WHVQMHNvRmYxdDdudmltbUVNbnRsZERwNDNRYVhYMGV3WDlhNEFZWmdoRXJUNHdHY2ZhdWJWQUdrcGVj?oc=5",
+          "dominio": "sofascore.com",
+          "data": "2026-12-23",
+          "trecho": "Hat-trick de Adrian Kempe lidera Los Angeles Kings na vitória por 9-3 sobre o Minnesota Wild",
+          "completo": "",
+          "manchete": true
+        },
+        {
+          "n": 7,
+          "titulo": "Dorgeles Nene faz hat-trick pelo Fenerbahçe na Copa da Turquia",
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQSXNYSkRxNGZYQXliMEVmMWZCR0dHdkl3YXpVcnZReFZGb21vLTNDbGtWUWUyY2FhWHJBLWVHT01qS20tV21aNEZYeFFuSTRHNXIwblRYSkFyOFdRWm9GMXhFcFpyR045Z2dnUVlrNUZhcEgxRC1KbWEzX0NWX2dKT3lITElaVTB4YWpNdzdzTmpmcWhEX0h6Nk1FX1FlLVV6WkVz?oc=5",
+          "dominio": "tufutbolero.com",
+          "data": "2026-12-22",
+          "trecho": "Dorgeles Nene faz hat-trick pelo Fenerbahçe na Copa da Turquia",
+          "completo": "",
+          "manchete": true
+        }
+      ],
+      "n": 1
+    },
+    {
+      "manchete": "Por que fazer três gols se chama hat-trick?",
+      "veiculo": "diariodofutebol.com.br",
+      "link": "https://www.diariodofutebol.com.br/historia-do-futebol/jogadores-com-mais-hat-tricks-da-historia",
+      "assunto": "origem do termo hat-trick futebol críquete",
+      "editoria": "futebol internacional",
+      "nota": 10,
+      "violencia": false,
+      "checagem": {
+        "afirmacoes": [
+          {
+            "texto": "Segundo fontes como a FIFA, o termo hat-trick refere-se à façanha de um jogador marcar três gols em uma mesma partida de futebol.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2,
+              3,
+              4,
+              5
+            ],
+            "independentes": 5,
+            "oficial": true,
+            "veiculos": [
+              "diariodofutebol.com.br",
+              "hpg.com.br",
+              "fifa.com",
+              "teclasap.com.br",
+              "otempo.com.br"
+            ],
+            "reconhecidos": 1
+          },
+          {
+            "texto": "A expressão nasceu no críquete britânico do século XIX, em 1858, quando o arremessador H. H. Stephenson eliminou três rebatedores em três lances consecutivos.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2,
+              4,
+              5
+            ],
+            "independentes": 4,
+            "oficial": false,
+            "veiculos": [
+              "diariodofutebol.com.br",
+              "hpg.com.br",
+              "teclasap.com.br",
+              "otempo.com.br"
+            ],
+            "reconhecidos": 1
+          },
+          {
+            "texto": "Como reconhecimento pela façanha inédita no críquete, a torcida ou o clube presenteou o jogador com um chapéu.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2,
+              4,
+              5
+            ],
+            "independentes": 4,
+            "oficial": false,
+            "veiculos": [
+              "diariodofutebol.com.br",
+              "hpg.com.br",
+              "teclasap.com.br",
+              "otempo.com.br"
+            ],
+            "reconhecidos": 1
+          },
+          {
+            "texto": "No futebol, o termo acabou migrando para descrever três gols marcados pelo mesmo atleta em um único jogo, independentemente de serem consecutivos ou do tempo de jogo.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2,
+              4,
+              5
+            ],
+            "independentes": 4,
+            "oficial": false,
+            "veiculos": [
+              "diariodofutebol.com.br",
+              "hpg.com.br",
+              "teclasap.com.br",
+              "otempo.com.br"
+            ],
+            "reconhecidos": 1
+          },
+          {
+            "texto": "Existe a variação chamada hat-trick perfeito, que ocorre quando o jogador marca um gol com o pé direito, um com o pé esquerdo e um de cabeça na mesma partida.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2,
+              4,
+              5
+            ],
+            "independentes": 4,
+            "oficial": false,
+            "veiculos": [
+              "diariodofutebol.com.br",
+              "hpg.com.br",
+              "teclasap.com.br",
+              "otempo.com.br"
+            ],
+            "reconhecidos": 1
+          },
+          {
+            "texto": "Uma tradição associada ao feito no futebol é o artilheiro levar a bola da partida para casa como recordação.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              3,
+              5
+            ],
+            "independentes": 2,
+            "oficial": true,
+            "veiculos": [
+              "fifa.com",
+              "otempo.com.br"
+            ],
+            "reconhecidos": 1
+          }
+        ],
+        "fato_central": "O termo hat-trick, usado no futebol para designar a marcação de três gols em uma única partida, originou-se no críquete britânico do século XIX quando um jogador recebeu um chapéu de presente após realizar um feito consecutivo excepcional.",
+        "ressalvas": "A origem exata e a data de introdução da expressão no futebol não possuem um registro oficial único, sendo tratadas pelo contexto histórico dos esportes britânicos.",
+        "lados": "",
+        "data_do_fato": "",
+        "veredito": "PASSA",
+        "motivo": "O tema aborda a origem etimológica e conceitual de um termo esportivo consolidado, amplamente sustentado pelas fontes históricas e esportivas fornecidas.",
+        "ajustes": []
+      },
+      "fontes": [
+        {
+          "n": 1,
+          "titulo": "Jogadores com Mais Hat-Tricks da História do Futebol: O",
+          "url": "https://www.diariodofutebol.com.br/historia-do-futebol/jogadores-com-mais-hat-tricks-da-historia",
+          "dominio": "diariodofutebol.com.br",
+          "data": "",
+          "trecho": "Jogadores com Mais Hat-Tricks da História do Futebol: O Ranking Definitivo O que é hat-trick no futebol? A palavra veio do críquete britnico do século XIX e chegou ao futebol carregando toda a aura de conquista excepcional que já tinha no esporte de origem. No futebol moderno, um hat-trick pode mudar o resultado de uma partida, salvar uma temporada ou eternizar um nome na memória coletiva de uma torcida inteira. [...] De onde vem o nome \"hat-trick\"? A origem da expressão surpreende muita gente. No críquete inglês do século XIX, quando um jogador conseguia eliminar três batedores em três lances consecutivos, ele recebia um chapéu (hat) como prêmio da torcida ou do clube — daí o \"hat-trick\", que em tradução livre seria algo como \"truque do chapéu\". Quando o futebol se popularizou e o feito de marcar três gols passou a ser celebrado com a mesma intensidade, o termo migrou naturalmente.",
+          "completo": "![Diário do Futebol](/) Jogadores com Mais Hat-Tricks da História do Futebol: O Ranking Definitivo Voltar para História Jogadores com Mais Hat-Tricks da História do Futebol: O Ranking Definitivo Lendas do Futebol Matheus Bastos Atualizado 12 min de leitura Hat-trick é uma daquelas palavras que fazem qualquer torcedor se levantar do sofá. Marcar três gols em uma mesma partida é uma façanha que separa os bons jogadores dos verdadeiros ídolos — e ao longo da história do futebol, alguns craques foram tão consistentes nesse feito que acumularam tripletas como quem coleciona selos. A diferença é que cada uma dessas coleções está gravada para sempre nas páginas do esporte. Mas afinal, quem são os jogadores com mais hat-tricks da história? A resposta não é tão simples quanto parece. O futebol tem mais de 150 anos e os registros das primeiras décadas são fragmentados, o que abre margem para debates. O que é certo é que poucos nomes chegam perto dos números astronômicos que vamos revelar aqui — e alguns deles vão te surpreender. O que é hat-trick no futebol? Jogadores com Mais Hat Tricks da Historia do Futebol.png Antes de mergulhar no ranking, vale um rápido passo atrás: hat-trick é quando um jogador marca três gols em uma mesma partida, independentemente dos minutos ou do adversário. Parece simples, mas a raridade desse feito fica clara quando você percebe quantas partidas grandes atacantes jogam sem conseguir sequer dois gols em sequência. A palavra veio do críquete britnico do século XIX e chegou ao futebol carregando toda a aura de conquista excepcional que já tinha no esporte de origem. No futebol moderno, um hat-trick pode mudar o resultado de uma partida, salvar uma temporada ou eternizar um nome na memória coletiva de uma torcida inteira. Hat-trick perfeito — a variação mais difícil de conseguir Dentro do universo das tripletas, existe uma categoria ainda mais seleta: o hat-trick perfeito. Essa variação ocorre quando o jogador marca um gol com o pé direito, outro com o pé esquerdo e o terceiro de cabeça — tudo no mesmo jogo. Nenhuma ordem específica é exigida, mas a combinação exige uma versatilidade técnica que poucos atletas possuem. Em 2014, Neymar executou um hat-trick perfeito pela Seleção Brasileira num amistoso contra o Japão, em Singapura, provando que o conceito não é apenas teoria de livro. O feito é tão raro que, quando acontece, vira assunto nos estúdios de análise esportiva por dias. Não é só questão de estar em forma — é questão de ter um repertório técnico completo. De onde vem o nome \"hat-trick\"? A origem da expressão surpreende muita gente. No críquete inglês do século XIX, quando um jogador conseguia eliminar três batedores em três lances consecutivos, ele recebia um chapéu (hat) como prêmio da torcida ou do clube — daí o \"hat-trick\", que em tradução livre seria algo como \"truque do chapéu\". Quando o futebol se popularizou e o feito de marcar três gols passou a ser celebrado com a mesma intensidade, o termo migrou naturalmente. A ironia é que hoje nenhum chapéu físico é entregue a quem marca um hat-trick num estádio. O prêmio moderno é bem diferente: glória, manchetes de jornal e um lugar garantido no ranking dos maiores da história. Ranking — os jogadores com mais hat-tricks da história Agora sim, hora de entrar no lado mais fascinante do assunto. O ranking dos jogadores com mais hat-tricks da história mistura nomes lendários e alguns rostos menos conhecidos pelo grande público, especialmente os que atuaram antes da era da televisão e da internet. Uma advertência importante: para as décadas mais antigas, os dados variam conforme a fonte, já que o futebol profissional não tinha o aparato estatístico que existe hoje. O que não muda são as magnitudes impressionantes desses números. Pelé — o Rei absoluto das tripletas Quando o Guinness World Records fala em hat-tricks, o nome de Pelé encabeça a lista. O Rei do Futebol acumulou 92 tripletas ao longo de sua carreira, sendo a esmagadora maioria delas pelo Santos, clube pelo qual jogou durante 18 anos. Pela Seleção Brasileira, foram sete hat-tricks, incluindo o mais emblemático de todos: a tripleta diante da França na semifinal da Copa do Mundo de 1958, quando Pelé tinha apenas 17 anos e se tornou o mais jovem a realizar o feito numa Copa do Mundo. Os números de Pelé também são objeto de discussão entre historiadores do futebol. Parte dos registros inclui jogos amistosos e não-oficiais, o que levanta perguntas sobre comparações com atletas de eras posteriores, onde a distinção entre partidas oficiais e não-oficiais é mais rigorosa. Isso não diminui em nada o legado — apenas contextualiza um feito de uma época em que o futebol funcionava de forma diferente. Josef Bican — o nome que o futebol quase esqueceu Poucos brasileiros conhecem Josef Bican, mas o tcheco é uma das maiores anomalias estatísticas do futebol. Ativo entre as décadas de 1930 e 1950, Bican teria marcado em torno de 137 hat-tricks ao longo da carreira, segundo levantamentos recentes ",
+          "manchete": false
+        },
+        {
+          "n": 2,
+          "titulo": "HAT TRICK: O que é, significado e tradução - HPG",
+          "url": "https://hpg.com.br/hat-trick-o-que-e-significado-e-traducao.html",
+          "dominio": "hpg.com.br",
+          "data": "",
+          "trecho": "HAT TRICK: O que é, significado e tradução No futebol, um hat-trick ocorre quando um jogador marca três gols em um único jogo. A origem do termo remonta ao cricket, onde, no século XIX, um jogador que conseguia eliminar três batedores em três bolas consecutivas recebia um chapéu de presente como reconhecimento da façanha. O termo “hat-trick” foi então adotado por outros esportes e hoje é sinônimo de um desempenho excepcional.",
+          "completo": "HAT TRICK: O que é, significado e tradução O termo “ hat-trick ” é amplamente utilizado no mundo dos esportes, especialmente no futebol, cricket e hóquei, para descrever a realização de três feitos similares em uma única partida. No futebol, um hat-trick ocorre quando um jogador marca três gols em um único jogo. A origem do termo remonta ao cricket, onde, no século XIX, um jogador que conseguia eliminar três batedores em três bolas consecutivas recebia um chapéu de presente como reconhecimento da façanha. O termo “ hat-trick ” foi então adotado por outros esportes e hoje é sinônimo de um desempenho excepcional. O que significa a expressão Head trick? A expressão “ Head trick ” é uma variação menos comum de “hat-trick” e é usada especificamente para descrever a situação em que um jogador marca três gols de cabeça em um único jogo. Essa variação ressalta não apenas a habilidade do jogador em marcar múltiplos gols, mas também a especialização e precisão em uma técnica específica do jogo. Apesar de não ser tão amplamente usada quanto “hat-trick”, a expressão “head trick” destaca um feito técnico significativo e raro no futebol. O que é um gol hat-trick? Um gol hat-trick , ou simplesmente hat-trick, é um feito notável no futebol, onde um jogador marca três gols em uma única partida. Para ser considerado um hat-trick, os três gols devem ser marcados pelo mesmo jogador no mesmo jogo, independentemente de o jogo ser decidido no tempo regular ou em prorrogações. Hat-tricks são celebrados pelos torcedores e jogadores, pois representam um alto nível de habilidade e precisão no esporte. Além disso, marcar um hat-trick frequentemente coloca o jogador em uma posição de destaque e pode influenciar significativamente o resultado do jogo. Qual foi o maior hat-trick do futebol? Definir o “maior” hat-trick do futebol pode ser subjetivo, mas alguns hat-tricks se destacam pela importância ou pela quantidade de gols em jogos decisivos. Um exemplo notável é o hat-trick de Cristiano Ronaldo contra a Suécia em 2013, nas eliminatórias para a Copa do Mundo. Com esses três gols, Ronaldo garantiu a classificação de Portugal para o torneio de 2014 no Brasil. Outro exemplo icônico é o hat-trick de Geoff Hurst na final da Copa do Mundo de 1966, onde a Inglaterra venceu a Alemanha Ocidental por 4-2, tornando-se a única pessoa a marcar um hat-trick em uma final de Copa do Mundo. Quem é o jogador com mais Hat-tricks? Cristiano Ronaldo é amplamente reconhecido como o jogador com mais hat-tricks na história do futebol moderno. Até maio de 2025, ele acumulou mais de 60 hat-tricks em sua carreira, considerando tanto clubes quanto seleções. Este recorde reflete sua longevidade, consistência e habilidade em marcar gols em níveis elevados do futebol. Lionel Messi, outro gigante do futebol contemporâneo, também tem um número impressionante de hat-tricks, frequentemente competindo de perto com Ronaldo em várias estatísticas de gols. Quantos Hat-tricks o Neymar tem na carreira? Neymar, um dos mais talentosos jogadores de futebol da sua geração, tem acumulado vários hat-tricks ao longo de sua carreira. Até maio de 2025, Neymar contabiliza 19 hat-tricks em competições de clubes e seleções. Seus hat-tricks são frequentemente lembrados por sua habilidade técnica, criatividade e agilidade em campo, características que o tornaram uma estrela tanto no Santos quanto no Barcelona e Paris Saint-Germain, além de sua significativa contribuição à seleção brasileira. Qual jogador brasileiro tem mais Hat-tricks? Pelé, considerado por muitos como um dos maiores jogadores de futebol de todos os tempos, é o brasileiro com mais hat-tricks na história. Durante sua carreira, Pelé marcou 92 hat-tricks, um recorde que destaca sua extraordinária capacidade de marcar gols. Jogando a maior parte de sua carreira no Santos e na seleção brasileira, Pelé se destacou por sua técnica incomparável, visão de jogo e habilidade de finalização, deixando um legado duradouro no futebol mundial. Quantos Hat-tricks Neymar tem na sua carreira? Conforme mencionado anteriormente, Neymar tem 19 hat-tricks em sua carreira até maio de 2025. Estes incluem desempenhos notáveis em jogos de clubes e internacionais. Cada hat-trick de Neymar é uma exibição de sua incrível habilidade e versatilidade como atacante, destacando-se tanto na Europa quanto na América do Sul. Sua habilidade de marcar gols em momentos decisivos e contra adversários de alto nível solidifica seu status como um dos melhores jogadores de sua geração. Concluindo, o termo “ hat-trick ” é um dos marcos mais celebrados no esporte, representando um feito de excelência que poucos atletas conseguem alcançar com frequência. No futebol, jogadores como Cristiano Ronaldo, Lionel Messi, Pelé e Neymar elevaram o significado de hat-trick a novas alturas, encantando fãs ao redor do mundo com suas performances memoráveis. Entender a importância e a história por trás do hat-trick nos dá uma apreciação mais profunda da habilidade e do talento necessá",
+          "manchete": false
+        },
+        {
+          "n": 3,
+          "titulo": "Hat trick, 'goat' e estacionar o ônibus: os termos do vocabulário da torcida",
+          "url": "https://www.fifa.com/pt/articles/hat-trick-goat-termos-modernos-do-futebol",
+          "dominio": "fifa.com",
+          "data": "",
+          "trecho": "Hat trick, 'goat' e estacionar o ônibus: os termos do vocabulário da torcida Hat trickHat trick Trata-se da façanha de um jogador que consegue marcar três gols em uma mesma partida. A origem do termo vem do críquete da Inglaterra, no século XIX, quando fãs se reuniram para comprar um chapéu para um atleta que havia anotado três \" deliveries \" (arremesso bem-sucedido) no mesmo jogo. Em língua espanhola, a façanha dos três gols é chamada de \"triplete\". Uma tradição associada à façanha é o goleador levar a bola do jogo para casa como recordação.",
+          "completo": "Hat trick, 'goat' e estacionar o ônibus: os termos do vocabulário da torcida Saltar para o conteúdo principal FIFA Rewards FIFA+ FIFA Store FIFA Collect Português ![Image 1: FIFA](https://www.fifa.com/pt) Torneios e Eventos Jogos e Estatísticas Notícias Rankings Ingressos e Hospitalidade Jogue Inside FIFA Mais Torneios e Eventos Jogos e Estatísticas Notícias Rankings Ingressos e Hospitalidade Mais Volte Hat trick, 'goat' e estacionar o ônibus: os termos do vocabulário da torcida Publicado 12 nov 2022 partilhar O futebol moderno contribuiu para popularizar novas expressões, que vêm mudando a forma como fãs de todo o mundo interagem com o jogo. Image 2: FIFA Tiki taka e box-to-box chegaram ao repertório do futebol nos últimos anos “Ola” e bicicleta nasceram em competições passadas e resistem ao tempo Torcedor também se habituou com expressões táticas como “quebrar a linha” Os torcedores de todo o planeta vão se confraternizar a partir deste mês de novembro, quando a Copa do Mundo FIFA Qatar 2022 vai mexer com as paixões e, inclusive, afetar o modo como os fãs se comunicam e entendem o jogo. Abaixo, algumas expressões clássicas do futebol e outras novidades que chegaram ao vocabulário internacional do jogo nos últimos anos. Hat trick Hat trick O termo em inglês se popularizou entre fãs de futebol do mundo, mesmo entre aqueles que não dominam o idioma. Trata-se da façanha de um jogador que consegue marcar três gols em uma mesma partida. A origem do termo vem do críquete da Inglaterra, no século XIX, quando fãs se reuniram para comprar um chapéu para um atleta que havia anotado três \" deliveries \" (arremesso bem-sucedido) no mesmo jogo. Em língua espanhola, a façanha dos três gols é chamada de \"triplete\". Uma tradição associada à façanha é o goleador levar a bola do jogo para casa como recordação. Audio 1Audio 2Video 1Video 2Audio 3Audio 4Video 3Video 4Video 5 Play Video Learn more Related content Related content Share Video Share Video Playing on Subtitles Language English Settings Quality Automatic Automatic HD Speed Normal Subtitle Options Quality Automatic Speed 0.25 0.5 Normal 1.25 1.5 2 Subtitle Options Font family Default Font color Default Font opacity Default Font size Default Background color Default Background opacity Default Window color Default Window opacity Default Character edge style Default Font family Default Monospaced Serif Proportional Serif Monospaced Sans-Serif Proportional Sans-Serif Font color Default White Yellow Green Cyan Blue Magenta Red Black Font opacity Default 25% 50% 75% 100% Font size Default 50% 75% 100% 150% 200% Background color Default White Yellow Green Cyan Blue Magenta Red Black Background opacity Default 0% 25% 50% 75% 100% Window color Default White Yellow Green Cyan Blue Magenta Red Black Window opacity Default 0% 25% 50% 75% 100% Character edge style Default None Drop Shadow Raised Depressed Uniform Play Play Live Loaded: 0% 0:00 Progress: 0% 0:00 Progress: 0% 00:00 / 01:20 / Duration Time 1:20 Remaining Time -1:20 Watch in VR Watch in VR Mute Mute , selected descriptions off Descriptions Subtitles Subtitles Unavailable Unavailable Unavailable Unavailable Language Language Settings HD Settings Fullscreen Fullscreen This is a modal window. Caption Settings Dialog Beginning of dialog window. Escape will cancel and close the window. Text Color Transparency Background Color Transparency Window Color Transparency Font Size Text Edge Style Font Family Defaults Done Powered by THEOplayer 2023.3.0 English Manuel Neuer Luva de Ouro Copa do Mundo FIFA de 2014, no Brasil Manuel Neuer Luva de Ouro Copa do Mundo FIFA de 2014, no Brasil A Luva de Ouro é dada ao melhor goleiro do torneio. O prêmio foi introduzido com o nome de Prêmio Lev Yashin em 1994 e renomeado em 2010. A Luva de Ouro é dada ao melhor goleiro do torneio. O prêmio foi introduzido com o nome de Prêmio Lev Yashin em 1994 e renomeado em 2010. Close Related Content Close Share Clean sheet Clean sheet Na tradução do inglês, significa \"folha em branco\". No futebol, quer dizer que uma equipe (ou um goleiro) conseguiu terminar uma partida sem deixar que o time adversário marcasse gols. Box-to-box Box-to-box Significa \"área a área\". Essa expressão serve para caracterizar um jogador que atua no meio-campo e que tem característica para atacar e defender, em uma função dinâmica que exige rápida mudança de comportamento. É a função em que o meio-campista ocupa os espaços com inteligência, faz desarmes, disputa bola, tem qualidade de passe e arremata bem de longa distância. Image 3: Manchester City's Spanish manager Pep Guardiola reacts as he leads a training session at the Manchester City training ground in Manchester, north west England, on September 5, 2022, on the eve of their UEFA Champions League Group G football match, away against Sevilla. (Photo by OLI SCARFF / AFP) (Photo by OLI SCARFF/AFP via Getty Images) Tiki taka Tiki taka Estilo de jogo difundido pelo Barcelona nos tempos em que Pep Guardiola era o técnico da e",
+          "manchete": false
+        },
+        {
+          "n": 4,
+          "titulo": "HAT TRICK em português: origem, significado e usos",
+          "url": "https://www.teclasap.com.br/hat-trick",
+          "dominio": "teclasap.com.br",
+          "data": "",
+          "trecho": "HAT TRICK em português: origem, significado e usos completos Resumo A expressão nasceu no críquete britânico do século XIX, quando o arremessador HH Stephenson eliminou três rebatedores em três lances consecutivos e recebeu um chapéu de presente da torcida. A pronúncia é /hæt trɪk/. Há ainda uma distinção importante entre o hat trick convencional e o perfect hat trick, que exige um gol de cabeça, um com o pé direito e um com o pé esquerdo. [...] O que significa HAT TRICK em português? HAT TRICK vs. PERFECT HAT TRICK Portanto, nem todo hat trick em português pode ser classificado como perfect hat trick. Para entender melhor o vocabulário esportivo em inglês, confira o post Futebol em inglês: guia simples e definitivo para fãs de futebol. A origem do HAT TRICK: do críquete ao mundo Por mais estranho que pareça, o hat trick nada tem a ver com futebol em sua origem. A expressão nasceu no crí",
+          "completo": "Tempo de leitura: 13 minutos Hat trick em português by Ulisses Wehby de Carvalho HAT TRICK HAT TRICK em português: origem, significado e usos completos Resumo O hat trick designa três conquistas consecutivas da mesma natureza, sobretudo em contextos esportivos. No futebol, equivale a três gols marcados pelo mesmo jogador na mesma partida. A expressão nasceu no críquete britânico do século XIX, quando o arremessador HH Stephenson eliminou três rebatedores em três lances consecutivos e recebeu um chapéu de presente da torcida. A pronúncia é /hæt trɪk/. Há ainda uma distinção importante entre o hat trick convencional e o perfect hat trick , que exige um gol de cabeça, um com o pé direito e um com o pé esquerdo. HAT TRICK: a trilogia que celebra a excelência nos esportes Sem dúvida, poucas expressões do vocabulário esportivo têm uma origem tão curiosa quanto hat trick . A expressão atravessou mais de um século e meio de história, saltou do campo de críquete para os gramados de futebol e, atualmente, aparece em esportes completamente diferentes, além de contextos políticos, empresariais e culturais. Seja no jornalismo esportivo, nos comentários de transmissão ao vivo ou em conversas informais, o hat trick representa algo inegavelmente especial: a repetição de um feito notável três vezes. Este post explica a origem, os diferentes usos e a pronúncia correta da expressão. O que significa HAT TRICK em português? Em primeiro lugar, é importante entender o significado exato. Segundo o Cambridge Dictionary, a definição é “three successes achieved by the same person” , ou seja, três conquistas alcançadas pela mesma pessoa, especialmente no esporte. Já o Merriam-Webster define como “a series of three consecutive successes” , uma série de três sucessos consecutivos. Em português, o termo é usado praticamente sem tradução: dizemos hat trick mesmo, e a expressão já faz parte do vocabulário esportivo do país. HAT TRICK vs. PERFECT HAT TRICK Além disso, há uma distinção que muitos torcedores desconhecem. No futebol, o hat trick convencional é quando um jogador marca três gols em uma partida, independentemente do método. Já o perfect hat trick é mais exigente: exige um gol com o pé direito, um com o pé esquerdo e um de cabeça, podendo ser em qualquer ordem. Na prática, o perfect hat trick é muito raro e altamente valorizado pela imprensa especializada. Portanto, nem todo hat trick em português pode ser classificado como perfect hat trick . Para entender melhor o vocabulário esportivo em inglês, confira o post Futebol em inglês: guia simples e definitivo para fãs de futebol. A origem do HAT TRICK: do críquete ao mundo Por mais estranho que pareça, o hat trick nada tem a ver com futebol em sua origem. A expressão nasceu no críquete britânico, em 1858, na cidade de Sheffield, durante uma partida entre North e South. O arremessador HH Stephenson eliminou três rebatedores adversários com três arremessos consecutivos, feito até então inédito na modalidade. Como reconhecimento pela façanha, os torcedores fizeram uma coleta no local e presentearam Stephenson com um chapéu de seda. Daí surgiu a expressão que remete ao “truque que vale um chapéu”. Igualmente relevante é observar que, ao longo do tempo, a expressão evoluiu. No críquete, o termo é usado especificamente para três wickets (eliminações) em três lances consecutivos pelo mesmo arremessador. Contudo, a expressão migrou para outros esportes com uma definição ligeiramente ampliada: três conquistas da mesma natureza, mas não necessariamente em sequência imediata. Essa flexibilização semântica é comum em expressões idiomáticas que transitam entre culturas. No Tecla SAP você encontra um post sobre KICK-OFF em português: do pontapé inicial ao mundo dos negócios, outro termo esportivo britânico que ganhou vida própria no idioma. HAT TRICK no futebol: o feito mais aguardado pelos torcedores No futebol, o hat trick tornou-se a façanha mais celebrada que um atacante pode protagonizar. Marcar três gols em uma única partida é, inegavelmente, uma proeza que combina eficiência, técnica e inspiração. Historicamente, o exemplo mais icônico aconteceu na final da Copa do Mundo de 1966, quando o inglês Geoff Hurst marcou três gols contra a Alemanha, garantindo o título para a Inglaterra. Até hoje, Hurst é o único jogador a ter marcado três gols em uma final de Copa do Mundo. Similarmente impressionante foi o desempenho do brasileiro Ronaldo Nazário na Copa do Mundo de 2002, quando marcou dois gols na final contra a Alemanha e encerrou o torneio como artilheiro. Jogadores como Cristiano Ronaldo, Lionel Messi e Robert Lewandowski são lembrados por seus inúmeros hat tricks em ligas europeias. É importante notar que um gol contra não conta para o hat trick do atacante. Por falar em erros, o Tecla SAP tem um post sobre Frango em inglês: a palavra ideal para a mancada do goleiro. ❌ ERROS DE PRONÚNCIA 👉🏼 HALF 🤦🏻‍♂️ Falando em futebol, a palavra half aparece o tempo todo no vocabulário do esporte: fi",
+          "manchete": false
+        },
+        {
+          "n": 5,
+          "titulo": "De onde vem o termo \"hat-trick\"? Entenda a origem",
+          "url": "https://www.otempo.com.br/sports/lancepedia/2025/5/3/de-onde-vem-o-termo-hat-trick-entenda-a-origem",
+          "dominio": "otempo.com.br",
+          "data": "",
+          "trecho": "O termo “hat-trick” tem suas raízes no críquete, esporte tradicional da Inglaterra. Em 1858, o jogador H. H. Stephenson conseguiu eliminar três rebatedores adversários com três lançamentos consecutivos, um feito raro na época. Como forma de reconhecimento, seus colegas e torcedores organizaram uma coleta de dinheiro para presenteá-lo com um chapéu (“hat” em inglês). [...] A combinação de “hat” (chapéu) e “trick” (truque ou feito) passou a ser usada para descrever essa realização excepcional.​ O Lance! te conta de onde vem o termo \"hat-trick\" no futebol. Seguir no Google Com o tempo, a expressão “hat-trick” transcendeu o críquete e foi adotada por outros esportes, incluindo o futebol, para representar a conquista de três feitos notáveis em uma única partida.​ [...] Um termo que transcende o tempo e os esportes O termo “hat-trick” exemplifica como tradições e expressões podem migrar entre ",
+          "completo": "O termo “hat-trick” tem suas raízes no críquete, esporte tradicional da Inglaterra. Em 1858, o jogador H. H. Stephenson conseguiu eliminar três rebatedores adversários com três lançamentos consecutivos, um feito raro na época. Como forma de reconhecimento, seus colegas e torcedores organizaram uma coleta de dinheiro para presenteá-lo com um chapéu (“hat” em inglês). A combinação de “hat” (chapéu) e “trick” (truque ou feito) passou a ser usada para descrever essa realização excepcional.​ O Lance! te conta de onde vem o termo \"hat-trick\" no futebol . Seguir no Google Com o tempo, a expressão “hat-trick” transcendeu o críquete e foi adotada por outros esportes, incluindo o futebol, para representar a conquista de três feitos notáveis em uma única partida.​ De onde vem o termo \"hat-trick\"? No futebol, “hat-trick” refere-se ao feito de um jogador marcar três gols em uma única partida. Não há necessidade de os gols serem consecutivos ou marcados em um intervalo específico de tempo. O importante é que os três gols sejam feitos pelo mesmo jogador durante o tempo regulamentar ou prorrogação de um jogo.​ A expressão ganhou popularidade no futebol britânico e, posteriormente, foi incorporada ao vocabulário esportivo de diversos países, incluindo o Brasil. Embora existam traduções como “triplete” ou “três gols”, “hat-trick” tornou-se o termo mais comum para descrever essa façanha.​ Tipos de hat-trick Além do hat-trick tradicional, existem variações que destacam a maneira como os gols são marcados:​ - Hat-trick perfeito: quando um jogador marca um gol com o pé direito, um com o pé esquerdo e um de cabeça na mesma partida. - Hat-trick natural: quando os três gols são marcados consecutivamente, sem que outro jogador marque entre eles.​ Essas variações são reconhecidas por sua dificuldade adicional e são celebradas como demonstrações de habilidade e versatilidade do jogador.​ Cultura do futebol Marcar um hat-trick é uma das maiores conquistas individuais que um jogador pode alcançar em uma partida de futebol. Além de contribuir significativamente para o resultado do jogo, o feito é frequentemente recompensado com a posse da bola utilizada na partida, como um troféu simbólico.​ Ao longo da história do futebol, diversos jogadores se destacaram por seus hat-tricks memoráveis, consolidando-se como ícones do esporte. A expressão “hat-trick” tornou-se sinônimo de excelência e é celebrada por torcedores e profissionais do futebol em todo o mundo.​ Um termo que transcende o tempo e os esportes O termo “hat-trick” exemplifica como tradições e expressões podem migrar entre esportes e culturas, ganhando novos significados e importância. Originado no críquete como uma forma de homenagear um feito raro, o “hat-trick” encontrou no futebol um novo lar, simbolizando a excelência e o talento de jogadores que conseguem marcar três gols em uma única partida.​ Hoje, o “hat-trick” é mais do que uma estatística; é um marco na carreira de qualquer jogador e um momento de celebração para os fãs do esporte.",
+          "manchete": false
+        },
+        {
+          "n": 6,
+          "titulo": "Hat-trick de Adrian Kempe lidera Los Angeles Kings na vitória por 9-3 sobre o Minnesota Wild",
+          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQbEFHVVhsMVBTRVBlWUpmRGhWMFB6TzBMQldkanVIRmpIcTJ5dGVmd2xfWXNidmFDT1l4VGFJU3cxaWlLMFN1UHJhWjZrMjJtQk1tMERvcmNkVTBuQy1qTlR0YUhpSFlzV2xXa0stLVlacjNMNDJlLXFJZnpoWTZDVFRlYnVwOTh4WHVQMHNvRmYxdDdudmltbUVNbnRsZERwNDNRYVhYMGV3WDlhNEFZWmdoRXJUNHdHY2ZhdWJWQUdrcGVj?oc=5",
+          "dominio": "sofascore.com",
+          "data": "2026-12-23",
+          "trecho": "Hat-trick de Adrian Kempe lidera Los Angeles Kings na vitória por 9-3 sobre o Minnesota Wild",
+          "completo": "",
+          "manchete": true
+        },
+        {
+          "n": 7,
+          "titulo": "Dorgeles Nene faz hat-trick pelo Fenerbahçe na Copa da Turquia",
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQSXNYSkRxNGZYQXliMEVmMWZCR0dHdkl3YXpVcnZReFZGb21vLTNDbGtWUWUyY2FhWHJBLWVHT01qS20tV21aNEZYeFFuSTRHNXIwblRYSkFyOFdRWm9GMXhFcFpyR045Z2dnUVlrNUZhcEgxRC1KbWEzX0NWX2dKT3lITElaVTB4YWpNdzdzTmpmcWhEX0h6Nk1FX1FlLVV6WkVz?oc=5",
+          "dominio": "tufutbolero.com",
+          "data": "2026-12-22",
+          "trecho": "Dorgeles Nene faz hat-trick pelo Fenerbahçe na Copa da Turquia",
+          "completo": "",
+          "manchete": true
+        }
+      ],
+      "n": 1
+    },
+    {
+      "manchete": "Por que fazer três gols se chama hat-trick?",
+      "veiculo": "diariodofutebol.com.br",
+      "link": "https://www.diariodofutebol.com.br/historia-do-futebol/jogadores-com-mais-hat-tricks-da-historia",
+      "assunto": "origem do termo hat-trick futebol críquete",
+      "editoria": "futebol internacional",
+      "nota": 10,
+      "violencia": false,
+      "checagem": {
+        "afirmacoes": [
+          {
+            "texto": "Segundo fontes como a FIFA, o termo hat-trick refere-se à façanha de um jogador marcar três gols em uma mesma partida de futebol.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2,
+              3,
+              4,
+              5
+            ],
+            "independentes": 5,
+            "oficial": true,
+            "veiculos": [
+              "diariodofutebol.com.br",
+              "hpg.com.br",
+              "fifa.com",
+              "teclasap.com.br",
+              "otempo.com.br"
+            ],
+            "reconhecidos": 1
+          },
+          {
+            "texto": "A expressão nasceu no críquete britânico do século XIX, em 1858, quando o arremessador H. H. Stephenson eliminou três rebatedores em três lances consecutivos.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2,
+              4,
+              5
+            ],
+            "independentes": 4,
+            "oficial": false,
+            "veiculos": [
+              "diariodofutebol.com.br",
+              "hpg.com.br",
+              "teclasap.com.br",
+              "otempo.com.br"
+            ],
+            "reconhecidos": 1
+          },
+          {
+            "texto": "Como reconhecimento pela façanha inédita no críquete, a torcida ou o clube presenteou o jogador com um chapéu.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2,
+              4,
+              5
+            ],
+            "independentes": 4,
+            "oficial": false,
+            "veiculos": [
+              "diariodofutebol.com.br",
+              "hpg.com.br",
+              "teclasap.com.br",
+              "otempo.com.br"
+            ],
+            "reconhecidos": 1
+          },
+          {
+            "texto": "No futebol, o termo acabou migrando para descrever três gols marcados pelo mesmo atleta em um único jogo, independentemente de serem consecutivos ou do tempo de jogo.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2,
+              4,
+              5
+            ],
+            "independentes": 4,
+            "oficial": false,
+            "veiculos": [
+              "diariodofutebol.com.br",
+              "hpg.com.br",
+              "teclasap.com.br",
+              "otempo.com.br"
+            ],
+            "reconhecidos": 1
+          },
+          {
+            "texto": "Existe a variação chamada hat-trick perfeito, que ocorre quando o jogador marca um gol com o pé direito, um com o pé esquerdo e um de cabeça na mesma partida.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2,
+              4,
+              5
+            ],
+            "independentes": 4,
+            "oficial": false,
+            "veiculos": [
+              "diariodofutebol.com.br",
+              "hpg.com.br",
+              "teclasap.com.br",
+              "otempo.com.br"
+            ],
+            "reconhecidos": 1
+          },
+          {
+            "texto": "Uma tradição associada ao feito no futebol é o artilheiro levar a bola da partida para casa como recordação.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              3,
+              5
+            ],
+            "independentes": 2,
+            "oficial": true,
+            "veiculos": [
+              "fifa.com",
+              "otempo.com.br"
+            ],
+            "reconhecidos": 1
+          }
+        ],
+        "fato_central": "O termo hat-trick, usado no futebol para designar a marcação de três gols em uma única partida, originou-se no críquete britânico do século XIX quando um jogador recebeu um chapéu de presente após realizar um feito consecutivo excepcional.",
+        "ressalvas": "A origem exata e a data de introdução da expressão no futebol não possuem um registro oficial único, sendo tratadas pelo contexto histórico dos esportes britânicos.",
+        "lados": "",
+        "data_do_fato": "",
+        "veredito": "PASSA",
+        "motivo": "O tema aborda a origem etimológica e conceitual de um termo esportivo consolidado, amplamente sustentado pelas fontes históricas e esportivas fornecidas.",
+        "ajustes": []
+      },
+      "fontes": [
+        {
+          "n": 1,
+          "titulo": "Jogadores com Mais Hat-Tricks da História do Futebol: O",
+          "url": "https://www.diariodofutebol.com.br/historia-do-futebol/jogadores-com-mais-hat-tricks-da-historia",
+          "dominio": "diariodofutebol.com.br",
+          "data": "",
+          "trecho": "Jogadores com Mais Hat-Tricks da História do Futebol: O Ranking Definitivo O que é hat-trick no futebol? A palavra veio do críquete britnico do século XIX e chegou ao futebol carregando toda a aura de conquista excepcional que já tinha no esporte de origem. No futebol moderno, um hat-trick pode mudar o resultado de uma partida, salvar uma temporada ou eternizar um nome na memória coletiva de uma torcida inteira. [...] De onde vem o nome \"hat-trick\"? A origem da expressão surpreende muita gente. No críquete inglês do século XIX, quando um jogador conseguia eliminar três batedores em três lances consecutivos, ele recebia um chapéu (hat) como prêmio da torcida ou do clube — daí o \"hat-trick\", que em tradução livre seria algo como \"truque do chapéu\". Quando o futebol se popularizou e o feito de marcar três gols passou a ser celebrado com a mesma intensidade, o termo migrou naturalmente.",
+          "completo": "![Diário do Futebol](/) Jogadores com Mais Hat-Tricks da História do Futebol: O Ranking Definitivo Voltar para História Jogadores com Mais Hat-Tricks da História do Futebol: O Ranking Definitivo Lendas do Futebol Matheus Bastos Atualizado 12 min de leitura Hat-trick é uma daquelas palavras que fazem qualquer torcedor se levantar do sofá. Marcar três gols em uma mesma partida é uma façanha que separa os bons jogadores dos verdadeiros ídolos — e ao longo da história do futebol, alguns craques foram tão consistentes nesse feito que acumularam tripletas como quem coleciona selos. A diferença é que cada uma dessas coleções está gravada para sempre nas páginas do esporte. Mas afinal, quem são os jogadores com mais hat-tricks da história? A resposta não é tão simples quanto parece. O futebol tem mais de 150 anos e os registros das primeiras décadas são fragmentados, o que abre margem para debates. O que é certo é que poucos nomes chegam perto dos números astronômicos que vamos revelar aqui — e alguns deles vão te surpreender. O que é hat-trick no futebol? Jogadores com Mais Hat Tricks da Historia do Futebol.png Antes de mergulhar no ranking, vale um rápido passo atrás: hat-trick é quando um jogador marca três gols em uma mesma partida, independentemente dos minutos ou do adversário. Parece simples, mas a raridade desse feito fica clara quando você percebe quantas partidas grandes atacantes jogam sem conseguir sequer dois gols em sequência. A palavra veio do críquete britnico do século XIX e chegou ao futebol carregando toda a aura de conquista excepcional que já tinha no esporte de origem. No futebol moderno, um hat-trick pode mudar o resultado de uma partida, salvar uma temporada ou eternizar um nome na memória coletiva de uma torcida inteira. Hat-trick perfeito — a variação mais difícil de conseguir Dentro do universo das tripletas, existe uma categoria ainda mais seleta: o hat-trick perfeito. Essa variação ocorre quando o jogador marca um gol com o pé direito, outro com o pé esquerdo e o terceiro de cabeça — tudo no mesmo jogo. Nenhuma ordem específica é exigida, mas a combinação exige uma versatilidade técnica que poucos atletas possuem. Em 2014, Neymar executou um hat-trick perfeito pela Seleção Brasileira num amistoso contra o Japão, em Singapura, provando que o conceito não é apenas teoria de livro. O feito é tão raro que, quando acontece, vira assunto nos estúdios de análise esportiva por dias. Não é só questão de estar em forma — é questão de ter um repertório técnico completo. De onde vem o nome \"hat-trick\"? A origem da expressão surpreende muita gente. No críquete inglês do século XIX, quando um jogador conseguia eliminar três batedores em três lances consecutivos, ele recebia um chapéu (hat) como prêmio da torcida ou do clube — daí o \"hat-trick\", que em tradução livre seria algo como \"truque do chapéu\". Quando o futebol se popularizou e o feito de marcar três gols passou a ser celebrado com a mesma intensidade, o termo migrou naturalmente. A ironia é que hoje nenhum chapéu físico é entregue a quem marca um hat-trick num estádio. O prêmio moderno é bem diferente: glória, manchetes de jornal e um lugar garantido no ranking dos maiores da história. Ranking — os jogadores com mais hat-tricks da história Agora sim, hora de entrar no lado mais fascinante do assunto. O ranking dos jogadores com mais hat-tricks da história mistura nomes lendários e alguns rostos menos conhecidos pelo grande público, especialmente os que atuaram antes da era da televisão e da internet. Uma advertência importante: para as décadas mais antigas, os dados variam conforme a fonte, já que o futebol profissional não tinha o aparato estatístico que existe hoje. O que não muda são as magnitudes impressionantes desses números. Pelé — o Rei absoluto das tripletas Quando o Guinness World Records fala em hat-tricks, o nome de Pelé encabeça a lista. O Rei do Futebol acumulou 92 tripletas ao longo de sua carreira, sendo a esmagadora maioria delas pelo Santos, clube pelo qual jogou durante 18 anos. Pela Seleção Brasileira, foram sete hat-tricks, incluindo o mais emblemático de todos: a tripleta diante da França na semifinal da Copa do Mundo de 1958, quando Pelé tinha apenas 17 anos e se tornou o mais jovem a realizar o feito numa Copa do Mundo. Os números de Pelé também são objeto de discussão entre historiadores do futebol. Parte dos registros inclui jogos amistosos e não-oficiais, o que levanta perguntas sobre comparações com atletas de eras posteriores, onde a distinção entre partidas oficiais e não-oficiais é mais rigorosa. Isso não diminui em nada o legado — apenas contextualiza um feito de uma época em que o futebol funcionava de forma diferente. Josef Bican — o nome que o futebol quase esqueceu Poucos brasileiros conhecem Josef Bican, mas o tcheco é uma das maiores anomalias estatísticas do futebol. Ativo entre as décadas de 1930 e 1950, Bican teria marcado em torno de 137 hat-tricks ao longo da carreira, segundo levantamentos recentes ",
+          "manchete": false
+        },
+        {
+          "n": 2,
+          "titulo": "HAT TRICK: O que é, significado e tradução - HPG",
+          "url": "https://hpg.com.br/hat-trick-o-que-e-significado-e-traducao.html",
+          "dominio": "hpg.com.br",
+          "data": "",
+          "trecho": "HAT TRICK: O que é, significado e tradução No futebol, um hat-trick ocorre quando um jogador marca três gols em um único jogo. A origem do termo remonta ao cricket, onde, no século XIX, um jogador que conseguia eliminar três batedores em três bolas consecutivas recebia um chapéu de presente como reconhecimento da façanha. O termo “hat-trick” foi então adotado por outros esportes e hoje é sinônimo de um desempenho excepcional.",
+          "completo": "HAT TRICK: O que é, significado e tradução O termo “ hat-trick ” é amplamente utilizado no mundo dos esportes, especialmente no futebol, cricket e hóquei, para descrever a realização de três feitos similares em uma única partida. No futebol, um hat-trick ocorre quando um jogador marca três gols em um único jogo. A origem do termo remonta ao cricket, onde, no século XIX, um jogador que conseguia eliminar três batedores em três bolas consecutivas recebia um chapéu de presente como reconhecimento da façanha. O termo “ hat-trick ” foi então adotado por outros esportes e hoje é sinônimo de um desempenho excepcional. O que significa a expressão Head trick? A expressão “ Head trick ” é uma variação menos comum de “hat-trick” e é usada especificamente para descrever a situação em que um jogador marca três gols de cabeça em um único jogo. Essa variação ressalta não apenas a habilidade do jogador em marcar múltiplos gols, mas também a especialização e precisão em uma técnica específica do jogo. Apesar de não ser tão amplamente usada quanto “hat-trick”, a expressão “head trick” destaca um feito técnico significativo e raro no futebol. O que é um gol hat-trick? Um gol hat-trick , ou simplesmente hat-trick, é um feito notável no futebol, onde um jogador marca três gols em uma única partida. Para ser considerado um hat-trick, os três gols devem ser marcados pelo mesmo jogador no mesmo jogo, independentemente de o jogo ser decidido no tempo regular ou em prorrogações. Hat-tricks são celebrados pelos torcedores e jogadores, pois representam um alto nível de habilidade e precisão no esporte. Além disso, marcar um hat-trick frequentemente coloca o jogador em uma posição de destaque e pode influenciar significativamente o resultado do jogo. Qual foi o maior hat-trick do futebol? Definir o “maior” hat-trick do futebol pode ser subjetivo, mas alguns hat-tricks se destacam pela importância ou pela quantidade de gols em jogos decisivos. Um exemplo notável é o hat-trick de Cristiano Ronaldo contra a Suécia em 2013, nas eliminatórias para a Copa do Mundo. Com esses três gols, Ronaldo garantiu a classificação de Portugal para o torneio de 2014 no Brasil. Outro exemplo icônico é o hat-trick de Geoff Hurst na final da Copa do Mundo de 1966, onde a Inglaterra venceu a Alemanha Ocidental por 4-2, tornando-se a única pessoa a marcar um hat-trick em uma final de Copa do Mundo. Quem é o jogador com mais Hat-tricks? Cristiano Ronaldo é amplamente reconhecido como o jogador com mais hat-tricks na história do futebol moderno. Até maio de 2025, ele acumulou mais de 60 hat-tricks em sua carreira, considerando tanto clubes quanto seleções. Este recorde reflete sua longevidade, consistência e habilidade em marcar gols em níveis elevados do futebol. Lionel Messi, outro gigante do futebol contemporâneo, também tem um número impressionante de hat-tricks, frequentemente competindo de perto com Ronaldo em várias estatísticas de gols. Quantos Hat-tricks o Neymar tem na carreira? Neymar, um dos mais talentosos jogadores de futebol da sua geração, tem acumulado vários hat-tricks ao longo de sua carreira. Até maio de 2025, Neymar contabiliza 19 hat-tricks em competições de clubes e seleções. Seus hat-tricks são frequentemente lembrados por sua habilidade técnica, criatividade e agilidade em campo, características que o tornaram uma estrela tanto no Santos quanto no Barcelona e Paris Saint-Germain, além de sua significativa contribuição à seleção brasileira. Qual jogador brasileiro tem mais Hat-tricks? Pelé, considerado por muitos como um dos maiores jogadores de futebol de todos os tempos, é o brasileiro com mais hat-tricks na história. Durante sua carreira, Pelé marcou 92 hat-tricks, um recorde que destaca sua extraordinária capacidade de marcar gols. Jogando a maior parte de sua carreira no Santos e na seleção brasileira, Pelé se destacou por sua técnica incomparável, visão de jogo e habilidade de finalização, deixando um legado duradouro no futebol mundial. Quantos Hat-tricks Neymar tem na sua carreira? Conforme mencionado anteriormente, Neymar tem 19 hat-tricks em sua carreira até maio de 2025. Estes incluem desempenhos notáveis em jogos de clubes e internacionais. Cada hat-trick de Neymar é uma exibição de sua incrível habilidade e versatilidade como atacante, destacando-se tanto na Europa quanto na América do Sul. Sua habilidade de marcar gols em momentos decisivos e contra adversários de alto nível solidifica seu status como um dos melhores jogadores de sua geração. Concluindo, o termo “ hat-trick ” é um dos marcos mais celebrados no esporte, representando um feito de excelência que poucos atletas conseguem alcançar com frequência. No futebol, jogadores como Cristiano Ronaldo, Lionel Messi, Pelé e Neymar elevaram o significado de hat-trick a novas alturas, encantando fãs ao redor do mundo com suas performances memoráveis. Entender a importância e a história por trás do hat-trick nos dá uma apreciação mais profunda da habilidade e do talento necessá",
+          "manchete": false
+        },
+        {
+          "n": 3,
+          "titulo": "Hat trick, 'goat' e estacionar o ônibus: os termos do vocabulário da torcida",
+          "url": "https://www.fifa.com/pt/articles/hat-trick-goat-termos-modernos-do-futebol",
+          "dominio": "fifa.com",
+          "data": "",
+          "trecho": "Hat trick, 'goat' e estacionar o ônibus: os termos do vocabulário da torcida Hat trickHat trick Trata-se da façanha de um jogador que consegue marcar três gols em uma mesma partida. A origem do termo vem do críquete da Inglaterra, no século XIX, quando fãs se reuniram para comprar um chapéu para um atleta que havia anotado três \" deliveries \" (arremesso bem-sucedido) no mesmo jogo. Em língua espanhola, a façanha dos três gols é chamada de \"triplete\". Uma tradição associada à façanha é o goleador levar a bola do jogo para casa como recordação.",
+          "completo": "Hat trick, 'goat' e estacionar o ônibus: os termos do vocabulário da torcida Saltar para o conteúdo principal FIFA Rewards FIFA+ FIFA Store FIFA Collect Português ![Image 1: FIFA](https://www.fifa.com/pt) Torneios e Eventos Jogos e Estatísticas Notícias Rankings Ingressos e Hospitalidade Jogue Inside FIFA Mais Torneios e Eventos Jogos e Estatísticas Notícias Rankings Ingressos e Hospitalidade Mais Volte Hat trick, 'goat' e estacionar o ônibus: os termos do vocabulário da torcida Publicado 12 nov 2022 partilhar O futebol moderno contribuiu para popularizar novas expressões, que vêm mudando a forma como fãs de todo o mundo interagem com o jogo. Image 2: FIFA Tiki taka e box-to-box chegaram ao repertório do futebol nos últimos anos “Ola” e bicicleta nasceram em competições passadas e resistem ao tempo Torcedor também se habituou com expressões táticas como “quebrar a linha” Os torcedores de todo o planeta vão se confraternizar a partir deste mês de novembro, quando a Copa do Mundo FIFA Qatar 2022 vai mexer com as paixões e, inclusive, afetar o modo como os fãs se comunicam e entendem o jogo. Abaixo, algumas expressões clássicas do futebol e outras novidades que chegaram ao vocabulário internacional do jogo nos últimos anos. Hat trick Hat trick O termo em inglês se popularizou entre fãs de futebol do mundo, mesmo entre aqueles que não dominam o idioma. Trata-se da façanha de um jogador que consegue marcar três gols em uma mesma partida. A origem do termo vem do críquete da Inglaterra, no século XIX, quando fãs se reuniram para comprar um chapéu para um atleta que havia anotado três \" deliveries \" (arremesso bem-sucedido) no mesmo jogo. Em língua espanhola, a façanha dos três gols é chamada de \"triplete\". Uma tradição associada à façanha é o goleador levar a bola do jogo para casa como recordação. Audio 1Audio 2Video 1Video 2Audio 3Audio 4Video 3Video 4Video 5 Play Video Learn more Related content Related content Share Video Share Video Playing on Subtitles Language English Settings Quality Automatic Automatic HD Speed Normal Subtitle Options Quality Automatic Speed 0.25 0.5 Normal 1.25 1.5 2 Subtitle Options Font family Default Font color Default Font opacity Default Font size Default Background color Default Background opacity Default Window color Default Window opacity Default Character edge style Default Font family Default Monospaced Serif Proportional Serif Monospaced Sans-Serif Proportional Sans-Serif Font color Default White Yellow Green Cyan Blue Magenta Red Black Font opacity Default 25% 50% 75% 100% Font size Default 50% 75% 100% 150% 200% Background color Default White Yellow Green Cyan Blue Magenta Red Black Background opacity Default 0% 25% 50% 75% 100% Window color Default White Yellow Green Cyan Blue Magenta Red Black Window opacity Default 0% 25% 50% 75% 100% Character edge style Default None Drop Shadow Raised Depressed Uniform Play Play Live Loaded: 0% 0:00 Progress: 0% 0:00 Progress: 0% 00:00 / 01:20 / Duration Time 1:20 Remaining Time -1:20 Watch in VR Watch in VR Mute Mute , selected descriptions off Descriptions Subtitles Subtitles Unavailable Unavailable Unavailable Unavailable Language Language Settings HD Settings Fullscreen Fullscreen This is a modal window. Caption Settings Dialog Beginning of dialog window. Escape will cancel and close the window. Text Color Transparency Background Color Transparency Window Color Transparency Font Size Text Edge Style Font Family Defaults Done Powered by THEOplayer 2023.3.0 English Manuel Neuer Luva de Ouro Copa do Mundo FIFA de 2014, no Brasil Manuel Neuer Luva de Ouro Copa do Mundo FIFA de 2014, no Brasil A Luva de Ouro é dada ao melhor goleiro do torneio. O prêmio foi introduzido com o nome de Prêmio Lev Yashin em 1994 e renomeado em 2010. A Luva de Ouro é dada ao melhor goleiro do torneio. O prêmio foi introduzido com o nome de Prêmio Lev Yashin em 1994 e renomeado em 2010. Close Related Content Close Share Clean sheet Clean sheet Na tradução do inglês, significa \"folha em branco\". No futebol, quer dizer que uma equipe (ou um goleiro) conseguiu terminar uma partida sem deixar que o time adversário marcasse gols. Box-to-box Box-to-box Significa \"área a área\". Essa expressão serve para caracterizar um jogador que atua no meio-campo e que tem característica para atacar e defender, em uma função dinâmica que exige rápida mudança de comportamento. É a função em que o meio-campista ocupa os espaços com inteligência, faz desarmes, disputa bola, tem qualidade de passe e arremata bem de longa distância. Image 3: Manchester City's Spanish manager Pep Guardiola reacts as he leads a training session at the Manchester City training ground in Manchester, north west England, on September 5, 2022, on the eve of their UEFA Champions League Group G football match, away against Sevilla. (Photo by OLI SCARFF / AFP) (Photo by OLI SCARFF/AFP via Getty Images) Tiki taka Tiki taka Estilo de jogo difundido pelo Barcelona nos tempos em que Pep Guardiola era o técnico da e",
+          "manchete": false
+        },
+        {
+          "n": 4,
+          "titulo": "HAT TRICK em português: origem, significado e usos",
+          "url": "https://www.teclasap.com.br/hat-trick",
+          "dominio": "teclasap.com.br",
+          "data": "",
+          "trecho": "HAT TRICK em português: origem, significado e usos completos Resumo A expressão nasceu no críquete britânico do século XIX, quando o arremessador HH Stephenson eliminou três rebatedores em três lances consecutivos e recebeu um chapéu de presente da torcida. A pronúncia é /hæt trɪk/. Há ainda uma distinção importante entre o hat trick convencional e o perfect hat trick, que exige um gol de cabeça, um com o pé direito e um com o pé esquerdo. [...] O que significa HAT TRICK em português? HAT TRICK vs. PERFECT HAT TRICK Portanto, nem todo hat trick em português pode ser classificado como perfect hat trick. Para entender melhor o vocabulário esportivo em inglês, confira o post Futebol em inglês: guia simples e definitivo para fãs de futebol. A origem do HAT TRICK: do críquete ao mundo Por mais estranho que pareça, o hat trick nada tem a ver com futebol em sua origem. A expressão nasceu no crí",
+          "completo": "Tempo de leitura: 13 minutos Hat trick em português by Ulisses Wehby de Carvalho HAT TRICK HAT TRICK em português: origem, significado e usos completos Resumo O hat trick designa três conquistas consecutivas da mesma natureza, sobretudo em contextos esportivos. No futebol, equivale a três gols marcados pelo mesmo jogador na mesma partida. A expressão nasceu no críquete britânico do século XIX, quando o arremessador HH Stephenson eliminou três rebatedores em três lances consecutivos e recebeu um chapéu de presente da torcida. A pronúncia é /hæt trɪk/. Há ainda uma distinção importante entre o hat trick convencional e o perfect hat trick , que exige um gol de cabeça, um com o pé direito e um com o pé esquerdo. HAT TRICK: a trilogia que celebra a excelência nos esportes Sem dúvida, poucas expressões do vocabulário esportivo têm uma origem tão curiosa quanto hat trick . A expressão atravessou mais de um século e meio de história, saltou do campo de críquete para os gramados de futebol e, atualmente, aparece em esportes completamente diferentes, além de contextos políticos, empresariais e culturais. Seja no jornalismo esportivo, nos comentários de transmissão ao vivo ou em conversas informais, o hat trick representa algo inegavelmente especial: a repetição de um feito notável três vezes. Este post explica a origem, os diferentes usos e a pronúncia correta da expressão. O que significa HAT TRICK em português? Em primeiro lugar, é importante entender o significado exato. Segundo o Cambridge Dictionary, a definição é “three successes achieved by the same person” , ou seja, três conquistas alcançadas pela mesma pessoa, especialmente no esporte. Já o Merriam-Webster define como “a series of three consecutive successes” , uma série de três sucessos consecutivos. Em português, o termo é usado praticamente sem tradução: dizemos hat trick mesmo, e a expressão já faz parte do vocabulário esportivo do país. HAT TRICK vs. PERFECT HAT TRICK Além disso, há uma distinção que muitos torcedores desconhecem. No futebol, o hat trick convencional é quando um jogador marca três gols em uma partida, independentemente do método. Já o perfect hat trick é mais exigente: exige um gol com o pé direito, um com o pé esquerdo e um de cabeça, podendo ser em qualquer ordem. Na prática, o perfect hat trick é muito raro e altamente valorizado pela imprensa especializada. Portanto, nem todo hat trick em português pode ser classificado como perfect hat trick . Para entender melhor o vocabulário esportivo em inglês, confira o post Futebol em inglês: guia simples e definitivo para fãs de futebol. A origem do HAT TRICK: do críquete ao mundo Por mais estranho que pareça, o hat trick nada tem a ver com futebol em sua origem. A expressão nasceu no críquete britânico, em 1858, na cidade de Sheffield, durante uma partida entre North e South. O arremessador HH Stephenson eliminou três rebatedores adversários com três arremessos consecutivos, feito até então inédito na modalidade. Como reconhecimento pela façanha, os torcedores fizeram uma coleta no local e presentearam Stephenson com um chapéu de seda. Daí surgiu a expressão que remete ao “truque que vale um chapéu”. Igualmente relevante é observar que, ao longo do tempo, a expressão evoluiu. No críquete, o termo é usado especificamente para três wickets (eliminações) em três lances consecutivos pelo mesmo arremessador. Contudo, a expressão migrou para outros esportes com uma definição ligeiramente ampliada: três conquistas da mesma natureza, mas não necessariamente em sequência imediata. Essa flexibilização semântica é comum em expressões idiomáticas que transitam entre culturas. No Tecla SAP você encontra um post sobre KICK-OFF em português: do pontapé inicial ao mundo dos negócios, outro termo esportivo britânico que ganhou vida própria no idioma. HAT TRICK no futebol: o feito mais aguardado pelos torcedores No futebol, o hat trick tornou-se a façanha mais celebrada que um atacante pode protagonizar. Marcar três gols em uma única partida é, inegavelmente, uma proeza que combina eficiência, técnica e inspiração. Historicamente, o exemplo mais icônico aconteceu na final da Copa do Mundo de 1966, quando o inglês Geoff Hurst marcou três gols contra a Alemanha, garantindo o título para a Inglaterra. Até hoje, Hurst é o único jogador a ter marcado três gols em uma final de Copa do Mundo. Similarmente impressionante foi o desempenho do brasileiro Ronaldo Nazário na Copa do Mundo de 2002, quando marcou dois gols na final contra a Alemanha e encerrou o torneio como artilheiro. Jogadores como Cristiano Ronaldo, Lionel Messi e Robert Lewandowski são lembrados por seus inúmeros hat tricks em ligas europeias. É importante notar que um gol contra não conta para o hat trick do atacante. Por falar em erros, o Tecla SAP tem um post sobre Frango em inglês: a palavra ideal para a mancada do goleiro. ❌ ERROS DE PRONÚNCIA 👉🏼 HALF 🤦🏻‍♂️ Falando em futebol, a palavra half aparece o tempo todo no vocabulário do esporte: fi",
+          "manchete": false
+        },
+        {
+          "n": 5,
+          "titulo": "De onde vem o termo \"hat-trick\"? Entenda a origem",
+          "url": "https://www.otempo.com.br/sports/lancepedia/2025/5/3/de-onde-vem-o-termo-hat-trick-entenda-a-origem",
+          "dominio": "otempo.com.br",
+          "data": "",
+          "trecho": "O termo “hat-trick” tem suas raízes no críquete, esporte tradicional da Inglaterra. Em 1858, o jogador H. H. Stephenson conseguiu eliminar três rebatedores adversários com três lançamentos consecutivos, um feito raro na época. Como forma de reconhecimento, seus colegas e torcedores organizaram uma coleta de dinheiro para presenteá-lo com um chapéu (“hat” em inglês). [...] A combinação de “hat” (chapéu) e “trick” (truque ou feito) passou a ser usada para descrever essa realização excepcional.​ O Lance! te conta de onde vem o termo \"hat-trick\" no futebol. Seguir no Google Com o tempo, a expressão “hat-trick” transcendeu o críquete e foi adotada por outros esportes, incluindo o futebol, para representar a conquista de três feitos notáveis em uma única partida.​ [...] Um termo que transcende o tempo e os esportes O termo “hat-trick” exemplifica como tradições e expressões podem migrar entre ",
+          "completo": "O termo “hat-trick” tem suas raízes no críquete, esporte tradicional da Inglaterra. Em 1858, o jogador H. H. Stephenson conseguiu eliminar três rebatedores adversários com três lançamentos consecutivos, um feito raro na época. Como forma de reconhecimento, seus colegas e torcedores organizaram uma coleta de dinheiro para presenteá-lo com um chapéu (“hat” em inglês). A combinação de “hat” (chapéu) e “trick” (truque ou feito) passou a ser usada para descrever essa realização excepcional.​ O Lance! te conta de onde vem o termo \"hat-trick\" no futebol . Seguir no Google Com o tempo, a expressão “hat-trick” transcendeu o críquete e foi adotada por outros esportes, incluindo o futebol, para representar a conquista de três feitos notáveis em uma única partida.​ De onde vem o termo \"hat-trick\"? No futebol, “hat-trick” refere-se ao feito de um jogador marcar três gols em uma única partida. Não há necessidade de os gols serem consecutivos ou marcados em um intervalo específico de tempo. O importante é que os três gols sejam feitos pelo mesmo jogador durante o tempo regulamentar ou prorrogação de um jogo.​ A expressão ganhou popularidade no futebol britânico e, posteriormente, foi incorporada ao vocabulário esportivo de diversos países, incluindo o Brasil. Embora existam traduções como “triplete” ou “três gols”, “hat-trick” tornou-se o termo mais comum para descrever essa façanha.​ Tipos de hat-trick Além do hat-trick tradicional, existem variações que destacam a maneira como os gols são marcados:​ - Hat-trick perfeito: quando um jogador marca um gol com o pé direito, um com o pé esquerdo e um de cabeça na mesma partida. - Hat-trick natural: quando os três gols são marcados consecutivamente, sem que outro jogador marque entre eles.​ Essas variações são reconhecidas por sua dificuldade adicional e são celebradas como demonstrações de habilidade e versatilidade do jogador.​ Cultura do futebol Marcar um hat-trick é uma das maiores conquistas individuais que um jogador pode alcançar em uma partida de futebol. Além de contribuir significativamente para o resultado do jogo, o feito é frequentemente recompensado com a posse da bola utilizada na partida, como um troféu simbólico.​ Ao longo da história do futebol, diversos jogadores se destacaram por seus hat-tricks memoráveis, consolidando-se como ícones do esporte. A expressão “hat-trick” tornou-se sinônimo de excelência e é celebrada por torcedores e profissionais do futebol em todo o mundo.​ Um termo que transcende o tempo e os esportes O termo “hat-trick” exemplifica como tradições e expressões podem migrar entre esportes e culturas, ganhando novos significados e importância. Originado no críquete como uma forma de homenagear um feito raro, o “hat-trick” encontrou no futebol um novo lar, simbolizando a excelência e o talento de jogadores que conseguem marcar três gols em uma única partida.​ Hoje, o “hat-trick” é mais do que uma estatística; é um marco na carreira de qualquer jogador e um momento de celebração para os fãs do esporte.",
+          "manchete": false
+        },
+        {
+          "n": 6,
+          "titulo": "Hat-trick de Adrian Kempe lidera Los Angeles Kings na vitória por 9-3 sobre o Minnesota Wild",
+          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQbEFHVVhsMVBTRVBlWUpmRGhWMFB6TzBMQldkanVIRmpIcTJ5dGVmd2xfWXNidmFDT1l4VGFJU3cxaWlLMFN1UHJhWjZrMjJtQk1tMERvcmNkVTBuQy1qTlR0YUhpSFlzV2xXa0stLVlacjNMNDJlLXFJZnpoWTZDVFRlYnVwOTh4WHVQMHNvRmYxdDdudmltbUVNbnRsZERwNDNRYVhYMGV3WDlhNEFZWmdoRXJUNHdHY2ZhdWJWQUdrcGVj?oc=5",
+          "dominio": "sofascore.com",
+          "data": "2026-12-23",
+          "trecho": "Hat-trick de Adrian Kempe lidera Los Angeles Kings na vitória por 9-3 sobre o Minnesota Wild",
+          "completo": "",
+          "manchete": true
+        },
+        {
+          "n": 7,
+          "titulo": "Dorgeles Nene faz hat-trick pelo Fenerbahçe na Copa da Turquia",
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQSXNYSkRxNGZYQXliMEVmMWZCR0dHdkl3YXpVcnZReFZGb21vLTNDbGtWUWUyY2FhWHJBLWVHT01qS20tV21aNEZYeFFuSTRHNXIwblRYSkFyOFdRWm9GMXhFcFpyR045Z2dnUVlrNUZhcEgxRC1KbWEzX0NWX2dKT3lITElaVTB4YWpNdzdzTmpmcWhEX0h6Nk1FX1FlLVV6WkVz?oc=5",
+          "dominio": "tufutbolero.com",
+          "data": "2026-12-22",
+          "trecho": "Dorgeles Nene faz hat-trick pelo Fenerbahçe na Copa da Turquia",
+          "completo": "",
+          "manchete": true
+        }
+      ],
+      "n": 1
+    }
+  ],
+  "noticias_fora": [],
+  "roteiro": {
+    "gancho_fala": "Três gols num jogo ganharam nome de chapéu.",
+    "gancho_tela": "A origem do *hat-trick*",
+    "titulo": "Por que três gols se chama hat-trick? | VARzeiro",
+    "descricao": "Descubra como a expressão hat-trick saiu do críquete britânico para virar sinônimo de três gols no futebol.",
+    "pergunta": "Você sabia dessa origem? 👇",
+    "hashtags": [
+      "futebol",
+      "curiosidades",
+      "esportes"
+    ],
+    "cenas": [
+      {
+        "fala": "Fazer três gols em uma partida é um grande feito no futebol mundial. Mas pouca gente sabe que a expressão hat-trick nem nasceu nos gramados.",
+        "tela": "Três gols no mesmo *jogo*",
+        "destaque": "3 gols",
+        "contexto": "A marcação de três gols em uma partida.",
+        "imagens": [
+          "vintage leather soccer ball",
+          "empty stadium stands"
+        ],
+        "imagem_ia": "A close up of a retro leather soccer ball resting on green grass under stadium lights.",
+        "noticia": 1,
+        "editoria": "futebol internacional",
+        "imagem_prompt": "vintage leather soccer ball",
+        "modelo": ""
+      },
+      {
+        "fala": "No ano de mil oitocentos e cinquanta e oito, durante uma partida de críquete britânico, um arremessador eliminou três rebatedores em três lances consecutivos.",
+        "tela": "No *críquete* britânico",
+        "destaque": "1858",
+        "contexto": "O ano do feito histórico no esporte.",
+        "imagens": [
+          "cricket pitch grass",
+          "wooden cricket stumps"
+        ],
+        "imagem_ia": "A wooden cricket bat and ball resting on a classic green cricket field.",
+        "noticia": 1,
+        "editoria": "futebol internacional",
+        "imagem_prompt": "cricket pitch grass",
+        "modelo": ""
+      },
+      {
+        "fala": "Como reconhecimento pela façanha considerada inédita na época, a torcida ou o clube resolveu presentear o atleta com um chapéu.",
+        "tela": "Ganhou um *chapéu* de presente",
+        "destaque": "chapéu",
+        "contexto": "O presente dado ao jogador pelo clube.",
+        "imagens": [
+          "soccer goal net",
+          "whistle on grass"
+        ],
+        "imagem_ia": "A classic bowler hat resting on the turf near a soccer goalpost.",
+        "noticia": 1,
+        "editoria": "futebol internacional",
+        "imagem_prompt": "soccer goal net",
+        "modelo": ""
+      },
+      {
+        "fala": "Com o passar do tempo, o termo migrou para o futebol para descrever o mesmo número de gols, criando também a tradição do artilheiro levar a bola para casa.",
+        "tela": "Leva a *bola* para casa",
+        "destaque": "bola",
+        "contexto": "A tradição de levar a bola da partida.",
+        "imagens": [
+          "soccer cleats on grass",
+          "corner flag and pitch"
+        ],
+        "imagem_ia": "A soccer player holding a match ball under his arm while walking off the pitch.",
+        "noticia": 1,
+        "editoria": "futebol internacional",
+        "imagem_prompt": "soccer cleats on grass",
+        "modelo": ""
+      }
+    ],
+    "cartao_avisos": [],
+    "fechamento_fala": "Curtiu a história? Segue o VARzeiro.",
+    "fechamento_tela": "Segue o *VARzeiro*",
+    "serie": "Curiosidade da bola",
+    "formato": "atemporal"
+  },
+  "duracao_estimada": 46,
+  "alertas": [],
+  "historico": [
+    {
+      "ts": "2026-12-23T22:13:06.265Z",
+      "acao": "criada para o estoque de reserva"
+    },
+    {
+      "ts": "2026-12-23T22:13:49.660Z",
+      "acao": "ajuste: O revisor do canal achou estes problemas. Corrija TODOS, mudando só o texto (os fatos e as fontes não mudam):\n- palavra "
+    },
+    {
+      "ts": "2026-12-23T22:14:11.965Z",
+      "acao": "ajuste: O revisor do canal achou estes problemas. Corrija TODOS, mudando só o texto (os fatos e as fontes não mudam):\n- duração "
+    },
+    {
+      "ts": "2026-12-23T22:14:17.305Z",
+      "acao": "revisor: aprovar depois de 2 correção(ões)"
+    },
+    {
+      "ts": "2026-12-23T22:13:06.265Z",
+      "acao": "aprovada"
+    },
+    {
+      "ts": "2026-12-23T22:14:17.307Z",
+      "acao": "aprovada pelo agente revisor"
+    }
+  ],
+  "revisor": {
+    "modo": "sozinho",
+    "problemas": [
+      "revisor: notícia 2: A notícia 2 repete o mesmo assunto da notícia 1, o que é proibido fora da exceção da série Curiosidade da bola.",
+      "revisor: notícia 3: A notícia 3 repete o mesmo assunto das notícias anteriores, o que é proibido fora da exceção da série Curiosidade da bola.",
+      "revisor: notícia 4: A notícia 4 repete o mesmo assunto das notícias anteriores, o que é proibido fora da exceção da série Curiosidade da bola."
+    ],
+    "decisao": "aprovar",
+    "motivos": [],
+    "avisos": [
+      "ficou assim (forma, não conteúdo): revisor: notícia 2: A notícia 2 repete o mesmo assunto da notícia 1, o que é proibido fora da exceção da série Curiosidade da bola.",
+      "ficou assim (forma, não conteúdo): revisor: notícia 3: A notícia 3 repete o mesmo assunto das notícias anteriores, o que é proibido fora da exceção da série Curiosidade da bola.",
+      "ficou assim (forma, não conteúdo): revisor: notícia 4: A notícia 4 repete o mesmo assunto das notícias anteriores, o que é proibido fora da exceção da série Curiosidade da bola."
+    ],
+    "tentativas": 2,
+    "passos": [
+      "ajustar (1 problema)",
+      "ajustar (2 problemas)",
+      "aprovar"
+    ],
+    "em": "2026-12-23T22:14:17.305Z"
+  },
+  "versao": 3,
+  "aprovada_em": "2026-12-23T22:13:06.265Z",
+  "producao_pedida": "2026-12-23T22:13:06.265Z"
+}
