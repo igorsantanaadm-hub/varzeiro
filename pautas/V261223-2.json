@@ -1,7 +1,7 @@
 {
   "id": "V261223-2",
   "criada_em": "2026-12-23T22:13:06.265Z",
-  "status": "aprovada",
+  "status": "video_aprovado",
   "categoria": "atemporal",
   "reserva": true,
   "edicao": {
@@ -940,6 +940,18 @@
     {
       "ts": "2026-12-23T22:14:17.307Z",
       "acao": "aprovada pelo agente revisor"
+    },
+    {
+      "ts": "2026-12-23T22:22:47.209Z",
+      "acao": "vídeo produzido"
+    },
+    {
+      "ts": "2026-12-23T22:22:47.214Z",
+      "acao": "vídeo aprovado"
+    },
+    {
+      "ts": "2026-12-23T22:22:47.217Z",
+      "acao": "vídeo aprovado pelo agente revisor"
     }
   ],
   "revisor": {
@@ -966,5 +978,99 @@
   },
   "versao": 3,
   "aprovada_em": "2026-12-23T22:13:06.265Z",
-  "producao_pedida": "2026-12-23T22:13:06.265Z"
+  "producao_pedida": "2026-12-23T22:13:06.265Z",
+  "video": {
+    "produzido_em": "2026-12-23T22:22:47.209Z",
+    "duracao": 41.583333,
+    "tamanho_mb": 7.4,
+    "file_id": "BAACAgEAAxkDAAP0ayxJtmwAAXLfLHnenwvzMvrONWOZAAI0CQAC0HphRdBxmXCLSEhjPQQ",
+    "telegram_msg": 244,
+    "prompts": [
+      "vintage leather soccer ball",
+      "empty stadium stands",
+      "cricket pitch grass",
+      "soccer goal net",
+      "soccer cleats on grass",
+      "corner flag and pitch"
+    ],
+    "minutos_producao": 7,
+    "voz": "Gemini (Puck)",
+    "trilha": {
+      "arquivo": "propria-documentario.mp3",
+      "id": "propria-documentario",
+      "titulo": "Documentário — piano de feltro e cordas, sem bateria forte (80 bpm)",
+      "autor": "Robô Jararaca (ferramentas/compor.py)",
+      "licenca": "própria",
+      "fonte": "composta por código, sem amostras de terceiros; copiada do Jararaca (mesmo dono)",
+      "adicionada_em": "2026-11-24T00:00:00.000Z"
+    },
+    "problemas": [],
+    "avisos_fabrica": [
+      "começa com a tela preta",
+      "termina com a tela preta",
+      "imagem parada por 9,8 s (a partir de 12,3 s)"
+    ],
+    "versao": 1,
+    "imagens": [
+      [
+        {
+          "id": "pixabayv:202759",
+          "banco": "video",
+          "credito": "Pixabay / Matthias_Groeneveld",
+          "ia": false,
+          "video": true,
+          "do_acervo": false
+        },
+        {
+          "id": "openverse:828acd7e-fde8-44e0-8221-5fb0df834107",
+          "banco": "openverse",
+          "credito": "dbking / CC BY 2.0",
+          "ia": false,
+          "video": false,
+          "do_acervo": false
+        }
+      ],
+      [],
+      [
+        {
+          "id": "pixabayv:122965",
+          "banco": "video",
+          "credito": "Pixabay / Boal",
+          "ia": false,
+          "video": true,
+          "do_acervo": false
+        }
+      ],
+      [
+        {
+          "id": "pixabayv:10827",
+          "banco": "video",
+          "credito": "Pixabay / Coverr-Free-Footage",
+          "ia": false,
+          "video": true,
+          "do_acervo": false
+        },
+        {
+          "id": "openverse:2afe61e3-e488-42a6-b4d7-260f3c9faf31",
+          "banco": "openverse",
+          "credito": "Jonathan Rolande / CC BY 2.0",
+          "ia": false,
+          "video": false,
+          "do_acervo": false
+        }
+      ]
+    ],
+    "creditos": [
+      "Pixabay / Matthias_Groeneveld",
+      "dbking / CC BY 2.0",
+      "Pixabay / Boal",
+      "Pixabay / Coverr-Free-Footage",
+      "Jonathan Rolande / CC BY 2.0"
+    ],
+    "aprovado_em": "2026-12-23T22:22:47.214Z"
+  },
+  "mensagens": [
+    244
+  ],
+  "revisor_agendar": "2026-12-23T22:22:47.217Z"
 }
