@@ -1,7 +1,7 @@
 {
   "id": "V261222-5",
   "criada_em": "2026-12-22T18:53:11.434Z",
-  "status": "video_aprovado",
+  "status": "com_video",
   "categoria": "atemporal",
   "reserva": true,
   "edicao": {
@@ -901,12 +901,13 @@
         "destaque": "1941",
         "contexto": "Ano do decreto que proibiu o esporte.",
         "imagens": [
-          "retro soccer boots vintage shoes"
+          "soccer field grass",
+          "soccer ball on grass"
         ],
-        "imagem_ia": "retro soccer boots vintage shoes",
+        "imagem_ia": "soccer field grass, no people, no logos",
         "noticia": 1,
         "editoria": "seleção",
-        "imagem_prompt": "retro soccer boots vintage shoes",
+        "imagem_prompt": "soccer field grass",
         "modelo": ""
       },
       {
@@ -916,9 +917,9 @@
         "contexto": "Registros iniciais da prática no país.",
         "imagens": [
           "empty stadium stands",
-          "classic leather soccer ball"
+          "soccer ball close up"
         ],
-        "imagem_ia": "A classic leather soccer ball sitting near empty wooden stadium bleachers.",
+        "imagem_ia": "empty stadium stands, no people, no logos",
         "noticia": 1,
         "editoria": "seleção",
         "imagem_prompt": "empty stadium stands",
@@ -930,13 +931,13 @@
         "destaque": "Clandestinas",
         "contexto": "Forma como as mulheres continuaram jogando.",
         "imagens": [
-          "old soccer goalpost",
-          "classic football pitch"
+          "soccer goal net",
+          "football pitch lines"
         ],
-        "imagem_ia": "An old rusty soccer goalpost on a worn grass field under daylight.",
+        "imagem_ia": "soccer goal net, no people, no logos",
         "noticia": 1,
         "editoria": "seleção",
-        "imagem_prompt": "old soccer goalpost",
+        "imagem_prompt": "soccer goal net",
         "modelo": ""
       },
       {
@@ -945,15 +946,14 @@
         "destaque": "38 anos",
         "contexto": "Tempo de duração da proibição legal.",
         "imagens": [
-          "soccer referee whistle",
+          "soccer field aerial",
           "soccer ball in goal net"
         ],
-        "imagem_ia": "A shiny metal referee whistle lying on the turf next to a soccer ball.",
+        "imagem_ia": "soccer field aerial, no people, no logos",
         "noticia": 1,
         "editoria": "seleção",
-        "imagem_prompt": "soccer referee whistle",
-        "modelo": "",
-        "sem_imagem": true
+        "imagem_prompt": "soccer field aerial",
+        "modelo": ""
       }
     ],
     "cartao_avisos": [],
@@ -1024,6 +1024,10 @@
     {
       "ts": "2026-12-22T21:35:49.678Z",
       "acao": "vídeo aprovado pelo agente revisor"
+    },
+    {
+      "ts": "2026-12-23T21:07:39.359Z",
+      "acao": "refazer vídeo a pedido do Igor (imagens sem relação com o tema)"
     }
   ],
   "revisor": {
@@ -1046,7 +1050,7 @@
   },
   "versao": 3,
   "aprovada_em": "2026-12-22T18:53:11.434Z",
-  "producao_pedida": "2026-12-22T21:26:46.949Z",
+  "producao_pedida": "2026-12-23T21:07:39.359Z",
   "video": {
     "produzido_em": "2026-12-22T21:35:49.673Z",
     "duracao": 40.375,
@@ -1137,16 +1141,8 @@
     "pixabayv:202749",
     "wikimedia:File:Football kit 01.jpg",
     "pixabayv:359930",
-    "openverse:9d0b044d-6f14-4582-abed-d7e378b4c921"
-  ],
-  "revisor_video": {
-    "refeitos": 2,
-    "motivos": [
-      "no vídeo: No segundo 37 aparece um estádio lotado com rostos reconhecíveis de pessoas e uniforme de clube real."
-    ],
-    "trocas": [],
-    "sem_imagem": [
-      4
-    ]
-  }
+    "openverse:9d0b044d-6f14-4582-abed-d7e378b4c921",
+    "openverse:0684c229-cc5b-4130-bd33-3d525acdd78e",
+    "openverse:e1a795fe-ea2a-4fb6-8fc3-25dbba0ae38b"
+  ]
 }

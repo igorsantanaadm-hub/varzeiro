@@ -1,7 +1,7 @@
 {
   "id": "V261222-6",
   "criada_em": "2026-12-22T22:27:42.586Z",
-  "status": "video_aprovado",
+  "status": "com_video",
   "categoria": "atemporal",
   "reserva": true,
   "edicao": {
@@ -801,13 +801,13 @@
         "destaque": "1950",
         "contexto": "Ano da decisão no Maracanã",
         "imagens": [
-          "vintage soccer ball pitch",
-          "stadium grass field"
+          "soccer ball on grass",
+          "soccer stadium aerial"
         ],
-        "imagem_ia": "A vintage leather soccer ball sitting on green grass inside a crowded stadium.",
+        "imagem_ia": "soccer ball on grass, no people, no logos",
         "noticia": 1,
         "editoria": "copas",
-        "imagem_prompt": "vintage soccer ball pitch",
+        "imagem_prompt": "soccer ball on grass",
         "modelo": ""
       },
       {
@@ -830,13 +830,13 @@
         "destaque": "2 a 1",
         "contexto": "Placar da vitória do Uruguai",
         "imagens": [
-          "empty soccer goalpost",
-          "classic soccer stadium"
+          "soccer goal net",
+          "soccer field grass"
         ],
-        "imagem_ia": "An empty soccer goal post on a grassy pitch inside a massive stadium.",
+        "imagem_ia": "soccer goal net, no people, no logos",
         "noticia": 1,
         "editoria": "copas",
-        "imagem_prompt": "empty soccer goalpost",
+        "imagem_prompt": "soccer goal net",
         "modelo": ""
       },
       {
@@ -845,12 +845,13 @@
         "destaque": "200 mil",
         "contexto": "Estimativa de público no estádio",
         "imagens": [
-          "vintage crowded soccer stadium old photo"
+          "empty stadium seats",
+          "stadium lights night"
         ],
-        "imagem_ia": "vintage crowded soccer stadium old photo",
+        "imagem_ia": "empty stadium seats, no people, no logos",
         "noticia": 1,
         "editoria": "copas",
-        "imagem_prompt": "vintage crowded soccer stadium old photo",
+        "imagem_prompt": "empty stadium seats",
         "modelo": ""
       }
     ],
@@ -902,6 +903,10 @@
     {
       "ts": "2026-12-22T22:48:49.313Z",
       "acao": "vídeo aprovado pelo agente revisor"
+    },
+    {
+      "ts": "2026-12-23T21:07:39.359Z",
+      "acao": "refazer vídeo a pedido do Igor (imagens sem relação com o tema)"
     }
   ],
   "revisor": {
@@ -924,29 +929,14 @@
   },
   "versao": 3,
   "aprovada_em": "2026-12-22T22:27:42.586Z",
-  "producao_pedida": "2026-12-22T22:41:34.883Z",
-  "revisor_video": {
-    "refeitos": 1,
-    "motivos": [
-      "no vídeo: A imagem do minuto 12 mostra uma bola de futebol com marca e cores de seleção atual em vez de contexto histórico.",
-      "no vídeo: A imagem do minuto 28 mostra um estande de partitura em paisagem surreal sem relação com o estádio ou o público."
-    ],
-    "trocas": [
-      {
-        "cena": 2,
-        "termos": "classic soccer match stadium grass"
-      },
-      {
-        "cena": 4,
-        "termos": "vintage crowded soccer stadium old photo"
-      }
-    ],
-    "sem_imagem": []
-  },
+  "producao_pedida": "2026-12-23T21:07:39.359Z",
   "imagens_recusadas": [
     "pixabayv:129524",
     "pixabayv:133080",
-    "pixabay:1866738"
+    "pixabay:1866738",
+    "pixabayv:14110",
+    "wikimedia:File:CNU Christopher Newport University soccer women's Captains Classic Virginia Kean University (16248442789).jpg",
+    "wikimedia:File:Vintage Sport Billy FIFA Soccer Character Watch By Bradley, Swiss-Made, Analog (Mechanical - Hand Wind), Measures 30mm x 36mm, Original Red Plastic Band (14411167854).jpg"
   ],
   "video": {
     "produzido_em": "2026-12-22T22:48:49.308Z",
