@@ -1,7 +1,7 @@
 {
   "id": "V261222-6",
   "criada_em": "2026-12-22T22:27:42.586Z",
-  "status": "com_video",
+  "status": "video_aprovado",
   "categoria": "atemporal",
   "reserva": true,
   "edicao": {
@@ -907,6 +907,18 @@
     {
       "ts": "2026-12-23T21:07:39.359Z",
       "acao": "refazer vídeo a pedido do Igor (imagens sem relação com o tema)"
+    },
+    {
+      "ts": "2026-12-23T21:28:33.024Z",
+      "acao": "vídeo produzido"
+    },
+    {
+      "ts": "2026-12-23T21:28:33.028Z",
+      "acao": "vídeo aprovado"
+    },
+    {
+      "ts": "2026-12-23T21:28:33.031Z",
+      "acao": "vídeo aprovado pelo agente revisor"
     }
   ],
   "revisor": {
@@ -939,26 +951,26 @@
     "wikimedia:File:Vintage Sport Billy FIFA Soccer Character Watch By Bradley, Swiss-Made, Analog (Mechanical - Hand Wind), Measures 30mm x 36mm, Original Red Plastic Band (14411167854).jpg"
   ],
   "video": {
-    "produzido_em": "2026-12-22T22:48:49.308Z",
-    "duracao": 39.083333,
-    "tamanho_mb": 12,
-    "file_id": "BAACAgEAAxkDAAPoayr-UWgMz5p3AAGmsrc_Sxkqaxj5AAK6CQACTnZZRZZVORVbaqPmPQQ",
-    "telegram_msg": 232,
+    "produzido_em": "2026-12-23T21:28:33.024Z",
+    "duracao": 44,
+    "tamanho_mb": 8.2,
+    "file_id": "BAACAgEAAxkDAAPzayw9AAHIGAsCaV8i6dcYHyX2YlKtAAIsCQAC0HphRaDCSDiNclm4PQQ",
+    "telegram_msg": 243,
     "prompts": [
-      "vintage soccer ball pitch",
-      "stadium grass field",
+      "soccer ball on grass",
+      "soccer stadium aerial",
       "classic soccer match stadium grass",
-      "empty soccer goalpost",
-      "classic soccer stadium",
-      "vintage crowded soccer stadium old photo",
-      "vintage crowded soccer stadium old photo"
+      "classic soccer match stadium grass",
+      "soccer goal net",
+      "empty stadium seats",
+      "stadium lights night"
     ],
-    "minutos_producao": 6.1,
+    "minutos_producao": 10,
     "voz": "Gemini (Puck)",
     "trilha": {
-      "arquivo": "propria-documentario.mp3",
-      "id": "propria-documentario",
-      "titulo": "Documentário — piano de feltro e cordas, sem bateria forte (80 bpm)",
+      "arquivo": "propria-pulso.mp3",
+      "id": "propria-pulso",
+      "titulo": "Pulso — eletrônico, baixo pulsando, bumbo reto (110 bpm)",
       "autor": "Robô Jararaca (ferramentas/compor.py)",
       "licenca": "própria",
       "fonte": "composta por código, sem amostras de terceiros; copiada do Jararaca (mesmo dono)",
@@ -967,51 +979,24 @@
     "problemas": [],
     "avisos_fabrica": [
       "começa com a tela preta",
-      "termina com a tela preta"
+      "termina com a tela preta",
+      "imagem parada por 8,0 s (a partir de 23,8 s)"
     ],
-    "versao": 1,
+    "versao": 2,
     "imagens": [
       [
         {
-          "id": "pixabayv:14110",
+          "id": "pixabayv:202759",
           "banco": "video",
-          "credito": "Pixabay / jorono",
+          "credito": "Pixabay / Matthias_Groeneveld",
           "ia": false,
           "video": true,
           "do_acervo": false
         },
         {
-          "id": "pixabay:4994688",
-          "banco": "pixabay",
-          "credito": "Pixabay / congerdesign",
-          "ia": false,
-          "video": false,
-          "do_acervo": false
-        }
-      ],
-      [
-        {
-          "id": "pixabayv:158633",
-          "banco": "video",
-          "credito": "Pixabay / LumJakupi",
-          "ia": false,
-          "video": true,
-          "do_acervo": false
-        }
-      ],
-      [
-        {
-          "id": "pixabayv:122965",
-          "banco": "video",
-          "credito": "Pixabay / Boal",
-          "ia": false,
-          "video": true,
-          "do_acervo": false
-        },
-        {
-          "id": "wikimedia:File:CNU Christopher Newport University soccer women's Captains Classic Virginia Kean University (16248442789).jpg",
-          "banco": "wikimedia",
-          "credito": "c w / CC BY 2.0",
+          "id": "openverse:d30c1dd6-39be-4d59-84e1-1ba7c72422c4",
+          "banco": "openverse",
+          "credito": "martha_chapa95 / CC BY 2.0",
           "ia": false,
           "video": false,
           "do_acervo": false
@@ -1027,9 +1012,28 @@
           "do_acervo": false
         },
         {
-          "id": "wikimedia:File:Vintage Sport Billy FIFA Soccer Character Watch By Bradley, Swiss-Made, Analog (Mechanical - Hand Wind), Measures 30mm x 36mm, Original Red Plastic Band (14411167854).jpg",
-          "banco": "wikimedia",
-          "credito": "Joe Haupt from USA / CC BY-SA 2.0",
+          "id": "pixabay:488714",
+          "banco": "pixabay",
+          "credito": "Pixabay / jarmoluk",
+          "ia": false,
+          "video": false,
+          "do_acervo": false
+        }
+      ],
+      [],
+      [
+        {
+          "id": "pixabayv:190007",
+          "banco": "video",
+          "credito": "Pixabay / ninosouza",
+          "ia": false,
+          "video": true,
+          "do_acervo": false
+        },
+        {
+          "id": "openverse:9ff83ea8-4886-4595-ad0a-af25d008d6f8",
+          "banco": "openverse",
+          "credito": "Gareth1953 All Right Now / CC BY 2.0",
           "ia": false,
           "video": false,
           "do_acervo": false
@@ -1037,18 +1041,18 @@
       ]
     ],
     "creditos": [
-      "Pixabay / jorono",
-      "Pixabay / congerdesign",
-      "Pixabay / LumJakupi",
-      "Pixabay / Boal",
-      "c w / CC BY 2.0",
+      "Pixabay / Matthias_Groeneveld",
+      "martha_chapa95 / CC BY 2.0",
       "Pixabay / Valentin_Aleksandrov",
-      "Joe Haupt from USA / CC BY-SA 2.0"
+      "Pixabay / jarmoluk",
+      "Pixabay / ninosouza",
+      "Gareth1953 All Right Now / CC BY 2.0"
     ],
-    "aprovado_em": "2026-12-22T22:48:49.312Z"
+    "aprovado_em": "2026-12-23T21:28:33.028Z"
   },
   "mensagens": [
-    232
+    232,
+    243
   ],
-  "revisor_agendar": "2026-12-22T22:48:49.313Z"
+  "revisor_agendar": "2026-12-23T21:28:33.031Z"
 }
