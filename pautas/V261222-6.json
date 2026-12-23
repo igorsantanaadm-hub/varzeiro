@@ -1,0 +1,1064 @@
+{
+  "id": "V261222-6",
+  "criada_em": "2026-12-22T22:27:42.586Z",
+  "status": "video_aprovado",
+  "categoria": "atemporal",
+  "reserva": true,
+  "edicao": {
+    "nome": "reserva",
+    "texto": "reserva",
+    "publicar_em": null,
+    "formato": "atemporal"
+  },
+  "vence_em": "2027-02-05T22:27:42.586Z",
+  "tema": "O que foi o Maracanazo?",
+  "noticias": [
+    {
+      "manchete": "O que foi o Maracanazo?",
+      "veiculo": "fifa.com",
+      "link": "https://www.fifa.com/pt/articles/uruguai-brasil-1950-maracanazo",
+      "assunto": "Maracanazo 1950 história Uruguai Brasil",
+      "editoria": "copas",
+      "nota": 10,
+      "violencia": false,
+      "checagem": {
+        "afirmacoes": [
+          {
+            "texto": "O Maracanazo foi a partida final da Copa do Mundo de 1950 disputada entre Brasil e Uruguai no Estádio do Maracanã, na qual a seleção uruguaia venceu por 2 a 1 e conquistou o título mundial.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2,
+              3,
+              4,
+              5
+            ],
+            "independentes": 5,
+            "oficial": true,
+            "veiculos": [
+              "fifa.com",
+              "rio-de-janeiro.com",
+              "futsimulator.com",
+              "brasileirosnouruguai.com.br",
+              "copadomundodefutebol.com"
+            ],
+            "reconhecidos": 0
+          },
+          {
+            "texto": "A competição não teve uma final única tradicional, mas sim um quadrangular final em turno único envolvendo Brasil, Uruguai, Suécia e Espanha.",
+            "status": "FONTE ÚNICA",
+            "fontes": [
+              3,
+              5
+            ],
+            "independentes": 2,
+            "oficial": false,
+            "veiculos": [
+              "futsimulator.com",
+              "copadomundodefutebol.com"
+            ],
+            "reconhecidos": 0
+          },
+          {
+            "texto": "O Brasil precisava apenas de um empate na última partida para conquistar o título, enquanto o Uruguai era obrigado a vencer.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              3,
+              5
+            ],
+            "independentes": 3,
+            "oficial": true,
+            "veiculos": [
+              "fifa.com",
+              "futsimulator.com",
+              "copadomundodefutebol.com"
+            ],
+            "reconhecidos": 0
+          },
+          {
+            "texto": "Friaça marcou o gol brasileiro aos 47 minutos, abrindo o placar para a seleção da casa.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              3
+            ],
+            "independentes": 2,
+            "oficial": true,
+            "veiculos": [
+              "fifa.com",
+              "futsimulator.com"
+            ],
+            "reconhecidos": 0
+          },
+          {
+            "texto": "Juan Alberto Schiaffino empatou a partida para o Uruguai aos 66 minutos de jogo.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              3
+            ],
+            "independentes": 2,
+            "oficial": true,
+            "veiculos": [
+              "fifa.com",
+              "futsimulator.com"
+            ],
+            "reconhecidos": 0
+          },
+          {
+            "texto": "Alcides Ghiggia marcou o gol da virada e da vitória uruguaia aos 79 minutos.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              3
+            ],
+            "independentes": 2,
+            "oficial": true,
+            "veiculos": [
+              "fifa.com",
+              "futsimulator.com"
+            ],
+            "reconhecidos": 0
+          },
+          {
+            "texto": "O público presente no Maracanã no dia da partida é estimado em cerca de 200 mil pessoas, com o registro oficial da FIFA apontando 173.850 espectadores.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2,
+              3,
+              5
+            ],
+            "independentes": 4,
+            "oficial": true,
+            "veiculos": [
+              "fifa.com",
+              "rio-de-janeiro.com",
+              "futsimulator.com",
+              "copadomundodefutebol.com"
+            ],
+            "reconhecidos": 0
+          }
+        ],
+        "fato_central": "O Maracanazo foi a final da Copa do Mundo de 1950 em que a seleção do Uruguai venceu o Brasil por 2 a 1 no Estádio do Maracanã, revertendo a vantagem do empate e conquistando o título mundial diante de quase 200 mil torcedores.",
+        "ressalvas": "As estimativas exatas de público variam entre o boletim oficial da FIFA e as crônicas da época.",
+        "lados": "",
+        "data_do_fato": "16/07/1950",
+        "veredito": "PASSA",
+        "motivo": "O tema trata de um evento histórico consolidado e perfeitamente respaldado pelas matérias.",
+        "ajustes": [
+          "rebaixei \"A competição não teve uma final única tradicional,…\" (só 0 veículo reconhecido entre futsimulator.com, copadomundodefutebol.com)"
+        ]
+      },
+      "fontes": [
+        {
+          "n": 1,
+          "titulo": "História da Copa do Mundo: Maracanaço em 1950",
+          "url": "https://www.fifa.com/pt/articles/uruguai-brasil-1950-maracanazo",
+          "dominio": "fifa.com",
+          "data": "",
+          "trecho": "Uruguai impõe 'Maracanazo' ao Brasil Histórico até entãoHistórico até então 13 vitórias do Brasil 11 vitórias do Uruguai 6 empates Como estavam as seleçõesComo estavam as seleções O Brasil era favorito disparado para se sagrar campeão no recém-construído Estádio do Maracanã. A Seleção tinha conquistado a Copa América no ano anterior com um saldo de 39 gols, acumulados graças a uma média de seis por jogo, enquanto o Uruguai tinha terminado em antepenúltimo, com um saldo negativo de seis gols. [...] O jogoO jogo O Brasil partiu com tudo já desde o início, em meio a um ambiente ensurdecedor. No entanto, os ataques da Seleção pararam na muralha da zaga uruguaia, já que Tejera e Varela eram insuperáveis. Pouco depois do começo do segundo tempo, o Maracanã foi à loucura quando Friaça abriu o placar para o Brasil. Image 5: Sport, Football, World Cup Final, 16th July 1950, Maracana Stadium, Rio ",
+          "completo": "História da Copa do Mundo: Maracanaço em 1950 Saltar para o conteúdo principal FIFA Rewards FIFA+ FIFA Store FIFA Collect Português ![Image 1: FIFA](https://www.fifa.com/pt) Torneios e Eventos Jogos e Estatísticas Notícias Rankings Ingressos e Hospitalidade Jogue Inside FIFA Mais Torneios e Eventos Jogos e Estatísticas Notícias Rankings Ingressos e Hospitalidade Mais Volte Uruguai impõe 'Maracanazo' ao Brasil Publicado 17 jan 2025 partilhar Relembre a épica final da Copa do Mundo da FIFA 1950™, conhecida como Maracanazo (ou Maracanaço) e disputada entre Brasil e Uruguai. Image 2: Jogadores do Uruguai durante um treinamento no Brasil Uruguai 2 x 1 Brasil Uruguai 2 x 1 Brasil Brasil 1950 Final Maracanã, Rio de Janeiro Público: 173,850 Gols do Uruguai: Juan Schiaffino (66'), Alcides Ghiggia (79') Gol do Brasil: Friaca (47') Times Times Uruguai Uruguai Treinador: Juan Lopez Escalação: Roque Maspoli; Matias Gonzalez, Eusebio Tejera; Schubert Gambetta, Obdulio Varela, Victor Rodriguez Andrade; Alcides Ghiggia, Julio Perez, Oscar Miguez, Juan Schiaffino, Ruben Moran. Image 3: Sport, Football, World Cup Final, 16th July 1950, Maracana Stadium, Rio de Janeiro, Brazil 1, v Uruguay 2, The Uruguay, Back row,l-r, Obdulio Varela (captain), Juan Lopez (coach), Tejera, Vazquez (trainer), Abate (trainer), Gambetta, Gonzalez, Roque Maspoli, Andrade, Kirshberg (Masseur), Front row, l-r, Alvarez (trainer), Alcides Edgardo Ghiggia, Perez, Miguez, Juan Alberto Schiaffino, Moran and Figoli (trainer), Uruguay upset predictions of an easy victory for Brazil by winning this final match of the tournament 2-1 with goals from Juan Alberto Schiaffino and Alcides Edgardo Ghiggia, in front of an estimated attendance of 200, OOO disbelieving Brazilians at the newly built Maracana Stadium, Following this defeat the superstitous Brazilians decided to change their white shirts trimmed with blue, to the now familiar yellow and green (Photo by Bob Thomas/Popperfoto via Getty Images/Getty Images) Brasil Brasil Treinador: Flavio Costa Escalação: Barbosa; Augusto, Juvenal; Bauer, Danilo, Bigode; Friaca, Zizinho, Ademir de Menezes, Jair, Chico. Image 4: Sport, Football, World Cup Final, 16th July 1950, Maracana Stadium, Rio de Janeiro, Brazil 1, v Uruguay 2, Brazil team, left-right, Barbosa, Augusto, Danilo, Juvenal, Bauer, Ademir, Zizinho, Jair, Chico, Friaca, Bigode, The Brazil team were told before the match by the Rio State Governor that the entire Brazilian nation \"expected them to win\", a indication of their misguided overconfidence, Uruguay upset predictions of an easy victory for Brazil by winning this final match of the tournament 2-1 with goals from Juan Alberto Schiaffino and Alcides Edgardo Ghiggia, in front of an estimated attendance of 200, OOO disbelieving Brazilians at the newly built Maracana Stadium, Following this defeat the superstitous Brazilians decided to change their white shirts trimmed with blue, to the now familiar yellow and green (Photo by Bob Thomas/Popperfoto via Getty Images/Getty Images) Histórico até então Histórico até então 13 vitórias do Brasil 11 vitórias do Uruguai 6 empates Como estavam as seleções Como estavam as seleções O Brasil era favorito disparado para se sagrar campeão no recém-construído Estádio do Maracanã. A Seleção tinha conquistado a Copa América no ano anterior com um saldo de 39 gols, acumulados graças a uma média de seis por jogo, enquanto o Uruguai tinha terminado em antepenúltimo, com um saldo negativo de seis gols. Na fase final da Copa do Mundo de 1950, os brasileiros haviam tido atuações ainda mais intimidadoras. Golearam a Suécia por 7 a 1 e a Espanha por 6 a 1, enquanto os uruguaios venceram os suecos por 3 a 2 e empataram em 2 a 2 com os espanhóis. O Brasil precisava apenas de um empate para erguer a Taça Jules Rimet, mas o consenso era de que ganharia ― e sem deixar dúvidas. Tanto a imprensa quanto o público já tinham declarado o Brasil como campeão. \"Vocês, que não têm igual neste hemisfério! Vocês, a quem eu já saúdo como conquistadores [do título]!\", afirmou em seu discurso antes do jogo, dirigindo-se aos jogadores da Seleção, o prefeito do Rio de Janeiro, Ângelo Mendes de Moraes. Porém, o discurso que estava sendo dado no vestiário do Uruguai era outro. O técnico Juan López disse aos seus jogadores para adotarem uma postura defensiva. Quando ele saiu do recinto, o capitão Obdulio Varela mandou que os companheiros o ignorassem. \"O Juancito é um bom homem, mas hoje está errado\", afirmou o jogador, então com 32 anos. \"Se jogarmos defensivamente, o nosso destino não será diferente do da Espanha ou do da Suécia.\" Já Flávio Costa, o técnico brasileiro, escalou uma equipe sem alterações. Maspoli substituiu Aníbal Paz no gol do Uruguai, enquanto Morán, um jovem de 19 anos tímido e magricela, fez sua estreia na Copa do Mundo. O jogo O jogo O Brasil partiu com tudo já desde o início, em meio a um ambiente ensurdecedor. No entanto, os ataques da Seleção pararam na muralha da zaga uruguaia, j",
+          "manchete": false
+        },
+        {
+          "n": 2,
+          "titulo": "História do Estádio do Maracanã | Copa do Mundo de 1950, Maracanazo, milésimo gol de Pelé",
+          "url": "https://www.rio-de-janeiro.com/pt/maracana-stadium-tours/history",
+          "dominio": "rio-de-janeiro.com",
+          "data": "",
+          "trecho": "História do Estádio do Maracanã / Onde as lendas foram criadas Linha do tempo do Maracanã - 1948: Começa a construção do novo estádio antes de o Brasil anfitrião da Copa do Mundo da FIFA 1950. - 1950: Inaugurado oficialmente em 16 de junho. Anfitrião da final da Copa do Mundo entre Brasil e Uruguai. - 1950: Na tragédia do \"Maracanazo\", o Brasil perde para o Uruguai por 2 a 1 diante de um público recorde de 199.854 espectadores. [...] A história do Estádio do Maracanã explicada O desgosto do Maracanazo A final de 1950 tornou-se um dos momentos mais emocionantes da história do esporte. Diante do Uruguai, o Brasil precisava apenas de um empate para ganhar a Copa. Mas quando Alcides Ghiggia marcou o gol decisivo, o silêncio tomou conta de quase 200.000 torcedores. O \"Maracanazo\" se tornou uma tragédia nacional, lembrada como uma das maiores reviravoltas do futebol. Esse desgosto deu ao estád",
+          "completo": "Depois de ganhar o direito de anfitrião da Copa do Mundo da FIFA de 1950, o Brasil queria provar que podia rivalizar com as grandes nações europeias do futebol. A resposta foi o Maracanã, projetado para receber quase 200.000 espectadores, o que o torna o maior estádio do Brasil e um dos maiores já construídos. A construção começou em 1948, liderada pelos arquitetos Paulo Mendes da Rocha, Miguel Feldman e colaboradores de Oscar Niemeyer. Era um símbolo de ambição, orgulho e unidade nacional. História do Estádio do Maracanã Onde as lendas foram criadas Quando você entra no Estádio do Maracanã, você está entrando no coração do futebol brasileiro. Construído para a Copa do Mundo da FIFA de 1950, esse já foi o maior estádio do Brasil e o palco onde heróis como Pelé, Zico e Ronaldo fizeram história. Dos gritos de vitória ao desgosto que silenciou 200.000 torcedores, cada assento aqui tem uma história. Linha do tempo do Maracanã - 1948: Começa a construção do novo estádio antes de o Brasil anfitrião da Copa do Mundo da FIFA 1950. - 1950: Inaugurado oficialmente em 16 de junho. Anfitrião da final da Copa do Mundo entre Brasil e Uruguai. - 1950: Na tragédia do \"Maracanazo\", o Brasil perde para o Uruguai por 2 a 1 diante de um público recorde de 199.854 espectadores . - 1969: Pelé marca seu milésimo gol aqui pelo Santos, ligando para sempre seu legado ao Maracanã. - 1989: Anfitrião dos jogos da Copa América quando o Brasil ganha o título em casa. - 2000: Fechado para grandes reformas para atender aos padrões da FIFA e da CONMEBOL. - 2007: Reabre para os Jogos Americanos com uma capacidade reduzida. - 2014: Totalmente modernizado para a final da Copa do Mundo da FIFA entre Alemanha e Argentina. - 2016: Anfitrião das Cerimônias de Abertura e Encerramento dos Jogos Olímpicos do Rio. - 2021: Anfitrião da final da Copa América, onde a Argentina venceu o Brasil por 1 a 0. A história do Estádio do Maracanã explicada O sonho de 1950: O Brasil constrói o maior estádio do mundo O desgosto do Maracanazo A final de 1950 tornou-se um dos momentos mais emocionantes da história do esporte. Diante do Uruguai, o Brasil precisava apenas de um empate para ganhar a Copa. Mas quando Alcides Ghiggia marcou o gol decisivo, o silêncio tomou conta de quase 200.000 torcedores. O \"Maracanazo\" se tornou uma tragédia nacional, lembrada como uma das maiores reviravoltas do futebol. Esse desgosto deu ao estádio sua alma e uma história diferente de qualquer outra. Anos dourados e o milésimo gol de Pelé Durante as décadas de 1960 e 70, o Maracanã se tornou o templo do futebol brasileiro. Foi aqui que Pelé marcou seu milésimo gol na carreira em 1969, interrompendo a partida enquanto os torcedores inundavam o campo em lágrimas e comemorações. Ao longo das décadas, anfitrião de inúmeros clássicos, desde os clássicos entre Flamengo e Fluminense até as eliminatórias para a Copa do Mundo e as finais da Copa Libertadores. O declínio e o renascimento da década de 1990 Na década de 1990, o antigo Estádio do Maracanã mostrou sua idade. Problemas de segurança e estruturas ultrapassadas levaram a reduções de capacidade de quase 200.000 para cerca de 78.000 assentos. As reformas realizadas em 2000 modernizaram seus serviços, mas também mudaram sua alma. Os terraços foram substituídos por arranjos com todos os assentos, e as curvas abertas foram reestruturadas para atender às normas de segurança. A era moderna: Copas do Mundo, Olimpíadas e muito mais Para a Copa do Mundo da FIFA 2014, o Maracanã passou por uma reforma de US$ 500 milhões. Seu teto foi reconstruído, os assentos foram redesenhados e a acessibilidade melhorada. O estádio brilhou novamente ao anfitrião da final da Copa do Mundo entre Alemanha e Argentina - um retorno à glória global. Em 2016, serviu como o grande palco para as cerimônias e partidas de futebol das Olimpíadas do Rio. Hoje, o Maracanã continua sendo a casa do Flamengo e do Fluminense, ainda ecoando com cantos que sacodem seu aço e concreto. Construção e arquitetura do Estádio do Maracanã Construído entre 1948 e 1950, o Maracanã foi um feito monumental de engenharia para sua época. O projeto original apresentava uma estrutura oval com amplas rampas de concreto e terraços que permitiam que cerca de 200.000 torcedores entrassem e saíssem sem problemas. Isso refletia a escala da obsessão do Brasil por futebol. Após o ano 2000, amplas reformas deram a ele uma cobertura de aço e vidro mais leve, novos assentos e iluminação com eficiência energética. Apesar das mudanças modernas, sua curva externa e sua icônica taça aberta preservam a aura do antigo Estádio do Maracanã, que já foi testemunha dos rugidos mais altos do futebol Perguntas frequentes sobre a história do Estádio do Maracanã A construção começou em 1948, e o estádio foi inaugurado oficialmente em 16 de junho de 1950, antes da Copa do Mundo da FIFA. O antigo Estádio do Maracanã tinha capacidade para quase 200.000 espectadores, estabelecendo um recorde mundial de público de futebol dura",
+          "manchete": false
+        },
+        {
+          "n": 3,
+          "titulo": "O Maracanaço de 1950: quando o Uruguai calou o Brasil",
+          "url": "https://futsimulator.com/pt/blog/maracanazo-1950-uruguay-brasil-final-mundial",
+          "dominio": "futsimulator.com",
+          "data": "",
+          "trecho": "O Maracanaço de 1950: quando o Uruguai calou o Brasil Na tarde de 16 de julho de 1950, o futebol escreveu a sua tragédia mais célebre. O Brasil, senhor absoluto de uma Copa que parecia desenhada para a sua coroação, perdeu por 2 a 1 para o Uruguai no recém-inaugurado estádio do Maracanã, no Rio de Janeiro. Quase 200 mil almas emudeceram de repente. Aquele silêncio, tão pesado que virou lenda, tem nome próprio: o Maracanaço. O palco: um colosso recém-inaugurado O Maracanã havia sido erguido às pressas para ser o templo do triunfo brasileiro. [...] Inaugurado poucos meses antes, era o maior estádio do planeta, um anfiteatro pensado para abrigar uma multidão jamais vista no esporte. O número oficial daquele dia gira em torno de 173.850 espectadores, embora as crônicas e a memória popular elevem a cifra para perto de 200 mil pessoas, espremidas entre arquibancadas e tablados improvisados. O ",
+          "completo": "![Fut Simulator Fut SimulatorO simulador definitivo de futebol](/pt) CalendárioClubeCompetitivoBlogSupercomputadorInterativoArquivo Torneios Copa do Mundo 2026Eurocopa 2028Copa da Ásia 2027Liga dos CampeõesLiga EuropaConference LeagueChampions FemininaCopa LibertadoresCopa Sul-AmericanaMundial de ClubesConcachampionsLeagues CupFA CupCopa del ReyCoppa ItaliaDFB-PokalCoupe de FranceCarabao CupNations LeagueConcacaf Nations League Ligas Premier LeagueLa LigaSerie ABundesligaLigue 1BrasileiraoPrimeira LigaEredivisieChampionshipLaLiga 2Serie BLigue 22. BundesligaPro LeaguePremiershipSuper League 1Swiss Super LeagueAllsvenskanEliteserienSuperliga DinamarcaLeague OneLeague TwoNational LeagueA-LeagueMLSJ1 LeagueSaudi Pro LeagueLiga MXLigaPro EquadorWSLNWSLLiga FPremière Ligue Histórias O Maracanaço de 1950: quando o Uruguai calou o Brasil Em 16 de julho de 1950, o Uruguai venceu o Brasil por 2 a 1 no Maracanã e calou quase 200 mil torcedores. Reviva o Maracanaço e a final da Copa de 1950. Fut Simulator Pro11 min de leitura Na tarde de 16 de julho de 1950, o futebol escreveu a sua tragédia mais célebre. O Brasil, senhor absoluto de uma Copa que parecia desenhada para a sua coroação, perdeu por 2 a 1 para o Uruguai no recém-inaugurado estádio do Maracanã, no Rio de Janeiro. Quase 200 mil almas emudeceram de repente. Aquele silêncio, tão pesado que virou lenda, tem nome próprio: o Maracanaço. O palco: um colosso recém-inaugurado O Maracanã havia sido erguido às pressas para ser o templo do triunfo brasileiro. Inaugurado poucos meses antes, era o maior estádio do planeta, um anfiteatro pensado para abrigar uma multidão jamais vista no esporte. O número oficial daquele dia gira em torno de 173.850 espectadores, embora as crônicas e a memória popular elevem a cifra para perto de 200 mil pessoas, espremidas entre arquibancadas e tablados improvisados. O Rio inteiro se vestira de festa antecipada: a seleção da casa chegava como favorita absoluta e o país todo dava o título como certo. Uma Copa sem final: o enigma do quadrangular Ao contrário das Copas modernas, a de 1950 não foi decidida em uma final única. A fase decisiva foi um quadrangular final, uma espécie de liga de todos contra todos, disputada entre Brasil, Uruguai, Suécia e Espanha, de 9 a 16 de julho. A partida entre brasileiros e uruguaios acabou sendo a última dessa chave e, por pura aritmética, a que distribuía o título. O Brasil chegava com vantagem: bastava-lhe um empate para ser campeão, enquanto o Uruguai estava obrigado a vencer. Data: 16 de julho de 1950, estádio do Maracanã, Rio de Janeiro. Resultado: Uruguai 2, Brasil 1. Gols: Friaça (47') para o Brasil; Schiaffino (66') e Ghiggia (79') para o Uruguai. Formato: quadrangular final entre Brasil, Uruguai, Suécia e Espanha, não uma final única. Ao Brasil bastava o empate; o Uruguai precisava vencer. Brasil, campeão antes de jogar A confiança brasileira beirava a euforia. Na rodada final, o time de Flávio Costa havia atropelado a Suécia por 7 a 1 e a Espanha por 6 a 1, com um ataque deslumbrante liderado por Ademir, Zizinho e Jair. A imprensa dava o desfecho como escrito: alguns jornais chegaram a imprimir « Estes são os campeões do mundo » ao lado da foto da equipe brasileira, horas antes de a bola rolar, e falou-se até de hinos e discursos ensaiados para o novo campeão. Em meio a essa certeza coletiva, poucos repararam no caráter de um rival pequeno em população, mas descomunal em têmpera. 16 de julho de 1950: o jogo minuto a minuto O primeiro tempo terminou em 0 a 0, com o Uruguai resistindo ao vendaval ofensivo local. Apenas dois minutos após o intervalo, aos 47, Friaça empurrou a rede e desatou o rugido da multidão: o Maracanã explodiu e o título parecia selado. Mas a Celeste não se quebrou. Aos 66 minutos, Juan Alberto Schiaffino conectou um chute letal para o 1 a 1 e semeou a primeira dúvida. A sentença veio aos 79: Alcides Ghiggia avançou pela direita, surpreendeu Barbosa no primeiro pau e assinou o 2 a 1 definitivo. O Uruguai passava à frente pela primeira vez na partida quando já quase não havia tempo para reagir. Obdulio Varela, o Negro-Chefe Se um homem encarnou a epopeia uruguaia, foi o seu capitão, Obdulio Varela. Após o gol de Friaça, enquanto o estádio bramava e seus companheiros tremiam, Varela pegou a bola, caminhou devagar até o próprio gol e discutiu com o árbitro um impedimento inexistente. Ganhou minutos preciosos, esfriou o clima e, segundo a lenda, mandou os seus pararem de olhar as arquibancadas e voltarem a jogar. Sua liderança gelada transformou o pnico em estratégia. O silêncio do Maracanã Quando Ghiggia marcou, aconteceu o impensável: quase 200 mil pessoas emudeceram ao mesmo tempo. Os últimos onze minutos foram jogados em um silêncio espectral, rompido apenas pelos poucos torcedores uruguaios e pelo apito final que consumou a maior surpresa da história das Copas. Décadas depois, Ghiggia resumiria aquela cena com uma frase imortal. “Apenas três pessoas conseguiram silenciar o Ma",
+          "manchete": false
+        },
+        {
+          "n": 4,
+          "titulo": "Futebol no Uruguai: História, Títulos e a Paixão",
+          "url": "https://brasileirosnouruguai.com.br/dicas/futebol-no-uruguai-copy",
+          "dominio": "brasileirosnouruguai.com.br",
+          "data": "",
+          "trecho": "Rivalidade Brasil x Uruguai: O Maracanazo A relação entre o futebol brasileiro e uruguaio mudou para sempre em 1950. No evento conhecido como Maracanazo, o Uruguai venceu o Brasil por 2 a 1 na final da Copa do Mundo, em pleno Maracanã lotado com 200 mil pessoas. O Fantasma de 50: Esse episódio criou o mito do “Fantasma do Maracanazo”, um símbolo da resiliência uruguaia que é evocado até hoje em campanhas publicitárias e confrontos decisivos entre as duas seleções.",
+          "completo": "Ir para o conteúdo ![Brasileiros no Uruguai operadora de turismo. Pacotes e viagens de experiência.](https://brasileirosnouruguai.com.br) Passeios + Todos os Passeios + Passeios para Cruzeiro Pacotes + Pacote Montevideo + Uruguai Clássico + Uruguai Experience O Uruguai + Montevideo + Punta del Este + Colonia del Sacramento Planejador de Viagem Blog Fale Conosco R$ 0 Home › Dicas do Uruguai › Futebol no Uruguai – Copy Futebol no Uruguai: História, Títulos e a Paixão pela Celeste Agente de Viagem Uruguai Travel Designer Montevideo Punta Por Adriana Rodrigues F utebol no Uruguai é um fenômeno sociológico. Com apenas 3,4 milhões de habitantes, o país ostenta uma das salas de troféus mais cobiçadas do mundo. Da consagração do Estádio Centenário ao lendário “Maracanazo”, a história da Celeste Olímpica moldou a identidade da nação e estabeleceu o Uruguai como um gigante do esporte global. Neste guia, você entenderá por que o país é considerado o berço das Copas do Mundo e como a “Garra Charrúa” define o estilo de jogo uruguaio até hoje. Futebol no Uruguai: Do Século XIX ao Estádio Centenário Futebol no Uruguai Time Times Campeonato Copa do Mundo Fonte: Arquivo Pessoal O esporte desembarcou nas margens do Rio da Prata no final do século XIX, trazido por imigrantes britnicos. O que começou em clubes exclusivos de Montevideo logo se espalhou pelas praças, transformando-se em uma manifestação cultural nacional. O Marco de 1930 Em 1930, o Uruguai não apenas sediou a primeira Copa do Mundo da FIFA, como se tornou o seu primeiro campeão. O Estádio Centenário , construído em apenas nove meses, é hoje um Monumento Histórico do Futebol Mundial e abriga o Museu do Futebol , parada obrigatória para entender o peso dessa camisa. Os Gigantes do Futebol Uruguaio: Peñarol e Nacional Abraço histórico entre os jogadores Alcides Ghiggia (autor do gol da vitória) e Obdulio Varela (capitão da seleção uruguaia), celebrando a vitória no Maracanazo em 1950. A foto em preto e branco retrata a emoção no campo logo após o fim da partida contra o Brasil no estádio do Maracanã. A força dos clubes locais é dominada pelo “Superclássico” entre Peñarol e Nacional. Essa rivalidade é uma das mais antigas e intensas do futebol mundial. O Peñarol foi o primeiro campeão da história da Copa Libertadores (1960). Já o Nacional é reconhecido mundialmente por nunca ter sido rebaixado e por sua consistência em competições internacionais. Títulos e Conquistas: Por que o Uruguai tem 4 estrelas? Fotografia colorizada de 1928 mostrando o time de futebol do Uruguai abraçado e ajoelhado no gramado, celebrando o bicampeonato olímpico em um estádio cheio. Uma dúvida comum sobre o futebol no uruguai é o motivo das quatro estrelas no escudo. A FIFA reconhece oficialmente os títulos olímpicos de 1924 e 1928 como campeonatos mundiais, já que foram organizados pela federação antes da criação da Copa do Mundo. Copas do Mundo: 2 (1930 e 1950). Olimpíadas (Mundiais): 2 (1924 e 1928). Copa América: 15 títulos (o país é recordista ao lado da Argentina). Libertadores: 8 títulos totais de clubes uruguaios. ![Passeios no Uruguai City Tour Punta del Este Casapueblo](https://brasileirosnouruguai.com.br/passeios-no-uruguai/) Montevideo, Punta del Este, Colonia del Sacramento e Todas as Vinícolas. Confira! Reserve seus passeios no Uruguai com conforto, segurança e suporte total. Confira os passeios Rivalidade Brasil x Uruguai: O Maracanazo A relação entre o futebol brasileiro e uruguaio mudou para sempre em 1950. No evento conhecido como Maracanazo , o Uruguai venceu o Brasil por 2 a 1 na final da Copa do Mundo, em pleno Maracanã lotado com 200 mil pessoas. O Fantasma de 50: Esse episódio criou o mito do “Fantasma do Maracanazo”, um símbolo da resiliência uruguaia que é evocado até hoje em campanhas publicitárias e confrontos decisivos entre as duas seleções. Ídolos e a Garra Charrúa Jogadores da seleção uruguaia, incluindo Mathias Olivera (16) e Matías Viña (17), celebram um gol com euforia durante uma partida da CONMEBOL Copa América. A imagem mostra os atletas vestindo o uniforme oficial azul celeste em um estádio lotado, simbolizando a paixão e a vibração do futebol no Uruguai atual. O jogador uruguaio é moldado pela Garra Charrúa , um termo que remete à coragem dos indígenas charrúas. Significa nunca desistir, lutar por cada bola como se fosse a última e jogar com o coração. Principais Ídolos da História 1. Obdulio Varela: O “Capitão de 1950”, símbolo de liderança. 2. Diego Forlán: Eleito o melhor jogador da Copa de 2010. 3. Luis Suárez: O maior artilheiro da história da seleção uruguaia. 4. Edinson Cavani: Um dos maiores finalizadores da era moderna. Uruguaio no Brasil: Onde o Talento se Encontra Muitos ídolos da Celeste brilharam em gramados brasileiros, criando laços de admiração eterna: Pedro Rocha e Diego Lugano (São Paulo) Rodolfo Rodríguez (Santos) Hugo de León (Grêmio) Giorgian De Arrascaeta (Flamengo e Cruzeiro) ![Seguro Viagem para o Uruguai Montevideo Punta del Este",
+          "manchete": false
+        },
+        {
+          "n": 5,
+          "titulo": "Copa do Mundo de 1950: história, resultados e Maracanazo - Copa do Mundo de Futebol | Portal de conteúdo",
+          "url": "https://copadomundodefutebol.com/copa-do-mundo-de-1950-historia-resultados-e-maracanazo",
+          "dominio": "copadomundodefutebol.com",
+          "data": "",
+          "trecho": "Copa do Mundo de 1950: história, resultados e Maracanazo Brasil — 24 de junho a 16 de julho de 1950 Depois de 12 anos de interrupção, a Copa do Mundo voltou a ser disputada em 1950. O Brasil inaugurou o Maracanã e chegou à última rodada do torneio precisando apenas de um empate para conquistar seu primeiro título. O Uruguai, porém, venceu de virada por 2 a 1 e tornou-se bicampeão mundial. O episódio, conhecido como Maracanazo, transformou a história do futebol sul-americano. [...] Ficha técnica da Copa de 1950 Edição 4ª --- --- Sede Brasil Período 24 de junho a 16 de julho de 1950 Seleções 13 Partidas 22 Gols 88 (4,00 por partida) Campeão Uruguai Vice-campeão Brasil Terceiro lugar Suécia Quarto lugar Espanha Artilheiro Ademir de Menezes (Brasil), 9 gols Técnico campeão Juan López Jogo decisivo Uruguai 2 x 1 Brasil — Maracanã [...] Maracanazo: Uruguai 2 x 1 Brasil 16 de julho de 1950 — Es",
+          "completo": "Copa do Mundo de 1950: história, resultados e Maracanazo Reviva a Copa de 1950 no Brasil: os 22 jogos, o quadrangular final, a artilharia de Ademir e o histórico título uruguaio no Maracanã. Brasil — 24 de junho a 16 de julho de 1950 Depois de 12 anos de interrupção, a Copa do Mundo voltou a ser disputada em 1950. O Brasil inaugurou o Maracanã e chegou à última rodada do torneio precisando apenas de um empate para conquistar seu primeiro título. O Uruguai, porém, venceu de virada por 2 a 1 e tornou-se bicampeão mundial. O episódio, conhecido como Maracanazo, transformou a história do futebol sul-americano. Ficha técnica da Copa de 1950 Edição 4ª --- --- Sede Brasil Período 24 de junho a 16 de julho de 1950 Seleções 13 Partidas 22 Gols 88 (4,00 por partida) Campeão Uruguai Vice-campeão Brasil Terceiro lugar Suécia Quarto lugar Espanha Artilheiro Ademir de Menezes (Brasil), 9 gols Técnico campeão Juan López Jogo decisivo Uruguai 2 x 1 Brasil — Maracanã O retorno da Copa após a guerra Desde a edição francesa de 1938, não havia Mundial. Os torneios de 1942 e 1946 não ocorreram em meio à Segunda Guerra Mundial e suas consequências. A retomada em território brasileiro representou uma oportunidade para reconstruir o calendário internacional e demonstrar a capacidade do país de receber uma grande competição. Novas desistências alteraram a composição dos grupos. Escócia, Turquia e Índia não participaram, e a França também desistiu. Assim, a fase final reuniu 13 seleções em chaves de tamanhos diferentes. O Uruguai, campeão inaugural de 1930, voltou à disputa após duas edições ausente. As seis cidades-sede e seus estádios Cidade Estádio Destaque --- --- --- Rio de Janeiro Maracanã Abertura e decisão São Paulo Pacaembu Brasil x Suíça Belo Horizonte Independência Estados Unidos x Inglaterra Porto Alegre Eucaliptos Dois jogos do México Curitiba Durival Britto e Silva Espanha x Estados Unidos Recife Ilha do Retiro Chile x Estados Unidos O Maracanã, inaugurado em junho de 1950, foi o grande símbolo da organização. A partida que decidiu o título atraiu 173.850 espectadores segundo o registro oficial da FIFA, embora estimativas históricas mencionem cerca de 200 mil pessoas. Seleções, grupos e resultados da primeira fase Participaram cinco equipes sul-americanas (Brasil, Uruguai, Bolívia, Chile e Paraguai), seis europeias (Espanha, Inglaterra, Itália, Iugoslávia, Suécia e Suíça) e duas norte-americanas (Estados Unidos e México). Apenas o líder de cada grupo passava ao quadrangular decisivo. Grupo Seleções Classificada --- --- --- 1 Brasil, Iugoslávia, Suíça, México Brasil 2 Espanha, Inglaterra, Chile, Estados Unidos Espanha 3 Suécia, Itália, Paraguai Suécia 4 Uruguai, Bolívia Uruguai Os 16 jogos da primeira fase Data Grupo Resultado --- --- --- 24/06 1 Brasil 4 x 0 México 25/06 1 Iugoslávia 3 x 0 Suíça 25/06 2 Inglaterra 2 x 0 Chile 25/06 2 Espanha 3 x 1 Estados Unidos 25/06 3 Suécia 3 x 2 Itália 28/06 1 Brasil 2 x 2 Suíça 28/06 1 Iugoslávia 4 x 1 México 29/06 2 Estados Unidos 1 x 0 Inglaterra 29/06 2 Espanha 2 x 0 Chile 29/06 3 Paraguai 2 x 2 Suécia 01/07 1 Brasil 2 x 0 Iugoslávia 02/07 1 Suíça 2 x 1 México 02/07 2 Espanha 1 x 0 Inglaterra 02/07 2 Chile 5 x 2 Estados Unidos 02/07 3 Itália 2 x 0 Paraguai 02/07 4 Uruguai 8 x 0 Bolívia A surpresa em Belo Horizonte Em sua estreia em Copas, a Inglaterra era considerada candidata ao título. Mas, em 29 de junho, os Estados Unidos venceram por 1 a 0 no Independência, graças ao gol de Joe Gaetjens. O resultado contribuiu para a eliminação inglesa. A Espanha, única invicta com três vitórias nessa primeira fase, classificou-se pelo grupo. Outro aspecto marcante foi a desigualdade no número de jogos: Brasil e Espanha disputaram três partidas para se classificar, a Suécia jogou duas, e o Uruguai precisou de apenas uma diante da Bolívia. Essa diferença é importante ao comparar os números acumulados das equipes. O quadrangular final: por que não houve final convencional? O campeão foi definido por uma segunda fase de grupos. Brasil, Uruguai, Suécia e Espanha enfrentaram-se em turno único. Cada vitória valia dois pontos e cada empate, um. Não existiram oitavas, quartas, semifinais ou uma disputa isolada pelo terceiro lugar. Data Cidade Resultado --- --- --- 09/07 Rio de Janeiro Brasil 7 x 1 Suécia 09/07 São Paulo Uruguai 2 x 2 Espanha 13/07 Rio de Janeiro Brasil 6 x 1 Espanha 13/07 São Paulo Uruguai 3 x 2 Suécia 16/07 São Paulo Suécia 3 x 1 Espanha 16/07 Rio de Janeiro Uruguai 2 x 1 Brasil Classificação antes da última rodada Seleção Pontos Gols pró Gols contra --- --- --- --- Brasil 4 13 2 Uruguai 3 5 4 Espanha 1 3 8 Suécia 0 3 10 Com um empate, o Brasil chegaria a cinco pontos e o Uruguai a quatro. Com uma vitória uruguaia, os visitantes chegariam a cinco e o Brasil permaneceria com quatro. Portanto, o jogo no Maracanã tornou-se uma decisão de fato, embora integrasse uma fase de pontos corridos. Classificação definitiva do quadrangular Posição Seleção Pontos Gols pró Gols contra --- --- -",
+          "manchete": false
+        }
+      ],
+      "n": 1
+    },
+    {
+      "manchete": "O que foi o Maracanazo?",
+      "veiculo": "fifa.com",
+      "link": "https://www.fifa.com/pt/articles/uruguai-brasil-1950-maracanazo",
+      "assunto": "Maracanazo 1950 história Uruguai Brasil",
+      "editoria": "copas",
+      "nota": 10,
+      "violencia": false,
+      "checagem": {
+        "afirmacoes": [
+          {
+            "texto": "O Maracanazo foi a partida final da Copa do Mundo de 1950 disputada entre Brasil e Uruguai no Estádio do Maracanã, na qual a seleção uruguaia venceu por 2 a 1 e conquistou o título mundial.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2,
+              3,
+              4,
+              5
+            ],
+            "independentes": 5,
+            "oficial": true,
+            "veiculos": [
+              "fifa.com",
+              "rio-de-janeiro.com",
+              "futsimulator.com",
+              "brasileirosnouruguai.com.br",
+              "copadomundodefutebol.com"
+            ],
+            "reconhecidos": 0
+          },
+          {
+            "texto": "A competição não teve uma final única tradicional, mas sim um quadrangular final em turno único envolvendo Brasil, Uruguai, Suécia e Espanha.",
+            "status": "FONTE ÚNICA",
+            "fontes": [
+              3,
+              5
+            ],
+            "independentes": 2,
+            "oficial": false,
+            "veiculos": [
+              "futsimulator.com",
+              "copadomundodefutebol.com"
+            ],
+            "reconhecidos": 0
+          },
+          {
+            "texto": "O Brasil precisava apenas de um empate na última partida para conquistar o título, enquanto o Uruguai era obrigado a vencer.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              3,
+              5
+            ],
+            "independentes": 3,
+            "oficial": true,
+            "veiculos": [
+              "fifa.com",
+              "futsimulator.com",
+              "copadomundodefutebol.com"
+            ],
+            "reconhecidos": 0
+          },
+          {
+            "texto": "Friaça marcou o gol brasileiro aos 47 minutos, abrindo o placar para a seleção da casa.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              3
+            ],
+            "independentes": 2,
+            "oficial": true,
+            "veiculos": [
+              "fifa.com",
+              "futsimulator.com"
+            ],
+            "reconhecidos": 0
+          },
+          {
+            "texto": "Juan Alberto Schiaffino empatou a partida para o Uruguai aos 66 minutos de jogo.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              3
+            ],
+            "independentes": 2,
+            "oficial": true,
+            "veiculos": [
+              "fifa.com",
+              "futsimulator.com"
+            ],
+            "reconhecidos": 0
+          },
+          {
+            "texto": "Alcides Ghiggia marcou o gol da virada e da vitória uruguaia aos 79 minutos.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              3
+            ],
+            "independentes": 2,
+            "oficial": true,
+            "veiculos": [
+              "fifa.com",
+              "futsimulator.com"
+            ],
+            "reconhecidos": 0
+          },
+          {
+            "texto": "O público presente no Maracanã no dia da partida é estimado em cerca de 200 mil pessoas, com o registro oficial da FIFA apontando 173.850 espectadores.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2,
+              3,
+              5
+            ],
+            "independentes": 4,
+            "oficial": true,
+            "veiculos": [
+              "fifa.com",
+              "rio-de-janeiro.com",
+              "futsimulator.com",
+              "copadomundodefutebol.com"
+            ],
+            "reconhecidos": 0
+          }
+        ],
+        "fato_central": "O Maracanazo foi a final da Copa do Mundo de 1950 em que a seleção do Uruguai venceu o Brasil por 2 a 1 no Estádio do Maracanã, revertendo a vantagem do empate e conquistando o título mundial diante de quase 200 mil torcedores.",
+        "ressalvas": "As estimativas exatas de público variam entre o boletim oficial da FIFA e as crônicas da época.",
+        "lados": "",
+        "data_do_fato": "16/07/1950",
+        "veredito": "PASSA",
+        "motivo": "O tema trata de um evento histórico consolidado e perfeitamente respaldado pelas matérias.",
+        "ajustes": [
+          "rebaixei \"A competição não teve uma final única tradicional,…\" (só 0 veículo reconhecido entre futsimulator.com, copadomundodefutebol.com)"
+        ]
+      },
+      "fontes": [
+        {
+          "n": 1,
+          "titulo": "História da Copa do Mundo: Maracanaço em 1950",
+          "url": "https://www.fifa.com/pt/articles/uruguai-brasil-1950-maracanazo",
+          "dominio": "fifa.com",
+          "data": "",
+          "trecho": "Uruguai impõe 'Maracanazo' ao Brasil Histórico até entãoHistórico até então 13 vitórias do Brasil 11 vitórias do Uruguai 6 empates Como estavam as seleçõesComo estavam as seleções O Brasil era favorito disparado para se sagrar campeão no recém-construído Estádio do Maracanã. A Seleção tinha conquistado a Copa América no ano anterior com um saldo de 39 gols, acumulados graças a uma média de seis por jogo, enquanto o Uruguai tinha terminado em antepenúltimo, com um saldo negativo de seis gols. [...] O jogoO jogo O Brasil partiu com tudo já desde o início, em meio a um ambiente ensurdecedor. No entanto, os ataques da Seleção pararam na muralha da zaga uruguaia, já que Tejera e Varela eram insuperáveis. Pouco depois do começo do segundo tempo, o Maracanã foi à loucura quando Friaça abriu o placar para o Brasil. Image 5: Sport, Football, World Cup Final, 16th July 1950, Maracana Stadium, Rio ",
+          "completo": "História da Copa do Mundo: Maracanaço em 1950 Saltar para o conteúdo principal FIFA Rewards FIFA+ FIFA Store FIFA Collect Português ![Image 1: FIFA](https://www.fifa.com/pt) Torneios e Eventos Jogos e Estatísticas Notícias Rankings Ingressos e Hospitalidade Jogue Inside FIFA Mais Torneios e Eventos Jogos e Estatísticas Notícias Rankings Ingressos e Hospitalidade Mais Volte Uruguai impõe 'Maracanazo' ao Brasil Publicado 17 jan 2025 partilhar Relembre a épica final da Copa do Mundo da FIFA 1950™, conhecida como Maracanazo (ou Maracanaço) e disputada entre Brasil e Uruguai. Image 2: Jogadores do Uruguai durante um treinamento no Brasil Uruguai 2 x 1 Brasil Uruguai 2 x 1 Brasil Brasil 1950 Final Maracanã, Rio de Janeiro Público: 173,850 Gols do Uruguai: Juan Schiaffino (66'), Alcides Ghiggia (79') Gol do Brasil: Friaca (47') Times Times Uruguai Uruguai Treinador: Juan Lopez Escalação: Roque Maspoli; Matias Gonzalez, Eusebio Tejera; Schubert Gambetta, Obdulio Varela, Victor Rodriguez Andrade; Alcides Ghiggia, Julio Perez, Oscar Miguez, Juan Schiaffino, Ruben Moran. Image 3: Sport, Football, World Cup Final, 16th July 1950, Maracana Stadium, Rio de Janeiro, Brazil 1, v Uruguay 2, The Uruguay, Back row,l-r, Obdulio Varela (captain), Juan Lopez (coach), Tejera, Vazquez (trainer), Abate (trainer), Gambetta, Gonzalez, Roque Maspoli, Andrade, Kirshberg (Masseur), Front row, l-r, Alvarez (trainer), Alcides Edgardo Ghiggia, Perez, Miguez, Juan Alberto Schiaffino, Moran and Figoli (trainer), Uruguay upset predictions of an easy victory for Brazil by winning this final match of the tournament 2-1 with goals from Juan Alberto Schiaffino and Alcides Edgardo Ghiggia, in front of an estimated attendance of 200, OOO disbelieving Brazilians at the newly built Maracana Stadium, Following this defeat the superstitous Brazilians decided to change their white shirts trimmed with blue, to the now familiar yellow and green (Photo by Bob Thomas/Popperfoto via Getty Images/Getty Images) Brasil Brasil Treinador: Flavio Costa Escalação: Barbosa; Augusto, Juvenal; Bauer, Danilo, Bigode; Friaca, Zizinho, Ademir de Menezes, Jair, Chico. Image 4: Sport, Football, World Cup Final, 16th July 1950, Maracana Stadium, Rio de Janeiro, Brazil 1, v Uruguay 2, Brazil team, left-right, Barbosa, Augusto, Danilo, Juvenal, Bauer, Ademir, Zizinho, Jair, Chico, Friaca, Bigode, The Brazil team were told before the match by the Rio State Governor that the entire Brazilian nation \"expected them to win\", a indication of their misguided overconfidence, Uruguay upset predictions of an easy victory for Brazil by winning this final match of the tournament 2-1 with goals from Juan Alberto Schiaffino and Alcides Edgardo Ghiggia, in front of an estimated attendance of 200, OOO disbelieving Brazilians at the newly built Maracana Stadium, Following this defeat the superstitous Brazilians decided to change their white shirts trimmed with blue, to the now familiar yellow and green (Photo by Bob Thomas/Popperfoto via Getty Images/Getty Images) Histórico até então Histórico até então 13 vitórias do Brasil 11 vitórias do Uruguai 6 empates Como estavam as seleções Como estavam as seleções O Brasil era favorito disparado para se sagrar campeão no recém-construído Estádio do Maracanã. A Seleção tinha conquistado a Copa América no ano anterior com um saldo de 39 gols, acumulados graças a uma média de seis por jogo, enquanto o Uruguai tinha terminado em antepenúltimo, com um saldo negativo de seis gols. Na fase final da Copa do Mundo de 1950, os brasileiros haviam tido atuações ainda mais intimidadoras. Golearam a Suécia por 7 a 1 e a Espanha por 6 a 1, enquanto os uruguaios venceram os suecos por 3 a 2 e empataram em 2 a 2 com os espanhóis. O Brasil precisava apenas de um empate para erguer a Taça Jules Rimet, mas o consenso era de que ganharia ― e sem deixar dúvidas. Tanto a imprensa quanto o público já tinham declarado o Brasil como campeão. \"Vocês, que não têm igual neste hemisfério! Vocês, a quem eu já saúdo como conquistadores [do título]!\", afirmou em seu discurso antes do jogo, dirigindo-se aos jogadores da Seleção, o prefeito do Rio de Janeiro, Ângelo Mendes de Moraes. Porém, o discurso que estava sendo dado no vestiário do Uruguai era outro. O técnico Juan López disse aos seus jogadores para adotarem uma postura defensiva. Quando ele saiu do recinto, o capitão Obdulio Varela mandou que os companheiros o ignorassem. \"O Juancito é um bom homem, mas hoje está errado\", afirmou o jogador, então com 32 anos. \"Se jogarmos defensivamente, o nosso destino não será diferente do da Espanha ou do da Suécia.\" Já Flávio Costa, o técnico brasileiro, escalou uma equipe sem alterações. Maspoli substituiu Aníbal Paz no gol do Uruguai, enquanto Morán, um jovem de 19 anos tímido e magricela, fez sua estreia na Copa do Mundo. O jogo O jogo O Brasil partiu com tudo já desde o início, em meio a um ambiente ensurdecedor. No entanto, os ataques da Seleção pararam na muralha da zaga uruguaia, j",
+          "manchete": false
+        },
+        {
+          "n": 2,
+          "titulo": "História do Estádio do Maracanã | Copa do Mundo de 1950, Maracanazo, milésimo gol de Pelé",
+          "url": "https://www.rio-de-janeiro.com/pt/maracana-stadium-tours/history",
+          "dominio": "rio-de-janeiro.com",
+          "data": "",
+          "trecho": "História do Estádio do Maracanã / Onde as lendas foram criadas Linha do tempo do Maracanã - 1948: Começa a construção do novo estádio antes de o Brasil anfitrião da Copa do Mundo da FIFA 1950. - 1950: Inaugurado oficialmente em 16 de junho. Anfitrião da final da Copa do Mundo entre Brasil e Uruguai. - 1950: Na tragédia do \"Maracanazo\", o Brasil perde para o Uruguai por 2 a 1 diante de um público recorde de 199.854 espectadores. [...] A história do Estádio do Maracanã explicada O desgosto do Maracanazo A final de 1950 tornou-se um dos momentos mais emocionantes da história do esporte. Diante do Uruguai, o Brasil precisava apenas de um empate para ganhar a Copa. Mas quando Alcides Ghiggia marcou o gol decisivo, o silêncio tomou conta de quase 200.000 torcedores. O \"Maracanazo\" se tornou uma tragédia nacional, lembrada como uma das maiores reviravoltas do futebol. Esse desgosto deu ao estád",
+          "completo": "Depois de ganhar o direito de anfitrião da Copa do Mundo da FIFA de 1950, o Brasil queria provar que podia rivalizar com as grandes nações europeias do futebol. A resposta foi o Maracanã, projetado para receber quase 200.000 espectadores, o que o torna o maior estádio do Brasil e um dos maiores já construídos. A construção começou em 1948, liderada pelos arquitetos Paulo Mendes da Rocha, Miguel Feldman e colaboradores de Oscar Niemeyer. Era um símbolo de ambição, orgulho e unidade nacional. História do Estádio do Maracanã Onde as lendas foram criadas Quando você entra no Estádio do Maracanã, você está entrando no coração do futebol brasileiro. Construído para a Copa do Mundo da FIFA de 1950, esse já foi o maior estádio do Brasil e o palco onde heróis como Pelé, Zico e Ronaldo fizeram história. Dos gritos de vitória ao desgosto que silenciou 200.000 torcedores, cada assento aqui tem uma história. Linha do tempo do Maracanã - 1948: Começa a construção do novo estádio antes de o Brasil anfitrião da Copa do Mundo da FIFA 1950. - 1950: Inaugurado oficialmente em 16 de junho. Anfitrião da final da Copa do Mundo entre Brasil e Uruguai. - 1950: Na tragédia do \"Maracanazo\", o Brasil perde para o Uruguai por 2 a 1 diante de um público recorde de 199.854 espectadores . - 1969: Pelé marca seu milésimo gol aqui pelo Santos, ligando para sempre seu legado ao Maracanã. - 1989: Anfitrião dos jogos da Copa América quando o Brasil ganha o título em casa. - 2000: Fechado para grandes reformas para atender aos padrões da FIFA e da CONMEBOL. - 2007: Reabre para os Jogos Americanos com uma capacidade reduzida. - 2014: Totalmente modernizado para a final da Copa do Mundo da FIFA entre Alemanha e Argentina. - 2016: Anfitrião das Cerimônias de Abertura e Encerramento dos Jogos Olímpicos do Rio. - 2021: Anfitrião da final da Copa América, onde a Argentina venceu o Brasil por 1 a 0. A história do Estádio do Maracanã explicada O sonho de 1950: O Brasil constrói o maior estádio do mundo O desgosto do Maracanazo A final de 1950 tornou-se um dos momentos mais emocionantes da história do esporte. Diante do Uruguai, o Brasil precisava apenas de um empate para ganhar a Copa. Mas quando Alcides Ghiggia marcou o gol decisivo, o silêncio tomou conta de quase 200.000 torcedores. O \"Maracanazo\" se tornou uma tragédia nacional, lembrada como uma das maiores reviravoltas do futebol. Esse desgosto deu ao estádio sua alma e uma história diferente de qualquer outra. Anos dourados e o milésimo gol de Pelé Durante as décadas de 1960 e 70, o Maracanã se tornou o templo do futebol brasileiro. Foi aqui que Pelé marcou seu milésimo gol na carreira em 1969, interrompendo a partida enquanto os torcedores inundavam o campo em lágrimas e comemorações. Ao longo das décadas, anfitrião de inúmeros clássicos, desde os clássicos entre Flamengo e Fluminense até as eliminatórias para a Copa do Mundo e as finais da Copa Libertadores. O declínio e o renascimento da década de 1990 Na década de 1990, o antigo Estádio do Maracanã mostrou sua idade. Problemas de segurança e estruturas ultrapassadas levaram a reduções de capacidade de quase 200.000 para cerca de 78.000 assentos. As reformas realizadas em 2000 modernizaram seus serviços, mas também mudaram sua alma. Os terraços foram substituídos por arranjos com todos os assentos, e as curvas abertas foram reestruturadas para atender às normas de segurança. A era moderna: Copas do Mundo, Olimpíadas e muito mais Para a Copa do Mundo da FIFA 2014, o Maracanã passou por uma reforma de US$ 500 milhões. Seu teto foi reconstruído, os assentos foram redesenhados e a acessibilidade melhorada. O estádio brilhou novamente ao anfitrião da final da Copa do Mundo entre Alemanha e Argentina - um retorno à glória global. Em 2016, serviu como o grande palco para as cerimônias e partidas de futebol das Olimpíadas do Rio. Hoje, o Maracanã continua sendo a casa do Flamengo e do Fluminense, ainda ecoando com cantos que sacodem seu aço e concreto. Construção e arquitetura do Estádio do Maracanã Construído entre 1948 e 1950, o Maracanã foi um feito monumental de engenharia para sua época. O projeto original apresentava uma estrutura oval com amplas rampas de concreto e terraços que permitiam que cerca de 200.000 torcedores entrassem e saíssem sem problemas. Isso refletia a escala da obsessão do Brasil por futebol. Após o ano 2000, amplas reformas deram a ele uma cobertura de aço e vidro mais leve, novos assentos e iluminação com eficiência energética. Apesar das mudanças modernas, sua curva externa e sua icônica taça aberta preservam a aura do antigo Estádio do Maracanã, que já foi testemunha dos rugidos mais altos do futebol Perguntas frequentes sobre a história do Estádio do Maracanã A construção começou em 1948, e o estádio foi inaugurado oficialmente em 16 de junho de 1950, antes da Copa do Mundo da FIFA. O antigo Estádio do Maracanã tinha capacidade para quase 200.000 espectadores, estabelecendo um recorde mundial de público de futebol dura",
+          "manchete": false
+        },
+        {
+          "n": 3,
+          "titulo": "O Maracanaço de 1950: quando o Uruguai calou o Brasil",
+          "url": "https://futsimulator.com/pt/blog/maracanazo-1950-uruguay-brasil-final-mundial",
+          "dominio": "futsimulator.com",
+          "data": "",
+          "trecho": "O Maracanaço de 1950: quando o Uruguai calou o Brasil Na tarde de 16 de julho de 1950, o futebol escreveu a sua tragédia mais célebre. O Brasil, senhor absoluto de uma Copa que parecia desenhada para a sua coroação, perdeu por 2 a 1 para o Uruguai no recém-inaugurado estádio do Maracanã, no Rio de Janeiro. Quase 200 mil almas emudeceram de repente. Aquele silêncio, tão pesado que virou lenda, tem nome próprio: o Maracanaço. O palco: um colosso recém-inaugurado O Maracanã havia sido erguido às pressas para ser o templo do triunfo brasileiro. [...] Inaugurado poucos meses antes, era o maior estádio do planeta, um anfiteatro pensado para abrigar uma multidão jamais vista no esporte. O número oficial daquele dia gira em torno de 173.850 espectadores, embora as crônicas e a memória popular elevem a cifra para perto de 200 mil pessoas, espremidas entre arquibancadas e tablados improvisados. O ",
+          "completo": "![Fut Simulator Fut SimulatorO simulador definitivo de futebol](/pt) CalendárioClubeCompetitivoBlogSupercomputadorInterativoArquivo Torneios Copa do Mundo 2026Eurocopa 2028Copa da Ásia 2027Liga dos CampeõesLiga EuropaConference LeagueChampions FemininaCopa LibertadoresCopa Sul-AmericanaMundial de ClubesConcachampionsLeagues CupFA CupCopa del ReyCoppa ItaliaDFB-PokalCoupe de FranceCarabao CupNations LeagueConcacaf Nations League Ligas Premier LeagueLa LigaSerie ABundesligaLigue 1BrasileiraoPrimeira LigaEredivisieChampionshipLaLiga 2Serie BLigue 22. BundesligaPro LeaguePremiershipSuper League 1Swiss Super LeagueAllsvenskanEliteserienSuperliga DinamarcaLeague OneLeague TwoNational LeagueA-LeagueMLSJ1 LeagueSaudi Pro LeagueLiga MXLigaPro EquadorWSLNWSLLiga FPremière Ligue Histórias O Maracanaço de 1950: quando o Uruguai calou o Brasil Em 16 de julho de 1950, o Uruguai venceu o Brasil por 2 a 1 no Maracanã e calou quase 200 mil torcedores. Reviva o Maracanaço e a final da Copa de 1950. Fut Simulator Pro11 min de leitura Na tarde de 16 de julho de 1950, o futebol escreveu a sua tragédia mais célebre. O Brasil, senhor absoluto de uma Copa que parecia desenhada para a sua coroação, perdeu por 2 a 1 para o Uruguai no recém-inaugurado estádio do Maracanã, no Rio de Janeiro. Quase 200 mil almas emudeceram de repente. Aquele silêncio, tão pesado que virou lenda, tem nome próprio: o Maracanaço. O palco: um colosso recém-inaugurado O Maracanã havia sido erguido às pressas para ser o templo do triunfo brasileiro. Inaugurado poucos meses antes, era o maior estádio do planeta, um anfiteatro pensado para abrigar uma multidão jamais vista no esporte. O número oficial daquele dia gira em torno de 173.850 espectadores, embora as crônicas e a memória popular elevem a cifra para perto de 200 mil pessoas, espremidas entre arquibancadas e tablados improvisados. O Rio inteiro se vestira de festa antecipada: a seleção da casa chegava como favorita absoluta e o país todo dava o título como certo. Uma Copa sem final: o enigma do quadrangular Ao contrário das Copas modernas, a de 1950 não foi decidida em uma final única. A fase decisiva foi um quadrangular final, uma espécie de liga de todos contra todos, disputada entre Brasil, Uruguai, Suécia e Espanha, de 9 a 16 de julho. A partida entre brasileiros e uruguaios acabou sendo a última dessa chave e, por pura aritmética, a que distribuía o título. O Brasil chegava com vantagem: bastava-lhe um empate para ser campeão, enquanto o Uruguai estava obrigado a vencer. Data: 16 de julho de 1950, estádio do Maracanã, Rio de Janeiro. Resultado: Uruguai 2, Brasil 1. Gols: Friaça (47') para o Brasil; Schiaffino (66') e Ghiggia (79') para o Uruguai. Formato: quadrangular final entre Brasil, Uruguai, Suécia e Espanha, não uma final única. Ao Brasil bastava o empate; o Uruguai precisava vencer. Brasil, campeão antes de jogar A confiança brasileira beirava a euforia. Na rodada final, o time de Flávio Costa havia atropelado a Suécia por 7 a 1 e a Espanha por 6 a 1, com um ataque deslumbrante liderado por Ademir, Zizinho e Jair. A imprensa dava o desfecho como escrito: alguns jornais chegaram a imprimir « Estes são os campeões do mundo » ao lado da foto da equipe brasileira, horas antes de a bola rolar, e falou-se até de hinos e discursos ensaiados para o novo campeão. Em meio a essa certeza coletiva, poucos repararam no caráter de um rival pequeno em população, mas descomunal em têmpera. 16 de julho de 1950: o jogo minuto a minuto O primeiro tempo terminou em 0 a 0, com o Uruguai resistindo ao vendaval ofensivo local. Apenas dois minutos após o intervalo, aos 47, Friaça empurrou a rede e desatou o rugido da multidão: o Maracanã explodiu e o título parecia selado. Mas a Celeste não se quebrou. Aos 66 minutos, Juan Alberto Schiaffino conectou um chute letal para o 1 a 1 e semeou a primeira dúvida. A sentença veio aos 79: Alcides Ghiggia avançou pela direita, surpreendeu Barbosa no primeiro pau e assinou o 2 a 1 definitivo. O Uruguai passava à frente pela primeira vez na partida quando já quase não havia tempo para reagir. Obdulio Varela, o Negro-Chefe Se um homem encarnou a epopeia uruguaia, foi o seu capitão, Obdulio Varela. Após o gol de Friaça, enquanto o estádio bramava e seus companheiros tremiam, Varela pegou a bola, caminhou devagar até o próprio gol e discutiu com o árbitro um impedimento inexistente. Ganhou minutos preciosos, esfriou o clima e, segundo a lenda, mandou os seus pararem de olhar as arquibancadas e voltarem a jogar. Sua liderança gelada transformou o pnico em estratégia. O silêncio do Maracanã Quando Ghiggia marcou, aconteceu o impensável: quase 200 mil pessoas emudeceram ao mesmo tempo. Os últimos onze minutos foram jogados em um silêncio espectral, rompido apenas pelos poucos torcedores uruguaios e pelo apito final que consumou a maior surpresa da história das Copas. Décadas depois, Ghiggia resumiria aquela cena com uma frase imortal. “Apenas três pessoas conseguiram silenciar o Ma",
+          "manchete": false
+        },
+        {
+          "n": 4,
+          "titulo": "Futebol no Uruguai: História, Títulos e a Paixão",
+          "url": "https://brasileirosnouruguai.com.br/dicas/futebol-no-uruguai-copy",
+          "dominio": "brasileirosnouruguai.com.br",
+          "data": "",
+          "trecho": "Rivalidade Brasil x Uruguai: O Maracanazo A relação entre o futebol brasileiro e uruguaio mudou para sempre em 1950. No evento conhecido como Maracanazo, o Uruguai venceu o Brasil por 2 a 1 na final da Copa do Mundo, em pleno Maracanã lotado com 200 mil pessoas. O Fantasma de 50: Esse episódio criou o mito do “Fantasma do Maracanazo”, um símbolo da resiliência uruguaia que é evocado até hoje em campanhas publicitárias e confrontos decisivos entre as duas seleções.",
+          "completo": "Ir para o conteúdo ![Brasileiros no Uruguai operadora de turismo. Pacotes e viagens de experiência.](https://brasileirosnouruguai.com.br) Passeios + Todos os Passeios + Passeios para Cruzeiro Pacotes + Pacote Montevideo + Uruguai Clássico + Uruguai Experience O Uruguai + Montevideo + Punta del Este + Colonia del Sacramento Planejador de Viagem Blog Fale Conosco R$ 0 Home › Dicas do Uruguai › Futebol no Uruguai – Copy Futebol no Uruguai: História, Títulos e a Paixão pela Celeste Agente de Viagem Uruguai Travel Designer Montevideo Punta Por Adriana Rodrigues F utebol no Uruguai é um fenômeno sociológico. Com apenas 3,4 milhões de habitantes, o país ostenta uma das salas de troféus mais cobiçadas do mundo. Da consagração do Estádio Centenário ao lendário “Maracanazo”, a história da Celeste Olímpica moldou a identidade da nação e estabeleceu o Uruguai como um gigante do esporte global. Neste guia, você entenderá por que o país é considerado o berço das Copas do Mundo e como a “Garra Charrúa” define o estilo de jogo uruguaio até hoje. Futebol no Uruguai: Do Século XIX ao Estádio Centenário Futebol no Uruguai Time Times Campeonato Copa do Mundo Fonte: Arquivo Pessoal O esporte desembarcou nas margens do Rio da Prata no final do século XIX, trazido por imigrantes britnicos. O que começou em clubes exclusivos de Montevideo logo se espalhou pelas praças, transformando-se em uma manifestação cultural nacional. O Marco de 1930 Em 1930, o Uruguai não apenas sediou a primeira Copa do Mundo da FIFA, como se tornou o seu primeiro campeão. O Estádio Centenário , construído em apenas nove meses, é hoje um Monumento Histórico do Futebol Mundial e abriga o Museu do Futebol , parada obrigatória para entender o peso dessa camisa. Os Gigantes do Futebol Uruguaio: Peñarol e Nacional Abraço histórico entre os jogadores Alcides Ghiggia (autor do gol da vitória) e Obdulio Varela (capitão da seleção uruguaia), celebrando a vitória no Maracanazo em 1950. A foto em preto e branco retrata a emoção no campo logo após o fim da partida contra o Brasil no estádio do Maracanã. A força dos clubes locais é dominada pelo “Superclássico” entre Peñarol e Nacional. Essa rivalidade é uma das mais antigas e intensas do futebol mundial. O Peñarol foi o primeiro campeão da história da Copa Libertadores (1960). Já o Nacional é reconhecido mundialmente por nunca ter sido rebaixado e por sua consistência em competições internacionais. Títulos e Conquistas: Por que o Uruguai tem 4 estrelas? Fotografia colorizada de 1928 mostrando o time de futebol do Uruguai abraçado e ajoelhado no gramado, celebrando o bicampeonato olímpico em um estádio cheio. Uma dúvida comum sobre o futebol no uruguai é o motivo das quatro estrelas no escudo. A FIFA reconhece oficialmente os títulos olímpicos de 1924 e 1928 como campeonatos mundiais, já que foram organizados pela federação antes da criação da Copa do Mundo. Copas do Mundo: 2 (1930 e 1950). Olimpíadas (Mundiais): 2 (1924 e 1928). Copa América: 15 títulos (o país é recordista ao lado da Argentina). Libertadores: 8 títulos totais de clubes uruguaios. ![Passeios no Uruguai City Tour Punta del Este Casapueblo](https://brasileirosnouruguai.com.br/passeios-no-uruguai/) Montevideo, Punta del Este, Colonia del Sacramento e Todas as Vinícolas. Confira! Reserve seus passeios no Uruguai com conforto, segurança e suporte total. Confira os passeios Rivalidade Brasil x Uruguai: O Maracanazo A relação entre o futebol brasileiro e uruguaio mudou para sempre em 1950. No evento conhecido como Maracanazo , o Uruguai venceu o Brasil por 2 a 1 na final da Copa do Mundo, em pleno Maracanã lotado com 200 mil pessoas. O Fantasma de 50: Esse episódio criou o mito do “Fantasma do Maracanazo”, um símbolo da resiliência uruguaia que é evocado até hoje em campanhas publicitárias e confrontos decisivos entre as duas seleções. Ídolos e a Garra Charrúa Jogadores da seleção uruguaia, incluindo Mathias Olivera (16) e Matías Viña (17), celebram um gol com euforia durante uma partida da CONMEBOL Copa América. A imagem mostra os atletas vestindo o uniforme oficial azul celeste em um estádio lotado, simbolizando a paixão e a vibração do futebol no Uruguai atual. O jogador uruguaio é moldado pela Garra Charrúa , um termo que remete à coragem dos indígenas charrúas. Significa nunca desistir, lutar por cada bola como se fosse a última e jogar com o coração. Principais Ídolos da História 1. Obdulio Varela: O “Capitão de 1950”, símbolo de liderança. 2. Diego Forlán: Eleito o melhor jogador da Copa de 2010. 3. Luis Suárez: O maior artilheiro da história da seleção uruguaia. 4. Edinson Cavani: Um dos maiores finalizadores da era moderna. Uruguaio no Brasil: Onde o Talento se Encontra Muitos ídolos da Celeste brilharam em gramados brasileiros, criando laços de admiração eterna: Pedro Rocha e Diego Lugano (São Paulo) Rodolfo Rodríguez (Santos) Hugo de León (Grêmio) Giorgian De Arrascaeta (Flamengo e Cruzeiro) ![Seguro Viagem para o Uruguai Montevideo Punta del Este",
+          "manchete": false
+        },
+        {
+          "n": 5,
+          "titulo": "Copa do Mundo de 1950: história, resultados e Maracanazo - Copa do Mundo de Futebol | Portal de conteúdo",
+          "url": "https://copadomundodefutebol.com/copa-do-mundo-de-1950-historia-resultados-e-maracanazo",
+          "dominio": "copadomundodefutebol.com",
+          "data": "",
+          "trecho": "Copa do Mundo de 1950: história, resultados e Maracanazo Brasil — 24 de junho a 16 de julho de 1950 Depois de 12 anos de interrupção, a Copa do Mundo voltou a ser disputada em 1950. O Brasil inaugurou o Maracanã e chegou à última rodada do torneio precisando apenas de um empate para conquistar seu primeiro título. O Uruguai, porém, venceu de virada por 2 a 1 e tornou-se bicampeão mundial. O episódio, conhecido como Maracanazo, transformou a história do futebol sul-americano. [...] Ficha técnica da Copa de 1950 Edição 4ª --- --- Sede Brasil Período 24 de junho a 16 de julho de 1950 Seleções 13 Partidas 22 Gols 88 (4,00 por partida) Campeão Uruguai Vice-campeão Brasil Terceiro lugar Suécia Quarto lugar Espanha Artilheiro Ademir de Menezes (Brasil), 9 gols Técnico campeão Juan López Jogo decisivo Uruguai 2 x 1 Brasil — Maracanã [...] Maracanazo: Uruguai 2 x 1 Brasil 16 de julho de 1950 — Es",
+          "completo": "Copa do Mundo de 1950: história, resultados e Maracanazo Reviva a Copa de 1950 no Brasil: os 22 jogos, o quadrangular final, a artilharia de Ademir e o histórico título uruguaio no Maracanã. Brasil — 24 de junho a 16 de julho de 1950 Depois de 12 anos de interrupção, a Copa do Mundo voltou a ser disputada em 1950. O Brasil inaugurou o Maracanã e chegou à última rodada do torneio precisando apenas de um empate para conquistar seu primeiro título. O Uruguai, porém, venceu de virada por 2 a 1 e tornou-se bicampeão mundial. O episódio, conhecido como Maracanazo, transformou a história do futebol sul-americano. Ficha técnica da Copa de 1950 Edição 4ª --- --- Sede Brasil Período 24 de junho a 16 de julho de 1950 Seleções 13 Partidas 22 Gols 88 (4,00 por partida) Campeão Uruguai Vice-campeão Brasil Terceiro lugar Suécia Quarto lugar Espanha Artilheiro Ademir de Menezes (Brasil), 9 gols Técnico campeão Juan López Jogo decisivo Uruguai 2 x 1 Brasil — Maracanã O retorno da Copa após a guerra Desde a edição francesa de 1938, não havia Mundial. Os torneios de 1942 e 1946 não ocorreram em meio à Segunda Guerra Mundial e suas consequências. A retomada em território brasileiro representou uma oportunidade para reconstruir o calendário internacional e demonstrar a capacidade do país de receber uma grande competição. Novas desistências alteraram a composição dos grupos. Escócia, Turquia e Índia não participaram, e a França também desistiu. Assim, a fase final reuniu 13 seleções em chaves de tamanhos diferentes. O Uruguai, campeão inaugural de 1930, voltou à disputa após duas edições ausente. As seis cidades-sede e seus estádios Cidade Estádio Destaque --- --- --- Rio de Janeiro Maracanã Abertura e decisão São Paulo Pacaembu Brasil x Suíça Belo Horizonte Independência Estados Unidos x Inglaterra Porto Alegre Eucaliptos Dois jogos do México Curitiba Durival Britto e Silva Espanha x Estados Unidos Recife Ilha do Retiro Chile x Estados Unidos O Maracanã, inaugurado em junho de 1950, foi o grande símbolo da organização. A partida que decidiu o título atraiu 173.850 espectadores segundo o registro oficial da FIFA, embora estimativas históricas mencionem cerca de 200 mil pessoas. Seleções, grupos e resultados da primeira fase Participaram cinco equipes sul-americanas (Brasil, Uruguai, Bolívia, Chile e Paraguai), seis europeias (Espanha, Inglaterra, Itália, Iugoslávia, Suécia e Suíça) e duas norte-americanas (Estados Unidos e México). Apenas o líder de cada grupo passava ao quadrangular decisivo. Grupo Seleções Classificada --- --- --- 1 Brasil, Iugoslávia, Suíça, México Brasil 2 Espanha, Inglaterra, Chile, Estados Unidos Espanha 3 Suécia, Itália, Paraguai Suécia 4 Uruguai, Bolívia Uruguai Os 16 jogos da primeira fase Data Grupo Resultado --- --- --- 24/06 1 Brasil 4 x 0 México 25/06 1 Iugoslávia 3 x 0 Suíça 25/06 2 Inglaterra 2 x 0 Chile 25/06 2 Espanha 3 x 1 Estados Unidos 25/06 3 Suécia 3 x 2 Itália 28/06 1 Brasil 2 x 2 Suíça 28/06 1 Iugoslávia 4 x 1 México 29/06 2 Estados Unidos 1 x 0 Inglaterra 29/06 2 Espanha 2 x 0 Chile 29/06 3 Paraguai 2 x 2 Suécia 01/07 1 Brasil 2 x 0 Iugoslávia 02/07 1 Suíça 2 x 1 México 02/07 2 Espanha 1 x 0 Inglaterra 02/07 2 Chile 5 x 2 Estados Unidos 02/07 3 Itália 2 x 0 Paraguai 02/07 4 Uruguai 8 x 0 Bolívia A surpresa em Belo Horizonte Em sua estreia em Copas, a Inglaterra era considerada candidata ao título. Mas, em 29 de junho, os Estados Unidos venceram por 1 a 0 no Independência, graças ao gol de Joe Gaetjens. O resultado contribuiu para a eliminação inglesa. A Espanha, única invicta com três vitórias nessa primeira fase, classificou-se pelo grupo. Outro aspecto marcante foi a desigualdade no número de jogos: Brasil e Espanha disputaram três partidas para se classificar, a Suécia jogou duas, e o Uruguai precisou de apenas uma diante da Bolívia. Essa diferença é importante ao comparar os números acumulados das equipes. O quadrangular final: por que não houve final convencional? O campeão foi definido por uma segunda fase de grupos. Brasil, Uruguai, Suécia e Espanha enfrentaram-se em turno único. Cada vitória valia dois pontos e cada empate, um. Não existiram oitavas, quartas, semifinais ou uma disputa isolada pelo terceiro lugar. Data Cidade Resultado --- --- --- 09/07 Rio de Janeiro Brasil 7 x 1 Suécia 09/07 São Paulo Uruguai 2 x 2 Espanha 13/07 Rio de Janeiro Brasil 6 x 1 Espanha 13/07 São Paulo Uruguai 3 x 2 Suécia 16/07 São Paulo Suécia 3 x 1 Espanha 16/07 Rio de Janeiro Uruguai 2 x 1 Brasil Classificação antes da última rodada Seleção Pontos Gols pró Gols contra --- --- --- --- Brasil 4 13 2 Uruguai 3 5 4 Espanha 1 3 8 Suécia 0 3 10 Com um empate, o Brasil chegaria a cinco pontos e o Uruguai a quatro. Com uma vitória uruguaia, os visitantes chegariam a cinco e o Brasil permaneceria com quatro. Portanto, o jogo no Maracanã tornou-se uma decisão de fato, embora integrasse uma fase de pontos corridos. Classificação definitiva do quadrangular Posição Seleção Pontos Gols pró Gols contra --- --- -",
+          "manchete": false
+        }
+      ],
+      "n": 1
+    },
+    {
+      "manchete": "O que foi o Maracanazo?",
+      "veiculo": "fifa.com",
+      "link": "https://www.fifa.com/pt/articles/uruguai-brasil-1950-maracanazo",
+      "assunto": "Maracanazo 1950 história Uruguai Brasil",
+      "editoria": "copas",
+      "nota": 10,
+      "violencia": false,
+      "checagem": {
+        "afirmacoes": [
+          {
+            "texto": "O Maracanazo foi a partida final da Copa do Mundo de 1950 disputada entre Brasil e Uruguai no Estádio do Maracanã, na qual a seleção uruguaia venceu por 2 a 1 e conquistou o título mundial.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2,
+              3,
+              4,
+              5
+            ],
+            "independentes": 5,
+            "oficial": true,
+            "veiculos": [
+              "fifa.com",
+              "rio-de-janeiro.com",
+              "futsimulator.com",
+              "brasileirosnouruguai.com.br",
+              "copadomundodefutebol.com"
+            ],
+            "reconhecidos": 0
+          },
+          {
+            "texto": "A competição não teve uma final única tradicional, mas sim um quadrangular final em turno único envolvendo Brasil, Uruguai, Suécia e Espanha.",
+            "status": "FONTE ÚNICA",
+            "fontes": [
+              3,
+              5
+            ],
+            "independentes": 2,
+            "oficial": false,
+            "veiculos": [
+              "futsimulator.com",
+              "copadomundodefutebol.com"
+            ],
+            "reconhecidos": 0
+          },
+          {
+            "texto": "O Brasil precisava apenas de um empate na última partida para conquistar o título, enquanto o Uruguai era obrigado a vencer.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              3,
+              5
+            ],
+            "independentes": 3,
+            "oficial": true,
+            "veiculos": [
+              "fifa.com",
+              "futsimulator.com",
+              "copadomundodefutebol.com"
+            ],
+            "reconhecidos": 0
+          },
+          {
+            "texto": "Friaça marcou o gol brasileiro aos 47 minutos, abrindo o placar para a seleção da casa.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              3
+            ],
+            "independentes": 2,
+            "oficial": true,
+            "veiculos": [
+              "fifa.com",
+              "futsimulator.com"
+            ],
+            "reconhecidos": 0
+          },
+          {
+            "texto": "Juan Alberto Schiaffino empatou a partida para o Uruguai aos 66 minutos de jogo.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              3
+            ],
+            "independentes": 2,
+            "oficial": true,
+            "veiculos": [
+              "fifa.com",
+              "futsimulator.com"
+            ],
+            "reconhecidos": 0
+          },
+          {
+            "texto": "Alcides Ghiggia marcou o gol da virada e da vitória uruguaia aos 79 minutos.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              3
+            ],
+            "independentes": 2,
+            "oficial": true,
+            "veiculos": [
+              "fifa.com",
+              "futsimulator.com"
+            ],
+            "reconhecidos": 0
+          },
+          {
+            "texto": "O público presente no Maracanã no dia da partida é estimado em cerca de 200 mil pessoas, com o registro oficial da FIFA apontando 173.850 espectadores.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2,
+              3,
+              5
+            ],
+            "independentes": 4,
+            "oficial": true,
+            "veiculos": [
+              "fifa.com",
+              "rio-de-janeiro.com",
+              "futsimulator.com",
+              "copadomundodefutebol.com"
+            ],
+            "reconhecidos": 0
+          }
+        ],
+        "fato_central": "O Maracanazo foi a final da Copa do Mundo de 1950 em que a seleção do Uruguai venceu o Brasil por 2 a 1 no Estádio do Maracanã, revertendo a vantagem do empate e conquistando o título mundial diante de quase 200 mil torcedores.",
+        "ressalvas": "As estimativas exatas de público variam entre o boletim oficial da FIFA e as crônicas da época.",
+        "lados": "",
+        "data_do_fato": "16/07/1950",
+        "veredito": "PASSA",
+        "motivo": "O tema trata de um evento histórico consolidado e perfeitamente respaldado pelas matérias.",
+        "ajustes": [
+          "rebaixei \"A competição não teve uma final única tradicional,…\" (só 0 veículo reconhecido entre futsimulator.com, copadomundodefutebol.com)"
+        ]
+      },
+      "fontes": [
+        {
+          "n": 1,
+          "titulo": "História da Copa do Mundo: Maracanaço em 1950",
+          "url": "https://www.fifa.com/pt/articles/uruguai-brasil-1950-maracanazo",
+          "dominio": "fifa.com",
+          "data": "",
+          "trecho": "Uruguai impõe 'Maracanazo' ao Brasil Histórico até entãoHistórico até então 13 vitórias do Brasil 11 vitórias do Uruguai 6 empates Como estavam as seleçõesComo estavam as seleções O Brasil era favorito disparado para se sagrar campeão no recém-construído Estádio do Maracanã. A Seleção tinha conquistado a Copa América no ano anterior com um saldo de 39 gols, acumulados graças a uma média de seis por jogo, enquanto o Uruguai tinha terminado em antepenúltimo, com um saldo negativo de seis gols. [...] O jogoO jogo O Brasil partiu com tudo já desde o início, em meio a um ambiente ensurdecedor. No entanto, os ataques da Seleção pararam na muralha da zaga uruguaia, já que Tejera e Varela eram insuperáveis. Pouco depois do começo do segundo tempo, o Maracanã foi à loucura quando Friaça abriu o placar para o Brasil. Image 5: Sport, Football, World Cup Final, 16th July 1950, Maracana Stadium, Rio ",
+          "completo": "História da Copa do Mundo: Maracanaço em 1950 Saltar para o conteúdo principal FIFA Rewards FIFA+ FIFA Store FIFA Collect Português ![Image 1: FIFA](https://www.fifa.com/pt) Torneios e Eventos Jogos e Estatísticas Notícias Rankings Ingressos e Hospitalidade Jogue Inside FIFA Mais Torneios e Eventos Jogos e Estatísticas Notícias Rankings Ingressos e Hospitalidade Mais Volte Uruguai impõe 'Maracanazo' ao Brasil Publicado 17 jan 2025 partilhar Relembre a épica final da Copa do Mundo da FIFA 1950™, conhecida como Maracanazo (ou Maracanaço) e disputada entre Brasil e Uruguai. Image 2: Jogadores do Uruguai durante um treinamento no Brasil Uruguai 2 x 1 Brasil Uruguai 2 x 1 Brasil Brasil 1950 Final Maracanã, Rio de Janeiro Público: 173,850 Gols do Uruguai: Juan Schiaffino (66'), Alcides Ghiggia (79') Gol do Brasil: Friaca (47') Times Times Uruguai Uruguai Treinador: Juan Lopez Escalação: Roque Maspoli; Matias Gonzalez, Eusebio Tejera; Schubert Gambetta, Obdulio Varela, Victor Rodriguez Andrade; Alcides Ghiggia, Julio Perez, Oscar Miguez, Juan Schiaffino, Ruben Moran. Image 3: Sport, Football, World Cup Final, 16th July 1950, Maracana Stadium, Rio de Janeiro, Brazil 1, v Uruguay 2, The Uruguay, Back row,l-r, Obdulio Varela (captain), Juan Lopez (coach), Tejera, Vazquez (trainer), Abate (trainer), Gambetta, Gonzalez, Roque Maspoli, Andrade, Kirshberg (Masseur), Front row, l-r, Alvarez (trainer), Alcides Edgardo Ghiggia, Perez, Miguez, Juan Alberto Schiaffino, Moran and Figoli (trainer), Uruguay upset predictions of an easy victory for Brazil by winning this final match of the tournament 2-1 with goals from Juan Alberto Schiaffino and Alcides Edgardo Ghiggia, in front of an estimated attendance of 200, OOO disbelieving Brazilians at the newly built Maracana Stadium, Following this defeat the superstitous Brazilians decided to change their white shirts trimmed with blue, to the now familiar yellow and green (Photo by Bob Thomas/Popperfoto via Getty Images/Getty Images) Brasil Brasil Treinador: Flavio Costa Escalação: Barbosa; Augusto, Juvenal; Bauer, Danilo, Bigode; Friaca, Zizinho, Ademir de Menezes, Jair, Chico. Image 4: Sport, Football, World Cup Final, 16th July 1950, Maracana Stadium, Rio de Janeiro, Brazil 1, v Uruguay 2, Brazil team, left-right, Barbosa, Augusto, Danilo, Juvenal, Bauer, Ademir, Zizinho, Jair, Chico, Friaca, Bigode, The Brazil team were told before the match by the Rio State Governor that the entire Brazilian nation \"expected them to win\", a indication of their misguided overconfidence, Uruguay upset predictions of an easy victory for Brazil by winning this final match of the tournament 2-1 with goals from Juan Alberto Schiaffino and Alcides Edgardo Ghiggia, in front of an estimated attendance of 200, OOO disbelieving Brazilians at the newly built Maracana Stadium, Following this defeat the superstitous Brazilians decided to change their white shirts trimmed with blue, to the now familiar yellow and green (Photo by Bob Thomas/Popperfoto via Getty Images/Getty Images) Histórico até então Histórico até então 13 vitórias do Brasil 11 vitórias do Uruguai 6 empates Como estavam as seleções Como estavam as seleções O Brasil era favorito disparado para se sagrar campeão no recém-construído Estádio do Maracanã. A Seleção tinha conquistado a Copa América no ano anterior com um saldo de 39 gols, acumulados graças a uma média de seis por jogo, enquanto o Uruguai tinha terminado em antepenúltimo, com um saldo negativo de seis gols. Na fase final da Copa do Mundo de 1950, os brasileiros haviam tido atuações ainda mais intimidadoras. Golearam a Suécia por 7 a 1 e a Espanha por 6 a 1, enquanto os uruguaios venceram os suecos por 3 a 2 e empataram em 2 a 2 com os espanhóis. O Brasil precisava apenas de um empate para erguer a Taça Jules Rimet, mas o consenso era de que ganharia ― e sem deixar dúvidas. Tanto a imprensa quanto o público já tinham declarado o Brasil como campeão. \"Vocês, que não têm igual neste hemisfério! Vocês, a quem eu já saúdo como conquistadores [do título]!\", afirmou em seu discurso antes do jogo, dirigindo-se aos jogadores da Seleção, o prefeito do Rio de Janeiro, Ângelo Mendes de Moraes. Porém, o discurso que estava sendo dado no vestiário do Uruguai era outro. O técnico Juan López disse aos seus jogadores para adotarem uma postura defensiva. Quando ele saiu do recinto, o capitão Obdulio Varela mandou que os companheiros o ignorassem. \"O Juancito é um bom homem, mas hoje está errado\", afirmou o jogador, então com 32 anos. \"Se jogarmos defensivamente, o nosso destino não será diferente do da Espanha ou do da Suécia.\" Já Flávio Costa, o técnico brasileiro, escalou uma equipe sem alterações. Maspoli substituiu Aníbal Paz no gol do Uruguai, enquanto Morán, um jovem de 19 anos tímido e magricela, fez sua estreia na Copa do Mundo. O jogo O jogo O Brasil partiu com tudo já desde o início, em meio a um ambiente ensurdecedor. No entanto, os ataques da Seleção pararam na muralha da zaga uruguaia, j",
+          "manchete": false
+        },
+        {
+          "n": 2,
+          "titulo": "História do Estádio do Maracanã | Copa do Mundo de 1950, Maracanazo, milésimo gol de Pelé",
+          "url": "https://www.rio-de-janeiro.com/pt/maracana-stadium-tours/history",
+          "dominio": "rio-de-janeiro.com",
+          "data": "",
+          "trecho": "História do Estádio do Maracanã / Onde as lendas foram criadas Linha do tempo do Maracanã - 1948: Começa a construção do novo estádio antes de o Brasil anfitrião da Copa do Mundo da FIFA 1950. - 1950: Inaugurado oficialmente em 16 de junho. Anfitrião da final da Copa do Mundo entre Brasil e Uruguai. - 1950: Na tragédia do \"Maracanazo\", o Brasil perde para o Uruguai por 2 a 1 diante de um público recorde de 199.854 espectadores. [...] A história do Estádio do Maracanã explicada O desgosto do Maracanazo A final de 1950 tornou-se um dos momentos mais emocionantes da história do esporte. Diante do Uruguai, o Brasil precisava apenas de um empate para ganhar a Copa. Mas quando Alcides Ghiggia marcou o gol decisivo, o silêncio tomou conta de quase 200.000 torcedores. O \"Maracanazo\" se tornou uma tragédia nacional, lembrada como uma das maiores reviravoltas do futebol. Esse desgosto deu ao estád",
+          "completo": "Depois de ganhar o direito de anfitrião da Copa do Mundo da FIFA de 1950, o Brasil queria provar que podia rivalizar com as grandes nações europeias do futebol. A resposta foi o Maracanã, projetado para receber quase 200.000 espectadores, o que o torna o maior estádio do Brasil e um dos maiores já construídos. A construção começou em 1948, liderada pelos arquitetos Paulo Mendes da Rocha, Miguel Feldman e colaboradores de Oscar Niemeyer. Era um símbolo de ambição, orgulho e unidade nacional. História do Estádio do Maracanã Onde as lendas foram criadas Quando você entra no Estádio do Maracanã, você está entrando no coração do futebol brasileiro. Construído para a Copa do Mundo da FIFA de 1950, esse já foi o maior estádio do Brasil e o palco onde heróis como Pelé, Zico e Ronaldo fizeram história. Dos gritos de vitória ao desgosto que silenciou 200.000 torcedores, cada assento aqui tem uma história. Linha do tempo do Maracanã - 1948: Começa a construção do novo estádio antes de o Brasil anfitrião da Copa do Mundo da FIFA 1950. - 1950: Inaugurado oficialmente em 16 de junho. Anfitrião da final da Copa do Mundo entre Brasil e Uruguai. - 1950: Na tragédia do \"Maracanazo\", o Brasil perde para o Uruguai por 2 a 1 diante de um público recorde de 199.854 espectadores . - 1969: Pelé marca seu milésimo gol aqui pelo Santos, ligando para sempre seu legado ao Maracanã. - 1989: Anfitrião dos jogos da Copa América quando o Brasil ganha o título em casa. - 2000: Fechado para grandes reformas para atender aos padrões da FIFA e da CONMEBOL. - 2007: Reabre para os Jogos Americanos com uma capacidade reduzida. - 2014: Totalmente modernizado para a final da Copa do Mundo da FIFA entre Alemanha e Argentina. - 2016: Anfitrião das Cerimônias de Abertura e Encerramento dos Jogos Olímpicos do Rio. - 2021: Anfitrião da final da Copa América, onde a Argentina venceu o Brasil por 1 a 0. A história do Estádio do Maracanã explicada O sonho de 1950: O Brasil constrói o maior estádio do mundo O desgosto do Maracanazo A final de 1950 tornou-se um dos momentos mais emocionantes da história do esporte. Diante do Uruguai, o Brasil precisava apenas de um empate para ganhar a Copa. Mas quando Alcides Ghiggia marcou o gol decisivo, o silêncio tomou conta de quase 200.000 torcedores. O \"Maracanazo\" se tornou uma tragédia nacional, lembrada como uma das maiores reviravoltas do futebol. Esse desgosto deu ao estádio sua alma e uma história diferente de qualquer outra. Anos dourados e o milésimo gol de Pelé Durante as décadas de 1960 e 70, o Maracanã se tornou o templo do futebol brasileiro. Foi aqui que Pelé marcou seu milésimo gol na carreira em 1969, interrompendo a partida enquanto os torcedores inundavam o campo em lágrimas e comemorações. Ao longo das décadas, anfitrião de inúmeros clássicos, desde os clássicos entre Flamengo e Fluminense até as eliminatórias para a Copa do Mundo e as finais da Copa Libertadores. O declínio e o renascimento da década de 1990 Na década de 1990, o antigo Estádio do Maracanã mostrou sua idade. Problemas de segurança e estruturas ultrapassadas levaram a reduções de capacidade de quase 200.000 para cerca de 78.000 assentos. As reformas realizadas em 2000 modernizaram seus serviços, mas também mudaram sua alma. Os terraços foram substituídos por arranjos com todos os assentos, e as curvas abertas foram reestruturadas para atender às normas de segurança. A era moderna: Copas do Mundo, Olimpíadas e muito mais Para a Copa do Mundo da FIFA 2014, o Maracanã passou por uma reforma de US$ 500 milhões. Seu teto foi reconstruído, os assentos foram redesenhados e a acessibilidade melhorada. O estádio brilhou novamente ao anfitrião da final da Copa do Mundo entre Alemanha e Argentina - um retorno à glória global. Em 2016, serviu como o grande palco para as cerimônias e partidas de futebol das Olimpíadas do Rio. Hoje, o Maracanã continua sendo a casa do Flamengo e do Fluminense, ainda ecoando com cantos que sacodem seu aço e concreto. Construção e arquitetura do Estádio do Maracanã Construído entre 1948 e 1950, o Maracanã foi um feito monumental de engenharia para sua época. O projeto original apresentava uma estrutura oval com amplas rampas de concreto e terraços que permitiam que cerca de 200.000 torcedores entrassem e saíssem sem problemas. Isso refletia a escala da obsessão do Brasil por futebol. Após o ano 2000, amplas reformas deram a ele uma cobertura de aço e vidro mais leve, novos assentos e iluminação com eficiência energética. Apesar das mudanças modernas, sua curva externa e sua icônica taça aberta preservam a aura do antigo Estádio do Maracanã, que já foi testemunha dos rugidos mais altos do futebol Perguntas frequentes sobre a história do Estádio do Maracanã A construção começou em 1948, e o estádio foi inaugurado oficialmente em 16 de junho de 1950, antes da Copa do Mundo da FIFA. O antigo Estádio do Maracanã tinha capacidade para quase 200.000 espectadores, estabelecendo um recorde mundial de público de futebol dura",
+          "manchete": false
+        },
+        {
+          "n": 3,
+          "titulo": "O Maracanaço de 1950: quando o Uruguai calou o Brasil",
+          "url": "https://futsimulator.com/pt/blog/maracanazo-1950-uruguay-brasil-final-mundial",
+          "dominio": "futsimulator.com",
+          "data": "",
+          "trecho": "O Maracanaço de 1950: quando o Uruguai calou o Brasil Na tarde de 16 de julho de 1950, o futebol escreveu a sua tragédia mais célebre. O Brasil, senhor absoluto de uma Copa que parecia desenhada para a sua coroação, perdeu por 2 a 1 para o Uruguai no recém-inaugurado estádio do Maracanã, no Rio de Janeiro. Quase 200 mil almas emudeceram de repente. Aquele silêncio, tão pesado que virou lenda, tem nome próprio: o Maracanaço. O palco: um colosso recém-inaugurado O Maracanã havia sido erguido às pressas para ser o templo do triunfo brasileiro. [...] Inaugurado poucos meses antes, era o maior estádio do planeta, um anfiteatro pensado para abrigar uma multidão jamais vista no esporte. O número oficial daquele dia gira em torno de 173.850 espectadores, embora as crônicas e a memória popular elevem a cifra para perto de 200 mil pessoas, espremidas entre arquibancadas e tablados improvisados. O ",
+          "completo": "![Fut Simulator Fut SimulatorO simulador definitivo de futebol](/pt) CalendárioClubeCompetitivoBlogSupercomputadorInterativoArquivo Torneios Copa do Mundo 2026Eurocopa 2028Copa da Ásia 2027Liga dos CampeõesLiga EuropaConference LeagueChampions FemininaCopa LibertadoresCopa Sul-AmericanaMundial de ClubesConcachampionsLeagues CupFA CupCopa del ReyCoppa ItaliaDFB-PokalCoupe de FranceCarabao CupNations LeagueConcacaf Nations League Ligas Premier LeagueLa LigaSerie ABundesligaLigue 1BrasileiraoPrimeira LigaEredivisieChampionshipLaLiga 2Serie BLigue 22. BundesligaPro LeaguePremiershipSuper League 1Swiss Super LeagueAllsvenskanEliteserienSuperliga DinamarcaLeague OneLeague TwoNational LeagueA-LeagueMLSJ1 LeagueSaudi Pro LeagueLiga MXLigaPro EquadorWSLNWSLLiga FPremière Ligue Histórias O Maracanaço de 1950: quando o Uruguai calou o Brasil Em 16 de julho de 1950, o Uruguai venceu o Brasil por 2 a 1 no Maracanã e calou quase 200 mil torcedores. Reviva o Maracanaço e a final da Copa de 1950. Fut Simulator Pro11 min de leitura Na tarde de 16 de julho de 1950, o futebol escreveu a sua tragédia mais célebre. O Brasil, senhor absoluto de uma Copa que parecia desenhada para a sua coroação, perdeu por 2 a 1 para o Uruguai no recém-inaugurado estádio do Maracanã, no Rio de Janeiro. Quase 200 mil almas emudeceram de repente. Aquele silêncio, tão pesado que virou lenda, tem nome próprio: o Maracanaço. O palco: um colosso recém-inaugurado O Maracanã havia sido erguido às pressas para ser o templo do triunfo brasileiro. Inaugurado poucos meses antes, era o maior estádio do planeta, um anfiteatro pensado para abrigar uma multidão jamais vista no esporte. O número oficial daquele dia gira em torno de 173.850 espectadores, embora as crônicas e a memória popular elevem a cifra para perto de 200 mil pessoas, espremidas entre arquibancadas e tablados improvisados. O Rio inteiro se vestira de festa antecipada: a seleção da casa chegava como favorita absoluta e o país todo dava o título como certo. Uma Copa sem final: o enigma do quadrangular Ao contrário das Copas modernas, a de 1950 não foi decidida em uma final única. A fase decisiva foi um quadrangular final, uma espécie de liga de todos contra todos, disputada entre Brasil, Uruguai, Suécia e Espanha, de 9 a 16 de julho. A partida entre brasileiros e uruguaios acabou sendo a última dessa chave e, por pura aritmética, a que distribuía o título. O Brasil chegava com vantagem: bastava-lhe um empate para ser campeão, enquanto o Uruguai estava obrigado a vencer. Data: 16 de julho de 1950, estádio do Maracanã, Rio de Janeiro. Resultado: Uruguai 2, Brasil 1. Gols: Friaça (47') para o Brasil; Schiaffino (66') e Ghiggia (79') para o Uruguai. Formato: quadrangular final entre Brasil, Uruguai, Suécia e Espanha, não uma final única. Ao Brasil bastava o empate; o Uruguai precisava vencer. Brasil, campeão antes de jogar A confiança brasileira beirava a euforia. Na rodada final, o time de Flávio Costa havia atropelado a Suécia por 7 a 1 e a Espanha por 6 a 1, com um ataque deslumbrante liderado por Ademir, Zizinho e Jair. A imprensa dava o desfecho como escrito: alguns jornais chegaram a imprimir « Estes são os campeões do mundo » ao lado da foto da equipe brasileira, horas antes de a bola rolar, e falou-se até de hinos e discursos ensaiados para o novo campeão. Em meio a essa certeza coletiva, poucos repararam no caráter de um rival pequeno em população, mas descomunal em têmpera. 16 de julho de 1950: o jogo minuto a minuto O primeiro tempo terminou em 0 a 0, com o Uruguai resistindo ao vendaval ofensivo local. Apenas dois minutos após o intervalo, aos 47, Friaça empurrou a rede e desatou o rugido da multidão: o Maracanã explodiu e o título parecia selado. Mas a Celeste não se quebrou. Aos 66 minutos, Juan Alberto Schiaffino conectou um chute letal para o 1 a 1 e semeou a primeira dúvida. A sentença veio aos 79: Alcides Ghiggia avançou pela direita, surpreendeu Barbosa no primeiro pau e assinou o 2 a 1 definitivo. O Uruguai passava à frente pela primeira vez na partida quando já quase não havia tempo para reagir. Obdulio Varela, o Negro-Chefe Se um homem encarnou a epopeia uruguaia, foi o seu capitão, Obdulio Varela. Após o gol de Friaça, enquanto o estádio bramava e seus companheiros tremiam, Varela pegou a bola, caminhou devagar até o próprio gol e discutiu com o árbitro um impedimento inexistente. Ganhou minutos preciosos, esfriou o clima e, segundo a lenda, mandou os seus pararem de olhar as arquibancadas e voltarem a jogar. Sua liderança gelada transformou o pnico em estratégia. O silêncio do Maracanã Quando Ghiggia marcou, aconteceu o impensável: quase 200 mil pessoas emudeceram ao mesmo tempo. Os últimos onze minutos foram jogados em um silêncio espectral, rompido apenas pelos poucos torcedores uruguaios e pelo apito final que consumou a maior surpresa da história das Copas. Décadas depois, Ghiggia resumiria aquela cena com uma frase imortal. “Apenas três pessoas conseguiram silenciar o Ma",
+          "manchete": false
+        },
+        {
+          "n": 4,
+          "titulo": "Futebol no Uruguai: História, Títulos e a Paixão",
+          "url": "https://brasileirosnouruguai.com.br/dicas/futebol-no-uruguai-copy",
+          "dominio": "brasileirosnouruguai.com.br",
+          "data": "",
+          "trecho": "Rivalidade Brasil x Uruguai: O Maracanazo A relação entre o futebol brasileiro e uruguaio mudou para sempre em 1950. No evento conhecido como Maracanazo, o Uruguai venceu o Brasil por 2 a 1 na final da Copa do Mundo, em pleno Maracanã lotado com 200 mil pessoas. O Fantasma de 50: Esse episódio criou o mito do “Fantasma do Maracanazo”, um símbolo da resiliência uruguaia que é evocado até hoje em campanhas publicitárias e confrontos decisivos entre as duas seleções.",
+          "completo": "Ir para o conteúdo ![Brasileiros no Uruguai operadora de turismo. Pacotes e viagens de experiência.](https://brasileirosnouruguai.com.br) Passeios + Todos os Passeios + Passeios para Cruzeiro Pacotes + Pacote Montevideo + Uruguai Clássico + Uruguai Experience O Uruguai + Montevideo + Punta del Este + Colonia del Sacramento Planejador de Viagem Blog Fale Conosco R$ 0 Home › Dicas do Uruguai › Futebol no Uruguai – Copy Futebol no Uruguai: História, Títulos e a Paixão pela Celeste Agente de Viagem Uruguai Travel Designer Montevideo Punta Por Adriana Rodrigues F utebol no Uruguai é um fenômeno sociológico. Com apenas 3,4 milhões de habitantes, o país ostenta uma das salas de troféus mais cobiçadas do mundo. Da consagração do Estádio Centenário ao lendário “Maracanazo”, a história da Celeste Olímpica moldou a identidade da nação e estabeleceu o Uruguai como um gigante do esporte global. Neste guia, você entenderá por que o país é considerado o berço das Copas do Mundo e como a “Garra Charrúa” define o estilo de jogo uruguaio até hoje. Futebol no Uruguai: Do Século XIX ao Estádio Centenário Futebol no Uruguai Time Times Campeonato Copa do Mundo Fonte: Arquivo Pessoal O esporte desembarcou nas margens do Rio da Prata no final do século XIX, trazido por imigrantes britnicos. O que começou em clubes exclusivos de Montevideo logo se espalhou pelas praças, transformando-se em uma manifestação cultural nacional. O Marco de 1930 Em 1930, o Uruguai não apenas sediou a primeira Copa do Mundo da FIFA, como se tornou o seu primeiro campeão. O Estádio Centenário , construído em apenas nove meses, é hoje um Monumento Histórico do Futebol Mundial e abriga o Museu do Futebol , parada obrigatória para entender o peso dessa camisa. Os Gigantes do Futebol Uruguaio: Peñarol e Nacional Abraço histórico entre os jogadores Alcides Ghiggia (autor do gol da vitória) e Obdulio Varela (capitão da seleção uruguaia), celebrando a vitória no Maracanazo em 1950. A foto em preto e branco retrata a emoção no campo logo após o fim da partida contra o Brasil no estádio do Maracanã. A força dos clubes locais é dominada pelo “Superclássico” entre Peñarol e Nacional. Essa rivalidade é uma das mais antigas e intensas do futebol mundial. O Peñarol foi o primeiro campeão da história da Copa Libertadores (1960). Já o Nacional é reconhecido mundialmente por nunca ter sido rebaixado e por sua consistência em competições internacionais. Títulos e Conquistas: Por que o Uruguai tem 4 estrelas? Fotografia colorizada de 1928 mostrando o time de futebol do Uruguai abraçado e ajoelhado no gramado, celebrando o bicampeonato olímpico em um estádio cheio. Uma dúvida comum sobre o futebol no uruguai é o motivo das quatro estrelas no escudo. A FIFA reconhece oficialmente os títulos olímpicos de 1924 e 1928 como campeonatos mundiais, já que foram organizados pela federação antes da criação da Copa do Mundo. Copas do Mundo: 2 (1930 e 1950). Olimpíadas (Mundiais): 2 (1924 e 1928). Copa América: 15 títulos (o país é recordista ao lado da Argentina). Libertadores: 8 títulos totais de clubes uruguaios. ![Passeios no Uruguai City Tour Punta del Este Casapueblo](https://brasileirosnouruguai.com.br/passeios-no-uruguai/) Montevideo, Punta del Este, Colonia del Sacramento e Todas as Vinícolas. Confira! Reserve seus passeios no Uruguai com conforto, segurança e suporte total. Confira os passeios Rivalidade Brasil x Uruguai: O Maracanazo A relação entre o futebol brasileiro e uruguaio mudou para sempre em 1950. No evento conhecido como Maracanazo , o Uruguai venceu o Brasil por 2 a 1 na final da Copa do Mundo, em pleno Maracanã lotado com 200 mil pessoas. O Fantasma de 50: Esse episódio criou o mito do “Fantasma do Maracanazo”, um símbolo da resiliência uruguaia que é evocado até hoje em campanhas publicitárias e confrontos decisivos entre as duas seleções. Ídolos e a Garra Charrúa Jogadores da seleção uruguaia, incluindo Mathias Olivera (16) e Matías Viña (17), celebram um gol com euforia durante uma partida da CONMEBOL Copa América. A imagem mostra os atletas vestindo o uniforme oficial azul celeste em um estádio lotado, simbolizando a paixão e a vibração do futebol no Uruguai atual. O jogador uruguaio é moldado pela Garra Charrúa , um termo que remete à coragem dos indígenas charrúas. Significa nunca desistir, lutar por cada bola como se fosse a última e jogar com o coração. Principais Ídolos da História 1. Obdulio Varela: O “Capitão de 1950”, símbolo de liderança. 2. Diego Forlán: Eleito o melhor jogador da Copa de 2010. 3. Luis Suárez: O maior artilheiro da história da seleção uruguaia. 4. Edinson Cavani: Um dos maiores finalizadores da era moderna. Uruguaio no Brasil: Onde o Talento se Encontra Muitos ídolos da Celeste brilharam em gramados brasileiros, criando laços de admiração eterna: Pedro Rocha e Diego Lugano (São Paulo) Rodolfo Rodríguez (Santos) Hugo de León (Grêmio) Giorgian De Arrascaeta (Flamengo e Cruzeiro) ![Seguro Viagem para o Uruguai Montevideo Punta del Este",
+          "manchete": false
+        },
+        {
+          "n": 5,
+          "titulo": "Copa do Mundo de 1950: história, resultados e Maracanazo - Copa do Mundo de Futebol | Portal de conteúdo",
+          "url": "https://copadomundodefutebol.com/copa-do-mundo-de-1950-historia-resultados-e-maracanazo",
+          "dominio": "copadomundodefutebol.com",
+          "data": "",
+          "trecho": "Copa do Mundo de 1950: história, resultados e Maracanazo Brasil — 24 de junho a 16 de julho de 1950 Depois de 12 anos de interrupção, a Copa do Mundo voltou a ser disputada em 1950. O Brasil inaugurou o Maracanã e chegou à última rodada do torneio precisando apenas de um empate para conquistar seu primeiro título. O Uruguai, porém, venceu de virada por 2 a 1 e tornou-se bicampeão mundial. O episódio, conhecido como Maracanazo, transformou a história do futebol sul-americano. [...] Ficha técnica da Copa de 1950 Edição 4ª --- --- Sede Brasil Período 24 de junho a 16 de julho de 1950 Seleções 13 Partidas 22 Gols 88 (4,00 por partida) Campeão Uruguai Vice-campeão Brasil Terceiro lugar Suécia Quarto lugar Espanha Artilheiro Ademir de Menezes (Brasil), 9 gols Técnico campeão Juan López Jogo decisivo Uruguai 2 x 1 Brasil — Maracanã [...] Maracanazo: Uruguai 2 x 1 Brasil 16 de julho de 1950 — Es",
+          "completo": "Copa do Mundo de 1950: história, resultados e Maracanazo Reviva a Copa de 1950 no Brasil: os 22 jogos, o quadrangular final, a artilharia de Ademir e o histórico título uruguaio no Maracanã. Brasil — 24 de junho a 16 de julho de 1950 Depois de 12 anos de interrupção, a Copa do Mundo voltou a ser disputada em 1950. O Brasil inaugurou o Maracanã e chegou à última rodada do torneio precisando apenas de um empate para conquistar seu primeiro título. O Uruguai, porém, venceu de virada por 2 a 1 e tornou-se bicampeão mundial. O episódio, conhecido como Maracanazo, transformou a história do futebol sul-americano. Ficha técnica da Copa de 1950 Edição 4ª --- --- Sede Brasil Período 24 de junho a 16 de julho de 1950 Seleções 13 Partidas 22 Gols 88 (4,00 por partida) Campeão Uruguai Vice-campeão Brasil Terceiro lugar Suécia Quarto lugar Espanha Artilheiro Ademir de Menezes (Brasil), 9 gols Técnico campeão Juan López Jogo decisivo Uruguai 2 x 1 Brasil — Maracanã O retorno da Copa após a guerra Desde a edição francesa de 1938, não havia Mundial. Os torneios de 1942 e 1946 não ocorreram em meio à Segunda Guerra Mundial e suas consequências. A retomada em território brasileiro representou uma oportunidade para reconstruir o calendário internacional e demonstrar a capacidade do país de receber uma grande competição. Novas desistências alteraram a composição dos grupos. Escócia, Turquia e Índia não participaram, e a França também desistiu. Assim, a fase final reuniu 13 seleções em chaves de tamanhos diferentes. O Uruguai, campeão inaugural de 1930, voltou à disputa após duas edições ausente. As seis cidades-sede e seus estádios Cidade Estádio Destaque --- --- --- Rio de Janeiro Maracanã Abertura e decisão São Paulo Pacaembu Brasil x Suíça Belo Horizonte Independência Estados Unidos x Inglaterra Porto Alegre Eucaliptos Dois jogos do México Curitiba Durival Britto e Silva Espanha x Estados Unidos Recife Ilha do Retiro Chile x Estados Unidos O Maracanã, inaugurado em junho de 1950, foi o grande símbolo da organização. A partida que decidiu o título atraiu 173.850 espectadores segundo o registro oficial da FIFA, embora estimativas históricas mencionem cerca de 200 mil pessoas. Seleções, grupos e resultados da primeira fase Participaram cinco equipes sul-americanas (Brasil, Uruguai, Bolívia, Chile e Paraguai), seis europeias (Espanha, Inglaterra, Itália, Iugoslávia, Suécia e Suíça) e duas norte-americanas (Estados Unidos e México). Apenas o líder de cada grupo passava ao quadrangular decisivo. Grupo Seleções Classificada --- --- --- 1 Brasil, Iugoslávia, Suíça, México Brasil 2 Espanha, Inglaterra, Chile, Estados Unidos Espanha 3 Suécia, Itália, Paraguai Suécia 4 Uruguai, Bolívia Uruguai Os 16 jogos da primeira fase Data Grupo Resultado --- --- --- 24/06 1 Brasil 4 x 0 México 25/06 1 Iugoslávia 3 x 0 Suíça 25/06 2 Inglaterra 2 x 0 Chile 25/06 2 Espanha 3 x 1 Estados Unidos 25/06 3 Suécia 3 x 2 Itália 28/06 1 Brasil 2 x 2 Suíça 28/06 1 Iugoslávia 4 x 1 México 29/06 2 Estados Unidos 1 x 0 Inglaterra 29/06 2 Espanha 2 x 0 Chile 29/06 3 Paraguai 2 x 2 Suécia 01/07 1 Brasil 2 x 0 Iugoslávia 02/07 1 Suíça 2 x 1 México 02/07 2 Espanha 1 x 0 Inglaterra 02/07 2 Chile 5 x 2 Estados Unidos 02/07 3 Itália 2 x 0 Paraguai 02/07 4 Uruguai 8 x 0 Bolívia A surpresa em Belo Horizonte Em sua estreia em Copas, a Inglaterra era considerada candidata ao título. Mas, em 29 de junho, os Estados Unidos venceram por 1 a 0 no Independência, graças ao gol de Joe Gaetjens. O resultado contribuiu para a eliminação inglesa. A Espanha, única invicta com três vitórias nessa primeira fase, classificou-se pelo grupo. Outro aspecto marcante foi a desigualdade no número de jogos: Brasil e Espanha disputaram três partidas para se classificar, a Suécia jogou duas, e o Uruguai precisou de apenas uma diante da Bolívia. Essa diferença é importante ao comparar os números acumulados das equipes. O quadrangular final: por que não houve final convencional? O campeão foi definido por uma segunda fase de grupos. Brasil, Uruguai, Suécia e Espanha enfrentaram-se em turno único. Cada vitória valia dois pontos e cada empate, um. Não existiram oitavas, quartas, semifinais ou uma disputa isolada pelo terceiro lugar. Data Cidade Resultado --- --- --- 09/07 Rio de Janeiro Brasil 7 x 1 Suécia 09/07 São Paulo Uruguai 2 x 2 Espanha 13/07 Rio de Janeiro Brasil 6 x 1 Espanha 13/07 São Paulo Uruguai 3 x 2 Suécia 16/07 São Paulo Suécia 3 x 1 Espanha 16/07 Rio de Janeiro Uruguai 2 x 1 Brasil Classificação antes da última rodada Seleção Pontos Gols pró Gols contra --- --- --- --- Brasil 4 13 2 Uruguai 3 5 4 Espanha 1 3 8 Suécia 0 3 10 Com um empate, o Brasil chegaria a cinco pontos e o Uruguai a quatro. Com uma vitória uruguaia, os visitantes chegariam a cinco e o Brasil permaneceria com quatro. Portanto, o jogo no Maracanã tornou-se uma decisão de fato, embora integrasse uma fase de pontos corridos. Classificação definitiva do quadrangular Posição Seleção Pontos Gols pró Gols contra --- --- -",
+          "manchete": false
+        }
+      ],
+      "n": 1
+    },
+    {
+      "manchete": "O que foi o Maracanazo?",
+      "veiculo": "fifa.com",
+      "link": "https://www.fifa.com/pt/articles/uruguai-brasil-1950-maracanazo",
+      "assunto": "Maracanazo 1950 história Uruguai Brasil",
+      "editoria": "copas",
+      "nota": 10,
+      "violencia": false,
+      "checagem": {
+        "afirmacoes": [
+          {
+            "texto": "O Maracanazo foi a partida final da Copa do Mundo de 1950 disputada entre Brasil e Uruguai no Estádio do Maracanã, na qual a seleção uruguaia venceu por 2 a 1 e conquistou o título mundial.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2,
+              3,
+              4,
+              5
+            ],
+            "independentes": 5,
+            "oficial": true,
+            "veiculos": [
+              "fifa.com",
+              "rio-de-janeiro.com",
+              "futsimulator.com",
+              "brasileirosnouruguai.com.br",
+              "copadomundodefutebol.com"
+            ],
+            "reconhecidos": 0
+          },
+          {
+            "texto": "A competição não teve uma final única tradicional, mas sim um quadrangular final em turno único envolvendo Brasil, Uruguai, Suécia e Espanha.",
+            "status": "FONTE ÚNICA",
+            "fontes": [
+              3,
+              5
+            ],
+            "independentes": 2,
+            "oficial": false,
+            "veiculos": [
+              "futsimulator.com",
+              "copadomundodefutebol.com"
+            ],
+            "reconhecidos": 0
+          },
+          {
+            "texto": "O Brasil precisava apenas de um empate na última partida para conquistar o título, enquanto o Uruguai era obrigado a vencer.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              3,
+              5
+            ],
+            "independentes": 3,
+            "oficial": true,
+            "veiculos": [
+              "fifa.com",
+              "futsimulator.com",
+              "copadomundodefutebol.com"
+            ],
+            "reconhecidos": 0
+          },
+          {
+            "texto": "Friaça marcou o gol brasileiro aos 47 minutos, abrindo o placar para a seleção da casa.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              3
+            ],
+            "independentes": 2,
+            "oficial": true,
+            "veiculos": [
+              "fifa.com",
+              "futsimulator.com"
+            ],
+            "reconhecidos": 0
+          },
+          {
+            "texto": "Juan Alberto Schiaffino empatou a partida para o Uruguai aos 66 minutos de jogo.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              3
+            ],
+            "independentes": 2,
+            "oficial": true,
+            "veiculos": [
+              "fifa.com",
+              "futsimulator.com"
+            ],
+            "reconhecidos": 0
+          },
+          {
+            "texto": "Alcides Ghiggia marcou o gol da virada e da vitória uruguaia aos 79 minutos.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              3
+            ],
+            "independentes": 2,
+            "oficial": true,
+            "veiculos": [
+              "fifa.com",
+              "futsimulator.com"
+            ],
+            "reconhecidos": 0
+          },
+          {
+            "texto": "O público presente no Maracanã no dia da partida é estimado em cerca de 200 mil pessoas, com o registro oficial da FIFA apontando 173.850 espectadores.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2,
+              3,
+              5
+            ],
+            "independentes": 4,
+            "oficial": true,
+            "veiculos": [
+              "fifa.com",
+              "rio-de-janeiro.com",
+              "futsimulator.com",
+              "copadomundodefutebol.com"
+            ],
+            "reconhecidos": 0
+          }
+        ],
+        "fato_central": "O Maracanazo foi a final da Copa do Mundo de 1950 em que a seleção do Uruguai venceu o Brasil por 2 a 1 no Estádio do Maracanã, revertendo a vantagem do empate e conquistando o título mundial diante de quase 200 mil torcedores.",
+        "ressalvas": "As estimativas exatas de público variam entre o boletim oficial da FIFA e as crônicas da época.",
+        "lados": "",
+        "data_do_fato": "16/07/1950",
+        "veredito": "PASSA",
+        "motivo": "O tema trata de um evento histórico consolidado e perfeitamente respaldado pelas matérias.",
+        "ajustes": [
+          "rebaixei \"A competição não teve uma final única tradicional,…\" (só 0 veículo reconhecido entre futsimulator.com, copadomundodefutebol.com)"
+        ]
+      },
+      "fontes": [
+        {
+          "n": 1,
+          "titulo": "História da Copa do Mundo: Maracanaço em 1950",
+          "url": "https://www.fifa.com/pt/articles/uruguai-brasil-1950-maracanazo",
+          "dominio": "fifa.com",
+          "data": "",
+          "trecho": "Uruguai impõe 'Maracanazo' ao Brasil Histórico até entãoHistórico até então 13 vitórias do Brasil 11 vitórias do Uruguai 6 empates Como estavam as seleçõesComo estavam as seleções O Brasil era favorito disparado para se sagrar campeão no recém-construído Estádio do Maracanã. A Seleção tinha conquistado a Copa América no ano anterior com um saldo de 39 gols, acumulados graças a uma média de seis por jogo, enquanto o Uruguai tinha terminado em antepenúltimo, com um saldo negativo de seis gols. [...] O jogoO jogo O Brasil partiu com tudo já desde o início, em meio a um ambiente ensurdecedor. No entanto, os ataques da Seleção pararam na muralha da zaga uruguaia, já que Tejera e Varela eram insuperáveis. Pouco depois do começo do segundo tempo, o Maracanã foi à loucura quando Friaça abriu o placar para o Brasil. Image 5: Sport, Football, World Cup Final, 16th July 1950, Maracana Stadium, Rio ",
+          "completo": "História da Copa do Mundo: Maracanaço em 1950 Saltar para o conteúdo principal FIFA Rewards FIFA+ FIFA Store FIFA Collect Português ![Image 1: FIFA](https://www.fifa.com/pt) Torneios e Eventos Jogos e Estatísticas Notícias Rankings Ingressos e Hospitalidade Jogue Inside FIFA Mais Torneios e Eventos Jogos e Estatísticas Notícias Rankings Ingressos e Hospitalidade Mais Volte Uruguai impõe 'Maracanazo' ao Brasil Publicado 17 jan 2025 partilhar Relembre a épica final da Copa do Mundo da FIFA 1950™, conhecida como Maracanazo (ou Maracanaço) e disputada entre Brasil e Uruguai. Image 2: Jogadores do Uruguai durante um treinamento no Brasil Uruguai 2 x 1 Brasil Uruguai 2 x 1 Brasil Brasil 1950 Final Maracanã, Rio de Janeiro Público: 173,850 Gols do Uruguai: Juan Schiaffino (66'), Alcides Ghiggia (79') Gol do Brasil: Friaca (47') Times Times Uruguai Uruguai Treinador: Juan Lopez Escalação: Roque Maspoli; Matias Gonzalez, Eusebio Tejera; Schubert Gambetta, Obdulio Varela, Victor Rodriguez Andrade; Alcides Ghiggia, Julio Perez, Oscar Miguez, Juan Schiaffino, Ruben Moran. Image 3: Sport, Football, World Cup Final, 16th July 1950, Maracana Stadium, Rio de Janeiro, Brazil 1, v Uruguay 2, The Uruguay, Back row,l-r, Obdulio Varela (captain), Juan Lopez (coach), Tejera, Vazquez (trainer), Abate (trainer), Gambetta, Gonzalez, Roque Maspoli, Andrade, Kirshberg (Masseur), Front row, l-r, Alvarez (trainer), Alcides Edgardo Ghiggia, Perez, Miguez, Juan Alberto Schiaffino, Moran and Figoli (trainer), Uruguay upset predictions of an easy victory for Brazil by winning this final match of the tournament 2-1 with goals from Juan Alberto Schiaffino and Alcides Edgardo Ghiggia, in front of an estimated attendance of 200, OOO disbelieving Brazilians at the newly built Maracana Stadium, Following this defeat the superstitous Brazilians decided to change their white shirts trimmed with blue, to the now familiar yellow and green (Photo by Bob Thomas/Popperfoto via Getty Images/Getty Images) Brasil Brasil Treinador: Flavio Costa Escalação: Barbosa; Augusto, Juvenal; Bauer, Danilo, Bigode; Friaca, Zizinho, Ademir de Menezes, Jair, Chico. Image 4: Sport, Football, World Cup Final, 16th July 1950, Maracana Stadium, Rio de Janeiro, Brazil 1, v Uruguay 2, Brazil team, left-right, Barbosa, Augusto, Danilo, Juvenal, Bauer, Ademir, Zizinho, Jair, Chico, Friaca, Bigode, The Brazil team were told before the match by the Rio State Governor that the entire Brazilian nation \"expected them to win\", a indication of their misguided overconfidence, Uruguay upset predictions of an easy victory for Brazil by winning this final match of the tournament 2-1 with goals from Juan Alberto Schiaffino and Alcides Edgardo Ghiggia, in front of an estimated attendance of 200, OOO disbelieving Brazilians at the newly built Maracana Stadium, Following this defeat the superstitous Brazilians decided to change their white shirts trimmed with blue, to the now familiar yellow and green (Photo by Bob Thomas/Popperfoto via Getty Images/Getty Images) Histórico até então Histórico até então 13 vitórias do Brasil 11 vitórias do Uruguai 6 empates Como estavam as seleções Como estavam as seleções O Brasil era favorito disparado para se sagrar campeão no recém-construído Estádio do Maracanã. A Seleção tinha conquistado a Copa América no ano anterior com um saldo de 39 gols, acumulados graças a uma média de seis por jogo, enquanto o Uruguai tinha terminado em antepenúltimo, com um saldo negativo de seis gols. Na fase final da Copa do Mundo de 1950, os brasileiros haviam tido atuações ainda mais intimidadoras. Golearam a Suécia por 7 a 1 e a Espanha por 6 a 1, enquanto os uruguaios venceram os suecos por 3 a 2 e empataram em 2 a 2 com os espanhóis. O Brasil precisava apenas de um empate para erguer a Taça Jules Rimet, mas o consenso era de que ganharia ― e sem deixar dúvidas. Tanto a imprensa quanto o público já tinham declarado o Brasil como campeão. \"Vocês, que não têm igual neste hemisfério! Vocês, a quem eu já saúdo como conquistadores [do título]!\", afirmou em seu discurso antes do jogo, dirigindo-se aos jogadores da Seleção, o prefeito do Rio de Janeiro, Ângelo Mendes de Moraes. Porém, o discurso que estava sendo dado no vestiário do Uruguai era outro. O técnico Juan López disse aos seus jogadores para adotarem uma postura defensiva. Quando ele saiu do recinto, o capitão Obdulio Varela mandou que os companheiros o ignorassem. \"O Juancito é um bom homem, mas hoje está errado\", afirmou o jogador, então com 32 anos. \"Se jogarmos defensivamente, o nosso destino não será diferente do da Espanha ou do da Suécia.\" Já Flávio Costa, o técnico brasileiro, escalou uma equipe sem alterações. Maspoli substituiu Aníbal Paz no gol do Uruguai, enquanto Morán, um jovem de 19 anos tímido e magricela, fez sua estreia na Copa do Mundo. O jogo O jogo O Brasil partiu com tudo já desde o início, em meio a um ambiente ensurdecedor. No entanto, os ataques da Seleção pararam na muralha da zaga uruguaia, j",
+          "manchete": false
+        },
+        {
+          "n": 2,
+          "titulo": "História do Estádio do Maracanã | Copa do Mundo de 1950, Maracanazo, milésimo gol de Pelé",
+          "url": "https://www.rio-de-janeiro.com/pt/maracana-stadium-tours/history",
+          "dominio": "rio-de-janeiro.com",
+          "data": "",
+          "trecho": "História do Estádio do Maracanã / Onde as lendas foram criadas Linha do tempo do Maracanã - 1948: Começa a construção do novo estádio antes de o Brasil anfitrião da Copa do Mundo da FIFA 1950. - 1950: Inaugurado oficialmente em 16 de junho. Anfitrião da final da Copa do Mundo entre Brasil e Uruguai. - 1950: Na tragédia do \"Maracanazo\", o Brasil perde para o Uruguai por 2 a 1 diante de um público recorde de 199.854 espectadores. [...] A história do Estádio do Maracanã explicada O desgosto do Maracanazo A final de 1950 tornou-se um dos momentos mais emocionantes da história do esporte. Diante do Uruguai, o Brasil precisava apenas de um empate para ganhar a Copa. Mas quando Alcides Ghiggia marcou o gol decisivo, o silêncio tomou conta de quase 200.000 torcedores. O \"Maracanazo\" se tornou uma tragédia nacional, lembrada como uma das maiores reviravoltas do futebol. Esse desgosto deu ao estád",
+          "completo": "Depois de ganhar o direito de anfitrião da Copa do Mundo da FIFA de 1950, o Brasil queria provar que podia rivalizar com as grandes nações europeias do futebol. A resposta foi o Maracanã, projetado para receber quase 200.000 espectadores, o que o torna o maior estádio do Brasil e um dos maiores já construídos. A construção começou em 1948, liderada pelos arquitetos Paulo Mendes da Rocha, Miguel Feldman e colaboradores de Oscar Niemeyer. Era um símbolo de ambição, orgulho e unidade nacional. História do Estádio do Maracanã Onde as lendas foram criadas Quando você entra no Estádio do Maracanã, você está entrando no coração do futebol brasileiro. Construído para a Copa do Mundo da FIFA de 1950, esse já foi o maior estádio do Brasil e o palco onde heróis como Pelé, Zico e Ronaldo fizeram história. Dos gritos de vitória ao desgosto que silenciou 200.000 torcedores, cada assento aqui tem uma história. Linha do tempo do Maracanã - 1948: Começa a construção do novo estádio antes de o Brasil anfitrião da Copa do Mundo da FIFA 1950. - 1950: Inaugurado oficialmente em 16 de junho. Anfitrião da final da Copa do Mundo entre Brasil e Uruguai. - 1950: Na tragédia do \"Maracanazo\", o Brasil perde para o Uruguai por 2 a 1 diante de um público recorde de 199.854 espectadores . - 1969: Pelé marca seu milésimo gol aqui pelo Santos, ligando para sempre seu legado ao Maracanã. - 1989: Anfitrião dos jogos da Copa América quando o Brasil ganha o título em casa. - 2000: Fechado para grandes reformas para atender aos padrões da FIFA e da CONMEBOL. - 2007: Reabre para os Jogos Americanos com uma capacidade reduzida. - 2014: Totalmente modernizado para a final da Copa do Mundo da FIFA entre Alemanha e Argentina. - 2016: Anfitrião das Cerimônias de Abertura e Encerramento dos Jogos Olímpicos do Rio. - 2021: Anfitrião da final da Copa América, onde a Argentina venceu o Brasil por 1 a 0. A história do Estádio do Maracanã explicada O sonho de 1950: O Brasil constrói o maior estádio do mundo O desgosto do Maracanazo A final de 1950 tornou-se um dos momentos mais emocionantes da história do esporte. Diante do Uruguai, o Brasil precisava apenas de um empate para ganhar a Copa. Mas quando Alcides Ghiggia marcou o gol decisivo, o silêncio tomou conta de quase 200.000 torcedores. O \"Maracanazo\" se tornou uma tragédia nacional, lembrada como uma das maiores reviravoltas do futebol. Esse desgosto deu ao estádio sua alma e uma história diferente de qualquer outra. Anos dourados e o milésimo gol de Pelé Durante as décadas de 1960 e 70, o Maracanã se tornou o templo do futebol brasileiro. Foi aqui que Pelé marcou seu milésimo gol na carreira em 1969, interrompendo a partida enquanto os torcedores inundavam o campo em lágrimas e comemorações. Ao longo das décadas, anfitrião de inúmeros clássicos, desde os clássicos entre Flamengo e Fluminense até as eliminatórias para a Copa do Mundo e as finais da Copa Libertadores. O declínio e o renascimento da década de 1990 Na década de 1990, o antigo Estádio do Maracanã mostrou sua idade. Problemas de segurança e estruturas ultrapassadas levaram a reduções de capacidade de quase 200.000 para cerca de 78.000 assentos. As reformas realizadas em 2000 modernizaram seus serviços, mas também mudaram sua alma. Os terraços foram substituídos por arranjos com todos os assentos, e as curvas abertas foram reestruturadas para atender às normas de segurança. A era moderna: Copas do Mundo, Olimpíadas e muito mais Para a Copa do Mundo da FIFA 2014, o Maracanã passou por uma reforma de US$ 500 milhões. Seu teto foi reconstruído, os assentos foram redesenhados e a acessibilidade melhorada. O estádio brilhou novamente ao anfitrião da final da Copa do Mundo entre Alemanha e Argentina - um retorno à glória global. Em 2016, serviu como o grande palco para as cerimônias e partidas de futebol das Olimpíadas do Rio. Hoje, o Maracanã continua sendo a casa do Flamengo e do Fluminense, ainda ecoando com cantos que sacodem seu aço e concreto. Construção e arquitetura do Estádio do Maracanã Construído entre 1948 e 1950, o Maracanã foi um feito monumental de engenharia para sua época. O projeto original apresentava uma estrutura oval com amplas rampas de concreto e terraços que permitiam que cerca de 200.000 torcedores entrassem e saíssem sem problemas. Isso refletia a escala da obsessão do Brasil por futebol. Após o ano 2000, amplas reformas deram a ele uma cobertura de aço e vidro mais leve, novos assentos e iluminação com eficiência energética. Apesar das mudanças modernas, sua curva externa e sua icônica taça aberta preservam a aura do antigo Estádio do Maracanã, que já foi testemunha dos rugidos mais altos do futebol Perguntas frequentes sobre a história do Estádio do Maracanã A construção começou em 1948, e o estádio foi inaugurado oficialmente em 16 de junho de 1950, antes da Copa do Mundo da FIFA. O antigo Estádio do Maracanã tinha capacidade para quase 200.000 espectadores, estabelecendo um recorde mundial de público de futebol dura",
+          "manchete": false
+        },
+        {
+          "n": 3,
+          "titulo": "O Maracanaço de 1950: quando o Uruguai calou o Brasil",
+          "url": "https://futsimulator.com/pt/blog/maracanazo-1950-uruguay-brasil-final-mundial",
+          "dominio": "futsimulator.com",
+          "data": "",
+          "trecho": "O Maracanaço de 1950: quando o Uruguai calou o Brasil Na tarde de 16 de julho de 1950, o futebol escreveu a sua tragédia mais célebre. O Brasil, senhor absoluto de uma Copa que parecia desenhada para a sua coroação, perdeu por 2 a 1 para o Uruguai no recém-inaugurado estádio do Maracanã, no Rio de Janeiro. Quase 200 mil almas emudeceram de repente. Aquele silêncio, tão pesado que virou lenda, tem nome próprio: o Maracanaço. O palco: um colosso recém-inaugurado O Maracanã havia sido erguido às pressas para ser o templo do triunfo brasileiro. [...] Inaugurado poucos meses antes, era o maior estádio do planeta, um anfiteatro pensado para abrigar uma multidão jamais vista no esporte. O número oficial daquele dia gira em torno de 173.850 espectadores, embora as crônicas e a memória popular elevem a cifra para perto de 200 mil pessoas, espremidas entre arquibancadas e tablados improvisados. O ",
+          "completo": "![Fut Simulator Fut SimulatorO simulador definitivo de futebol](/pt) CalendárioClubeCompetitivoBlogSupercomputadorInterativoArquivo Torneios Copa do Mundo 2026Eurocopa 2028Copa da Ásia 2027Liga dos CampeõesLiga EuropaConference LeagueChampions FemininaCopa LibertadoresCopa Sul-AmericanaMundial de ClubesConcachampionsLeagues CupFA CupCopa del ReyCoppa ItaliaDFB-PokalCoupe de FranceCarabao CupNations LeagueConcacaf Nations League Ligas Premier LeagueLa LigaSerie ABundesligaLigue 1BrasileiraoPrimeira LigaEredivisieChampionshipLaLiga 2Serie BLigue 22. BundesligaPro LeaguePremiershipSuper League 1Swiss Super LeagueAllsvenskanEliteserienSuperliga DinamarcaLeague OneLeague TwoNational LeagueA-LeagueMLSJ1 LeagueSaudi Pro LeagueLiga MXLigaPro EquadorWSLNWSLLiga FPremière Ligue Histórias O Maracanaço de 1950: quando o Uruguai calou o Brasil Em 16 de julho de 1950, o Uruguai venceu o Brasil por 2 a 1 no Maracanã e calou quase 200 mil torcedores. Reviva o Maracanaço e a final da Copa de 1950. Fut Simulator Pro11 min de leitura Na tarde de 16 de julho de 1950, o futebol escreveu a sua tragédia mais célebre. O Brasil, senhor absoluto de uma Copa que parecia desenhada para a sua coroação, perdeu por 2 a 1 para o Uruguai no recém-inaugurado estádio do Maracanã, no Rio de Janeiro. Quase 200 mil almas emudeceram de repente. Aquele silêncio, tão pesado que virou lenda, tem nome próprio: o Maracanaço. O palco: um colosso recém-inaugurado O Maracanã havia sido erguido às pressas para ser o templo do triunfo brasileiro. Inaugurado poucos meses antes, era o maior estádio do planeta, um anfiteatro pensado para abrigar uma multidão jamais vista no esporte. O número oficial daquele dia gira em torno de 173.850 espectadores, embora as crônicas e a memória popular elevem a cifra para perto de 200 mil pessoas, espremidas entre arquibancadas e tablados improvisados. O Rio inteiro se vestira de festa antecipada: a seleção da casa chegava como favorita absoluta e o país todo dava o título como certo. Uma Copa sem final: o enigma do quadrangular Ao contrário das Copas modernas, a de 1950 não foi decidida em uma final única. A fase decisiva foi um quadrangular final, uma espécie de liga de todos contra todos, disputada entre Brasil, Uruguai, Suécia e Espanha, de 9 a 16 de julho. A partida entre brasileiros e uruguaios acabou sendo a última dessa chave e, por pura aritmética, a que distribuía o título. O Brasil chegava com vantagem: bastava-lhe um empate para ser campeão, enquanto o Uruguai estava obrigado a vencer. Data: 16 de julho de 1950, estádio do Maracanã, Rio de Janeiro. Resultado: Uruguai 2, Brasil 1. Gols: Friaça (47') para o Brasil; Schiaffino (66') e Ghiggia (79') para o Uruguai. Formato: quadrangular final entre Brasil, Uruguai, Suécia e Espanha, não uma final única. Ao Brasil bastava o empate; o Uruguai precisava vencer. Brasil, campeão antes de jogar A confiança brasileira beirava a euforia. Na rodada final, o time de Flávio Costa havia atropelado a Suécia por 7 a 1 e a Espanha por 6 a 1, com um ataque deslumbrante liderado por Ademir, Zizinho e Jair. A imprensa dava o desfecho como escrito: alguns jornais chegaram a imprimir « Estes são os campeões do mundo » ao lado da foto da equipe brasileira, horas antes de a bola rolar, e falou-se até de hinos e discursos ensaiados para o novo campeão. Em meio a essa certeza coletiva, poucos repararam no caráter de um rival pequeno em população, mas descomunal em têmpera. 16 de julho de 1950: o jogo minuto a minuto O primeiro tempo terminou em 0 a 0, com o Uruguai resistindo ao vendaval ofensivo local. Apenas dois minutos após o intervalo, aos 47, Friaça empurrou a rede e desatou o rugido da multidão: o Maracanã explodiu e o título parecia selado. Mas a Celeste não se quebrou. Aos 66 minutos, Juan Alberto Schiaffino conectou um chute letal para o 1 a 1 e semeou a primeira dúvida. A sentença veio aos 79: Alcides Ghiggia avançou pela direita, surpreendeu Barbosa no primeiro pau e assinou o 2 a 1 definitivo. O Uruguai passava à frente pela primeira vez na partida quando já quase não havia tempo para reagir. Obdulio Varela, o Negro-Chefe Se um homem encarnou a epopeia uruguaia, foi o seu capitão, Obdulio Varela. Após o gol de Friaça, enquanto o estádio bramava e seus companheiros tremiam, Varela pegou a bola, caminhou devagar até o próprio gol e discutiu com o árbitro um impedimento inexistente. Ganhou minutos preciosos, esfriou o clima e, segundo a lenda, mandou os seus pararem de olhar as arquibancadas e voltarem a jogar. Sua liderança gelada transformou o pnico em estratégia. O silêncio do Maracanã Quando Ghiggia marcou, aconteceu o impensável: quase 200 mil pessoas emudeceram ao mesmo tempo. Os últimos onze minutos foram jogados em um silêncio espectral, rompido apenas pelos poucos torcedores uruguaios e pelo apito final que consumou a maior surpresa da história das Copas. Décadas depois, Ghiggia resumiria aquela cena com uma frase imortal. “Apenas três pessoas conseguiram silenciar o Ma",
+          "manchete": false
+        },
+        {
+          "n": 4,
+          "titulo": "Futebol no Uruguai: História, Títulos e a Paixão",
+          "url": "https://brasileirosnouruguai.com.br/dicas/futebol-no-uruguai-copy",
+          "dominio": "brasileirosnouruguai.com.br",
+          "data": "",
+          "trecho": "Rivalidade Brasil x Uruguai: O Maracanazo A relação entre o futebol brasileiro e uruguaio mudou para sempre em 1950. No evento conhecido como Maracanazo, o Uruguai venceu o Brasil por 2 a 1 na final da Copa do Mundo, em pleno Maracanã lotado com 200 mil pessoas. O Fantasma de 50: Esse episódio criou o mito do “Fantasma do Maracanazo”, um símbolo da resiliência uruguaia que é evocado até hoje em campanhas publicitárias e confrontos decisivos entre as duas seleções.",
+          "completo": "Ir para o conteúdo ![Brasileiros no Uruguai operadora de turismo. Pacotes e viagens de experiência.](https://brasileirosnouruguai.com.br) Passeios + Todos os Passeios + Passeios para Cruzeiro Pacotes + Pacote Montevideo + Uruguai Clássico + Uruguai Experience O Uruguai + Montevideo + Punta del Este + Colonia del Sacramento Planejador de Viagem Blog Fale Conosco R$ 0 Home › Dicas do Uruguai › Futebol no Uruguai – Copy Futebol no Uruguai: História, Títulos e a Paixão pela Celeste Agente de Viagem Uruguai Travel Designer Montevideo Punta Por Adriana Rodrigues F utebol no Uruguai é um fenômeno sociológico. Com apenas 3,4 milhões de habitantes, o país ostenta uma das salas de troféus mais cobiçadas do mundo. Da consagração do Estádio Centenário ao lendário “Maracanazo”, a história da Celeste Olímpica moldou a identidade da nação e estabeleceu o Uruguai como um gigante do esporte global. Neste guia, você entenderá por que o país é considerado o berço das Copas do Mundo e como a “Garra Charrúa” define o estilo de jogo uruguaio até hoje. Futebol no Uruguai: Do Século XIX ao Estádio Centenário Futebol no Uruguai Time Times Campeonato Copa do Mundo Fonte: Arquivo Pessoal O esporte desembarcou nas margens do Rio da Prata no final do século XIX, trazido por imigrantes britnicos. O que começou em clubes exclusivos de Montevideo logo se espalhou pelas praças, transformando-se em uma manifestação cultural nacional. O Marco de 1930 Em 1930, o Uruguai não apenas sediou a primeira Copa do Mundo da FIFA, como se tornou o seu primeiro campeão. O Estádio Centenário , construído em apenas nove meses, é hoje um Monumento Histórico do Futebol Mundial e abriga o Museu do Futebol , parada obrigatória para entender o peso dessa camisa. Os Gigantes do Futebol Uruguaio: Peñarol e Nacional Abraço histórico entre os jogadores Alcides Ghiggia (autor do gol da vitória) e Obdulio Varela (capitão da seleção uruguaia), celebrando a vitória no Maracanazo em 1950. A foto em preto e branco retrata a emoção no campo logo após o fim da partida contra o Brasil no estádio do Maracanã. A força dos clubes locais é dominada pelo “Superclássico” entre Peñarol e Nacional. Essa rivalidade é uma das mais antigas e intensas do futebol mundial. O Peñarol foi o primeiro campeão da história da Copa Libertadores (1960). Já o Nacional é reconhecido mundialmente por nunca ter sido rebaixado e por sua consistência em competições internacionais. Títulos e Conquistas: Por que o Uruguai tem 4 estrelas? Fotografia colorizada de 1928 mostrando o time de futebol do Uruguai abraçado e ajoelhado no gramado, celebrando o bicampeonato olímpico em um estádio cheio. Uma dúvida comum sobre o futebol no uruguai é o motivo das quatro estrelas no escudo. A FIFA reconhece oficialmente os títulos olímpicos de 1924 e 1928 como campeonatos mundiais, já que foram organizados pela federação antes da criação da Copa do Mundo. Copas do Mundo: 2 (1930 e 1950). Olimpíadas (Mundiais): 2 (1924 e 1928). Copa América: 15 títulos (o país é recordista ao lado da Argentina). Libertadores: 8 títulos totais de clubes uruguaios. ![Passeios no Uruguai City Tour Punta del Este Casapueblo](https://brasileirosnouruguai.com.br/passeios-no-uruguai/) Montevideo, Punta del Este, Colonia del Sacramento e Todas as Vinícolas. Confira! Reserve seus passeios no Uruguai com conforto, segurança e suporte total. Confira os passeios Rivalidade Brasil x Uruguai: O Maracanazo A relação entre o futebol brasileiro e uruguaio mudou para sempre em 1950. No evento conhecido como Maracanazo , o Uruguai venceu o Brasil por 2 a 1 na final da Copa do Mundo, em pleno Maracanã lotado com 200 mil pessoas. O Fantasma de 50: Esse episódio criou o mito do “Fantasma do Maracanazo”, um símbolo da resiliência uruguaia que é evocado até hoje em campanhas publicitárias e confrontos decisivos entre as duas seleções. Ídolos e a Garra Charrúa Jogadores da seleção uruguaia, incluindo Mathias Olivera (16) e Matías Viña (17), celebram um gol com euforia durante uma partida da CONMEBOL Copa América. A imagem mostra os atletas vestindo o uniforme oficial azul celeste em um estádio lotado, simbolizando a paixão e a vibração do futebol no Uruguai atual. O jogador uruguaio é moldado pela Garra Charrúa , um termo que remete à coragem dos indígenas charrúas. Significa nunca desistir, lutar por cada bola como se fosse a última e jogar com o coração. Principais Ídolos da História 1. Obdulio Varela: O “Capitão de 1950”, símbolo de liderança. 2. Diego Forlán: Eleito o melhor jogador da Copa de 2010. 3. Luis Suárez: O maior artilheiro da história da seleção uruguaia. 4. Edinson Cavani: Um dos maiores finalizadores da era moderna. Uruguaio no Brasil: Onde o Talento se Encontra Muitos ídolos da Celeste brilharam em gramados brasileiros, criando laços de admiração eterna: Pedro Rocha e Diego Lugano (São Paulo) Rodolfo Rodríguez (Santos) Hugo de León (Grêmio) Giorgian De Arrascaeta (Flamengo e Cruzeiro) ![Seguro Viagem para o Uruguai Montevideo Punta del Este",
+          "manchete": false
+        },
+        {
+          "n": 5,
+          "titulo": "Copa do Mundo de 1950: história, resultados e Maracanazo - Copa do Mundo de Futebol | Portal de conteúdo",
+          "url": "https://copadomundodefutebol.com/copa-do-mundo-de-1950-historia-resultados-e-maracanazo",
+          "dominio": "copadomundodefutebol.com",
+          "data": "",
+          "trecho": "Copa do Mundo de 1950: história, resultados e Maracanazo Brasil — 24 de junho a 16 de julho de 1950 Depois de 12 anos de interrupção, a Copa do Mundo voltou a ser disputada em 1950. O Brasil inaugurou o Maracanã e chegou à última rodada do torneio precisando apenas de um empate para conquistar seu primeiro título. O Uruguai, porém, venceu de virada por 2 a 1 e tornou-se bicampeão mundial. O episódio, conhecido como Maracanazo, transformou a história do futebol sul-americano. [...] Ficha técnica da Copa de 1950 Edição 4ª --- --- Sede Brasil Período 24 de junho a 16 de julho de 1950 Seleções 13 Partidas 22 Gols 88 (4,00 por partida) Campeão Uruguai Vice-campeão Brasil Terceiro lugar Suécia Quarto lugar Espanha Artilheiro Ademir de Menezes (Brasil), 9 gols Técnico campeão Juan López Jogo decisivo Uruguai 2 x 1 Brasil — Maracanã [...] Maracanazo: Uruguai 2 x 1 Brasil 16 de julho de 1950 — Es",
+          "completo": "Copa do Mundo de 1950: história, resultados e Maracanazo Reviva a Copa de 1950 no Brasil: os 22 jogos, o quadrangular final, a artilharia de Ademir e o histórico título uruguaio no Maracanã. Brasil — 24 de junho a 16 de julho de 1950 Depois de 12 anos de interrupção, a Copa do Mundo voltou a ser disputada em 1950. O Brasil inaugurou o Maracanã e chegou à última rodada do torneio precisando apenas de um empate para conquistar seu primeiro título. O Uruguai, porém, venceu de virada por 2 a 1 e tornou-se bicampeão mundial. O episódio, conhecido como Maracanazo, transformou a história do futebol sul-americano. Ficha técnica da Copa de 1950 Edição 4ª --- --- Sede Brasil Período 24 de junho a 16 de julho de 1950 Seleções 13 Partidas 22 Gols 88 (4,00 por partida) Campeão Uruguai Vice-campeão Brasil Terceiro lugar Suécia Quarto lugar Espanha Artilheiro Ademir de Menezes (Brasil), 9 gols Técnico campeão Juan López Jogo decisivo Uruguai 2 x 1 Brasil — Maracanã O retorno da Copa após a guerra Desde a edição francesa de 1938, não havia Mundial. Os torneios de 1942 e 1946 não ocorreram em meio à Segunda Guerra Mundial e suas consequências. A retomada em território brasileiro representou uma oportunidade para reconstruir o calendário internacional e demonstrar a capacidade do país de receber uma grande competição. Novas desistências alteraram a composição dos grupos. Escócia, Turquia e Índia não participaram, e a França também desistiu. Assim, a fase final reuniu 13 seleções em chaves de tamanhos diferentes. O Uruguai, campeão inaugural de 1930, voltou à disputa após duas edições ausente. As seis cidades-sede e seus estádios Cidade Estádio Destaque --- --- --- Rio de Janeiro Maracanã Abertura e decisão São Paulo Pacaembu Brasil x Suíça Belo Horizonte Independência Estados Unidos x Inglaterra Porto Alegre Eucaliptos Dois jogos do México Curitiba Durival Britto e Silva Espanha x Estados Unidos Recife Ilha do Retiro Chile x Estados Unidos O Maracanã, inaugurado em junho de 1950, foi o grande símbolo da organização. A partida que decidiu o título atraiu 173.850 espectadores segundo o registro oficial da FIFA, embora estimativas históricas mencionem cerca de 200 mil pessoas. Seleções, grupos e resultados da primeira fase Participaram cinco equipes sul-americanas (Brasil, Uruguai, Bolívia, Chile e Paraguai), seis europeias (Espanha, Inglaterra, Itália, Iugoslávia, Suécia e Suíça) e duas norte-americanas (Estados Unidos e México). Apenas o líder de cada grupo passava ao quadrangular decisivo. Grupo Seleções Classificada --- --- --- 1 Brasil, Iugoslávia, Suíça, México Brasil 2 Espanha, Inglaterra, Chile, Estados Unidos Espanha 3 Suécia, Itália, Paraguai Suécia 4 Uruguai, Bolívia Uruguai Os 16 jogos da primeira fase Data Grupo Resultado --- --- --- 24/06 1 Brasil 4 x 0 México 25/06 1 Iugoslávia 3 x 0 Suíça 25/06 2 Inglaterra 2 x 0 Chile 25/06 2 Espanha 3 x 1 Estados Unidos 25/06 3 Suécia 3 x 2 Itália 28/06 1 Brasil 2 x 2 Suíça 28/06 1 Iugoslávia 4 x 1 México 29/06 2 Estados Unidos 1 x 0 Inglaterra 29/06 2 Espanha 2 x 0 Chile 29/06 3 Paraguai 2 x 2 Suécia 01/07 1 Brasil 2 x 0 Iugoslávia 02/07 1 Suíça 2 x 1 México 02/07 2 Espanha 1 x 0 Inglaterra 02/07 2 Chile 5 x 2 Estados Unidos 02/07 3 Itália 2 x 0 Paraguai 02/07 4 Uruguai 8 x 0 Bolívia A surpresa em Belo Horizonte Em sua estreia em Copas, a Inglaterra era considerada candidata ao título. Mas, em 29 de junho, os Estados Unidos venceram por 1 a 0 no Independência, graças ao gol de Joe Gaetjens. O resultado contribuiu para a eliminação inglesa. A Espanha, única invicta com três vitórias nessa primeira fase, classificou-se pelo grupo. Outro aspecto marcante foi a desigualdade no número de jogos: Brasil e Espanha disputaram três partidas para se classificar, a Suécia jogou duas, e o Uruguai precisou de apenas uma diante da Bolívia. Essa diferença é importante ao comparar os números acumulados das equipes. O quadrangular final: por que não houve final convencional? O campeão foi definido por uma segunda fase de grupos. Brasil, Uruguai, Suécia e Espanha enfrentaram-se em turno único. Cada vitória valia dois pontos e cada empate, um. Não existiram oitavas, quartas, semifinais ou uma disputa isolada pelo terceiro lugar. Data Cidade Resultado --- --- --- 09/07 Rio de Janeiro Brasil 7 x 1 Suécia 09/07 São Paulo Uruguai 2 x 2 Espanha 13/07 Rio de Janeiro Brasil 6 x 1 Espanha 13/07 São Paulo Uruguai 3 x 2 Suécia 16/07 São Paulo Suécia 3 x 1 Espanha 16/07 Rio de Janeiro Uruguai 2 x 1 Brasil Classificação antes da última rodada Seleção Pontos Gols pró Gols contra --- --- --- --- Brasil 4 13 2 Uruguai 3 5 4 Espanha 1 3 8 Suécia 0 3 10 Com um empate, o Brasil chegaria a cinco pontos e o Uruguai a quatro. Com uma vitória uruguaia, os visitantes chegariam a cinco e o Brasil permaneceria com quatro. Portanto, o jogo no Maracanã tornou-se uma decisão de fato, embora integrasse uma fase de pontos corridos. Classificação definitiva do quadrangular Posição Seleção Pontos Gols pró Gols contra --- --- -",
+          "manchete": false
+        }
+      ],
+      "n": 1
+    }
+  ],
+  "noticias_fora": [],
+  "roteiro": {
+    "gancho_fala": "O Brasil perdeu a Copa precisando só empatar.",
+    "gancho_tela": "O drama do *Maracanazo*",
+    "titulo": "O que foi o Maracanazo em 1950? | VARzeiro",
+    "descricao": "Entenda como aconteceu o Maracanazo na Copa do Mundo de 1950, quando o Uruguai venceu o Brasil no Maracanã.",
+    "pergunta": "Você sabia que o Brasil só precisava de um empate em 1950? ⚽",
+    "hashtags": [
+      "maracanazo",
+      "futebol",
+      "copadomundo"
+    ],
+    "cenas": [
+      {
+        "fala": "Em mil novecentos e cinquenta, o Brasil jogava a decisão da Copa no Maracanã contra o Uruguai e precisava apenas de um empate para ser campeão mundial.",
+        "tela": "Brasil jogava pelo *empate em 1950*",
+        "destaque": "1950",
+        "contexto": "Ano da decisão no Maracanã",
+        "imagens": [
+          "vintage soccer ball pitch",
+          "stadium grass field"
+        ],
+        "imagem_ia": "A vintage leather soccer ball sitting on green grass inside a crowded stadium.",
+        "noticia": 1,
+        "editoria": "copas",
+        "imagem_prompt": "vintage soccer ball pitch",
+        "modelo": ""
+      },
+      {
+        "fala": "Friaça abriu o placar para a seleção brasileira aos quarenta e sete minutos de jogo, deixando o título muito perto da torcida da casa.",
+        "tela": "Friaça marcou aos *47 minutos*",
+        "destaque": "47 min",
+        "contexto": "Minuto do gol do Brasil",
+        "imagens": [
+          "classic soccer match stadium grass"
+        ],
+        "imagem_ia": "classic soccer match stadium grass",
+        "noticia": 1,
+        "editoria": "copas",
+        "imagem_prompt": "classic soccer match stadium grass",
+        "modelo": ""
+      },
+      {
+        "fala": "Só que Schiaffino empatou aos sessenta e seis minutos e Alcides Ghiggia marcou o gol da virada uruguaia aos setenta e nove minutos.",
+        "tela": "Virada uruguaia aos *79 minutos*",
+        "destaque": "2 a 1",
+        "contexto": "Placar da vitória do Uruguai",
+        "imagens": [
+          "empty soccer goalpost",
+          "classic soccer stadium"
+        ],
+        "imagem_ia": "An empty soccer goal post on a grassy pitch inside a massive stadium.",
+        "noticia": 1,
+        "editoria": "copas",
+        "imagem_prompt": "empty soccer goalpost",
+        "modelo": ""
+      },
+      {
+        "fala": "A FIFA registrou milhares de pagantes no estádio, mas a estimativa é que quase duzentas mil pessoas viram esse momento histórico.",
+        "tela": "Quase *200 mil pessoas*",
+        "destaque": "200 mil",
+        "contexto": "Estimativa de público no estádio",
+        "imagens": [
+          "vintage crowded soccer stadium old photo"
+        ],
+        "imagem_ia": "vintage crowded soccer stadium old photo",
+        "noticia": 1,
+        "editoria": "copas",
+        "imagem_prompt": "vintage crowded soccer stadium old photo",
+        "modelo": ""
+      }
+    ],
+    "cartao_avisos": [],
+    "fechamento_fala": "Curtiu a história? Segue o VARzeiro.",
+    "fechamento_tela": "Segue o *VARzeiro*",
+    "serie": "Curiosidade da bola",
+    "formato": "atemporal"
+  },
+  "duracao_estimada": 45,
+  "alertas": [],
+  "historico": [
+    {
+      "ts": "2026-12-22T22:27:42.586Z",
+      "acao": "criada para o estoque de reserva"
+    },
+    {
+      "ts": "2026-12-22T22:30:49.562Z",
+      "acao": "ajuste: O revisor do canal achou estes problemas. Corrija TODOS, mudando só o texto (os fatos e as fontes não mudam):\n- cena 4: "
+    },
+    {
+      "ts": "2026-12-22T22:31:44.889Z",
+      "acao": "ajuste: O revisor do canal achou estes problemas. Corrija TODOS, mudando só o texto (os fatos e as fontes não mudam):\n- revisor:"
+    },
+    {
+      "ts": "2026-12-22T22:31:49.731Z",
+      "acao": "revisor: aprovar depois de 2 correção(ões)"
+    },
+    {
+      "ts": "2026-12-22T22:27:42.586Z",
+      "acao": "aprovada"
+    },
+    {
+      "ts": "2026-12-22T22:31:49.732Z",
+      "acao": "aprovada pelo agente revisor"
+    },
+    {
+      "ts": "2026-12-22T22:41:34.883Z",
+      "acao": "revisor: refazer vídeo (no vídeo: A imagem do minuto 12 mostra uma bola de futebol com marca e cores de seleção atual em vez de contexto histórico. · no vídeo: A imagem do mi)"
+    },
+    {
+      "ts": "2026-12-22T22:48:49.308Z",
+      "acao": "vídeo produzido"
+    },
+    {
+      "ts": "2026-12-22T22:48:49.312Z",
+      "acao": "vídeo aprovado"
+    },
+    {
+      "ts": "2026-12-22T22:48:49.313Z",
+      "acao": "vídeo aprovado pelo agente revisor"
+    }
+  ],
+  "revisor": {
+    "modo": "sozinho",
+    "problemas": [
+      "revisor: cena 1 (notícia 1): Duas cenas sobre o mesmo assunto, pois todas as cenas trazem partes repetidas da mesma notícia."
+    ],
+    "decisao": "aprovar",
+    "motivos": [],
+    "avisos": [
+      "ficou assim (forma, não conteúdo): revisor: cena 1 (notícia 1): Duas cenas sobre o mesmo assunto, pois todas as cenas trazem partes repetidas da mesma notícia."
+    ],
+    "tentativas": 2,
+    "passos": [
+      "ajustar (1 problema)",
+      "ajustar (1 problema)",
+      "aprovar"
+    ],
+    "em": "2026-12-22T22:31:49.731Z"
+  },
+  "versao": 3,
+  "aprovada_em": "2026-12-22T22:27:42.586Z",
+  "producao_pedida": "2026-12-22T22:41:34.883Z",
+  "revisor_video": {
+    "refeitos": 1,
+    "motivos": [
+      "no vídeo: A imagem do minuto 12 mostra uma bola de futebol com marca e cores de seleção atual em vez de contexto histórico.",
+      "no vídeo: A imagem do minuto 28 mostra um estande de partitura em paisagem surreal sem relação com o estádio ou o público."
+    ],
+    "trocas": [
+      {
+        "cena": 2,
+        "termos": "classic soccer match stadium grass"
+      },
+      {
+        "cena": 4,
+        "termos": "vintage crowded soccer stadium old photo"
+      }
+    ],
+    "sem_imagem": []
+  },
+  "imagens_recusadas": [
+    "pixabayv:129524",
+    "pixabayv:133080",
+    "pixabay:1866738"
+  ],
+  "video": {
+    "produzido_em": "2026-12-22T22:48:49.308Z",
+    "duracao": 39.083333,
+    "tamanho_mb": 12,
+    "file_id": "BAACAgEAAxkDAAPoayr-UWgMz5p3AAGmsrc_Sxkqaxj5AAK6CQACTnZZRZZVORVbaqPmPQQ",
+    "telegram_msg": 232,
+    "prompts": [
+      "vintage soccer ball pitch",
+      "stadium grass field",
+      "classic soccer match stadium grass",
+      "empty soccer goalpost",
+      "classic soccer stadium",
+      "vintage crowded soccer stadium old photo",
+      "vintage crowded soccer stadium old photo"
+    ],
+    "minutos_producao": 6.1,
+    "voz": "Gemini (Puck)",
+    "trilha": {
+      "arquivo": "propria-documentario.mp3",
+      "id": "propria-documentario",
+      "titulo": "Documentário — piano de feltro e cordas, sem bateria forte (80 bpm)",
+      "autor": "Robô Jararaca (ferramentas/compor.py)",
+      "licenca": "própria",
+      "fonte": "composta por código, sem amostras de terceiros; copiada do Jararaca (mesmo dono)",
+      "adicionada_em": "2026-11-24T00:00:00.000Z"
+    },
+    "problemas": [],
+    "avisos_fabrica": [
+      "começa com a tela preta",
+      "termina com a tela preta"
+    ],
+    "versao": 1,
+    "imagens": [
+      [
+        {
+          "id": "pixabayv:14110",
+          "banco": "video",
+          "credito": "Pixabay / jorono",
+          "ia": false,
+          "video": true,
+          "do_acervo": false
+        },
+        {
+          "id": "pixabay:4994688",
+          "banco": "pixabay",
+          "credito": "Pixabay / congerdesign",
+          "ia": false,
+          "video": false,
+          "do_acervo": false
+        }
+      ],
+      [
+        {
+          "id": "pixabayv:158633",
+          "banco": "video",
+          "credito": "Pixabay / LumJakupi",
+          "ia": false,
+          "video": true,
+          "do_acervo": false
+        }
+      ],
+      [
+        {
+          "id": "pixabayv:122965",
+          "banco": "video",
+          "credito": "Pixabay / Boal",
+          "ia": false,
+          "video": true,
+          "do_acervo": false
+        },
+        {
+          "id": "wikimedia:File:CNU Christopher Newport University soccer women's Captains Classic Virginia Kean University (16248442789).jpg",
+          "banco": "wikimedia",
+          "credito": "c w / CC BY 2.0",
+          "ia": false,
+          "video": false,
+          "do_acervo": false
+        }
+      ],
+      [
+        {
+          "id": "pixabayv:239973",
+          "banco": "video",
+          "credito": "Pixabay / Valentin_Aleksandrov",
+          "ia": false,
+          "video": true,
+          "do_acervo": false
+        },
+        {
+          "id": "wikimedia:File:Vintage Sport Billy FIFA Soccer Character Watch By Bradley, Swiss-Made, Analog (Mechanical - Hand Wind), Measures 30mm x 36mm, Original Red Plastic Band (14411167854).jpg",
+          "banco": "wikimedia",
+          "credito": "Joe Haupt from USA / CC BY-SA 2.0",
+          "ia": false,
+          "video": false,
+          "do_acervo": false
+        }
+      ]
+    ],
+    "creditos": [
+      "Pixabay / jorono",
+      "Pixabay / congerdesign",
+      "Pixabay / LumJakupi",
+      "Pixabay / Boal",
+      "c w / CC BY 2.0",
+      "Pixabay / Valentin_Aleksandrov",
+      "Joe Haupt from USA / CC BY-SA 2.0"
+    ],
+    "aprovado_em": "2026-12-22T22:48:49.312Z"
+  },
+  "mensagens": [
+    232
+  ],
+  "revisor_agendar": "2026-12-22T22:48:49.313Z"
+}

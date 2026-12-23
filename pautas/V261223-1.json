@@ -1,0 +1,593 @@
+{
+  "id": "V261223-1",
+  "criada_em": "2026-12-23T13:37:17.073Z",
+  "status": "video_aprovado",
+  "categoria": "giro",
+  "edicao": {
+    "nome": "dia",
+    "tipo": "giro",
+    "texto": "12:30",
+    "publicar_em": "2026-12-23T15:30:00.000Z"
+  },
+  "vence_em": "2026-12-23T23:37:17.073Z",
+  "tema": "Tottenham chega a 19 meses sem pênalti a favor e técnico critica · Crise financeira no Corinthians ganha destaque na imprensa da Espanha · Fifa define sede da repescagem para a Copa do Mundo Feminina de 2027",
+  "noticias": [
+    {
+      "manchete": "Tottenham chega a 19 meses sem pênalti a favor e técnico critica: 'Prefiro perder a ser desonesto'",
+      "veiculo": "Mais Que Um Jogo",
+      "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOdHdCNzJicnVycHlzNWVTOVhVbEZZdmJfWHozZnlEZzZEeW9JYW0yS1psc1paZ3pXby1xenBDZjhRbUI3WGdkcXd4cEx4TkNoQU9UNlRFNWdXb1JkbTJvdTZwX3JIX3YxZ2dKbjczaXlYLW85NHNCWFB0eXFSVFc4OC1iQTNFWjl3QjNqMUFyeGh3QkY4U0d5dEJFb2hza1pLWmZUS0Z1d2FRTDNyTDBNRll6Z2l2UlJpMGF5Zi1zUmwxUkZ4VTBtQ3hDamxPMUxkM0NPMlBoN3pVU0pHbzZkYw?oc=5",
+      "assunto": "Tottenham chega a 19 meses sem pênalti a favor e técnico critica",
+      "editoria": "futebol internacional",
+      "nota": 5,
+      "violencia": false,
+      "checagem": {
+        "afirmacoes": [
+          {
+            "texto": "O Tottenham está perto de completar 19 meses sem ter um pênalti a favor na Premier League, totalizando 54 partidas, segundo o técnico Roberto De Zerbi.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2,
+              3
+            ],
+            "independentes": 3,
+            "oficial": false,
+            "veiculos": [
+              "ge",
+              "goal.com",
+              "maisqueumjogo.com.br"
+            ],
+            "reconhecidos": 2
+          },
+          {
+            "texto": "O técnico Roberto De Zerbi declarou que prefere perder o jogo a ser desonesto, recusando-se a orientar seus jogadores a exagerarem em contatos na área.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2,
+              3
+            ],
+            "independentes": 3,
+            "oficial": false,
+            "veiculos": [
+              "ge",
+              "goal.com",
+              "maisqueumjogo.com.br"
+            ],
+            "reconhecidos": 2
+          },
+          {
+            "texto": "A insatisfação aumentou após a derrota por 2 a 1 para o Liverpool, no último sábado, quando o árbitro e o VAR não marcaram pênalti em lance de Udogie.",
+            "status": "FONTE ÚNICA",
+            "fontes": [
+              1
+            ],
+            "independentes": 1,
+            "oficial": false,
+            "veiculos": [
+              "ge"
+            ],
+            "reconhecidos": 1
+          },
+          {
+            "texto": "O último pênalti a favor do Tottenham na Premier League aconteceu em 25 de maio de 2025, em partida contra o Brighton.",
+            "status": "FONTE ÚNICA",
+            "fontes": [
+              1
+            ],
+            "independentes": 1,
+            "oficial": false,
+            "veiculos": [
+              "ge"
+            ],
+            "reconhecidos": 1
+          }
+        ],
+        "fato_central": "O Tottenham está perto de completar 19 meses sem pênalti a favor na Premier League, e o técnico Roberto De Zerbi criticou a arbitragem e afirmou que prefere perder a ser desonesto.",
+        "ressalvas": "",
+        "lados": "",
+        "data_do_fato": "22/12/2026",
+        "veredito": "PASSA",
+        "motivo": "Fato recente, amplamente confirmado pelas matérias fornecidas e sem divergências.",
+        "ajustes": [
+          "rebaixei \"A insatisfação aumentou após a derrota por 2 a 1 p…\" (só 1 veículo independente, sem fonte oficial)",
+          "rebaixei \"O último pênalti a favor do Tottenham na Premier L…\" (só 1 veículo independente, sem fonte oficial)"
+        ]
+      },
+      "fontes": [
+        {
+          "n": 1,
+          "titulo": "Tottenham: De Zerbi critica seca de pênaltis na Premier League | Ge",
+          "url": "https://ge.globo.com/futebol/futebol-internacional/noticia/2026/12/23/com-seca-de-penaltis-a-favor-na-premier-league-de-zerbi-desabafa-prefiro-perder-a-ser-desonesto.ghtml",
+          "dominio": "ge.globo.com",
+          "data": "Wed, 23 Dec 2026 10:39:23 GMT",
+          "trecho": "Adicionar O Tottenham está perto de completar 19 meses sem ter um pênalti a favor na Premier League. Incomodado com a sequência de 54 partidas sem uma penalidade marcada a favor da equipe na competição, o técnico Roberto De Zerbi voltou a reclamar da arbitragem nesta terça-feira, mas descartou orientar seus jogadores a exagerarem nos contatos dentro da área para convencer os árbitros. \\- Não, não. Quero ser honesto até o fim. Prefiro perder o jogo a ser desonesto - afirmou. [...] Com seca de pênaltis a favor na Premier League, De Zerbi desabafa — Foto: Reprodução A insatisfação do italiano aumentou após a derrota por 2 a 1 para o Liverpool, no último sábado, em Anfield, pela 16ª rodada do Campeonato Inglês. Quando o placar ainda estava empatado em 1 a 1, o lateral Udogie caiu na área após um contato com o atacante Barcola. O árbitro Chris Kavanagh mandou o jogo seguir, e o VAR confirmou ",
+          "completo": "Veja as 10 ligas de futebol mais fortes do mundo Veja as 10 ligas de futebol mais fortes do mundo Adicione o ge aos Favoritos do Google Adicionar O Tottenham está perto de completar 19 meses sem ter um pênalti a favor na Premier League. Incomodado com a sequência de 54 partidas sem uma penalidade marcada a favor da equipe na competição, o técnico Roberto De Zerbi voltou a reclamar da arbitragem nesta terça-feira, mas descartou orientar seus jogadores a exagerarem nos contatos dentro da área para convencer os árbitros. \\- Não, não. Quero ser honesto até o fim. Prefiro perder o jogo a ser desonesto - afirmou. Com seca de pênaltis a favor na Premier League, De Zerbi desabafa — Foto: Reprodução A insatisfação do italiano aumentou após a derrota por 2 a 1 para o Liverpool, no último sábado, em Anfield, pela 16ª rodada do Campeonato Inglês. Quando o placar ainda estava empatado em 1 a 1, o lateral Udogie caiu na área após um contato com o atacante Barcola. O árbitro Chris Kavanagh mandou o jogo seguir, e o VAR confirmou a decisão de campo. De Zerbi questionou os critérios adotados pela arbitragem e citou dois pênaltis marcados recentemente na competição. Um deles envolveu o brasileiro Gabriel Magalhães, do Arsenal, em disputa com o zagueiro Maguire, do Manchester United, no último domingo. Roberto De Zerbi — Foto: Reuters \\- Vi o pênalti do Manchester United contra o Arsenal e o do Arsenal contra o Bournemouth. Inacreditável. Nunca falei sobre as decisões da arbitragem, mas gostaria de saber o que o Udogie deveria ter feito naquele momento - declarou. \\- Para mim, foi um pênalti claro. Assisti ao lance algumas vezes no vestiário, em Liverpool. Inacreditável. Talvez o Barcola não quisesse fazer o contato, mas o contato com o pé direito foi claro - completou. O último pênalti a favor do Tottenham na Premier League aconteceu em 25 de maio de 2025, na última rodada da temporada 2024/25. Na ocasião, Solanke abriu o placar na derrota por 4 a 1 para o Brighton, em casa. Desde então, o clube disputou as 38 rodadas da temporada passada e as primeiras 16 da atual sem ter uma penalidade a seu favor. Roberto De Zerbi — Foto: Reuters Apesar das reclamações, De Zerbi pediu aos jogadores que mantenham a calma diante das decisões da arbitragem. \\- Meus jogadores precisam manter a calma com os árbitros e respeitá-los até o fim. Se podemos cometer erros, eles também podem. Temos que manter o foco na bola, no campo, e os jogadores não devem dizer nada - concluiu. O Tottenham volta a campo no próximo sábado, quando recebe o Bournemouth, às 12h (de Brasília), pela 17ª rodada da Premier League.",
+          "manchete": false
+        },
+        {
+          "n": 2,
+          "titulo": "“Prefiro perder a ser desonesto”: De Zerbi se recusa a pedir que jogadores do Tottenham cavem pênaltis apesar de jejum de 19 meses na Premier League",
+          "url": "https://news.google.com/rss/articles/CBMiqwJBVV95cUxPbGRsT0dDVFFvUmxGNlhlUjdxcTB1bDdQT3FFa09WWEtkLW1QNXg0bGthQVVTTGFWTkVxMVV0YzkzYjlLT2ZCT2ZBUm9vRG1ndlkwT25vYXZUS1FwSG1ONmk3dnc0MXp3UmEyY21ZRzZWWmd4dXJHYTE3cnRURWpVTDFHZE9DTjJJVkFiaE1lMHZrTndBWWptWUM1UlRMbE12RHpETWE2Q0RDM1M2YVU0eDlmUk1mQ0Z4QlVUaGg5YW00SmNaTEZuRldjNHNUejFGbURkZ1kwNVh1ZzE4NGh3Mkx5TGpZbXJaaFk4VDJDa0owOFdmenFPWEpWcXZ3eHktMzNiTVBtOEhhRTdTV3ZyVEpzVlRFTlBwUnVlR21zcnZOYmJpZW55Ym9jZw?oc=5",
+          "dominio": "goal.com",
+          "data": "2026-12-23",
+          "trecho": "“Prefiro perder a ser desonesto”: De Zerbi se recusa a pedir que jogadores do Tottenham cavem pênaltis apesar de jejum de 19 meses na Premier League",
+          "completo": "",
+          "manchete": true
+        },
+        {
+          "n": 3,
+          "titulo": "Tottenham chega a 19 meses sem pênalti a favor e técnico critica: 'Prefiro perder a ser desonesto'",
+          "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOdHdCNzJicnVycHlzNWVTOVhVbEZZdmJfWHozZnlEZzZEeW9JYW0yS1psc1paZ3pXby1xenBDZjhRbUI3WGdkcXd4cEx4TkNoQU9UNlRFNWdXb1JkbTJvdTZwX3JIX3YxZ2dKbjczaXlYLW85NHNCWFB0eXFSVFc4OC1iQTNFWjl3QjNqMUFyeGh3QkY4U0d5dEJFb2hza1pLWmZUS0Z1d2FRTDNyTDBNRll6Z2l2UlJpMGF5Zi1zUmwxUkZ4VTBtQ3hDamxPMUxkM0NPMlBoN3pVU0pHbzZkYw?oc=5",
+          "dominio": "maisqueumjogo.com.br",
+          "data": "2026-12-23",
+          "trecho": "Tottenham chega a 19 meses sem pênalti a favor e técnico critica: 'Prefiro perder a ser desonesto'",
+          "completo": "",
+          "manchete": true
+        },
+        {
+          "n": 4,
+          "titulo": "De Zerbi critica arbitragem da Premier League após seca de pênaltis",
+          "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPZ1lYb0t6Zk4xcHRoVG1aNVZFdlVzZ0dCMWpJWlYwVVNINzBCaVhSWjNxMGdSeFREbEt4YXQtbXdkLVp2TWt0LUFQOHRGZFpfX1NWV0s3TkwxVGtFTVA3bTZhdkVndTdiamt3aEYybEp1c0I0b0NranpIUGJ3aXZGVjZJRE9MQWR0Nk53eEVtRTBCQk04alhTc0R6aDR1WnFaajJ1WUswdlRUV0pvNFRKX1QxaFhJby13dFhYTjJPV29JSjFSZEJGQ1hqeS14OWNm?oc=5",
+          "dominio": "agoralitoral.com.br",
+          "data": "2026-12-23",
+          "trecho": "De Zerbi critica arbitragem da Premier League após seca de pênaltis",
+          "completo": "",
+          "manchete": true
+        }
+      ],
+      "n": 2
+    },
+    {
+      "manchete": "'Rebelião': crise financeira no Corinthians é destaque na Espanha",
+      "veiculo": "iG Esportes",
+      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQcHFGLTRBZ0xEZDZYYWtqTFBORXliQXBGV3lhbXZIN0V5LURQNXdKWEcyNENZNFFmcEZ6anBWYXVad2FIOEZrSmJMS29KaC1pTDNfY2x0MVRiTHpuQndYZmhKdWVMdEtfZlQ1ZzlkUlBHamJkekhhSk9RT3B6T0d3aXhsWlNrV0ZERzl6ZHd1VFZuWkVEVEVncWxYa3JzR1lOcXF5Y2p30gGrAUFVX3lxTFBWdGV1QVozOUo4X1pPUmtuRUUyRGxYVW9FY2JQWi1Mb01iUDAtUDhWZC1DaEMtQk9zMlBKd05PNkZ5R2NDTE1SUU1RZXBfZVRDM1lnOUpVQ042ajBJSFA1SzJnT1JUZUlBRmFwV01MSG1adnBidno5VFJtSVFXeWlIcGxNaFpmQUtXbUlvbC03TFFYMmV0QkpBclcwQWdvODVuUjQzVHZQV2VRaw?oc=5",
+      "assunto": "Crise financeira no Corinthians ganha destaque na imprensa da Espanha",
+      "editoria": "Brasileirão",
+      "nota": 5,
+      "violencia": false,
+      "checagem": {
+        "afirmacoes": [
+          {
+            "texto": "O jornal espanhol As destacou a crise financeira e chamou a postura dos atletas do Corinthians de rebelião.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2,
+              3,
+              4,
+              5,
+              6
+            ],
+            "independentes": 3,
+            "oficial": false,
+            "veiculos": [
+              "oliberal.com",
+              "Estadão",
+              "UOL",
+              "ig.com.br",
+              "tribunadosertao.com.br",
+              "tribunadoagreste.com.br"
+            ],
+            "reconhecidos": 2
+          },
+          {
+            "texto": "O Corinthians possui uma dívida acumulada de R$ 2,8 bilhões.",
+            "status": "FONTE ÚNICA",
+            "fontes": [
+              1
+            ],
+            "independentes": 1,
+            "oficial": false,
+            "veiculos": [
+              "oliberal.com"
+            ],
+            "reconhecidos": 0
+          }
+        ],
+        "fato_central": "O jornal espanhol As destacou a crise financeira e o momento delicado das finanças do Corinthians, classificando a postura dos atletas como rebelião.",
+        "ressalvas": "A dívida de R$ 2,8 bilhões foi mencionada por apenas uma das fontes.",
+        "lados": "",
+        "data_do_fato": "23/12/2026",
+        "veredito": "PASSA",
+        "motivo": "O fato central está confirmado por múltiplas fontes e matérias recentes da data atual.",
+        "ajustes": []
+      },
+      "fontes": [
+        {
+          "n": 1,
+          "titulo": "'Rebelião no Corinthians': jornal espanhol destaca crise no ...",
+          "url": "https://www.oliberal.com/esportes/rebeliao-no-corinthians-jornal-espanhol-destaca-crise-no-clube-paulista-1.1206791",
+          "dominio": "oliberal.com",
+          "data": "Wed, 23 Dec 2026 13:00:00 GMT",
+          "trecho": "A crise no Corinthians parece não ter fim e já ganhou repercussão na imprensa internacional. crise financeira, com uma dívida acumulada de R$ 2,8 bilhões.",
+          "completo": "",
+          "manchete": false
+        },
+        {
+          "n": 2,
+          "titulo": "'Rebelião no Corinthians': jornal espanhol destaca crise no ...",
+          "url": "https://www.estadao.com.br/esportes/futebol/rebeliao-no-corinthians-jornal-espanhol-destaca-crise-no-clube-paulista",
+          "dominio": "estadao.com.br",
+          "data": "Wed, 23 Dec 2026 13:00:00 GMT",
+          "trecho": "Na Espanha, o jornal As repercutiu o momento delicado das finanças do clube paulista e chamou a postura dos atletas de “rebelião”. “O Corinthians quer encerrar",
+          "completo": "",
+          "manchete": false
+        },
+        {
+          "n": 3,
+          "titulo": "‘Rebelião no Corinthians’: jornal espanhol destaca crise no clube paulista",
+          "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOcEZGWGptUTNrQy1TbHNtQmNEcU5rT0pTcGdrNzdkeG1qaDRKNHo2V0o5bzFBQnF6V2tVS0h1bUN1a1FPdkZqckowZ2Y0d25xU0pKZ3ZjNmJtcG1wZHBaMWtPVnp0M1VnVGt2RWFOTGhCVko1ZVkwS2l1cHdRX3U4MEY4Z0d0Ymw1TzVTeWJLV05BSFBQV1QwQ2h4c2U0clU3NGdKdmNGSnRnLWdQSWlBdnMwSmRYRktLN0ZORHpqbGRMcm9hZ2tCNnA1LU1UU29RT05hSjlEalcwdw?oc=5",
+          "dominio": "uol.com.br",
+          "data": "2026-12-23",
+          "trecho": "‘Rebelião no Corinthians’: jornal espanhol destaca crise no clube paulista",
+          "completo": "",
+          "manchete": true
+        },
+        {
+          "n": 4,
+          "titulo": "'Rebelião': crise financeira no Corinthians é destaque na Espanha",
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQcHFGLTRBZ0xEZDZYYWtqTFBORXliQXBGV3lhbXZIN0V5LURQNXdKWEcyNENZNFFmcEZ6anBWYXVad2FIOEZrSmJMS29KaC1pTDNfY2x0MVRiTHpuQndYZmhKdWVMdEtfZlQ1ZzlkUlBHamJkekhhSk9RT3B6T0d3aXhsWlNrV0ZERzl6ZHd1VFZuWkVEVEVncWxYa3JzR1lOcXF5Y2p30gGrAUFVX3lxTFBWdGV1QVozOUo4X1pPUmtuRUUyRGxYVW9FY2JQWi1Mb01iUDAtUDhWZC1DaEMtQk9zMlBKd05PNkZ5R2NDTE1SUU1RZXBfZVRDM1lnOUpVQ042ajBJSFA1SzJnT1JUZUlBRmFwV01MSG1adnBidno5VFJtSVFXeWlIcGxNaFpmQUtXbUlvbC03TFFYMmV0QkpBclcwQWdvODVuUjQzVHZQV2VRaw?oc=5",
+          "dominio": "esporte.ig.com.br",
+          "data": "2026-12-23",
+          "trecho": "'Rebelião': crise financeira no Corinthians é destaque na Espanha",
+          "completo": "",
+          "manchete": true
+        },
+        {
+          "n": 5,
+          "titulo": "‘Rebelião no Corinthians’: jornal espanhol destaca crise no clube paulista",
+          "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNM3dlMkgycDlsN0g2MnV4bzhwVU8tUGNwdEsyRzQxR29lSWVhb3E2Q0x0OGhBLTZ3OXo3OFpHejFJOEpVRzV3eTV5eWFkazBGNTBRb1pRTGc0ZC11S091ZmpaeHJXVHJsRmdQU0tQOVhLVmkzWkNLbkgweVJFcDVMcFN3SGNKSWdQOGgxekRDNmZZcWlxS182OXVjUjBTeGVObElQOVd3RU5yLWxRSmtmd3Nwd1g4c29WRGt3MW1HRDlBSmpmMnR2Tm4yczFMR0E?oc=5",
+          "dominio": "tribunadosertao.com.br",
+          "data": "2026-12-23",
+          "trecho": "‘Rebelião no Corinthians’: jornal espanhol destaca crise no clube paulista",
+          "completo": "",
+          "manchete": true
+        },
+        {
+          "n": 6,
+          "titulo": "Jornal espanhol chama de “rebelião” impasse entre jogadores e Corinthians",
+          "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPR2NPZFZicXdHc1FlWTJMMm1HeTdJLTdqV19qb0lqSThoTnZ0Z3BhZTh2ZGxtYWo1eVlkdDdKemFsNUJnRVc5Y0NaREQ1blNEczQ2cFpaSlZZODVkNmduUHRDQWpGNVBOTGRTNUszcHNVbkpGdmk5d21WTWtLRVhKd291S3ZiSmIzeG13cm9adjlRenMzM0RXSTcwNW9GYVJwdmtGOXFfeGR6dHNZbV8wLU9BckpEbkF3bWxHZXRzLW1TVDh6NUVjbFZhME94M04t?oc=5",
+          "dominio": "tribunadoagreste.com.br",
+          "data": "2026-12-23",
+          "trecho": "Jornal espanhol chama de “rebelião” impasse entre jogadores e Corinthians",
+          "completo": "",
+          "manchete": true
+        }
+      ],
+      "n": 3
+    },
+    {
+      "manchete": "Fifa define sede da repescagem para a Copa do Mundo Feminina de 2027; veja",
+      "veiculo": "CNN Brasil",
+      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOcmM0N3AwVlFZb3ZMNXpPV2pfbDJ6ckJPQ182TzZYOWg5RlRmRTNtWlhKTDllc1lKUjNRTkpjNXBsV2VLcm5KbC05MkNFMFBaSUNScFVzUTAya0Q1cG91a2JuZzhDSTl3NkhGaEpEWXZQY2NzYkNKY0hWMk55aV90NnRnWGxMeElMMF8xbkpzMGNIWUlhWGZkMzR2azJxZ3FDWUhORHFxbk9mdVZwYWVvVWY2ZHNLc2l0bGY2MUU0VVZqdEhFSlJSVzhhanlNRFk?oc=5",
+      "assunto": "Fifa define sede da repescagem para a Copa do Mundo Feminina de 2027",
+      "editoria": "seleção",
+      "nota": 5,
+      "violencia": false,
+      "checagem": {
+        "afirmacoes": [
+          {
+            "texto": "A Fifa definiu a sede da repescagem para a Copa do Mundo Feminina de 2027.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              3
+            ],
+            "independentes": 2,
+            "oficial": false,
+            "veiculos": [
+              "CNN Brasil",
+              "UOL"
+            ],
+            "reconhecidos": 2
+          },
+          {
+            "texto": "Rabat, no Marrocos, será a sede da fase final da repescagem para a Copa do Mundo Feminina de 2027.",
+            "status": "FONTE ÚNICA",
+            "fontes": [
+              2
+            ],
+            "independentes": 1,
+            "oficial": false,
+            "veiculos": [
+              "ge"
+            ],
+            "reconhecidos": 1
+          }
+        ],
+        "fato_central": "A Fifa definiu a sede da repescagem para a Copa do Mundo Feminina de 2027.",
+        "ressalvas": "A matéria detalhando a cidade exata é de fonte única, pois as demais matérias são apenas manchetes parciais.",
+        "lados": "",
+        "data_do_fato": "23/12/2026",
+        "veredito": "PASSA",
+        "motivo": "O fato central é recente e está confirmado pelas manchetes das fontes oficiais do dia 23/12/2026.",
+        "ajustes": []
+      },
+      "fontes": [
+        {
+          "n": 1,
+          "titulo": "Fifa define sede da repescagem para a Copa do Mundo Feminina de 2027; veja",
+          "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOcmM0N3AwVlFZb3ZMNXpPV2pfbDJ6ckJPQ182TzZYOWg5RlRmRTNtWlhKTDllc1lKUjNRTkpjNXBsV2VLcm5KbC05MkNFMFBaSUNScFVzUTAya0Q1cG91a2JuZzhDSTl3NkhGaEpEWXZQY2NzYkNKY0hWMk55aV90NnRnWGxMeElMMF8xbkpzMGNIWUlhWGZkMzR2azJxZ3FDWUhORHFxbk9mdVZwYWVvVWY2ZHNLc2l0bGY2MUU0VVZqdEhFSlJSVzhhanlNRFk?oc=5",
+          "dominio": "cnnbrasil.com.br",
+          "data": "2026-12-23",
+          "trecho": "Fifa define sede da repescagem para a Copa do Mundo Feminina de 2027; veja",
+          "completo": "",
+          "manchete": true
+        },
+        {
+          "n": 2,
+          "titulo": "Rabat, no Marrocos, será a sede da fase final da repescagem para a Copa do Mundo Feminina 2027",
+          "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxPeHdENHZ2ZlFaWWc2dUFkUFZhaHM0dlVHR1pLTGN4QVl0T3llZ1NiZ2pnVjFqYlp5Qkd4b1c4UV90WTZpNkJmZDM2V3hQNlM3a0pWc0tkZmJ3Tjk5c2FMd1NMeTFBaE01YzBEUl9nNlhCU2F3VlRxaHNQSnVRaDQ5V0pQV1gzRDRGLTNPZFJjdGgydmRqbFJCUl9BdGdFSF94QlV3TkNUZFpqRW40b00yMmZ2MFBBRFpOYlYyWlgtQjNBSFdtcjhSYUZvUVN6NTJOMUdBWmZKbkw3TkZMNTkydVo3eW9BbU1jY0IwTi0wNVpzNGRhb3JDZ2NmckXSAYsCQVVfeXFMTVd0TFBUbkozZ3pkNnR6bXJmb1JoV3gwVWJLVzc4V1U3YURYT1lza2NFRFZjU1QtVEVvNFg0R1U0a1RCRzhIRDRsSEdJLW9rQzcyRl9Kc05RUUJnS2phNlhSZGotM01qV0tydHdVdFd3d1RkTll3THV4djJ6bHNDai1ac1I2MzdESkgzaUd1bS0xYVZ3b1p5WmthOW5xaFROc045X25pbENEUEdCRXBkbThoRzl4YjkxWjFESXlScWFhcnE4OEg1QkJ0czdYemJrdGxLQ29CMENsdnVrQnNKRS04N1M1NFk0T3V6SmEzMFJoc25SbE1MSkl3c2xPYWVDTFQzM2xwNDhHVzk0?oc=5",
+          "dominio": "ge.globo.com",
+          "data": "2026-12-23",
+          "trecho": "Rabat, no Marrocos, será a sede da fase final da repescagem para a Copa do Mundo Feminina 2027",
+          "completo": "",
+          "manchete": true
+        },
+        {
+          "n": 3,
+          "titulo": "Fifa define data da repescagem da Copa 2027; Brasil conhecerá adversário",
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOWG9LNlV5bVViOGIyQ18tNGRkeVJOcXMwUW56aUQ5UmhaU0FSU1kwMkNYNkloSFlBV21UWVJxMWF4SmRRWmE4alZpc0FUaTRXTFctMzBSSXpFY21tM0FIVnpSY3RWcTZ2d0xJZFB6WkJWZ3JFeXRwTmFYMEVTMmhwOW8wek54Y0ZpeVVhdUdienN4eDJveW9mb2pROVNHclA5clk4?oc=5",
+          "dominio": "uol.com.br",
+          "data": "2026-12-23",
+          "trecho": "Fifa define data da repescagem da Copa 2027; Brasil conhecerá adversário",
+          "completo": "",
+          "manchete": true
+        },
+        {
+          "n": 4,
+          "titulo": "Fifa abre terceira fase de venda de ingressos para Copa feminina no Brasil",
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNbFFxdDRxOVpSeks3ekp0Mm91OFdKdWpJVUZlNGhXdDRIZjNLdHFZUkdhY1p5TjZxMEVVUVdnUVZIUnh0X1pPOTQxSVcyZ1FrLTJvMC1jc0tlOS1TM3hXYnhrakRhQmVMUkZPZ3NvdVk4VW1rbmx2ZGxzRjF0V202N2ZQUHAxM3JDWlQ4blNPZ3NSemltSDBoS0NCRDYyNnQtT01ITG54Q1ZjanRCX20wYm9QOXhBUjg?oc=5",
+          "dominio": "opopular.com.br",
+          "data": "2026-12-21",
+          "trecho": "Fifa abre terceira fase de venda de ingressos para Copa feminina no Brasil",
+          "completo": "",
+          "manchete": true
+        }
+      ],
+      "n": 1
+    }
+  ],
+  "noticias_fora": [],
+  "roteiro": {
+    "gancho_fala": "Dezenove meses sem pênalti para o Tottenham.",
+    "gancho_tela": "19 meses sem pênalti",
+    "cenas": [
+      {
+        "noticia": 2,
+        "fala": "O Tottenham está perto de completar dezenove meses e cinquenta e quatro partidas sem ter um pênalti a favor na Premier League. O técnico Roberto De Zerbi criticou a arbitragem e afirmou que prefere perder a ser desonesto.",
+        "tela": "Tottenham sem pênalti há 19 meses",
+        "editoria": "futebol internacional",
+        "destaque": "54 partidas",
+        "imagens": [
+          "referee whistle pitch",
+          "stadium floodlights night",
+          "soccer manager sideline"
+        ],
+        "imagem_ia": "a football stadium pitch at night with referee holding a whistle under bright floodlights.",
+        "carimbo": "ARBITRAGEM",
+        "contexto": "sem pênalti a favor na Premier League",
+        "modelo": "arbitragem",
+        "nome": "Tottenham",
+        "para": "Premier League",
+        "imagem_prompt": "referee whistle pitch",
+        "de": "",
+        "liga": "",
+        "itens": [],
+        "detalhes": []
+      },
+      {
+        "noticia": 3,
+        "fala": "E tem mais: o jornal espanhol As destacou a crise financeira do Corinthians e classificou a postura dos atletas como rebelião.",
+        "tela": "Corinthians na mira da imprensa europeia",
+        "editoria": "Brasileirão",
+        "destaque": "Crise financeira",
+        "imagens": [
+          "soccer club board meeting",
+          "empty stadium seats day",
+          "soccer stadium exterior"
+        ],
+        "imagem_ia": "a modern football stadium viewed from the exterior under an overcast sky.",
+        "carimbo": "FINANÇAS",
+        "contexto": "momento delicado nas finanças do clube",
+        "modelo": "dinheiro",
+        "nome": "Corinthians",
+        "imagem_prompt": "soccer club board meeting",
+        "de": "",
+        "para": "",
+        "liga": "",
+        "itens": [],
+        "detalhes": []
+      },
+      {
+        "noticia": 1,
+        "fala": "Na seleção: a Fifa definiu a sede da repescagem para a Copa do Mundo Feminina de dois mil e vinte e sete.",
+        "tela": "Fifa define sede da repescagem",
+        "editoria": "seleção",
+        "destaque": "Copa de 2027",
+        "imagens": [
+          "soccer stadium turf grass",
+          "world cup soccer ball",
+          "stadium tunnel view"
+        ],
+        "imagem_ia": "a soccer ball resting on the green grass of a stadium pitch with empty stands in the background.",
+        "carimbo": "DECISÃO",
+        "contexto": "sede da repescagem feminina",
+        "modelo": "tribunal",
+        "nome": "Fifa",
+        "imagem_prompt": "soccer stadium turf grass",
+        "de": "",
+        "para": "",
+        "liga": "",
+        "itens": [],
+        "detalhes": []
+      }
+    ],
+    "titulo": "Premier League: Tottenham sem pênalti e mais | VARzeiro",
+    "descricao": "O drama do Tottenham sem pênalti na Premier League, a crise financeira do Corinthians destacada na Europa e a sede da repescagem da Copa Feminina.",
+    "pergunta": "Qual foi o lance mais polêmico da rodada? 👇",
+    "hashtags": [
+      "futebol",
+      "premierleague",
+      "corinthians"
+    ],
+    "cartao_avisos": [],
+    "fechamento_fala": "Esse foi o giro da bola do VARzeiro. Amanhã tem mais: segue o canal.",
+    "fechamento_tela": "Amanhã tem *mais*",
+    "serie": "Giro da bola"
+  },
+  "duracao_estimada": 42,
+  "alertas": [],
+  "historico": [
+    {
+      "ts": "2026-12-23T13:37:17.073Z",
+      "acao": "criada"
+    },
+    {
+      "ts": "2026-12-23T13:46:48.616Z",
+      "acao": "ajuste: O revisor do canal achou estes problemas. Corrija TODOS, mudando só o texto (os fatos e as fontes não mudam):\n- notícia "
+    },
+    {
+      "ts": "2026-12-23T13:47:07.604Z",
+      "acao": "ajuste: O revisor do canal achou estes problemas. Corrija TODOS, mudando só o texto (os fatos e as fontes não mudam):\n- revisor:"
+    },
+    {
+      "ts": "2026-12-23T13:47:21.472Z",
+      "acao": "revisor: aprovar depois de 2 correção(ões)"
+    },
+    {
+      "ts": "2026-12-23T13:47:28.517Z",
+      "acao": "aprovada"
+    },
+    {
+      "ts": "2026-12-23T13:47:28.518Z",
+      "acao": "aprovada pelo agente revisor"
+    },
+    {
+      "ts": "2026-12-23T13:49:57.210Z",
+      "acao": "vídeo produzido"
+    },
+    {
+      "ts": "2026-12-23T13:49:57.213Z",
+      "acao": "vídeo aprovado"
+    },
+    {
+      "ts": "2026-12-23T13:49:57.215Z",
+      "acao": "vídeo aprovado pelo agente revisor"
+    },
+    {
+      "ts": "2026-12-23T13:50:43.895Z",
+      "acao": "agendado para 2026-12-23T15:30:00.000Z"
+    },
+    {
+      "ts": "2026-12-23T13:50:53.751Z",
+      "acao": "youtube agendado pelo Buffer"
+    },
+    {
+      "ts": "2026-12-23T13:50:54.513Z",
+      "acao": "tiktok agendado pelo Buffer"
+    },
+    {
+      "ts": "2026-12-23T15:30:48.325Z",
+      "acao": "publicado no instagram"
+    },
+    {
+      "ts": "2026-12-23T15:30:57.609Z",
+      "acao": "publicado no facebook"
+    }
+  ],
+  "descartes_edicao": 0,
+  "revisor": {
+    "modo": "sozinho",
+    "problemas": [
+      "revisor: abertura: A abertura é apenas uma frase isolada sobre um único assunto e não resume o fato mais forte nem apresenta o giro completo."
+    ],
+    "decisao": "aprovar",
+    "motivos": [],
+    "avisos": [
+      "ficou assim (forma, não conteúdo): revisor: abertura: A abertura é apenas uma frase isolada sobre um único assunto e não resume o fato mais forte nem apresenta o giro completo."
+    ],
+    "tentativas": 2,
+    "passos": [
+      "ajustar (6 problemas)",
+      "ajustar (1 problema)",
+      "aprovar"
+    ],
+    "em": "2026-12-23T13:47:21.472Z"
+  },
+  "versao": 3,
+  "telegram_msg": 237,
+  "mensagens": [
+    235,
+    236,
+    237,
+    239
+  ],
+  "aprovada_em": "2026-12-23T13:47:28.517Z",
+  "producao_pedida": "2026-12-23T13:47:28.517Z",
+  "video": {
+    "produzido_em": "2026-12-23T13:49:57.210Z",
+    "duracao": 52.333333,
+    "tamanho_mb": 3.2,
+    "file_id": "BAACAgEAAxkDAAPvayvRhPx4ccPvhUKwpCvEEoVPCjMAAtMIAALQemFFQZpHGEhYw_s9BA",
+    "telegram_msg": 239,
+    "prompts": [],
+    "minutos_producao": 1.6,
+    "voz": "Gemini (Puck)",
+    "trilha": {
+      "arquivo": "propria-pulso.mp3",
+      "id": "propria-pulso",
+      "titulo": "Pulso — eletrônico, baixo pulsando, bumbo reto (110 bpm)",
+      "autor": "Robô Jararaca (ferramentas/compor.py)",
+      "licenca": "própria",
+      "fonte": "composta por código, sem amostras de terceiros; copiada do Jararaca (mesmo dono)",
+      "adicionada_em": "2026-11-24T00:00:00.000Z"
+    },
+    "problemas": [],
+    "avisos_fabrica": [
+      "começa com a tela preta",
+      "termina com a tela preta",
+      "imagem parada por 6,3 s (a partir de 4,2 s)",
+      "imagem parada por 14,7 s (a partir de 10,5 s)",
+      "imagem parada por 5,3 s (a partir de 26,0 s)",
+      "imagem parada por 8,8 s (a partir de 37,0 s)",
+      "imagem parada por 5,5 s (a partir de 46,7 s)",
+      "volume em -15,4 LUFS (o certo é -14)"
+    ],
+    "versao": 1,
+    "imagens": [
+      [],
+      [],
+      []
+    ],
+    "creditos": [],
+    "aprovado_em": "2026-12-23T13:49:57.213Z"
+  },
+  "buffer_auto": {
+    "youtube": {
+      "id": "6b2bd1bd99c01d442d574a0a",
+      "quando": "2026-12-23T15:30:00.000Z",
+      "conta": "Varzeiro",
+      "criado_em": "2026-12-23T13:50:53.751Z"
+    },
+    "tiktok": {
+      "id": "6b2bd1be05e4ac1175059118",
+      "quando": "2026-12-23T15:30:00.000Z",
+      "conta": "canal.varzeiro",
+      "criado_em": "2026-12-23T13:50:54.513Z"
+    }
+  },
+  "redes": {
+    "instagram": {
+      "id": "18123993851011504",
+      "permalink": "https://www.instagram.com/reel/DhS9B1fhDys/",
+      "quando": "2026-12-23T15:30:42+0000"
+    },
+    "facebook": {
+      "id": "1201528635648048",
+      "permalink": "https://www.facebook.com/reel/1201528635648048/",
+      "quando": "2026-12-23T15:30:57.609Z"
+    }
+  }
+}
