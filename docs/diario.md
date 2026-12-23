@@ -175,3 +175,8 @@
 ## 22/12/2026 — [motor] Telegram fora do ar não joga fora o vídeo pronto
 - A V261222-5 do VARzeiro ficou pronta e aprovada, mas a mensagem do Telegram falhou ("sem conexão") e o vídeo se perdeu.
 - Com o editor aprovando sozinho, o robô anota no log e segue: guarda o vídeo no GitHub e agenda. Se é o Igor que aprova, o erro continua (precisa do botão).
+
+## 22/12/2026 — [motor] foto de banco que ninguém conferiu não entra no vídeo
+- Com Gemini e Groq sem cota, o robô usava a foto sem olhar: a V261222-5 do VARzeiro ganhou uma personagem 3D de decote e um videogame antigo.
+- Agora, sem conferência, a cena usa imagem de IA, a foto anterior já conferida ou o cartão de texto. O vídeo sai do mesmo jeito.
+- Estoque: refazer troca só a imagem recusada (antes trocava as das 4 partes, porque todas são da mesma notícia).
