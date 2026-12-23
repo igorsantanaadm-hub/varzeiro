@@ -1,7 +1,7 @@
 {
   "id": "V261222-5",
   "criada_em": "2026-12-22T18:53:11.434Z",
-  "status": "com_video",
+  "status": "video_aprovado",
   "categoria": "atemporal",
   "reserva": true,
   "edicao": {
@@ -1028,6 +1028,18 @@
     {
       "ts": "2026-12-23T21:07:39.359Z",
       "acao": "refazer vídeo a pedido do Igor (imagens sem relação com o tema)"
+    },
+    {
+      "ts": "2026-12-23T21:17:09.089Z",
+      "acao": "vídeo produzido"
+    },
+    {
+      "ts": "2026-12-23T21:17:09.092Z",
+      "acao": "vídeo aprovado"
+    },
+    {
+      "ts": "2026-12-23T21:17:09.093Z",
+      "acao": "vídeo aprovado pelo agente revisor"
     }
   ],
   "revisor": {
@@ -1052,24 +1064,27 @@
   "aprovada_em": "2026-12-22T18:53:11.434Z",
   "producao_pedida": "2026-12-23T21:07:39.359Z",
   "video": {
-    "produzido_em": "2026-12-22T21:35:49.673Z",
-    "duracao": 40.375,
-    "tamanho_mb": 5.5,
-    "file_id": "BAACAgEAAxkDAAPmayrtNZj_8asQC4co2QwIzPmjnF8AAqsJAAJOdllFIqlK_xRLc_k9BA",
-    "telegram_msg": 230,
+    "produzido_em": "2026-12-23T21:17:09.088Z",
+    "duracao": 42.083333,
+    "tamanho_mb": 10.3,
+    "file_id": "BAACAgEAAxkDAAPyayw6VF7_IV0x06lBnLrveN8i_JIAAioJAALQemFF-urvrZF1nx89BA",
+    "telegram_msg": 242,
     "prompts": [
-      "retro soccer boots vintage shoes",
+      "soccer field grass",
+      "soccer ball on grass",
       "empty stadium stands",
-      "classic leather soccer ball",
-      "old soccer goalpost",
-      "classic football pitch"
+      "soccer ball close up",
+      "soccer goal net",
+      "football pitch lines",
+      "soccer field aerial",
+      "soccer ball in goal net"
     ],
-    "minutos_producao": 7.8,
+    "minutos_producao": 8.3,
     "voz": "Gemini (Puck)",
     "trilha": {
-      "arquivo": "propria-pulso.mp3",
-      "id": "propria-pulso",
-      "titulo": "Pulso — eletrônico, baixo pulsando, bumbo reto (110 bpm)",
+      "arquivo": "propria-documentario.mp3",
+      "id": "propria-documentario",
+      "titulo": "Documentário — piano de feltro e cordas, sem bateria forte (80 bpm)",
       "autor": "Robô Jararaca (ferramentas/compor.py)",
       "licenca": "própria",
       "fonte": "composta por código, sem amostras de terceiros; copiada do Jararaca (mesmo dono)",
@@ -1078,13 +1093,28 @@
     "problemas": [],
     "avisos_fabrica": [
       "começa com a tela preta",
-      "termina com a tela preta",
-      "imagem parada por 10,5 s (a partir de 4,0 s)",
-      "imagem parada por 6,5 s (a partir de 31,7 s)"
+      "termina com a tela preta"
     ],
-    "versao": 2,
+    "versao": 3,
     "imagens": [
-      [],
+      [
+        {
+          "id": "pixabayv:208387",
+          "banco": "video",
+          "credito": "Pixabay / ThomaLutfpv",
+          "ia": false,
+          "video": true,
+          "do_acervo": false
+        },
+        {
+          "id": "openverse:a5cd960a-2a4c-4aec-bf50-3f70bb97c508",
+          "banco": "openverse",
+          "credito": "shawnzrossi / CC BY 2.0",
+          "ia": false,
+          "video": false,
+          "do_acervo": false
+        }
+      ],
       [
         {
           "id": "pixabayv:239973",
@@ -1095,9 +1125,9 @@
           "do_acervo": false
         },
         {
-          "id": "openverse:0684c229-cc5b-4130-bd33-3d525acdd78e",
+          "id": "openverse:a01679c1-9c62-488c-bc97-e9255e0d2ee8",
           "banco": "openverse",
-          "credito": "Tigist Sapphire / CC BY-SA 2.0",
+          "credito": "@mist3ry30 / CC BY 2.0",
           "ia": false,
           "video": false,
           "do_acervo": false
@@ -1113,29 +1143,51 @@
           "do_acervo": false
         },
         {
-          "id": "openverse:e1a795fe-ea2a-4fb6-8fc3-25dbba0ae38b",
+          "id": "openverse:258e780e-7b47-4f68-8001-e8cc9052587e",
           "banco": "openverse",
-          "credito": "France1978 / CC BY-SA 2.0",
+          "credito": "See-ming Lee (SML) / CC BY 2.0",
           "ia": false,
           "video": false,
           "do_acervo": false
         }
       ],
-      []
+      [
+        {
+          "id": "pixabayv:184484",
+          "banco": "video",
+          "credito": "Pixabay / Matthias_Groeneveld",
+          "ia": false,
+          "video": true,
+          "do_acervo": false
+        },
+        {
+          "id": "openverse:603da40d-9622-491f-bf63-d0bccb879123",
+          "banco": "openverse",
+          "credito": "HolgerLi / domínio público",
+          "ia": false,
+          "video": false,
+          "do_acervo": false
+        }
+      ]
     ],
     "creditos": [
+      "Pixabay / ThomaLutfpv",
+      "shawnzrossi / CC BY 2.0",
       "Pixabay / Valentin_Aleksandrov",
-      "Tigist Sapphire / CC BY-SA 2.0",
+      "@mist3ry30 / CC BY 2.0",
       "Pixabay / Boal",
-      "France1978 / CC BY-SA 2.0"
+      "See-ming Lee (SML) / CC BY 2.0",
+      "Pixabay / Matthias_Groeneveld",
+      "HolgerLi / domínio público"
     ],
-    "aprovado_em": "2026-12-22T21:35:49.677Z"
+    "aprovado_em": "2026-12-23T21:17:09.092Z"
   },
   "mensagens": [
     227,
-    230
+    230,
+    242
   ],
-  "revisor_agendar": "2026-12-22T21:35:49.678Z",
+  "revisor_agendar": "2026-12-23T21:17:09.093Z",
   "imagens_recusadas": [
     "openverse:85862c31-2c58-45c2-a9be-629d5430e020",
     "pixabayv:202749",
