@@ -1,0 +1,547 @@
+{
+  "id": "V261224-1",
+  "criada_em": "2026-12-24T13:37:16.293Z",
+  "status": "aprovada",
+  "categoria": "giro",
+  "edicao": {
+    "nome": "dia",
+    "tipo": "giro",
+    "texto": "12:30",
+    "publicar_em": "2026-12-24T15:30:00.000Z"
+  },
+  "vence_em": "2026-12-24T23:37:16.293Z",
+  "tema": "Palmeiras leva R$ 96 milhões e conquista a Copa do Brasil · Richarlison é anunciado pelo Trabzonspor, da Turquia · Lendas do futebol se despedem de suas seleções em 2026",
+  "noticias": [
+    {
+      "manchete": "ESPECIAL COPA DO BRASIL: Palmeiras leva R$ 96 milhões e conquista a primeira final única",
+      "veiculo": "Futebol Interior",
+      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNUE1RQ0x0b1lfMHZHd2o2dlZja25RTEhFY0JYZjhJUTk3bDJQaWt1YnZfLUF6LWpDUDRLanR2emFzeXhtUXlBR1FRbFI4ZWozekdYU3FNcFpVV1NsSUN2QzFBNDlSQmdiejJobzlIVUtsUEh0b1dWQ3FuQUZ0UDVPbVc2VGdkMWEyRzI4aXBjV2gzZVBYeTkyZTc2VnRIYjAwRGMwNkVOYmR0WjhYZzlic3Ewa3pUQVJaa2p2anlUWQ?oc=5",
+      "assunto": "Palmeiras leva R$ 96 milhões e conquista a Copa do Brasil",
+      "editoria": "copas",
+      "nota": 9,
+      "violencia": false,
+      "checagem": {
+        "afirmacoes": [
+          {
+            "texto": "O Palmeiras conquistou a Copa do Brasil de 2026 ao vencer o Grêmio por 2 a 1 em Brasília, na primeira final em jogo único da história da competição, levando cerca de R$ 96 milhões em premiações.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2,
+              3,
+              4,
+              5
+            ],
+            "independentes": 5,
+            "oficial": true,
+            "veiculos": [
+              "diariodoestadogo.com.br",
+              "lance.com.br",
+              "brasileirao.com.br",
+              "reporterpb.com.br",
+              "cbf.com.br"
+            ],
+            "reconhecidos": 2
+          },
+          {
+            "texto": "O Palmeiras liderou o ranking de premiações do futebol brasileiro em 2026 ao acumular aproximadamente R$ 309 milhões.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2,
+              3
+            ],
+            "independentes": 3,
+            "oficial": false,
+            "veiculos": [
+              "diariodoestadogo.com.br",
+              "lance.com.br",
+              "brasileirao.com.br"
+            ],
+            "reconhecidos": 1
+          },
+          {
+            "texto": "O Flamengo terminou na segunda posição do ranking de premiações de 2026, recebendo cerca de R$ 85 milhões, após se sagrar campeão brasileiro.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2,
+              3
+            ],
+            "independentes": 3,
+            "oficial": false,
+            "veiculos": [
+              "diariodoestadogo.com.br",
+              "lance.com.br",
+              "brasileirao.com.br"
+            ],
+            "reconhecidos": 1
+          },
+          {
+            "texto": "Flamengo e Palmeiras disputarão a Supercopa Rei 2027 no dia 24 de janeiro de 2027, no estádio Mané Garrincha, em Brasília.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              4,
+              5
+            ],
+            "independentes": 2,
+            "oficial": true,
+            "veiculos": [
+              "reporterpb.com.br",
+              "cbf.com.br"
+            ],
+            "reconhecidos": 1
+          }
+        ],
+        "fato_central": "O Palmeiras conquistou o título da Copa do Brasil de 2026 ao vencer o Grêmio por 2 a 1 em jogo único em Brasília, acumulando cerca de R$ 96 milhões com a campanha e liderando o faturamento em premiações no futebol brasileiro no ano.",
+        "ressalvas": "Os valores de premiação são aproximados devido a conversões de moeda e exclusão inicial de repasses específicos da Série A em alguns levantamentos.",
+        "lados": "",
+        "data_do_fato": "06/12/2026",
+        "veredito": "PASSA",
+        "motivo": "Todas as informações centrais sobre a conquista da Copa do Brasil pelo Palmeiras, os valores de premiação e a realização da final única em Brasília estão amplamente confirmadas e detalhadas pelas fontes oficiais e jornalísticas.",
+        "ajustes": []
+      },
+      "fontes": [
+        {
+          "n": 1,
+          "titulo": "Palmeiras lidera premiações de 2026 com Libertadores e Copa do Brasil",
+          "url": "https://diariodoestadogo.com.br/palmeiras-lidera-premiacoes-de-2026-com-libertadores-e-copa-do-brasil",
+          "dominio": "diariodoestadogo.com.br",
+          "data": "Wed, 23 Dec 2026 15:28:19 GMT",
+          "trecho": "FUTEBOL — O Palmeiras foi o grande destaque do futebol brasileiro em 2026, liderando o ranking de premiações ao acumular aproximadamente R$ 309 milhões. O clube se destacou com as conquistas da Libertadores e da Copa do Brasil, eventos que renderam receitas significativas ao Alviverde. A taça da Libertadores, que o Palmeiras levantou no final do ano, garantiu cerca de R$ 190 milhões, enquanto o título da Copa do Brasil contribuiu com aproximadamente R$ 96 milhões. [...] Apesar da eliminação na Copa Intercontinental, a participação no torneio ainda adicionou cerca de R$ 11 milhões à arrecadação. Flamengo em Segundo Lugar Em um ano competitivo, o Flamengo terminou na segunda posição do ranking de premiações, recebendo cerca de R$ 85 milhões. [...] Corinthians Fica em Quinto Essa disparidade entre o sucesso na Libertadores e o desempenho nacional ressalta a necessidade de ajustes para o pró",
+          "completo": "FUTEBOL — O Palmeiras foi o grande destaque do futebol brasileiro em 2026, liderando o ranking de premiações ao acumular aproximadamente R$ 309 milhões. O clube se destacou com as conquistas da Libertadores e da Copa do Brasil, eventos que renderam receitas significativas ao Alviverde. A taça da Libertadores, que o Palmeiras levantou no final do ano, garantiu cerca de R$ 190 milhões, enquanto o título da Copa do Brasil contribuiu com aproximadamente R$ 96 milhões. Apesar da eliminação na Copa Intercontinental, a participação no torneio ainda adicionou cerca de R$ 11 milhões à arrecadação. Flamengo em Segundo Lugar Em um ano competitivo, o Flamengo terminou na segunda posição do ranking de premiações, recebendo cerca de R$ 85 milhões. O clube Rubro-Negro se sagrou campeão do Campeonato Brasileiro, e sua performance na Libertadores, onde alcançou a semifinal, também foi crucial para o resultado financeiro, beneficiando-se da nova distribuição de receitas da Libra, que considera a classificação dos times na competição. Essa combinação de conquistas garantiu uma significativa receita ao clube carioca, que não apenas se destacou em títulos, mas também no desempenho financeiro. Fluminense e Grêmio Fecham o Pódio O Fluminense, por sua vez, ocupa a terceira colocação, com aproximadamente R$ 69 milhões em premiações. O desempenho na Libertadores foi o principal motor para essa arrecadação, com cerca de R$ 51 milhões recebidos, o que equivale a 74% do total das premiações do Tricolor das Laranjeiras ao longo da temporada. O clube mostrou solidez em suas competições, garantindo uma base financeira robusta. O Grêmio encerrou 2026 em quarto lugar, acumulando aproximadamente R$ 62 milhões. O vice-campeonato na Copa do Brasil foi fundamental para essa receita, adicionando cerca de R$ 52 milhões à contabilidade do Tricolor. Apesar de não ter alcançado o título, a performance na competição nacional foi crucial para que o time gaúcho se mantivesse entre os mais premiados do futebol brasileiro. Corinthians Fica em Quinto Completando o top 5, o Corinthians arrecadou cerca de R$ 57 milhões em premiações. A participação na Libertadores foi um fator decisivo, com aproximadamente R$ 40 milhões recebidos pela campanha na competição continental. No entanto, o desempenho do Timão no Campeonato Brasileiro não foi tão expressivo, terminando a competição na 12ª posição. Essa disparidade entre o sucesso na Libertadores e o desempenho nacional ressalta a necessidade de ajustes para o próximo ciclo. — veja mais em lance a lance Estes resultados revelam um ano financeiro positivo para os clubes que dominaram a cena do futebol brasileiro, destacando a importância das competições continentais e nacionais na geração de receitas. O Palmeiras, ao celebrar suas taças, iniciou 2027 com perspectivas promissoras e um elenco motivado. Enquanto isso, o Flamengo, Fluminense, Grêmio e Corinthians continuarão suas respectivas jornadas, buscando melhorar seu desempenho e ampliar suas receitas no próximo ano. Para mais informações sobre o Corinthians, acompanhe as últimas notícias do clube.",
+          "manchete": false
+        },
+        {
+          "n": 2,
+          "titulo": "Retrô 2026: quem mais lucrou no futebol brasileiro",
+          "url": "https://www.lance.com.br/futebol-nacional/retro-2026-quem-mais-lucrou-no-futebol-brasileiro.html",
+          "dominio": "lance.com.br",
+          "data": "Wed, 23 Dec 2026 15:00:00 GMT",
+          "trecho": "Retrô 2026: quem mais lucrou no futebol brasileiro Veja os 5 clubes que mais faturaram em 2026 com premiações A temporada 2026 chegou ao fim com Palmeiras e Flamengo entre os principais protagonistas do futebol brasileiro. Enquanto o clube paulista conquistou a Libertadores e a Copa do Brasil, o Rubro-Negro levantou a taça do Campeonato Brasileiro. Além dos títulos, as campanhas nas principais competições nacionais e internacionais renderam premiações milionárias aos clubes ao longo do ano. ➡️Siga o Lance! no WhatsApp e acompanhe em tempo real as principais notícias do esporte [...] Palmeiras lidera ranking de premiações em 2026 O Palmeiras terminou a temporada com a maior arrecadação em premiações entre os clubes brasileiros. Os títulos da Libertadores e da Copa do Brasil foram determinantes para a liderança alviverde. A conquista da Libertadores 2026 rendeu aproximadamente R$ 190 milhõ",
+          "completo": "Retrô 2026: quem mais lucrou no futebol brasileiro Veja os 5 clubes que mais faturaram em 2026 com premiações Favorite o Lance! no Google Palmeiras celebra o título levantando a taça, cercado pelo elenco com medalhas. A temporada 2026 chegou ao fim com Palmeiras e Flamengo entre os principais protagonistas do futebol brasileiro. Enquanto o clube paulista conquistou a Libertadores e a Copa do Brasil, o Rubro-Negro levantou a taça do Campeonato Brasileiro. Além dos títulos, as campanhas nas principais competições nacionais e internacionais renderam premiações milionárias aos clubes ao longo do ano. ➡️Siga o Lance! no WhatsApp e acompanhe em tempo real as principais notícias do esporte Os valores distribuídos não contemplam apenas os campeões. O avanço às fases decisivas de torneios como Libertadores e Copa do Brasil, além do desempenho nas competições disputadas durante a temporada, também garantiu receitas importantes às equipes. Nesse cenário, o Palmeiras terminou 2026 na liderança do ranking de premiações, seguido por Flamengo, Fluminense, Grêmio e Corinthians. O Alviverde acumulou aproximadamente R$ 309 milhões em premiações, considerando os valores apresentados no levantamento. O Flamengo aparece na segunda colocação, com cerca de R$ 85 milhões, enquanto o Fluminense fecha o pódio, com aproximadamente R$ 69 milhões. Valores estão aproximados devido a premiações em outras moedas, com valores variáveis de conversão. Veja os cinco clubes que mais receberam premiações em 2026 1. Palmeiras – aproximadamente R$ 309 milhões 2. Flamengo – aproximadamente R$ 85 milhões 3. Fluminense – aproximadamente R$ 69 milhões 4. Grêmio – aproximadamente R$ 62 milhões 5. Corinthians – aproximadamente R$ 57 milhões Premiações em 2026: Palmeiras R$ 309 mi, Flamengo R$ 85 mi, Fluminense R$ 69 mi, Grêmio R$ 62 mi e Corinthians R$ 57 mi. Palmeiras lidera ranking de premiações em 2026 O Palmeiras terminou a temporada com a maior arrecadação em premiações entre os clubes brasileiros. Os títulos da Libertadores e da Copa do Brasil foram determinantes para a liderança alviverde. A conquista da Libertadores 2026 rendeu aproximadamente R$ 190 milhões (US$ 32,27 milhões), enquanto o título da Copa do Brasil garantiu cerca de R$ 96 milhões ao clube paulista. Mesmo após a eliminação na Copa Intercontinental, o Palmeiras ainda aumentou sua arrecadação com a participação no torneio, que rendeu aproximadamente R$ 11 milhões (US$ 2 milhões). Palmeiras comemora a Libertadores 2026, levantando o troféu com jogadores e torcedores sob confetes. Flamengo fica na segunda colocação Campeão brasileiro em 2026, o Flamengo aparece na segunda posição do ranking, com aproximadamente R$ 85 milhões em premiações. Além da conquista nacional, o Rubro-Negro também teve uma campanha de destaque na Libertadores, competição na qual chegou à semifinal. O desempenho nas duas competições foi importante para a arrecadação rubro-negra. No Campeonato Brasileiro, o clube também esteve entre os principais beneficiados pela distribuição de receitas da Libra, que considera a classificação final de seus integrantes na competição. Bruno Henrique e Arrascaeta levantam réplica da taça do Brasileiro (Foto: Adriano Fontes/Flamengo) Fluminense tem Libertadores como principal fonte de premiação O Fluminense encerrou 2026 na terceira colocação, com aproximadamente R$ 69 milhões arrecadados em premiações. A campanha na Libertadores foi o principal fator para o resultado financeiro do Tricolor das Laranjeiras. A participação no torneio continental rendeu cerca de R$ 51 milhões ao clube. O valor corresponde a aproximadamente 74% de toda a arrecadação tricolor em premiações nas competições disputadas ao longo da temporada. Jogadores do Fluminense celebram a virada sobre o Inter, com torcida ao fundo. Grêmio aparece em quarto lugar após vice da Copa do Brasil O Grêmio terminou o ano na quarta posição, com aproximadamente R$ 62 milhões em premiações. O principal responsável pelo resultado foi o desempenho na Copa do Brasil, competição na qual o time gaúcho chegou à decisão e terminou como vice-campeão. A campanha garantiu cerca de R$ 52 milhões ao Tricolor. O valor ficou abaixo dos aproximadamente R$ 96 milhões recebidos pelo Palmeiras, campeão do torneio, mas representou a maior parte da arrecadação gremista com premiações em 2026. Elenco do Grêmio comemorando permanência na Série A Corinthians fecha o top 5 O Corinthians completa a lista dos cinco clubes que mais receberam premiações na temporada, com aproximadamente R$ 57 milhões. A participação na Libertadores teve peso importante no resultado financeiro do Timão. A equipe recebeu cerca de R$ 40 milhões pela campanha na competição continental, principal fonte de premiação do clube ao longo do ano. Kaio César, Matheus Bidu e Bidon comemoram gol do Corinthians 📲 De olho no Lance! e no Futebol Nacional. Todas as notícias, informações e acontecimentos em um só lugar. Mais LANCE! Agente revela oferta milionária do Napoli por Giay e expli",
+          "manchete": false
+        },
+        {
+          "n": 3,
+          "titulo": "Palmeiras lidera em premiações e abre R$ 224 milhões sobre o campeão brasileiro em 2026",
+          "url": "https://www.brasileirao.com.br/palmeiras-ranking-premiacoes-2026",
+          "dominio": "brasileirao.com.br",
+          "data": "Wed, 23 Dec 2026 17:45:53 GMT",
+          "trecho": "Como o Palmeiras abriu vantagem nas premiações? A Libertadores e a Copa do Brasil foram as duas maiores fontes de premiação do Palmeiras. O time venceu o Estudiantes na final continental, em Montevidéu, e bateu o Grêmio por 2 a 1 em Brasília, na primeira final em jogo único da história da copa nacional. A conta da Copa do Brasil 01 · Fases anterioresPalmeiras e Grêmio somaram R$ 18 milhões cada antes da final. 02 · Cota da finalR$ 78 milhões para o campeão e R$ 34 milhões para o vice. [...] 03 · Total da campanhaR$ 96 milhões para o Palmeiras e R$ 52 milhões para o Grêmio. Segundo a Confederação Brasileira de Futebol, a cota da final foi de R$ 78 milhões para o campeão e R$ 34 milhões para o vice. Com os valores das fases anteriores, as duas campanhas renderam R$ 96 milhões ao Palmeiras e R$ 52 milhões ao Grêmio, segundo o ge. Leia também: PalmeirasPalmeiras encaminha compra de Fabiano, ",
+          "completo": "Na tabela do Brasileirão, o Flamengo termina à frente. Na conta das premiações de 2026, o Palmeiras lidera com R$ 309,2 milhões no ranking do Gato Mestre, do ge, que exclui os repasses da Série A. A diferença de R$ 224 milhões sobre o rival passa pelas campanhas em dois mata-matas. Como o Palmeiras abriu vantagem nas premiações? A Libertadores e a Copa do Brasil foram as duas maiores fontes de premiação do Palmeiras. O time venceu o Estudiantes na final continental, em Montevidéu, e bateu o Grêmio por 2 a 1 em Brasília, na primeira final em jogo único da história da copa nacional. A conta da Copa do Brasil 01 · Fases anteriores Palmeiras e Grêmio somaram R$ 18 milhões cada antes da final. 02 · Cota da final R$ 78 milhões para o campeão e R$ 34 milhões para o vice. 03 · Total da campanha R$ 96 milhões para o Palmeiras e R$ 52 milhões para o Grêmio. Segundo a Confederação Brasileira de Futebol, a cota da final foi de R$ 78 milhões para o campeão e R$ 34 milhões para o vice. Com os valores das fases anteriores, as duas campanhas renderam R$ 96 milhões ao Palmeiras e R$ 52 milhões ao Grêmio, segundo o ge. Leia também: PalmeirasPalmeiras encaminha compra de Fabiano, que ganhou espaço após completar treino de Abel Foto de Palmeiras PalmeirasPalmeiras se despede de Kate Tapia, que pegou seis pênaltis em duas finais contra o Corinthians Goleira com uniforme verde vista de costas ao saltar para defender um pênalti, em imagem sobre a despedida de Kate Tapia do Palmeiras. PalmeirasPalmeiras pode jogar longe do Nubank Parque em sete rodadas do Brasileirão de 2027, e contra o Flamengo há shows nas duas datas Ilustração do gramado do Nubank Parque com um palco escuro montado atrás de um dos gols. Quais clubes mais faturaram com premiações em 2026? O Flamengo ficou em segundo, com R$ 85,2 milhões , e o Fluminense apareceu logo atrás, com R$ 68,8 milhões. Grêmio e Corinthians completaram o grupo dos cinco primeiros. Os dois ultrapassaram R$ 57 milhões, com a maior fatia vindo de torneios diferentes para cada equipe. O Gato Mestre somou premiações de competições da CBF, da Conmebol, da Fifa e dos estaduais da primeira divisão. Para converter os valores em dólar, o levantamento usou a cotação de R$ 5,7401 de 11 de dezembro. A lista abaixo traz os totais em reais. Recomendados para você: PalmeirasPalmeiras abre espaço para a base no Paulistão e pode recorrer a jovens da Copinha Palmeiras em treino PalmeirasBreno Lopes conta a conversa com Abel antes de deixar o Palmeiras em busca de espaço Foto de Palmeiras x Fortaleza PalmeirasPalmeiras recebe o Mirassol na rodada de cinco clássicos do Brasileirão de 2027 Bola no gramado de um estádio paulista com arquibancadas em verde e amarelo, em alusão a Palmeiras x Mirassol Últimas NotíciasOperário-MS antecipa estreia no Estadual para encaixar a Copa do Brasil no calendário Foto de Manchester United AméricaAmérica e Rayadas batem recorde com 74.095 torcedores no Azteca e superam a ida da final masculina no mesmo estádio Vista ilustrativa do Estádio Azteca com o gramado iluminado e as arquibancadas cheias, em uma noite de futebol feminino. 1. Palmeiras — R$ 309.193.427 2. Flamengo — R$ 85.178.451 3. Fluminense — R$ 68.759.093 4. Grêmio — R$ 62.188.678 5. Corinthians — R$ 57.448.597 De onde veio a maior parte dos prêmios dos rivais? A Libertadores rendeu cerca de R$ 55 milhões ao Flamengo, que chegou à semifinal, e R$ 51 milhões ao Fluminense. Para o Tricolor carioca, só a participação no torneio continental respondeu por 74% do valor registrado na lista. O Corinthians somou cerca de R$ 40 milhões na mesma competição. O Grêmio seguiu outro caminho até o quarto lugar. Do total de R$ 62,2 milhões, cerca de R$ 52 milhões vieram da campanha na Copa do Brasil. A cota pelo vice, somada à das fases anteriores, respondeu por mais de quatro quintos do valor do clube na lista. Por que o Brasileirão ficou fora da conta? A Libra informou os repasses por desempenho aos dez clubes associados que disputaram a Série A. Segundo o ge, a Futebol Forte União ainda não havia divulgado os valores dos seus integrantes quando o levantamento foi publicado. A comparação geral usou apenas as demais competições. Com o repasse da Série A, o Palmeiras chega a R$ 361,3 milhões , segundo o ge. O Flamengo, campeão brasileiro, recebeu cerca de R$ 55 milhões pelo desempenho na liga. Os dois números aparecem à parte porque o mesmo cálculo depende dos dados dos demais clubes. Quanto a Copa Intercontinental acrescentou à conta? A participação na Copa Intercontinental acrescentou US$ 2 milhões à conta do Palmeiras, cerca de R$ 11,5 milhões na cotação usada no levantamento. O clube venceu o Toluca por 2 a 1 em Doha e levou o troféu do Dérbi das Américas da Fifa. Na fase seguinte, o Palmeiras empatou sem gols com o Mamelodi Sundowns e caiu nos pênaltis. A disputa internacional entrou no cálculo ao lado das receitas das campanhas no Paulistão, na Libertadores e na Copa do Brasil, todos conquistados pela equipe de Abel Ferreira e",
+          "manchete": false
+        },
+        {
+          "n": 4,
+          "titulo": "Supercopa Rei 2027: CBF confirma Flamengo x Palmeiras para 24 de janeiro no Mané Garrincha - Repórter PB",
+          "url": "https://www.reporterpb.com.br/noticia/esportes/2026/12/23/supercopa-rei-2027-cbf-confirma-flamengo-x-palmeiras-para-24-de-janeiro-no-mane-garrincha/196132.html",
+          "dominio": "reporterpb.com.br",
+          "data": "Wed, 23 Dec 2026 06:00:00 GMT",
+          "trecho": "A decisão coloca frente a frente o Flamengo, atual campeão brasileiro, e o Palmeiras, vencedor da Copa do Brasil. Esta será a terceira vez que as duas equipes decidem o torneio na capital federal — e cada uma soma uma conquista no retrospecto: 2021: vitória do Flamengo nos pênaltis, após empate por 2 a 2 no tempo normal; 2023: título do Palmeiras, que venceu por 4 a 3. [...] Pelo segundo ano consecutivo, o Flamengo disputa a Supercopa Rei no Mané Garrincha — no início de 2026, o Rubro-Negro acabou derrotado pelo Corinthians e ficou com o vice-campeonato. Já o Palmeiras volta ao estádio cerca de um mês após conquistar o pentacampeonato da Copa do Brasil no mesmo palco, quando venceu o Grêmio por 2 a 1.",
+          "completo": "",
+          "manchete": false
+        },
+        {
+          "n": 5,
+          "titulo": "Supercopa Rei 2027: Flamengo e Palmeiras decidem o primeiro título do ano em Brasília - Confederação Brasileira de Futebol",
+          "url": "https://www.cbf.com.br/futebol-brasileiro/noticias/noticias-supercopa/a/supercopa-rei-2027-flamengo-e-palmeiras-decidem-o-primeiro-titulo-do-ano-em-brasilia",
+          "dominio": "cbf.com.br",
+          "data": "Tue, 22 Dec 2026 16:13:15 GMT",
+          "trecho": "Taça da Supercopa ReiCréditos: Rafael Ribeiro/CBF Brasília será, mais uma vez, o palco do encontro entre os vencedores das principais competições do futebol brasileiro. No dia 24 de janeiro de 2027, às 16h, Flamengo e Palmeiras se enfrentam pela Supercopa Rei, em jogo único, na Arena Elo Mané Garrincha. O duelo colocará frente a frente o campeão do Brasileirão Série A de 2026, o time rubro-negro, e o vencedor da Copa do Brasil da última temporada, a equipe alviverde. [...] O estádio também foi palco da conquista mais recente do Palmeiras. No dia 6 de dezembro de 2026, a equipe paulista venceu o Grêmio por 2 a 1 e conquistou a Copa do Brasil pela quinta vez em sua história. A decisão, disputada em jogo único e acompanhada por mais de 67 mil torcedores, reforçou a capacidade de Brasília de receber grandes finais do futebol nacional. [...] A Arena Elo Mané Garrincha tem recebido partidas de",
+          "completo": "",
+          "manchete": false
+        }
+      ],
+      "n": 1
+    },
+    {
+      "manchete": "Richarlison é anunciado pelo Trabzonspor, da Turquia",
+      "veiculo": "UOL",
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQeHhtckRXZkdveE9JU3JPdTRPYk9mTTNUUG85VVdpM0s5SGRQRTlueHlzN2ZUVHVPNWhHck1xT19lN0wxck8zOFUwWENvX0JxV1pMdGRqQ3JZYXk0SE9NZkVqNDR1N1ltaTcyZHZDbENjYjRIUUNHa3Uxdk5EaHhMV2F1MWFJRDQwdTFibDdOVl9TRXdiZnc5OEZvRQ?oc=5",
+      "assunto": "Richarlison é anunciado pelo Trabzonspor, da Turquia",
+      "editoria": "mercado da bola",
+      "nota": 8,
+      "violencia": false,
+      "checagem": {
+        "afirmacoes": [
+          {
+            "texto": "O atacante Richarlison foi anunciado pelo Trabzonspor, da Turquia, deixando o Tottenham.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              4,
+              5,
+              6,
+              7
+            ],
+            "independentes": 4,
+            "oficial": false,
+            "veiculos": [
+              "UOL",
+              "O Globo",
+              "ESPN",
+              "Metrópoles"
+            ],
+            "reconhecidos": 4
+          },
+          {
+            "texto": "Richarlison estava perto de trocar o Tottenham pelo Trabzonspor, faltando acertar o salário ou termos da transferência.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2,
+              3
+            ],
+            "independentes": 3,
+            "oficial": false,
+            "veiculos": [
+              "paranaurgente.com.br",
+              "agendadopoder.com.br",
+              "goal.com"
+            ],
+            "reconhecidos": 1
+          }
+        ],
+        "fato_central": "Richarlison é anunciado pelo Trabzonspor, da Turquia, deixando o Tottenham.",
+        "ressalvas": "",
+        "lados": "",
+        "data_do_fato": "24/12/2026",
+        "veredito": "PASSA",
+        "motivo": "A manchete e as fontes secundárias confirmam o anúncio oficial pelo clube turco na data correta.",
+        "ajustes": []
+      },
+      "fontes": [
+        {
+          "n": 1,
+          "titulo": "Richarlison entra na mira do futebol turco com negociação pelo Trabzonspor",
+          "url": "https://www.paranaurgente.com.br/noticia/richarlison-entra-na-mira-do-futebol-turco-com-negociacao-pelo-trabzonspor",
+          "dominio": "paranaurgente.com.br",
+          "data": "Wed, 23 Dec 2026 07:36:00 GMT",
+          "trecho": "O Richarlison, atualmente no Tottenham, encaminhou sua transferência para o Trabzonspor em uma negociação estimada entre 10 milhões e 12 milhões de euros, o que equivale a valores entre R$ 61 milhões e R$ 72,9 milhões. O movimento confirma a intenção do futebol turco de manter investimentos elevados com a proximidade da janela de inverno. [...] A estratégia marca uma mudança de patamar iniciada em 2026, quando o país deixou de focar apenas em atletas em fim de carreira para competir por jogadores consolidados. Fatores como contratos comerciais robustos, patrocínios e benefícios fiscais sustentam essa nova postura. [...] A possível chegada de Richarlison ao Trabzonspor é mais um exemplo da ambição dos clubes locais em consolidar o país como uma alternativa de peso no cenário europeu. Participe do nosso Grupo",
+          "completo": "Espaço para comunicar erros nesta postagem Não perca nossas próximas notícias Adicione nosso site às suas fontes preferidas para acompanhar nossas notícias. 📰 O Richarlison , atualmente no Tottenham, encaminhou sua transferência para o Trabzonspor em uma negociação estimada entre 10 milhões e 12 milhões de euros, o que equivale a valores entre R$ 61 milhões e R$ 72,9 milhões. O movimento confirma a intenção do futebol turco de manter investimentos elevados com a proximidade da janela de inverno. A estratégia marca uma mudança de patamar iniciada em 2026, quando o país deixou de focar apenas em atletas em fim de carreira para competir por jogadores consolidados. Fatores como contratos comerciais robustos, patrocínios e benefícios fiscais sustentam essa nova postura. A transformação ficou evidente na última janela de meio de ano, quando a Turquia figurou entre as dez ligas que mais gastaram no mundo. O Galatasaray, por exemplo, desembolsou 75 milhões de euros para contratar Victor Osimhen em definitivo junto ao Napoli. O Fenerbahçe também investiu pesado ao contratar Mason Greenwood por 39 milhões de euros. Outros nomes de peso movimentaram o mercado turco, como Rafael Leão (38 milhões de euros), Jhon Durán (35 milhões de euros), Wilfried Singo (30,77 milhões de euros) e o brasileiro Ederson (20 milhões de euros). Sobre o impacto dessas contratações, Roger Machado, técnico com passagens por São Paulo, Palmeiras, Internacional e Grêmio, comentou: “A chegada de jogadores de alto nível ao futebol turco mostra uma intenção clara de elevar o patamar esportivo e a visibilidade da competição. O país está conseguindo atrair atletas com experiência nos principais centros europeus, e isso aumenta a qualidade dos elencos e também a concorrência interna”. Alexandre Frota, CEO da FutPro Expo, ressaltou as vantagens estruturais do país: “Além de contar com uma liga competitiva, a legislação fiscal do país é altamente favorável ao pagamento de salários exorbitantes em comparação com outros mercados intermediários do futebol, o que favorece a chegada de grandes astros”. Apesar do crescimento turco, a Inglaterra segue na liderança financeira. Na última janela de verão, a Premier League movimentou mais de 3,5 bilhões de euros, superando R$ 22 bilhões. Manchester City, Chelsea, Tottenham e Newcastle lideraram os gastos no período. Moises Assayag, diretor-sócio da Channel e especialista em finanças do futebol, explicou a disparidade: “As principais ligas europeias já operam em um ambiente com maiores volumes financeiros, o que amplia seu poder de investimento e acelera a circulação de ativos durante a janela, ampliando o gap existente em relação aos demais mercados”. A possível chegada de Richarlison ao Trabzonspor é mais um exemplo da ambição dos clubes locais em consolidar o país como uma alternativa de peso no cenário europeu. Participe do nosso Grupo",
+          "manchete": false
+        },
+        {
+          "n": 2,
+          "titulo": "Mercado da bola: Fla estuda troca e São Paulo tem acerto - Agenda do Poder",
+          "url": "https://agendadopoder.com.br/mercado-bola-flamengo-gremio-sao-paulo",
+          "dominio": "agendadopoder.com.br",
+          "data": "Tue, 22 Dec 2026 01:48:26 GMT",
+          "trecho": "Richarlison se aproxima do futebol turco Richarlison está perto de trocar o Tottenham pelo Trabzonspor, segundo o UOL. O atacante teve um flerte com o Vasco na janela do meio do ano, mas ainda precisa acertar o salário para concluir a mudança para o clube turco.",
+          "completo": "O mercado da bola para 2027 tem uma possível troca entre Flamengo e Grêmio, um acordo do São Paulo com o zagueiro Patrick e o interesse do Vasco no atacante Matheus Gonçalves. As negociações foram detalhadas pelo ge nesta segunda-feira (21). Flamengo e Grêmio estudam troca por Luiz Araújo O Grêmio avalia oferecer o lateral-esquerdo Pedro Gabriel ao Flamengo em uma negociação pelo atacante Luiz Araújo. Segundo o ge, o jogador rubro-negro gostou da ideia e sinalizou que aceita conversar sobre a transferência. Pedro Gabriel tem 19 anos e fez 25 partidas pelo time principal do Grêmio na temporada. Ele também foi convocado para a seleção brasileira sub-20 e usou a braçadeira de capitão em amistosos. O contrato de Luiz Araújo com o Flamengo termina no fim de 2027. O clube gaúcho também procurou Everton Ribeiro, que está livre após deixar o Bahia. De acordo com o ge, o técnico Renato Gaúcho telefonou para o meia para discutir a possibilidade de uma chegada ao elenco. São Paulo está perto de contratar Patrick O São Paulo chegou a um acordo para contar em 2027 com Patrick, zagueiro do Novorizontino. Segundo o ge, ainda resta resolver um detalhe relacionado à Portuguesa, que detém 30% dos direitos econômicos do defensor. O negócio é estimado em cerca de 1 milhão de euros, aproximadamente R$ 6 milhões. O Novorizontino aceitou receber em duas parcelas, previstas para março e junho. O São Paulo também marcou uma reunião presencial para discutir a renovação de Lucas. O clube pretende reduzir o salário do atacante, condição que o jogador aceita, embora ainda seja necessário chegar a um entendimento sobre os valores. Quem o Vasco busca para o ataque? O Vasco voltou a atenção para Matheus Gonçalves, de 21 anos, revelado pelo Flamengo e atualmente no Al-Ahli. PSV e Grêmio também demonstraram interesse no atacante, informou o ge. No clube saudita desde 2025, Matheus perdeu espaço na última temporada e ficou fora da lista de inscritos por causa do limite de estrangeiros. A intenção do Al-Ahli é vendê-lo por cerca de 10 milhões de euros, equivalentes a R$ 60,6 milhões na cotação apresentada pelo ge. Richarlison se aproxima do futebol turco Richarlison está perto de trocar o Tottenham pelo Trabzonspor, segundo o UOL. O atacante teve um flerte com o Vasco na janela do meio do ano, mas ainda precisa acertar o salário para concluir a mudança para o clube turco. O UOL informou que, de acordo com o jornal britânico The Sun, o Tottenham aceitou uma proposta de 10 milhões de libras, com 8,4 milhões fixos e o restante em bônus. O contrato do brasileiro com o time inglês termina em junho de 2027. Outros movimentos no mercado da bola O Palmeiras recusou uma oferta do San Lorenzo pelos 25% dos direitos econômicos de Agustín Giay que ainda pertencem ao clube argentino, informou o UOL. Já o Corinthians avisou ao lateral Léo Maná que ele será reintegrado ao elenco em 2027, após voltar de empréstimo ao Criciúma. Segundo o ge, o Cruzeiro negocia a contratação do lateral-esquerdo Lorenzo, do Cuiabá. O clube mineiro se dispõe a pagar 3,5 milhões de dólares por 80% dos direitos, mas o Cuiabá afirmou que pretende negociar apenas 60% e que não houve desfecho oficial. Com informações de UOL, ge",
+          "manchete": false
+        },
+        {
+          "n": 3,
+          "titulo": "Mercado da bola - Notícias, página 1 | Goal.com Brasil",
+          "url": "https://www.goal.com/br/categoria/mercado-da-bola/1/k94w8e1yy9ch14mllpf4srnks",
+          "dominio": "goal.com",
+          "data": "Tue, 22 Dec 2026 22:38:46 GMT",
+          "trecho": "Richarlison está perto de encerrar sua passagem frustrante pelo norte de Londres após acertar verbalmente sua ida ao Trabzonspor. Excluído do elenco do Tottenham, o atacante brasileiro deve ser vendido em definitivo por um valor que representa um grande prejuízo para o clube inglês. [...] O brasileiro Richarlison, atacante do Tottenham Hotspur, aceitou se transferir para o Trabzonspor, da Turquia, e está perto de encerrar sua passagem pelo clube londrino, após um longo período de especulações sobre seu futuro e de ter ficado fora dos planos da comissão técnica.",
+          "completo": "Getty Images Sport Arsenal FC v Manchester United - Premier League 2026/27 O Arsenal se prepara para entrar na disputa com Chelsea e Liverpool pela contratação de Alex Scott, meio-campista do Bournemouth e da seleção inglesa, durante a janela de transferências de inverno. Mas, para fechar o negócio, o clube pode precisar abrir mão do espanhol Martín Zubimendi, que chegou ao time no último verão. Uma reportagem publicada nesta terça-feira afirma que o Manchester City entrou com força na disputa para superar o Barcelona e contratar uma jovem promessa espanhola em franca ascensão. O inglês Ollie Watkins, atacante do Al-Hilal, complicou a vida do arquirrival Al-Ahli ao colocá-lo na mira do Manchester United. O Real Madrid bateu o martelo sobre uma possível saída do brasileiro Éder Militão, após o interesse do Manchester United em contratá-lo na próxima janela de transferências de inverno. O Barcelona não pretende fazer nenhuma concessão financeira em relação ao futuro do zagueiro uruguaio Ronald Araujo, depois que o Liverpool fixou a opção de compra, acordada previamente, em 55 milhões de euros. O clube catalão se mantém firme nesse valor e nem cogita reduzi-lo, apesar do interesse do time inglês em ficar com o jogador em definitivo. A grave lesão sofrida por Mario Gila na última partida da Serie A, contra o Como, certamente mudou a ordem das necessidades que o Milan espera atender na próxima janela de transferências. Mas a chegada de um novo zagueiro não descarta a contratação de um jogador para o lado esquerdo. Endrick deixou o campo com semblante triste e cabeça baixa, em uma cena que reflete o tamanho da frustração vivida pelo atacante brasileiro no Real Madrid. Suas oportunidades se tornaram muito limitadas, apesar das grandes expectativas que acompanharam sua chegada ao clube merengue e de seu desejo de ter uma chance para mostrar seu potencial. Um jornalista inglês decidiu desafiar todo mundo ao afirmar que o também inglês Ollie Watkins, atacante do Al-Hilal, pode voltar a jogar na Premier League em breve, apesar de o jogador ter anunciado que vai continuar no clube saudita. Há meses, o Bayern de Munique estaria tentando contratar Rio Ngumoha. Mas será que o clube mais vitorioso da Alemanha não tem chances? A lista de zagueiros monitorados pela Inter para a reabertura da janela de transferências, prevista para segunda-feira, 28 de dezembro, inclui um nome que atua na Espanha. O Barcelona segue acompanhando a evolução do meio-campista suíço Johan Manzambi, uma das maiores revelações da Premier League nesta temporada, diante das grandes atuações que ele vem fazendo com a camisa do Aston Villa sob o comando do técnico espanhol Unai Emery. A pressão sobre o Manchester United aumenta à medida que o time se aproxima do fim da primeira metade da temporada em uma situação incompatível com sua história e suas ambições. O clube está na lanterna da Premier League e enfrenta dificuldades para reforçar o elenco com um centroavante capaz de tirá-lo da crise de gols, o que levou um de seus ídolos a sugerir um nome inesperado para resolver o problema na janela de transferências de inverno. Ao trocar o Milan pelo Galatasaray, Rafa Leao deveria ter virado a página e iniciado uma nova e bem-sucedida fase na carreira. Os primeiros seis meses em Istambul, porém, foram decepcionantes. O técnico do Wrexham, Phil Parkinson, confirmou que mantém diálogo constante com o coproprietário Ryan Reynolds sobre os planos do clube para a janela de transferências de janeiro. Com uma vitória suada por 2 a 1 sobre o Queens Park Rangers no Racecourse Ground, o Wrexham ficou a dois pontos da zona de classificação para os playoffs da Championship. O Liverpool assumiu a dianteira na disputa por Lamine Camara, destaque do Monaco, enquanto Andoni Iraola busca reforçar suas opções no meio-campo em Anfield. O jogador da seleção de Senegal esteve perto de se transferir para a Premier League no verão europeu, e uma nova oportunidade na janela de inverno deixou o Liverpool em alerta. Richarlison está perto de encerrar sua passagem frustrante pelo norte de Londres após acertar verbalmente sua ida ao Trabzonspor. Excluído do elenco do Tottenham, o atacante brasileiro deve ser vendido em definitivo por um valor que representa um grande prejuízo para o clube inglês. Relatos na Itália apontam que o Milan não desistiu de contratar Endrick, atacante insatisfeito do Real Madrid, no inverno, apesar de Jose Mourinho ter vetado repetidamente sua saída. O La Gazzetta dello Sport acrescenta que o proprietário Gerry Cardinale quer repetir a negociação por Goncalo Ramos com o Paris Saint-Germain, abordando Florentino Perez diretamente. Paulo Dybala não escondeu a irritação com os rumores persistentes sobre um retorno à Argentina. De volta ao país natal para a pausa de Natal, o meia da Roma reagiu de forma ríspida ao ser questionado sobre uma possível transferência para o Boca Juniors enquanto passava pelo aeroporto de Buenos Aires. A disputa por Endrick continua. En",
+          "manchete": false
+        },
+        {
+          "n": 4,
+          "titulo": "Richarlison é anunciado pelo Trabzonspor, da Turquia",
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQeHhtckRXZkdveE9JU3JPdTRPYk9mTTNUUG85VVdpM0s5SGRQRTlueHlzN2ZUVHVPNWhHck1xT19lN0wxck8zOFUwWENvX0JxV1pMdGRqQ3JZYXk0SE9NZkVqNDR1N1ltaTcyZHZDbENjYjRIUUNHa3Uxdk5EaHhMV2F1MWFJRDQwdTFibDdOVl9TRXdiZnc5OEZvRQ?oc=5",
+          "dominio": "uol.com.br",
+          "data": "2026-12-24",
+          "trecho": "Richarlison é anunciado pelo Trabzonspor, da Turquia",
+          "completo": "",
+          "manchete": true
+        },
+        {
+          "n": 5,
+          "titulo": "Trabzonspor, time de Salah na Turquia, anuncia contratação de Richarlison",
+          "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQRHRGQmxFdXNPXzl5Zm5URElTeF9RUy1MeFZ1YzdVaEZLREh0UzljaTBrTnZld0VhRjVLUGwxdDVKbkx2ZFl5VGRxQ2RHT0lkaWN6TkFBMVFHcWNKVWJ4QThQUU1pRklZdU5DaVRIclBsWU03bFJ6ODZYQVVYRFNUTWxWWnNXUUY4WmJXUGEzTG5pQVM0cFZpcy1UcDhsNVZQX2ZUSGxnWkY1WC13Q3BjMnc3WUtpVVV6ZDRxZzBuNFRGOWRySGVMbjZrVThfaktHOGg3d25WeDlFckNLUjVlZEVkRWVCSWvSAfYBQVVfeXFMTUR0aDZiWkNDSGE5a09SZl9MaGNKOXFlMU1pN0hpVkNralRIWTBfbUFNTFlORVc3SHZIV01KZFo0Zkp0SHdkS19oeHBCRV9SblhmaUtiRDFFV0NTVkxUcXExcFVMUUxaUERDZ0lHMGtueUl6NlA0RF90TTVwNk0zeU9rLVJ0UU1rWnFpNG41WTFLRUNBdThJaThicTdURUlDNWVHM0JmVnBrZVppSS02d2ZCQm5FWFN0cHJTemlDaGxaejRmcEF5amlzWkJXM0UtTVJPaUhwNS1LWVhLSHNOaXBUZnBmdkVJZ3l1d2s4YTlPSFByREVn?oc=5",
+          "dominio": "oglobo.globo.com",
+          "data": "2026-12-24",
+          "trecho": "Trabzonspor, time de Salah na Turquia, anuncia contratação de Richarlison",
+          "completo": "",
+          "manchete": true
+        },
+        {
+          "n": 6,
+          "titulo": "Clube turco anuncia contratação de Richarlison",
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNVkFuWERzbXJYeXNoYTZYZEJMWGNMY3RYN3hPSGYwWlNIT2FhcXdwWDNUX01FaklVVUdRakFJZ2xGMlRDd0pLUHV6NjBEaHRiTlRWU0tLUlY3b283d0tGRlVvYWplUDA3RmkxNTVGRXBSZEx6UWwzWmFKb1JWRXVERi1NSmNUcnRPU21TZjZmbjRkN3AtTXBwb1FQX1o?oc=5",
+          "dominio": "espn.com.br",
+          "data": "2026-12-24",
+          "trecho": "Clube turco anuncia contratação de Richarlison",
+          "completo": "",
+          "manchete": true
+        },
+        {
+          "n": 7,
+          "titulo": "Richarlison deixa o Tottenham e é anunciado pelo Trabzonspor, da Turquia",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNei10OTc3Skh6N1A3QTI4ZFhnUUhGRkdJSVlVRm5tazdMUm9FQ3d3RmM3NjhndjVralozRXFBUVlZYTJNSGxkRXh5M0htRkVMTFJJUkZEY0tSZjY5QWZ2VEdUWXBsVUlUczNYaE9LN294YWQ4VWhlb2JfRDVod2w2VTBSeWZsZ25QbHVOYmFlNzdfMDdOTUZMeGdZSVJFejhhS094eFVDbWNVakk?oc=5",
+          "dominio": "metropoles.com",
+          "data": "2026-12-24",
+          "trecho": "Richarlison deixa o Tottenham e é anunciado pelo Trabzonspor, da Turquia",
+          "completo": "",
+          "manchete": true
+        }
+      ],
+      "n": 2
+    },
+    {
+      "manchete": "Lendas do futebol se despedem de suas seleções em 2026",
+      "veiculo": "Estadão",
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOLUg3WjRsZUpjSTF4eGhYSktlM3NJVzc0NU9TU1VVTm1kaDNLLWxla3hmVUdUWllqd2Zqd1FtcER0aEszcWNxYnRtZ2djRzl6WF9wUkp2c0pJd3FRVUcwX1ZjQWNxekMybkJlMy1nVmZGaVhWTjBRY0hOV2EtNjdCSVRlUEVXRC04UWhCSXJUNmhwZlltUUtvelpxU1pITjBERjBiWkFsbDlOVkV6a2FB?oc=5",
+      "assunto": "Lendas do futebol se despedem de suas seleções em 2026",
+      "editoria": "seleção",
+      "nota": 6,
+      "violencia": false,
+      "checagem": {
+        "afirmacoes": [
+          {
+            "texto": "Estrelas como Lionel Messi, Cristiano Ronaldo e Neymar se despediram em 2026 de suas seleções nacionais.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              5
+            ],
+            "independentes": 2,
+            "oficial": false,
+            "veiculos": [
+              "Estadão",
+              "surgiu.com.br"
+            ],
+            "reconhecidos": 1
+          },
+          {
+            "texto": "Cristiano Ronaldo teve uma despedida abrupta da seleção de Portugal em novembro após discutir com o técnico Jorge Jesus.",
+            "status": "FONTE ÚNICA",
+            "fontes": [
+              1
+            ],
+            "independentes": 1,
+            "oficial": false,
+            "veiculos": [
+              "Estadão"
+            ],
+            "reconhecidos": 1
+          },
+          {
+            "texto": "Neymar se despediu da seleção brasileira após a eliminação nas oitavas de final da Copa do Mundo de 2026 para a Noruega.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2
+            ],
+            "independentes": 2,
+            "oficial": false,
+            "veiculos": [
+              "Estadão",
+              "pensarpiaui.com"
+            ],
+            "reconhecidos": 1
+          }
+        ],
+        "fato_central": "Astros do futebol como Lionel Messi, Cristiano Ronaldo e Neymar se despediram de suas respectivas seleções em 2026, segundo matérias publicadas no final de dezembro.",
+        "ressalvas": "A forma e o momento exato das despedidas variam nos relatos e há menções a discussões internas em seleções específicas.",
+        "lados": "",
+        "data_do_fato": "2026",
+        "veredito": "PASSA",
+        "motivo": "O fato central sobre a despedida das lendas do futebol em 2026 está devidamente respaldado pelas matérias fornecidas.",
+        "ajustes": []
+      },
+      "fontes": [
+        {
+          "n": 1,
+          "titulo": "2026: um ano em que o futebol se despediu de vários heróis - Estadão",
+          "url": "https://www.estadao.com.br/esportes/futebol/2026-um-ano-em-que-o-futebol-se-despediu-de-varios-herois",
+          "dominio": "estadao.com.br",
+          "data": "Tue, 22 Dec 2026 08:30:00 GMT",
+          "trecho": "Messi dá bolada no rosto de ex-São Paulo durante derrota do Inter Miami Argentino se irritou com Gonzalo Tapia durante cobrança de lateral. Crédito: MLS Gerando resumo Depois de mostrar ao mundo como ser um herói, estrelas como Lionel Messi, Cristiano Ronaldo e Neymar se despediram em 2026 de suas seleções, um prelúdio para a despedida definitiva das últimas lendas do futebol. [...] Esperança? O mexicano Guillermo Ochoa, o uruguaio Fernando Muslera, o argelino Riyad Mahrez, o senegalês Sadio Mané, o belga Romelu Lukaku e o bósnio Edin Dzeko se despediram - em grande estilo... ou de forma melancólica — de suas seleções. Mas todos deixaram marcas, embora talvez não tão profundas quanto as deixadas por James Rodríguez, alma e espírito da Colômbia, e Enner Valencia, maior artilheiro da história do Equador. [...] Sem eles, suas seleções iniciaram uma reconstrução que pode ser traumática, embo",
+          "completo": "Messi dá bolada no rosto de ex-São Paulo durante derrota do Inter Miami Argentino se irritou com Gonzalo Tapia durante cobrança de lateral. Crédito: MLS Gerando resumo Depois de mostrar ao mundo como ser um herói, estrelas como Lionel Messi , Cristiano Ronaldo e Neymar se despediram em 2026 de suas seleções, um prelúdio para a despedida definitiva das últimas lendas do futebol. O tempo cobrou seu preço de uma geração que conquistou os maiores troféus do século XXI. E que, acima de tudo, elevou muito o sarrafo para os futuros ídolos que pretendem ocupar os seus lugares. WS EUA 11/07/2026 - WORLD CUP / COPA DO MUNDO 2026 - ARGENTINA E SUIÇA - Messi da Argentina durante jogo contra Suiça pelas quartas de final da Copa do Mundo 2026 no Estádio de Kansas City (também conhecido como Arrowhead Stadium), localizado no estado do Missouri, nos Estados Unidos. FOTO:Werther Santana/Estadão Messi, considerado por muitos o melhor jogador da história, se despediu da ‘Albiceleste’ com a Argentina rendida aos seus pés. O camisa 10 chorou, marcou um gol e deu duas assistências em seu último jogo pela seleção, uma vitória por 3 a 0 em um amistoso contra o Benin no lotado estádio Monumental, em Buenos Aires. Uma despedida após levar a Argentina de volta à elite, com a conquista da Copa do Mundo de 2022 e os vice-campeonatos nas edições de 2014 e 2026, quando teve uma atuação soberba, apesar dos seus 39 anos. “Ele nos deixa um legado incrível. Com certeza continuaremos, a seleção argentina continuará, mas ele é um jogador irrepetível”, disse o técnico Lionel Scaloni. Por sua vez, o grande rival de Messi na disputa pelo trono do futebol, Cristiano Ronaldo, teve uma despedida abrupta da seleção de Portugal em novembro. O astro discutiu com o técnico Jorge Jesus e deu adeus sem reencontrar a torcida. “Um antes e um depois” Nassr's Portuguese forward 7 Cristiano Ronaldo gestures to spectators as he warms up ahead of the Saudi Super Cup semi-final football match between Al-Nassr and Al-Kholood at the Jaber Al-Ahmad International Stadium in Kuwait City on December 20, 2026. (Photo by Yasser Al-Zayyat / AFP) A saída de CR7 deixa a seleção portuguesa sem o homem que inaugurou sua galeria de títulos, com as conquistas de duas Ligas das Nações da Uefa (2019 e 2025) e uma Eurocopa (2016). Mas também é um golpe para o próprio atacante de 41 anos em seu objetivo de superar a marca de 1.000 gols. Resta apenas a oportunidade de balançar as redes pelo seu clube, o Al-Nassr, da Arábia Saudita. “A maioria das pessoas ia ao estádio para ver o Cristiano. Muitos iam só por causa dele e isso agora não vai mais acontecer”, lamentou o meio-campista português Bernardo Silva. Embora dificilmente venham a ter um jogador igual, Messi e Cristiano Ronaldo deixam seus países no topo do futebol, com marcas de longevidade e novas gerações que prometem continuar sendo protagonistas. “Eu me inspirei neles. Eles mudaram os códigos, a ideia que temos do futebol. Há um antes e um depois”, disse o astro francês Kylian Mbappé ao jornal L’Équipe em setembro. O atacante do Real Madrid está na fila para sucedê-los, ao lado do espanhol Lamine Yamal, dos ingleses Jude Bellingham e Harry Kane e do norueguês Erling Haaland. Já Neymar encerrou uma fase menos gloriosa após a decepção do Brasil na Copa do Mundo de 2026, na América do Norte, com a eliminação nas oitavas de final diante da Noruega. Nome para seguir os passos de Ronaldo e Ronaldinho, o astro do Santos se despediu como maior artilheiro da história da Seleção, mas sem grandes títulos. Neymar lamenta eliminação do Brasil na Copa Neymar, aos 34 anos, aposentou a ‘Amarelinha’, com o Brasil sofrendo para encontrar novos craques e longe da elite. “Nossos jovens saem muito cedo para a Europa, para clubes pequenos, onde perdem seu DNA”, disse o ex-atacante Romário ao L’Equipe em abril. Esperança? A situação é semelhante à que o goleiro Manuel Neuer enfrentou com a Alemanha, país que também reconhece a ausência de novos craques e que foi eliminado pelo Paraguai na fase de 16-avos de final da Copa do Mundo. A falta de novas estrelas em países campeões mundiais alimenta a teoria de que as novas gerações de jogadores não estão à altura dos grandes ídolos do passado. “Os outros são mais rápidos, mais atléticos e melhores no jogo físico. Deixamos passar avanços cruciais no futebol internacional”, escreveu o ex-técnico da seleção alemã Berti Vogts no jornal Rheinische Post após a eliminação na Copa do Mundo. Logo depois do Mundial na América do Norte, vários nomes seguiram o mesmo caminho de Neuer, um dos principais expoentes do último título mundial da ‘Mannschaft’, em 2014. O mexicano Guillermo Ochoa, o uruguaio Fernando Muslera, o argelino Riyad Mahrez, o senegalês Sadio Mané, o belga Romelu Lukaku e o bósnio Edin Dzeko se despediram - em grande estilo... ou de forma melancólica — de suas seleções. Mas todos deixaram marcas, embora talvez não tão profundas quanto as deixadas por James Rodríguez, alma e espírito da Colômbia, e",
+          "manchete": false
+        },
+        {
+          "n": 2,
+          "titulo": "Copa do Mundo de 2026: as grandes decepções do torneio",
+          "url": "https://pensarpiaui.com/noticias/copa-do-mundo-de-2026-as-grandes-decepcoes-do-torneio/107424",
+          "dominio": "pensarpiaui.com",
+          "data": "Tue, 22 Dec 2026 11:00:05 GMT",
+          "trecho": "Copa do Mundo de 2026: as grandes decepções do torneio Alemanha é eliminada pelo Paraguai nos pênaltis A derrota também destacou a campanha do Paraguai, que conseguiu eliminar uma das seleções mais tradicionais do futebol mundial. Mesmo tendo liderado seu grupo, a Alemanha não encontrou respostas na partida decisiva e acabou superada nas penalidades. [...] Um Mundial de contrastes As eliminações de Brasil, Uruguai, Alemanha, Holanda e Turquia foram parte de uma Copa marcada por contrastes. Enquanto algumas seleções aproveitaram o torneio para construir campanhas históricas, equipes tradicionais e favoritas encontraram dificuldades para sustentar o desempenho esperado. [...] Os resultados reforçaram a imprevisibilidade do futebol em um Mundial: liderança na fase de grupos, tradição e nomes de destaque não garantem classificação. Para essas seleções, a Copa de 2026 terminou antes do previs",
+          "completo": "Copa do Mundo de 2026: as grandes decepções do torneio Brasil, Uruguai, Alemanha, Holanda e Turquia ficaram abaixo das expectativas e marcaram a lista de campanhas frustrantes do Mundial. A Copa do Mundo de 2026 teve surpresas e campanhas históricas, mas também foi marcada por eliminações precoces de seleções tradicionais. Brasil, Uruguai, Alemanha, Holanda e Turquia chegaram ao torneio com expectativas elevadas, mas não conseguiram corresponder em campo e entraram na lista das grandes decepções do Mundial. Entre os resultados mais marcantes estão a queda brasileira nas oitavas de final, a eliminação da Alemanha nos pênaltis para o Paraguai, a derrota da Holanda diante de Marrocos e a saída do Uruguai ainda na fase de grupos. As trajetórias mostram que tradição e elencos estrelados não foram suficientes para garantir campanhas longas na Copa. Brasil cai nas oitavas e termina em 11º lugar Com Carlo Ancelotti no comando, a Seleção Brasileira iniciou a Copa do Mundo de 2026 com a expectativa de conquistar o hexacampeonato. O Brasil avançou como líder do Grupo C, com sete pontos, e também superou o Japão na primeira fase eliminatória. A campanha, porém, terminou nas oitavas de final. O adversário foi a Noruega, que venceu por 2 a 1, com dois gols de Erling Haaland. Eliminada, a equipe brasileira fechou o torneio na 11ª colocação. O resultado representou a segunda pior posição do país em suas participações em Copas do Mundo, à frente apenas da campanha de 1934, quando terminou em 14º lugar. A eliminação interrompeu o objetivo de buscar o sexto título mundial e ficou aquém da expectativa criada em torno da Seleção. Apesar de ter passado pela fase de grupos na liderança e vencido o Japão no mata-mata, o Brasil não conseguiu avançar diante dos noruegueses. Uruguai deixa a Copa sem vencer Bicampeão mundial, o Uruguai teve uma das campanhas mais frustrantes do torneio. A equipe dirigida por Marcelo Bielsa contava com jogadores de destaque no futebol europeu, mas não venceu nenhuma partida e foi eliminada ainda na fase de grupos. A Celeste terminou em terceiro lugar no Grupo H, com apenas dois pontos. Empatou com Arábia Saudita e Cabo Verde e perdeu para a Espanha, que posteriormente se sagraria bicampeã mundial. O desempenho encerrou cedo as expectativas de uma trajetória mais longa e levantou questionamentos sobre o funcionamento coletivo da equipe. Alemanha é eliminada pelo Paraguai nos pênaltis A Alemanha, tetracampeã mundial, avançou na primeira colocação de seu grupo, mas caiu diante do Paraguai logo na primeira fase eliminatória. As equipes empataram por 1 a 1 no tempo normal e na prorrogação. Na disputa de pênaltis, os paraguaios venceram por 4 a 3 e garantiram a classificação. Julio Enciso marcou para o Paraguai, enquanto Kai Havertz fez o gol alemão. Para a seleção europeia, a eliminação prolongou uma sequência de resultados frustrantes em Copas: depois de cair na fase de grupos em 2018 e 2022, a equipe voltou a deixar o torneio antes de chegar às oitavas de final. A derrota também destacou a campanha do Paraguai, que conseguiu eliminar uma das seleções mais tradicionais do futebol mundial. Mesmo tendo liderado seu grupo, a Alemanha não encontrou respostas na partida decisiva e acabou superada nas penalidades. Holanda perde para Marrocos após disputa de pênaltis A Holanda teve uma fase de grupos consistente, terminou invicta na liderança e marcou dez gols. O bom desempenho, contudo, não se repetiu no confronto eliminatório com Marrocos. Os holandeses abriram o placar com Cody Gakpo, mas sofreram o empate nos acréscimos, em gol de Issa Diop. Depois de uma prorrogação sem gols, a decisão foi para os pênaltis. Marrocos venceu por 3 a 2 e avançou, encerrando a campanha holandesa. A queda marcou a terceira eliminação consecutiva da Holanda em Copas do Mundo em disputas de pênaltis, repetindo o desfecho de 2014 e 2022. Turquia não transforma potencial em resultados A Turquia também ficou abaixo das expectativas. Antes do torneio, a seleção era apontada como uma possível surpresa e tinha uma geração considerada promissora. O potencial ofensivo, no entanto, não se converteu em resultados suficientes para avançar. Embora estivesse entre as equipes com mais finalizações na fase de grupos, a Turquia teve dificuldade para transformar as oportunidades em gols e foi eliminada ainda nessa etapa. A campanha terminou antes do mata-mata, frustrando a expectativa de que a equipe pudesse se firmar como uma candidata a avançar na competição. Um Mundial de contrastes As eliminações de Brasil, Uruguai, Alemanha, Holanda e Turquia foram parte de uma Copa marcada por contrastes. Enquanto algumas seleções aproveitaram o torneio para construir campanhas históricas, equipes tradicionais e favoritas encontraram dificuldades para sustentar o desempenho esperado. Os resultados reforçaram a imprevisibilidade do futebol em um Mundial: liderança na fase de grupos, tradição e nomes de destaque não garantem classificação. Para essas seleções, ",
+          "manchete": false
+        },
+        {
+          "n": 3,
+          "titulo": "Quer palpites jogos de amanhã e palpites de futebol para amanhã?",
+          "url": "https://www.transfermarkt.com.br/apostas/palpites/amanha",
+          "dominio": "transfermarkt.com.br",
+          "data": "Tue, 22 Dec 2026 00:00:00 GMT",
+          "trecho": "Palpites jogos de amanhã Palpite de amanhã Amistosos Internacionais Depois da emoção da Copa do Mundo de 2026, as principais seleções do planeta já começam a escrever um novo capítulo. Os amistosos desta primeira Data-FIFA pós-Mundial representam uma oportunidade especial para observar o início dos trabalhos visando a Copa de 2030, seja com novos comandantes, jovens talentos ou mudanças importantes nos elencos.",
+          "completo": "Palpites jogos de amanhã Nossos especialistas analisam os principais jogos de amanhã e trazem para você as melhores dicas de apostas esportivas e palpites de amanhã, incluindo odds e as casas de apostas recomendadas. Quer dicas rápidas na palma da mão? Então confira na tabela as últimas dicas de apostas dos nossos analistas, além dos palpites de futebol para amanhã, atualizados: Aqui você encontrará a análise detalhada com todos os palpites jogos de amanhã e dicas de apostas imperdíveis. Palpites de amanhã Austrália x Brasil A Seleção Brasileira faz o seu segundo amistoso neste novo ciclo de preparação para a Copa do Mundo de 2030 . Após um empate por 1 a 1, o Brasil volta a enfrentar a Austrália, no segundo teste do time de Carlo Ancelotti. Este será o segundo amistoso desta Data-FIFA do final de setembro. Por isso, o confronto da manhã desta terça-feira servirá para que o italiano comece a esboçar o novo time, enquanto torcedores e analistas começarão a ter uma ideia do se passa pela cabeça do treinador . No campo das apostas esportivas, é um jogo entre adversários com diferença técnica gritante, o que torna a Canarinho favorita para ficar com a vitória. Palpites jogos de amanhã Liga das Nações – Liga A É na Liga A da Liga das Nações que estão reunidas as maiores seleções do futebol europeu, em uma divisão principal marcada por confrontos de alto nível e muita rivalidade. A Espanha, atual campeã mundial , aparece entre os grandes destaques, ao lado de seleções tradicionais como Itália, Inglaterra e Bélgica . Fora das quatro linhas, a competição também ganha um ingrediente especial com a chegada de Jürgen Klopp à Alemanha, Zinedine Zidane à França e Jorge Jesus a Portugal , seleção que chega como atual campeã da Liga das Nações. Com tantos gigantes e novos comandantes, não faltam partidas capazes de movimentar os palpites e as apostas esportivas . Palpites de futebol amanhã UEFA Nations League – Liga B A Liga B da Liga das Nações coloca seleções tradicionais do futebol europeu em uma disputa intensa pelo acesso à elite do torneio. Polônia, Suíça, Hungria, Áustria e Suécia estão entre as equipes que entram em campo com o objetivo de conquistar uma das vagas para a Liga A, transformando cada rodada em uma oportunidade importante para somar pontos e ganhar espaço entre as grandes seleções do continente. Com confrontos equilibrados e muita coisa em jogo, a competição também promete bons cenários para quem acompanha palpites de futebol e apostas esportivas . Palpite de amanhã Liga das Nações – Liga C É hora de olhar para o futebol de seleções que querem dar um passo à frente na Europa. Na Liga C da Liga das Nações , equipes como Finlândia, Albânia, Bulgária e Eslováquia entram na disputa determinadas a mostrar sua evolução e conquistar um lugar de maior destaque no cenário internacional. A busca pelo acesso deixa cada rodada ainda mais importante, com jogos que podem ser definidos por pequenos detalhes e prometem movimentar também os palpites e mercados de apostas esportivas . Palpite de amanhã Amistosos Internacionais Depois da emoção da Copa do Mundo de 2026 , as principais seleções do planeta já começam a escrever um novo capítulo. Os amistosos desta primeira Data-FIFA pós-Mundial representam uma oportunidade especial para observar o início dos trabalhos visando a Copa de 2030 , seja com novos comandantes, jovens talentos ou mudanças importantes nos elencos. É o primeiro passo de um ciclo que ainda terá muitos capítulos pela frente, com partidas que podem render surpresas e também despertar o interesse de quem acompanha odds, palpites e apostas esportivas . Palpite de futebol amanhã Brasileirão Série B Mesmo com a pausa no futebol de clubes para mais uma Data-FIFA, a bola não vai parar de rolar em setembro para a Série B do Campeonato Brasileiro , com mais uma rodada intensa e cheia de expectativas. Algumas das mais tradicionais equipes do país entram em campo , em busca de um lugar na elite do futebol nacional. Em um campeonato conhecido pelo equilíbrio e pela competitividade, cada ponto conquistado desde o início pode fazer diferença na luta pelo acesso. Com jogos disputados e muita entrega dentro de campo, são partidas que oferecem ótimas opções para os entusiastas das apostas esportivas . Competições em destaque Quer uma lista com as principais competições para que você possa dar seus palpites de futebol para amanhã, com dicas especializadas? Aqui no transfermarkt.com.br/apostas/ você tem análises de todos os jogos de todos os campeonatos! Clique no campeonato abaixo e confira os palpites de amanhã. Estatísticas e palpites de futebol para amanhã No site transfermarkt.com.br/apostas/, você encontra dicas de apostas esportivas e palpites para os jogos de amanhã além, claro, para os palpites de hoje. Nossa equipe possui profundo conhecimento dos mercados e se dedica a oferecer análises profissionais e imparciais, sempre baseadas em estatísticas. Dicas e palpites de futebol para amanhã Utilizamos dados de pa",
+          "manchete": false
+        },
+        {
+          "n": 4,
+          "titulo": "Cristiano Ronaldo se despede da seleção com 234 jogos",
+          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFA4MHptN1FiN3hNMXZ4dUQ5WDNWQmVlZldWbmVLY01oVGVjZEtOc0R4UGd6bU1aZ1JGOFZwWGprZ09kdXZhb09nakhRQ0o1QXhfUWFvSndmeVNXQ0hKWVRXQVVVY2N0VWNYUzBmTXd0VnlNZk1hUGd6U3V3bw?oc=5",
+          "dominio": "futebolnews.com.br",
+          "data": "2026-12-22",
+          "trecho": "Cristiano Ronaldo se despede da seleção com 234 jogos",
+          "completo": "",
+          "manchete": true
+        },
+        {
+          "n": 5,
+          "titulo": "Neymar, Messi e Cristiano Ronaldo: veja os astros que se despediram das seleções em 2026",
+          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1QQWltZElscnR0RUowSVJ5SmdjX0FKaXdTQ2ZWMHF0QlgwVWxvQkotajF2OF80SmJOdUJwSEE5WVZIbkRTb2Y3MmtYc1FWc2hIWWdCeVZTbDIzaUpoZW9kY0NETFl5Q2NDWGh3RnZSTHM2TDFvOUNhZ3V5ZjU4Zw?oc=5",
+          "dominio": "surgiu.com.br",
+          "data": "2026-12-23",
+          "trecho": "Neymar, Messi e Cristiano Ronaldo: veja os astros que se despediram das seleções em 2026",
+          "completo": "",
+          "manchete": true
+        }
+      ],
+      "n": 3
+    }
+  ],
+  "noticias_fora": [],
+  "roteiro": {
+    "gancho_fala": "Palmeiras leva a Copa do Brasil!",
+    "gancho_tela": "Palmeiras Campeão",
+    "cenas": [
+      {
+        "noticia": 1,
+        "fala": "O Palmeiras conquistou a Copa do Brasil de dois mil e vinte e seis ao vencer o Grêmio por dois a um em Brasília. Foi a primeira final em jogo único da história da competição. O Verdão levou cerca de noventa e seis milhões de reais em premiações e liderou o faturamento no futebol brasileiro no ano, acumulando aproximadamente trezentos e nove milhões.",
+        "tela": "Palmeiras Campeão da Copa do Brasil",
+        "editoria": "copas",
+        "destaque": "2 x 1",
+        "imagens": [
+          "soccer trophy celebration",
+          "stadium confetti gold",
+          "football players lifting cup"
+        ],
+        "imagem_ia": "a large golden soccer trophy on a grass pitch with confetti falling and stadium lights in the background",
+        "carimbo": "CAMPEÃO",
+        "contexto": "vitória na final da Copa do Brasil",
+        "de": "Grêmio",
+        "detalhes": [
+          "R$ 96 mi",
+          "R$ 309 mi"
+        ],
+        "liga": "Copa do Brasil",
+        "modelo": "titulo",
+        "nome": "Palmeiras",
+        "para": "Palmeiras",
+        "imagem_prompt": "soccer trophy celebration",
+        "itens": []
+      },
+      {
+        "noticia": 2,
+        "fala": "E tem mais: no mercado da bola, o atacante Richarlison foi anunciado pelo Trabzonspor, da Turquia, deixando o Tottenham.",
+        "tela": "Richarlison no Trabzonspor",
+        "editoria": "mercado da bola",
+        "destaque": "Trabzonspor",
+        "imagens": [
+          "football player signing contract",
+          "soccer player jersey presentation",
+          "stadium tunnel walk"
+        ],
+        "imagem_ia": "a football player holding a new club jersey of unknown colors inside a modern stadium",
+        "carimbo": "ANUNCIADO",
+        "contexto": "nova equipe na Turquia",
+        "de": "Tottenham",
+        "detalhes": [
+          "Turquia"
+        ],
+        "liga": "Premier League",
+        "modelo": "contratacao",
+        "nome": "Richarlison",
+        "para": "Trabzonspor",
+        "imagem_prompt": "football player signing contract",
+        "itens": []
+      },
+      {
+        "noticia": 3,
+        "fala": "Lá fora e na seleção: astros como Lionel Messi, Cristiano Ronaldo e Neymar se despediram de suas respectivas seleções em dois mil e vinte e seis. Neymar encerrou a trajetória na Amarelinha após a eliminação na Copa do Mundo.",
+        "tela": "Adeus à seleção",
+        "editoria": "seleção",
+        "destaque": "Despedida",
+        "imagens": [
+          "sad soccer player pitch",
+          "football stadium lights night",
+          "empty grass field"
+        ],
+        "imagem_ia": "a football player walking off the pitch of a large stadium into the tunnel with lights glowing",
+        "contexto": "fim de ciclo nas seleções nacionais",
+        "imagem_prompt": "sad soccer player pitch",
+        "modelo": ""
+      }
+    ],
+    "titulo": "Palmeiras campeão e Richarlison na Turquia | VARzeiro",
+    "descricao": "O Palmeiras levou a Copa do Brasil e o ranking de premiações de 2026. Richarlison foi anunciado na Turquia e astros deixaram suas seleções.",
+    "pergunta": "Qual foi o fato mais marcante de 2026 no futebol? 👇",
+    "hashtags": [
+      "futebol",
+      "palmeiras",
+      "copadobrasil",
+      "mercadodabola"
+    ],
+    "cartao_avisos": [],
+    "fechamento_fala": "Esse foi o giro da bola do VARzeiro. Amanhã tem mais: segue o canal.",
+    "fechamento_tela": "Amanhã tem *mais*",
+    "serie": "Giro da bola"
+  },
+  "duracao_estimada": 58,
+  "alertas": [],
+  "historico": [
+    {
+      "ts": "2026-12-24T13:37:16.293Z",
+      "acao": "criada"
+    },
+    {
+      "ts": "2026-12-24T13:40:18.146Z",
+      "acao": "ajuste: O revisor do canal achou estes problemas. Corrija TODOS, mudando só o texto (os fatos e as fontes não mudam):\n- notícia "
+    },
+    {
+      "ts": "2026-12-24T13:41:14.966Z",
+      "acao": "ajuste: O revisor do canal achou estes problemas. Corrija TODOS, mudando só o texto (os fatos e as fontes não mudam):\n- revisor:"
+    },
+    {
+      "ts": "2026-12-24T13:41:20.581Z",
+      "acao": "revisor: aprovar depois de 2 correção(ões)"
+    },
+    {
+      "ts": "2026-12-24T13:41:24.313Z",
+      "acao": "aprovada"
+    },
+    {
+      "ts": "2026-12-24T13:41:24.314Z",
+      "acao": "aprovada pelo agente revisor"
+    }
+  ],
+  "descartes_edicao": 0,
+  "revisor": {
+    "modo": "sozinho",
+    "problemas": [
+      "revisor: abertura: A abertura não é o fato mais forte do giro, ou que é lista de assuntos."
+    ],
+    "decisao": "aprovar",
+    "motivos": [],
+    "avisos": [
+      "ficou assim (forma, não conteúdo): revisor: abertura: A abertura não é o fato mais forte do giro, ou que é lista de assuntos."
+    ],
+    "tentativas": 2,
+    "passos": [
+      "ajustar (1 problema)",
+      "ajustar (1 problema)",
+      "aprovar"
+    ],
+    "em": "2026-12-24T13:41:20.581Z"
+  },
+  "versao": 3,
+  "telegram_msg": 247,
+  "mensagens": [
+    245,
+    246,
+    247
+  ],
+  "aprovada_em": "2026-12-24T13:41:24.313Z",
+  "producao_pedida": "2026-12-24T13:41:24.313Z"
+}
