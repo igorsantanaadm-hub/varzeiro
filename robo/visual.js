@@ -399,7 +399,7 @@ window.setT=function(t){
   $$('.mi').forEach((el,i)=>entra(el,.45+i*.12,t,30));
   const bar=$('.pontos i.agora b'); if(bar) bar.style.width=(clamp(t/C.duracao)*100)+'%';
   legenda(t);
-  return videos(t);
+  return Promise.all([videos(t), aplicarSequencias(C.fotos.map(f=>f.seq), t)]);   // foto num estilo: põe o quadro certo (robo/estilos.js)
 };
 window.addEventListener('load',()=>{
   const pronto=()=>{ document.querySelectorAll('[data-caber]').forEach(caixa=>{ const t=caixa.firstElementChild;
@@ -416,6 +416,7 @@ window.addEventListener('load',()=>{
 function htmlAnimado(cena) {
   const d = cena.dados || {}, tipo = cena.tipo;
   let h = cabeca().replace('</style>', CSS_ANIM + (cena.tipo === 'fechamento' ? '' : CSS_CHEIA) + '</style>');
+  if ((cena.fotos || []).some(f => f.quadros)) h = h.replace('</style>', require('./estilos').CSS_ESTILO + '</style>');
   const manchete = palavrasDaManchete(d.tela || (tipo === 'fechamento' ? 'Siga o *VARzeiro*' : ''))
     .map(w => `<span class="w${w.am ? ' am' : ''}">${esc(w.p)}</span>`).join(' ');
   if (tipo === 'fechamento') {
@@ -445,7 +446,7 @@ function htmlAnimado(cena) {
         (d.destaque ? `<div class="destaque" style="font-size:${tamCartao(d.destaque)}px">${esc(d.destaque)}</div>` : '');
     } else {
     const tamDestaque = String(d.destaque || '').length <= 12 ? '' : String(d.destaque).length <= 20 ? ' style="font-size:70px"' : ' style="font-size:54px"';
-    const fotos = (cena.fotos || []).map(f => f.video
+    const fotos = (cena.fotos || []).map((f, i) => f.quadros ? `<img class="fx" data-seq="${i}" src="${arq(f.quadros[0])}">` : f.video
       ? `<video class="fx" src="${arq(f.arquivo)}" muted playsinline preload="auto"></video>`
       : `<img class="fx" src="${arq(f.arquivo)}">`).join('');
     h += `<div class="foto" style="opacity:0">` + (fotos ||
@@ -459,19 +460,19 @@ function htmlAnimado(cena) {
   h += `<div class="legenda" id="leg"${tipo === 'fechamento' ? ' style="top:1420px"' : ''}><div id="legt"></div></div>`;
   const dados = { tipo, duracao: cena.duracao, destaque: d.destaque || '', parado: !!cena.parado,
     legendas: (cena.legendas || []).map(l => ({ inicio: l.inicio, fim: l.fim, palavras: l.palavras.map(w => [w.p, w.inicio, w.fim]) })),
-    fotos: (cena.fotos || []).map(f => ({ inicio: f.inicio, fim: f.fim, desde: f.desde || 0, credito: f.credito || '', ia: !!f.ia, video: !!f.video })) };
+    fotos: (cena.fotos || []).map(f => ({ seq: f.quadros ? { quadros: f.quadros.map(arq), laco: f.laco, fps: f.quadros_fps, inicio: require('./estilos').inicioDaSequencia(tipo, f, f.inicio) } : null, inicio: f.inicio, fim: f.fim, desde: f.desde || 0, credito: f.credito || '', ia: !!f.ia, video: !!f.video })) };
   const { contagem } = require('./animacao');
-  return h + '<script>window.C=' + JSON.stringify(dados).replace(/</g, '\\u003c') + ';' + SCRIPT_ANIM(contagem.toString()) + '</script></body></html>';
+  return h + '<script>window.C=' + JSON.stringify(dados).replace(/</g, '\\u003c') + ';' + require('./estilos').SCRIPT_SEQUENCIA + SCRIPT_ANIM(contagem.toString()) + '</script></body></html>';
 }
 
 // ------------------------------------------------------------------ renderização
 // O servidor do GitHub (ubuntu-latest) já vem com o Google Chrome; aqui só apontamos para ele.
 const CHROME = process.env.CHROME_PATH || ['/usr/bin/google-chrome', '/usr/bin/chromium', '/usr/bin/chromium-browser',
   'C:/Program Files/Google/Chrome/Application/chrome.exe'].find(p => fs.existsSync(p));
-async function abrirNavegador() {
+async function abrirNavegador(extras = []) {   // extras: opções a mais do Chrome (o papel 3D pede o desenho 3D por processador)
   const { chromium } = require('playwright-core');
   if (!CHROME) throw new Error('Chrome não encontrado no servidor (defina CHROME_PATH)');
-  return chromium.launch({ executablePath: CHROME, args: ['--allow-file-access-from-files', '--disable-web-security'] });
+  return chromium.launch({ executablePath: CHROME, args: ['--allow-file-access-from-files', '--disable-web-security', ...extras] });
 }
 // Gera um PNG de cada tela. telas = [{ html, destino }]
 async function renderizar(telas) {

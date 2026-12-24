@@ -249,6 +249,10 @@ async function produzir(pauta, pasta, opcoes = {}) {
         (n === 0 ? await fotosBanco.buscarFoto(fotosBanco.reservaDaEditoria(cena.editoria), destino, usadas) : null) || null);
     }
   }
+  // estilo visual (24/12/2026, robo/estilos.js): redesenha as fotos num estilo diferente a cada vídeo; falhou, ficam as naturais
+  const est = require('./estilos');
+  pauta.estilo = await est.estilizarFotos([].concat(...fotos), est.decidir(cfg, pauta, c.ARQ.pautas, { rapido: !!opcoes.blocosPorVoz }), pasta,
+    { id: pauta.id, texto: est.textoDaPauta(pauta), abrirNavegador: v.abrirNavegador, log: c.log });
   const fotoDoSegmento = s => s.tipo === 'fechamento' ? null : ((fotos[s.tipo === 'gancho' ? 0 : s.cena] || [])[s.tipo === 'gancho' ? 0 : s.foto] || null);
   // fonte na tela: os 2 veículos principais de cada notícia (o diferencial do canal: checagem aparecendo)
   const fonteDaCena = cena => {
@@ -339,7 +343,7 @@ async function produzir(pauta, pasta, opcoes = {}) {
 
 // Créditos das imagens com licença (vão na legenda das redes; CC BY pede autor e licença). Puro, testável.
 function creditosDasImagens(fotos) {
-  return [...new Set([].concat(...(fotos || [])).filter(f => f && !f.ia && f.credito).map(f => String(f.credito)))];
+  return [...new Set([].concat(...(fotos || [])).filter(f => f && !f.ia && f.credito).map(f => f.quadros ? require('./estilos').creditoModificado(String(f.credito)) : String(f.credito)))];
 }
 
 // Notícias (números da lista) cuja imagem o revisor reclamou, e os ids das imagens que estavam nelas (puro, testável).

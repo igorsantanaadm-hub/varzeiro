@@ -180,3 +180,8 @@
 - Com Gemini e Groq sem cota, o robô usava a foto sem olhar: a V261222-5 do VARzeiro ganhou uma personagem 3D de decote e um videogame antigo.
 - Agora, sem conferência, a cena usa imagem de IA, a foto anterior já conferida ou o cartão de texto. O vídeo sai do mesmo jeito.
 - Estoque: refazer troca só a imagem recusada (antes trocava as das 4 partes, porque todas são da mesma notícia).
+
+## 24/12/2026 — [motor] estilos visuais em rodízio
+- Pedido do Igor: mais tipos de vídeo e imagem em todos os canais. `robo/estilos.js` escolhe um estilo por vídeo (o que está há mais tempo sem sair) e redesenha as fotos e os vídeos de fundo: jornal, risografia, pixel, cordel, giz, quadrinho, planta, gravura, aquarela, camadas, colagem e papel 3D (a lista de cada canal fica no config.yml, `estilos`).
+- Papel 3D (`robo/papel3d/`, papercraft + three, MIT, grátis): ~1,3 min por foto, só com mais de `folga_papel3d_min` até a publicação. Limite da produção: 45 → 110 min.
+- Notícia triste: só estilos sóbrios. Foto de agência (Agência Brasil, Senado, Câmara): sempre natural. Editor mandou refazer ou o estilo falhou: fotos naturais.
