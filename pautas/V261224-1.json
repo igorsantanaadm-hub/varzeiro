@@ -1,7 +1,7 @@
 {
   "id": "V261224-1",
   "criada_em": "2026-12-24T13:37:16.293Z",
-  "status": "aprovada",
+  "status": "video_aprovado",
   "categoria": "giro",
   "edicao": {
     "nome": "dia",
@@ -514,6 +514,18 @@
     {
       "ts": "2026-12-24T13:41:24.314Z",
       "acao": "aprovada pelo agente revisor"
+    },
+    {
+      "ts": "2026-12-24T13:46:31.376Z",
+      "acao": "vídeo produzido"
+    },
+    {
+      "ts": "2026-12-24T13:46:31.380Z",
+      "acao": "vídeo aprovado"
+    },
+    {
+      "ts": "2026-12-24T13:46:31.382Z",
+      "acao": "vídeo aprovado pelo agente revisor"
     }
   ],
   "descartes_edicao": 0,
@@ -540,8 +552,79 @@
   "mensagens": [
     245,
     246,
-    247
+    247,
+    249
   ],
   "aprovada_em": "2026-12-24T13:41:24.313Z",
-  "producao_pedida": "2026-12-24T13:41:24.313Z"
+  "producao_pedida": "2026-12-24T13:41:24.313Z",
+  "video": {
+    "produzido_em": "2026-12-24T13:46:31.376Z",
+    "duracao": 53.375,
+    "tamanho_mb": 5.2,
+    "file_id": "BAACAgEAAxkDAAP5ay0iNnVFhrcRh4nJT6cXvaH3lTMAAroIAALQemlFicfsLDcbBVA9BA",
+    "telegram_msg": 249,
+    "prompts": [
+      "sad soccer player pitch",
+      "football stadium lights night",
+      "empty grass field"
+    ],
+    "minutos_producao": 3.9,
+    "voz": "Gemini (Puck)",
+    "trilha": {
+      "arquivo": "propria-pulso.mp3",
+      "id": "propria-pulso",
+      "titulo": "Pulso — eletrônico, baixo pulsando, bumbo reto (110 bpm)",
+      "autor": "Robô Jararaca (ferramentas/compor.py)",
+      "licenca": "própria",
+      "fonte": "composta por código, sem amostras de terceiros; copiada do Jararaca (mesmo dono)",
+      "adicionada_em": "2026-11-24T00:00:00.000Z"
+    },
+    "problemas": [],
+    "avisos_fabrica": [
+      "começa com a tela preta",
+      "termina com a tela preta",
+      "imagem parada por 6,5 s (a partir de 4,0 s)",
+      "imagem parada por 14,5 s (a partir de 10,5 s)",
+      "imagem parada por 7,2 s (a partir de 26,2 s)",
+      "volume em -15,8 LUFS (o certo é -14)"
+    ],
+    "versao": 1,
+    "imagens": [
+      [],
+      [],
+      [
+        {
+          "id": "pixabayv:202749",
+          "banco": "video",
+          "credito": "Pixabay / Matthias_Groeneveld",
+          "ia": false,
+          "video": true,
+          "do_acervo": false
+        },
+        {
+          "id": "openverse:0c132f10-da4a-488a-8f1a-8a336808f67b",
+          "banco": "openverse",
+          "credito": "Håkan Dahlström / CC BY 2.0",
+          "ia": false,
+          "video": false,
+          "do_acervo": false
+        },
+        {
+          "id": "openverse:89fd2908-a484-4fb2-954d-25ed41f6128b",
+          "banco": "openverse",
+          "credito": "mendhak / CC BY-SA 2.0",
+          "ia": false,
+          "video": false,
+          "do_acervo": false
+        }
+      ]
+    ],
+    "creditos": [
+      "Pixabay / Matthias_Groeneveld",
+      "Håkan Dahlström / CC BY 2.0",
+      "mendhak / CC BY-SA 2.0"
+    ],
+    "aprovado_em": "2026-12-24T13:46:31.380Z"
+  },
+  "revisor_agendar": "2026-12-24T13:46:31.382Z"
 }
