@@ -153,3 +153,5 @@
 {"video_id":"V261223-2","data":"2026-12-23T22:22:47.214Z","status":"aprovado","titulo":"Por que três gols se chama hat-trick? | VARzeiro","duracao":41.583333,"edicao":"reserva"}
 {"video_id":"V261224-1","data":"2026-12-24T13:46:31.377Z","status":"aguardando_aprovacao","categoria":"giro","duracao":53.375,"gancho":"Palmeiras leva a Copa do Brasil!","titulo":"Palmeiras campeão e Richarlison na Turquia | VARzeiro","cenas":3,"imagens":3,"minutos_producao":3.9,"trilha":"propria-pulso.mp3"}
 {"video_id":"V261224-1","data":"2026-12-24T13:46:31.380Z","status":"aprovado","titulo":"Palmeiras campeão e Richarlison na Turquia | VARzeiro","duracao":53.375,"edicao":"dia"}
+{"video_id":"V261224-1","data":"2026-12-24T13:47:19.483Z","status":"agendado","via":"buffer_api","rede":"youtube","publica_em":"2026-12-24T15:30:00.000Z","titulo":"Palmeiras campeão e Richarlison na Turquia | VARzeiro"}
+{"video_id":"V261224-1","data":"2026-12-24T13:47:20.348Z","status":"agendado","via":"buffer_api","rede":"tiktok","publica_em":"2026-12-24T15:30:00.000Z","titulo":"Palmeiras campeão e Richarlison na Turquia | VARzeiro"}
