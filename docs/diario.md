@@ -194,3 +194,8 @@
 ## 25/12/2026 — [motor] notícia em cartão de texto também ganha desenho
 - Pedido do Igor: no teste do Giro 60 a 1ª notícia (reforma tributária) saiu em cartão, sem cena. Com os estilos que criam a cena, o cartão simples vira desenho.
 - Gráfico do Banco Central, mapa, placar e cartão de modelo continuam. O desenho falhou: volta o cartão. Nos outros estilos nada muda.
+
+## 25/12/2026 — [motor] filtro de assunto sério ampliado nos estilos
+- Pedido do Igor: o filtro só pegava morte e tragédia; "homem é baleado" ou "casos de câncer" podiam sair com bonecos coloridos.
+- `estilos.assuntoSerio` agora pega também violência, crime, doença, preconceito, desaparecimento, demissão em massa e fome. Nesses, só os estilos sóbrios da lista do canal.
+- Ficam de fora de propósito: "tiro de meta", "presa" (bicho), técnico demitido. Mesmo `robo/estilos.js` nos cinco canais. Teste novo.
