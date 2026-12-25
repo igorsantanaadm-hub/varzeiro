@@ -1,0 +1,522 @@
+{
+  "id": "V261225-2",
+  "criada_em": "2026-12-25T14:21:25.683Z",
+  "status": "aprovada",
+  "categoria": "giro",
+  "edicao": {
+    "nome": "dia",
+    "tipo": "giro",
+    "texto": "12:30",
+    "publicar_em": "2026-12-25T15:30:00.000Z"
+  },
+  "vence_em": "2026-12-26T00:21:25.683Z",
+  "tema": "Balanço aponta novo desempenho negativo da Seleção Brasileira na Copa · Corinthians oscila entre títulos e crise profunda durante a temporada · Botafogo aguarda fim de contrato na CBF para anunciar Rodrigo Caetano",
+  "noticias": [
+    {
+      "manchete": "Seleção brasileira tem novo fiasco na Copa de 2026",
+      "veiculo": "Gazeta do Paraná",
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNeHkwWExmaDhKc01KMkVPejFXbnkxSHR5MXdrVFRIUF9ZSjY0eElqZTRlMmJLUjE5a0w1Qmw3ZmdoSnRZSEt1dDA1UHJOdHc3NDBqSVNuTktKTjU1Xy0xV29ibjF5QU5hU1NOR0pCVmxmaVFZQWUwbmFuNHlfUUFSLWg0MnJDRE1ZX0FocEdSTjBGc2FtTFd3YU1XTS0yQkpITm1z?oc=5",
+      "assunto": "Balanço aponta novo desempenho negativo da Seleção Brasileira na Copa",
+      "editoria": "seleção",
+      "nota": 8,
+      "violencia": false,
+      "checagem": {
+        "afirmacoes": [
+          {
+            "texto": "A seleção brasileira foi eliminada nas oitavas de final da Copa do Mundo de 2026 pela Noruega.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2
+            ],
+            "independentes": 2,
+            "oficial": false,
+            "veiculos": [
+              "UOL",
+              "lance.com.br"
+            ],
+            "reconhecidos": 2
+          },
+          {
+            "texto": "A Espanha conquistou o título da Copa do Mundo de 2026 ao vencer a Argentina na final.",
+            "status": "FONTE ÚNICA",
+            "fontes": [
+              2
+            ],
+            "independentes": 1,
+            "oficial": false,
+            "veiculos": [
+              "lance.com.br"
+            ],
+            "reconhecidos": 1
+          },
+          {
+            "texto": "Rodri foi eleito o melhor jogador da Copa do Mundo de 2026 e recebeu a Bola de Ouro.",
+            "status": "FONTE ÚNICA",
+            "fontes": [
+              2
+            ],
+            "independentes": 1,
+            "oficial": false,
+            "veiculos": [
+              "lance.com.br"
+            ],
+            "reconhecidos": 1
+          },
+          {
+            "texto": "Kylian Mbappé terminou a Copa do Mundo de 2026 como artilheiro com dez gols e conquistou a Chuteira de Ouro.",
+            "status": "FONTE ÚNICA",
+            "fontes": [
+              2
+            ],
+            "independentes": 1,
+            "oficial": false,
+            "veiculos": [
+              "lance.com.br"
+            ],
+            "reconhecidos": 1
+          }
+        ],
+        "fato_central": "A seleção brasileira foi eliminada nas oitavas de final da Copa do Mundo de 2026 pela Noruega, segundo as matérias.",
+        "ressalvas": "As fontes contêm informações conflitantes e misturadas sobre datas de partidas e resultados de fases de grupos (como uma suposta partida contra o Haiti em 19 de dezembro em outras fontes), mas a eliminação para a Noruega nas oitavas e o título da Espanha constam de forma central no balanço do torneio.",
+        "lados": "",
+        "data_do_fato": "23/12/2026",
+        "veredito": "PASSA",
+        "motivo": "O fato central sobre o desempenho e a eliminação da Seleção Brasileira na Copa do Mundo de 2026 está respaldado pelas matérias fornecidas.",
+        "ajustes": [
+          "rebaixei \"A Espanha conquistou o título da Copa do Mundo de …\" (só 1 veículo independente, sem fonte oficial)",
+          "rebaixei \"Rodri foi eleito o melhor jogador da Copa do Mundo…\" (só 1 veículo independente, sem fonte oficial)",
+          "rebaixei \"Kylian Mbappé terminou a Copa do Mundo de 2026 com…\" (só 1 veículo independente, sem fonte oficial)"
+        ]
+      },
+      "fontes": [
+        {
+          "n": 1,
+          "titulo": "Seleção fecha 2026 com Copa frustrante e reformulação profunda",
+          "url": "https://www.uol.com.br/esporte/futebol/ultimas-noticias/2026/12/23/selecao-brasileira-fecha-2026-com-copa-frustrante-e-reformulacao-profunda.ghtm",
+          "dominio": "uol.com.br",
+          "data": "Wed, 23 Dec 2026 08:30:00 GMT",
+          "trecho": "Seleção brasileira fecha 2026 com Copa frustrante e reformulação profunda Seleção brasileira foi eliminada nas oitavas de final da Copa do Mundo para a Noruega O ano era de esperança, mas terminou frustração. A CBF inovou, trouxe Carlo Ancelotti - o primeiro técnico estrangeiro da história - mas em campo a seleção voltou a decepcionar em uma Copa do Mundo. A eliminação para a Noruega, ainda nas oitavas de final, trouxe aos brasileiros o sabor amargo dos 24 anos sem título Mundial. [...] A chegada do treinador italiano havia criado expectativa de uma nova fase. Com experiência em grandes clubes europeus e títulos importantes no currículo, Ancelotti assumiu a missão de conduzir o Brasil ao hexacampeonato. O trabalho, porém, não resistiu ao primeiro grande teste. A derrota representou a pior campanha brasileira em Copas desde 1990. [...] Ancelotti justificou a escolha pela evolução física e",
+          "completo": "Seleção brasileira fecha 2026 com Copa frustrante e reformulação profunda Seleção brasileira foi eliminada nas oitavas de final da Copa do Mundo para a Noruega O ano era de esperança, mas terminou frustração. A CBF inovou, trouxe Carlo Ancelotti - o primeiro técnico estrangeiro da história - mas em campo a seleção voltou a decepcionar em uma Copa do Mundo. A eliminação para a Noruega, ainda nas oitavas de final, trouxe aos brasileiros o sabor amargo dos 24 anos sem título Mundial. A chegada do treinador italiano havia criado expectativa de uma nova fase. Com experiência em grandes clubes europeus e títulos importantes no currículo, Ancelotti assumiu a missão de conduzir o Brasil ao hexacampeonato. O trabalho, porém, não resistiu ao primeiro grande teste. A derrota representou a pior campanha brasileira em Copas desde 1990. Um dos episódios mais controversos da preparação foi a convocação de Neymar. Ausente da Seleção desde outubro de 2023 e sem ter sido chamado por Ancelotti nas listas anteriores, o atacante do Santos acabou incluído entre os 26 escolhidos para o Mundial. Ancelotti justificou a escolha pela evolução física e pela importância da experiência do camisa 10 . A expectativa, no entanto, não se confirmou em campo. Uma lesão na panturrilha impediu Neymar de atuar nas duas primeiras partidas. Ele estreou apenas na vitória sobre a Escócia, entrou novamente contra a Noruega e marcou, de pênalti, o único gol brasileiro na eliminação por 2 a 1. No total, disputou somente 37 minutos. Depois da eliminação, Neymar anunciou seu adeus à seleção . \"Tentei. Agora acabou. Comecei aqui, fechei aqui\", afirmou, emocionado, após a partida. As lesões foram outro fator determinante na temporada . Antes mesmo da convocação, Ancelotti perdeu nomes importantes. Rodrygo, com grave lesão no joelho, e Éder Militão, submetido a cirurgia na coxa, ficaram fora do Mundial. Estêvão também não conseguiu se recuperar a tempo de um problema muscular. Já Wesley, que estava na lista final, sofreu uma lesão durante a preparação e acabou cortado. Durante a competição, o treinador ainda precisou lidar com problemas físicos de outros jogadores , como Raphinha e Lucas Paquetá. Tentativa de renovação No pós-Copa, Ancelotti colocou em prática um processo de renovação da Seleção, com espaço para jovens e encerramento de ciclos de jogadores experientes, como Neymar, Casemiro e Danilo. O movimento ganhou força nas Datas Fifa de setembro e novembro e culminou na convocação para os amistosos contra Japão e Singapura, que teve média de idade de apenas 23,6 anos — a mais baixa dos últimos 16 anos. Eram 15 jogadores com menos de 23 anos, nove em idade olímpica e cinco estreantes. Ancelotti classificou a lista como parte de um projeto voltado ao futuro e afirmou que aquele era o momento ideal para buscar uma nova geração. Saídas de Rodrigo Caetano e Cícero Souza Fora de campo, a CBF terminou o ano com uma reformulação drástica na estrutura da seleção. A entidade anunciou que não renovaria os contratos de Rodrigo Caetano, coordenador executivo das seleções masculinas, e Cícero Souza, gerente de seleções. A decisão foi apresentada como parte de uma reestruturação administrativa e orçamentária. A CBF estima um impacto de R$ 420 milhões no orçamento de 2027 em razão da perda de receitas com a Medida Provisória do Governo Federal que vetou as bets no país. O presidente Samir Xaud garantiu, porém, que os ajustes financeiros não afetarão o futebol dentro de campo.",
+          "manchete": false
+        },
+        {
+          "n": 2,
+          "titulo": "Mbappé, Messi e companhia: os grandes craques da Copa do Mundo de 2026",
+          "url": "https://www.lance.com.br/copa-do-mundo/mbappe-messi-e-companhia-os-grandes-craques-da-copa-do-mundo-de-2026.html",
+          "dominio": "lance.com.br",
+          "data": "Wed, 23 Dec 2026 10:00:00 GMT",
+          "trecho": "Mbappé, Messi e companhia: os grandes craques da Copa do Mundo de 2026 Camisas pesadas, quedas precoces: as decepções da Copa do Mundo de 2026 Brasil, Alemanha, Uruguai e Holanda estão entre as seleções tradicionais que frustraram as expectativas e protagonizaram eliminações precoces no Mundial Seleção Brasileira após a derrota para a Noruega Retrô 2026: do Brasil à Alemanha, as maiores zebras da Copa do Mundo Eliminações de Alemanha, Holanda e Brasil, além de campanhas históricas de seleções como Paraguai e Egito, marcaram a competição [...] Jogadores do Brasil lamentam eliminação para a Noruega nas oitavas de final da Copa do Mundo Ancelotti não pensa em deixar a Seleção Brasileira, afirma jornal espanhol Treinador italiano foi surpreendido por rumores sobre uma possível saída e mantém o planejamento para o ciclo até a Copa do Mundo de 2030 Carlo Ancelotti em coletiva de imprensa com a",
+          "completo": "Mbappé, Messi e companhia: os grandes craques da Copa do Mundo de 2026 Astros de diferentes gerações brilharam no Mundial; veja quem se destacou, bateu recordes e conquistou os principais prêmios individuais Favorite o Lance! no Google De braços abertos, Messi celebra gol de empate da Argentina contra o Egito Teve gol para entrar na história, recorde quebrado, talento de sobra e até veterano mostrando que ainda tem muita bola para jogar. A Copa do Mundo de 2026 foi palco de grandes atuações individuais e reuniu craques de diferentes gerações entre os protagonistas do torneio. ➡️Siga o Lance! no WhatsApp e acompanhe em tempo real as principais notícias do esporte Mbappé terminou como artilheiro, Messi voltou a brilhar com a Argentina e Rodri comandou a Espanha rumo ao título. Mas eles não foram os únicos a chamar atenção: Haaland, Bellingham e Olise também deixaram sua marca. No especial de fim de ano do Lance! , relembre os jogadores que fizeram a diferença no Mundial. Rodri lidera a Espanha e conquista a Bola de Ouro Meio-campista da Espanha, Rodri foi eleito o melhor jogador da Copa do Mundo de 2026. O camisa 16 teve papel central na campanha do título espanhol, conquistado com uma vitória por 1 a 0 sobre a Argentina na final. O jogador recebeu a Bola de Ouro, prêmio destinado ao melhor atleta do torneio. Lionel Messi ficou com a Bola de Prata, enquanto Mbappé recebeu a Bola de Bronze. Rodri, da Espanha, conquistou a Bola de Ouro da Copa do Mundo de 2026 Mbappé termina como artilheiro e bate recorde histórico Kylian Mbappé foi um dos grandes nomes da competição. O atacante francês marcou dez gols em oito partidas e conquistou a Chuteira de Ouro pela segunda Copa do Mundo consecutiva. Com os gols anotados no Mundial de 2026, o camisa 10 chegou a 22 tentos em Copas e ultrapassou Miroslav Klose, tornando-se o maior artilheiro da história da competição. Mesmo com a França terminando em terceiro lugar, o desempenho individual do atacante foi um dos pontos altos do torneio. Mbappé comemorando gol na Copa O astro francês ainda alcançou um feito inédito na Copa do Mundo. Mbappé se consagrou oficialmente como o primeiro jogador em todos os tempos a terminar como o principal dono da artilharia da Copa em duas edições diferentes do torneio. Messi volta a ser protagonista pela Argentina Aos 39 anos, Lionel Messi disputou mais uma Copa do Mundo em alto nível. O argentino terminou como vice-artilheiro, com oito gols e quatro assistências, e recebeu a Bola de Prata como segundo melhor jogador do torneio. A Argentina chegou à final, mas ficou com o vice-campeonato após perder para a Espanha por 1 a 0 na prorrogação. Mesmo sem repetir o título de 2022, Messi esteve entre os principais destaques individuais da edição. Lionel Messi, camisa 10 da Argentina, comemora com os companheiros após a vitória sobre o Egito pelas oitavas de final da Copa do Mundo de 2026, no Estádio de Atlanta. Bellingham e Haaland também se destacam Jude Bellingham e Erling Haaland terminaram a Copa do Mundo com sete gols cada. O inglês ficou com a Chuteira de Bronze, por ter registrado uma assistência a mais que o norueguês. Os dois tiveram papel importante nas campanhas de suas seleções e figuraram entre os principais goleadores do torneio. Bellingham também apareceu entre os jogadores com mais finalizações certas, enquanto Haaland confirmou o protagonismo esperado em sua primeira participação em uma Copa do Mundo. Jude Bellingham comemora gol da Inglaterra com soco no ar Olise lidera ranking de assistências Michael Olise também teve destaque na competição. O francês terminou o Mundial como líder em assistências, com sete passes para gol, e foi um dos principais articuladores do setor ofensivo da seleção . O desempenho colocou o jogador entre os nomes de maior influência na criação de oportunidades durante o torneio. Olise comemora um dos gols da França sobre a Bélgica Pau Cubarsí e Unai Simón são premiados pela Espanha A campanha do título espanhol também teve destaques no sistema defensivo. O goleiro Unai Simón recebeu a Luva de Ouro, após terminar a competição com sete jogos sem sofrer gols em oito partidas. Já o zagueiro Pau Cubarsí foi eleito o melhor jogador jovem da Copa do Mundo. O defensor teve participação importante em uma equipe que sofreu apenas um gol durante toda a campanha. Pau Cubarsí, Rodri e Unai Simon levaram os prêmios individuais da Copa do Mundo de 2026 Mais LANCE! Caso Maradona: Justiça condena seis da equipe médica; maior pena chega a 10 anos Sentença sai após anulação em 2025 e prisão depende do fim dos recursos Diego Maradona, de terno azul, olha para o lado com expressão pensativa. Camisas pesadas, quedas precoces: as decepções da Copa do Mundo de 2026 Brasil, Alemanha, Uruguai e Holanda estão entre as seleções tradicionais que frustraram as expectativas e protagonizaram eliminações precoces no Mundial Seleção Brasileira após a derrota para a Noruega Retrô 2026: do Brasil à Alemanha, as maiores zebras da Copa do Mundo El",
+          "manchete": false
+        },
+        {
+          "n": 3,
+          "titulo": "Veja os resultados dos jogos de sexta-feira (19) na Copa - Integração Regional",
+          "url": "https://www.integracaoregionalnews.com.br/blog/veja-os-resultados-dos-jogos-de-sexta-feira-19-na-copa",
+          "dominio": "integracaoregionalnews.com.br",
+          "data": "Wed, 23 Dec 2026 15:09:00 GMT",
+          "trecho": "Veja os resultados dos jogos de sexta-feira (19) na Copa O Brasil venceu o Haiti nesta sexta-feira (19) com placar de 3 a 0. Com a vitória, a seleção brasileira acumula quatro pontos no Grupo C. &gt;&gt; Veja os resultados dos jogos desta sexta-feira (19): [...] Escócia x Marrocos (Grupo C) Na partida que abriu a segunda rodada do Grupo C da Copa do Mundo, o Marrocos superou a Escócia por 1 a 0, em Boston. Africanos chegam a 4 pontos. Brasil x Haiti (Grupo C) O Brasil, enfim, desencantou na Copa do Mundo. Na noite desta sexta-feira (19), a seleção verde e amarela (foto) não teve maiores dificuldades para vencer o Haiti por 3 a 0, na partida que encerrou a segunda rodada do Grupo C, todo ele sediado nos Estados Unidos. [...] Com o triunfo na Filadélfia diante de mais de 68 mil torcedores, os brasileiros somam os mesmos quatro pontos de Marrocos. Uma das apostas de Carlo Ancelotti para est",
+          "completo": "Veja os resultados dos jogos de sexta-feira (19) na Copa O Brasil venceu o Haiti nesta sexta-feira (19) com placar de 3 a 0. Com a vitória, a seleção brasileira acumula quatro pontos no Grupo C. &gt;&gt; Veja os resultados dos jogos desta sexta-feira (19): Estados Unidos x Austrália (Grupo D) Após uma boa primeira etapa, os Estados Unidos conseguiram a segunda vitória na Copa do Mundo de 2026, ao derrotarem a Austrália, por 2 a 0, nesta sexta-feira (19), em Seattle. O triunfo foi conquistado com gols de Burgess (contra) e Freeman. A equipe dona da casa soma seis pontos em dois jogos e segue na liderança do Grupo D. Escócia x Marrocos (Grupo C) Na partida que abriu a segunda rodada do Grupo C da Copa do Mundo, o Marrocos superou a Escócia por 1 a 0, em Boston. Africanos chegam a 4 pontos. Brasil x Haiti (Grupo C) O Brasil, enfim, desencantou na Copa do Mundo. Na noite desta sexta-feira (19), a seleção verde e amarela (foto) não teve maiores dificuldades para vencer o Haiti por 3 a 0, na partida que encerrou a segunda rodada do Grupo C, todo ele sediado nos Estados Unidos. Com o triunfo na Filadélfia diante de mais de 68 mil torcedores, os brasileiros somam os mesmos quatro pontos de Marrocos. Uma das apostas de Carlo Ancelotti para esta sexta, Matheus Cunha fez valer a confiança do treinador e marcou duas vezes. O também atacante Vinícius Júnior foi outro a se destacar. O camisa 7 se envolveu em 100% dos gols da seleção brasileira na Copa até o momento. Turquia x Paraguai (Grupo D) Turquia e Paraguai entram em campo neste sábado (20), a meia-noite (horário de Brasília). As duas seleções não marcaram pontos, por terem perdido as partidas anteriores. Quem perder nesta segunda rodada ficará em situação muito difícil na terceira rodada, dependendo de vitória e de combinações de resultados para tentar se classificar entre os oito terceiros mais bem colocados nos 12 grupos da primeira fase da competição. Fonte: Agência Brasil",
+          "manchete": false
+        },
+        {
+          "n": 4,
+          "titulo": "Seleção Brasileira — últimas notícias — página 2 | TV Sim Brasil",
+          "url": "https://tvsimbrasil.com.br/entidade/selecao-brasileira/pagina/2",
+          "dominio": "tvsimbrasil.com.br",
+          "data": "Wed, 23 Dec 2026 03:00:00 GMT",
+          "trecho": "Jogador da Seleção Brasileira em ação durante partida, foto de arquivo Raphinha fica na Seleção apesar da expulsão contra o Japão Rodrigo Caetano, coordenador das seleções masculinas na CBF, afirmou que Raphinha seguirá treinando normalmente até o amistoso do Brasil contra Singapura, na terça-feira (17 de novembro). Instituição As notícias do TV Sim Brasil sobre Seleção Brasileira. Atacante do Barcelona rebate repercussão negativa e reforça compromisso com a camisa amarela [...] Brasil enfrenta o Japão no sábado, no mesmo confronto que decidiu as oitavas de final da Copa do Mundo. Meio-campista do Manchester United fala antes do amistoso do Brasil contra o Japão, no sábado, na reconstrução de Ancelotti Zagueiro do Arsenal rebateu críticas à fala de Raphinha sobre minutagem e disse que o atacante é \"menino exemplar\" Técnico treinou a Seleção em Singapura na quarta e ainda testa opções par",
+          "completo": "",
+          "manchete": false
+        },
+        {
+          "n": 5,
+          "titulo": "Seleção brasileira feminina jogará torneio com quatro seleções em abril de 2027 | Ge",
+          "url": "https://ge.globo.com/futebol/selecao-brasileira/noticia/2026/12/23/selecao-brasileira-feminina-jogara-torneio-com-quatro-selecoes-em-abril-de-2027.ghtml",
+          "dominio": "ge.globo.com",
+          "data": "Wed, 23 Dec 2026 11:00:00 GMT",
+          "trecho": "A competição é organizada pela própria CBF, em formato semelhante ao que acontece no Fifa Series, por exemplo, e contará com quatro seleções. Duas delas, além do Brasil, estão definidas, e uma seleção ainda será confirmada. Serão três amistosos, entre 13 e 24 de abril do próximo ano, no que será o período mais longo de testes do Brasil (em número de partidas) antes da Copa do Mundo Feminina de 2027. A sede do torneio ainda não está definida, mas será realizado no Brasil. [...] Em maio, o técnico Arthur Elias fará a convocação final da Copa do Mundo Feminina e, antes da estreia da Seleção, o Brasil terá três janelas seguidas de preparação: um período extra de treinos entre 1 a 6 de junho, seguido da Data Fifa de 7 a 15 de junho, e o último período de treinos entre 16 a 23 de junho. A Seleção estreará às 16h de uma quinta-feira, dia 24 de junho, contra a Nova Zelândia, no Maracanã. [...] V",
+          "completo": "",
+          "manchete": false
+        }
+      ],
+      "n": 1
+    },
+    {
+      "manchete": "Corinthians vai de título e sonho da Libertadores à crise profunda em 2026",
+      "veiculo": "UOL",
+      "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQNW1HVm8tUzg4QmtMOXBEbFU1Zy1PVmJFYTZEQTJmT2FKUjZ6ME9kdjRsU0NHQ3N3WEhNYXE4eGxlT2Y0SGI5THRwRERFc2J3M3p6SGZJZmtZZDViS1pEN2x1NHJ5Qmt1dlN6djRLNDQ2MXQwS24tWnVDWDhsYXFkZlh2ZURnN0VhbEdQN1NHdWJmdEpWODlrYklsVUY0QW1BLU5zd1F4ZHdTbEktRC1aUHpnSmxUZ2ZzZHk2YXo2U1I5YjhSaldWZ2NydC1XbTFwcTJneG5LV2pNdUdxQTZJ?oc=5",
+      "assunto": "Corinthians oscila entre títulos e crise profunda durante a temporada",
+      "editoria": "Brasileirão",
+      "nota": 7,
+      "violencia": false,
+      "checagem": {
+        "afirmacoes": [
+          {
+            "texto": "O Corinthians adiou a reapresentação do elenco de 26 de dezembro para 2 de janeiro de 2027.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              4
+            ],
+            "independentes": 2,
+            "oficial": false,
+            "veiculos": [
+              "Estadão",
+              "UOL"
+            ],
+            "reconhecidos": 2
+          },
+          {
+            "texto": "O clube alega que a mudança ocorreu devido ao desgaste físico e emocional dos jogadores na temporada de 2026.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              4
+            ],
+            "independentes": 2,
+            "oficial": false,
+            "veiculos": [
+              "Estadão",
+              "UOL"
+            ],
+            "reconhecidos": 2
+          },
+          {
+            "texto": "O clube enfrenta atrasos nos pagamentos de direitos de imagem, salários e outras pendências financieras com os jogadores.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              4,
+              5
+            ],
+            "independentes": 3,
+            "oficial": false,
+            "veiculos": [
+              "Estadão",
+              "UOL",
+              "ge"
+            ],
+            "reconhecidos": 3
+          },
+          {
+            "texto": "O Corinthians registrou um déficit acumulado de R$ 392,2 milhões entre janeiro e outubro de 2026.",
+            "status": "FONTE ÚNICA",
+            "fontes": [
+              1
+            ],
+            "independentes": 1,
+            "oficial": false,
+            "veiculos": [
+              "Estadão"
+            ],
+            "reconhecidos": 1
+          }
+        ],
+        "fato_central": "O Corinthians adiou a reapresentação do seu elenco para o dia 2 de janeiro de 2027, alterando a data inicial de 26 de dezembro, em meio a uma crise financeira e atrasos de pagamentos aos atletas.",
+        "ressalvas": "A matéria [3] é de 2015 e trata de um contexto histórico antigo, sendo utilizada apenas para comparação de rivalidades e irrelevante para os fatos atuais de 2026.",
+        "lados": "",
+        "data_do_fato": "23/12/2026",
+        "veredito": "PASSA",
+        "motivo": "O fato central e as principais afirmações sobre o adiamento da reapresentação do Corinthians e os problemas financeiros estão amplamente confirmados por múltiplas matérias recentes de fontes jornalísticas confiáveis.",
+        "ajustes": [
+          "rebaixei \"O Corinthians registrou um déficit acumulado de R$…\" (só 1 veículo independente, sem fonte oficial)"
+        ]
+      },
+      "fontes": [
+        {
+          "n": 1,
+          "titulo": "‘Rebelião no Corinthians’: jornal espanhol destaca crise no clube paulista - Estadão",
+          "url": "https://www.estadao.com.br/esportes/futebol/rebeliao-no-corinthians-jornal-espanhol-destaca-crise-no-clube-paulista",
+          "dominio": "estadao.com.br",
+          "data": "Wed, 23 Dec 2026 13:01:38 GMT",
+          "trecho": "Ex-presidente de organizada do Corinthians ameaça 'aterrorizar' famílias de Yuri Alberto e André 'Metaleiro' ameaçou famílias de jogadores que estão entrando na Justiça para rescindir com o clube. Crédito: Reprodução/X Gerando resumo A crise no Corinthians parece não ter fim e já ganhou repercussão na imprensa internacional. O episódio mais recente foi o adiamento do retorno aos treinos do elenco. [...] O Corinthians encerrou o período de janeiro a outubro de 2026 com um déficit acumulado de R$ 392,2 milhões, valor que representa um estouro de quase três vezes na projeção orçamentária para o período, estipulada em R$ 118,5 milhões. O clube atravessa grave crise financeira, com uma dívida acumulada de R$ 2,8 bilhões. [...] Com uma dívida acumulada de R$ 2,8 milhões, o Corinthians passa por uma grave crise financeira. Entre janeiro e outubro de 2026, o clube teve um déficit acumulado de R$",
+          "completo": "Ex-presidente de organizada do Corinthians ameaça 'aterrorizar' famílias de Yuri Alberto e André 'Metaleiro' ameaçou famílias de jogadores que estão entrando na Justiça para rescindir com o clube. Crédito: Reprodução/X Gerando resumo A crise no Corinthians parece não ter fim e já ganhou repercussão na imprensa internacional. O episódio mais recente foi o adiamento do retorno aos treinos do elenco. A reapresentação estava marcada para o dia 26 de dezembro, mas, segundo o portal GE , foi alterada para 2 de janeiro depois que os jogadores se recusaram a começar a pré-temporada devido aos atrasos nos pagamentos de salários e de direitos de imagem. Na Espanha, o jornal As repercutiu o momento delicado das finanças do clube paulista e chamou a postura dos atletas de “rebelião”. “O Corinthians quer encerrar seu conturbado 2026 o quanto antes para encarar um novo ano, após vivenciar vários momentos delicados — como a troca de treinador, com a nomeação de Seedorf para o cargo, e a salvação do rebaixamento na última oportunidade — e, sobretudo, para pôr fim à rebelião que surgiu nos últimos dias em seu elenco”, escreveu o As. Neo Química Arena De acordo com o Corinthians, a alteração nas datas do início de preparação para as competições de 2027 foi por causa do desgaste físico e emocional dos jogadores com o final da temporada de 2026. Por isso, optou por dar mais uma semana de descanso ao plantel. O técnico holandês Clarence Seedorf também defendia mais tempo de repouso. O Estadão apurou que o time alvinegro se movimenta nos bastidores para regularizar os atrasos nos pagamentos de direitos de imagem dos atletas , que chegaram ao quinto mês, mas ainda não há prazo para quitar as pendências com os jogadores. Além disso, a diretoria corintiana ainda tem um débito de um mês com o elenco em relação ao pagamento de salários. Vale destacar que o clube passa pela transição da gestão de Osmar Stábile, que atualmente está licenciado, para a administração de Sérgio Janikian, presidente eleito nas últimas eleições internas e que toma posse oficial no dia 4 de janeiro. O Corinthians encerrou o período de janeiro a outubro de 2026 com um déficit acumulado de R$ 392,2 milhões, valor que representa um estouro de quase três vezes na projeção orçamentária para o período, estipulada em R$ 118,5 milhões. O clube atravessa grave crise financeira, com uma dívida acumulada de R$ 2,8 bilhões. Com uma dívida acumulada de R$ 2,8 milhões, o Corinthians passa por uma grave crise financeira. Entre janeiro e outubro de 2026, o clube teve um déficit acumulado de R$ 392,2 milhões, valor que representa um saldo negativo de cerca de três vezes a projeção orçamentária para o período, estipulada em R$ 118,5 milhões. Foto do autor Marcel RizzoMarcel RizzoFoto do autor Corrida para todosCorrida para todosFoto do autor Corrida para todosCorrida para todos",
+          "manchete": false
+        },
+        {
+          "n": 2,
+          "titulo": "Memphis Depay é prejuízo ao Corinthians, diz Casagrande",
+          "url": "https://br.bolavip.com/corinthians/memphis-depay-casagrande-corinthians",
+          "dominio": "br.bolavip.com",
+          "data": "Wed, 23 Dec 2026 13:52:51 GMT",
+          "trecho": "A temporada de 2026 do Corinthians foi considerada bem complicada, especialmente depois de conquistar o título da Supercopa do Brasil, já que acumulou dívidas, eliminações e chances de rebaixamento. Na opinião de Walter Casagrande, Memphis Depay tem culpa nesse “rombo” financeiro. [...] Títulos não justificam “O Corinthians, por dois anos, olha só, por dois anos o Corinthians pagou. No primeiro contrato eram seis milhões por mês, suíte presidencial do hotel mais caro de São Paulo, pago pelo Corinthians, carro blindado com segurança, pago pelo Corinthians, chefe de cozinha pessoal pago pelo Corinthians”, iniciou, no UOL News Esporte, do Canal UOL, indo além: [...] “Não tem campeonato que pague tudo o gasto que o Corinthians teve com o Memphis Depay nos primeiros dois anos e vai ter agora. O Corinthians só teve prejuízo e o prejuízo não acabou“, criticou Casão. Novo Daniel Alves? Por fim, ",
+          "completo": "A temporada de 2026 do Corinthians foi considerada bem complicada, especialmente depois de conquistar o título da Supercopa do Brasil, já que acumulou dívidas, eliminações e chances de rebaixamento. Na opinião de Walter Casagrande, Memphis Depay tem culpa nesse “rombo” financeiro. Títulos não justificam Segundo o ídolo corinthiano, o valor gasto pelo Timão para contratar e manter o camisa 10 não se justifica nem com os títulos conquistados, já que está muito acima do limite que deveria ter sido seguido no planejamento: “O Corinthians, por dois anos, olha só, por dois anos o Corinthians pagou. No primeiro contrato eram seis milhões por mês, suíte presidencial do hotel mais caro de São Paulo, pago pelo Corinthians, carro blindado com segurança, pago pelo Corinthians, chefe de cozinha pessoal pago pelo Corinthians”, iniciou, no UOL News Esporte, do Canal UOL, indo além: “Prêmios por vitórias. Fora o três passes, um milhão. Um gol, três milhões. Foi assim o contrato do Memphis. Foi desse jeito. Desse jeito que eu tô falando. Eu vejo alguns comentários na internet dizendo assim: mas ele foi campeão da Copa do Brasil e campeão paulista. O valor que o Corinthians pagou não tem justificativa “, questionou o ex-jogador, completando: “Não tem campeonato que pague tudo o gasto que o Corinthians teve com o Memphis Depay nos primeiros dois anos e vai ter agora. O Corinthians só teve prejuízo e o prejuízo não acabou “, criticou Casão. Novo Daniel Alves? Por fim, Casagrande ainda fez questão de deixar claro que a dívida junto ao camisa 10 vai durar muito tempo, se assemelhando com o caso de outro jogador que passou pelo rival e causou um parcelamento por vários anos: “Se o Memphis sair, vai ser igual a questão de ficar pagando por anos alguma coisa pra ele, mas com um valor muito maior do que o São Paulo pagava por mês pro Daniel Alves“, concluiu.",
+          "manchete": false
+        },
+        {
+          "n": 3,
+          "titulo": "Veja como em 2015 a rivalidade entre Corinthians e Palmeiras reacendeu - 22/12/2015 - As Mais - Folha de S.Paulo",
+          "url": "https://www1.folha.uol.com.br/asmais/2015/12/1722349-veja-como-em-2015-a-rivalidade-entre-corinthians-e-palmeiras-reacendeu.shtml",
+          "dominio": "folha.uol.com.br",
+          "data": "Wed, 23 Dec 2026 02:27:00 GMT",
+          "trecho": "Veja como em 2015 a rivalidade entre Corinthians e Palmeiras reacendeu Nesta temporada, a rivalidade entre Corinthians e Palmeiras voltou a ter destaque e invadiu as mais diversas esferas do futebol: estdios, torcidas, clssicos, contrataes, ttulos, entre outras. Isso aconteceu sobretudo por conta da recuperao da equipe alviverde em 2015, ano em que deixou de brigar para escapar do rebaixamento para protagonizar disputas de ttulo –foram duas finais na temporada, Paulista e Copa do Brasil, com o ttulo conquistado na ltima. [...] Os clssicos Em termos de resultados, Corinthians e Palmeiras esto empatados nos clssicos em 2015, mas o time alviverde tem o bnus de ter eliminado o arquirrival de uma competio. No primeiro turno do Paulista, o Corinthians venceu. Na semifinal, as equipes empataram, e o Palmeiras venceu nos pnaltis, eliminando o adversrio. No Brasileiro, o Palmeiras venceu no prime",
+          "completo": "Veja como em 2015 a rivalidade entre Corinthians e Palmeiras reacendeu Nesta temporada, a rivalidade entre Corinthians e Palmeiras voltou a ter destaque e invadiu as mais diversas esferas do futebol: estdios, torcidas, clssicos, contrataes, ttulos, entre outras. Isso aconteceu sobretudo por conta da recuperao da equipe alviverde em 2015, ano em que deixou de brigar para escapar do rebaixamento para protagonizar disputas de ttulo –foram duas finais na temporada, Paulista e Copa do Brasil, com o ttulo conquistado na ltima. Veja abaixo alguns momentos em que a histrica rivalidade ganhou fora. \\ Novas casas Em 2015, ambos os clubes atuaram desde o incio do ano em suas novas arenas, as mais modernas de So Paulo: o Allianz Parque e a Arena Corinthians. --- --- --- Ernesto Rodrigues/Folhapress As arenas de Palmeiras e Corinthians As arenas de Palmeiras e Corinthians O \"chapu\" O atacante Dudu jogou em 2014 pelo Grmio e j dava entrevistas em que dizia preferir jogar no Corinthians que no So Paulo, clubes que disputavam sua contratao para 2015. Ento o Palmeiras surpreendeu a todos e deu o \"chapu\", levando o jogador que seria protagonista na final da Copa do Brasil vencida pelo time alviverde. --- --- --- Diego Padgurschi /Folhapress Dudu comemora um de seus gols na final da Copa do Brasil Dudu comemora um de seus gols na final da Copa do Brasil Os clssicos Em termos de resultados, Corinthians e Palmeiras esto empatados nos clssicos em 2015, mas o time alviverde tem o bnus de ter eliminado o arquirrival de uma competio. No primeiro turno do Paulista, o Corinthians venceu. Na semifinal, as equipes empataram, e o Palmeiras venceu nos pnaltis, eliminando o adversrio. No Brasileiro, o Palmeiras venceu no primeiro turno por 2 a 0, ao passo que o empate (3 a 3) prevaleceu no segundo turno. --- --- --- Julia Chequer/Folhapress Jogadores de Palmeiras e Corinthians disputam a bola no ltimo clssico do ano Jogadores de Palmeiras e Corinthians disputam a bola no ltimo clssico do ano Pblico e renda Em termos de pblico e renda, uma vitria para cada. O Corinthians foi o time que mais ganhou scios-torcedores em 2015, com 68.447 novos membros do Fiel Torcedor; o Palmeiras ficou em segundo, com 62.452 novos associados. Por outro lado, o time alviverde lucrou muito mais com seu programa. O clube deve ter um retorno de mais de R$ 40 milhes de receita lquida do Avanti, contra cerca de R$ 9 milhes do Fiel Torcedor, segundo apurao da Folha . --- --- --- Julia Chequer/Folhapress Malcom e Vitor Hugo disputam bola no ltimo clssico do ano Malcom e Vitor Hugo disputam bola no ltimo clssico do ano Patrocnios Em termos de dinheiro com patrocnio, o Palmeiras levou vantagem. Crefisa, FAM e Prevent Senior levaram cerca de R$ 50 milhes aos cofres do clube, enquanto Caixa, Tim e 99 Txis renderam aproximadamente R$ 37,5 milhes ao Corinthians --- --- --- Ernesto Rodrigues/Folhapress Torcida do Palmeiras no Allianz Parque no ltimo clssico do ano Torcida do Palmeiras no Allianz Parque no ltimo clssico do ano Campees do Brasil Por fim, ambos se sagraram campees nacionais em 2015. O Corinthians levou o Brasileiro, mais reputado torneio do Brasil. J o Palmeiras venceu a Copa do Brasil, principal torneio mata-mata do pas. --- --- --- Ernesto Rodrigues/Folhapress Torcida de Corinthians no Allianz Parque no ltimo jog entre as equipes no ano Torcida de Corinthians no Allianz Parque no ltimo jog entre as equipes no ano",
+          "manchete": false
+        },
+        {
+          "n": 4,
+          "titulo": "Corinthians adia reapresentação do elenco para janeiro de 2027",
+          "url": "https://www.uol.com.br/esporte/futebol/ultimas-noticias/2026/12/22/elenco-do-corinthians-pediu-volta-so-em-janeiro-por-atrasos-salariais.ghtm",
+          "dominio": "uol.com.br",
+          "data": "Wed, 23 Dec 2026 00:54:20 GMT",
+          "trecho": "Corinthians adia reapresentação do elenco para janeiro de 2027 Jogadores do Corinthians durante treino na Neo Química Arena O Corinthians adiou a reapresentação do elenco masculino, que ocorreria no dia 26 de dezembro, para o dia 2 de janeiro de 2027. O movimento aconteceu após um entendimento de que o grupo está com alto desgaste físico e emocional devido à reta final da temporada. A informação foi noticiada inicialmente pelo ge e confirmada pelo UOL. [...] O que aconteceu Líderes do elenco já haviam comunicado a posição ao gerente Julio Cesar antes das férias. Eles discordavam do retorno ainda neste ano caso persistissem as pendências financeiras. O Corinthians deve aos jogadores cinco meses de direitos de imagem, o salário de dezembro, verbas de férias e premiações. O clube chegou a dever dois meses de salários e não tem depositado o FGTS (Fundo de Garantia do Tempo de Serviço). [...]",
+          "completo": "",
+          "manchete": false
+        },
+        {
+          "n": 5,
+          "titulo": "Yuri Alberto deixa o Corinthians: veja números e gols pelo clube | Ge",
+          "url": "https://ge.globo.com/gato-mestre/noticia/2026/12/23/yuri-alberto-busca-retomar-fase-artilheira-de-2024-em-novo-clube-veja-numeros-ano-a-ano.ghtml",
+          "dominio": "ge.globo.com",
+          "data": "Wed, 23 Dec 2026 11:00:00 GMT",
+          "trecho": "Sergio Janikian, presidente eleito, critica postura de Yuri Alberto Sergio Janikian, presidente eleito, critica postura de Yuri Alberto Adicione o ge aos Favoritos do Google Adicionar Após uma temporada difícil na busca pela permanência do Corinthians na Série A, Yuri Alberto chegou a um acordo para deixar o clube em busca de retomar, quem sabe, o desempenho que alcançou em 2024, em sua melhor temporada pelo Timão. [...] Além das dificuldades econômicas do clube, que acabaram resultando na saída de Yuri Alberto após atrasos de salários e de outras obrigações contratuais, o atacante precisou lidar também com questões físicas. Das quatro temporadas em que defendeu o Corinthians, foi neste ano que o atacante ficou mais jogos fora da equipe por estar em tratamento médico. As três lesões de coxa o tiraram de 18 partidas, como mostra o quadro abaixo. Clique nas imagens para ver outras informaç",
+          "completo": "",
+          "manchete": false
+        }
+      ],
+      "n": 2
+    },
+    {
+      "manchete": "Botafogo aguarda fim de contrato na CBF para anunciar Rodrigo Caetano como CEO do futebol",
+      "veiculo": "Estadão",
+      "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPV1ctMzROemhQUk9wWVllaC11ZTBOa3V3WHYzY2NVZXlJX3VLaWh5NmNPMUJhMXhBc3pjTm9yNnJSX0hhZzhyVUJJR1U5NElHemFDdmppeWY1SUhMRmt1MV8ydElBSEhTTU5hUXphdnJfSlNTZnhKN0Y5YjVtSEhxaEVVLWtiR1YxeVdMZjgzSUs4eGxUYnl3cGRvUGRja3l5MEF6S0R4SkJSZHpzUWpTclRKQmpTeGR0YXpQeXo0NHlFVmlkY1Z2Y0laWlRfbUVGTjBSM1Izc1ByZw?oc=5",
+      "assunto": "Botafogo aguarda fim de contrato na CBF para anunciar Rodrigo Caetano",
+      "editoria": "mercado da bola",
+      "nota": 7,
+      "violencia": false,
+      "checagem": {
+        "afirmacoes": [
+          {
+            "texto": "O Botafogo encaminhou a contratação de Rodrigo Caetano para o cargo de CEO do futebol.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2
+            ],
+            "independentes": 2,
+            "oficial": false,
+            "veiculos": [
+              "futebolrs.com.br",
+              "ge"
+            ],
+            "reconhecidos": 1
+          },
+          {
+            "texto": "O anúncio oficial e a assinatura do contrato devem ocorrer em janeiro de 2027.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2,
+              3
+            ],
+            "independentes": 3,
+            "oficial": false,
+            "veiculos": [
+              "futebolrs.com.br",
+              "ge",
+              "ig.com.br"
+            ],
+            "reconhecidos": 1
+          },
+          {
+            "texto": "O principal entrave é o vínculo contratual de Caetano com a CBF, que vai até 31 de dezembro.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2,
+              5
+            ],
+            "independentes": 3,
+            "oficial": false,
+            "veiculos": [
+              "futebolrs.com.br",
+              "ge",
+              "dongqiudi.com"
+            ],
+            "reconhecidos": 1
+          },
+          {
+            "texto": "Paulo Pezzolano foi anunciado para comandar o Botafogo na Série B de 2027.",
+            "status": "FONTE ÚNICA",
+            "fontes": [
+              3
+            ],
+            "independentes": 1,
+            "oficial": false,
+            "veiculos": [
+              "ig.com.br"
+            ],
+            "reconhecidos": 0
+          }
+        ],
+        "fato_central": "O Botafogo encaminhou a contratação de Rodrigo Caetano como CEO do futebol, aguardando o fim de seu contrato com a CBF para oficializar o acordo em janeiro de 2027.",
+        "ressalvas": "O contrato ainda não foi assinado e a oficialização depende do término do vínculo com a CBF no final do ano.",
+        "lados": "",
+        "data_do_fato": "23/12/2026",
+        "veredito": "PASSA",
+        "motivo": "O fato central está amplamente confirmado pelas matérias principais e é recente.",
+        "ajustes": []
+      },
+      "fontes": [
+        {
+          "n": 1,
+          "titulo": "Botafogo encaminha Rodrigo Caetano como CEO do futebol, mas assinatura fica para janeiro - FutebolRS",
+          "url": "https://www.futebolrs.com.br/noticia/botafogo-encaminha-rodrigo-caetano-como-ceo-do-futebol-mas-assinatura-fica-para-janeiro",
+          "dominio": "futebolrs.com.br",
+          "data": "Wed, 23 Dec 2026 14:20:59 GMT",
+          "trecho": "Botafogo encaminha Rodrigo Caetano como CEO do futebol, mas assinatura fica para janeiro Por que a assinatura espera até janeiro O principal entrave para a formalização é o próprio calendário de Caetano. O executivo segue com vínculo contratual junto à CBF até o dia 31 de dezembro. A entidade já oficializou internamente a saída dele, mas tanto a confederação quanto o Botafogo preferem tratar os trâmites burocráticos com cautela, evitando qualquer sobreposição entre os dois cargos. Por isso, o contrato só deve ser assinado — e o anúncio feito — em janeiro de 2027. [...] O pano de fundo: lista de até 23 negociáveis na Justiça Ficaram fora da lista nomes como Alex Telles, Medina e Ziyech — o meia argentino, inclusive, não deve permanecer no clube, já que o Botafogo decidiu não comprar seus direitos econômicos. Também não entraram jogadores que estão em final de contrato, como Marçal, Allan,",
+          "completo": "Botafogo encaminha Rodrigo Caetano como CEO do futebol, mas assinatura fica para janeiro Faltam poucos dias para o ano virar, mas no Rio de Janeiro o calendário do Botafogo já aponta para 2027. Enquanto a torcida alvinegra ainda espera a confirmação de um nome que mudaria a estrutura de poder do clube, os bastidores já tratam o assunto como resolvido: Rodrigo Caetano é o escolhido para ocupar o cargo de CEO do futebol, o posto mais alto do organograma botafoguense. O detalhe que separa o acordo do anúncio oficial é puramente burocrático — e deve ser resolvido só no início do próximo ano. Por que a assinatura espera até janeiro O principal entrave para a formalização é o próprio calendário de Caetano. O executivo segue com vínculo contratual junto à CBF até o dia 31 de dezembro. A entidade já oficializou internamente a saída dele, mas tanto a confederação quanto o Botafogo preferem tratar os trâmites burocráticos com cautela, evitando qualquer sobreposição entre os dois cargos. Por isso, o contrato só deve ser assinado — e o anúncio feito — em janeiro de 2027. Reuniões intensas e o projeto de Gabriel de Alba Os últimos dias foram de agenda cheia para as lideranças do Botafogo. Tudo começou com a apresentação do projeto de Gabriel de Alba, o novo investidor da SAF alvinegra, que trouxe à mesa a ideia de criar a função de CEO do futebol dentro do clube. A partir daí, as conversas avançaram rápido e culminaram num alinhamento entre as partes, já pensando no trabalho conjunto que começa a valer a partir de 2027. Mesmo sem contrato assinado, Rodrigo Caetano já não trata o Botafogo como um projeto distante. O executivo troca informações com profissionais que atuam no dia a dia do clube, se atualiza sobre a rotina do departamento de futebol e já começou a mapear o mercado — um sinal de que, na prática, o trabalho começou antes mesmo da burocracia ser resolvida. Primeira missão: escolher o novo técnico Entre as tarefas que já estão na mesa de Caetano, a mais urgente é a escolha do próximo técnico do Botafogo. O tema ganha peso diante do calendário do clube para 2027 e da necessidade de alinhar a comissão técnica ao projeto esportivo que começa a ser desenhado ao lado de Gabriel de Alba. Organograma: Caetano ao lado de Iglesias, Léo Coelho permanece Com a chegada de Caetano, o Botafogo passa a ter o cargo de CEO do futebol como o mais alto da estrutura esportiva, dividindo o topo do organograma com Eduardo Iglesias, diretor geral da SAF. Outro nome que segue na engrenagem é o de Léo Coelho: mesmo tendo recebido propostas para deixar o clube, ele deve permanecer no Botafogo e é visto internamente como peça importante dentro da estrutura. O pano de fundo: lista de até 23 negociáveis na Justiça A movimentação em torno do novo CEO do futebol acontece num momento de reorganização mais ampla no departamento de futebol do Botafogo. Na última semana, o clube pediu autorização à Justiça para negociar até 23 jogadores do elenco durante o recesso judicial, que vai até 6 de janeiro de 2027. O pedido não significa que todos esses atletas serão vendidos — o clube listou os nomes de forma preventiva, para não depender de autorização individual caso apareça proposta por algum deles. Ficaram fora da lista nomes como Alex Telles, Medina e Ziyech — o meia argentino, inclusive, não deve permanecer no clube, já que o Botafogo decidiu não comprar seus direitos econômicos. Também não entraram jogadores que estão em final de contrato, como Marçal, Allan, Edenílson e Tiquinho Soares, que não devem seguir no clube carioca em 2027. Diante da repercussão da lista, o Botafogo se manifestou em nota oficial, lamentando o vazamento das informações. \"O pedido tem caráter exclusivamente preventivo.\" — Nota oficial do Botafogo Com o vínculo de Rodrigo Caetano junto à CBF se encerrando no fim deste mês e o recesso judicial que permite negociações seguindo até 6 de janeiro, o início de 2027 promete ser decisivo para o Botafogo. Entre a assinatura do novo CEO do futebol, a escolha do próximo técnico e os desfechos das situações de jogadores como Medina, Alex Telles e Ziyech, o clube carioca entra no novo ano com a estrutura esportiva em plena reconstrução.",
+          "manchete": false
+        },
+        {
+          "n": 2,
+          "titulo": "Rodrigo Caetano no Botafogo: o que falta para a oficialização | Ge",
+          "url": "https://ge.globo.com/futebol/times/botafogo/noticia/2026/12/23/entenda-o-que-falta-para-o-botafogo-oficializar-rodrigo-caetano-como-ceo-do-futebol.ghtml",
+          "dominio": "ge.globo.com",
+          "data": "Wed, 23 Dec 2026 07:00:01 GMT",
+          "trecho": "Tá na Área repercute negociação entre Botafogo e Rodrigo Caetano. Veja os detalhes Tá na Área repercute negociação entre Botafogo e Rodrigo Caetano. Veja os detalhes Adicione o ge aos Favoritos do Google Adicionar O Botafogo encaminhou a contratação de Rodrigo Caetano para o cargo de CEO do futebol. A assinatura do contrato e o anúncio da chegada do executivo, porém, só devem ser feitos em janeiro de 2027. Rodrigo Caetano em entrevista ao ge na CBF — Foto: Cahê Mota / ge [...] O principal motivo é o fato Caetano ter vínculo com a CBF até dia 31. Apesar de a entidade já ter oficializado a saída, o executivo e o Botafogo tratam com cautela os processos burocráticos. Os últimos dias foram de intensas reuniões. No início, a apresentação do projeto de Gabriel de Alba, novo investidor da SAF. Depois, com o avanço das conversas, houve um alinhamento entre as partes, pensando no trabalho em conj",
+          "completo": "Tá na Área repercute negociação entre Botafogo e Rodrigo Caetano. Veja os detalhes Tá na Área repercute negociação entre Botafogo e Rodrigo Caetano. Veja os detalhes Adicione o ge aos Favoritos do Google Adicionar O Botafogo encaminhou a contratação de Rodrigo Caetano para o cargo de CEO do futebol. A assinatura do contrato e o anúncio da chegada do executivo, porém, só devem ser feitos em janeiro de 2027. Rodrigo Caetano em entrevista ao ge na CBF — Foto: Cahê Mota / ge O principal motivo é o fato Caetano ter vínculo com a CBF até dia 31. Apesar de a entidade já ter oficializado a saída , o executivo e o Botafogo tratam com cautela os processos burocráticos. Os últimos dias foram de intensas reuniões. No início, a apresentação do projeto de Gabriel de Alba, novo investidor da SAF. Depois, com o avanço das conversas, houve um alinhamento entre as partes, pensando no trabalho em conjunto a partir de 2027. Tá na Área traz detalhes de possíveis saídas de Danilo e Medina Tá na Área traz detalhes de possíveis saídas de Danilo e Medina Rodrigo Caetano, inclusive, já troca informações com profissionais que estão no Botafogo e busca informações sobre o dia a dia. Além disso, o executivo já mapeia o mercado. A primeira missão é a contratação do técnico. O executivo surgiu como o principal nome depois que Gabriel de Alba decidiu que queria um CEO do futebol. Este será o cargo mais alto do organograma, ao lado de Eduardo Iglesias, que é o diretor geral da SAF. Apesar de ter tido propostas para sair, Léo Coelho deve permanecer e é considerado uma peça importante dentro da estrutura. Assista: tudo sobre o Botafogo no ge, na Globo e no sportv",
+          "manchete": false
+        },
+        {
+          "n": 3,
+          "titulo": "Botafogo espera assinatura e visa anunciar Rodrigo Caetano em janeiro | Botafogo | O Dia",
+          "url": "https://odia.ig.com.br/esporte/botafogo/2026/12/7334233-botafogo-espera-assinatura-e-visa-anunciar-rodrigo-caetano-em-janeiro.html",
+          "dominio": "odia.ig.com.br",
+          "data": "Wed, 23 Dec 2026 17:00:00 GMT",
+          "trecho": "Botafogo. O antigo dirigente da Confederação Brasileira de Futebol (CBF) se agradou do projeto proposto pelo clube e deve ser anunciado nas primeiras semanas do ano de 2027. Quando começa? Paulo Pezzolano, que foi anunciadona quarta-feira (23) para comandar o Botafogo na Série B de 2027. Conhecido pelos cariocas Reportagem do estagiário João André Pombo, sob supervisão de Larissa Amaral",
+          "completo": "Botafogo. O antigo dirigente da Confederação Brasileira de Futebol (CBF) se agradou do projeto proposto pelo clube e deve ser anunciado nas primeiras semanas do ano de 2027. Quando começa? Paulo Pezzolano, que foi anunciadona quarta-feira (23) para comandar o Botafogo na Série B de 2027. Conhecido pelos cariocas Reportagem do estagiário João André Pombo, sob supervisão de Larissa Amaral",
+          "manchete": false
+        },
+        {
+          "n": 4,
+          "titulo": "Botafogo: Rodrigo Caetano quer permanência de Danilo; entenda",
+          "url": "https://www.terra.com.br/esportes/botafogo/botafogo-rodrigo-caetano-quer-permanencia-de-danilo-entenda,c8519df45b33a22ac2de69b55fca0e8a8m3k4l6k.html",
+          "dominio": "terra.com.br",
+          "data": "Wed, 23 Dec 2026 16:08:45 GMT",
+          "trecho": "Botafogo: Rodrigo Caetano quer permanência de Danilo; entenda Volante tem proposta do Palmeiras e sondagens da Europa A diretoria e Caetano tratam o caso com cautela e só pretendem abrir negociações por propostas acima de 25 milhões de euros para ajudar a equilibrar as contas do clube. [...] Rodrigo Caetano tem o caminho aberto para assinar com o Botafogo. Segundo apuração da Agência RTI Esporte, todas as burocracias de contrato foram vencidas nos últimos dias. Desse modo, o profissional deve assinar com o clube nos próximos dias para assumir oficialmente como CEO da SAF em contrato que deve ter duração de três anos. [...] O detalhe é que o antigo dirigente da CBF já trabalha nos bastidores da SAF e acompanha os dados apresentados pelo clube. Rodrigo Caetano já tem conhecimento da realidade da SAF e entende que terá um longo caminho pela frente na resconstrução ao lado de Gabriel de Alba",
+          "completo": "",
+          "manchete": false
+        },
+        {
+          "n": 5,
+          "titulo": "Rodrigo Caetano soll Mitarbeiter von Palmeiras und der Seleção Brasileira zu Botafogo holen | All Football",
+          "url": "https://m.dongqiudi.com/de/news/500154",
+          "dominio": "m.dongqiudi.com",
+          "data": "Wed, 23 Dec 2026 04:33:41 GMT",
+          "trecho": "Rodrigo Caetano soll Mitarbeiter von Palmeiras und der Seleção Brasileira zu Botafogo holen Rodrigo Caetano arbeitet offenbar bereits im Hintergrund an der Planung für 2027, obwohl er noch nicht offiziell als neuer CEO für den Fußballbereich von Botafogo vorgestellt wurde. Der Grund dafür ist sein laufender Vertrag mit der CBF. Das berichtete der Journalist Matheus Medeiros am Dienstag (22/12) in einem Livestream des Kanals „Glorioso Play“. [...] Laut Medeiros ist zudem davon auszugehen, dass der von Präsident João Paulo Magalhães Lins verpflichtete Athletiktrainer Ronaldo Torres und der Assistenztrainer Marcelo Salles nicht bleiben. Ihre Verträge laufen am 31. Dezember aus und sollen nicht verlängert werden. Bei den übrigen Mitgliedern der Fußballabteilung herrscht noch Unklarheit. [...] Nach einem Bericht von FogãoNET: Rodrigo Caetano deve levar profissionais de Palmeiras e Seleção Bra",
+          "completo": "",
+          "manchete": false
+        }
+      ],
+      "n": 3
+    }
+  ],
+  "noticias_fora": [],
+  "roteiro": {
+    "gancho_fala": "Seleção eliminada nas oitavas da Copa.",
+    "gancho_tela": "Brasil fora",
+    "cenas": [
+      {
+        "noticia": 1,
+        "fala": "A seleção brasileira deu adeus à Copa do Mundo de dois mil e vinte e seis. O time foi eliminado pela Noruega logo nas oitavas de final do torneio.",
+        "tela": "Brasil eliminado na Copa",
+        "editoria": "seleção",
+        "destaque": "Oitavas de final",
+        "imagens": [
+          "soccer stadium night",
+          "football match stadium"
+        ],
+        "imagem_ia": "a football stadium at night seen from the stands, floodlights on, ball resting on the penalty spot",
+        "contexto": "causou a eliminação na Copa do Mundo",
+        "imagem_prompt": "soccer stadium night",
+        "modelo": ""
+      },
+      {
+        "noticia": 2,
+        "fala": "E no Corinthians, a reapresentação do elenco foi adiada para o dia dois de janeiro. O clube alegou o desgaste da temporada e enfrenta atrasos de pagamentos.",
+        "tela": "Corinthians adia volta",
+        "editoria": "Brasileirão",
+        "destaque": "2 de janeiro",
+        "imagens": [
+          "soccer training pitch",
+          "empty stadium seats"
+        ],
+        "imagem_ia": "a green football pitch with goals and empty stands under daylight",
+        "contexto": "nova data para reapresentação do elenco",
+        "imagem_prompt": "soccer training pitch",
+        "modelo": ""
+      },
+      {
+        "noticia": 3,
+        "fala": "No mercado da bola, o Botafogo encaminhou a contratação de Rodrigo Caetano para o cargo de CEO do futebol. O acordo aguarda o fim do contrato com a CBF.",
+        "tela": "Botafogo busca CEO",
+        "editoria": "mercado da bola",
+        "destaque": "Rodrigo Caetano",
+        "imagens": [
+          "soccer board room",
+          "contract signing pen"
+        ],
+        "imagem_ia": "a modern office desk with a contract and a pen ready for signing",
+        "contexto": "encaminhado para o cargo de CEO do futebol",
+        "imagem_prompt": "soccer board room",
+        "modelo": ""
+      }
+    ],
+    "titulo": "Seleção eliminada e Botafogo no mercado | VARzeiro",
+    "descricao": "A eliminação da seleção brasileira na Copa do Mundo e as movimentações no mercado da bola do futebol brasileiro.",
+    "pergunta": "Quem foi o destaque da temporada? 👇",
+    "hashtags": [
+      "futebol",
+      "selecaobrasileira",
+      "botafogo",
+      "corinthians"
+    ],
+    "cartao_avisos": [],
+    "fechamento_fala": "Esse foi o giro da bola do VARzeiro. Amanhã tem mais: segue o canal.",
+    "fechamento_tela": "Amanhã tem *mais*",
+    "serie": "Giro da bola"
+  },
+  "duracao_estimada": 44,
+  "alertas": [],
+  "historico": [
+    {
+      "ts": "2026-12-25T14:21:25.683Z",
+      "acao": "criada"
+    },
+    {
+      "ts": "2026-12-25T14:27:44.702Z",
+      "acao": "revisor: aprovar"
+    },
+    {
+      "ts": "2026-12-25T14:27:46.640Z",
+      "acao": "aprovada"
+    },
+    {
+      "ts": "2026-12-25T14:27:46.640Z",
+      "acao": "aprovada pelo agente revisor"
+    }
+  ],
+  "descartes_edicao": 1,
+  "revisor": {
+    "modo": "sozinho",
+    "problemas": [],
+    "decisao": "aprovar",
+    "motivos": [],
+    "avisos": [],
+    "tentativas": 0,
+    "passos": [
+      "aprovar"
+    ],
+    "em": "2026-12-25T14:27:44.702Z"
+  },
+  "telegram_msg": 255,
+  "mensagens": [
+    254,
+    255
+  ],
+  "aprovada_em": "2026-12-25T14:27:46.640Z",
+  "producao_pedida": "2026-12-25T14:27:46.640Z"
+}
