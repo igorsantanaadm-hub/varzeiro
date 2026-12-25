@@ -194,3 +194,9 @@
 ## 25/12/2026 — [motor] notícia em cartão de texto também ganha desenho
 - Pedido do Igor: no teste do Giro 60 a 1ª notícia (reforma tributária) saiu em cartão, sem cena. Com os estilos que criam a cena, o cartão simples vira desenho.
 - Gráfico do Banco Central, mapa, placar e cartão de modelo continuam. O desenho falhou: volta o cartão. Nos outros estilos nada muda.
+
+## 2026-12-25 — Vídeo longo de domingo em tela cheia, com cenas desenhadas **[motor]**
+- Pedido do Igor: levar o visual novo do Sabia Não? para os outros canais. Fica em `robo/longo` (`canal.js` = o que é só deste canal). Desenhos e fonte no repositório: nada novo para instalar.
+- Placar é tabela escrita pelo código com o resultado da ESPN; a IA não toca nele. Bicho e camisa não entram (viram clube).
+- DESLIGADO (`config.yml` → `semana.montagem: animada`). Teste: Actions → semana → `montagem: palco` (manda no Telegram, não publica). Se falhar, sai o formato com painel, com a mesma voz.
+- Ensaio curto daqui, com voz de reserva: a cota do gemini-3.6-flash já tinha acabado e o modelo de reserva fez as cenas. Cota do dia esgotada agora vai direto para a reserva.

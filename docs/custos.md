@@ -27,6 +27,7 @@ com o Jararaca e o Sabia Não? tudo o que usa a mesma conta ou a mesma chave. Es
 | Cloudflare Workers AI (imagens FLUX) | grátis | 10 mil neurônios/dia por conta; conta própria opcional em `CF_IMAGENS_*` | até ~5 imagens por vídeo (placar: nenhuma); acabou a cota, pausa a IA por `pausa_cota_imagens_horas` (4 h) | 07/12/2026 |
 | YouTube Data API v3 (inscritos do canal) | grátis, sem cartão (chave YOUTUBE_API_KEY) | 10.000 unidades/dia | 1 consulta por dia | 04/12/2026 |
 | YouTube Data API v3 (envio do resumo da semana, OAuth) | grátis, sem cartão (app próprio no Google Cloud, `YOUTUBE_CLIENT_*` e `YOUTUBE_REFRESH_TOKEN`) | 100 envios/dia; 10.000 unidades/dia (cada envio ~1.600) | 1 envio por semana + 2 consultas | 15/12/2026 |
+| Vídeo longo em tela cheia (`semana.montagem: palco`, Gemini texto) | mesma chave do Gemini, grátis | cota do dia do gemini-3.6-flash (pequena; acabou, usa o modelo de sempre) | ~20 a 30 pedidos por domingo (mesma chave do sabia-nao: somam no mesmo dia); ~70 min de Actions; não usa foto nem imagem da Cloudflare | 25/12/2026 |
 
 ## Os dois limites que apertam
 

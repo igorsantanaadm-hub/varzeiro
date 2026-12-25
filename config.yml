@@ -227,6 +227,8 @@ semana:
   dias: 7                         # notícias dos giros dos últimos X dias
   noticias_max: 10                # capítulos de notícia, no máximo (16/12: 8 → 10, o 1º teste saiu com 3 min)
   noticias_min: 4                 # semana com menos notícias do que isso fica sem resumo (avisa no Telegram)
+  montagem: animada               # animada = vídeo em pé + painel (o de sempre) · palco = tela deitada inteira, com cenas desenhadas pela IA (25/12, em teste)
+  palco_modelo: gemini-3.6-flash  # modelo que inventa as cenas do palco (~3 pedidos a cada 10 cenas); acabou a cota, usa o modelo de sempre
   duracao_min_seg: 240            # 4 minutos
   duracao_max_seg: 540            # 9 minutos
   placares_por_liga: 3            # capítulo dos placares: os X jogos mais recentes de cada competição

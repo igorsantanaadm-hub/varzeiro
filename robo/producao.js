@@ -185,7 +185,7 @@ async function produzir(pauta, pasta, opcoes = {}) {
 
   // 1. narração: uma gravação por bloco (define a duração de tudo)
   c.log('1/4 narração: ' + blocos.length + ' blocos');
-  const narr = opcoes.blocosPorVoz ? await narrarEmPartes(blocos, cfg, pasta, opcoes.blocosPorVoz) : await voz.gerar(blocos, cfg, pasta);
+  const narr = opcoes.narracao ? opcoes.narracao : opcoes.blocosPorVoz ? await narrarEmPartes(blocos, cfg, pasta, opcoes.blocosPorVoz) : await voz.gerar(blocos, cfg, pasta);
   const frases = [];
   blocos.forEach((b, i) => {
     const durs = voz.repartirDuracao(b.frases.map(f => f.texto), narr.audios[i].duracao);
