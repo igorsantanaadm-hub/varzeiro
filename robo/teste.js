@@ -2160,6 +2160,15 @@ async function testesReserva() {
     ['', 'oi', 'a burocracia quer controlar a sua tela'].forEach(fala => assertC.ok(d.conferirPalco(null, { fala, tela: '' }, 7).elementos.length, fala));
     ['money-bag', 'soccer-ball', 'octopus', 'red-heart'].forEach(x => assertC.strictEqual(d.acharFigura(x), x)); assertC.strictEqual(d.acharFigura('constructor'), '');
   });
+  t('cenas: o cartão de texto vira cena só nos estilos que criam; se falhar, o cartão volta', () => {
+    const pasta = fs.mkdtempSync(path.join(require('os').tmpdir(), 'cartao-')), novo = () => [[{ arquivo: 'a.jpg' }], [], [], []], cs = () => [null, { icone: 'moeda' }, { desenho: 'tabela' }, null];
+    let f = novo(), k = cs();
+    assertC.deepStrictEqual(est.cartoesParaCena('jornal', f, k, () => 2, pasta), []); assertC.strictEqual(f[1].length, 0);
+    const l = est.cartoesParaCena('palco', f, k, () => 2, pasta);   // o cartão de modelo e a notícia com gráfico, mapa ou placar ficam
+    assertC.deepStrictEqual(l, [1]); assertC.deepStrictEqual(f.map(x => x.length), [1, 2, 0, 0]); assertC.notStrictEqual(f[1][0].arquivo, f[1][1].arquivo);
+    est.fecharCartoes(l, 'natural', f, k); assertC.deepStrictEqual([f[1], k[1]], [[], { icone: 'moeda' }]);
+    est.cartoesParaCena('palco', f, k, () => 1, pasta); est.fecharCartoes(l, 'palco', f, k); assertC.strictEqual(k[1], null); assertC.strictEqual(f[1].length, 1);
+  });
   t('cenas: não entram em notícia triste nem quando o editor mandou refazer; a abertura começa do 1º quadro', () => {
     const cfg = { estilos: { ativo: true, lista: ['natural', 'bonecos', 'palco', 'pecas3d'] } };
     for (let i = 0; i < 12; i++) assertC.strictEqual(est.escolher(cfg, { id: 'T' + i, texto: 'Incêndio deixa dois mortos' }), 'natural');

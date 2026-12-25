@@ -251,10 +251,12 @@ async function produzir(pauta, pasta, opcoes = {}) {
   }
   // estilo visual (24/12/2026, robo/estilos.js): redesenha as fotos num estilo diferente a cada vídeo; falhou, ficam as naturais
   const est = require('./estilos');
+  const estilo = est.decidir(cfg, pauta, c.ARQ.pautas, { rapido: !!opcoes.blocosPorVoz }), viraram = est.cartoesParaCena(estilo, fotos, cartoes, i => nFotos.get(i), pasta);
   fotos.forEach((l, i) => l.forEach(f => { if (f) Object.assign(f, { fala: k.cenas[i].fala, tela: k.cenas[i].tela }); }));   // os estilos que criam a cena partem da fala
-  pauta.estilo = await est.estilizarFotos([].concat(...fotos), est.decidir(cfg, pauta, c.ARQ.pautas, { rapido: !!opcoes.blocosPorVoz }), pasta,
+  pauta.estilo = await est.estilizarFotos([].concat(...fotos), estilo, pasta,
     { id: pauta.id, texto: est.textoDaPauta(pauta), abrirNavegador: v.abrirNavegador, log: c.log, cfg: cfg,
       ia: (sistema, pedido, esquema) => require('./servicos').gemini(cfg, sistema, pedido, esquema, null, 'diretor de cena') });
+  est.fecharCartoes(viraram, pauta.estilo, fotos, cartoes);
   const fotoDoSegmento = s => s.tipo === 'fechamento' ? null : ((fotos[s.tipo === 'gancho' ? 0 : s.cena] || [])[s.tipo === 'gancho' ? 0 : s.foto] || null);
   // fonte na tela: os 2 veículos principais de cada notícia (o diferencial do canal: checagem aparecendo)
   const fonteDaCena = cena => {

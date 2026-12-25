@@ -190,3 +190,7 @@
 - Pedido do Igor: estilo é código no robô, não cena pronta. Três estilos novos (`robo/encena/`) criam uma cena NOVA pela fala de cada parte: bonecos em cenário 3D, desenho animado e peças 3D (painel, dominó, balança, contador, mergulho, placar).
 - 1 pedido de IA grátis por vídeo; o código confere a receita (texto na tela só se estiver no roteiro). IA fora do ar: a cena sai pelas palavras da fala. Leva menos de 1 min por 2 cenas.
 - Notícia triste não usa esses estilos. Falhou: fotos naturais. Cores e faixa livre de texto: `config.yml` → `estilos` → `cena`.
+
+## 25/12/2026 — [motor] notícia em cartão de texto também ganha desenho
+- Pedido do Igor: no teste do Giro 60 a 1ª notícia (reforma tributária) saiu em cartão, sem cena. Com os estilos que criam a cena, o cartão simples vira desenho.
+- Gráfico do Banco Central, mapa, placar e cartão de modelo continuam. O desenho falhou: volta o cartão. Nos outros estilos nada muda.
