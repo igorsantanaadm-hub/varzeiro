@@ -1,0 +1,368 @@
+{
+  "id": "V261225-1",
+  "criada_em": "2026-12-25T14:17:14.942Z",
+  "status": "descartada",
+  "categoria": "giro",
+  "edicao": {
+    "nome": "dia",
+    "tipo": "giro",
+    "texto": "12:30",
+    "publicar_em": "2026-12-25T15:30:00.000Z"
+  },
+  "vence_em": "2026-12-26T00:17:14.942Z",
+  "tema": "Palmeiras fatura milhoes da Conmebol pelo titulo da Libertadores · Flamengo e Palmeiras decidem o titulo da Supercopa Rei 2027 · Carlos Miguel supera falhas e vira heroi do Palmeiras",
+  "noticias": [
+    {
+      "manchete": "Palmeiras fatura R$ 193,9 milhões da Conmebol pelo tetra da Libertadores",
+      "veiculo": "TV Sim Brasil",
+      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOVlNvWWp4Y1BvZmEzM2gydUdYNUVscHk3WjR3N043YmFndXJoNk15cjFTTXVfNHlIMzhkWFd5eU5xVmJRUWFNd1ZIajY1UlRwWXMxNmFOU2w0T0Z5RG01NVh5cGRMNTVIdUlmMFM1d0FZWENOeGNLVnctSGVDbkQ5ZUxReHpjaHNCN2hKM0JsN05ZTnNMX08yMWE0TGcwa3FaY1lYSENGSlJEOXR2bm9LTVVLNWVJZw?oc=5",
+      "assunto": "Palmeiras fatura milhoes da Conmebol pelo titulo da Libertadores",
+      "editoria": "copas",
+      "nota": 8,
+      "violencia": false,
+      "checagem": {
+        "afirmacoes": [
+          {
+            "texto": "O Palmeiras acumulou cerca de R$ 190 milhões com a conquista da Libertadores em 2026, segundo levantamentos divulgados.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2
+            ],
+            "independentes": 2,
+            "oficial": false,
+            "veiculos": [
+              "diariodoestadogo.com.br",
+              "lance.com.br"
+            ],
+            "reconhecidos": 1
+          },
+          {
+            "texto": "O Palmeiras liderou o ranking de premiações do futebol brasileiro em 2026 com um total de aproximadamente R$ 309 milhões.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2
+            ],
+            "independentes": 2,
+            "oficial": false,
+            "veiculos": [
+              "diariodoestadogo.com.br",
+              "lance.com.br"
+            ],
+            "reconhecidos": 1
+          }
+        ],
+        "fato_central": "O Palmeiras faturou aproximadamente R$ 190 milhões com o título da Libertadores de 2026, liderando as premiações do futebol brasileiro no ano com cerca de R$ 309 milhões no total, segundo levantamentos.",
+        "ressalvas": "Os valores são aproximados devido a conversões de moedas estrangeiras.",
+        "lados": "",
+        "data_do_fato": "23/12/2026",
+        "veredito": "PASSA",
+        "motivo": "O fato central sobre os valores de premiação do Palmeiras está confirmado pelas matérias de fontes confiáveis com base em levantamentos da temporada de 2026.",
+        "ajustes": []
+      },
+      "fontes": [
+        {
+          "n": 1,
+          "titulo": "Palmeiras lidera premiações de 2026 com Libertadores e Copa do Brasil",
+          "url": "https://diariodoestadogo.com.br/palmeiras-lidera-premiacoes-de-2026-com-libertadores-e-copa-do-brasil",
+          "dominio": "diariodoestadogo.com.br",
+          "data": "Wed, 23 Dec 2026 15:28:19 GMT",
+          "trecho": "FUTEBOL — O Palmeiras foi o grande destaque do futebol brasileiro em 2026, liderando o ranking de premiações ao acumular aproximadamente R$ 309 milhões. O clube se destacou com as conquistas da Libertadores e da Copa do Brasil, eventos que renderam receitas significativas ao Alviverde. A taça da Libertadores, que o Palmeiras levantou no final do ano, garantiu cerca de R$ 190 milhões, enquanto o título da Copa do Brasil contribuiu com aproximadamente R$ 96 milhões. [...] Apesar da eliminação na Copa Intercontinental, a participação no torneio ainda adicionou cerca de R$ 11 milhões à arrecadação. Flamengo em Segundo Lugar Em um ano competitivo, o Flamengo terminou na segunda posição do ranking de premiações, recebendo cerca de R$ 85 milhões. [...] Corinthians Fica em Quinto Essa disparidade entre o sucesso na Libertadores e o desempenho nacional ressalta a necessidade de ajustes para o pró",
+          "completo": "FUTEBOL — O Palmeiras foi o grande destaque do futebol brasileiro em 2026, liderando o ranking de premiações ao acumular aproximadamente R$ 309 milhões. O clube se destacou com as conquistas da Libertadores e da Copa do Brasil, eventos que renderam receitas significativas ao Alviverde. A taça da Libertadores, que o Palmeiras levantou no final do ano, garantiu cerca de R$ 190 milhões, enquanto o título da Copa do Brasil contribuiu com aproximadamente R$ 96 milhões. Apesar da eliminação na Copa Intercontinental, a participação no torneio ainda adicionou cerca de R$ 11 milhões à arrecadação. Flamengo em Segundo Lugar Em um ano competitivo, o Flamengo terminou na segunda posição do ranking de premiações, recebendo cerca de R$ 85 milhões. O clube Rubro-Negro se sagrou campeão do Campeonato Brasileiro, e sua performance na Libertadores, onde alcançou a semifinal, também foi crucial para o resultado financeiro, beneficiando-se da nova distribuição de receitas da Libra, que considera a classificação dos times na competição. Essa combinação de conquistas garantiu uma significativa receita ao clube carioca, que não apenas se destacou em títulos, mas também no desempenho financeiro. Fluminense e Grêmio Fecham o Pódio O Fluminense, por sua vez, ocupa a terceira colocação, com aproximadamente R$ 69 milhões em premiações. O desempenho na Libertadores foi o principal motor para essa arrecadação, com cerca de R$ 51 milhões recebidos, o que equivale a 74% do total das premiações do Tricolor das Laranjeiras ao longo da temporada. O clube mostrou solidez em suas competições, garantindo uma base financeira robusta. O Grêmio encerrou 2026 em quarto lugar, acumulando aproximadamente R$ 62 milhões. O vice-campeonato na Copa do Brasil foi fundamental para essa receita, adicionando cerca de R$ 52 milhões à contabilidade do Tricolor. Apesar de não ter alcançado o título, a performance na competição nacional foi crucial para que o time gaúcho se mantivesse entre os mais premiados do futebol brasileiro. Corinthians Fica em Quinto Completando o top 5, o Corinthians arrecadou cerca de R$ 57 milhões em premiações. A participação na Libertadores foi um fator decisivo, com aproximadamente R$ 40 milhões recebidos pela campanha na competição continental. No entanto, o desempenho do Timão no Campeonato Brasileiro não foi tão expressivo, terminando a competição na 12ª posição. Essa disparidade entre o sucesso na Libertadores e o desempenho nacional ressalta a necessidade de ajustes para o próximo ciclo. — veja mais em lance a lance Estes resultados revelam um ano financeiro positivo para os clubes que dominaram a cena do futebol brasileiro, destacando a importância das competições continentais e nacionais na geração de receitas. O Palmeiras, ao celebrar suas taças, iniciou 2027 com perspectivas promissoras e um elenco motivado. Enquanto isso, o Flamengo, Fluminense, Grêmio e Corinthians continuarão suas respectivas jornadas, buscando melhorar seu desempenho e ampliar suas receitas no próximo ano. Para mais informações sobre o Corinthians, acompanhe as últimas notícias do clube.",
+          "manchete": false
+        },
+        {
+          "n": 2,
+          "titulo": "Retrô 2026: quem mais lucrou no futebol brasileiro",
+          "url": "https://www.lance.com.br/futebol-nacional/retro-2026-quem-mais-lucrou-no-futebol-brasileiro.html",
+          "dominio": "lance.com.br",
+          "data": "Wed, 23 Dec 2026 15:00:00 GMT",
+          "trecho": "Retrô 2026: quem mais lucrou no futebol brasileiro Veja os 5 clubes que mais faturaram em 2026 com premiações A temporada 2026 chegou ao fim com Palmeiras e Flamengo entre os principais protagonistas do futebol brasileiro. Enquanto o clube paulista conquistou a Libertadores e a Copa do Brasil, o Rubro-Negro levantou a taça do Campeonato Brasileiro. Além dos títulos, as campanhas nas principais competições nacionais e internacionais renderam premiações milionárias aos clubes ao longo do ano. ➡️Siga o Lance! no WhatsApp e acompanhe em tempo real as principais notícias do esporte [...] Palmeiras lidera ranking de premiações em 2026 O Palmeiras terminou a temporada com a maior arrecadação em premiações entre os clubes brasileiros. Os títulos da Libertadores e da Copa do Brasil foram determinantes para a liderança alviverde. A conquista da Libertadores 2026 rendeu aproximadamente R$ 190 milhõ",
+          "completo": "Retrô 2026: quem mais lucrou no futebol brasileiro Veja os 5 clubes que mais faturaram em 2026 com premiações Favorite o Lance! no Google Palmeiras celebra o título levantando a taça, cercado pelo elenco com medalhas. A temporada 2026 chegou ao fim com Palmeiras e Flamengo entre os principais protagonistas do futebol brasileiro. Enquanto o clube paulista conquistou a Libertadores e a Copa do Brasil, o Rubro-Negro levantou a taça do Campeonato Brasileiro. Além dos títulos, as campanhas nas principais competições nacionais e internacionais renderam premiações milionárias aos clubes ao longo do ano. ➡️Siga o Lance! no WhatsApp e acompanhe em tempo real as principais notícias do esporte Os valores distribuídos não contemplam apenas os campeões. O avanço às fases decisivas de torneios como Libertadores e Copa do Brasil, além do desempenho nas competições disputadas durante a temporada, também garantiu receitas importantes às equipes. Nesse cenário, o Palmeiras terminou 2026 na liderança do ranking de premiações, seguido por Flamengo, Fluminense, Grêmio e Corinthians. O Alviverde acumulou aproximadamente R$ 309 milhões em premiações, considerando os valores apresentados no levantamento. O Flamengo aparece na segunda colocação, com cerca de R$ 85 milhões, enquanto o Fluminense fecha o pódio, com aproximadamente R$ 69 milhões. Valores estão aproximados devido a premiações em outras moedas, com valores variáveis de conversão. Veja os cinco clubes que mais receberam premiações em 2026 1. Palmeiras – aproximadamente R$ 309 milhões 2. Flamengo – aproximadamente R$ 85 milhões 3. Fluminense – aproximadamente R$ 69 milhões 4. Grêmio – aproximadamente R$ 62 milhões 5. Corinthians – aproximadamente R$ 57 milhões Premiações em 2026: Palmeiras R$ 309 mi, Flamengo R$ 85 mi, Fluminense R$ 69 mi, Grêmio R$ 62 mi e Corinthians R$ 57 mi. Palmeiras lidera ranking de premiações em 2026 O Palmeiras terminou a temporada com a maior arrecadação em premiações entre os clubes brasileiros. Os títulos da Libertadores e da Copa do Brasil foram determinantes para a liderança alviverde. A conquista da Libertadores 2026 rendeu aproximadamente R$ 190 milhões (US$ 32,27 milhões), enquanto o título da Copa do Brasil garantiu cerca de R$ 96 milhões ao clube paulista. Mesmo após a eliminação na Copa Intercontinental, o Palmeiras ainda aumentou sua arrecadação com a participação no torneio, que rendeu aproximadamente R$ 11 milhões (US$ 2 milhões). Palmeiras comemora a Libertadores 2026, levantando o troféu com jogadores e torcedores sob confetes. Flamengo fica na segunda colocação Campeão brasileiro em 2026, o Flamengo aparece na segunda posição do ranking, com aproximadamente R$ 85 milhões em premiações. Além da conquista nacional, o Rubro-Negro também teve uma campanha de destaque na Libertadores, competição na qual chegou à semifinal. O desempenho nas duas competições foi importante para a arrecadação rubro-negra. No Campeonato Brasileiro, o clube também esteve entre os principais beneficiados pela distribuição de receitas da Libra, que considera a classificação final de seus integrantes na competição. Bruno Henrique e Arrascaeta levantam réplica da taça do Brasileiro (Foto: Adriano Fontes/Flamengo) Fluminense tem Libertadores como principal fonte de premiação O Fluminense encerrou 2026 na terceira colocação, com aproximadamente R$ 69 milhões arrecadados em premiações. A campanha na Libertadores foi o principal fator para o resultado financeiro do Tricolor das Laranjeiras. A participação no torneio continental rendeu cerca de R$ 51 milhões ao clube. O valor corresponde a aproximadamente 74% de toda a arrecadação tricolor em premiações nas competições disputadas ao longo da temporada. Jogadores do Fluminense celebram a virada sobre o Inter, com torcida ao fundo. Grêmio aparece em quarto lugar após vice da Copa do Brasil O Grêmio terminou o ano na quarta posição, com aproximadamente R$ 62 milhões em premiações. O principal responsável pelo resultado foi o desempenho na Copa do Brasil, competição na qual o time gaúcho chegou à decisão e terminou como vice-campeão. A campanha garantiu cerca de R$ 52 milhões ao Tricolor. O valor ficou abaixo dos aproximadamente R$ 96 milhões recebidos pelo Palmeiras, campeão do torneio, mas representou a maior parte da arrecadação gremista com premiações em 2026. Elenco do Grêmio comemorando permanência na Série A Corinthians fecha o top 5 O Corinthians completa a lista dos cinco clubes que mais receberam premiações na temporada, com aproximadamente R$ 57 milhões. A participação na Libertadores teve peso importante no resultado financeiro do Timão. A equipe recebeu cerca de R$ 40 milhões pela campanha na competição continental, principal fonte de premiação do clube ao longo do ano. Kaio César, Matheus Bidu e Bidon comemoram gol do Corinthians 📲 De olho no Lance! e no Futebol Nacional. Todas as notícias, informações e acontecimentos em um só lugar. Mais LANCE! Agente revela oferta milionária do Napoli por Giay e expli",
+          "manchete": false
+        },
+        {
+          "n": 3,
+          "titulo": "Breno Lopes conta a conversa com Abel antes de deixar o Palmeiras em busca de espaço",
+          "url": "https://www.brasileirao.com.br/breno-lopes-saida-palmeiras",
+          "dominio": "brasileirao.com.br",
+          "data": "Wed, 23 Dec 2026 10:07:02 GMT",
+          "trecho": "A bola cruzada por Rony ainda estava no ar quando Breno Lopes subiu para cabecear no Maracanã. O lance deu ao Palmeiras o título da Libertadores de 2020. Pouco mais de três anos depois da final, o atacante procurou Abel Ferreira para falar sobre o desejo de jogar mais e acabou acertando a ida para o Fortaleza. [...] Como o atacante decidiu a final da Libertadores? O Palmeiras registra que Breno saiu do banco no lugar de Gabriel Menino. Nos acréscimos do segundo tempo, com a partida ainda empatada, ele ganhou de Pará pelo alto e cabeceou o cruzamento de Rony para fazer o único gol da final. 01 · Janeiro de 2021Gol do título no Maracanã 02 · Abril de 2024Empréstimo ao Fortaleza 03 · Outubro de 2024Novo contrato com o Fortaleza [...] A decisão da Libertadores de 2020 foi disputada em 30 de janeiro de 2021, no Maracanã. O 1 a 0 sobre o Santos deu ao Palmeiras o segundo título no torneio, dep",
+          "completo": "A bola cruzada por Rony ainda estava no ar quando Breno Lopes subiu para cabecear no Maracanã. O lance deu ao Palmeiras o título da Libertadores de 2020. Pouco mais de três anos depois da final, o atacante procurou Abel Ferreira para falar sobre o desejo de jogar mais e acabou acertando a ida para o Fortaleza. O que Breno Lopes contou sobre a conversa com Abel? Em entrevista à Gazeta Esportiva publicada em maio de 2024, Breno Lopes disse que procurou o treinador antes de decidir pela mudança. Segundo o atacante, ele já estava satisfeito com o que havia conquistado pelo Palmeiras e queria encarar novos desafios em outro clube. Naquele abril, o Fortaleza anunciou oficialmente o acordo com o Palmeiras para receber o jogador por empréstimo até o fim da temporada. No comunicado, o dirigente Marcelo Paz afirmou que o atacante escolheu o clube cearense mesmo tendo recebido propostas de outras equipes. Leia também: PalmeirasPalmeiras recebe o Mirassol na rodada de cinco clássicos do Brasileirão de 2027 Bola no gramado de um estádio paulista com arquibancadas em verde e amarelo, em alusão a Palmeiras x Mirassol PalmeirasPalmeiras enfrenta cobrança de R$ 1,87 milhão na Justiça por contrato de imagem de Piquerez Jogador de uniforme verde conduz uma bola junto à linha lateral de um campo em São Paulo, com o rosto fora do enquadramento. PalmeirasPalmeiras encaminha empréstimo de Cauan Baptistella, campeão da Copinha pelo Cruzeiro Bola e chuteiras de um jogador com meiões verdes junto à marca de escanteio em um campo de futebol. Como o atacante decidiu a final da Libertadores? O Palmeiras registra que Breno saiu do banco no lugar de Gabriel Menino. Nos acréscimos do segundo tempo, com a partida ainda empatada, ele ganhou de Pará pelo alto e cabeceou o cruzamento de Rony para fazer o único gol da final. 01 · Janeiro de 2021 Gol do título no Maracanã 02 · Abril de 2024 Empréstimo ao Fortaleza 03 · Outubro de 2024 Novo contrato com o Fortaleza A decisão da Libertadores de 2020 foi disputada em 30 de janeiro de 2021 , no Maracanã. O 1 a 0 sobre o Santos deu ao Palmeiras o segundo título no torneio, depois da conquista de 1999, e marcou a primeira taça continental de Abel como treinador. Recomendados para você: PalmeirasPalmeiras ganha filme da Conmebol que liga o tetra da Libertadores ao tri no Centenário Bandeira verde e branca em primeiro plano no Estádio Centenário, palco do tetra do Palmeiras PalmeirasPalmeiras planeja 2027, e Abel Ferreira prevê ausência no início do Paulistão Banco de reservas vazio junto à lateral de um campo de futebol em São Paulo PalmeirasVitor Roque recebe suspensão de um jogo após expulsão na final da Copa do Brasil e pode desfalcar o Palmeiras na Supercopa Cartão vermelho erguido por um árbitro, com um jogador de verde ao fundo em referência à expulsão de Vitor Roque. FlamengoFlamengo tem campanha da torcida por Everton Ribeiro, que aceitaria convite para voltar Torcedores de costas erguem cachecóis vermelhos e pretos em uma arquibancada de futebol Últimas NotíciasLibertadores 2027 ganha nova opção de streaming em nove países e tem outra grade no Brasil Câmera de transmissão esportiva voltada para um campo de futebol em estádio brasileiro Qual foi o papel de Abel na chegada de Breno? O atacante chegou do Juventude em novembro de 2020, após se destacar na Série B. À Gazeta Esportiva, ele contou que precisou se adaptar à cobrança de um clube que disputava títulos e que as conversas com o treinador o ajudaram naquele início. Abel já o havia colocado em campo na estreia, contra o Fluminense. Na apresentação, Breno explicou que estava acostumado a jogar aberto pela esquerda e que, naquela partida, recebeu do técnico a orientação de se movimentar nas costas dos zagueiros do adversário. O que mudou no ataque do Palmeiras em 2024? Breno terminou o Brasileirão de 2023 como titular ao lado de Endrick na reta final do título. No começo da temporada seguinte, perdeu espaço com a ascensão de Flaco López e a presença de jovens da base como Estêvão e Luis Guilherme. O atacante disse que buscava uma sequência maior de partidas e que Abel entendeu sua posição na conversa que antecedeu a saída. No balanço divulgado pelo Fortaleza na apresentação do reforço, ele somava 167 jogos e 25 gols com a camisa do Palmeiras. Como o empréstimo ao Fortaleza virou permanência? O anúncio de abril já previa a possibilidade de um contrato definitivo. Em outubro, com o atacante integrado ao elenco de Juan Pablo Vojvoda, o clube cearense comunicou um novo vínculo até o fim de 2028 . Naquele momento, ele tinha disputado 28 partidas pelo Fortaleza. Em entrevista à TV Leão, Breno disse que a adaptação da família à cidade e o acolhimento no dia a dia pesaram na decisão de ficar. No balanço do clube à época da assinatura, o atacante tinha marcado quatro gols e dado três assistências. O relato sobre a saída é de 2024 A conversa com Abel veio a público pela versão do próprio atacante, já no Fortaleza. O relato situa o desejo de jogar mais",
+          "manchete": false
+        },
+        {
+          "n": 4,
+          "titulo": "Abel Ferreira revela que herói da Libertadores quis sair do Palmeiras",
+          "url": "https://revistaoeste.com/esporte/abel-ferreira-revela-breno-lopes-pediu-sair-palmeiras-libertadores",
+          "dominio": "revistaoeste.com",
+          "data": "Wed, 23 Dec 2026 07:00:00 GMT",
+          "trecho": "O técnico Abel Ferreira revelou que o atacante Breno Lopes, autor do gol do título da Libertadores de 2020, pediu para deixar o Palmeiras. Segundo o treinador português, o jogador foi um dos dois atletas que saíram do clube por solicitação própria durante sua passagem pelo futebol brasileiro. A revelação aconteceu durante uma conversa com o zagueiro e capitão Gustavo Gómez no programa Cartas na Mesa, divulgado nesta terça-feira, 22, no canal oficial do Palmeiras no YouTube. [...] O gol de Breno Lopes que deu a Libertadores ao Palmeiras Disputada em 30 de janeiro de 2021, no Maracanã, a final da Libertadores de 2020 caminhava para a prorrogação quando Breno Lopes decidiu o clássico paulista. O atacante entrou aos 39 minutos do segundo tempo, no lugar de Gabriel Menino. Aos 53, recebeu um cruzamento de Rony, maior artilheiro do Palmeiras na história da Libertadores, e acertou uma cabeçada ",
+          "completo": "",
+          "manchete": false
+        },
+        {
+          "n": 5,
+          "titulo": "Palmeiras terá novidade nas transmissões de seus jogos na Libertadores de 2027",
+          "url": "https://www.terra.com.br/esportes/palmeiras/palmeiras-tera-novidade-nas-transmissoes-de-seus-jogos-na-libertadores-de-2027,affe229572fa816afd23f0d04fa857b8mms210ri.html",
+          "dominio": "terra.com.br",
+          "data": "Wed, 23 Dec 2026 02:52:00 GMT",
+          "trecho": "Palmeiras terá novidade nas transmissões de seus jogos na Libertadores de 2027 Atual campeão continental, o Palmeiras terá novos canais de transmissão na Libertadores de 2027 a 2030. No exterior, a HBO Max transmitirá jogos na América do Sul, exceto no Brasil. Em território nacional, o SporTV volta a exibir a competição com 41 partidas anuais, dividindo os direitos com TV Globo, GE TV, ESPN, Disney+ e Paramount+, que também terá a final ao vivo. Em busca do penta, o Alviverde será cabeça de chave na edição e, antes, disputará a Recopa Sul-Americana contra o Boca Juniors. [...] Atual campeão da Copa Libertadores, o Palmeiras terá um cenário diferente nas transmissões de seus jogos na competição em 2027. A Conmebol fechou novos acordos comerciais para os próximos quatro anos e anunciou, nesta segunda-feira (21 de dezembro), a chegada de mais uma plataforma à cobertura do torneio continenta",
+          "completo": "",
+          "manchete": false
+        }
+      ],
+      "n": 1
+    },
+    {
+      "manchete": "Carlos Miguel supera falhas, exorciza fantasma e é herói do Palmeiras em 26",
+      "veiculo": "UOL",
+      "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQUGc2cnJvZWJxQkZuZERJSk54RW5LbWc3dllLYWNWbWsxZ0xWQVFiT2kybFVkb0dna085Sm5aeHYxeEJaSHJBQlhIYUVQNzdUSXh6c0pUYklZd180eW5xMVJCTE1TV3Y5eVo3MUlHYjQ4WldIakxkWTM3bmpqYW5mSHd3ZWxueGdMaEZPZ2J6ZEV5V1B0clVPVXZFRVZ2c19uM2owLXd4TTJEUFNmRGRYTnBsY0tfRWc2dTFacF9yZlRtcnN3TDlDbDJFNWc5TFRYd3JyVzZmOW9GVWxPaHBj?oc=5",
+      "assunto": "Carlos Miguel supera falhas e vira heroi do Palmeiras",
+      "editoria": "Brasileirão",
+      "nota": 8,
+      "violencia": false,
+      "checagem": {
+        "afirmacoes": [
+          {
+            "texto": "Carlos Miguel assumiu a titularidade e chegou a 68 jogos pelo Palmeiras na temporada de 2026, tendo atuações decisivas nas disputas de pênaltis, mesmo com oscilações.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              5
+            ],
+            "independentes": 2,
+            "oficial": false,
+            "veiculos": [
+              "plantaodabola.com.br",
+              "UOL"
+            ],
+            "reconhecidos": 1
+          },
+          {
+            "texto": "O Palmeiras conquistou o Campeonato Paulista, a Copa Libertadores e a Copa do Brasil em 2026 sob o comando de Abel Ferreira.",
+            "status": "FONTE ÚNICA",
+            "fontes": [
+              1
+            ],
+            "independentes": 1,
+            "oficial": false,
+            "veiculos": [
+              "plantaodabola.com.br"
+            ],
+            "reconhecidos": 0
+          }
+        ],
+        "fato_central": "O goleiro Carlos Miguel superou oscilações e falhas para se destacar como titular do Palmeiras na temporada de 2026, acumulando 68 partidas e atuações decisivas em cobranças de pênaltis, segundo balanço da imprensa esportiva.",
+        "ressalvas": "A manchete utiliza termos opinativos como 'exorciza fantasma e é herói', que refletem a visão editorial da publicação original.",
+        "lados": "",
+        "data_do_fato": "2026",
+        "veredito": "PASSA",
+        "motivo": "O fato central sobre o desempenho de Carlos Miguel no Palmeiras em 2026 está confirmado pelas fontes consultadas.",
+        "ajustes": [
+          "rebaixei \"O Palmeiras conquistou o Campeonato Paulista, a Co…\" (só 1 veículo independente, sem fonte oficial)"
+        ]
+      },
+      "fontes": [
+        {
+          "n": 1,
+          "titulo": "Flaco López, Agustín Giay e Carlos Miguel: os destaques do Palmeiras em 2026 | Plantão da Bola",
+          "url": "https://plantaodabola.com.br/noticia/veja-os-tres-principais-jogadores-do-palmeiras-na-temporada-2026",
+          "dominio": "plantaodabola.com.br",
+          "data": "Wed, 23 Dec 2026 11:24:52 GMT",
+          "trecho": "O Palmeiras viveu uma temporada de muitas conquistas em 2026. Sob o comando de Abel Ferreira, o clube levantou o Campeonato Paulista, a Copa Libertadores e a Copa do Brasil, completando a tríplice coroa. Ao longo do ano, alguns jogadores tiveram papel decisivo nessa campanha, e a Gazeta Esportiva selecionou três nomes que se destacaram. [...] O primeiro é o atacante argentino Flaco López, artilheiro isolado do time, com 26 gols e 14 assistências em 67 partidas. Além da finalização, ele também participou da construção das jogadas e marcou um dos gols na vitória por 2 a 1 sobre o Grêmio, na final da Copa do Brasil, que garantiu o pentacampeonato da competição ao clube. [...] Por fim, o goleiro Carlos Miguel assumiu a titularidade e chegou a 68 jogos na temporada, sua marca pessoal em um ano. Ele teve atuações decisivas nas disputas de pênaltis, defendendo cobranças na Libertadores, na Copa",
+          "completo": "O Palmeiras viveu uma temporada de muitas conquistas em 2026. Sob o comando de Abel Ferreira, o clube levantou o Campeonato Paulista, a Copa Libertadores e a Copa do Brasil, completando a tríplice coroa. Ao longo do ano, alguns jogadores tiveram papel decisivo nessa campanha, e a Gazeta Esportiva selecionou três nomes que se destacaram. O primeiro é o atacante argentino Flaco López, artilheiro isolado do time, com 26 gols e 14 assistências em 67 partidas. Além da finalização, ele também participou da construção das jogadas e marcou um dos gols na vitória por 2 a 1 sobre o Grêmio, na final da Copa do Brasil, que garantiu o pentacampeonato da competição ao clube. Outro nome em evidência é o lateral-direito Agustín Giay, de 22 anos. Ele ganhou espaço com Abel Ferreira, disputou 52 partidas e somou quatro gols e duas assistências, além de 69 desarmes certos. O jogador foi eleito o melhor lateral-direito no Troféu Mesa Redonda e integrou a seleção do Campeonato Brasileiro organizada pela CBF. Por fim, o goleiro Carlos Miguel assumiu a titularidade e chegou a 68 jogos na temporada, sua marca pessoal em um ano. Ele teve atuações decisivas nas disputas de pênaltis, defendendo cobranças na Libertadores, na Copa do Brasil e no Campeonato Paulista, mesmo com oscilações ao longo da campanha. Contexto Os três jogadores foram peças importantes na campanha da tríplice coroa, que colocou o Palmeiras entre os principais times do país em 2026.",
+          "manchete": false
+        },
+        {
+          "n": 2,
+          "titulo": "Corinthians avalia volta de Cássio, mas estafe nega chance",
+          "url": "https://tvsimbrasil.com.br/sp/sao-paulo/esportes/noticia/2026/12/23/corinthians-avalia-retorno-cassio-estafe-chance-zero",
+          "dominio": "tvsimbrasil.com.br",
+          "data": "Wed, 23 Dec 2026 03:04:15 GMT",
+          "trecho": "O ídolo que saiu sob cobrança em 2024 Ele deixou o Corinthians em maio de 2024, em meio a fortes cobranças de parte da torcida e após perder a titularidade para Carlos Miguel, hoje no Palmeiras. Em julho de 2025, disse à TV Cruzeiro que havia enfrentado um quadro de \"depressão profunda\" na reta final daquela passagem. Avaliou a saída como a melhor decisão para as duas partes. Apesar do episódio, a torcida recebeu com otimismo a notícia de um possível retorno, segundo o Fato Paulista.",
+          "completo": "O Corinthians avalia repatriar o goleiro Cássio, de 39 anos, para a temporada de 2027. A informação foi divulgada pelo colunista Samir Carvalho, do UOL, na terça-feira (22 de dezembro), mas o estafe do goleiro já descartou a volta, ao menos por enquanto. Uma fonte ligada ao jogador disse à Gazeta Esportiva que a chance de um acerto para o início de 2027 é \"zero\". Não há, até o momento, proposta oficial, valores ou prazos definidos para a negociação. O Corinthians fez sondagens preliminares por meio de pessoas ligadas ao clube. Segundo o relato de Samir Carvalho, Cássio observa o ambiente político e administrativo do Corinthians neste fim de ano antes de avançar em qualquer tratativa. Cássio tem contrato com o Cruzeiro até maio de 2027. Ele sofreu uma grave lesão no joelho em março e ficou mais de oito meses afastado dos gramados. Só voltou a jogar em 2 de dezembro, na vitória por 3 a 2 sobre o Internacional. Em 2026, disputou apenas 15 partidas oficiais pelo Cruzeiro, nove pelo Campeonato Mineiro e seis pelo Brasileirão, bem menos que os 55 jogos da temporada anterior. Publicidade O ídolo que saiu sob cobrança em 2024 Cássio soma 712 partidas e 9 taças pelo Corinthians, números que o colocam como 2º jogador com mais atuações e maior vencedor da história do clube. É também o maior pegador de pênaltis do time, com 32 cobranças defendidas. Ele deixou o Corinthians em maio de 2024, em meio a fortes cobranças de parte da torcida e após perder a titularidade para Carlos Miguel, hoje no Palmeiras. Em julho de 2025, disse à TV Cruzeiro que havia enfrentado um quadro de \"depressão profunda\" na reta final daquela passagem. Avaliou a saída como a melhor decisão para as duas partes. Apesar do episódio, a torcida recebeu com otimismo a notícia de um possível retorno, segundo o Fato Paulista. Internamente, a diretoria vê Cássio como concorrência saudável para Hugo Souza, atual titular da posição, e aposta que o veterano ainda teria condições técnicas para brigar pela vaga. O que acontece agora Antes de negociar com o Cruzeiro, o Corinthians quer saber se Cássio tem interesse real em voltar ao Parque São Jorge. Para o goleiro, a prioridade é entender quem vai comandar o projeto do clube e como sua volta seria conduzida, com garantias de respeito profissional além do apelo emocional da torcida. No Cruzeiro, pesam a baixa minutagem recente e o salário alto nas discussões internas da diretoria. Cássio já disse publicamente que não pretende se aposentar agora.",
+          "manchete": false
+        },
+        {
+          "n": 3,
+          "titulo": "São Paulo vs. Palmeiras - Final Score - October 05, 2025 | FOX Sports",
+          "url": "https://www.foxsports.com/soccer/brazil-serie-a-sao-paulo-vs-palmeiras-oct-05-2025-game-boxscore-621543",
+          "dominio": "foxsports.com",
+          "data": "Wed, 23 Dec 2026 12:46:32 GMT",
+          "trecho": "Oct 5, 2025 RECAP TEAM STATS PLAY-BY-PLAY ODDS STANDINGS NEWS 1 2 T SPO 2 0 2 PMS 0 3 3 Palmeiras finishes match on 3-0 run, knocks off São Paulo SÃO PAULO formation: 3-5-2 PALMEIRAS formation: 4-4-2 23 Rafael 35 Sabino 5 Arboleda 28 Franco 13 Diaz 29 Maia 65' 20 Marcos Antonio 54' 21 Bobadilla 6 Cedric 81' 14 Tapia 10 Luciano 42 Lopez 9 Roque 5 Moreno 8 Pereira 45' 23 Veiga 65' 7 Anderson 45' 4 Giay 15 Gomez 45' 26 Murilo 65' 22 Piquerez 21 Weverton substitutes Alisson 25 • M 55' Rodriguinho [...] 15 • M 66' Lucas Moura 7 • F 82' Juan Dinenno 19 • F Nahuel Ferraresi 32 • D Ferreira 11 • F Luiz Gustavo 16 • M Mailton 22 • D Felipe Negrucci 43 • M Oscar 8 • M Wendell 18 • D Young 50 • G 45' F • 40 Allan Elias 45' D • 3 Bruno Fuchs 45' M • 18 Mauricio 66' D • 6 Jefte 66' M • 19 Ramon Sosa G • 14 Marcelo Lomba M • 32 Emiliano Martinez D • 13 Micael G • 1 Carlos Miguel F • 11 Bruno Rodrigues",
+          "completo": "my favs Access and manage your favorites here DISMISS Scores Watch Betting Stories Search Sign In Account SPORTS & TEAMS PLAYERS SHOWS PERSONALITIES TOPICS POPULAR SEARCHES - No Data Available - BROWSE BY SPORTS & TEAMS PLAYERS SHOWS PERSONALITIES TOPICS Built on São Paulo vs - Palmeiras - - - ・October 5, 2025 October 05 Oct 05 Palmeiras finishes match on 3-0 run, knocks off São Paulo 1 2 T SPO - - - PMS - - - Morumbí, Sao Paulo, BRA SOCCER &gt; Scores &gt; São Paulo vs. Palmeiras: Oct 5, 2025 RECAP TEAM STATS PLAY-BY-PLAY ODDS STANDINGS NEWS 1 2 T SPO 2 0 2 PMS 0 3 3 Palmeiras finishes match on 3-0 run, knocks off São Paulo SÃO PAULO formation: 3-5-2 PALMEIRAS formation: 4-4-2 23 Rafael 35 Sabino 5 Arboleda 28 Franco 13 Diaz 29 Maia 65' 20 Marcos Antonio 54' 21 Bobadilla 6 Cedric 81' 14 Tapia 10 Luciano 42 Lopez 9 Roque 5 Moreno 8 Pereira 45' 23 Veiga 65' 7 Anderson 45' 4 Giay 15 Gomez 45' 26 Murilo 65' 22 Piquerez 21 Weverton substitutes Alisson 25 • M 55' Rodriguinho 15 • M 66' Lucas Moura 7 • F 82' Juan Dinenno 19 • F Nahuel Ferraresi 32 • D Ferreira 11 • F Luiz Gustavo 16 • M Mailton 22 • D Felipe Negrucci 43 • M Oscar 8 • M Wendell 18 • D Young 50 • G 45' F • 40 Allan Elias 45' D • 3 Bruno Fuchs 45' M • 18 Mauricio 66' D • 6 Jefte 66' M • 19 Ramon Sosa G • 14 Marcelo Lomba M • 32 Emiliano Martinez D • 13 Micael G • 1 Carlos Miguel F • 11 Bruno Rodrigues M • 17 Facundo Torres SÃO PAULO formation: 3-5-2 23 Rafael 35 Sabino 5 Arboleda 28 Franco 13 Diaz 29 Maia 65' 20 Marcos Antonio 54' 21 Bobadilla 6 Cedric 81' 14 Tapia 10 Luciano substitutes Alisson 25 • M 55' Rodriguinho 15 • M 66' Lucas Moura 7 • F 82' Juan Dinenno 19 • F Nahuel Ferraresi 32 • D Ferreira 11 • F Luiz Gustavo 16 • M Mailton 22 • D Felipe Negrucci 43 • M Oscar 8 • M Wendell 18 • D Young 50 • G PALMEIRAS formation: 4-4-2 42 Lopez 9 Roque 5 Moreno 8 Pereira 45' 23 Veiga 65' 7 Anderson 45' 4 Giay 15 Gomez 45' 26 Murilo 65' 22 Piquerez 21 Weverton substitutes 45' F • 40 Allan Elias 45' D • 3 Bruno Fuchs 45' M • 18 Mauricio 66' D • 6 Jefte 66' M • 19 Ramon Sosa G • 14 Marcelo Lomba M • 32 Emiliano Martinez D • 13 Micael G • 1 Carlos Miguel F • 11 Bruno Rodrigues M • 17 Facundo Torres Item 1 of 2 KEY PLAYERS Gonzalo Tapia SPO · 14 1 Goal, 2 SOG, 5 Passes Mauricio PMS · 18 2 Assists, 1 S, 14 Passes Jose Manuel Lopez PMS · 42 1 Goal, 2 SOG, 16 Passes Luciano SPO · 10 1 Goal, 23 Passes ODDS SEE ALL ODDS TOTAL The over/under was 1.5 and the teams scored 5 goals, so people who bet the over won OVER TEAM TO WIN Palmeiras won at +136 odds so a bet of $100 won $236 total KEY PLAYS SPO KEY PLAY SPO 2 PMS 3 Corner awarded to Sao Paulo. PMS KEY PLAY SPO 2 PMS 3 90+7' A. Moreno (PMS) received a yellow card. PMS KEY PLAY SPO 2 PMS 3 91+5' E. Martinez (PMS) received a yellow card. SPO KEY PLAY SPO 2 PMS 3 Robert Arboleda of Sao Paulo smashes in a shot on target. The keeper saves, though. PMS GOAL SPO 2 PMS 3 89' R. Sosa scored a goal, assisted by A. Moreno. SPO KEY PLAY SPO 2 PMS 2 Sao Paulo surge into the attack at Morumbí but Luciano’s header is off-target. PMS KEY PLAY SPO 2 PMS 2 Palmeiras have been awarded a corner by Ramon Abatti Abel. PMS KEY PLAY SPO 2 PMS 2 Corner awarded to Palmeiras. PMS KEY PLAY SPO 2 PMS 2 Palmeiras have been awarded a corner by Ramon Abatti Abel. SPO KEY PLAY SPO 2 PMS 2 82' L. Moura substituted in for G. Tapia. SPO KEY PLAY SPO 2 PMS 2 80' E. Diaz (SPO) received a yellow card. PMS KEY PLAY SPO 2 PMS 2 80' V. Roque (PMS) received a yellow card. PMS KEY STAT SPO 2 PMS 2 75' Mauricio (PMS) has 2 assists in the game. PMS GOAL SPO 2 PMS 2 74' F. Lopez scored a goal, assisted by Mauricio. PMS GOAL SPO 2 PMS 1 70' V. Roque scored a goal, assisted by Mauricio. PMS KEY PLAY SPO 2 PMS 0 Palmeiras have been awarded a corner by Ramon Abatti Abel. PMS KEY PLAY SPO 2 PMS 0 66' R. Sosa substituted in for F. Anderson. SPO KEY PLAY SPO 2 PMS 0 64' P. Maia (SPO) received a yellow card. SPO KEY PLAY SPO 2 PMS 0 Corner awarded to Sao Paulo. PMS KEY PLAY SPO 2 PMS 0 55' A. Pereira (PMS) received a yellow card. SPO KEY PLAY SPO 2 PMS 0 55' Alisson substituted in for D. Bobadilla. SPO KEY PLAY SPO 2 PMS 0 Sao Paulo are coming forward and Enzo Diaz gets in a strike, it misses the target, however. PMS KEY PLAY SPO 2 PMS 0 Palmeiras pushes forward through Flaco Lopez, whose finish on goal is saved. PMS KEY PLAY SPO 2 PMS 0 Palmeiras have been awarded a corner by Ramon Abatti Abel. PMS KEY PLAY SPO 2 PMS 0 Palmeiras are pushing forward but Mauricio's finish is wide of the goal. PMS KEY PLAY SPO 2 PMS 0 45' A. Elias substituted in for A. Giay. SPO KEY PLAY SPO 2 PMS 0 Gonzalo Tapia gets his shot on target but fails to score for Sao Paulo. PMS KEY PLAY SPO 2 PMS 0 Corner awarded to Palmeiras. SPO GOAL SPO 2 PMS 0 34' G. Tapia scored a goal, assisted by E. Diaz. SPO KEY PLAY SPO 1 PMS 0 Corner awarded to Sao Paulo. SPO KEY PLAY SPO 1 PMS 0 Sao Paulo's Gonzalo Tapia misses with an attempt on goal. PMS KEY PLAY SPO 1 PMS 0 Palmeiras's Vitor Roque gets his s",
+          "manchete": false
+        },
+        {
+          "n": 4,
+          "titulo": "Palmeiras se prepara para maratona nos dois primeiros meses de 2027; saiba a tabela de jogos",
+          "url": "https://www.abcdoabc.com.br/palmeiras-se-prepara-para-maratona",
+          "dominio": "abcdoabc.com.br",
+          "data": "Wed, 23 Dec 2026 11:01:24 GMT",
+          "trecho": "Palmeiras se prepara para maratona nos dois primeiros meses de 2027; saiba a tabela de jogos A programação começa em 10 de janeiro, contra o Capivariano, pela primeira rodada do Paulistão Em 2027, o Palmeiras terá um início de temporada agitado. A equipe terá quatro competições entre janeiro e fevereiro: Campeonato Paulista, Campeonato Brasileiro, Supercopa Rei e Recopa Sul-Americana. Serão jogos atrás de jogos, e o planejamento físico do elenco de Abel Ferreira precisará ser muito bem elaborado, já que não haverá semanas livres para treinos. [...] Brasileirão começa no fim de janeiro A Série A tem início previsto para 27 de janeiro. A tabela básica da CBF aponta o Palmeiras como mandante contra o Fortaleza na primeira rodada. Na sequência, o Verdão visita o Cruzeiro, recebe o Vasco e enfrenta o Juventude fora de casa. É importante destacar que a tabela divulgada pela CBF ainda não repre",
+          "completo": "",
+          "manchete": false
+        },
+        {
+          "n": 5,
+          "titulo": "Carlos Miguel supera falhas, exorciza fantasma e é herói do Palmeiras em 26",
+          "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQUGc2cnJvZWJxQkZuZERJSk54RW5LbWc3dllLYWNWbWsxZ0xWQVFiT2kybFVkb0dna085Sm5aeHYxeEJaSHJBQlhIYUVQNzdUSXh6c0pUYklZd180eW5xMVJCTE1TV3Y5eVo3MUlHYjQ4WldIakxkWTM3bmpqYW5mSHd3ZWxueGdMaEZPZ2J6ZEV5V1B0clVPVXZFRVZ2c19uM2owLXd4TTJEUFNmRGRYTnBsY0tfRWc2dTFacF9yZlRtcnN3TDlDbDJFNWc5TFRYd3JyVzZmOW9GVWxPaHBj?oc=5",
+          "dominio": "uol.com.br",
+          "data": "2026-12-25",
+          "trecho": "Carlos Miguel supera falhas, exorciza fantasma e é herói do Palmeiras em 26",
+          "completo": "",
+          "manchete": true
+        }
+      ],
+      "n": 3
+    }
+  ],
+  "noticias_fora": [],
+  "roteiro": {
+    "gancho_fala": "Cofre cheio: trezentos e nove milhões no Palmeiras.",
+    "gancho_tela": "R$ 309 milhões",
+    "cenas": [
+      {
+        "noticia": 1,
+        "fala": "Segundo levantamentos divulgados, o Palmeiras faturou cerca de cento e noventa milhões de reais só com o título da Libertadores em dois mil e vinte e seis. No total, o clube liderou as premiações do futebol brasileiro no ano com aproximadamente trezentos e nove milhões de reais.",
+        "tela": "Palmeiras lidera premiações com R$ 309 mi",
+        "editoria": "copas",
+        "destaque": "R$ 309 mi",
+        "imagens": [
+          "soccer stadium money finance",
+          "golden trophy night",
+          "stadium floodlights victory"
+        ],
+        "imagem_ia": "A football stadium at night seen from the stands with bright floodlights, golden confetti on the grass and a glowing scoreboard.",
+        "contexto": "",
+        "modelo": "dinheiro",
+        "nome": "Palmeiras",
+        "para": "Futebol Brasileiro",
+        "imagem_prompt": "soccer stadium money finance",
+        "carimbo": "FINANÇAS",
+        "de": "",
+        "liga": "",
+        "itens": [],
+        "detalhes": []
+      },
+      {
+        "noticia": 2,
+        "fala": "E tem mais: segundo a CBF, Flamengo e Palmeiras vão decidir a Supercopa Rei em jogo único no dia vinte e quatro de janeiro, às dezesseis horas, no Estádio Mané Garrincha, em Brasília.",
+        "tela": "Flamengo e Palmeiras na Supercopa Rei",
+        "editoria": "copas",
+        "destaque": "24 de janeiro",
+        "imagens": [
+          "stadium pitch day",
+          "soccer ball center circle",
+          "match kickoff stadium"
+        ],
+        "imagem_ia": "A football stadium pitch under daylight with goalposts and green grass, viewed from the stands.",
+        "imagem_prompt": "stadium pitch day",
+        "contexto": "",
+        "modelo": ""
+      },
+      {
+        "noticia": 3,
+        "fala": "Na sequência: o goleiro Carlos Miguel superou oscilações e falhas para se firmar como titular do Palmeiras na temporada, somando sessenta e oito partidas e atuações decisivas em cobranças de pênaltis.",
+        "tela": "Carlos Miguel soma 68 jogos no Palmeiras",
+        "editoria": "Brasileirão",
+        "destaque": "68 jogos",
+        "imagens": [
+          "goalkeeper diving save net",
+          "soccer goal net closeup",
+          "goalkeeper gloves stadium"
+        ],
+        "imagem_ia": "A soccer goalkeeper wearing gloves standing inside the goal net of a large stadium.",
+        "modelo": "recorde",
+        "nome": "Carlos Miguel",
+        "para": "Palmeiras",
+        "imagem_prompt": "goalkeeper diving save net",
+        "contexto": "",
+        "carimbo": "RECORDE",
+        "de": "",
+        "liga": "",
+        "itens": [],
+        "detalhes": []
+      }
+    ],
+    "titulo": "Palmeiras lidera premiações e decide Supercopa | VARzeiro",
+    "descricao": "O Palmeiras fechou o ano liderando as premiações do futebol brasileiro e vai decidir a Supercopa contra o Flamengo. Confira os detalhes.",
+    "pergunta": "Quem leva a Supercopa Rei em janeiro? 👇",
+    "hashtags": [
+      "palmeiras",
+      "flamengo",
+      "futebol",
+      "libertadores"
+    ],
+    "cartao_avisos": [],
+    "fechamento_fala": "Esse foi o giro da bola do VARzeiro. Amanhã tem mais: segue o canal.",
+    "fechamento_tela": "Amanhã tem *mais*",
+    "serie": "Giro da bola"
+  },
+  "duracao_estimada": 55,
+  "alertas": [
+    "detalhe sem fonte: notícia 2: 2027"
+  ],
+  "historico": [
+    {
+      "ts": "2026-12-25T14:17:14.942Z",
+      "acao": "criada"
+    },
+    {
+      "ts": "2026-12-25T14:20:44.957Z",
+      "acao": "ajuste: O revisor do canal achou estes problemas. Corrija TODOS, mudando só o texto (os fatos e as fontes não mudam):\n- detalhe "
+    },
+    {
+      "ts": "2026-12-25T14:21:03.624Z",
+      "acao": "ajuste: O revisor do canal achou estes problemas. Corrija TODOS, mudando só o texto (os fatos e as fontes não mudam):\n- notícia "
+    },
+    {
+      "ts": "2026-12-25T14:21:08.184Z",
+      "acao": "revisor: cortou Flamengo e Palmeiras decidem o titulo da Supercopa Rei 2027"
+    },
+    {
+      "ts": "2026-12-25T14:21:08.185Z",
+      "acao": "revisor: descartar depois de 2 correção(ões)"
+    },
+    {
+      "ts": "2026-12-25T14:21:08.186Z",
+      "acao": "descartada pelo editor"
+    }
+  ],
+  "descartes_edicao": 0,
+  "revisor": {
+    "modo": "sozinho",
+    "problemas": [],
+    "decisao": "descartar",
+    "motivos": [
+      "detalhe sem fonte: notícia 2: 2027",
+      "depois do corte sobraram só 2 notícia(s)"
+    ],
+    "avisos": [],
+    "tentativas": 2,
+    "passos": [
+      "ajustar (2 problemas)",
+      "ajustar (1 problema)",
+      "cortar (1 problema)",
+      "descartar"
+    ],
+    "em": "2026-12-25T14:21:08.185Z"
+  },
+  "versao": 3,
+  "cortadas": [
+    {
+      "n": 2,
+      "assunto": "Flamengo e Palmeiras decidem o titulo da Supercopa Rei 2027",
+      "manchete": "Supercopa Rei 2027: Flamengo e Palmeiras se enfrentam em 24 de janeiro",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPeU5oOC1MSHluaXFJQ3QzSnlvbHZmUVRENGhEcGM0b0RmM3VZb2NpRmNjOS1LVVJ6M1l4aS1UMUJLQmhTazVabG1wMHdVRjgwVUtmd1RDbHVWOEhfbGxSaDZNMXZWRkIxUEdEaFhVUlZFU2VpN3VkYk1ETVRpQS1HbVN5NDk4djFacXlGWldKRjVEZkkyWXMyMlQwZGNPSWNFU1pTcjNFUms?oc=5",
+      "veiculo": "D24AM",
+      "editoria": "copas",
+      "motivos": [
+        "detalhe sem fonte: notícia 2: 2027"
+      ]
+    }
+  ],
+  "cortes": 1
+}
