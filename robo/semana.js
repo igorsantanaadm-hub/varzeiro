@@ -185,6 +185,22 @@ function cortarCapitulos(roteiro, graves, minimo = 4) {
   return { roteiro, cortadas: [...ruins], resto };
 }
 
+// Abertura, capa e título só prometem o que está no vídeo. No teste de 25/12 a notícia do Neymar caiu na reescrita e a capa
+// continuou com o nome dele. Nome próprio que só aparece em notícia que ficou de fora → o código troca o texto. (puro, testável)
+function semPromessaVazia(roteiro, noticias) {
+  const palavras = t => String(t || '').split(/[^\p{L}\p{N}]+/u).filter(p => p.length >= 4), cenas = roteiro.cenas || [];
+  const noVideo = new Set(cenas.flatMap(cn => [cn.fala, cn.tela, cn.capitulo].flatMap(palavras)).map(r.norm));
+  const usadas = new Set(cenas.map(cn => cn.noticia));
+  const fora = new Set((noticias || []).filter(n => !usadas.has(n.n)).flatMap(n => palavras((n.checagem || {}).fato_central + '. ' + (n.manchete || '')))
+    .filter(p => /^\p{Lu}/u.test(p)).map(r.norm).filter(p => !noVideo.has(p)));
+  const falta = t => palavras(t).find(p => fora.has(r.norm(p))), trocas = [], cap = cenas[0] && cenas[0].capitulo;
+  const trocar = (campo, texto) => { const p = falta(roteiro[campo]); if (p) { trocas.push(campo + ' (' + p + ')'); roteiro[campo] = texto; } };
+  trocar('gancho_fala', 'Vem ver o que marcou a semana do futebol.'); trocar('gancho_tela', 'A semana do futebol');
+  trocar('capa_texto', cap || 'Resumo da semana'); trocar('titulo', (cap ? cap + ' e mais: ' : '') + 'resumo da semana | VARzeiro');
+  if (falta(roteiro.descricao)) { trocas.push('descricao'); roteiro.descricao = String(roteiro.descricao).split(/(?<=[.!?])\s+/).filter(f => !falta(f)).join(' '); }
+  return trocas;
+}
+
 // Descrição do YouTube: o texto da IA, os capítulos, as fontes (com link: no YouTube o link abre) e os avisos
 function descricaoYoutube(roteiro, capitulosTexto, fontes, temPlacar) {
   const partes = [roteiro.descricao || 'O resumo da semana do futebol no VARzeiro.'];
@@ -284,13 +300,15 @@ async function principal() {
     if (graves.length) {
       c.log('revisor: ' + graves.length + ' problema(s); reescrevendo — ' + graves.join(' | ').slice(0, 300));
       roteiro = arrumarSemana(await escrever(cfg, sc, noticias, 'ROTEIRO ANTERIOR (JSON):\n' + JSON.stringify(roteiro) +
-        '\n\nPROBLEMAS QUE O REVISOR ACHOU (corrija todos, sem criar outros):\n' + graves.map(g => '- ' + g).join('\n')), noticias, sc);
+        '\n\nPROBLEMAS QUE O REVISOR ACHOU (corrija todos, sem criar outros; mantenha os outros capítulos e o tamanho de cada fala):\n' + graves.map(g => '- ' + g).join('\n')), noticias, sc);
       ({ graves, avisos } = separarAlertas(await conferir(cfg, sc, roteiro, noticias)));
     }
     const corte = cortarCapitulos(roteiro, graves, sc.noticias_min);
     roteiro = corte.roteiro;
     graves = corte.resto;
     if (corte.cortadas.length) avisos.push('Na dúvida, fica de fora: capítulo(s) da notícia ' + corte.cortadas.join(', ') + ' cortado(s) pelo revisor');
+    const trocas = semPromessaVazia(roteiro, noticias);
+    if (trocas.length) avisos.push('Abertura, capa ou título citavam assunto que ficou de fora; o código trocou: ' + trocas.join(', '));
 
     // 3. placares da semana no fim (dados da ESPN que já saíram nas edições de placar)
     const jogos = jogosDaSemana(pautas, agora, sc.dias, sc.placares_por_liga);
@@ -391,6 +409,6 @@ async function principal() {
 }
 
 module.exports = { PADRAO, cfgSemana, idSemana, rotuloSemana, girosDaSemana, noticiasDaSemana, jogosDaSemana, blocoParaIA, arrumarSemana,
-  capituloPlacares, separarAlertas, cortarCapitulos, curtoDemais, descricaoYoutube, falaFim, escrever, conferir, principal };
+  capituloPlacares, separarAlertas, cortarCapitulos, semPromessaVazia, curtoDemais, descricaoYoutube, falaFim, escrever, conferir, principal };
 
 if (require.main === module) principal();
