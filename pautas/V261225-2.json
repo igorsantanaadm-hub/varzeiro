@@ -1,7 +1,7 @@
 {
   "id": "V261225-2",
   "criada_em": "2026-12-25T14:21:25.683Z",
-  "status": "aprovada",
+  "status": "video_aprovado",
   "categoria": "giro",
   "edicao": {
     "nome": "dia",
@@ -497,6 +497,18 @@
     {
       "ts": "2026-12-25T14:27:46.640Z",
       "acao": "aprovada pelo agente revisor"
+    },
+    {
+      "ts": "2026-12-25T14:40:46.631Z",
+      "acao": "vídeo produzido"
+    },
+    {
+      "ts": "2026-12-25T14:40:46.634Z",
+      "acao": "vídeo aprovado"
+    },
+    {
+      "ts": "2026-12-25T14:40:46.635Z",
+      "acao": "vídeo aprovado pelo agente revisor"
     }
   ],
   "descartes_edicao": 1,
@@ -515,8 +527,108 @@
   "telegram_msg": 255,
   "mensagens": [
     254,
-    255
+    255,
+    258
   ],
   "aprovada_em": "2026-12-25T14:27:46.640Z",
-  "producao_pedida": "2026-12-25T14:27:46.640Z"
+  "producao_pedida": "2026-12-25T14:27:46.640Z",
+  "estilo": "giz",
+  "video": {
+    "produzido_em": "2026-12-25T14:40:46.631Z",
+    "duracao": 38.708333,
+    "tamanho_mb": 31.7,
+    "file_id": "BAACAgEAAxkDAAIBAmsugG697JP2E3E7mgjEbF3juyteAAJnCgAC2PB4RfGZmhzyWghVPQQ",
+    "telegram_msg": 258,
+    "prompts": [
+      "soccer stadium night",
+      "football match stadium",
+      "soccer training pitch",
+      "empty stadium seats",
+      "soccer board room",
+      "contract signing pen"
+    ],
+    "minutos_producao": 12,
+    "voz": "Gemini (Puck)",
+    "trilha": {
+      "arquivo": "propria-documentario.mp3",
+      "id": "propria-documentario",
+      "titulo": "Documentário — piano de feltro e cordas, sem bateria forte (80 bpm)",
+      "autor": "Robô Jararaca (ferramentas/compor.py)",
+      "licenca": "própria",
+      "fonte": "composta por código, sem amostras de terceiros; copiada do Jararaca (mesmo dono)",
+      "adicionada_em": "2026-11-24T00:00:00.000Z"
+    },
+    "problemas": [],
+    "avisos_fabrica": [
+      "começa com a tela preta",
+      "termina com a tela preta"
+    ],
+    "versao": 1,
+    "imagens": [
+      [
+        {
+          "id": "pixabayv:17725",
+          "banco": "video",
+          "credito": "Pixabay / websitestore",
+          "ia": false,
+          "video": true,
+          "do_acervo": false
+        },
+        {
+          "id": "wikimedia:File:Wembley Stadium - The first football match - geograph.org.uk - 3869535.jpg",
+          "banco": "wikimedia",
+          "credito": "Richard Humphrey / CC BY-SA 2.0",
+          "ia": false,
+          "video": false,
+          "do_acervo": false
+        }
+      ],
+      [
+        {
+          "id": "pixabayv:202749",
+          "banco": "video",
+          "credito": "Pixabay / Matthias_Groeneveld",
+          "ia": false,
+          "video": true,
+          "do_acervo": false
+        },
+        {
+          "id": "openverse:242a9eca-538b-4e23-8a66-82a1be088a0a",
+          "banco": "openverse",
+          "credito": "r.nial.bradshaw / CC BY 2.0",
+          "ia": false,
+          "video": false,
+          "do_acervo": false
+        }
+      ],
+      [
+        {
+          "id": "pixabayv:122965",
+          "banco": "video",
+          "credito": "Pixabay / Boal",
+          "ia": false,
+          "video": true,
+          "do_acervo": false
+        },
+        {
+          "id": "openverse:6ca17f39-1ae9-4465-b632-add2936ad8b6",
+          "banco": "openverse",
+          "credito": "chrismear / CC BY 2.0",
+          "ia": false,
+          "video": false,
+          "do_acervo": false
+        }
+      ]
+    ],
+    "creditos": [
+      "Pixabay / websitestore (imagem adaptada)",
+      "Richard Humphrey / CC BY-SA 2.0 (imagem adaptada)",
+      "Pixabay / Matthias_Groeneveld (imagem adaptada)",
+      "r.nial.bradshaw / CC BY 2.0 (imagem adaptada)",
+      "Pixabay / Boal (imagem adaptada)",
+      "chrismear / CC BY 2.0 (imagem adaptada)"
+    ],
+    "aprovado_em": "2026-12-25T14:40:46.634Z"
+  },
+  "revisor_agendar": "2026-12-25T14:40:46.635Z"
 }
