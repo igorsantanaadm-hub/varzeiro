@@ -1665,6 +1665,13 @@ t('cotas: grava dados/cotas.json no fim da rodada (arquivo de teste) e não grav
     assert.deepStrictEqual(graves, ['notícia 2: detalhe sem fonte: minuto 40']);
     assert.deepStrictEqual(avisos, ['duração estimada de 600 s, fora da faixa']);
     const rot = () => ({ cenas: [1, 2, 3, 4, 5].map(n => ({ noticia: n })).concat([{ noticia: 6, placar: {} }]) });
+    // abertura, capa e título não prometem notícia que ficou de fora (Neymar na capa, 25/12)
+    const pv = { gancho_fala: 'O Palmeiras venceu e teve Neymar no Santos.', gancho_tela: 'A semana', capa_texto: 'PALMEIRAS E NEYMAR', titulo: 'Palmeiras campeão | X', descricao: 'Palmeiras campeão. Neymar renovou.',
+      cenas: [{ noticia: 1, fala: 'O Palmeiras venceu.', capitulo: 'Palmeiras campeão' }] };
+    const fora = [{ n: 1, checagem: { fato_central: 'Palmeiras venceu' } }, { n: 2, checagem: { fato_central: 'Neymar renovou com o Santos' } }];
+    assert.strictEqual(sm.semPromessaVazia(pv, fora).length, 3);
+    assert.ok(!/neymar/i.test(JSON.stringify(pv))); assert.strictEqual(pv.capa_texto, 'Palmeiras campeão'); assert.strictEqual(pv.titulo, 'Palmeiras campeão | X');
+    assert.deepStrictEqual(sm.semPromessaVazia(pv, fora), []);
     const c1 = sm.cortarCapitulos(rot(), ['notícia 2: opinião/adjetivo: x', 'título: detalhe sem fonte'], 4);
     assert.deepStrictEqual(c1.roteiro.cenas.map(x => x.noticia), [1, 3, 4, 5, 6]);
     assert.deepStrictEqual(c1.cortadas, [2]);
