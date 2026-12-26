@@ -84,7 +84,8 @@ ESTRUTURA (flexível — siga o que as notícias pedem, não uma fórmula):
   modelo (o CARTÃO da tela, da lista MODELOS DE CARTÃO do pedido: a tela é desenhada com os dados, sem foto. Escolha o que
   conta a notícia de um olhar; "foto" só se nenhum servir). Campos do cartão, TODOS tirados dos fatos checados daquela
   notícia, com números em ALGARISMOS (o sistema apaga o nome ou número que não estiver nas matérias):
-    carimbo (uma das palavras do modelo, ex. "ACERTADO", "CAMPEÃO", "DE SAÍDA");
+    carimbo (uma das palavras do modelo, ex. "ACERTADO", "CAMPEÃO", "DE SAÍDA"). O carimbo NUNCA afirma mais que a fala:
+      "não pretende sair" não é RENOVOU, "acordo verbal" não é ACERTADO, lista de classificados não é CAMPEÃO (o sistema tira);
     nome (o protagonista: jogador, técnico ou time, como nas matérias);
     de / para (origem → destino: clube de antes e clube novo; "até 2026" → "até 2029" na renovação; antes → depois na
       regra que mudou; os dois números lado a lado na comparação; mandante e visitante no próximo jogo);
@@ -158,7 +159,9 @@ Numeração: "notícia N" é SEMPRE a N-ésima parte do vídeo, na ordem da LINH
 Partes em CARTÃO (fundo colorido com ícone, número grande e frase, sem foto), CARTÕES DE MODELO (carimbo como "ACERTADO" ou
 "LESÃO", nome, setas de → para, tabela, lista, bolinhas V/E/D, sem foto) e CARTÕES DE PLACAR (nomes dos times e placar,
 sem escudo) são assim de propósito: não reclame da falta de imagem nelas; confira só o texto e os números (tabela,
-sequência e próximo jogo vêm da ESPN).
+sequência e próximo jogo vêm da ESPN). Aponte também carimbo que afirma mais do que a fala daquela parte.
+COMPARE a imagem com o FATO: lugar (país, cidade, estádio de outro lugar), categoria (futebol feminino, base, areia ou salão
+trocados), época e tom (festa em notícia de morte, lesão ou racismo). Diga o que o fato pede e o que aparece.
 Se o vídeo estiver bom para ir ao ar, devolva as duas listas vazias. Não invente problema nem aponte questão de gosto.`;
 
 // Reserva do "assistir" (01/12/2026): quando o Gemini não consegue ver o vídeo, o Groq olha 3 quadros de cada notícia.
