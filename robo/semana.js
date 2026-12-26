@@ -16,6 +16,7 @@ const P = require('./prompts');
 
 const PASTA = path.join(c.RAIZ, 'semana');
 const PADRAO = {
+  cortes: 0,
   ligado: true,
   dias: 7,                 // janela: notícias dos giros dos últimos X dias
   noticias_max: 10,        // capítulos de notícia, no máximo
@@ -382,6 +383,16 @@ async function principal() {
     try { await c.telegramArquivo('sendPhoto', { caption: '🖼️ Capa do resumo' }, { photo: capa }); } catch (e) { c.log('capa no Telegram: ' + e.message); }
     if (!publicado) await c.telegram('TÍTULO:\n' + roteiro.titulo + '\n\nDESCRIÇÃO:\n' + descricao);
     guardar();
+    // cortes (25/12/2026): as notícias do resumo que mais combinam com o público viram vídeo curto. NÃO publica: vai para o Igor decidir.
+    // Fica por último e nunca derruba o resumo, que já foi publicado e guardado.
+    try {
+      const nota = require('fabrica/robos/aprender').notaPorAssunto(c);
+      const feitos = Number(sc.cortes) > 0 ? require('fabrica/robos/cortes').fazer({ entrada: res.mp4, painel: caps.painel, cenas: roteiro.cenas, pasta, nome: id,
+        opcoes: { quantos: Number(sc.cortes), min_seg: 18 }, notaDe: cn => /^placares/i.test(cn.capitulo || '') ? 0 : nota(cn.editoria), log: c.log }) : [];
+      for (const [i, x] of feitos.entries()) await c.telegramArquivo('sendVideo', { caption: ((teste ? '🧪 TESTE — ' : '') + '✂️ Corte ' + (i + 1) + ' do resumo: ' + x.titulo + ' (' + Math.round(x.duracao) +
+        ' s)\nNão foi publicado. Se gostar, baixe e poste.').slice(0, 1000), supports_streaming: true, width: 1080, height: 1920, duration: Math.round(x.duracao) }, { video: x.mp4 });
+      if (feitos.length) { reg.cortes = feitos.map(x => ({ titulo: x.titulo, duracao: x.duracao })); guardar(); }
+    } catch (e) { c.log('⚠️ cortes do resumo: ' + e.message + ' (o resumo não é afetado)'); }
     c.log('pronto: ' + hz.tempo(duracao) + ' · ' + reg.status);
   } catch (e) {
     if (reg) { reg.status = 'falhou'; reg.erro = e.message; guardar(); }
