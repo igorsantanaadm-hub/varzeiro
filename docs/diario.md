@@ -222,3 +222,13 @@
 - Aprender (`fabrica/robos/aprender`, `config.yml` → `aprender`): a escolha do assunto e a abertura recebem o que rendeu mais e menos. Só desempata. Horário não muda sozinho.
 - Cortes (`fabrica/robos/cortes`, `config.yml` → `semana.cortes`): 2 notícias do resumo da semana viram vídeo curto e chegam no Telegram. Não publica.
 - Métricas com fila própria: na dos giros a coleta era cancelada quando outra tarefa entrava na espera (Giro 60, de 23 a 25/12).
+
+## 26/12/2026 — carimbo não afirma mais que a notícia
+- Pedido do Igor: saiu "RENOVOU" para o Ancelotti (só "não pretende deixar") e "ACERTADO" para o Richarlison (só acordo verbal).
+- `modelos.carimboHonesto`: o carimbo que afirma um fato só fica se a FALA disser esse fato. Senão troca por outro que sirva, por "EM NEGOCIAÇÃO", ou a cena volta a ser de foto.
+- Rodada nos cartões já feitos: mudou os 3 errados (e 1 "RECORDE" virou "MARCA"); os outros ficaram iguais.
+- O revisor do vídeo passou a comparar imagem e fato: lugar, categoria, época e tom. Falta ver com o Gemini de verdade.
+
+## 26/12/2026 — vídeo com estilo pontilhado não passa mais do tamanho
+- No Giro 60, "risografia" e "jornal em retícula" deram 96 e 56 MB (o limite do Telegram é 50). O robô refazia no visual natural: perdia o estilo e gastava o dobro.
+- A montagem final agora tem teto de tamanho (`fabrica` → `tetoDeTamanho`). Vídeo leve sai igual.

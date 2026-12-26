@@ -95,6 +95,37 @@ function apareceNasFontes(pedaco, fontesTexto, prep) {
   return true;
 }
 
+// ================================================================== o carimbo não pode afirmar mais que a notícia
+// 26/12/2026: saiu "RENOVOU" para o Ancelotti (a fala dizia só que ele "não pretende deixar" a Seleção), "ACERTADO" para o
+// Richarlison (só havia "acordo verbal") e "CAMPEÃO" numa lista de classificados. Quem decide agora é a FALA da cena, que já
+// foi conferida contra as matérias: carimbo que afirma um fato só fica se a fala disser esse fato.
+// Carimbo que não está aqui é neutro (TABELA, DECISÃO, MARCA...) e passa sempre. Textos sem acento e em minúsculas.
+const PROVAS = {
+  'ACERTADO': /acert|anunci|assin|contrat|fech|reforc|\bnov[oa]\b/, 'ANUNCIADO': /anunci|apresentad|oficializ/, 'CONTRATADO': /contrat|assin|anunci|acert/,
+  'VENDIDO': /vend/, 'DE SAIDA': /sai|deix|despe|rescind|vend|adeus/, 'DESPEDIDA': /desped|despe[dc]|adeus|ultim/, 'EMPRESTADO': /emprest/,
+  'RENOVOU': /renov|ampli|estend|prorrog/, 'FORA': /demit|demiss|sai|deix|fora|desliga/, 'DEMITIDO': /demit|demiss/, 'SAIU': /saiu|saida|deix|demit|desliga|rescind/,
+  'NOVO TECNICO': /nov[oa]|assum|anunci|acert|contrat|assin/, 'CAMPEAO': /campea|titulo|conquist|taca/, 'SUBIU': /sub|acesso|promov/, 'CAIU': /ca[iu]|rebaix|queda/,
+  'CLASSIFICADO': /classific|avanc|vaga|garant/, 'ELIMINADO': /elimin|fora|ca[iu]/, 'RECORDE': /record|maior|marca|histor/, 'LESAO': /les|machuc|fratur|romp|cirurg|contus/,
+  'DE VOLTA': /volt|retorn|recuper/, 'SUSPENSO': /suspen|punid|punic|gancho/, 'PUNICAO': /puni|suspen|multa/, 'ABSOLVIDO': /absolv|inocent/,
+};
+// ainda em conversa: não está fechado / intenção, não fato / palavras que confirmam mesmo com "após negociação" na frase
+const NEGOCIANDO = /negoci|acordo verbal|encaminh|avanc\w* (por|para|n[ao]s?|em|com)|ultimos detalhes|propost|(perto|proxim[oa]|a um passo) de|em conversa/;
+const INTENCAO = /pretend|\bquer(em)?\b|interess|sonda|\bpode(m|ria)?\b|\bdeve(m|ria)?\b|cogit|estud[ao]/;
+const FECHADO = /anunciou|anunciad|oficializ|assinou|renovou|contratou|fechou|acertou|vendeu|vendid|demitiu|demitid|conquistou|confirmou/;
+const NEGADO = /\b(nao|nem|nunca) (\w+ ){0,2}(renov|acert|contrat|assin|vend|demit|anunci|fech)/;
+const MERCADO = ['contratacao', 'saida', 'emprestimo', 'renovacao', 'tecnico_novo'];
+
+// Escolhe o carimbo que a fala sustenta (puro, testável). '' = nenhum serve: a cena volta a ser de foto.
+function carimboHonesto(chave, pedido, texto) {
+  const t = norm(texto), m = MODELOS[chave];
+  const incerto = NEGADO.test(t) || ((NEGOCIANDO.test(t) || INTENCAO.test(t)) && !FECHADO.test(t));
+  const ok = x => { const prova = PROVAS[norm(x).toUpperCase()]; return !prova || (prova.test(t) && !(incerto && MERCADO.concat('tecnico_fora', 'titulo').includes(chave))); };
+  const primeiro = m.carimbos.find(x => norm(x) === norm(pedido)) || m.carimbos[0];
+  const achado = [primeiro].concat(m.carimbos).find(ok);
+  if (achado) return achado;
+  return MERCADO.includes(chave) && NEGOCIANDO.test(t) && !NEGADO.test(t) ? 'EM NEGOCIAÇÃO' : '';
+}
+
 // Arruma o cartão que a IA propôs para uma cena (puro, testável). Mexe na cena: modelo, carimbo, nome, de, para,
 // itens, detalhes. Devolve a lista do que foi cortado (vai para os alertas do Telegram, sem bloquear).
 // cfg.modelos === false desliga tudo (volta ao vídeo só de fotos + cartões de editoria).
@@ -104,8 +135,16 @@ function arrumar(cena, noticia, cfg = {}) {
   if (cfg.modelos === false || !MODELOS[chave]) { limparCampos(cena); cena.modelo = ''; return cortes; }
   const m = MODELOS[chave];
   cena.modelo = chave;
-  const carimbo = limpa(cena.carimbo, 20).toUpperCase();
-  cena.carimbo = m.carimbos.find(x => norm(x) === norm(carimbo)) || m.carimbos[0];
+  // o carimbo sai do que a cena DIZ; sem fala (cena montada à mão), das matérias
+  const pedido = limpa(cena.carimbo, 20).toUpperCase(), dito = String(cena.fala || '').trim() || textoDasFontes(noticia);
+  const carimbo = dito ? carimboHonesto(chave, pedido, dito) : (m.carimbos.find(x => norm(x) === norm(pedido)) || m.carimbos[0]);
+  if (!carimbo) {
+    cortes.push('cartão de ' + m.nome + ': a fala não confirma o carimbo "' + (pedido || m.carimbos[0]) + '", a cena volta a ser de foto');
+    limparCampos(cena); cena.modelo = '';
+    return cortes;
+  }
+  if (carimbo !== pedido && m.carimbos.some(x => norm(x) === norm(pedido))) cortes.push('carimbo "' + pedido + '" (a fala não confirma; ficou "' + carimbo + '")');
+  cena.carimbo = carimbo;
   cena.nome = limpa(cena.nome, 40);
   cena.de = limpa(cena.de, 34);
   cena.para = limpa(cena.para, 34);
@@ -271,5 +310,5 @@ async function completar(cfg, roteiro, ler = lerJson) {
   return avisos;
 }
 
-module.exports = { MODELOS, CHAVES, LISTA_PARA_IA, arrumar, doCartao, apareceNasFontes, prepararFontes, textoDasFontes, completar,
+module.exports = { MODELOS, CHAVES, LISTA_PARA_IA, arrumar, carimboHonesto, doCartao, apareceNasFontes, prepararFontes, textoDasFontes, completar,
   acharLiga, mesmoTime, lerTabela, fatiaDaTabela, lerCalendario, quandoBR, ESPN_TABELA, ESPN_CALENDARIO };
