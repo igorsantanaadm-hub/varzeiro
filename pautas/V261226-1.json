@@ -1,0 +1,575 @@
+{
+  "id": "V261226-1",
+  "criada_em": "2026-12-26T13:37:14.554Z",
+  "status": "aprovada",
+  "categoria": "giro",
+  "edicao": {
+    "nome": "dia",
+    "tipo": "giro",
+    "texto": "12:30",
+    "publicar_em": "2026-12-26T15:30:00.000Z"
+  },
+  "vence_em": "2026-12-26T23:37:14.554Z",
+  "tema": "Nova regra da CBF com perda de pontos liga alerta · Palmeiras disputa contratacao de joia senegalesa com Barcelona e City · HBO Max amplia aposta no futebol e tera transmissao da Libertadores · Liverpool e Manchester City disputam rodada do Boxing Day",
+  "noticias": [
+    {
+      "manchete": "Até seis pontos a menos: nova regra da CBF liga sinal de alerta para Fluminense e rivais",
+      "veiculo": "NETFLU",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPWTRPUThyRW5NWGU2RERFcWpVUEFHYUcxUi1HVDRkU3gyekRqTkNVbENrNkcyR2pFOC14V1Ywd1BEQXhrX19WOWVxVVNFTVpTSGJvUGthYVBZZ085OTVMVWVWUkdVTkh1aTUtSnFMRnAyUERCR2dpYVBvUVk5a0NFOGJQRGhEZTVzTUFfN3BRRmpHTDVUQ01ZdmpTeXpNVVRta1pYckR0X3JObGhSYkV0ZGl4MTA?oc=5",
+      "assunto": "Nova regra da CBF com perda de pontos liga alerta",
+      "editoria": "arbitragem",
+      "nota": 8,
+      "violencia": false,
+      "checagem": {
+        "afirmacoes": [
+          {
+            "texto": "A Fifa retirou seis transfer bans do Corinthians que poderiam resultar na dedução de seis pontos no Campeonato Brasileiro.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              3,
+              4
+            ],
+            "independentes": 3,
+            "oficial": false,
+            "veiculos": [
+              "tufutbolero.com",
+              "infotimao.com.br",
+              "ge"
+            ],
+            "reconhecidos": 1
+          },
+          {
+            "texto": "O Corinthians quitou dívidas com o empresário de André Carrillo e com cinco integrantes da comissão técnica de Vítor Pereira.",
+            "status": "FONTE ÚNICA",
+            "fontes": [
+              1,
+              3
+            ],
+            "independentes": 2,
+            "oficial": false,
+            "veiculos": [
+              "tufutbolero.com",
+              "infotimao.com.br"
+            ],
+            "reconhecidos": 0
+          },
+          {
+            "texto": "O clube continua com dois transfer bans ativos relacionados às contratações de José Martínez e Charles.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              3,
+              4
+            ],
+            "independentes": 3,
+            "oficial": false,
+            "veiculos": [
+              "tufutbolero.com",
+              "infotimao.com.br",
+              "ge"
+            ],
+            "reconhecidos": 1
+          }
+        ],
+        "fato_central": "A Fifa retirou nesta quarta-feira (23) seis transfer bans do Corinthians que ameaçavam o clube com a perda de seis pontos e possível rebaixamento no Campeonato Brasileiro.",
+        "ressalvas": "O clube ainda possui outros dois impedimentos de registro ativos e pendências na CNRD.",
+        "lados": "",
+        "data_do_fato": "23/12/2026",
+        "veredito": "PASSA",
+        "motivo": "O fato central sobre a retirada dos transfer bans da Fifa pelo Corinthians está amplamente confirmado pelas matérias recentes de dezembro de 2026.",
+        "ajustes": [
+          "rebaixei \"O Corinthians quitou dívidas com o empresário de A…\" (só 0 veículo reconhecido entre tufutbolero.com, infotimao.com.br)"
+        ]
+      },
+      "fontes": [
+        {
+          "n": 1,
+          "titulo": "Corinthians escapa de perder seis pontos: Fifa libera registros",
+          "url": "https://www.tufutbolero.com/pt/noticias/corinthians-escapa-de-perder-seis-pontos-fifa-libera-bfcb15",
+          "dominio": "tufutbolero.com",
+          "data": "Thu, 24 Dec 2026 03:10:57 GMT",
+          "trecho": "Voltar ao mural Corinthians escapa de perder seis pontos: Fifa libera registros Por Redação TuFutbolero1 min de leitura Corinthians escapa de perder seis pontos: Fifa libera registros Ao quitar cerca de US$ 1,1 milhão em dívidas, o clube evita a dedução que o levaria à segunda divisão; seguem dois bloqueios, de cerca de R$ 14,6 milhões. Quanto fica? Coloque o seu placar e veja o que diz a galera. [...] A Fifa retirou os seis bloqueios de registro que poderiam tirar seis pontos do Corinthians no Brasileirão, segundo o ge. A dedução levaria o time ao rebaixamento para a segunda divisão, e a decisão veio depois de dias de espera. O clube já tinha informado os pagamentos: no dia 11 de dezembro, a dívida com o empresário Lourenço Beirão, que intermediou a contratação do meia André Carrillo, e no dia 16, as dos cinco integrantes da comissão técnica do treinador português Vítor Pereira. [...] D",
+          "completo": "Voltar ao mural Corinthians escapa de perder seis pontos: Fifa libera registros Por Redação TuFutbolero1 min de leitura Corinthians escapa de perder seis pontos: Fifa libera registros Ao quitar cerca de US$ 1,1 milhão em dívidas, o clube evita a dedução que o levaria à segunda divisão; seguem dois bloqueios, de cerca de R$ 14,6 milhões. Quanto fica? Coloque o seu placar e veja o que diz a galera. A Fifa retirou os seis bloqueios de registro que poderiam tirar seis pontos do Corinthians no Brasileirão, segundo o ge. A dedução levaria o time ao rebaixamento para a segunda divisão, e a decisão veio depois de dias de espera. O clube já tinha informado os pagamentos: no dia 11 de dezembro, a dívida com o empresário Lourenço Beirão, que intermediou a contratação do meia André Carrillo, e no dia 16, as dos cinco integrantes da comissão técnica do treinador português Vítor Pereira. No total, cerca de US$ 1,1 milhão, em torno de R$ 6,2 milhões . A burocracia atrasou o último passo. A Fifa consulta o credor antes de liberar o bloqueio, então a quitação só foi confirmada na noite de quarta-feira, 23 de dezembro. Para pagar, o Corinthians usou a maior parte dos R$ 7 milhões obtidos ao antecipar a renovação do patrocínio com o Banco BMG até o fim de 2027. Corinthians: avisamos você antes de cada jogo Uma hora antes de cada jogo avisamos o horário e onde assistir e, no fim, o resultado. Grátis. Dois bloqueios seguem ativos O clube continua impedido de registrar novos jogadores por dois bloqueios em vigor desde 21 de maio. Deve US$ 1,5 milhão ao Philadelphia Union, pela compra de José Martínez, e 1 milhão de euros ao Midtjylland, da Dinamarca, pela compra de Charles. Juntos, cerca de R$ 14,6 milhões , valor que pode crescer com o câmbio e os juros. A diretoria financeira não tem certeza se conseguirá pagar ainda este ano ou só em 2027. Há ainda um bloqueio da Câmara Nacional de Resolução de Disputas (CNRD), da CBF, por atraso em parcelas de uma renegociação de dívidas. A Justiça suspendeu seus efeitos, mas a suspensão é temporária e a punição pode voltar no ano que vem. A dívida soma R$ 20 milhões: R$ 16 milhões em parcelas atrasadas e R$ 4 milhões de multa. PaulistãoJogos, horários e resultados Fontege.globoLer o artigo original Elaborada a partir das informações publicadas por ge.globo; os resultados dos jogos são conferidos no nosso banco de dados. Como trabalhamos Faça os seus palpites da LaLiga, da Champions e muito mais, e dispute com os seus amigos no TuFutbolero. Criar conta Mais notícias Lesõeshá 1 diaFonte: ge.globo Matheus Bidu acelera recuperação e faz fisioterapia nas férias Operado no dia 13 de dezembro, o lateral ainda não tem previsão de volta aos gramados, mas estará na reapresentação do elenco em 2 de janeiro. Matheus Bidu Notíciashá 1 diaFonte: ge.globo Corinthians adia volta do elenco para 2 de janeiro por desgaste O elenco masculino só se reapresenta em 2 de janeiro, uma semana antes da estreia no Paulistão contra o Novorizontino, no dia 9. Corinthians Transferênciashá 1 diaFonte: ESPN Brasil André Ramalho caminha para renovar com corte de 50% no salário O contrato iria até dezembro de 2027, mas o ataque segue preocupando: Memphis Depay é o único atacante do elenco. André Ramalho Transferênciashá 1 diaFonte: ge.globo Léo Maná é reintegrado ao Corinthians e entra nos planos de Seedorf O lateral de 22 anos precisa se apresentar no CT Joaquim Grava em 26 de dezembro e disputar a vaga com Matheuzinho e Pedro Milans. Léo Maná Transferênciashá 2 diasFonte: Gazeta Esportiva Corinthians sonda Cássio para 2027, com vínculo no Cruzeiro até maio O Corinthians quer saber se o goleiro, de 39 anos e com contrato com o Cruzeiro até maio de 2027, tem interesse em voltar ao Parque São Jorge. Cássio Transferênciashá 2 diasFonte: Bola na Rede Breno Bidon é sondado pelo Sporting, Fenerbahçe e trio inglês Segundo o RTI Esporte, o Sporting fez sondagens pelo meio-campista do Corinthians, e o Fenerbahçe poderia oferecer 25 milhões de euros pelo jogador de 21 anos. Corinthians Transferênciashá 2 diasFonte: ge.globo Yuri Alberto deixa o Corinthians: vínculo termina em 4 de janeiro Abre mão de cerca de R$ 19 milhões em dívidas e deixa o Corinthians com 50% de qualquer venda fechada até 4 de janeiro. Yuri Alberto Transferênciashá 7 min.Fonte: ESPN Brasil São Paulo negocia Kanu, zagueiro do Bahia, para 2027 Diante da saída iminente de Arboleda, as diretorias conversam e o acerto pode sair nos próximos dias, com contrato de dois anos. Kanu",
+          "manchete": false
+        },
+        {
+          "n": 2,
+          "titulo": "Senado aprova MP do Futebol com regras mais brandas para clubes - 13/07/2015 - Esporte - Folha de S.Paulo",
+          "url": "https://www1.folha.uol.com.br/esporte/2015/07/1655248-senado-aprova-mp-do-futebol-com-regras-mais-brandas-para-clubes.shtml",
+          "dominio": "folha.uol.com.br",
+          "data": "Thu, 24 Dec 2026 00:37:00 GMT",
+          "trecho": "Senado aprova MP do Futebol com regras mais brandas para clubes No acordo fechado no Congresso para garantir a aprovao da MP, o governo conseguiu manter a exigncia de contrapartidas para refinanciar as dvidas dos clubes, mas teve que beneficiar federaes e a CBF (Confederao Brasileira de Futebol). [...] Pressionados pela \"bancada da bola\" e pela CBF, os deputados e senadores retiraram a obrigatoriedade de extino do dficit financeiro dos clubes at 2021. Eles ficam autorizados a ter at 5% de dficit a partir de 2019. O percentual tem que chegar em 10% a partir de janeiro de 2017, reduzindo gradualmente at os 5%. [...] A MP determina que todos os clubes limitem em 80% de sua receita bruta os gastos com a folha de futebol profissional. Inicialmente, o valor era de 70%, garantindo maiores valores para outras modalidades ou futebol feminino –mas uma presso de congressistas ligados CBF conseguiu ",
+          "completo": "Senado aprova MP do Futebol com regras mais brandas para clubes Dvidas dos clubes Em uma verso que reduz punies aos clubes de futebol, o Congresso concluiu nesta segunda-feira (13) a votao da medida provisria que refinancia as dvidas fiscais dos clubes com a Unio. Aprovada pelo Senado, a MP estabelece contrapartidas para que eles possam quitar seus dbitos, com regras de transparncia e boa gesto, embora os deputados e senadores tenham suavizado as regras fixadas inicialmente no texto. Os senadores no fizeram mudanas na verso aprovada pela Cmara, na semana passada. Agora, ela segue para sano da presidente Dilma Rousseff. A votao no Senado foi simblica, sem o registro dos votos dos senadores. Alguns pediram para registrar os votos contrrios proposta, como os senadores Reguffe (PDT-DF) e Romrio (PSB-RJ) –que no fez discurso contra a aprovao da medida provisria. No acordo fechado no Congresso para garantir a aprovao da MP, o governo conseguiu manter a exigncia de contrapartidas para refinanciar as dvidas dos clubes, mas teve que beneficiar federaes e a CBF (Confederao Brasileira de Futebol). Pressionados pela \"bancada da bola\" e pela CBF, os deputados e senadores retiraram a obrigatoriedade de extino do dficit financeiro dos clubes at 2021. Eles ficam autorizados a ter at 5% de dficit a partir de 2019. O percentual tem que chegar em 10% a partir de janeiro de 2017, reduzindo gradualmente at os 5%. Na verso inicial, a MP determinava a reduo para zero de dficit a partir de 2021. A exceo vale para clubes com faturamento anual inferior a R$ 5,4 milhes, que no precisaro cumprir as medidas de reduo de dficit. A MP mantm a taxa Selic (taxa bsica de juros) para corrigir o parcelamento das dvidas dos clubes. \"No esto anistiando os clubes, que vo pagar seus dbitos em 240 meses, de acordo com a taxa Selic. O governo no recebe hoje nada dos clubes. O mais importante dessa MP que veio para salvar os clubes de futebol a responsabilidade que esto dando em cima dos dirigentes por gesto temerria\", disse o senador Zez Perrella (PDT-MG), que foi presidente do Cruzeiro. Os clubes tambm tero 240 meses para parcelar suas dvidas, apresentando suas Certides Negativas de Dbitos para poder participar de campeonatos oficiais, sob pena de rebaixamento para a srie inferior. No entanto, s sero punidos quando o processo sobre a emisso da CND chegar Justia. Durante a discusso da MP, os deputados reduziram os descontos que sero aplicados nos juros e multas do dinheiro a ser parcelado. Ficou mantido o abatimento de 100% dos encargos legais para as entidades esportivas que aderirem ao programa de refinanciamento da MP. A MP determina que todos os clubes limitem em 80% de sua receita bruta os gastos com a folha de futebol profissional. Inicialmente, o valor era de 70%, garantindo maiores valores para outras modalidades ou futebol feminino –mas uma presso de congressistas ligados CBF conseguiu alterar o texto. A partir de janeiro de 2016, o clube ter de se adequar a outras exigncias, como no gastar mais de 80% da receita bruta anual com direitos de imagem. Tambm a partir de 2016, o clube dever manter investimentos mnimos na formao de atletas e no futebol feminino. ELEIES Tambm foi retirada do texto a incluso de novos critrios para a formao do colgio eleitoral nas eleies das 27 federaes estaduais de futebol -o que poderia \"democratizar\" a escolha dos dirigentes. O texto incluiu 20 times da srie B na votao para a eleio da cpula da CBF. Atualmente, apenas as federaes e os clubes da Srie A podem votar. Os mandatos dos presidentes sero limitados a quatro anos, com a possibilidade de uma nica reeleio. Essa modificao ter que ser includa nos estatutos dos clubes e das entidades. Os mandatos com prazo definido so uma das regras de \"transparncia\" fixadas pela MP para que o clube se mantenha no Profut (Programa de Modernizao do Futebol Brasileiro), criado pela medida –que prev o refinanciamento das dvidas. H outras como autonomia do conselho fiscal do clube, regularidade das obrigaes trabalhistas e tributrias federais e pagamento em dia dos salrios e outras obrigaes contratuais com os atletas, inclusive direito de imagem. Foi retirada da MP a transformao da seleo brasileira de futebol em patrimnio cultural, o que permitiria o Ministrio Pblico acompanhar a gesto e investigar a CBF, entidade responsvel pela seleo. A medida aprovada pelo Congresso cria duas loterias para beneficiar os clubes, alm da Timemania, que j existe. As premiaes das trs loterias ficam isentas do pagamento de Imposto de Renda e sua explorao pode ser concedida iniciativa privada. Livraria da Folha De Volta Para o Futuro - 30 Aniversrio Trilogia (DVD) Box 100 Shows Para Assistir Antes de Morrer (DVD) Confira os principais eventos esportivos de 2018 Veja quais são os países que disputarão a Copa de 2018 e números de todos os Mundiais Especial conta as histórias por trás de camisas que marcaram as Copas do Mundo Folha vai aos estádios da Série A e verifica onipresença de xingamentos; confira e",
+          "manchete": false
+        },
+        {
+          "n": 3,
+          "titulo": "Fifa retira seis transfer bans do Corinthians e mantém dois",
+          "url": "https://www.infotimao.com.br/post/corinthians-fifa-retira-seis-transfer-bans-rebaixamento-brasileirao-2026",
+          "dominio": "infotimao.com.br",
+          "data": "Thu, 24 Dec 2026 03:09:19 GMT",
+          "trecho": "Fifa retira seis transfer bans do Corinthians que poderiam levar à queda no Brasileirão Corinthians teve seis transfer bans retirados pela Fifa após regularizar dívidas que ameaçavam sua permanência na Série A. Foto: José Manoel Idalgo / Corinthians A Fifa retirou, nesta quarta-feira (23), os seis transfer bans aplicados ao Corinthians no início de dezembro que estavam relacionados ao risco de perda de pontos e de rebaixamento no Campeonato Brasileiro de 2026. [...] Como o Corinthians poderia ser rebaixado mesmo após o fim do Brasileirão? Além da proibição de registrar novos jogadores, a decisão do Comitê Disciplinar da entidade estabelecia uma penalidade adicional para o caso de descumprimento do prazo concedido ao clube. Se as seis pendências não fossem regularizadas até 31 de dezembro, o Corinthians perderia seis pontos na classificação do Brasileirão de 2026, mesmo com a competição j",
+          "completo": "Fifa retira seis transfer bans do Corinthians que poderiam levar à queda no Brasileirão Timão passa de oito para duas punições na Fifa e ainda precisa solucionar aproximadamente R$ 14 milhões em dívidas para voltar a registrar reforços no futebol masculino. Bandeirinha de escanteio com o escudo do Corinthians em primeiro plano e arquibancadas ao fundo. Corinthians teve seis transfer bans retirados pela Fifa após regularizar dívidas que ameaçavam sua permanência na Série A. Foto: José Manoel Idalgo / Corinthians A Fifa retirou, nesta quarta-feira (23), os seis transfer bans aplicados ao Corinthians no início de dezembro que estavam relacionados ao risco de perda de pontos e de rebaixamento no Campeonato Brasileiro de 2026. Em consulta à plataforma oficial da entidade, o InfoTimão confirmou que o clube passou de oito para dois impedimentos internacionais de registro de jogadores. Permanecem ativos apenas os casos relacionados às contratações dos volantes José Martínez e Charles. A atualização foi constatada uma semana depois de o Corinthians anunciar a quitação das últimas dívidas envolvidas nos processos. Na ocasião, a diretoria alvinegra informou que já havia comunicado os pagamentos à Fifa e estimava que as sanções seriam retiradas em até três dias. Os débitos regularizados envolviam o empresário responsável pela intermediação da contratação do meia André Carrillo, em 2024, e cinco integrantes da comissão técnica do português Vítor Pereira, que trabalharam no Parque São Jorge em 2022. Plataforma oficial da Fifa mostra dois transfer bans ativos contra o Corinthians, registrados em 21 de maio e 21 de julho de 2026. Plataforma da Fifa passou a registrar apenas dois impedimentos contra o Corinthians nesta quarta-feira (23). Foto: Reprodução / Fifa Como o Corinthians poderia ser rebaixado mesmo após o fim do Brasileirão? Conforme publicou o InfoTimão , o Corinthians recebeu seis novos transfer bans da Fifa em 1º de dezembro , um dia antes da última rodada do Campeonato Brasileiro. Além da proibição de registrar novos jogadores, a decisão do Comitê Disciplinar da entidade estabelecia uma penalidade adicional para o caso de descumprimento do prazo concedido ao clube. Se as seis pendências não fossem regularizadas até 31 de dezembro, o Corinthians perderia seis pontos na classificação do Brasileirão de 2026, mesmo com a competição já encerrada. A equipe comandada por Clarence Seedorf terminou o campeonato na 12ª colocação, com 47 pontos , após a vitória por 3 a 0 sobre o Remo, no Mangueirão, em Belém . A eventual dedução faria o Timão perder cinco posições e terminar a competição com 41 pontos, na 17ª colocação, dentro da zona de rebaixamento. O Corinthians ficaria à frente apenas de Internacional, Remo e Chapecoense. O principal beneficiado seria o Botafogo, que encerrou o Brasileirão com 43 pontos e escaparia do rebaixamento com a alteração na classificação. Com a regularização das seis pendências, o Corinthians preserva a posição conquistada dentro de campo e a vaga na Copa Sul-Americana de 2027 , competição na qual será um dos cabeças de chave no sorteio da fase de grupos. Como o Corinthians conseguiu quitar as seis dívidas? A solução para as pendências passou por dois acordos comerciais firmados na reta final da atual administração, já sob o comando de Armando Mendonça, que assumiu a presidência do Corinthians após o pedido de licença de Osmar Stabile , em 10 de dezembro. A primeira dívida foi quitada no dia seguinte, quando o clube utilizou parte do adiantamento de R$ 30 milhões recebido da Ticketmaster para acertar os valores devidos a Lourenço Beirão, empresário responsável pela intermediação da contratação de André Carrillo. Os recursos provenientes do acordo para a gestão da bilheteria da Neo Química Arena, do programa Fiel Torcedor e do aplicativo Universo SCCP também permitiram ao Corinthians regularizar parte dos salários de atletas e funcionários, pagar a primeira parcela do 13º salário e quitar ajudas de custo das categorias de base . Cinco dias depois, em 16 de dezembro, a diretoria encontrou na renovação do contrato de patrocínio com o Banco Bmg até o fim de 2027 os recursos necessários para solucionar as demais pendências. Dos R$ 7 milhões recebidos antecipadamente pela extensão da parceria, R$ 5,8 milhões foram destinados à quitação das dívidas com cinco integrantes da antiga comissão técnica de Vítor Pereira . Os profissionais envolvidos eram Filipe Almeida, Luís Miguel, Bruno Moura, Luís Nuno Nédio e António Ascensão, que trabalharam no Corinthians durante a temporada de 2022, na gestão de Duilio Monteiro Alves. As cobranças estavam relacionadas a obrigações trabalhistas daquele período, incluindo valores referentes ao Fundo de Garantia do Tempo de Serviço (FGTS), férias e 13º salário. Com o pagamento integral das dívidas com os integrantes da comissão técnica de Vítor Pereira , o Corinthians cumpriu as exigências estabelecidas pela Fifa para evitar a perda de pontos no Campeonato Brasileiro. ",
+          "manchete": false
+        },
+        {
+          "n": 4,
+          "titulo": "Fifa retira os seis transfer bans que fariam o Corinthians perder pontos no Brasileirão | Ge",
+          "url": "https://ge.globo.com/futebol/times/corinthians/noticia/2026/12/23/fifa-retira-os-seis-transfer-bans-que-fariam-o-corinthians-perder-pontos-no-brasileirao.ghtml",
+          "dominio": "ge.globo.com",
+          "data": "Thu, 24 Dec 2026 02:43:25 GMT",
+          "trecho": "Central do Mercado analisa reformulação do Corinthians em meio a crise financeira Central do Mercado analisa reformulação do Corinthians em meio a crise financeira Adicione o ge aos Favoritos do Google Adicionar Depois de dias de espera, a Fifa finalmente retirou os seis transfer bans do Corinthians que poderiam resultar na dedução de seis pontos no Campeonato Brasileiro, o que levaria o time ao rebaixamento para a segunda divisão. [...] Embora tenha quitado seis pendências, o Corinthians segue impedido de registrar novos jogadores, com dois transfer bans ativos, em uma situação que perdura desde 21 de maio deste ano. [...] O Corinthians ainda tem um transfer ban imposto pela Câmara Nacional de Resolução de Disputas (CNRD), da CBF, devido ao atraso no pagamento de parcelas do acordo de renegociação de dívidas celebrado na entidade. Entretanto, a Justiça suspendeu os efeitos da punição no",
+          "completo": "",
+          "manchete": false
+        }
+      ],
+      "n": 3
+    },
+    {
+      "manchete": "Palmeiras disputa joia senegalesa com Barcelona e City; veja detalhes",
+      "veiculo": "Band",
+      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPVVdTVVJmczdhZjlXM192WGZTa1dTVmpVTlhWa2pILUhKa0c5STQzVXl0V2hva2N0SjZaeFlTUXN1S2duU0VuQm9DMmhtZy1VcVJXVlNkTzJ5OVEzaS1OZWlIdnVxRWN4Ql9pVVVCR3JiWEJIQTZwWVhIU3lVS3FVNWRsb2xvc1JDTTg1SkRsSV9aRmg3YlpzQjBFcUd4LXFoM0p3a08tUjJlS2RpX0RxN1hicWlDZzlkZmVkbXpvWEZ4MGM?oc=5",
+      "assunto": "Palmeiras disputa contratacao de joia senegalesa com Barcelona e City",
+      "editoria": "mercado da bola",
+      "nota": 8,
+      "violencia": false,
+      "checagem": {
+        "afirmacoes": [
+          {
+            "texto": "O Palmeiras entrou na disputa pela contratação de Ibrahima Dione, atacante.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              5
+            ],
+            "independentes": 2,
+            "oficial": false,
+            "veiculos": [
+              "goal.com",
+              "trivela.com.br"
+            ],
+            "reconhecidos": 1
+          },
+          {
+            "texto": "O Palmeiras disputa a contratação da joia senegalesa com Barcelona e Manchester City.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              2,
+              3,
+              4
+            ],
+            "independentes": 3,
+            "oficial": false,
+            "veiculos": [
+              "band.com.br",
+              "Terra",
+              "365scores.com"
+            ],
+            "reconhecidos": 2
+          }
+        ],
+        "fato_central": "O Palmeiras entrou na disputa e faz proposta pela contratação da promessa senegalesa Ibrahima Dione, concorrendo com clubes como Barcelona e Manchester City.",
+        "ressalvas": "Trata-se de disputa de mercado e interesse/proposta, a contratação não foi concluída.",
+        "lados": "",
+        "data_do_fato": "25/12/2026",
+        "veredito": "PASSA",
+        "motivo": "O fato central sobre a disputa do Palmeiras com Barcelona e City pela joia senegalesa Ibrahima Dione está devidamente sustentado pelas fontes fornecidas.",
+        "ajustes": []
+      },
+      "fontes": [
+        {
+          "n": 1,
+          "titulo": "Arquivo de Notícias de Futebol, Página 1 | Goal.com Brasil",
+          "url": "https://www.goal.com/br/not%C3%ADcias",
+          "dominio": "goal.com",
+          "data": "Fri, 25 Dec 2026 15:48:39 GMT",
+          "trecho": "O Palmeiras entrou na disputa pela contratação de Ibrahima Dione, atacante da seleção do Senegal, e se tornou mais um concorrente na lista de clubes interessados no jogador, uma das principais revelações da última Copa do Mundo Sub-17, disputada no Catar. O Barcelona segue se movimentando no mercado de talentos europeus em busca de reforçar sua defesa para o futuro e colocou o holandês Ruud Nijstad, zagueiro do Twente, entre seus principais alvos.",
+          "completo": "IMAGO / AgenciaLOF imago-sport-1074138625.jpg Eden Hazard, ex-astro de Chelsea e Real Madrid, reacendeu o debate sobre seu verdadeiro potencial e seu lugar entre as estrelas do futebol ao afirmar que, no auge de sua forma na Premier League, sentia estar no nível de Cristiano Ronaldo do ponto de vista puramente futebolístico. A passagem do espanhol Iñigo Martínez pelo Al-Nassr está perto do fim, depois que as notícias vindas da Arábia Saudita confirmaram que o zagueiro internacional não vai continuar no time após o término de seu contrato. Por quase duas décadas, o nome de Lionel Messi esteve ligado ao de seu eterno rival, Cristiano Ronaldo. Mas quase ninguém imaginava que os dois gigantes estariam ligados até no momento da aposentadoria da seleção: as cortinas se fecharam sobre as duas epopeias do futebol com uma pequena diferença de tempo, em 2026. O futuro do jovem marfinense Mohamed Kader Meïté no Al-Hilal, da Arábia Saudita, virou uma incógnita depois que o jogador entrou na mira de clubes ingleses que buscam reforçar o ataque na próxima janela de transferências de inverno, em meio a novidades sobre a posição do clube da capital quanto à possibilidade de abrir mão do atleta. O futuro de Alejandro Balde no Barcelona se aproxima de um momento decisivo, com sinais cada vez mais claros de sua saída na janela de transferências de inverno, depois de perder espaço sob o comando do técnico Hansi Flick. Frank Lampard falou sobre a complexidade de enfrentar o Chelsea como técnico do Coventry City. O ex-meio-campista admitiu que jogar contra seu antigo clube desperta fortes emoções. Os gramados da Saudi Pro League se transformaram, ao longo de 2026, em palco de uma série de feitos estatísticos excepcionais. A competição viu cair recordes que resistiam havia anos e novos nomes entrarem para a história, da disputa pelo trono de maior artilheiro de todos os tempos às marcas coletivas de Al-Nassr e Al-Hilal, passando pela explosão de gols vivida pelo campeonato. Uma enquete realizada pelo jornal madrilenho “AS”, com mais de 20 mil votos, mostrou que a maioria dos participantes está ao lado de José Mourinho nas queixas sobre as decisões da arbitragem e na crença de que existe uma “mão oculta” com o objetivo de prejudicar o Real Madrid. O Union Berlin pode ter um prejuízo de milhões: o clube estaria disposto a se desfazer de Josip Juranovic o mais rápido possível. Rafael Leao, do Galatasaray, processou o pai e um ex-assessor para cobrar dois milhões de euros. O Manchester United se prepara para intensificar a busca por reforços na janela de janeiro, e o atacante da seleção dos Estados Unidos Folarin Balogun desponta como um dos principais alvos da diretoria de Old Trafford. O ex-jogador do Arsenal é visto como uma peça ideal para o sistema de Mauricio Pochettino, que tenta mudar a situação do United. O Barcelona recebeu sinais preocupantes sobre o futuro de um de seus goleiros mais promissores, já que o empréstimo de Diego Kochen ao Lyngby Boldklub, da Dinamarca, começou a sair do roteiro esperado, com a queda em sua participação nos jogos. Eden Hazard, ex-astro de Chelsea e Real Madrid, garantiu que não era inferior a Cristiano Ronaldo, lenda de Portugal e do Real Madrid, do ponto de vista técnico durante sua melhor fase na Premier League. A experiência do turco Merih Demiral no Al-Ahli, da Arábia Saudita, foi além das quatro linhas. O zagueiro do Al-Ahli revelou situações do dia a dia que vive no reino e que refletem a generosidade que encontra entre os cidadãos árabes, a ponto de às vezes ter dificuldade para pagar pelo que compra, até mesmo quando se trata de uma xícara de café! Capitão do Barcelona, Raphinha traçou metas ambiciosas para 2027 após atingir sua melhor fase aos 30 anos. Em entrevista ao Mundo Deportivo, o atacante disse mirar mais de 30 gols na liga e rejeitou comparações com Lionel Messi. Luis de la Fuente, técnico da seleção espanhola, fez questão de enviar uma mensagem aos milhões de espanhóis que o apoiaram ao longo de 2026. O jornalista saudita Adnan Jastaniah fez uma revelação de peso ao afirmar que o Al-Ittihad recusou a contratação do argelino Riyad Mahrez, apesar de o jogador ter sido oferecido à diretoria do clube após deixar o Al-Ahli. A decisão levantou questionamentos sobre os bastidores da oportunidade perdida de contar com um dos maiores astros do futebol árabe. Em uma cena que reuniu os grandes rivais longe da disputa dentro de campo, Lamine Yamal, astro do Barcelona, e Yan Diomande, ponta do Real Madrid, roubaram a atenção durante a passagem por Dubai para curtir as férias de inverno. Antoine Semenyo não esperava se destacar pela ponta quando chegou ao Bournemouth para ser reserva de Dominic Solanke. Em entrevista ao The Inside Scoop, o atacante do Manchester City contou como Andoni Iraola transformou seu jogo, por que dribla melhor com o pé esquerdo e por que se mantém completamente afastado das redes sociais. O Palmeiras entrou na disputa pela contratação de Ibrahima Dione, atacante ",
+          "manchete": false
+        },
+        {
+          "n": 2,
+          "titulo": "Palmeiras disputa joia senegalesa com Barcelona e City; veja detalhes",
+          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPVVdTVVJmczdhZjlXM192WGZTa1dTVmpVTlhWa2pILUhKa0c5STQzVXl0V2hva2N0SjZaeFlTUXN1S2duU0VuQm9DMmhtZy1VcVJXVlNkTzJ5OVEzaS1OZWlIdnVxRWN4Ql9pVVVCR3JiWEJIQTZwWVhIU3lVS3FVNWRsb2xvc1JDTTg1SkRsSV9aRmg3YlpzQjBFcUd4LXFoM0p3a08tUjJlS2RpX0RxN1hicWlDZzlkZmVkbXpvWEZ4MGM?oc=5",
+          "dominio": "band.com.br",
+          "data": "2026-12-26",
+          "trecho": "Palmeiras disputa joia senegalesa com Barcelona e City; veja detalhes",
+          "completo": "",
+          "manchete": true
+        },
+        {
+          "n": 3,
+          "titulo": "Palmeiras disputa joia do Senegal com gigantes do futebol europeu",
+          "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxNSng0MnM4RS1CSHc1eEVINFl4R05HanVDbDQ0aHJzSzNpXzNXc2ZTaTlPdTlraDZXbnhYR2FnZFI5dVFiWGFydVJTVUxUZmltZ2s4RzlvbUpLcGJ4Qk1KM1pwbzBORllTSF9HLTlYcDFxbkxyYnVDTUN3Zl9kLUtLRmlfMEtsLUxrc1dFN0pqbFJsMjVCNVRUT2ZxbUpKbXpMclZXZ1FrVWh0eEhMME1IbWFEcVZKSG9QWkVXTDUtQ3AyU2N1VmtlVTFFT0ZBeWN2ekczZkFCQktBMy16ZlZIbWMzUC1wcXlGZVNjQUNCa0JfX1g4SUhmcVdOdw?oc=5",
+          "dominio": "terra.com.br",
+          "data": "2026-12-25",
+          "trecho": "Palmeiras disputa joia do Senegal com gigantes do futebol europeu",
+          "completo": "",
+          "manchete": true
+        },
+        {
+          "n": 4,
+          "titulo": "Palmeiras ameaça Barcelona na contratação de joia do Senegal; conheça Ibrahima Dione",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOTDBmLU51anhzblhxeERZWjQ1YzZFY1pzYlVJdjEwX3NKQWxxdFBQbWJuRmpoTWlfemlkYzVIVzVjdEtHMFhtNkhGQlFrTWk3bG1kRVpYMC10RmJRVl8yNi1zQU16SzJQZjkzUUhsZWQ3MU9qbllOUWVNdFNJVTlsclc3amdWUEZNcjNTRlE2UTZCVjlKd1Jha2NSdGtlOTNhcFBLc1NCeVo2emFSQ3d1YmVvTjI?oc=5",
+          "dominio": "365scores.com",
+          "data": "2026-12-25",
+          "trecho": "Palmeiras ameaça Barcelona na contratação de joia do Senegal; conheça Ibrahima Dione",
+          "completo": "",
+          "manchete": true
+        },
+        {
+          "n": 5,
+          "titulo": "Palmeiras desafia Barcelona e faz proposta por promessa africana cobiçada no mercado internacional",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNRXJod1FhdUlVVVVnOU1DU1JCeVJEdnlSTk04LWc0N0hQREE4dTVlSDgydjN6UF91czhINnU1aWtUdUFBRGQ1TUtidDFRNEdYTWpKZWx1ZGNzbGlxQzdZVnR3R014Z3pkN3owNVo3UTdsVUg0c2cya2FLYjdZVkJLV2VFS1I0dkF0dmZDazFTek1IRVRaV3ZpRzU1TXhmbGNYSnNhLTNUNA?oc=5",
+          "dominio": "trivela.com.br",
+          "data": "2026-12-25",
+          "trecho": "Palmeiras desafia Barcelona e faz proposta por promessa africana cobiçada no mercado internacional",
+          "completo": "",
+          "manchete": true
+        }
+      ],
+      "n": 1
+    },
+    {
+      "manchete": "HBO Max amplia aposta no futebol e terá Libertadores a partir de fevereiro",
+      "veiculo": "Howl.link",
+      "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE9oamNxUHZwXzRtaDFFMnBJR0hWOThyQmRzc3NUM1FIYTJhREM1WUZaVkFtc3lPRWkyYUNZ?oc=5",
+      "assunto": "HBO Max amplia aposta no futebol e tera transmissao da Libertadores",
+      "editoria": "copas",
+      "nota": 7,
+      "violencia": false,
+      "checagem": {
+        "afirmacoes": [
+          {
+            "texto": "A HBO Max transmitirá a Copa Libertadores no Brasil a partir de 2027.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2,
+              3
+            ],
+            "independentes": 3,
+            "oficial": false,
+            "veiculos": [
+              "abcdoabc.com.br",
+              "Poder360",
+              "Terra"
+            ],
+            "reconhecidos": 2
+          },
+          {
+            "texto": "O acordo garante a exibição de 41 partidas por temporada até 2030, incluindo fases preliminares, grupos, mata-mata e a final.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2,
+              3
+            ],
+            "independentes": 3,
+            "oficial": false,
+            "veiculos": [
+              "abcdoabc.com.br",
+              "Poder360",
+              "Terra"
+            ],
+            "reconhecidos": 2
+          },
+          {
+            "texto": "A transferência dos direitos para a HBO Max decorre da fusão entre Warner Bros. Discovery e Paramount.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              2,
+              3
+            ],
+            "independentes": 2,
+            "oficial": false,
+            "veiculos": [
+              "Poder360",
+              "Terra"
+            ],
+            "reconhecidos": 2
+          }
+        ],
+        "fato_central": "A HBO Max passará a transmitir 41 jogos da Copa Libertadores por temporada no Brasil a partir de 2027, devido à fusão entre Warner e Paramount.",
+        "ressalvas": "Nenhuma ressalva relevante.",
+        "lados": "",
+        "data_do_fato": "24/12/2026",
+        "veredito": "PASSA",
+        "motivo": "O fato central está amplamente confirmado por múltiplas fontes confiáveis de notícias do dia 24/12/2026.",
+        "ajustes": []
+      },
+      "fontes": [
+        {
+          "n": 1,
+          "titulo": "HBO Max transmitirá a Libertadores no Brasil a partir de 2027",
+          "url": "https://abcdoabc.com.br/hbo-max-transmitira-libertadores-2027",
+          "dominio": "abcdoabc.com.br",
+          "data": "Thu, 24 Dec 2026 14:04:45 GMT",
+          "trecho": "HBO Max transmitirá a Libertadores no Brasil a partir de 2027 Siga-nos pelo Google News Siga-nos pelo Google News HBO Max transmitirá a Libertadores no Brasil a partir de 2027 Crédito: Divulgação / CONMEBOL A HBO Max anunciou em São Paulo, na quarta-feira (23), que transmitirá a Libertadores no Brasil a partir de 2027. O acordo garante ao serviço de streaming a exibição ao vivo de 41 partidas por temporada do principal torneio de clubes da América do Sul, incluindo duelos exclusivos e a final da competição. [...] Com a entrada no campeonato organizado pela Conmebol, a empresa amplia sua oferta de futebol ao vivo para o público brasileiro. A grade divulgada cobre toda a temporada sul-americana, desde os confrontos iniciais até a definição do título. [...] Como será a cobertura da Libertadores no streaming O pacote confirmado inclui jogos das fases preliminares, da fase de grupos, das oita",
+          "completo": "HBO Max transmitirá a Libertadores no Brasil a partir de 2027 Plataforma de streaming garante jogos exclusivos de clubes brasileiros, decisão do torneio e lances quase em tempo real no país. - Publicado: 24/12/2026 11:04 - Alterado: 24/12/2026 11:05 - Autor: Thiago Antunes Siga-nos pelo Google News Siga-nos pelo Google News HBO Max transmitirá a Libertadores no Brasil a partir de 2027 Crédito: Divulgação / CONMEBOL A HBO Max anunciou em São Paulo , na quarta-feira (23), que transmitirá a Libertadores no Brasil a partir de 2027 . O acordo garante ao serviço de streaming a exibição ao vivo de 41 partidas por temporada do principal torneio de clubes da América do Sul , incluindo duelos exclusivos e a final da competição. Com a entrada no campeonato organizado pela Conmebol , a empresa amplia sua oferta de futebol ao vivo para o público brasileiro. A grade divulgada cobre toda a temporada sul-americana, desde os confrontos iniciais até a definição do título. Como será a cobertura da Libertadores no streaming O pacote confirmado inclui jogos das fases preliminares, da fase de grupos, das oitavas de final, das quartas de final e das semifinais. Parte dessas partidas contará com exibição exclusiva na plataforma, reunindo confrontos de grandes clubes brasileiros. A decisão da Libertadores também integra o contrato de transmissão. Os assinantes poderão assistir à final ao vivo diretamente pelo streaming, consolidando o torneio continental na programação esportiva do serviço. Melhores lances quase em tempo real A operação não se limitará à exibição das partidas na íntegra. A plataforma oferecerá highlights near-live de todos os jogos do campeonato, disponibilizando gols e lances decisivos poucos minutos depois de acontecerem em campo. Esse formato permite que torcedores acompanhem jogadas importantes de confrontos simultâneos sem depender do encerramento das partidas. Recursos interativos e dispositivos compatíveis Para assistir à Libertadores, o público poderá utilizar o aplicativo em Smart TVs, celulares, tablets, computadores e outros dispositivos compatíveis. O serviço reunirá quatro ferramentas voltadas ao acompanhamento de rodadas com múltiplos jogos: - Mosaico: permite assistir a várias partidas simultaneamente na mesma tela. - Melhores Momentos: libera acesso rápido a gols e jogadas de destaque em tempo real. - Resumo rápido: reúne em segundos os lances determinantes de uma partida em andamento. - Alertas: envia notificações em tempo real sobre confrontos disputados no mesmo horário. Com o início das transmissões previsto para 2027 , os torcedores no país passam a contar com mais uma opção digital para acompanhar a Libertadores desde as etapas classificatórias até a grande final. Veja mais Richarlison deixa o Tottenham e fecha com o Trabzonspor Proposta do Palmeiras é a menor entre as 4 recebidas pelo Botafogo por Danilo Especial Oferecimento: Oferecimento Diadema completa 67 anos com shows, história e planos Eventos Teatro Itália estreia nova versão de Três Homens Baixos Teatro Multiplan recebe espetáculo infantil em janeiro",
+          "manchete": false
+        },
+        {
+          "n": 2,
+          "titulo": "HBO Max exibirá 41 jogos da Libertadores por temporada até 2030",
+          "url": "https://poder360.com.br/poder-sportsmkt/hbo-max-exibira-41-jogos-da-libertadores-por-temporada-ate-2030",
+          "dominio": "poder360.com.br",
+          "data": "Thu, 24 Dec 2026 14:16:32 GMT",
+          "trecho": "HBO Max exibirá 41 jogos da Libertadores por temporada até 2030 Plataforma terá transmissões exclusivas a partir de 2027, com equipe da TNT Sports; contrato terá duração de 4 anos A Libertadores integra a programação da Paramount+ no Brasil desde 2023. Em outubro de 2026, a plataforma havia renovado os direitos da competição até 2030, com um pacote de 41 partidas por temporada. Com a aquisição da Warner Bros. Discovery pela Paramount, os jogos previstos no acordo também serão disponibilizados na HBO Max. Segundo comunicado divulgado pela HBO Max, as transmissões estarão disponíveis para os assinantes de todos os planos da plataforma no Brasil, sem cobrança adicional. [...] Além das transmissões ao vivo, a plataforma oferecerá melhores momentos de todos os jogos da competição, com gols e principais jogadas disponíveis minutos depois de acontecerem. O serviço também terá recursos para acom",
+          "completo": "HBO Max exibirá 41 jogos da Libertadores por temporada até 2030 Plataforma terá transmissões exclusivas a partir de 2027, com equipe da TNT Sports; contrato terá duração de 4 anos A Libertadores integra a programação da Paramount+ no Brasil desde 2023. Em outubro de 2026, a plataforma havia renovado os direitos da competição até 2030, com um pacote de 41 partidas por temporada. Com a aquisição da Warner Bros. Discovery pela Paramount, os jogos previstos no acordo também serão disponibilizados na HBO Max. Segundo comunicado divulgado pela HBO Max, as transmissões estarão disponíveis para os assinantes de todos os planos da plataforma no Brasil, sem cobrança adicional. O pacote inclui partidas de todas as etapas do torneio, desde as fases preliminares até a decisão, além de jogos exclusivos com clubes brasileiros. A distribuição dos direitos de transmissão da Libertadores no Brasil também contempla a TV Globo , o SporTV, a ge TV , a ESPN e o Disney+ . Além das transmissões ao vivo, a plataforma oferecerá melhores momentos de todos os jogos da competição, com gols e principais jogadas disponíveis minutos depois de acontecerem. O serviço também terá recursos para acompanhar partidas simultâneas, como mosaico de transmissões, alertas em tempo real e resumos rápidos dos confrontos. Segundo a HBO Max, as transmissões da Libertadores na plataforma começarão em 3 de fevereiro de 2027. A TNT Sports também anunciou que transmitirá a estreia do Santos na competição, contra o Everton, do Chile, em 16 de fevereiro de 2027, às 21h30 (horário de Brasília). O confronto será disputado no Estádio Sausalito, em Viña del Mar, conforme o calendário oficial da Conmebol. A HBO Max já transmite partidas da Liga dos Campeões da Europa e do Campeonato Paulista. FUSÃO ENTRE WARNER E PARAMOUNT A mudança faz parte da reorganização empresarial decorrente da aquisição da Warner Bros. Discovery pela Paramount Skydance, concluída em 6 de outubro de 2026. A companhia resultante do negócio passou a se chamar Skydance. O negócio, avaliado em cerca de US$ 110 bilhões, reuniu sob o mesmo controle empresarial os serviços de streaming Paramount+ e HBO Max, além de canais como CBS , CNN e MTV . O anúncio da nova identidade corporativa foi feito em outubro pelo presidente-executivo da companhia, David Ellison. O grupo informou que pretende unificar gradualmente seus serviços de streaming em uma única plataforma.",
+          "manchete": false
+        },
+        {
+          "n": 3,
+          "titulo": "Libertadores terá nova casa no streaming no Brasil a partir de 2027",
+          "url": "https://www.terra.com.br/esportes/futebol/libertadores/libertadores-tera-nova-casa-no-streaming-no-brasil-a-partir-de-2027,3d8d084c2812fd0bede92b4822e66b5477dwuiru.html",
+          "dominio": "terra.com.br",
+          "data": "Thu, 24 Dec 2026 12:56:57 GMT",
+          "trecho": "Libertadores terá nova casa no streaming no Brasil a partir de 2027 A partir de 2027, a HBO Max transmitirá a Conmebol Libertadores no Brasil, assumindo os 41 jogos da competição que pertenciam à Paramount+. A mudança decorre da fusão corporativa entre Warner e Paramount, que centralizou os eventos esportivos na plataforma. Com a cobertura liderada pela equipe da TNT Sports, a novidade fortalece o catálogo do streaming, que já conta com a Champions League e o Paulistão, simplificando o acesso do torcedor ao reunir os torneios em uma única assinatura. [...] O streaming esportivo no Brasil ganhará uma mudança de peso no próximo ciclo da principal competição de clubes do continente. Conforme comunicado divulgado oficialmente, a HBO Max passará a exibir a Conmebol Libertadores a partir de 2027, assumindo o catálogo que anteriormente pertencia à Paramount+. [...] Pelo desenho definido para o ",
+          "completo": "Libertadores terá nova casa no streaming no Brasil a partir de 2027 Libertadores terá nova casa no streaming no Brasil a partir de 2027; entenda como a fusão entre Warner e Paramount transferiu os 41 jogos para a HBO Max Resumo A partir de 2027, a HBO Max transmitirá a Conmebol Libertadores no Brasil, assumindo os 41 jogos da competição que pertenciam à Paramount+. A mudança decorre da fusão corporativa entre Warner e Paramount, que centralizou os eventos esportivos na plataforma. Com a cobertura liderada pela equipe da TNT Sports, a novidade fortalece o catálogo do streaming, que já conta com a Champions League e o Paulistão, simplificando o acesso do torcedor ao reunir os torneios em uma única assinatura. O streaming esportivo no Brasil ganhará uma mudança de peso no próximo ciclo da principal competição de clubes do continente. Conforme comunicado divulgado oficialmente, a HBO Max passará a exibir a Conmebol Libertadores a partir de 2027, assumindo o catálogo que anteriormente pertencia à Paramount+ . A transferência dos direitos de transmissão ocorre como reflexo direto da fusão empresarial envolvendo Warner e Paramount. Reunidas agora na mesma estrutura corporativa, as companhias optaram por centralizar o futebol ao vivo na plataforma que já detém os principais ativos esportivos do grupo no país. Pelo desenho definido para o torneio, todos os 41 jogos que faziam parte do contrato da Paramount+ migrarão integralmente para a grade da HBO Max. Dessa forma, assinantes acompanharão desde as fases preliminares até os duelos decisivos, incluindo a grande final. A incorporação da Libertadores fortalece de maneira expressiva o portfólio da marca no território brasileiro, que passa a reunir o principal campeonato sul-americano ao lado de propriedades já consolidadas, como a Champions League e o Paulistão. O movimento também consolida o papel da equipe da TNT Sports na condução das coberturas ao vivo. Nos bastidores do mercado de mídia, a unificação simplifica o acesso para o torcedor, que não precisará mais dividir assinaturas entre serviços do mesmo grupo para acompanhar o torneio. Próximos meses devem trazer detalhes operacionais sobre a equipe de transmissão, recursos interativos e eventual integração com outras competições continentais. Esporte News Mundo",
+          "manchete": false
+        },
+        {
+          "n": 4,
+          "titulo": "Em crise, time de Pelé encerra atividades no futebol",
+          "url": "https://atarde.com.br/esportes/em-crise-time-de-pele-encerra-atividades-no-futebol-1413713",
+          "dominio": "atarde.com.br",
+          "data": "Thu, 24 Dec 2026 12:52:42 GMT",
+          "trecho": "Em crise, time de Pelé encerra atividades no futebol Clube histórico não disputará a temporada de 2027 após atrasos salariais e falta de investimentos Leia Também: TRAGÉDIA Raio mata seis pessoas durante partida de futebol Raio mata seis pessoas durante partida de futebol imagem NOVIDADES Libertadores terá nova casa no streaming; veja onde assistir em 2027 Libertadores terá nova casa no streaming; veja onde assistir em 2027 imagem",
+          "completo": "",
+          "manchete": false
+        }
+      ],
+      "n": 4
+    },
+    {
+      "manchete": "Liverpool e Manchester City fecham o Boxing Day com dois testes fora de casa",
+      "veiculo": "brasileirao.com.br",
+      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNZHY5YzBsQTRiakI5dHJST1FzdVpvZW5tUlhJYUkxVDJaNzZTRklBcHp6WVNUMWZQNXlWenBtelZtMEF6dEFWRUtVNDRJVlJoU1hJbXltcVU4ZHpmUFZRbGFtWGpfSDE5alVyTjl4cDhGRERuTGxlMmhJbjBrbDhpN1pR?oc=5",
+      "assunto": "Liverpool e Manchester City disputam rodada do Boxing Day",
+      "editoria": "futebol internacional",
+      "nota": 8,
+      "violencia": false,
+      "checagem": {
+        "afirmacoes": [
+          {
+            "texto": "Liverpool e Manchester City disputam jogos fora de casa na rodada do Boxing Day da Premier League em 26 de dezembro de 2026.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              4
+            ],
+            "independentes": 2,
+            "oficial": false,
+            "veiculos": [
+              "otempo.com.br",
+              "brasileirao.com.br"
+            ],
+            "reconhecidos": 1
+          },
+          {
+            "texto": "O Manchester City enfrenta o Newcastle fora de casa no St. James' Park.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              3
+            ],
+            "independentes": 2,
+            "oficial": false,
+            "veiculos": [
+              "otempo.com.br",
+              "sofascore.com"
+            ],
+            "reconhecidos": 1
+          },
+          {
+            "texto": "O Liverpool visita o Hull City no MKM Stadium.",
+            "status": "FONTE ÚNICA",
+            "fontes": [
+              1
+            ],
+            "independentes": 1,
+            "oficial": false,
+            "veiculos": [
+              "otempo.com.br"
+            ],
+            "reconhecidos": 1
+          }
+        ],
+        "fato_central": "Liverpool e Manchester City disputam partidas fora de casa na programação de jogos do Boxing Day da Premier League em 26 de dezembro de 2026.",
+        "ressalvas": "Nenhuma ressalva relevante.",
+        "lados": "",
+        "data_do_fato": "26/12/2026",
+        "veredito": "PASSA",
+        "motivo": "O fato central está amplamente confirmado pelas matérias encontradas e refere-se à data atual informada.",
+        "ajustes": [
+          "rebaixei \"O Liverpool visita o Hull City no MKM Stadium.…\" (só 1 veículo independente, sem fonte oficial)"
+        ]
+      },
+      "fontes": [
+        {
+          "n": 1,
+          "titulo": "Boxing Day 2026 na Premier League: veja jogos, horários",
+          "url": "https://www.otempo.com.br/sports/futebol-internacional/2026/12/24/boxing-day-2026-na-premier-league-veja-jogos-horarios-e-destaques-da-rodada",
+          "dominio": "otempo.com.br",
+          "data": "Thu, 24 Dec 2026 15:00:55 GMT",
+          "trecho": "O principal confronto do dia é entre Newcastle e Manchester City, às 17h (horário de Brasília), no St. James' Park. Vice-líder do Campeonato Inglês, a equipe comandada por Pep Guardiola enfrenta o oitavo colocado de olho na disputa com o Arsenal pela liderança da competição. Seguir no Google Outros dois gigantes do futebol inglês também entram em campo no Boxing Day. O Tottenham recebe o Bournemouth, às 12h, em Londres, enquanto o Liverpool visita o Hull City, às 14h30, no MKM Stadium. [...] Boxing Day 2026: confira os jogos e onde assistir ao vivo Sábado, 26 de dezembro - 12h – Tottenham x Bournemouth: Tottenham Hotspur Stadium – Onde assistir: Disney+; - 12h – Fulham x Brighton: Craven Cottage – Onde assistir: ESPN e Disney+; - 14h30 – Hull City x Liverpool: MKM Stadium – Onde assistir: ESPN e Disney+; 17h – Newcastle x Manchester City: St. James' Park –Onde assistir: ESPN e Disney+.",
+          "completo": "Enquanto boa parte do futebol europeu faz uma pausa para as festas de fim de ano, na Inglaterra, a tradição é outra. Neste sábado (26/12), um dia após o Natal, a Premier League tem uma programação especial de jogos em celebração ao Boxing Day , feriado britânico que, há mais de um século, faz parte da cultura do futebol inglês. Em 2026, sete partidas movimentam a competição, com transmissões ao vivo pela ESPN e pelo Disney+ . O principal confronto do dia é entre Newcastle e Manchester City, às 17h (horário de Brasília), no St. James' Park. Vice-líder do Campeonato Inglês, a equipe comandada por Pep Guardiola enfrenta o oitavo colocado de olho na disputa com o Arsenal pela liderança da competição. Seguir no Google Outros dois gigantes do futebol inglês também entram em campo no Boxing Day. O Tottenham recebe o Bournemouth, às 12h, em Londres, enquanto o Liverpool visita o Hull City, às 14h30, no MKM Stadium. + Leia mais noticias de Futebol Internacional O que é o Boxing Day e como surgiu a tradição no futebol inglês? Celebrado em 26 de dezembro, o Boxing Day é um feriado tradicional do Reino Unido e de outros países que possuem vínculos históricos com a Coroa britânica. Uma das explicações para a origem do nome está no antigo costume de distribuir caixas com presentes, alimentos e dinheiro a trabalhadores e pessoas necessitadas no dia seguinte ao Natal. Com o passar dos anos, a data também ficou associada às liquidações do comércio, às reuniões familiares e aos eventos esportivos, especialmente ao futebol. A relação do Boxing Day com o futebol inglês remonta a 1860, quando Sheffield FC e Hallam FC, dois dos clubes mais antigos do mundo, se enfrentaram no dia 26 de dezembro. Na ocasião, o Sheffield venceu por 2 a 0. O duelo aconteceu 11 anos antes da oficialização do feriado bancário na Inglaterra. Desde então, assistir a uma partida de futebol no dia seguinte ao Natal se tornou uma tradição entre os torcedores ingleses. Uma das edições mais emblemáticas aconteceu em 1963, quando os dez jogos da primeira divisão do Campeonato Inglês registraram 66 gols. Boxing Day 2026: confira os jogos e onde assistir ao vivo Sábado, 26 de dezembro - 9h30 – Aston Villa x Leeds: Villa Park – Onde assistir: ESPN e Disney+; - 12h – Ipswich Town x Brentford: Portman Road – Onde assistir: ESPN 4 e Disney+; - 12h – Everton x Sunderland: Hill Dickinson Stadium – Onde assistir: Disney+ e YouTube da ESPN Brasil; - 12h – Tottenham x Bournemouth: Tottenham Hotspur Stadium – Onde assistir: Disney+; - 12h – Fulham x Brighton: Craven Cottage – Onde assistir: ESPN e Disney+; - 14h30 – Hull City x Liverpool: MKM Stadium – Onde assistir: ESPN e Disney+; 17h – Newcastle x Manchester City: St. James' Park – Onde assistir: ESPN e Disney+. Confira os demais jogos da rodada da Premier League Domingo, 27 de dezembro - 11h – Coventry City x Chelsea: ESPN e Disney+; - 13h30 – Manchester United x Nottingham Forest: ESPN e Disney+; - 16h – Crystal Palace x Arsenal: CazéTV e Disney+. \\ Todos os horários são de Brasília.",
+          "manchete": false
+        },
+        {
+          "n": 2,
+          "titulo": "Boxing Day de 1963: 10 jogos, 66 gols e média de 6,6 por partida na primeira divisão inglesa",
+          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBtZG00VlBrdElPV3MxdXJUalIzSS1BM1Y4My1VSUxIbTdPUTR4bExlZlVUdko4NWZqenlMc0RfTnZTTDJSeUk4a3k2VGtfZnc?oc=5",
+          "dominio": "m.dongqiudi.com",
+          "data": "2026-12-26",
+          "trecho": "Boxing Day de 1963: 10 jogos, 66 gols e média de 6,6 por partida na primeira divisão inglesa",
+          "completo": "",
+          "manchete": true
+        },
+        {
+          "n": 3,
+          "titulo": "Loucura Festiva na Premier League: Arsenal seis pontos à frente, City enfrenta teste em St. James’ Park e Manchester United luta pela sobrevivência",
+          "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxQTmFwZGdxakNQcU1CbFg5dTB3UDBYbjJmdDE1WTluT1NXaWY0cFBld0drT2RhTGRoeXhWRndUdFNQZEFaREZGSUNQQXl3NU9XWUxlX2FVQk1Od0JNUmpYb0l2UWJWc1Z3QmxmaXIxYnMtdkRQTkFPWjludEtfTGRONkN6UmdHM0N2czBqdkpCeW51OVhBUjhZVzVpdnVlRXd4UkU1RHdjbkFqMFV0Y1RtOUItOHJlb193Mk82dmJMSks1QTI3cUtHVUZ2TFBWd2FUZFdCdU52M1QteDU3OWlSWGZzcm9KdDBfY1JqQTA4LVFVem11RVh4cGdQd0doM1ZTRXBTYkZuVVk?oc=5",
+          "dominio": "sofascore.com",
+          "data": "2026-12-25",
+          "trecho": "Loucura Festiva na Premier League: Arsenal seis pontos à frente, City enfrenta teste em St. James’ Park e Manchester United luta pela sobrevivência",
+          "completo": "",
+          "manchete": true
+        },
+        {
+          "n": 4,
+          "titulo": "Liverpool e Manchester City fecham o Boxing Day com dois testes fora de casa",
+          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNZHY5YzBsQTRiakI5dHJST1FzdVpvZW5tUlhJYUkxVDJaNzZTRklBcHp6WVNUMWZQNXlWenBtelZtMEF6dEFWRUtVNDRJVlJoU1hJbXltcVU4ZHpmUFZRbGFtWGpfSDE5alVyTjl4cDhGRERuTGxlMmhJbjBrbDhpN1pR?oc=5",
+          "dominio": "brasileirao.com.br",
+          "data": "2026-12-26",
+          "trecho": "Liverpool e Manchester City fecham o Boxing Day com dois testes fora de casa",
+          "completo": "",
+          "manchete": true
+        }
+      ],
+      "n": 2
+    }
+  ],
+  "noticias_fora": [],
+  "roteiro": {
+    "gancho_fala": "A Fifa retirou seis punições do Corinthians.",
+    "gancho_tela": "Punições retiradas",
+    "cenas": [
+      {
+        "noticia": 3,
+        "fala": "A Fifa retirou seis transfer bans do Corinthians que ameaçavam o clube com a perda de pontos no Brasileirão. O clube ainda tem dois impedimentos ativos.",
+        "tela": "Fifa retira punições do Corinthians",
+        "editoria": "arbitragem",
+        "destaque": "6 punições",
+        "imagens": [
+          "soccer referee whistle",
+          "stadium floodlights night"
+        ],
+        "imagem_ia": "A football referee holding a yellow card in a stadium under floodlights, realistic and blurred background.",
+        "contexto": "retiradas pela Fifa nesta semana",
+        "imagem_prompt": "soccer referee whistle",
+        "modelo": ""
+      },
+      {
+        "noticia": 1,
+        "fala": "No mercado da bola, o Palmeiras entrou na disputa pela contratação da promessa senegalesa Ibrahima Dione. O atacante também entrou na mira de clubes como Barcelona e Manchester City.",
+        "tela": "Palmeiras na briga por Ibrahima Dione",
+        "editoria": "mercado da bola",
+        "destaque": "Joia senegalesa",
+        "imagens": [
+          "soccer striker shooting ball",
+          "soccer ball net goal"
+        ],
+        "imagem_ia": "A football player running on a green grass field with a stadium in the background, cinematic lighting.",
+        "imagem_prompt": "soccer striker shooting ball",
+        "contexto": "",
+        "modelo": ""
+      },
+      {
+        "noticia": 4,
+        "fala": "Na Libertadores, a HBO Max vai transmitir quarenta e uma partidas por temporada a partir de dois mil e vinte e sete, após fusão entre Warner e Paramount.",
+        "tela": "HBO Max na Copa Libertadores",
+        "editoria": "copas",
+        "destaque": "41 jogos",
+        "imagens": [
+          "stadium crowd night",
+          "soccer ball on grass"
+        ],
+        "imagem_ia": "A modern football stadium illuminated at night with empty stands, professional sports broadcast setting.",
+        "imagem_prompt": "stadium crowd night",
+        "contexto": "",
+        "modelo": ""
+      },
+      {
+        "noticia": 2,
+        "fala": "Lá na Inglaterra, Liverpool e Manchester City entram em campo fora de casa na rodada do Boxing Day da Premier League.",
+        "tela": "Boxing Day na Premier League",
+        "editoria": "futebol internacional",
+        "destaque": "Fora de casa",
+        "imagens": [
+          "stadium winter match",
+          "soccer players running"
+        ],
+        "imagem_ia": "A professional football match during a cold evening in England, players blurred on the pitch.",
+        "imagem_prompt": "stadium winter match",
+        "contexto": "",
+        "modelo": ""
+      }
+    ],
+    "titulo": "Corinthians, Palmeiras e mais notícias do dia | VARzeiro",
+    "descricao": "Fifa retira punições do Corinthians, Palmeiras na briga por promessa e novidades no futebol.",
+    "pergunta": "Qual jogo você vai assistir hoje? 👇",
+    "hashtags": [
+      "futebol",
+      "corinthians",
+      "palmeiras",
+      "brasileirao"
+    ],
+    "cartao_avisos": [],
+    "fechamento_fala": "Esse foi o giro da bola do VARzeiro. Amanhã tem mais: segue o canal.",
+    "fechamento_tela": "Amanhã tem *mais*",
+    "serie": "Giro da bola"
+  },
+  "duracao_estimada": 52,
+  "alertas": [],
+  "historico": [
+    {
+      "ts": "2026-12-26T13:37:14.554Z",
+      "acao": "criada"
+    },
+    {
+      "ts": "2026-12-26T13:41:08.059Z",
+      "acao": "revisor: aprovar"
+    },
+    {
+      "ts": "2026-12-26T13:41:10.254Z",
+      "acao": "aprovada"
+    },
+    {
+      "ts": "2026-12-26T13:41:10.255Z",
+      "acao": "aprovada pelo agente revisor"
+    }
+  ],
+  "descartes_edicao": 0,
+  "revisor": {
+    "modo": "sozinho",
+    "problemas": [],
+    "decisao": "aprovar",
+    "motivos": [],
+    "avisos": [],
+    "tentativas": 0,
+    "passos": [
+      "aprovar"
+    ],
+    "em": "2026-12-26T13:41:08.059Z"
+  },
+  "telegram_msg": 265,
+  "mensagens": [
+    264,
+    265
+  ],
+  "aprovada_em": "2026-12-26T13:41:10.254Z",
+  "producao_pedida": "2026-12-26T13:41:10.254Z"
+}
