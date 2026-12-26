@@ -1,7 +1,7 @@
 {
   "id": "V261226-1",
   "criada_em": "2026-12-26T13:37:14.554Z",
-  "status": "aprovada",
+  "status": "video_aprovado",
   "categoria": "giro",
   "edicao": {
     "nome": "dia",
@@ -550,6 +550,18 @@
     {
       "ts": "2026-12-26T13:41:10.255Z",
       "acao": "aprovada pelo agente revisor"
+    },
+    {
+      "ts": "2026-12-26T13:48:38.398Z",
+      "acao": "vídeo produzido"
+    },
+    {
+      "ts": "2026-12-26T13:48:38.401Z",
+      "acao": "vídeo aprovado"
+    },
+    {
+      "ts": "2026-12-26T13:48:38.402Z",
+      "acao": "vídeo aprovado pelo agente revisor"
     }
   ],
   "descartes_edicao": 0,
@@ -568,8 +580,81 @@
   "telegram_msg": 265,
   "mensagens": [
     264,
-    265
+    265,
+    267
   ],
   "aprovada_em": "2026-12-26T13:41:10.254Z",
-  "producao_pedida": "2026-12-26T13:41:10.254Z"
+  "producao_pedida": "2026-12-26T13:41:10.254Z",
+  "estilo": "papel3d",
+  "video": {
+    "produzido_em": "2026-12-26T13:48:38.398Z",
+    "duracao": 45.333333,
+    "tamanho_mb": 6.8,
+    "file_id": "BAACAgEAAxkDAAIBC2svxbXbV6LGVnbMlarCHk3AToYdAAJzDwACfP55RQjfkTCZCBx6PQQ",
+    "telegram_msg": 267,
+    "prompts": [
+      "soccer striker shooting ball",
+      "stadium crowd night",
+      "soccer ball on grass",
+      "stadium winter match"
+    ],
+    "minutos_producao": 6.5,
+    "voz": "Gemini (Puck)",
+    "trilha": {
+      "arquivo": "propria-pulso.mp3",
+      "id": "propria-pulso",
+      "titulo": "Pulso — eletrônico, baixo pulsando, bumbo reto (110 bpm)",
+      "autor": "Robô Jararaca (ferramentas/compor.py)",
+      "licenca": "própria",
+      "fonte": "composta por código, sem amostras de terceiros; copiada do Jararaca (mesmo dono)",
+      "adicionada_em": "2026-11-24T00:00:00.000Z"
+    },
+    "problemas": [],
+    "avisos_fabrica": [
+      "começa com a tela preta",
+      "termina com a tela preta",
+      "imagem parada por 6,0 s (a partir de 4,5 s)",
+      "imagem parada por 10,3 s (a partir de 13,3 s)"
+    ],
+    "versao": 1,
+    "imagens": [
+      [],
+      [],
+      [
+        {
+          "id": "pixabayv:103462",
+          "banco": "video",
+          "credito": "Pixabay / ahrr_791",
+          "ia": false,
+          "video": true,
+          "do_acervo": false
+        },
+        {
+          "id": "openverse:a5cd960a-2a4c-4aec-bf50-3f70bb97c508",
+          "banco": "openverse",
+          "credito": "shawnzrossi / CC BY 2.0",
+          "ia": false,
+          "video": false,
+          "do_acervo": false
+        }
+      ],
+      [
+        {
+          "id": "pixabayv:239964",
+          "banco": "video",
+          "credito": "Pixabay / Valentin_Aleksandrov",
+          "ia": false,
+          "video": true,
+          "do_acervo": false
+        }
+      ]
+    ],
+    "creditos": [
+      "Pixabay / ahrr_791 (imagem adaptada)",
+      "shawnzrossi / CC BY 2.0 (imagem adaptada)",
+      "Pixabay / Valentin_Aleksandrov (imagem adaptada)"
+    ],
+    "aprovado_em": "2026-12-26T13:48:38.401Z"
+  },
+  "revisor_agendar": "2026-12-26T13:48:38.402Z"
 }
