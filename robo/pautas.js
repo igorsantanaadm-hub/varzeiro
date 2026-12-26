@@ -128,6 +128,7 @@ async function triagem(cfg, candidatos, usados) {
     id: { type: 'INTEGER' }, nota: { type: 'INTEGER' }, assunto: { type: 'STRING' }, editoria: { type: 'STRING', enum: cfg.editorias },
     violencia: { type: 'BOOLEAN' },
   }, required: ['id', 'nota', 'assunto', 'editoria', 'violencia'] } } }, required: ['itens'] };
+  const rendeu = require('fabrica/robos/aprender').licoesDoRobo(c, 'tema', { ativo: cfg.aprender !== false });   // o que o público mais viu: só desempata
   const notas = new Map();
   const LOTE = 60;
   let lotes = 0, falhas = 0;
@@ -135,6 +136,7 @@ async function triagem(cfg, candidatos, usados) {
     const parte = candidatos.slice(i, i + LOTE); lotes++;
     const pedido = 'EDITORIAS: ' + cfg.editorias.join(', ') +
       (usados.length ? '\n\nASSUNTOS JÁ USADOS NOS ÚLTIMOS GIROS:\n' + usados.slice(-40).map(u => '- ' + u.slice(0, 140)).join('\n') : '') +
+      rendeu +
       '\n\nMANCHETES:\n' + parte.map(x => '[' + x.id + '] (' + x.veiculo + ') ' + x.titulo).join('\n');
     try {
       const resp = await s.gemini(cfg, P.TRIAGEM, pedido, schema, 0.2, 'Triagem ' + lotes);
@@ -242,7 +244,7 @@ async function escrever(cfg, noticias, edicao, extra) {
     (edsCartao.length ? '\n\nCARTÃO (tela sem foto, com o destaque grande): editorias ' + edsCartao.join(', ') +
       '. Nessas cenas, destaque e contexto são obrigatórios.' : '') +
     (cfg.modelos !== false ? '\n\nMODELOS DE CARTÃO: ' + M.LISTA_PARA_IA + '; foto (nenhum serve).' +
-      '\nLIGAS (campo liga): ' + ((cfg.placar || {}).ligas || []).map(l => l.nome).join(', ') + '.' : '') + (extra ? '\n\n' + extra : '');
+      '\nLIGAS (campo liga): ' + ((cfg.placar || {}).ligas || []).map(l => l.nome).join(', ') + '.' : '') + require('fabrica/robos/aprender').licoesDoRobo(c, 'abertura', { ativo: cfg.aprender !== false }) + (extra ? '\n\n' + extra : '');
   const nmax = Math.min(noticias.length, cfg.noticias_por_giro || 5);
   const sistema = P.ROTEIRO.replace('{MIN}', cfg.duracao_min_seg || 30).replace('{MAX}', cfg.duracao_max_seg || 75)
     .replace('{NMIN}', Math.min(cfg.noticias_minimo || 3, nmax)).replace('{NMAX}', nmax);

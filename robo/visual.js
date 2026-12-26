@@ -327,7 +327,14 @@ const CSS_CHEIA = `
 .data{z-index:2}
 `;
 
-const CSS_ANIM = `
+// 25/12/2026: notícia sem foto vira só texto e a tela ficava PARADA (até 15 s). Uma luz larga e suave atravessa o fundo
+// o tempo todo, atrás de tudo: nenhuma tela fica congelada e o texto continua fácil de ler.
+const CSS_LUZ = `.luz{position:absolute;left:-400px;top:-100px;width:1100px;height:1500px;border-radius:50%;will-change:transform;
+  background:radial-gradient(closest-side,rgba(255,255,255,.17),rgba(255,255,255,0))}`;
+// a mesma função vai colada dentro das páginas (seg = segundo do vídeo)
+const LUZ_JS = `function luz(seg){ const a=seg*.55; for(const l of document.querySelectorAll('.luz')) l.style.transform='translate('+(400+420*Math.sin(a)).toFixed(1)+'px,'+(250+300*Math.cos(a*.8)).toFixed(1)+'px)'; }`;
+
+const CSS_ANIM = CSS_LUZ + `
 .w{display:inline-block;will-change:transform,opacity;opacity:0}
 .foto .fx{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;will-change:transform,opacity}
 .foto .credito{z-index:2}
@@ -378,25 +385,28 @@ function videos(t){
     const alvo=Math.min((f.desde||0)+Math.max(0,t-f.inicio),Math.max(0,vd.duration-.1)); if(Math.abs(vd.currentTime-alvo)<.001) return null;
     return new Promise(ok=>{ const fim=()=>{vd.removeEventListener('seeked',fim);ok();}; vd.addEventListener('seeked',fim); setTimeout(fim,1500); vd.currentTime=alvo; }); }));
 }
+${LUZ_JS}
 window.setT=function(t){
+  luz(C.inicio+t);
   if(C.parado) t=99;
   if(C.tipo==='fechamento'){
     const lg=$('.logo'); if(lg){const p=easeBack(t/.5); lg.style.transform='scale('+(.7+.3*p)+')'; lg.style.opacity=clamp(t/.25);}
     $$('.w').forEach((w,i)=>entra(w,.25+i*.06,t,36)); entra($('#sub'),.6,t,30); legenda(t); return;
   }
-  entra($('.etiqueta'),0,t,0,.3,-60);
-  $$('.w').forEach((w,i)=>entra(w,.08+i*.045,t,36,.32));
-  const ft=$('.foto'); if(ft){ft.style.opacity=easeOut((t+.15)/.3);}
+  const pronta=C.tipo==='gancho', te=pronta?t+5:t;   // abertura PRONTA no quadro 0 (é a capa nas redes): as entradas usam o relógio adiantado
+  entra($('.etiqueta'),0,te,0,.3,-60);
+  $$('.w').forEach((w,i)=>entra(w,.08+i*.045,te,36,.32));
+  const ft=$('.foto'); if(ft){ft.style.opacity=easeOut((te+.15)/.3);}
   fotos(t);
-  const dt=$('.destaque'); if(dt&&C.destaque){ const t0=C.tipo==='gancho'?.6:.45; const p=easeBack((t-t0)/.35);
-    dt.style.opacity=clamp((t-t0)/.12); dt.style.transform='scale('+(.6+.4*p)+') rotate('+((1-clamp((t-t0)/.35))*-4)+'deg)';
-    dt.textContent=contagem(C.destaque,(t-t0)/.9); }
-  const fo=$('#fonte'); if(fo) fo.style.opacity=clamp((t-.6)/.3);
-  const ic=$('.icone'); if(ic){ const p=easeBack((t-.1)/.4); ic.style.opacity=clamp((t-.1)/.2)*.92; ic.style.transform='scale('+(.5+.5*p)+')'; }
-  entra($('#ctx'),.9,t,30);
+  const dt=$('.destaque'); if(dt&&C.destaque){ const t0=C.tipo==='gancho'?.6:.45; const p=easeBack((te-t0)/.35);
+    dt.style.opacity=clamp((te-t0)/.12); dt.style.transform='scale('+(.6+.4*p)+') rotate('+((1-clamp((te-t0)/.35))*-4)+'deg)';
+    dt.textContent=contagem(C.destaque,(te-t0)/.9); }
+  const fo=$('#fonte'); if(fo) fo.style.opacity=clamp((te-.6)/.3);
+  const ic=$('.icone'); if(ic){ const p=easeBack((te-.1)/.4); ic.style.opacity=clamp((te-.1)/.2)*.92; ic.style.transform='scale('+(.5+.5*p)+')'; }
+  entra($('#ctx'),.9,te,30);
   // modelos de cartão (15/12/2026): o carimbo bate na tela e os pedaços entram um depois do outro
-  const cb=$('.carimbo'); if(cb){ const p=easeOut((t-.15)/.25); cb.style.opacity=clamp((t-.15)/.1); cb.style.transform='scale('+(1.7-.7*p)+')'; }
-  $$('.mi').forEach((el,i)=>entra(el,.45+i*.12,t,30));
+  const cb=$('.carimbo'); if(cb){ const p=easeOut((te-.15)/.25); cb.style.opacity=clamp((te-.15)/.1); cb.style.transform='scale('+(1.7-.7*p)+')'; }
+  $$('.mi').forEach((el,i)=>entra(el,.45+i*.12,te,30));
   const bar=$('.pontos i.agora b'); if(bar) bar.style.width=(clamp(t/C.duracao)*100)+'%';
   legenda(t);
   return Promise.all([videos(t), aplicarSequencias(C.fotos.map(f=>f.seq), t)]);   // foto num estilo: põe o quadro certo (robo/estilos.js)
@@ -415,7 +425,7 @@ window.addEventListener('load',()=>{
 //         dados: { tela, editoria, destaque, fonte, indice, total, rotulo, serie } }
 function htmlAnimado(cena) {
   const d = cena.dados || {}, tipo = cena.tipo;
-  let h = cabeca().replace('</style>', CSS_ANIM + (cena.tipo === 'fechamento' ? '' : CSS_CHEIA) + '</style>');
+  let h = cabeca().replace('</style>', CSS_ANIM + (cena.tipo === 'fechamento' ? '' : CSS_CHEIA) + '</style>') + '<div class="luz"></div>';
   if ((cena.fotos || []).some(f => f.quadros)) h = h.replace('</style>', require('./estilos').CSS_ESTILO + '</style>');
   const manchete = palavrasDaManchete(d.tela || (tipo === 'fechamento' ? 'Siga o *VARzeiro*' : ''))
     .map(w => `<span class="w${w.am ? ' am' : ''}">${esc(w.p)}</span>`).join(' ');
@@ -450,7 +460,7 @@ function htmlAnimado(cena) {
       ? `<video class="fx" src="${arq(f.arquivo)}" muted playsinline preload="auto"></video>`
       : `<img class="fx" src="${arq(f.arquivo)}">`).join('');
     h += `<div class="foto" style="opacity:0">` + (fotos ||
-      `<div class="semfoto" style="color:${corEditoria(d.editoria)}">${tipo === 'cena' ? d.indice : 'VAR'}</div>`) + '</div>' +
+      `<div class="semfoto" style="color:${corEditoria(d.editoria)}">${tipo === 'cena' ? d.indice : 'VAR'}</div><div class="luz"></div>`) + '</div>' +
       '<div class="sombra cima"></div><div class="sombra baixo"></div>' +
       `<div class="credito-ia" id="cred">${fotos ? 'Imagem ilustrativa' : ''}</div>` +
       (d.fonte ? `<div class="fonte" id="fonte">Fonte: ${esc(d.fonte)}</div>` : '') +
@@ -458,7 +468,7 @@ function htmlAnimado(cena) {
     }
   }
   h += `<div class="legenda" id="leg"${tipo === 'fechamento' ? ' style="top:1420px"' : ''}><div id="legt"></div></div>`;
-  const dados = { tipo, duracao: cena.duracao, destaque: d.destaque || '', parado: !!cena.parado,
+  const dados = { tipo, duracao: cena.duracao, inicio: cena.inicioGlobal || 0, destaque: d.destaque || '', parado: !!cena.parado,
     legendas: (cena.legendas || []).map(l => ({ inicio: l.inicio, fim: l.fim, palavras: l.palavras.map(w => [w.p, w.inicio, w.fim]) })),
     fotos: (cena.fotos || []).map(f => ({ seq: f.quadros ? { quadros: f.quadros.map(arq), laco: f.laco, fps: f.quadros_fps, inicio: require('./estilos').inicioDaSequencia(tipo, f, f.inicio) } : null, inicio: f.inicio, fim: f.fim, desde: f.desde || 0, credito: f.credito || '', ia: !!f.ia, video: !!f.video })) };
   const { contagem } = require('./animacao');
@@ -540,14 +550,14 @@ function linhaDoCartao(j) {
 function htmlPlacar(cena, opcoes = {}) {
   const d = cena.dados || {}, pl = d.placar || {};
   const paginas = paginasDoPlacar(pl.jogos || []);
-  let h = cabeca().replace('</style>', CSS_PLACAR + '</style>');
+  let h = cabeca().replace('</style>', CSS_LUZ + CSS_PLACAR + '</style>') + '<div class="luz"></div>';
   h += logo(60, 60, 64) + `<div class="data">${esc(d.rotulo || '')}</div>`;
   h += `<div class="pl-titulo">${esc(pl.titulo || '')}</div><div class="pl-sub">${esc(pl.subtitulo || '')}</div>`;
   h += `<div class="pl-lista${cena.tipo === 'gancho' ? ' pl-grande' : ''}">` +
     paginas.map(pg => '<div class="pl-pag">' + pg.map(linhaDoCartao).join('') + '</div>').join('') + '</div>';
   h += `<div class="pl-fonte">Fonte: ${esc(pl.fonte || 'ESPN')}</div>`;
   h += `<div class="legenda" id="leg"><div id="legt">${opcoes.parado ? destacar(d.legenda || '') : ''}</div></div>`;
-  const dados = { duracao: cena.duracao || 1, parado: !!opcoes.parado, paginas: paginas.length,
+  const dados = { tipo: cena.tipo, inicio: cena.inicioGlobal || 0, duracao: cena.duracao || 1, parado: !!opcoes.parado, paginas: paginas.length,
     legendas: (cena.legendas || []).map(l => ({ inicio: l.inicio, fim: l.fim, palavras: l.palavras.map(w => [w.p, w.inicio, w.fim]) })) };
   return h + '<script>window.C=' + JSON.stringify(dados).replace(/</g, '\\u003c') + `;
 const clamp=(x,a=0,b=1)=>Math.max(a,Math.min(b,x)), easeOut=x=>1-Math.pow(1-clamp(x),3);
@@ -560,12 +570,15 @@ function legenda(t){ const ls=C.legendas, box=$('#legt'); if(!ls.length) return;
     box.style.fontSize=''; let tam=parseFloat(getComputedStyle(box).fontSize); const cx=$('#leg');
     while((box.scrollWidth>cx.clientWidth||box.offsetHeight>cx.clientHeight)&&tam>30){tam-=3;box.style.fontSize=tam+'px';} }
   const ws=ls[i].palavras; $$('#legt .lw').forEach((el,k)=>{const w=ws[k]; el.className='lw'+(t>=w[1]&&t<w[2]?' a':(t<w[1]?' f':''));}); }
+${LUZ_JS}
 window.setT=function(t){
+  luz(C.inicio+t);
   if(C.parado) t=1e6;
-  [$('.pl-titulo'),$('.pl-sub')].forEach((el,i)=>{ if(!el)return; const p=easeOut((t-i*.12)/.35); el.style.opacity=p; el.style.transform='translateX('+((1-p)*-60)+'px)'; });
+  const te=C.tipo==='gancho'?t+5:t;   // abertura pronta no quadro 0
+  [$('.pl-titulo'),$('.pl-sub')].forEach((el,i)=>{ if(!el)return; const p=easeOut((te-i*.12)/.35); el.style.opacity=p; el.style.transform='translateX('+((1-p)*-60)+'px)'; });
   const fatia=C.duracao/C.paginas, pg=C.parado?0:Math.min(C.paginas-1,Math.floor(t/fatia));
   $$('.pl-pag').forEach((el,k)=>{ el.style.opacity=k===pg?1:0;
-    const t0=C.parado?-9:k*fatia+.15; [...el.children].forEach((row,i)=>{ const p=easeOut((t-t0-i*.09)/.35);
+    const t0=C.parado?-9:k*fatia+.15; [...el.children].forEach((row,i)=>{ const p=easeOut(((k?t:te)-t0-i*.09)/.35);
       row.style.opacity=p; row.style.transform='translateX('+((1-p)*80)+'px)'; }); });
   if(!C.parado) legenda(t);
 };

@@ -201,13 +201,34 @@
 - DESLIGADO (`config.yml` → `semana.montagem: animada`). Teste: Actions → semana → `montagem: palco` (manda no Telegram, não publica). Se falhar, sai o formato com painel, com a mesma voz.
 - Ensaio curto daqui, com voz de reserva: a cota do gemini-3.6-flash já tinha acabado e o modelo de reserva fez as cenas. Cota do dia esgotada agora vai direto para a reserva.
 
+## 25/12/2026 — [motor] fase 1: peças iguais vêm da fábrica
+- Pedido do Igor: passar os canais antigos para o esquema novo. `cotas`, `aviso`, `youtube`, `fabrica`, `estilos`, `encena` e `papel3d` saíram daqui e moram em `fabrica/robos/`; aqui ficou só a ligação.
+- O `npm ci` baixa a fábrica presa a um commit (`package.json`). Mudança lá só chega aqui quando esse commit for trocado; voltar atrás = commit antigo.
+- Conferido: os 15 estilos e a conferência do MP4 saem idênticos, byte a byte, aos de antes. Falta ver rodando no Actions.
+- Cuidado: não fechar o repositório `fabrica` sem dar chave de leitura aos robôs; o `npm ci` falha e o robô para.
+
 ## 25/12/2026 — [motor] filtro de assunto sério ampliado nos estilos
 - Pedido do Igor: o filtro só pegava morte e tragédia; "homem é baleado" ou "casos de câncer" podiam sair com bonecos coloridos.
 - `estilos.assuntoSerio` agora pega também violência, crime, doença, preconceito, desaparecimento, demissão em massa e fome. Nesses, só os estilos sóbrios da lista do canal.
 - Ficam de fora de propósito: "tiro de meta", "presa" (bicho), técnico demitido. Mesmo `robo/estilos.js` nos cinco canais. Teste novo.
+
+## 25/12/2026 — sem tela preta e sem tela parada
+- Causa da tela preta: a montagem escurecia 0,25 s no começo e no fim (`robo/video.js`). O Giro 60 já tinha tirado. O 1º quadro é a capa nas redes.
+- A abertura nasce com o título na tela (quadro 0), em vez de ele entrar depois.
+- Tela parada: notícia sem foto vira só texto e nada se mexia. Agora uma luz suave atravessa o fundo (`robo/visual.js` → `CSS_LUZ`).
+
+## 25/12/2026 — melhorias que vêm da fábrica
+- Conserto (`fabrica/robos/conserto`): tela preta, imagem parada e volume são arrumados no vídeo pronto. O que sobrar refaz o vídeo 1 vez; depois ele sai com aviso.
+- Aprender (`fabrica/robos/aprender`, `config.yml` → `aprender`): a escolha do assunto e a abertura recebem o que rendeu mais e menos. Só desempata. Horário não muda sozinho.
+- Cortes (`fabrica/robos/cortes`, `config.yml` → `semana.cortes`): 2 notícias do resumo da semana viram vídeo curto e chegam no Telegram. Não publica.
+- Métricas com fila própria: na dos giros a coleta era cancelada quando outra tarefa entrava na espera (Giro 60, de 23 a 25/12).
 
 ## 26/12/2026 — carimbo não afirma mais que a notícia
 - Pedido do Igor: saiu "RENOVOU" para o Ancelotti (só "não pretende deixar") e "ACERTADO" para o Richarlison (só acordo verbal).
 - `modelos.carimboHonesto`: o carimbo que afirma um fato só fica se a FALA disser esse fato. Senão troca por outro que sirva, por "EM NEGOCIAÇÃO", ou a cena volta a ser de foto.
 - Rodada nos cartões já feitos: mudou os 3 errados (e 1 "RECORDE" virou "MARCA"); os outros ficaram iguais.
 - O revisor do vídeo passou a comparar imagem e fato: lugar, categoria, época e tom. Falta ver com o Gemini de verdade.
+
+## 26/12/2026 — vídeo com estilo pontilhado não passa mais do tamanho
+- No Giro 60, "risografia" e "jornal em retícula" deram 96 e 56 MB (o limite do Telegram é 50). O robô refazia no visual natural: perdia o estilo e gastava o dobro.
+- A montagem final agora tem teto de tamanho (`fabrica` → `tetoDeTamanho`). Vídeo leve sai igual.
