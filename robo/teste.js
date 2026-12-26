@@ -1798,6 +1798,24 @@ async function testesModelos() {
     const x = { modelo: 'foto', nome: 'Pedro' }; M.arrumar(x, noticia, {}); assert.strictEqual(x.modelo, '');
     const y = { modelo: 'lesao', nome: 'Pedro' }; M.arrumar(y, noticia, { modelos: false }); assert.strictEqual(y.modelo, '');
   });
+  await ta('modelos: o carimbo não afirma mais que a fala (casos reais de 17 a 24/12)', async () => {
+    const f = M.carimboHonesto;
+    assert.strictEqual(f('renovacao', 'RENOVOU', 'E segundo jornais estrangeiros, Carlo Ancelotti não pretende deixar o comando da Seleção Brasileira.'), '');
+    assert.strictEqual(f('contratacao', 'ACERTADO', 'O atacante Richarlison chegou a um acordo verbal para defender o Trabzonspor, da Turquia.'), 'EM NEGOCIAÇÃO');
+    assert.strictEqual(f('titulo', 'CAMPEÃO', 'A Libertadores definiu todos os quarenta e sete classificados.'), 'CLASSIFICADO');
+    assert.strictEqual(f('renovacao', 'RENOVOU', 'O Santos negocia a renovação de Neymar.'), 'EM NEGOCIAÇÃO');
+    assert.strictEqual(f('renovacao', 'RENOVOU', 'Neymar não renovou com o Santos.'), '');
+    assert.strictEqual(f('tecnico_fora', 'DEMITIDO', 'O técnico deixou o clube em comum acordo.'), 'FORA');
+    // os que estavam certos continuam iguais
+    assert.strictEqual(f('renovacao', 'RENOVOU', 'O Atlético-MG garantiu a renovação de contrato do atacante Cuello. A investida do futebol russo foi superada.'), 'RENOVOU');
+    assert.strictEqual(f('contratacao', 'ANUNCIADO', 'O atacante Richarlison foi anunciado pelo Trabzonspor, deixando o Tottenham.'), 'ANUNCIADO');
+    assert.strictEqual(f('contratacao', 'ACERTADO', 'Após longa negociação, o Grêmio acertou a contratação de Bruno Rodrigues.'), 'ACERTADO');
+    assert.strictEqual(f('titulo', 'CAMPEÃO', 'O Palmeiras conquistou a Copa do Brasil.'), 'CAMPEÃO');
+    assert.strictEqual(f('classificacao', 'TABELA', 'O Flamengo pode assumir a ponta.'), 'TABELA');
+    const cena = { modelo: 'renovacao', carimbo: 'RENOVOU', nome: 'Pedro', para: 'Palmeiras', fala: 'Pedro não pretende sair.' };
+    assert.ok(M.arrumar(cena, noticia, {}).some(x => /não confirma o carimbo/.test(x)));
+    assert.strictEqual(cena.modelo, '');
+  });
   await ta('modelos: o roteiro confere o cartão e os cortes viram aviso (não grave) no Telegram', async () => {
     const k = pa.arrumarRoteiro({ cenas: [{ noticia: 1, imagens: ['a'], imagem_ia: '', modelo: 'contratacao', nome: 'Pedro', de: 'Flamengo',
       para: 'Palmeiras', detalhes: ['R$ 99 mi'] }] }, [noticia], r.serieDaEdicao('manhã'), 1, {});

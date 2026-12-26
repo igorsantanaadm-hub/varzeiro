@@ -205,3 +205,9 @@
 - Pedido do Igor: o filtro só pegava morte e tragédia; "homem é baleado" ou "casos de câncer" podiam sair com bonecos coloridos.
 - `estilos.assuntoSerio` agora pega também violência, crime, doença, preconceito, desaparecimento, demissão em massa e fome. Nesses, só os estilos sóbrios da lista do canal.
 - Ficam de fora de propósito: "tiro de meta", "presa" (bicho), técnico demitido. Mesmo `robo/estilos.js` nos cinco canais. Teste novo.
+
+## 26/12/2026 — carimbo não afirma mais que a notícia
+- Pedido do Igor: saiu "RENOVOU" para o Ancelotti (só "não pretende deixar") e "ACERTADO" para o Richarlison (só acordo verbal).
+- `modelos.carimboHonesto`: o carimbo que afirma um fato só fica se a FALA disser esse fato. Senão troca por outro que sirva, por "EM NEGOCIAÇÃO", ou a cena volta a ser de foto.
+- Rodada nos cartões já feitos: mudou os 3 errados (e 1 "RECORDE" virou "MARCA"); os outros ficaram iguais.
+- O revisor do vídeo passou a comparar imagem e fato: lugar, categoria, época e tom. Falta ver com o Gemini de verdade.
