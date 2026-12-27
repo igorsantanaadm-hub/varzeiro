@@ -158,36 +158,52 @@ t('edições: sem "largada" no config, a rodada começa 2 h antes; fora da janel
   assert.strictEqual(agd.edicaoDaRodada(cfg, new Date('2026-11-25T04:00:00Z')), null);
 });
 
-t('VARzeiro: 3 edições (placar 8h, giro 12h30, fechamento 23h50), cada uma na hora da sua largada', () => {
+// placar e fechamento saíram da grade em 27/12/2026, mas o código continua pronto para voltar
+const cfg3 = { ...cfgReal, edicoes: [
+  { nome: 'placar', tipo: 'placar', publica: '08:00', largada: '07:20', repescagens: ['07:47'], atraso_max_min: 120, validade_horas: 4 },
+  { nome: 'dia', tipo: 'giro', publica: '12:30', largada: '10:37', repescagens: ['11:17', '11:47'] },
+  { nome: 'fechamento', tipo: 'fechamento', publica: '23:50', largada: '23:20', repescagens: ['23:29'], atraso_max_min: 40, validade_horas: 3 }] };
+t('grade: 2 edições por dia (notícias 12h30 com os placares de ontem, tática 19h), com o cron de reserva em cada largada', () => {
   const e = h => { const x = agd.edicaoDaRodada(cfgReal, new Date(h)); return x && [x.nome, x.tipo, x.publicar_em]; };
+  assert.deepStrictEqual(e('2026-12-28T13:37:00Z'), ['dia', 'giro', '2026-12-28T15:30:00.000Z']);        // 10h37
+  for (const h of ['19:43', '20:23', '20:53']) assert.deepStrictEqual(e('2026-12-28T' + h + ':00Z'), ['tatica', 'tatica', '2026-12-28T22:00:00.000Z']);
+  assert.strictEqual(e('2026-12-28T10:20:00Z'), null);   // 7h20: não há mais placar
+  assert.strictEqual(e('2026-12-29T02:20:00Z'), null);   // 23h20: nem fechamento
+  assert.strictEqual(agd.edicoes(cfgReal)[0].placar_de_ontem, true);
+  const yml = fs.readFileSync(path.join(c.RAIZ, '.github', 'workflows', 'pautas.yml'), 'utf8');
+  for (const h of agd.largadas(cfgReal)) { const [a, b] = h.split(':').map(Number); assert.ok(yml.includes("cron: '" + b + ' ' + (a + 3) + ' * * *'), 'falta o cron de ' + h); }
+});
+
+t('grade antiga, desligada em 27/12: 3 edições (placar 8h, giro 12h30, fechamento 23h50), cada uma na hora da sua largada', () => {
+  const e = h => { const x = agd.edicaoDaRodada(cfg3, new Date(h)); return x && [x.nome, x.tipo, x.publicar_em]; };
   assert.deepStrictEqual(e('2026-12-07T10:20:00Z'), ['placar', 'placar', '2026-12-07T11:00:00.000Z']);   // 7h20
   assert.deepStrictEqual(e('2026-12-07T13:37:00Z'), ['dia', 'giro', '2026-12-07T15:30:00.000Z']);       // 10h37
   assert.deepStrictEqual(e('2026-12-08T02:20:00Z'), ['fechamento', 'fechamento', '2026-12-08T02:50:00.000Z']);   // 23h20
-  assert.deepStrictEqual(agd.largadas(cfgReal), ['07:20', '07:47', '10:37', '11:17', '11:47', '23:20', '23:29']);
+  assert.deepStrictEqual(agd.largadas(cfg3), ['07:20', '07:47', '10:37', '11:17', '11:47', '23:20', '23:29']);
   // 11/12/2026: a Cloudflare também chama nas repescagens, e cada uma cai na edição da sua largada
   assert.deepStrictEqual(e('2026-12-07T14:17:00Z'), ['dia', 'giro', '2026-12-07T15:30:00.000Z']);       // 11h17
   assert.deepStrictEqual(e('2026-12-07T14:47:00Z'), ['dia', 'giro', '2026-12-07T15:30:00.000Z']);       // 11h47
   assert.deepStrictEqual(e('2026-12-07T10:47:00Z'), ['placar', 'placar', '2026-12-07T11:00:00.000Z']);   // 7h47
   assert.deepStrictEqual(e('2026-12-08T02:29:00Z'), ['fechamento', 'fechamento', '2026-12-08T02:50:00.000Z']);   // 23h29
-  assert.strictEqual(cfgReal.youtube_categoria, '17');
+  assert.strictEqual(cfg3.youtube_categoria, '17');
 });
 
 t('edição: rodada atrasada fica na edição DELA (bug de 06/12: o giro das 12h30 caía no dia seguinte)', () => {
   // o V261206-1 foi criado 06/12 12h30 e agendado para 07/12 12h30. Agora: mesma edição, mesmo dia (publica na hora).
-  const atrasada = agd.edicaoDaRodada(cfgReal, new Date('2026-12-06T15:30:00Z'));   // 12h30 de Brasília
+  const atrasada = agd.edicaoDaRodada(cfg3, new Date('2026-12-06T15:30:00Z'));   // 12h30 de Brasília
   assert.deepStrictEqual([atrasada.nome, atrasada.publicar_em], ['dia', '2026-12-06T15:30:00.000Z']);
-  const muito = agd.edicaoDaRodada(cfgReal, new Date('2026-12-06T17:00:00Z'));      // 14h: ainda a de hoje
+  const muito = agd.edicaoDaRodada(cfg3, new Date('2026-12-06T17:00:00Z'));      // 14h: ainda a de hoje
   assert.strictEqual(muito.publicar_em, '2026-12-06T15:30:00.000Z');
-  assert.strictEqual(agd.edicaoDaRodada(cfgReal, new Date('2026-12-06T19:00:00Z')), null);   // 16h: passou do limite, não inventa outra
+  assert.strictEqual(agd.edicaoDaRodada(cfg3, new Date('2026-12-06T19:00:00Z')), null);   // 16h: passou do limite, não inventa outra
   // placar atrasado até 9h59 ainda sai; fechamento atrasado depois de 0h30, não
-  assert.strictEqual(agd.edicaoDaRodada(cfgReal, new Date('2026-12-07T12:50:00Z')).nome, 'placar');
-  assert.strictEqual(agd.edicaoDaRodada(cfgReal, new Date('2026-12-08T03:40:00Z')), null);
+  assert.strictEqual(agd.edicaoDaRodada(cfg3, new Date('2026-12-07T12:50:00Z')).nome, 'placar');
+  assert.strictEqual(agd.edicaoDaRodada(cfg3, new Date('2026-12-08T03:40:00Z')), null);
   // a validade do giro é a do config (sem esticar até a edição + 1 h)
-  assert.strictEqual(pa.validadeHoras(cfgReal, { nome: 'dia' }), cfgReal.validade_horas);
-  assert.strictEqual(pa.validadeHoras(cfgReal, { nome: 'placar' }), 4);
+  assert.strictEqual(pa.validadeHoras(cfg3, { nome: 'dia' }), cfg3.validade_horas);
+  assert.strictEqual(pa.validadeHoras(cfg3, { nome: 'placar' }), 4);
   // edição pedida no botão: hoje, se ainda dá; o /pauta só entra em giro (não em placar)
-  assert.strictEqual(agd.edicaoDaRodada(cfgReal, new Date('2026-12-07T13:00:00Z'), 'fechamento').publicar_em, '2026-12-08T02:50:00.000Z');
-  assert.ok(agd.proximas(cfgReal, new Date('2026-12-07T10:00:00Z'), 'giro', 2).every(x => x.tipo === 'giro'));
+  assert.strictEqual(agd.edicaoDaRodada(cfg3, new Date('2026-12-07T13:00:00Z'), 'fechamento').publicar_em, '2026-12-08T02:50:00.000Z');
+  assert.ok(agd.proximas(cfg3, new Date('2026-12-07T10:00:00Z'), 'giro', 2).every(x => x.tipo === 'giro'));
 });
 
 t('agenda: entende horário escrito no fuso de Brasília', () => {
@@ -517,13 +533,14 @@ t('publicação: 📅 agenda no horário da edição do giro; cancelar tira o ag
   assert.strictEqual(r0.agenda, null);
   const teclado = k.AGENDA('V261124-1', 'ter., 24/11, 07:30 (edição)', agd.edicoes(cfg));
   assert.deepStrictEqual(teclado.inline_keyboard[1].map(b => b.text), ['🌅 07:30', '🌙 18:30', '⌨️ Outro']);
-  // VARzeiro de verdade: as 3 edições (placar 8h, giro 12h30, fechamento 23h50) viram botão
-  const t3 = k.AGENDA('V261124-1', 'x', agd.edicoes(cfgReal)).inline_keyboard[1];
+  // VARzeiro de verdade: as 2 edições (notícias 12h30, tática 19h) viram botão; com 3 edições, os três
+  assert.deepStrictEqual(k.AGENDA('V261124-1', 'x', agd.edicoes(cfgReal)).inline_keyboard[1].map(b => b.text), ['☀️ 12:30', '🌙 19:00', '⌨️ Outro']);
+  const t3 = k.AGENDA('V261124-1', 'x', agd.edicoes(cfg3)).inline_keyboard[1];
   assert.deepStrictEqual(t3.map(b => b.text), ['🌅 08:00', '☀️ 12:30', '🌙 23:50', '⌨️ Outro']);
   assert.deepStrictEqual(t3.map(b => b.callback_data.split('|')[0]), ['a1', 'a2', 'a4', 'ah']);
   assert.deepStrictEqual(k.lerCallback('a4|V261124-1'), { acao: 'a4', id: 'V261124-1' });
   const p3 = Object.assign(pautaTeste(), { status: 'video_aprovado', video: {}, vence_em: '2026-11-25T12:00:00.000Z' });
-  k.aplicarAcao(p3, 'a4', '06h50', '2026-11-24T09:50:00.000Z', { cfg: cfgReal, ocupados: [] });
+  k.aplicarAcao(p3, 'a4', '06h50', '2026-11-24T09:50:00.000Z', { cfg: cfg3, ocupados: [] });
   assert.strictEqual(p3.agendado, '2026-11-25T02:50:00.000Z', 'a4 = 3ª edição (23h50 de Brasília)');
 });
 
@@ -1352,9 +1369,83 @@ t('placar: ESPN fora do ar — pelas manchetes, só o placar que está em 2 veí
 t('placar: config — ligas com código e nome, edições com tipo e largada', () => {
   assert.ok(cfgReal.placar.ligas.length >= 10 && cfgReal.placar.ligas.every(l => /^[a-z]+\.[a-z0-9._]+$/.test(l.codigo) && l.nome));
   assert.ok(cfgReal.placar.ligas.some(l => l.codigo === 'bra.copa_do_brazil'), 'o código da Copa do Brasil na ESPN é "copa_do_brazil"');
-  const tipos = agd.edicoes(cfgReal).map(e => e.tipo);
-  assert.deepStrictEqual(tipos, ['placar', 'giro', 'fechamento']);
+  assert.deepStrictEqual(agd.edicoes(cfgReal).map(e => e.tipo), ['giro', 'tatica']);
 });
+
+// ================================================================== post de tática feito pelo robô (27/12/2026)
+{
+  const tt = require('./tatica'), { MOVIMENTOS } = require('../confronto/movimentos'), { RESPOSTAS, montarDuelo } = require('../confronto/respostas'), temas = tt.lerTemas();
+  const h = k => temas.historicos.find(x => x.chave === k), santos = tt.timeDaLista(h('santos62')), milan = tt.timeDaLista(h('milan89')), holanda = tt.timeDaLista(h('holanda74'));
+  const pauta = (id, tipo, chave, criada_em, extra) => Object.assign({ id, criada_em, categoria: 'tatica', status: 'video_aprovado', redes: { instagram: { id: 1 } },
+    tatica: { tipo, chave, opcoes: [{ letra: 'A', chave: 'milan89', nome: 'Milan 89' }, { letra: 'B', chave: 'santos62', nome: 'Santos 62' }, { letra: 'C', chave: 'x', nome: 'X' }] } }, extra);
+  t('tática: temas do arquivo têm escalação de 11, uniforme e duelos que existem', () => {
+    for (const x of temas.historicos) {
+      assert.ok(x.chave && x.nome && x.busca && (x.jogo || x.lugares || x.ficha), 'tema incompleto: ' + x.chave);
+      if (!x.jogo) { const T = tt.timeDaLista(x), nums = Object.values(T.lugares); assert.strictEqual(new Set(nums).size, 11, x.chave); assert.ok(nums.every(n => T.jogadores[n]), x.chave + ': camisa sem jogador'); }
+      else assert.ok(x.uniforme && /^\d{8}$/.test(x.jogo.data));
+    }
+    for (const d of temas.duelos) assert.ok(d.length === 2 && d.every(h), 'duelo com time que não existe: ' + d);
+    assert.ok(temas.historicos.length >= 4 && temas.duelos.length >= 4, 'a votação precisa de 3 opções além do tema');
+  });
+  t('tática: os tipos se revezam, o mais votado vem primeiro e tema recente não repete', () => {
+    assert.strictEqual(tt.proximoTipo([]), 'em_alta');
+    const ps = [pauta('V261228-2', 'historico', 'brasil82', '2026-12-28T20:00:00Z')];
+    assert.strictEqual(tt.proximoTipo(ps), 'duelo');
+    assert.strictEqual(tt.proximoTipo([pauta('V1', 'em_alta', 'a', '2026-12-28T20:00:00Z', { status: 'descartada' })]), 'em_alta');
+    const ordem = votos => tt.ordenarTemas(temas.historicos, ps, votos, 'historico', 60, new Date('2026-12-31T20:00:00Z')).map(x => x.chave);
+    assert.deepStrictEqual(ordem([]).slice(0, 2), ['milan89', 'santos62']);
+    assert.ok(!ordem([]).includes('brasil82'));
+    const v = tt.registrarVoto('b', ps);
+    assert.strictEqual(v.registro.chave, 'santos62');
+    assert.strictEqual(ordem([v.registro])[0], 'santos62');
+    assert.ok(!tt.registrarVoto('', ps).registro && !tt.registrarVoto('d', ps).registro && !tt.registrarVoto('b', []).registro);
+  });
+  t('tática: sem 2 veículos não vira cena, e a jogada tem que ser do jogador que o desenho mostra', () => {
+    const f = (movimento, jogadores, status = 'CONFIRMADO', lado = 'nenhum') => ({ texto: 'x', movimento, jogadores, status, lado });
+    const js = l => tt.jogadasDosFatos(holanda, l).map(x => x.movimento + (x.lado || ''));
+    assert.deepStrictEqual(js([f('linha_alta', [], 'FONTE ÚNICA'), f('nenhum', [])]), []);
+    assert.deepStrictEqual(js([f('centroavante_circula', ['Rep'])]), [], 'o centroavante é o Cruyff');
+    assert.deepStrictEqual(js([f('centroavante_circula', ['Cruyff']), f('ponta_abre_lateral', ['Krol'], 'CONFIRMADO', 'dir'), f('linha_alta', [])]), ['centroavante_circulaesq', 'ponta_abre_lateralesq', 'linha_altaesq']);
+  });
+  t('tática: todo duelo pronto desenha os 22, dentro do campo, e a resposta mexe em alguém', () => {
+    for (const m of Object.keys(RESPOSTAS)) { assert.ok(MOVIMENTOS[m]); for (const dono of ['A', 'B']) for (const lado of ['esq', 'dir']) {
+      const d = montarDuelo({ A: santos, B: milan }, dono, m, lado);
+      for (const b of [d.ataque, d.resposta]) for (const l of ['A', 'B']) { const pts = Object.values(b.estado[l]); assert.strictEqual(pts.length, 11); assert.ok(pts.every(([x, y]) => x >= 0 && x <= 100 && y >= 0 && y <= 100), m + ' fora do campo'); }
+      assert.ok(d.resposta.corre.length && d.resposta.olha.every(x => x[0] !== dono), m);
+      assert.ok(d.ataque.olha.every(x => x[0] === dono), m);
+    } }
+  });
+  t('tática: texto com problema é apontado; cena ruim sai; duelo com cena ruim não sai; pauta fecha com fontes e votação', () => {
+    const jogadas = ['centroavante_recua', 'laterais_sobem', 'linha_alta'].map(movimento => ({ movimento, lado: 'esq', fato: 'fato de ' + movimento }));
+    const cenas = tt.cenasDeUmTime(holanda, jogadas), k = { cenas: cenas.map((x, i) => ({ n: i + 1, pt: 'O Cruyff volta para buscar a bola no meio.', en: 'Cruyff drops deep.', tela: 'Recua' })), titulo: 'Holanda 74: o carrossel', descricao: 'Como jogava.' };
+    assert.deepStrictEqual(tt.conferirTexto(k, cenas, cfgReal), []);
+    const ruim = pt => tt.conferirTexto({ cenas: k.cenas.map((x, i) => (i === 1 ? { ...x, pt } : x)) }, cenas, cfgReal);
+    for (const x of ['', 'Em 1974 era assim.', 'A Holanda venceria fácil.', 'palavra '.repeat(40)]) assert.strictEqual(ruim(x)[0].cena, 2, x);
+    const opcoes = ['milan89', 'santos62', 'brasil82'].map((x, i) => ({ letra: 'ABC'[i], chave: x, nome: h(x).nome, times: [[h(x).nome.toUpperCase(), h(x).uniforme]] }));
+    const m = tt.fechar('historico', [holanda], cenas, k, [2], opcoes);
+    assert.strictEqual(m.blocos.length, cenas.length);   // uma cena saiu, a votação entrou
+    assert.strictEqual(tt.fechar('historico', [holanda], cenas, k, [2, 3], opcoes), null);
+    assert.ok(/^Como jogava/.test(tt.fechar('historico', [holanda], cenas, k, [1], opcoes).blocos[0].pt), 'capa ruim vira a pergunta padrão');
+    const duelo = tt.cenasDoDuelo(santos, milan, jogadas, jogadas.slice(1));
+    assert.strictEqual(duelo.length, 5);
+    assert.strictEqual(tt.fechar('duelo', [santos, milan], duelo, { cenas: [] }, [3], opcoes), null);
+    const fontes = [{ n: 1, dominio: 'ge.globo.com', url: 'https://ge.globo.com/a', titulo: 'a' }, { n: 2, dominio: 'trivela.com.br', url: 'https://trivela.com.br/b', titulo: 'b' }];
+    const fatos = [{ afirmacoes: [{ texto: 'x', status: 'CONFIRMADO', fontes: [1, 2], veiculos: ['ge', 'Trivela'] }], fontes }];
+    const p = tt.montarPauta({ tipo: 'historico', chave: 'holanda74', times: [holanda], fatos, k, opcoes, ...m }, 'V261228-2', { nome: 'tatica', tipo: 'tatica', publicar_em: '2026-12-28T22:00:00.000Z' }, new Date('2026-12-28T19:43:00Z'), 10);
+    const leg = r.legendaRede(p, 'instagram');
+    assert.ok(/Fontes: ge/.test(leg) && /A\) Milan 89/.test(leg) && /pixel art/.test(leg) && !/undefined/.test(leg), leg);
+    assert.ok(!/undefined/.test(pa.formatarPauta(p)));
+    assert.strictEqual(require('./revisor').decidirVideo(p, { checagem: { problemas: [] } }, cfgReal, new Date('2026-12-28T20:00:00Z')).acao, 'aprovar');
+  });
+  t('tática: lê a escalação da ESPN; incompleta ou com formação que não sabemos desenhar, não serve', () => {
+    const rost = { formation: '4-3-3', team: { displayName: 'Time', color: 'ffffff', alternateColor: '0b1426' }, roster: Array.from({ length: 11 }, (_, i) => ({ starter: true, jersey: String(i + 1), formationPlace: String(i + 1), athlete: { displayName: 'Jogador Número' + i } })) };
+    const T = tt.lerTime(rost);
+    assert.ok(T && T.jogadores[9].nome === 'Número8' && T.uniforme.camisa === '#FFFFFF' && T.uniforme.numero === '#0B1426');
+    assert.strictEqual(tt.lerTime({ ...rost, formation: '5-4-1' }), null);
+    assert.strictEqual(tt.lerTime({ ...rost, roster: rost.roster.slice(1) }), null);
+    for (const [a, b] of [['Vinícius Júnior', 'Vinícius'], ['Virgil van Dijk', 'van Dijk'], ['Fabinho', 'Fabinho'], ['Harry Kane', 'Kane']]) assert.strictEqual(tt.nomeCurto({ displayName: a }), b);
+  });
+}
 
 // ================================================================== imagens: bancos, licenças, acervo, cartões (07/12/2026)
 t('licenças: só as que deixam uso comercial e modificação; crédito com autor e licença', () => {
@@ -2055,7 +2146,7 @@ async function testesReserva() {
     assert.strictEqual(rsv.plano(Object.assign({}, cfg, { reserva: { ativo: false } }), [velha], agora).length, 0);
   });
   t('só os horários do giro contam, e o despertador é aceito pela Cloudflare', () => {
-    assert.strictEqual(rsv.horarios(cfg, agora).length, 1);
+    assert.deepStrictEqual(rsv.horarios(cfg, agora).map(x => x.slice(11, 16)), ['15:30', '22:00'], 'notícias (12h30) e tática (19h)');
     const d = rsv.despertadores(cfg, new Date('2026-12-22T06:00:00Z'));
     assert.ok(d.length >= 1 && d.every(x => /^V\d{6}-\d+$/.test(x.id)), JSON.stringify(d));
   });

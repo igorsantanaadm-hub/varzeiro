@@ -177,6 +177,7 @@ async function narrarEmPartes(blocos, cfg, pasta, porVez) {
 
 // ------------------------------------------------------------------ principal
 async function produzir(pauta, pasta, opcoes = {}) {
+  if (pauta.categoria === 'tatica') return require('./tatica').produzir(pauta, pasta);   // quadro tático em pixel art
   const k = pauta.roteiro;
   r.maiusculasDasTelas(k, pauta.noticias || []);   // 18/12/2026: de novo aqui, porque o editor pode ter reescrito a tela
   const cfg = r.cfgDoFormato(c.lerConfig(), pauta);

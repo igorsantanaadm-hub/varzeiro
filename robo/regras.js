@@ -468,14 +468,15 @@ function fontesDoGiro(pauta) {
 
 const semAsterisco = s => String(s || '').replace(/\*/g, '');
 // Edições de placar (07/12/2026): a lista traz cada resultado, e o aviso diz de onde vêm os dados (não há imagem ilustrativa)
+const AVISO_TATICA = 'Quadro tático em pixel art, com voz e texto feitos com IA. As respostas de cada time são análise. Sem ligação com clubes, seleções ou jogadores.';
 const AVISO_PLACAR = 'Resultados da ESPN (dados públicos). Cartões de placar só com texto, sem escudos: sem ligação com os clubes.';
 function legendaRede(pauta, rede) {
   const k = pauta.roteiro || {};
   const linhas = [];
-  const placar = pauta.categoria === 'placar';
+  const placar = pauta.categoria === 'placar', tatica = pauta.categoria === 'tatica';
   if (rede !== 'youtube') linhas.push(String(k.titulo || '').trim(), '');
   linhas.push(String(k.descricao || '').trim(), '');
-  linhas.push(placar ? '⚽ Resultados:' : pauta.categoria === 'atemporal' ? '⚽ Neste vídeo:' : '⚽ Neste giro:');
+  linhas.push(placar ? '⚽ Resultados:' : pauta.categoria === 'atemporal' || tatica ? '⚽ Neste vídeo:' : '⚽ Neste giro:');
   for (const c of k.cenas || []) {
     if (!c.placar) { linhas.push('• ' + semAsterisco(c.tela)); continue; }
     linhas.push('• ' + c.placar.competicao + ':');
@@ -492,7 +493,7 @@ function legendaRede(pauta, rede) {
   if (creditos.length) linhas.push('Imagens: ' + creditos.join(' · '));
   const aviso = placar ? (pauta.placar && pauta.placar.fonte === 'noticias' ? AVISO_PLACAR.replace('Resultados da ESPN (dados públicos)', 'Resultados confirmados em 2 veículos')
     : AVISO_PLACAR) + (pauta.placar && pauta.placar.incompleto ? ' A lista pode estar incompleta.' : '')
-    : pauta.categoria === 'atemporal' ? AVISO_IA.replace('Cada notícia foi checada', 'As informações foram checadas') : AVISO_IA;
+    : tatica ? AVISO_TATICA : pauta.categoria === 'atemporal' ? AVISO_IA.replace('Cada notícia foi checada', 'As informações foram checadas') : AVISO_IA;
   linhas.push('', (REDES_SEM_MARCA_IA.includes(rede) ? AVISO_IA_META + ' ' : '') + aviso, '', hashtagsFinais(k.hashtags).join(' '));
   let texto = linhas.join('\n');
   if (rede === 'youtube') texto = texto.replace(/[<>]/g, '');   // o YouTube recusa descrição com < ou >

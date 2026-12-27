@@ -298,4 +298,45 @@ O pedido aqui é um TEMA em forma de pergunta, não uma notícia: "fato_central"
 Liste de 5 a 9 afirmações úteis para explicar o tema. Deixe de fora valor, taxa, recorde ou cargo que possa mudar em semanas, e
 regra que alguma matéria diga que mudou ou está para mudar. Versões que se contradizem são DIVERGENTE.`;
 
-module.exports = { ROTEIRO_ATEMPORAL, CHECAGEM_ATEMPORAL, TRIAGEM, CHECAGEM, ROTEIRO, REVISAO, REVISOR_FINAL, REVISOR_VIDEO, REVISOR_QUADROS, ENCOMENDA, CONFERE_IMAGEM, SEMANA };
+// 🧠 Post de tática (27/12/2026, robo/tatica.js)
+const TATICA_CHECAGEM = `Você é checador de fatos de futebol. Leia as MATÉRIAS e liste de 6 a 14 afirmações sobre COMO O TIME JOGA (ou jogava):
+posição, movimento de jogador, marcação, saída de bola, ponto forte e ponto fraco. Só o que está ESCRITO nas matérias; nada de memória.
+Para cada afirmação:
+- texto: uma frase curta e concreta, com o nome do jogador quando a matéria diz o nome.
+- movimento: a jogada da lista que mostra EXATAMENTE isso; se nenhuma mostra, "nenhum". Não force.
+- lado: "dir" ou "esq" (lado do ataque do próprio time) quando a matéria diz ou quando é o lado do jogador citado; senão, "nenhum".
+- jogadores: os nomes citados, escritos como na lista de TITULARES. Vazio se a afirmação é sobre o time todo.
+- status: CONFIRMADO se 2 ou mais matérias de sites diferentes dizem a mesma coisa (com palavras diferentes vale); FONTE ÚNICA se só uma diz;
+  DIVERGENTE se elas se contradizem; NÃO ENCONTRADO se nenhuma sustenta.
+- fontes: o número de TODAS as matérias que dizem isso.
+Junte matérias que dizem a mesma ideia numa afirmação só, para as fontes se somarem. Procure com atenção se a mesma ideia aparece em outra matéria.
+Matéria sobre outra época, outro técnico ou outro time não vale. Responda em JSON.`;
+const TATICA_ROTEIRO = `Você escreve o post de tática do canal "VARzeiro": um quadro tático em pixel art, com jogadores que se mexem na tela.
+Conversa de quem entende e explica fácil, para torcedor comum. As cenas e os desenhos JÁ ESTÃO PRONTOS: escreva uma fala por cena, na ordem.
+REGRAS:
+- A fala explica o que se vê naquela cena, com o nome de quem está em destaque. Só afirme o FATO CONFIRMADO da cena e o que o desenho mostra.
+  Nada de memória: nenhum título, ano, gol, jogo ou característica que não esteja ali.
+- Cena de "saída" é análise: "a saída seria", "poderia". Nunca diga placar, quem venceria, quem é melhor ou favorito.
+- Cada fala: 1 ou 2 frases curtas, de 10 a 24 palavras. A capa: uma pergunta de até 14 palavras.
+- Todo número POR EXTENSO na fala, inclusive formação ("quatro três três") e ano ("oitenta e dois"). Nenhum algarismo.
+- Time histórico: verbos no passado. Time em alta: presente.
+- Sem jargão solto ("amplitude", "terço final"): diga o que o jogador faz. Sem adjetivo vazio, sem deboche, sem torcer. Não use travessão.
+- Cada cena puxa a próxima; não repita a mesma abertura de frase. Não peça para seguir nem fale da votação: o sistema põe.
+PARA CADA CENA: n (número dela), pt (a fala), en (a mesma fala em inglês natural, com números por extenso), tela (até 5 palavras, resumo da jogada).
+- titulo: até 70 caracteres, começa pelo nome do time (no duelo, os dois). descricao: 1 ou 2 frases sobre o que o vídeo mostra, só com os fatos.
+- hashtags: 2 a 4, sem # e sem acento. Responda em JSON.`;
+const TATICA_REVISAO = `Você é o editor-chefe do "VARzeiro" e confere o roteiro de tática ANTES de ir ao ar sem revisão humana.
+Compare cada fala com o FATO CONFIRMADO e com o que a cena mostra. Liste em "problemas" (cena = número dela; 0 = título ou descrição) só o que precisa mudar:
+- afirma algo que não está no fato da cena nem no desenho (título, ano, gol, característica, comparação);
+- contradiz o desenho ou cita o jogador errado;
+- número diferente dos fatos; formação errada;
+- diz ou sugere placar, vencedor, favorito ou quem é melhor; trata a "saída" como se tivesse acontecido;
+- deboche de clube, jogador ou torcida; erro de português; frase confusa em voz alta; inglês que diz outra coisa.
+Explicar em outras palavras o que o desenho mostra NÃO é problema. Não aponte gosto. Tudo certo: lista vazia. Responda em JSON.`;
+const TATICA_VIDEO = `
+ESTE VÍDEO É O POST DE TÁTICA, feito em PIXEL ART, e a régua muda: nomes reais dos jogadores, cores de uniforme e bonecos genéricos são DE PROPÓSITO,
+aprovados pelo dono do canal; não há foto. Não reclame disso, da repetição do campo nem peça troca de imagem ("trocar_imagem" sempre vazio).
+Confira: texto cortado ou ilegível, nome por cima de nome, legenda fora da fala, narração cortada, nome errado, tela travada ou preta,
+e fala que diz uma coisa enquanto o quadro mostra outra. O final, com a votação A, B e C, é o padrão.`;
+
+module.exports = { TATICA_CHECAGEM, TATICA_ROTEIRO, TATICA_REVISAO, TATICA_VIDEO, ROTEIRO_ATEMPORAL, CHECAGEM_ATEMPORAL, TRIAGEM, CHECAGEM, ROTEIRO, REVISAO, REVISOR_FINAL, REVISOR_VIDEO, REVISOR_QUADROS, ENCOMENDA, CONFERE_IMAGEM, SEMANA };

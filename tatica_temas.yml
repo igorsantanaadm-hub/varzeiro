@@ -1,0 +1,89 @@
+# 🧠 Temas do post de tática (19h). Pode acrescentar, trocar a ordem ou apagar pelo site do GitHub.
+# Os três tipos se revezam: time em alta → time histórico → duelo. O robô pega o mais votado (/voto no Telegram) ou o primeiro ainda não usado.
+
+# Time em alta: o robô olha a tabela destas ligas (ESPN) e pega um dos líderes
+em_alta:
+  - { codigo: eng.1, nome: Campeonato Inglês, en: Premier League }
+  - { codigo: bra.1, nome: Brasileirão, en: Brazilian league }
+  - { codigo: esp.1, nome: Campeonato Espanhol, en: Spanish league }
+  - { codigo: ita.1, nome: Campeonato Italiano, en: Italian league }
+  - { codigo: ger.1, nome: Campeonato Alemão, en: German league }
+  - { codigo: fra.1, nome: Campeonato Francês, en: French league }
+
+# Times históricos.
+#   jogo: { liga, data, time } = a escalação, a formação e as camisas vêm da ESPN (completa de 2011 em diante; "time" é a sigla de lá)
+#   lugares = escalação escrita à mão, do goleiro ao ponta-esquerda (ordem em confronto/movimentos.js). Sai sem número na camisa.
+#   ficha = time que já está pronto em confronto/times.json
+#   busca = o que procurar nas matérias · uniforme = cores (listra = em pé, faixa = deitada)
+historicos:
+  - chave: brasil82
+    nome: Brasil 82
+    en: Brazil 82
+    busca: seleção brasileira de 1982 Telê Santana
+    formacao: 4-2-3-1
+    lugares: [Waldir Peres, Leandro, Júnior, Falcão, Oscar, Luizinho, Sócrates, Toninho Cerezo, Serginho, Zico, Éder]
+    uniforme: { camisa: '#FFD21F', detalhe: '#0B8F47', calcao: '#1F5FD0', meia: '#FFFFFF', numero: '#0B7A3D' }
+  - chave: flamengo19
+    nome: Flamengo 2019
+    busca: Flamengo 2019 Jorge Jesus
+    jogo: { liga: conmebol.libertadores, data: '20191123', time: FLA }
+    uniforme: { camisa: '#C8102E', faixa: '#17120F', detalhe: '#17120F', calcao: '#FFFFFF', meia: '#C8102E', numero: '#FFFFFF' }
+  - chave: milan89
+    nome: Milan 89
+    busca: Milan de Arrigo Sacchi 1989
+    formacao: 4-4-2
+    lugares: [Galli, Tassotti, Maldini, Rijkaard, Costacurta, Baresi, Colombo, Ancelotti, Van Basten, Gullit, Donadoni]
+    uniforme: { camisa: '#C8102E', listra: '#17120F', detalhe: '#17120F', calcao: '#FFFFFF', meia: '#FFFFFF', numero: '#FFFFFF' }
+  - chave: santos62
+    nome: Santos 62
+    busca: Santos de Pelé 1962
+    formacao: 4-2-4
+    lugares: [Gilmar, Lima, Dalmo, Zito, Mauro, Calvet, Dorval, Mengálvio, Coutinho, Pelé, Pepe]
+    uniforme: { camisa: '#FFFFFF', detalhe: '#D8DCE2', calcao: '#FFFFFF', meia: '#FFFFFF', numero: '#17120F' }
+  - chave: barcelona11
+    nome: Barcelona 2011
+    busca: Barcelona de Guardiola 2011
+    ficha: barcelona11
+    camisas: [1, 2, 22, 16, 14, 3, 6, 8, 10, 17, 7]
+  - chave: alemanha14
+    nome: Alemanha 2014
+    en: Germany 2014
+    busca: Alemanha campeã da Copa de 2014 Joachim Löw
+    jogo: { liga: fifa.world, data: '20140713', time: GER }
+    uniforme: { camisa: '#FFFFFF', detalhe: '#D5202E', calcao: '#FFFFFF', meia: '#FFFFFF', numero: '#17120F' }
+  - chave: holanda74
+    nome: Holanda 74
+    en: Holland 74
+    busca: Holanda de 1974 Laranja Mecânica Rinus Michels
+    ficha: holanda74
+  - chave: bayern20
+    nome: Bayern 2020
+    busca: Bayern de Munique 2020 Hansi Flick
+    jogo: { liga: uefa.champions, data: '20200823', time: MUN }
+    uniforme: { camisa: '#D5202E', detalhe: '#FFFFFF', calcao: '#D5202E', meia: '#D5202E', numero: '#FFFFFF' }
+  - chave: brasil70
+    nome: Brasil 70
+    en: Brazil 70
+    busca: seleção brasileira de 1970 Zagallo
+    ficha: brasil70
+    camisas: [1, 4, 16, 5, 2, 3, 10, 8, 9, 7, 11]
+  - chave: liverpool19
+    nome: Liverpool 2019
+    busca: Liverpool de Jürgen Klopp 2019
+    jogo: { liga: uefa.champions, data: '20190601', time: LIV }
+    uniforme: { camisa: '#C8102E', detalhe: '#FFFFFF', calcao: '#C8102E', meia: '#C8102E', numero: '#FFFFFF' }
+  - chave: espanha12
+    nome: Espanha 2012
+    en: Spain 2012
+    busca: Espanha campeã da Eurocopa 2012 Del Bosque falso 9
+    jogo: { liga: uefa.euro, data: '20120701', time: ESP }
+    uniforme: { camisa: '#D5202E', detalhe: '#FFD21F', calcao: '#1D2F66', meia: '#1D2F66', numero: '#FFD21F' }
+
+# Duelos: as chaves da lista de cima
+duelos:
+  - [santos62, milan89]
+  - [brasil82, holanda74]
+  - [flamengo19, liverpool19]
+  - [brasil70, barcelona11]
+  - [alemanha14, espanha12]
+  - [bayern20, barcelona11]

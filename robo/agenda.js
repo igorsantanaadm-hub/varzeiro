@@ -18,10 +18,10 @@ function quandoHora(hora, agora = new Date(), minuto = 0) {
 
 // As edições do config.yml, em ordem de horário de publicação:
 // [{ nome: 'dia', tipo: 'giro', hora: 12, minuto: 30, texto: '12:30', largada: { hora: 10, minuto: 37, texto: '10:37' }, atraso_max_min, ... }]
-// tipo: "giro" (notícias do dia), "placar" (resultados de ontem) ou "fechamento" (resultados da noite, só jogos encerrados).
+// tipo: "giro" (notícias do dia), "placar" (resultados de ontem) "fechamento" (resultados da noite, só jogos encerrados) ou "tatica" (robo/tatica.js).
 // Sem "largada" no config, a rodada começa 2 h antes da publicação. "atraso_max_min": até quantos minutos DEPOIS do
 // horário da edição uma rodada atrasada ainda vale (a edição sai na hora, sem pular para o dia seguinte).
-const ATRASO_PADRAO = { giro: 180, placar: 120, fechamento: 40 };
+const ATRASO_PADRAO = { tatica: 180, giro: 180, placar: 120, fechamento: 40 };
 const hm = (txt, padrao) => {
   const [h, m] = String(txt || padrao).split(':').map(Number);
   return { hora: h, minuto: m || 0, texto: String(txt || padrao) };
@@ -29,7 +29,7 @@ const hm = (txt, padrao) => {
 function edicoes(cfg) {
   const lista = (cfg.edicoes || [{ nome: 'manhã', publica: '07:30' }, { nome: 'noite', publica: '18:30' }]).map(e => {
     const pub = hm(e.publica, '07:30');
-    const tipo = ['placar', 'fechamento'].includes(e.tipo) ? e.tipo : 'giro';
+    const tipo = ['placar', 'fechamento', 'tatica'].includes(e.tipo) ? e.tipo : 'giro';
     const larg = e.largada ? hm(e.largada) : (() => { const t = (pub.hora * 60 + pub.minuto - 120 + 1440) % 1440;
       return { hora: Math.floor(t / 60), minuto: t % 60, texto: String(Math.floor(t / 60)).padStart(2, '0') + ':' + String(t % 60).padStart(2, '0') }; })();
     return Object.assign({}, e, { nome: String(e.nome || ''), tipo, hora: pub.hora, minuto: pub.minuto, texto: pub.texto, largada: larg,

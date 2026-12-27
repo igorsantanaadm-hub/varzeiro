@@ -325,6 +325,7 @@ async function revisar(cfg, roteiro, noticias) {
 // Ajuste pedido pelo Telegram (novo gancho, mais curto, instrução livre): reescreve e reconfere.
 // Os fatos e as fontes nunca mudam: só o texto.
 async function refazerRoteiro(cfg, pauta, instrucao) {
+  if (pauta.categoria === 'tatica') throw new Error('o vídeo de tática não aceita ajuste de texto pelo Telegram (cada fala acompanha um desenho). Descarte, se não gostou.');
   cfg = r.cfgDoFormato(cfg, pauta);   // vídeo do estoque: 1 tema, duração própria
   const todas = (pauta.noticias || []).concat(pauta.noticias_fora || []);   // pode trazer de volta uma que ficou de fora
   const novo = await escrever(cfg, todas, pauta.edicao,
@@ -412,7 +413,7 @@ async function entregar(cfg, pauta, decisao, modoRev) {
   if (!res.salvar) throw new Error('o revisor aprovou, mas a pauta não aceitou: ' + res.aviso);
   pauta.historico.push({ ts: new Date().toISOString(), acao: 'aprovada pelo agente revisor' });
   c.salvarJson(path.join(c.ARQ.pautas, pauta.id + '.json'), pauta);
-  for (const reg of res.registros || []) if (pauta.categoria !== 'placar' || reg.arquivo !== 'temas') c.acrescentarJsonl(c.ARQ[reg.arquivo], reg.dados);
+  for (const reg of res.registros || []) if ((pauta.categoria !== 'placar' && pauta.categoria !== 'tatica') || reg.arquivo !== 'temas') c.acrescentarJsonl(c.ARQ[reg.arquivo], reg.dados);
   // a produção espera esta rodada salvar no repositório (mesmo grupo "giro-dados") e então começa
   if (!(await c.dispararWorkflow('producao.yml', {})))
     await c.avisarErro('revisor — chamar a produção', 'a pauta ' + pauta.id + ' foi aprovada, mas não consegui começar a produção. ' +
@@ -444,8 +445,9 @@ async function principal() {
   }
   c.log('edição ' + edicao.nome + ' (' + edicao.tipo + ') de ' + ag.diaHoraBR(edicao.publicar_em));
   if (edicao.tipo !== 'giro') {
-    try { await require('./placar').principal(cfg, edicao, agora); }
-    catch (e) { await c.avisarErro('placar — ' + edicao.nome, e); process.exitCode = 1; }
+    const modulo = edicao.tipo === 'tatica' ? 'tatica' : 'placar';
+    try { await require('./' + modulo).principal(cfg, edicao, agora); }
+    catch (e) { await c.avisarErro(modulo + ' — ' + edicao.nome, e); process.exitCode = 1; }
     return;
   }
   let passo = 'encomendas';

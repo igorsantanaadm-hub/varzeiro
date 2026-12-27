@@ -41,7 +41,7 @@ function boneco(l, n, x, y, e = 1, o = {}) {
   if (cab === 'entradas') { b(-4, -22 + s, 1, 4, corCab); b(3, -22 + s, 1, 4, corCab); b(-1, -23 + s, 2, 1, corCab); }
   b(-2, -19 + s, 1, 1, '#15151F'); b(1, -19 + s, 1, 1, '#15151F');
   if (barba === 'bigode') b(-2, -18 + s, 4, 1, corCab); if (barba === 'barba') { b(-3, -17 + s, 6, 1, corCab); b(-3, -18 + s, 1, 1, corCab); b(2, -18 + s, 1, 1, corCab); } if (barba === 'cavanhaque') b(-1, -17 + s, 2, 1, corCab);
-  if (!o.semNumero) { g.save(); if (o.vira) g.scale(-1, 1); numero(n, 0, -13 + s, gol ? '#fff' : U.numero); g.restore(); }
+  if (!o.semNumero && !T.semNumero) { g.save(); if (o.vira) g.scale(-1, 1); numero(n, 0, -13 + s, gol ? '#fff' : U.numero); g.restore(); }
   g.restore();
 }
 function bolinha(x, y, e = 1) { q(x - 3 * e, y - 2 * e, 6 * e, 4 * e, TINTA); q(x - 2 * e, y - 3 * e, 4 * e, 6 * e, TINTA); q(x - 2 * e, y - 2 * e, 4 * e, 4 * e, '#fff'); q(x - e / 2, y - e / 2, e, e, TINTA); }
@@ -108,7 +108,7 @@ const CENAS = {
     const v = Math.abs(Math.sin(t * 5)) * 3, z = 1 + p(0, d, t) * .05; boneco(l1, n1, 78, 218 - v, 6.8 * z); boneco(l2, n2, 194, 384 - 3 + v, 6.8 * z, { vira: true });
     texto(D.times[l1].nome.toUpperCase(), 135, 38, 35, '#fff', { max: 240 }); texto(b.rotulo ? b.rotulo[D.idioma || 'pt'] : D.times[l2].nome.toUpperCase(), 135, comLeg() ? 428 : 410, 35, b.rotulo ? '#FFE27A' : '#fff', { max: 240 });
     if (b.pergunta) { texto('?', 205, 142, 105 + Math.sin(t * 6) * 5, '#FFE27A', { giro: .1 }); etiqueta(D.times[l1].jogadores[n1].nome.toUpperCase(), 78, 232, 19, '#fff'); }
-    else if (!b.rotulo) texto('+', 135, 240, 60 + Math.sin(t * 6) * 4, '#FFE27A');
+    else if (!b.rotulo) texto(b.versus ? '×' : '+', 135, 240, 60 + Math.sin(t * 6) * 4, '#FFE27A');
   },
   quadro(t, d, b) { fundo(t); const k = suave(p(0, 1.2, t)), a = b.camAntes; janela(b, t, d, telaDoCampo(), b.cam.map((v, i) => mix(a[i], v, k))); cabeca(t, b); },
   compara(t, d, b) { fundo(t); b.quadros.forEach((c, i) => { const alt = comLeg() ? 160 : 190, y = 26 + i * alt, k = suave(p(i * d * .4, i * d * .4 + .35, t + (i ? 0 : .35))); if (k <= 0) return; g.save(); g.translate((1 - k) * (i ? L : -L), 0);
