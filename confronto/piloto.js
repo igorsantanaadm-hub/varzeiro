@@ -1,76 +1,82 @@
-// 🎬 Monta o vídeo do duelo tático. Uso: node confronto/piloto.js [pt|en] [--quadros] · sai em saida/confronto/ (nunca vai para o repo)
+// 🎬 Monta os vídeos de tática. Uso: node confronto/piloto.js <como-jogavam|dois-duelos> [--quadros] · sai em saida/confronto/ (nunca vai para o repo)
+// Um canal, dois idiomas: a IMAGEM é uma só e as duas narrações têm a mesma duração. Saem, por vídeo:
+//   <nome>-pt.mp4 e <nome>-en.mp4 (mesma imagem) · <nome>-en.m4a (faixa extra para o YouTube Studio) · legendas .srt dos dois idiomas
 // Não publica nada, não usa IA nem cota: a voz é o Kokoro, que roda aqui mesmo.
 const fs = require('fs'), path = require('path');
 const { execFileSync, spawn } = require('child_process');
 const { once } = require('events');
 const c = require('../robo/comum'), voz = require('../robo/voz');
-const { blocos: ROTEIRO, TELA, INICIO, naLegenda } = require('./duelo'), TIMES = require('./times.json');
+const { VIDEOS } = require('./duelo'), TIMES = require('./times.json');
 
 const FPS = 30;
 const VOZES = { pt: { voz: 'pm_santa', idioma: 'pt-br', velocidade: 1.12 }, en: { voz: 'am_michael', idioma: 'en-us', velocidade: 1.18 } };
-const JOGO = { a: 'brasil70', b: 'barcelona11' };
-
-// legenda não termina com 1 ou 2 palavras soltas: elas voltam para o pedaço anterior
-const semSobra = l => (l.length > 1 && l[l.length - 1].split(' ').length < 3 ? l.slice(0, -2).concat(l.slice(-2).join(' ')) : l);
+// a voz lê do jeito que se fala; a legenda mostra o nome certo
+const PRONUNCIA = { pt: [['Messi', 'Méssi'], ['Busquets', 'Busquéts'], ['Villa', 'Vília'], ['Mascherano', 'Mastcherano']],
+  en: [['1970', 'nineteen seventy'], ['2011', 'twenty eleven'], ['Busquets', 'Booskets'], ['Villa', 'Veeya'], ['Gérson', 'Zherson'], ['Jairzinho', 'Zhair-zeenyo'], ['Tostão', 'Tostown'], ['Piazza', 'Pee-ahtsa'], ['Mascherano', 'Mastcherahno'], ['Alves', 'Alvess']] };
+const falar = (f, id) => PRONUNCIA[id].reduce((s, [de, para]) => s.replaceAll(de, para), f);
+const naLegenda = f => f.replace(/quatro três três|four three three/, '4-3-3').replace('quatro contra três', '4 contra 3').replace('four against three', '4 against 3').replace('Quarenta e um', '41').replace('Forty one', '41');
+const semSobra = l => (l.length > 1 && l[l.length - 1].split(' ').length < 3 ? l.slice(0, -2).concat(l.slice(-2).join(' ')) : l);   // legenda não termina com 1 ou 2 palavras soltas
+const hora = s => { const m = Math.round(s * 1000), d = (n, k = 2) => String(n).padStart(k, '0'); return `${d(Math.floor(m / 3600000))}:${d(Math.floor(m / 60000) % 60)}:${d(Math.floor(m / 1000) % 60)},${d(m % 1000, 3)}`; };
 
 async function main() {
-  const idioma = process.argv[2] === 'en' ? 'en' : 'pt', soQuadros = process.argv.includes('--quadros');
-  const a = TIMES[JOGO.a], b = TIMES[JOGO.b];
-  let ultimo = INICIO, dueloAntes = 0;   // cada quadro começa onde o anterior terminou
-  const blocos = ROTEIRO.map(x => {
-    const y = { ...x, fala: x[idioma], titulo: x.titulo && x.titulo[idioma], conta: x.conta && [x.conta[0][idioma], x.conta[1]], antes: x.antes || ultimo, novo: x.titulo && x.titulo[idioma] !== dueloAntes };
-    if (x.estado) { ultimo = x.estado; dueloAntes = y.titulo; } return y;
-  });
-  const pasta = path.join(c.RAIZ, 'saida', 'confronto', idioma); fs.mkdirSync(pasta, { recursive: true });
+  const nome = process.argv[2], soQuadros = process.argv.includes('--quadros');
+  if (!VIDEOS[nome]) throw new Error('escolha o vídeo: ' + Object.keys(VIDEOS).join(' ou '));
+  let ultimo = null, camAntes = [50, 50, 1];
+  const blocos = VIDEOS[nome].map(x => { const y = { ...x, tipo: x.tipo || 'quadro', antes: x.antes || ultimo || x.estado, camAntes }; if (x.estado) { ultimo = x.estado; camAntes = x.cam; } return y; });
+  const pasta = path.join(c.RAIZ, 'saida', 'confronto', nome); fs.mkdirSync(pasta, { recursive: true });
 
-  // 1. voz: um arquivo por bloco
-  await voz.baixarModelo();
-  const pedido = path.join(pasta, 'voz.json'), trechos = blocos.map((x, i) => ({ texto: x.fala, destino: path.join(pasta, `voz${i}.wav`) }));
-  fs.writeFileSync(pedido, JSON.stringify({ ...voz.caminhos(), ...VOZES[idioma], trechos }));
-  const audios = JSON.parse(execFileSync('python3', [path.join(c.RAIZ, 'ferramentas', 'voz.py'), pedido], { encoding: 'utf8', stdio: ['ignore', 'pipe', 'inherit'] }).trim().split('\n').pop());
+  // 1. as duas narrações, um arquivo por bloco
+  await voz.baixarModelo(); const audios = {};
+  for (const id of ['pt', 'en']) {
+    const pedido = path.join(pasta, `voz-${id}.json`);
+    fs.writeFileSync(pedido, JSON.stringify({ ...voz.caminhos(), ...VOZES[id], trechos: blocos.map((x, i) => ({ texto: falar(x[id], id), destino: path.join(pasta, `voz-${id}${i}.wav`) })) }));
+    audios[id] = JSON.parse(execFileSync('python3', [path.join(c.RAIZ, 'ferramentas', 'voz.py'), pedido], { encoding: 'utf8', stdio: ['ignore', 'pipe', 'inherit'] }).trim().split('\n').pop());
+  }
 
-  // 2. linha do tempo: cada cena dura o que a voz dura
-  let t = 0; const legendas = [], eventos = [{ t: 0.05, tipo: 'apito' }];
+  // 2. linha do tempo única: cada cena dura o idioma mais comprido
+  let t = 0; const eventos = [{ t: 0.05, tipo: 'apito' }], srt = { pt: [], en: [] };
   blocos.forEach((x, i) => {
-    x.de = t; x.voz = t + 0.05; x.ate = x.voz + audios[i].duracao + (x.tipo === 'cta' ? 0.7 : x.resposta ? 0.25 : 0.05);
-    const frases = voz.frases(naLegenda(x.fala)).flatMap(f => semSobra(voz.dividirLegenda(f))); let u = x.voz;
-    voz.repartirDuracao(frases, audios[i].duracao - 0.25).forEach((d, k) => { legendas.push({ de: u, ate: u + d, texto: frases[k] }); u += d; });
+    x.de = t; x.voz = t + 0.05; x.ate = x.voz + Math.max(audios.pt[i].duracao, audios.en[i].duracao) + (x.tipo === 'voto' ? 0.6 : 0.05);
+    for (const id of ['pt', 'en']) { const f = voz.frases(naLegenda(x[id])).flatMap(s => semSobra(voz.dividirLegenda(s))); let u = x.voz; voz.repartirDuracao(f, audios[id][i].duracao - 0.25).forEach((d, k) => { srt[id].push(`${srt[id].length + 1}\n${hora(u)} --> ${hora(u + d)}\n${f[k]}\n`); u += d; }); }
     const d = x.ate - x.de;
-    if (x.passe) eventos.push({ t: t + d * .4, tipo: 'chute' });
-    if (x.conta) eventos.push({ t: t + d * .5, tipo: 'bipe' });
-    if (x.resposta || (x.duelo && x.novo)) eventos.push({ t: t + .05, tipo: 'bipe' });
-    if (x.tipo === 'cta') eventos.push(...[.22, .42, .68].map(k => ({ t: t + d * k, tipo: 'bipe' })));
+    if (x.passe) eventos.push({ t: t + d * .35, tipo: 'chute' });
+    if (x.nota) eventos.push({ t: t + .7, tipo: 'bipe' });
+    if (x.tipo === 'compara') eventos.push({ t: t + .05, tipo: 'bipe' }, { t: t + d * .4, tipo: 'bipe' });
+    if (x.tipo === 'voto') eventos.push(...[.15, .5, .85].map(k => ({ t: t + k, tipo: 'bipe' })));
     t = x.ate;
   });
-  const dados = { times: [a, b].map(x => ({ nome: x.nome[idioma], cor: x.cor, sombra: x.sombra, texto: x.texto })), blocos, legendas, tela: TELA[idioma] };
+  for (const id of ['pt', 'en']) fs.writeFileSync(path.join(pasta, `${nome}-${id}.srt`), srt[id].join('\n'));
+  const dados = { times: { A: TIMES.brasil70, B: TIMES.barcelona11 }, blocos };
 
-  // 3. desenho quadro a quadro
+  // 3. a imagem, uma vez só
   const { chromium } = require('playwright-core');
   const nav = await chromium.launch({ executablePath: process.env.CHROME_PATH || ['/usr/bin/google-chrome', '/opt/pw-browsers/chromium'].find(p => fs.existsSync(p)) });
   const mudo = path.join(pasta, 'mudo.mp4');
   try {
-    const pag = await nav.newPage({ viewport: { width: 1080, height: 1920 } });
-    pag.on('pageerror', e => { throw e; });
+    const pag = await nav.newPage({ viewport: { width: 1080, height: 1920 } }); pag.on('pageerror', e => { throw e; });
     await pag.setContent(fs.readFileSync(path.join(__dirname, 'cena.html'), 'utf8'));
     const fonte = fs.readFileSync(path.join(__dirname, 'fontes', 'jersey-10-latin-400-normal.woff2')).toString('base64');
     await pag.evaluate(async ({ dados, fonte }) => { window.D = dados; document.fonts.add(await new FontFace('Pixel', `url(data:font/woff2;base64,${fonte})`).load()); }, { dados, fonte });
     const quadro = async s => Buffer.from(await pag.evaluate(s => { desenhar(s); return document.getElementById('c').toDataURL('image/jpeg', .93).split(',')[1]; }, s), 'base64');
-    for (const [i, x] of blocos.entries()) for (const k of [0.45, 0.9]) fs.writeFileSync(path.join(pasta, `q${String(i).padStart(2, '0')}-${k * 10}.jpg`), await quadro(x.de + (x.ate - x.de) * k));
-    if (soQuadros) return console.log(blocos.map(x => `${x.de.toFixed(1)}s ${x.tipo}: ${x.fala}`).join('\n'), '\nduração', t.toFixed(1));
-    const ff = spawn('ffmpeg', ['-y', '-v', 'error', '-f', 'image2pipe', '-framerate', String(FPS), '-c:v', 'mjpeg', '-i', '-', '-c:v', 'libx264', '-crf', '19', '-preset', 'medium', '-pix_fmt', 'yuv420p', mudo], { stdio: ['pipe', 'inherit', 'inherit'] });
+    for (const [i, x] of blocos.entries()) for (const k of [0.35, 0.9]) fs.writeFileSync(path.join(pasta, `q${String(i).padStart(2, '0')}-${k * 100}.jpg`), await quadro(x.de + (x.ate - x.de) * k));
+    console.log(blocos.map((x, i) => `${x.de.toFixed(1)}s ${x.tipo} (pt ${audios.pt[i].duracao.toFixed(1)} · en ${audios.en[i].duracao.toFixed(1)})`).join('\n'), '\nduração', t.toFixed(1));
+    if (soQuadros) return;
+    const ff = spawn('ffmpeg', ['-y', '-v', 'error', '-f', 'image2pipe', '-framerate', String(FPS), '-c:v', 'mjpeg', '-i', '-', '-c:v', 'libx264', '-crf', '20', '-preset', 'medium', '-pix_fmt', 'yuv420p', mudo], { stdio: ['pipe', 'inherit', 'inherit'] });
     const fechou = once(ff, 'close');
     for (let i = 0; i < Math.round(t * FPS); i++) if (!ff.stdin.write(await quadro(i / FPS))) await once(ff.stdin, 'drain');
     ff.stdin.end(); if ((await fechou)[0]) throw new Error('o FFmpeg falhou no vídeo');
   } finally { await nav.close(); }
 
-  // 4. som: voz + estádio + trilha própria baixinha
+  // 4. o som de cada idioma: voz + estádio + trilha própria baixinha
   const pe = path.join(pasta, 'efeitos.json'), efeitos = path.join(pasta, 'efeitos.wav');
   fs.writeFileSync(pe, JSON.stringify({ duracao: t, destino: efeitos, eventos })); execFileSync('python3', [path.join(__dirname, 'efeitos.py'), pe], { stdio: 'inherit' });
-  const entradas = ['-i', mudo, '-i', efeitos, '-stream_loop', '-1', '-i', path.join(c.RAIZ, 'assets', 'trilhas', 'propria-pulso.mp3')].concat(audios.flatMap(x => ['-i', x.destino]));
-  const n = blocos.length, vozes = blocos.map((x, i) => `[${i + 3}:a]adelay=${Math.round(x.voz * 1000)}:all=1[v${i}]`).join(';');
-  const filtro = `${vozes};${blocos.map((_, i) => `[v${i}]`).join('')}amix=inputs=${n}:normalize=0:duration=longest,volume=1.7,apad[voz];[1:a]volume=0.35[ef];[2:a]volume=0.14[tr];[voz][ef][tr]amix=inputs=3:normalize=0:duration=longest,loudnorm=I=-14:TP=-1.5,atrim=0:${t.toFixed(3)}[s]`;
-  const final = path.join(pasta, `${JOGO.a}-x-${JOGO.b}-${idioma}.mp4`);
-  execFileSync('ffmpeg', ['-y', '-v', 'error', ...entradas, '-filter_complex', filtro, '-map', '0:v', '-map', '[s]', '-c:v', 'copy', '-c:a', 'aac', '-b:a', '160k', '-ar', '48000', '-movflags', '+faststart', '-t', t.toFixed(3), final]);
-  console.log('pronto:', final, t.toFixed(1) + 's');
+  for (const id of ['pt', 'en']) {
+    const entradas = ['-i', efeitos, '-stream_loop', '-1', '-i', path.join(c.RAIZ, 'assets', 'trilhas', 'propria-pulso.mp3')].concat(audios[id].flatMap(x => ['-i', x.destino]));
+    const filtro = `${blocos.map((x, i) => `[${i + 2}:a]adelay=${Math.round(x.voz * 1000)}:all=1[v${i}]`).join(';')};${blocos.map((_, i) => `[v${i}]`).join('')}amix=inputs=${blocos.length}:normalize=0:duration=longest,volume=1.7,apad[voz];[0:a]volume=0.35[ef];[1:a]volume=0.14[tr];[voz][ef][tr]amix=inputs=3:normalize=0:duration=longest,loudnorm=I=-14:TP=-1.5,atrim=0:${t.toFixed(3)}[s]`;
+    const som = path.join(pasta, `${nome}-${id}.m4a`), final = path.join(pasta, `${nome}-${id}.mp4`);
+    execFileSync('ffmpeg', ['-y', '-v', 'error', ...entradas, '-filter_complex', filtro, '-map', '[s]', '-c:a', 'aac', '-b:a', '160k', '-ar', '48000', '-t', t.toFixed(3), som]);
+    execFileSync('ffmpeg', ['-y', '-v', 'error', '-i', mudo, '-i', som, '-map', '0:v', '-map', '1:a', '-c', 'copy', '-movflags', '+faststart', final]);
+    console.log('pronto:', final);
+  }
 }
 main().catch(e => { console.error('❌ confronto:', e.message); process.exit(1); });

@@ -239,8 +239,8 @@
 - Prompt do roteiro ganhou as duas regras com exemplos ("Atlético procura Rodrigo Caetano"; "Mbappé marca e Real vence"). Em todos os giros guardados, só o V261210-1 é barrado, nos 2 casos. +1 teste (149).
 - Fica para o Igor: "procurado por clube" é sondagem; hoje o robô troca a palavra, não corta a notícia.
 
-## 27/12/2026 — piloto de duelo tático (`confronto/`)
-- Pedido do Igor: Brasil 70 x Barcelona 2011, quadro tático + bonecos em pixel art, em português e inglês, com chamada forte para comentar.
-- A 1ª versão (notas, simulação, lances e placar) foi descartada: ele quer "como o time X lidaria com o ponto forte do Y". Agora são 3 duelos, cada um com a resposta do outro time, sem placar.
-- Formações e camisas conferidas na busca; as fontes ficam em `confronto/times.json`. Chamada final: escolher A ou B como técnico do Brasil.
-- Não publica nada nem mexe nas edições; `ferramentas/voz.py` ganhou o campo `idioma` (padrão pt-br). Voz Kokoro: zero cota. Falta o Igor decidir sobre o canal novo.
+## 27/12/2026 — pilotos de tática com times históricos (`confronto/`)
+- Pedido do Igor, em 3 rodadas: a versão com notas, simulação e placar foi descartada; a de 3 duelos virou dois vídeos de ~48 s: `como-jogavam` (sem duelos) e `dois-duelos`.
+- Autorizado por ele só aqui: nomes reais e uniformes reais (sem escudo nem marca). Câmera que aproxima, bonecos com cabelo e barba de cada um, "antes e depois" e votação A/B/C do próximo vídeo.
+- Um canal, dois idiomas: a imagem é uma só, sem texto em português ou inglês, e as duas narrações duram o mesmo. A faixa em inglês sobe à mão no YouTube Studio (a API não aceita).
+- Fontes do jeito de jogar em `confronto/times.json`. Não publica nada; voz Kokoro (zero cota). `ferramentas/voz.py` ganhou o campo `idioma` (padrão pt-br).

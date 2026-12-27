@@ -2309,19 +2309,24 @@ function testeMelhorias() {
   n++; console.log('✅ melhorias: defeito que sobra refaz uma vez, e a IA recebe o que rendeu no canal');
 }
 
-// 27/12/2026: piloto do duelo tático (pasta confronto/)
-t('confronto: todo quadro tem 11 de cada lado, ninguém em cima de ninguém, e falas nos dois idiomas sem placar', () => {
-  const { blocos, INICIO } = require('../confronto/duelo'), T = require('../confronto/times.json');
+// 27/12/2026: pilotos de tática (pasta confronto/)
+t('confronto: 11 de cada lado sem ninguém tapado, destaques existem, falas nos dois idiomas sem placar e votação no fim', () => {
+  const { VIDEOS } = require('../confronto/duelo'), T = require('../confronto/times.json');
   const camisas = { A: Object.keys(T.brasil70.jogadores), B: Object.keys(T.barcelona11.jogadores) };
-  for (const [i, b] of blocos.entries()) {
-    assert.ok(b.pt && b.en, 'bloco ' + i + ' sem fala');
-    assert.ok(!/\d+ ?[ax] ?\d+|vence|ganha|\bwins?\b(?! the ball)/i.test(b.pt + ' ' + b.en.replace('Win the ball', '')), 'bloco ' + i + ': o duelo não prevê placar nem vencedor');
-    for (const e of [b.estado, b.antes, INICIO].filter(Boolean)) {
-      for (const l of 'AB') assert.deepStrictEqual(Object.keys(e[l]).sort(), camisas[l].slice().sort(), 'bloco ' + i);
-      const todos = ['A', 'B'].flatMap(l => Object.entries(e[l]).map(([n, p]) => [l + n, ...p]));
-      for (const [k, a] of todos.entries()) for (const z of todos.slice(k + 1)) assert.ok(Math.abs(a[1] - z[1]) >= 6 || Math.abs(a[2] - z[2]) >= 6, `bloco ${i}: ${a[0]} em cima de ${z[0]}`);
+  for (const [nome, blocos] of Object.entries(VIDEOS)) {
+    assert.strictEqual(blocos[blocos.length - 1].tipo, 'voto', nome + ': o público escolhe o próximo');
+    for (const [i, b] of blocos.entries()) {
+      const onde = nome + ' bloco ' + i; assert.ok(b.pt && b.en, onde + ' sem fala');
+      assert.ok(!/\d+ ?[ax] ?\d+|vence|ganha|\bwins?\b/i.test(b.pt + ' ' + b.en), onde + ': não prevê placar nem vencedor');
+      for (const q of b.quadros || (b.estado ? [b] : [])) {
+        for (const e of [q.estado, q.antes].filter(Boolean)) {
+          for (const l in e) assert.deepStrictEqual(Object.keys(e[l]).sort(), camisas[l].slice().sort(), onde);
+          const todos = Object.keys(e).flatMap(l => Object.entries(e[l]).map(([n, p]) => [l + n, ...p]));
+          for (const [k, a] of todos.entries()) for (const z of todos.slice(k + 1)) assert.ok(Math.abs(a[1] - z[1]) >= 6 || Math.abs(a[2] - z[2]) >= 6, `${onde}: ${a[0]} em cima de ${z[0]}`);
+        }
+        for (const f of [...(q.olha || []), ...(q.corre || []), ...(q.passe || []), ...(q.ligar || []), q.bola].filter(Boolean)) assert.ok(q.estado[f[0]][f.slice(1)], onde + ': ' + f);
+      }
     }
-    for (const f of [...(b.olha || []), ...(b.corre || []), ...(b.passe || []), ...(b.ligar || []), b.bola].filter(Boolean)) assert.ok(b.estado[f[0]][f.slice(1)], 'bloco ' + i + ': ' + f);
   }
 });
 

@@ -1,59 +1,79 @@
-// 🧠 O duelo tático Brasil 70 x Barcelona 2011: onde cada jogador fica, o que aparece riscado no quadro e o que a voz diz.
-// Não há placar nem lance inventado: cada time mostra o ponto forte e o outro mostra como poderia lidar com ele.
-// Campo: x de 0 (esquerda) a 100; y de 0 (gol do Brasil, embaixo) a 100 (gol do Barcelona). A = Brasil, B = Barcelona.
-const junta = (base, muda) => ({ A: { ...base.A, ...(muda.A || {}) }, B: { ...base.B, ...(muda.B || {}) } });
+// 🧠 Os roteiros dos vídeos de tática: onde cada jogador fica, o que aparece riscado no quadro e o que a voz diz.
+// Sem placar, sem notas e sem lance inventado. A IMAGEM serve para os dois idiomas: na tela, só nomes, números e A/B/C.
+// Campo: x de 0 (esquerda) a 100; y de 0 (embaixo) a 100 (em cima). A = Brasil, B = Barcelona.
+const junta = (base, muda) => Object.fromEntries(['A', 'B'].filter(l => base[l]).map(l => [l, { ...base[l], ...(muda[l] || {}) }]));
+const TUDO = [50, 50, 1];   // câmera: [x, y, aproximação]
 
-const INICIO = {
-  A: { 1: [50, 4], 4: [86, 24], 2: [62, 16], 3: [38, 16], 16: [14, 22], 5: [62, 31], 8: [40, 31], 7: [84, 45], 9: [58, 46], 10: [42, 44], 11: [16, 44] },
-  B: { 1: [50, 96], 2: [14, 77], 14: [38, 85], 3: [62, 85], 22: [86, 79], 16: [50, 73], 6: [34, 66], 8: [66, 66], 17: [16, 56], 10: [50, 57], 7: [84, 56] },
-};
-const FORMA_A = junta(INICIO, { A: { 11: [24, 35] } });                       // o 11 fecha no meio
-const FORMA_B = junta(FORMA_A, { B: { 10: [50, 63], 2: [12, 66] } });         // o 10 sai da área, o lateral 2 sobe
-// Barcelona com a bola no campo do Brasil: 16, 6, 8 e 10 contra 5, 8 e 11
-const MEIO_4x3 = { A: { 1: [50, 3], 4: [88, 15], 2: [62, 14], 3: [38, 14], 16: [14, 14], 5: [61, 30], 8: [39, 30], 11: [22, 36], 7: [86, 50], 9: [50, 67], 10: [34, 61] },
-  B: { 1: [50, 93], 14: [30, 73], 3: [68, 73], 22: [92, 64], 2: [8, 49], 16: [50, 53], 6: [31, 46], 8: [69, 45], 10: [50, 40], 17: [25, 21], 7: [76, 21] } };
-const ZAGUEIRO_SAI = junta(MEIO_4x3, { A: { 3: [50, 30] } });
-const BLOCO = junta(MEIO_4x3, { A: { 7: [84, 32], 5: [62, 30], 10: [50, 29], 8: [38, 30], 11: [18, 32] } });
-const LATERAL_ALTO = junta(BLOCO, { B: { 2: [9, 44], 10: [50, 42] } });
-const CONTRA = junta(LATERAL_ALTO, { A: { 11: [15, 72], 10: [38, 60], 9: [52, 65], 7: [80, 52] }, B: { 2: [9, 56], 17: [25, 30] } });
-const COBERTURA = junta(CONTRA, { B: { 16: [50, 77], 14: [26, 80], 3: [70, 78], 6: [28, 57] } });
-const ATAQUE_DIR = { A: { 1: [50, 6], 2: [60, 26], 3: [38, 26], 16: [16, 36], 4: [87, 36], 5: [63, 43], 8: [38, 50], 11: [22, 63], 10: [50, 63], 9: [40, 74], 7: [84, 63] },
-  B: { 1: [50, 95], 2: [14, 77], 14: [38, 85], 3: [60, 87], 22: [84, 75], 16: [51, 74], 6: [34, 63], 8: [67, 58], 17: [9, 54], 10: [50, 50], 7: [78, 48] } };
-const SETE_ENTRA = junta(ATAQUE_DIR, { A: { 7: [63, 74], 4: [87, 46] }, B: { 22: [73, 79] } });
-const CORREDOR = junta(SETE_ENTRA, { A: { 4: [87, 72] } });
-const PONTA_VOLTA = junta(CORREDOR, { B: { 7: [79, 66] } });
+// ---------------------------------------------------------------- vídeo 1: como cada time jogava (um time por vez, atacando para cima)
+const BRA = { A: { 1: [50, 6], 4: [86, 36], 2: [62, 22], 3: [38, 22], 16: [14, 32], 5: [61, 43], 8: [39, 45], 11: [14, 72], 7: [85, 70], 9: [57, 79], 10: [45, 62] } };
+const BRA_MEIO = junta(BRA, { A: { 11: [22, 54] } });
+const BRA_ATRAS = { A: { 1: [50, 5], 4: [86, 19], 2: [62, 16], 3: [38, 16], 16: [14, 19], 7: [85, 36], 5: [67, 32], 10: [50, 36], 8: [33, 32], 11: [15, 36], 9: [50, 64] } };
+const BRA_DENTRO = junta(BRA_MEIO, { A: { 7: [66, 72], 9: [44, 80], 10: [48, 61] } });
+const BRA_CORREDOR = junta(BRA_DENTRO, { A: { 4: [87, 76] } });
+const BAR = { B: { 1: [50, 6], 2: [85, 31], 14: [62, 21], 3: [38, 21], 22: [15, 29], 16: [50, 36], 6: [66, 49], 8: [34, 49], 17: [85, 72], 10: [50, 80], 7: [15, 72] } };
+const BAR_MESSI = junta(BAR, { B: { 10: [50, 57] } });
+const BAR_PONTAS = junta(BAR_MESSI, { B: { 17: [66, 80], 7: [34, 80] } });
+const BAR_BUSQUETS = junta(BAR_PONTAS, { B: { 16: [50, 21], 14: [71, 22], 3: [29, 22], 2: [89, 60], 22: [11, 58] } });
 
-// marcas: zona [x, y, largura, altura] · conta [texto da bolha] · seta [de, até] · corre (quem deixa rastro) · gente em destaque
-const blocos = [
-  { tipo: 'gancho', pt: 'Como o Brasil de 70 lidaria com o Barcelona de 2011?', en: 'How would Brazil 70 handle Barcelona 2011?' },
-  { tipo: 'quadro', estado: FORMA_A, dono: 0, olha: ['A11'], corre: ['A11'], linhas: ['A'], titulo: { pt: 'BRASIL: 4-3-3', en: 'BRAZIL: 4-3-3' },
-    pt: 'O Brasil jogava no quatro três três. O 11 era ponta no papel, mas fechava no meio.', en: 'Brazil played a four three three. Number 11 was a winger on paper, but he tucked into midfield.' },
-  { tipo: 'quadro', estado: FORMA_B, dono: 1, olha: ['B10'], corre: ['B10'], linhas: ['B'], titulo: { pt: 'BARCELONA: 4-3-3', en: 'BARCELONA: 4-3-3' },
-    pt: 'O Barcelona também. Só que o 10, que seria o centroavante, sai da área.', en: 'So did Barcelona. But number 10, the centre forward on paper, leaves the box.' },
-  { tipo: 'quadro', estado: MEIO_4x3, duelo: 1, dono: 1, olha: ['B16', 'B6', 'B8', 'B10'], zona: [15, 25, 63, 34], conta: [{ pt: '4 contra 3', en: '4 against 3' }, 1], titulo: { pt: 'O 10 QUE SOME', en: 'THE VANISHING 10' },
-    pt: 'Primeiro duelo. Ele recua, e o meio vira quatro contra três.', en: 'First duel. He drops deep, and midfield becomes four against three.' },
-  { tipo: 'quadro', estado: ZAGUEIRO_SAI, duelo: 1, dono: 1, olha: ['A3', 'B10'], corre: ['A3'], zona: [28, 6, 20, 15], alerta: 1, setas: [['B17', [38, 12]]], titulo: { pt: 'SE O ZAGUEIRO SEGUE...', en: 'IF THE DEFENDER FOLLOWS...' },
-    pt: 'Se o zagueiro vai atrás, abre um buraco nas costas dele.', en: 'If a centre back follows him, a hole opens up behind.' },
-  { tipo: 'quadro', estado: BLOCO, duelo: 1, dono: 0, resposta: 1, olha: ['A7', 'A5', 'A10', 'A8', 'A11'], corre: ['A7', 'A10'], zona: [11, 24, 80, 13], conta: [{ pt: '4-5-1', en: '4-5-1' }, 0], titulo: { pt: 'RESPOSTA DO BRASIL', en: "BRAZIL'S ANSWER" },
-    pt: 'A resposta do Brasil: todo mundo volta, e só o 9 fica na frente. Agora são cinco no meio.', en: "Brazil's answer: everyone drops back, and only number 9 stays up. Now it is five in midfield." },
-  { tipo: 'quadro', estado: LATERAL_ALTO, duelo: 2, dono: 0, olha: ['B2'], zona: [3, 58, 23, 32], alerta: 1, titulo: { pt: 'AS COSTAS DO LATERAL', en: 'BEHIND THE FULL BACK' },
-    pt: 'Segundo duelo. O lateral 2 ataca o tempo todo, e deixa espaço atrás.', en: "Second duel. Right back number 2 is always attacking, and leaves space behind." },
-  { tipo: 'quadro', estado: CONTRA, duelo: 2, dono: 0, olha: ['A8', 'A11'], corre: ['A11'], passe: ['A8', 'A11'], titulo: { pt: 'AS COSTAS DO LATERAL', en: 'BEHIND THE FULL BACK' },
-    pt: 'Roubou a bola? O 8 lança, e o 11 corre bem ali.', en: 'Win the ball, and number 8 goes long, with 11 running right there.' },
-  { tipo: 'quadro', estado: COBERTURA, duelo: 2, dono: 1, resposta: 1, bola: 'A11', olha: ['B16', 'B14', 'B3'], corre: ['B16', 'B14'], ligar: ['B14', 'B16', 'B3'], titulo: { pt: 'RESPOSTA DO BARCELONA', en: "BARCELONA'S ANSWER" },
-    pt: 'A resposta do Barcelona: o 16 recua entre os zagueiros, e o 14 sai para cobrir o lado.', en: "Barcelona's answer: 16 drops between the centre backs, and 14 slides out to cover." },
-  { tipo: 'quadro', estado: SETE_ENTRA, antes: ATAQUE_DIR, duelo: 3, dono: 0, bola: 'A10', olha: ['A7', 'B22'], corre: ['A7', 'B22'], titulo: { pt: 'A JOGADA DA FINAL DE 70', en: 'THE 1970 FINAL MOVE' },
-    pt: 'Terceiro duelo: a jogada da final de 70. O 7 vem para dentro e puxa o marcador.', en: 'Third duel: the move from the 1970 final. Number 7 comes inside and drags his marker.' },
-  { tipo: 'quadro', estado: CORREDOR, duelo: 3, dono: 0, olha: ['A4'], corre: ['A4'], passe: ['A10', 'A4'], titulo: { pt: 'A JOGADA DA FINAL DE 70', en: 'THE 1970 FINAL MOVE' },
-    pt: 'E o lateral 4 chega livre no corredor.', en: 'And the right back, number 4, arrives free on the outside.' },
-  { tipo: 'quadro', estado: PONTA_VOLTA, duelo: 3, dono: 1, resposta: 1, bola: 'A4', olha: ['B7'], corre: ['B7'], titulo: { pt: 'RESPOSTA DO BARCELONA', en: "BARCELONA'S ANSWER" },
-    pt: 'O Barcelona só fecha essa porta se o ponta, o 7, voltar até o fim.', en: 'Barcelona only shuts that door if their winger, number 7, tracks all the way back.' },
-  { tipo: 'cta', pt: 'Agora o técnico do Brasil é você. O zagueiro segue o 10, ou o time todo recua? Comenta A ou B, e diz por quê!', en: 'Now you coach Brazil. Follow number 10, or drop the whole team? Comment A or B, and tell us why!' },
+// ---------------------------------------------------------------- vídeo 2: os dois times em campo (Brasil ataca para cima)
+const MESSI_AREA = { A: { 1: [50, 4], 4: [87, 16], 2: [61, 14], 3: [39, 14], 16: [13, 16], 5: [61, 31], 8: [38, 31], 11: [20, 38], 7: [86, 52], 9: [50, 70], 10: [35, 62] },
+  B: { 1: [50, 94], 14: [30, 76], 3: [69, 76], 22: [91, 66], 2: [8, 52], 16: [50, 56], 6: [31, 47], 8: [69, 46], 10: [50, 22], 17: [25, 22], 7: [75, 22] } };
+const MESSI_SAI = junta(MESSI_AREA, { B: { 10: [50, 41] } });
+const PIAZZA_SEGUE = junta(MESSI_SAI, { A: { 3: [48, 31] } });
+const BLOCO = junta(MESSI_SAI, { A: { 7: [84, 33], 5: [63, 31], 10: [50, 30], 8: [37, 31], 11: [17, 33] } });
+const ALVES_SOBE = junta(BLOCO, { B: { 2: [9, 45] } });
+const LANCAMENTO = junta(ALVES_SOBE, { A: { 11: [14, 74], 10: [38, 61], 7: [80, 52] }, B: { 2: [9, 57] } });
+const COBERTURA = junta(LANCAMENTO, { B: { 16: [50, 79], 14: [25, 82], 3: [70, 80] } });
+
+// Votação: siglas e anos servem nos dois idiomas. Cores = camisa (e listra) de cada boneco.
+const OPCOES = [
+  { letra: 'A', times: [['NED 74', { camisa: '#FF7A1A', calcao: '#FFFFFF', meia: '#FF7A1A', detalhe: '#17120F' }], ['ESP 2010', { camisa: '#D5202E', calcao: '#1D2F66', meia: '#1D2F66', detalhe: '#FFD21F' }]] },
+  { letra: 'B', times: [['SANTOS 62', { camisa: '#FFFFFF', calcao: '#FFFFFF', meia: '#FFFFFF', detalhe: '#D8DCE2' }], ['MILAN 89', { camisa: '#C8102E', listra: '#17120F', calcao: '#FFFFFF', meia: '#FFFFFF', detalhe: '#17120F' }]] },
+  { letra: 'C', times: [['BRA 2002', { camisa: '#FFD21F', calcao: '#1F5FD0', meia: '#FFFFFF', detalhe: '#0B8F47' }], ['FRA 98', { camisa: '#2348A8', calcao: '#FFFFFF', meia: '#D5202E', detalhe: '#FFFFFF' }]] },
 ];
-const TELA = {
-  pt: { como: 'COMO LIDARIA COM O', duelo: 'DUELO', tecnico: 'VOCÊ É O TÉCNICO', como10: 'Como parar o 10?', a: 'O ZAGUEIRO SEGUE', a2: 'aperta, mas abre buraco', b: 'O TIME TODO RECUA', b2: 'protege, mas ataca menos', comente: 'COMENTE A ou B', aviso: 'duelo imaginário' },
-  en: { como: 'HOW WOULD THEY HANDLE', duelo: 'DUEL', tecnico: 'YOU ARE THE COACH', como10: 'How do you stop the 10?', a: 'DEFENDER FOLLOWS', a2: 'tight, but leaves a hole', b: 'WHOLE TEAM DROPS', b2: 'safe, but less attack', comente: 'COMMENT A or B', aviso: 'imaginary match-up' },
+const VOTO = { tipo: 'voto', opcoes: OPCOES, pt: 'Qual você quer ver agora: A, B ou C? Comenta a letra! A mais votada vira o próximo vídeo.', en: 'Which one is next: A, B or C? Comment the letter! The top pick becomes our next video.' };
+
+// olha = em destaque, com nome · corre = deixa rastro · zona [x, y, largura, altura] · nota = etiqueta grande · passe [de, para]
+const VIDEOS = {
+  'como-jogavam': [
+    { tipo: 'capa', capa: [['A', 10], ['B', 10]], pt: 'Brasil de 70 e Barcelona de 2011. Como eles jogavam de verdade?', en: 'Brazil 1970 and Barcelona 2011. How did they really play?' },
+    { estado: BRA_MEIO, antes: BRA, dono: 'A', nota: '4-3-3', linhas: 1, olha: ['A11'], corre: ['A11'], cam: TUDO,
+      pt: 'O Brasil, no quatro três três. O Rivellino era ponta no papel, mas vinha para o meio.', en: 'Brazil, in a four three three. Rivellino was a winger on paper, but moved into midfield.' },
+    { estado: BRA_ATRAS, dono: 'A', nota: '4-5-1', olha: ['A9'], corre: ['A7', 'A10', 'A11'], zona: [8, 29, 84, 15], cam: [50, 38, 1.15],
+      pt: 'Sem a bola, todo mundo voltava. Só o Tostão ficava na frente.', en: 'Without the ball, everyone dropped back. Only Tostão stayed up.' },
+    { estado: BRA_DENTRO, antes: BRA_MEIO, dono: 'A', olha: ['A7'], corre: ['A7'], zona: [77, 54, 21, 34], bola: 'A10', cam: [70, 64, 1.5],
+      pt: 'E tinha a jogada da final. O Jairzinho saía da ponta, e levava o marcador.', en: 'And the move from the final. Jairzinho left the wing, taking his marker with him.' },
+    { estado: BRA_CORREDOR, dono: 'A', olha: ['A10', 'A4'], corre: ['A4'], passe: ['A10', 'A4'], cam: [70, 62, 1.5],
+      pt: 'O Pelé tocava, e o Carlos Alberto chegava livre.', en: 'Pelé rolled the pass, and Carlos Alberto arrived free.' },
+    { estado: BAR_MESSI, antes: BAR, dono: 'B', nota: '4-3-3', linhas: 1, olha: ['B10'], corre: ['B10'], zona: [36, 72, 28, 17], cam: TUDO,
+      pt: 'O Barcelona também era quatro três três. Só que o Messi saía da área.', en: 'Barcelona was a four three three too. But Messi walked out of the box.' },
+    { estado: BAR_PONTAS, dono: 'B', olha: ['B7', 'B17'], corre: ['B7', 'B17'], cam: [50, 70, 1.35],
+      pt: 'O espaço ficava para o Villa e o Pedro.', en: 'That left the space for Villa and Pedro.' },
+    { estado: BAR_BUSQUETS, dono: 'B', olha: ['B16', 'B2', 'B22'], corre: ['B16', 'B2', 'B22'], ligar: ['B3', 'B16', 'B14'], cam: [50, 38, 1.05],
+      pt: 'Atrás, o Busquets entrava entre os zagueiros, e os laterais subiam.', en: 'At the back, Busquets dropped between the centre backs, and the full backs flew forward.' },
+    { tipo: 'compara', quadros: [{ estado: BRA_CORREDOR, dono: 'A', olha: ['A7', 'A4'], zona: [77, 54, 21, 34], bom: 1, cam: [70, 72, 1.4] }, { estado: BAR_PONTAS, dono: 'B', olha: ['B10', 'B7', 'B17'], zona: [36, 72, 28, 17], bom: 1, cam: [50, 75, 1.4] }],
+      pt: 'Quarenta e um anos de diferença, e a mesma ideia: sair do lugar para abrir espaço.', en: 'Forty one years apart, and the same idea: leave your spot to open up space.' },
+    VOTO,
+  ],
+  'dois-duelos': [
+    { tipo: 'capa', capa: [['B', 10], ['A', 3]], pergunta: 1, pt: 'Quem marca o Messi, se ele sai da área?', en: 'Who marks Messi, if he leaves the box?' },
+    { estado: MESSI_SAI, antes: MESSI_AREA, dono: 'B', nota: '4 vs 3', olha: ['B10', 'B16', 'B6', 'B8'], corre: ['B10'], zona: [14, 27, 63, 34], cam: [50, 40, 1.25],
+      pt: 'Brasil de 70 contra Barcelona de 2011. O Messi recua, e o meio vira quatro contra três.', en: 'Brazil 1970, Barcelona 2011. Messi drops, and midfield is four against three.' },
+    { estado: PIAZZA_SEGUE, dono: 'B', olha: ['A3', 'B17'], corre: ['A3'], zona: [29, 7, 21, 16], alerta: 1, seta: ['B17', [42, 12]], cam: [46, 24, 1.7],
+      pt: 'Se o Piazza vai atrás, abre um buraco nas costas dele. E o Pedro agradece.', en: 'If Piazza follows him, a hole opens up behind. And Pedro says thank you.' },
+    { estado: BLOCO, dono: 'A', nota: '4-5-1', olha: ['A7', 'A10', 'A8', 'A5', 'A11'], corre: ['A7', 'A10', 'A3'], zona: [8, 26, 84, 14], cam: [50, 32, 1.15],
+      pt: 'O Brasil responderia assim: Pelé e Jairzinho voltam. Cinco no meio, e o Piazza não sai.', en: "Brazil's answer: Pelé and Jairzinho drop back. Five in midfield, and Piazza stays home." },
+    { tipo: 'compara', quadros: [{ estado: PIAZZA_SEGUE, dono: 'B', olha: ['A3'], zona: [29, 7, 21, 16], alerta: 1, cam: [50, 23, 1.4] }, { estado: BLOCO, dono: 'A', olha: ['A3', 'A10'], zona: [29, 7, 21, 16], bom: 1, cam: [50, 23, 1.4] }],
+      pt: 'Antes, o buraco. Depois, a porta fechada.', en: 'Before, the hole. After, the door is shut.' },
+    { estado: ALVES_SOBE, dono: 'B', olha: ['B2'], zona: [2, 58, 22, 32], alerta: 1, cam: [26, 58, 1.5],
+      pt: 'Agora é a vez do Barcelona sofrer. O Daniel Alves sobe, e deixa um campo aberto atrás.', en: 'Now Barcelona has a problem. Dani Alves goes forward, and leaves open grass behind.' },
+    { estado: LANCAMENTO, dono: 'A', olha: ['A8', 'A11'], corre: ['A11'], passe: ['A8', 'A11'], cam: [30, 54, 1.4],
+      pt: 'O Gérson lança, e o Rivellino dispara.', en: 'Gérson goes long, and Rivellino takes off.' },
+    { estado: COBERTURA, dono: 'B', olha: ['B16', 'B14', 'B3'], corre: ['B16', 'B14'], ligar: ['B14', 'B16', 'B3'], bola: 'A11', cam: [42, 74, 1.35],
+      pt: 'A saída: o Busquets recua entre os zagueiros, e o Mascherano cobre o lado.', en: 'The way out: Busquets drops between the centre backs, and Mascherano covers the side.' },
+    { tipo: 'compara', quadros: [{ estado: LANCAMENTO, dono: 'A', olha: ['A11'], zona: [2, 62, 22, 28], alerta: 1, cam: [35, 76, 1.4] }, { estado: COBERTURA, dono: 'B', olha: ['B14', 'B16'], zona: [2, 62, 22, 28], bom: 1, cam: [35, 76, 1.4] }],
+      pt: 'De campo aberto, para três na cobertura.', en: 'From open grass, to three men covering.' },
+    VOTO,
+  ],
 };
-// a voz lê por extenso; a legenda mostra em algarismos
-const naLegenda = f => f.replace(/quatro três três|four three three/, '4-3-3').replace('quatro contra três', '4 contra 3').replace('four against three', '4 against 3');
-module.exports = { blocos, TELA, INICIO, naLegenda };
+module.exports = { VIDEOS };

@@ -1,6 +1,7 @@
 {
   "brasil70": {
-    "nome": { "pt": "Brasil 70", "en": "Brazil 70" }, "cor": "#FFC928", "sombra": "#C98A0C", "texto": "#1A1530",
+    "nome": "Brasil 70",
+    "cor": "#FFD21F",
     "formacao": "4-3-3",
     "como_jogava": [
       "No papel 4-2-4, na prática 4-3-3: o 11 (ponta-esquerda) recuava para o meio com o 5 e o 8 (blogdomaximus.com, 25/06/2020)",
@@ -8,10 +9,30 @@
       "O 4 subia quase como ponta; 2, 3 e 16 ficavam (blogdomaximus.com)",
       "Na final, o 7 saía da ponta para levar o marcador e abrir o corredor para o 4 (Zagallo, em fifa.com: Brazil's history-making Hurricane)"
     ],
-    "jogadores": { "1": "Félix", "4": "Carlos Alberto", "2": "Brito", "3": "Piazza", "16": "Everaldo", "5": "Clodoaldo", "8": "Gérson", "7": "Jairzinho", "9": "Tostão", "10": "Pelé", "11": "Rivellino" }
+    "jogadores": {
+      "1": { "nome": "Félix", "visual": [1, "curto", "#2A1B16"] },
+      "4": { "nome": "Carlos Alberto", "visual": [3, "curto", "#17120F"] },
+      "2": { "nome": "Brito", "visual": [3, "curto", "#17120F"] },
+      "3": { "nome": "Piazza", "visual": [1, "curto", "#3B2A20"] },
+      "16": { "nome": "Everaldo", "visual": [4, "curto", "#17120F"] },
+      "5": { "nome": "Clodoaldo", "visual": [3, "afro", "#17120F"] },
+      "8": { "nome": "Gérson", "visual": [0, "entradas", "#3B2A20"] },
+      "7": { "nome": "Jairzinho", "visual": [4, "afro", "#17120F"] },
+      "9": { "nome": "Tostão", "visual": [0, "curto", "#5A3620"] },
+      "10": { "nome": "Pelé", "visual": [4, "curto", "#17120F"] },
+      "11": { "nome": "Rivellino", "visual": [1, "longo", "#2A1B16", "bigode"] }
+    },
+    "uniforme": {
+      "camisa": "#FFD21F",
+      "detalhe": "#0B8F47",
+      "calcao": "#1F5FD0",
+      "meia": "#FFFFFF",
+      "numero": "#0B7A3D"
+    }
   },
   "barcelona11": {
-    "nome": { "pt": "Barcelona 2011", "en": "Barcelona 2011" }, "cor": "#C77DFF", "sombra": "#7B35B8", "texto": "#1A1530",
+    "nome": "Barcelona 2011",
+    "cor": "#E0486F",
     "formacao": "4-3-3",
     "como_jogava": [
       "Escalação e camisas da final de 28/05/2011 (worldfootball.net e skysports.com)",
@@ -19,6 +40,26 @@
       "O 16 recua entre os zagueiros, formando linha de 3, e os laterais sobem muito (zonalmarking.net, 20/09/2010)",
       "O 2 ataca o tempo todo e deixa espaço nas costas (soumyajit.substack.com, How to play against Pep Guardiola's Barcelona)"
     ],
-    "jogadores": { "1": "Valdés", "2": "Daniel Alves", "14": "Mascherano", "3": "Piqué", "22": "Abidal", "16": "Busquets", "6": "Xavi", "8": "Iniesta", "17": "Pedro", "10": "Messi", "7": "Villa" }
+    "jogadores": {
+      "1": { "nome": "Valdés", "visual": [1, "curto", "#2A1B16"] },
+      "2": { "nome": "Daniel Alves", "visual": [3, "curto", "#17120F"] },
+      "14": { "nome": "Mascherano", "visual": [1, "careca", "#3B2A20", "barba"] },
+      "3": { "nome": "Piqué", "visual": [0, "curto", "#5A3620", "barba", 2] },
+      "22": { "nome": "Abidal", "visual": [4, "careca", "#17120F"] },
+      "16": { "nome": "Busquets", "visual": [1, "curto", "#17120F", "", 2] },
+      "6": { "nome": "Xavi", "visual": [1, "curto", "#17120F"] },
+      "8": { "nome": "Iniesta", "visual": [0, "entradas", "#6B4A32"] },
+      "17": { "nome": "Pedro", "visual": [2, "curto", "#17120F"] },
+      "10": { "nome": "Messi", "visual": [1, "longo", "#5A3620", "", -1] },
+      "7": { "nome": "Villa", "visual": [1, "curto", "#17120F", "cavanhaque"] }
+    },
+    "uniforme": {
+      "camisa": "#1E4FA8",
+      "listra": "#A3123F",
+      "detalhe": "#FFD21F",
+      "calcao": "#17408F",
+      "meia": "#1E4FA8",
+      "numero": "#FFE04A"
+    }
   }
 }

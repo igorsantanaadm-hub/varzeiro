@@ -1,19 +1,23 @@
-# 🧠 Duelo tático dos sonhos (piloto, 27/12/2026)
+# 🧠 Tática com times históricos (pilotos, 27/12/2026)
 
-Times históricos frente a frente: **como o time X lidaria com o ponto forte do time Y?** Sem placar, sem notas e sem lance inventado
-(a 1ª versão tinha, e o Igor não gostou). Se der certo, vira canal próprio, em português e inglês.
-**Não publica nada** e não entra em nenhum horário do VARzeiro.
+Como jogavam os grandes times, e como um lidaria com o ponto forte do outro. **Sem placar, sem notas e sem lance inventado**
+(a 1ª versão tinha, e o Igor não gostou). Se der certo, vira canal próprio. **Não publica nada** e não entra nos horários do VARzeiro.
 
-- `times.json`: os times, a formação e **como cada um jogava, com a fonte de cada afirmação**.
-- `duelo.js`: o roteiro. Para cada bloco, onde fica cada jogador, o que é riscado no quadro e a fala em `pt` e `en`.
-- `cena.html`: o desenho (quadro tático + bonecos em pixel art) · `efeitos.py`: os sons, feitos por conta.
-- `piloto.js`: junta tudo. `node confronto/piloto.js pt` (ou `en`; com `--quadros` só tira fotos das cenas). Sai em `saida/confronto/`.
+| Vídeo | O que é |
+|---|---|
+| `como-jogavam` | Sem duelos: um time por vez no quadro, e a ideia que os dois têm em comum |
+| `dois-duelos` | Dois problemas, duas respostas, com "antes e depois" |
 
-## Receita de um vídeo
-1. As duas formações. 2. Três duelos: ponto forte de um → resposta do outro. 3. "Você é o técnico": uma decisão com A ou B, cada uma com seu preço.
+- `times.json`: uniforme, visual de cada boneco e **como cada time jogava, com a fonte de cada afirmação**.
+- `duelo.js`: os roteiros (posições, riscos no quadro, câmera e a fala em `pt` e `en`).
+- `cena.html`: o desenho em pixel art · `efeitos.py`: os sons, feitos por conta · `piloto.js`: junta tudo.
+- Rodar: `node confronto/piloto.js dois-duelos` (com `--quadros` só tira fotos das cenas). Sai em `saida/confronto/`.
 
-Como cada time jogava é fato e precisa de fonte; a resposta do outro time é análise nossa (por isso o "lidaria").
+## Um canal, dois idiomas
+A imagem é uma só: na tela, apenas nomes, números, siglas e A/B/C. As duas narrações têm a mesma duração. Por vídeo saem o MP4 em
+português, o MP4 em inglês, a faixa `-en.m4a` (para o YouTube Studio → Idiomas) e as legendas `.srt` dos dois.
 
 ## Cuidados
-Sem escudo, uniforme oficial nem rosto de jogador (bonecos genéricos). No vídeo, jogador é só o número da camisa.
-Fonte Jersey 10 (licença OFL, grátis). Voz Kokoro (não gasta cota).
+- Nomes e uniformes reais foram autorizados pelo Igor **só para este projeto** (nas edições do VARzeiro a regra não mudou). Nunca escudo, marca, patrocinador nem foto.
+- Como cada time jogava é fato e precisa de fonte; a resposta do outro time é análise nossa.
+- Fonte Jersey 10 (licença OFL, grátis). Voz Kokoro (não gasta cota).
