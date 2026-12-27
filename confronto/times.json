@@ -1,44 +1,24 @@
 {
   "brasil70": {
-    "nome": { "pt": "Brasil 70", "en": "Brazil 70" },
-    "falado": { "pt": "o Brasil", "en": "Brazil" },
-    "curto": "BRA", "cor": "#FFC928", "sombra": "#C98A0C", "texto": "#1A1530",
-    "dados": { "competicao": "Copa do Mundo de 1970", "jogos": 6, "gols_pro": 19, "gols_contra": 7, "media_gols_por_jogo": 2.97 },
-    "notas_da_casa": { "meio": 93, "goleiro": 78 },
-    "peso_gols": "gols na Copa de 1970 (conferidos em 27/12/2026)",
-    "jogadores": [
-      { "n": 1,  "nome": "Félix",          "x": 50, "y": 4,  "gols": 0 },
-      { "n": 4,  "nome": "Carlos Alberto", "x": 84, "y": 22, "gols": 1 },
-      { "n": 2,  "nome": "Brito",          "x": 62, "y": 15, "gols": 0 },
-      { "n": 3,  "nome": "Piazza",         "x": 38, "y": 15, "gols": 0 },
-      { "n": 16, "nome": "Everaldo",       "x": 16, "y": 20, "gols": 0 },
-      { "n": 5,  "nome": "Clodoaldo",      "x": 58, "y": 29, "gols": 1 },
-      { "n": 8,  "nome": "Gérson",         "x": 38, "y": 32, "gols": 1 },
-      { "n": 7,  "nome": "Jairzinho",      "x": 82, "y": 42, "gols": 7 },
-      { "n": 9,  "nome": "Tostão",         "x": 58, "y": 46, "gols": 2 },
-      { "n": 10, "nome": "Pelé",           "x": 42, "y": 42, "gols": 4 },
-      { "n": 11, "nome": "Rivellino",      "x": 18, "y": 40, "gols": 3 }
-    ]
+    "nome": { "pt": "Brasil 70", "en": "Brazil 70" }, "cor": "#FFC928", "sombra": "#C98A0C", "texto": "#1A1530",
+    "formacao": "4-3-3",
+    "como_jogava": [
+      "No papel 4-2-4, na prática 4-3-3: o 11 (ponta-esquerda) recuava para o meio com o 5 e o 8 (blogdomaximus.com, 25/06/2020)",
+      "Sem a bola: 4-5-1, todo mundo atrás da linha da bola e só o 9 na frente (Zagallo, na ESPN: espn.com/soccer/story/_/id/37582683)",
+      "O 4 subia quase como ponta; 2, 3 e 16 ficavam (blogdomaximus.com)",
+      "Na final, o 7 saía da ponta para levar o marcador e abrir o corredor para o 4 (Zagallo, em fifa.com: Brazil's history-making Hurricane)"
+    ],
+    "jogadores": { "1": "Félix", "4": "Carlos Alberto", "2": "Brito", "3": "Piazza", "16": "Everaldo", "5": "Clodoaldo", "8": "Gérson", "7": "Jairzinho", "9": "Tostão", "10": "Pelé", "11": "Rivellino" }
   },
   "barcelona11": {
-    "nome": { "pt": "Barcelona 2011", "en": "Barcelona 2011" },
-    "falado": { "pt": "o Barcelona", "en": "Barcelona" },
-    "curto": "BAR", "cor": "#C77DFF", "sombra": "#7B35B8", "texto": "#1A1530",
-    "dados": { "competicao": "Campeonato Espanhol 2010-11", "jogos": 38, "gols_pro": 95, "gols_contra": 21, "media_gols_por_jogo": 2.742 },
-    "notas_da_casa": { "meio": 97, "goleiro": 88 },
-    "peso_gols": "gols no Espanhol 2010-11 (A CONFERIR: gols por jogador e números de camisa vieram de memória; só o time e o total de gols foram conferidos)",
-    "jogadores": [
-      { "n": 1,  "nome": "Valdés",     "x": 50, "y": 4,  "gols": 0 },
-      { "n": 2,  "nome": "Daniel Alves", "x": 84, "y": 26, "gols": 2 },
-      { "n": 14, "nome": "Mascherano", "x": 62, "y": 15, "gols": 0 },
-      { "n": 3,  "nome": "Piqué",      "x": 38, "y": 15, "gols": 3 },
-      { "n": 22, "nome": "Abidal",     "x": 16, "y": 19, "gols": 0 },
-      { "n": 16, "nome": "Busquets",   "x": 50, "y": 26, "gols": 1 },
-      { "n": 6,  "nome": "Xavi",       "x": 66, "y": 34, "gols": 3 },
-      { "n": 8,  "nome": "Iniesta",    "x": 34, "y": 35, "gols": 8 },
-      { "n": 17, "nome": "Pedro",      "x": 82, "y": 45, "gols": 13 },
-      { "n": 10, "nome": "Messi",      "x": 50, "y": 42, "gols": 31 },
-      { "n": 7,  "nome": "Villa",      "x": 18, "y": 45, "gols": 18 }
-    ]
+    "nome": { "pt": "Barcelona 2011", "en": "Barcelona 2011" }, "cor": "#C77DFF", "sombra": "#7B35B8", "texto": "#1A1530",
+    "formacao": "4-3-3",
+    "como_jogava": [
+      "Escalação e camisas da final de 28/05/2011 (worldfootball.net e skysports.com)",
+      "O 10 sai da área e o time fica sem centroavante fixo (medium.com/@christophthetactician; fm-base.co.uk)",
+      "O 16 recua entre os zagueiros, formando linha de 3, e os laterais sobem muito (zonalmarking.net, 20/09/2010)",
+      "O 2 ataca o tempo todo e deixa espaço nas costas (soumyajit.substack.com, How to play against Pep Guardiola's Barcelona)"
+    ],
+    "jogadores": { "1": "Valdés", "2": "Daniel Alves", "14": "Mascherano", "3": "Piqué", "22": "Abidal", "16": "Busquets", "6": "Xavi", "8": "Iniesta", "17": "Pedro", "10": "Messi", "7": "Villa" }
   }
 }

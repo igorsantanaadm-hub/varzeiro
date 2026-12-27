@@ -57,109 +57,62 @@ function quadro() {
   for (let i = 0; i < 100; i++) q(cx + Math.cos(i / 100 * 6.283) * 29, cy + Math.sin(i / 100 * 6.283) * 29, 1, 1, GIZ);
   l(cx - 50, C.y + 2, 100, 40); l(cx - 22, C.y + 2, 44, 15); l(cx - 50, C.y + C.h - 42, 100, 40); l(cx - 22, C.y + C.h - 17, 44, 15); g.globalAlpha = 1;
 }
-const naTela = (time, x, y) => time === 0 ? [C.x + 12 + x / 100 * (C.w - 24), C.y + C.h - y / 100 * (C.h - 24) + 2] : [C.x + 12 + (100 - x) / 100 * (C.w - 24), C.y + 24 + y / 100 * (C.h - 24)];
-function posicao(time, j, t, ataque, avanco, papel) {   // ataque: time com a bola · avanco 0→1
-  let { x, y } = j; const s = Math.sin(t * 1.7 + j.n * 2.1) * 1.6, u = Math.cos(t * 1.3 + j.n) * 1.4;
-  if (ataque === time && j.y > 5) y = mix(y, y * 1.12 + 17, avanco);
-  if (ataque === 1 - time && j.y > 5) y = mix(y, y * .72 + 2, avanco);
-  if (papel === 'autor') { x = mix(x, 50 + (x - 50) * .5, avanco); y = mix(y, 80, avanco); }
-  if (papel === 'passe') y = mix(y, 62, avanco);
-  if (papel === 'inicio') y = mix(y, 44, avanco);
-  return naTela(time, x + s, Math.max(3, y + u));
+const pos = ([x, y]) => [C.x + 12 + x / 100 * (C.w - 24), C.y + C.h - 2 - y / 100 * (C.h - 26)];
+const LADO = { A: 0, B: 1 };
+// onde está cada jogador no instante t: sai de onde estava no bloco anterior e vai para o estado deste bloco
+function onde(b, t) {
+  const k = suave(p(.15, Math.min(1.7, (b.ate - b.de) * .6), t)), r = {};
+  for (const l of 'AB') for (const n in b.estado[l]) { const a = b.antes[l][n], z = b.estado[l][n], m = Math.hypot(z[0] - a[0], z[1] - a[1]) > 1.5 && k > 0 && k < 1;
+    const [x, y] = pos([mix(a[0], z[0], k) + Math.sin(t * 1.6 + n * 2.1) * .35, mix(a[1], z[1], k) + Math.cos(t * 1.3 + n * 1) * .3]); r[l + n] = { l, n: +n, x, y, anda: m, de: pos(a), ate: pos(z) }; }
+  return r;
 }
-function jogadores(t, ataque = -1, avanco = 0, lance = null, entrada = 1) {
-  const tudo = [];
-  D.times.forEach((T, k) => T.jogadores.forEach((j, i) => {
-    const papel = lance && lance.time === k ? ['autor', 'passe', 'inicio'].find(f => lance[f] === j.n) : null;
-    let [x, y] = posicao(k, j, t, ataque, avanco, papel); const e = suave(lim(entrada * 2.2 - i * .1)); x = mix(k ? L + 20 : -20, x, e);
-    tudo.push({ k, j, x, y, papel, anda: e < 1 || avanco > 0 });
-  }));
-  // afasta quem ficou em cima do outro, sem mexer em quem participa do lance
-  for (let v = 0; v < 6; v++) for (const a of tudo) for (const b of tudo) { const dx = b.x - a.x, dy = b.y - a.y; if (a !== b && entrada >= 1 && Math.abs(dx) < 15 && Math.abs(dy) < 21) { const m = (15 - Math.abs(dx)) * (dx < 0 || (dx === 0 && b.j.n < a.j.n) ? -1 : 1); if (!b.papel) b.x += m * (a.papel ? .6 : .3); if (!a.papel) a.x -= m * (b.papel ? .6 : .3); } }
-  tudo.forEach(o => { o.x = lim(o.x, entrada < 1 ? -30 : C.x + 8, entrada < 1 ? L + 30 : C.x + C.w - 8); });
-  tudo.sort((a, b) => a.y - b.y).forEach(o => { if (o.papel) { g.globalAlpha = .55 + .3 * Math.sin(t * 8); q(o.x - 9, o.y - 2, 18, 5, '#fff'); g.globalAlpha = 1; }
-    boneco(o.k, o.j.n, o.x, o.y, 1, { passo: o.anda ? t : 0, costas: o.k === 0, cor: o.j.y < 5 ? '#46E0AE' : null }); });
-  return papel => tudo.find(o => o.papel === papel);
+function titulo(t, b) {
+  const T = D.times[b.dono], k = b.novo ? mola(p(0, .45, t)) : 1;
+  if (b.duelo) { q(20, 25, 58, 14, T.cor); texto(`${D.tela.duelo} ${b.duelo}/3`, 49, 32.5, 10.5, TINTA, { contorno: 0 }); }
+  g.save(); g.translate(135, 49); g.scale(1, Math.max(.05, k)); g.translate(-135, -49); q(20, 39, 230, 20, b.resposta ? T.cor : TINTA); if (!b.resposta) q(20, 39, 5, 20, T.cor);
+  texto(b.titulo, 135, 49.5, 15.5, b.resposta ? TINTA : T.cor, { contorno: 0, max: 212 }); g.restore();
 }
-function placar(t, a, b, min, pisca = 0) {
-  q(20, 34, 230, 22, TINTA); q(22, 36, 74, 18, D.times[0].cor); q(174, 36, 74, 18, D.times[1].cor);
-  texto(D.times[0].curto, 59, 45.5, 15, TINTA, { contorno: 0 }); texto(D.times[1].curto, 211, 45.5, 15, TINTA, { contorno: 0 });
-  if (pisca) q(98, 36, 74, 18, DESTAQUE);
-  texto(`${a}  ${D.tela.vs}  ${b}`, 135, 45.5, 17, CLARO, { contorno: 0, max: 70 });
-  if (min != null) { q(116, 56, 38, 12, TINTA); texto(`${min}'`, 135, 61.5, 10, '#FFE27A', { contorno: 0 }); }
-}
-
-// ---------------------------------------------------------------- o gol de perto
-function torcida(t, festa) { q(0, 0, L, 200, '#1B1838'); for (let l = 0; l < 13; l++) for (let i = 0; i < 28; i++) { const n = l * 31 + i, sobe = festa ? Math.abs(Math.sin(t * 9 + n)) * 5 : Math.sin(t * 2 + n) > .7 ? 1 : 0; const x = i * 10 + (l % 2) * 5 - 4, y = 58 + l * 9 - sobe, c = ac(n) < .4 ? D.times[0].cor : ac(n) < .8 ? D.times[1].cor : '#5B567F'; g.globalAlpha = .45 + l * .035; q(x, y, 6, 6, c); q(x + 1, y - 4, 4, 4, PELE[n % 4]); } g.globalAlpha = 1; }
-function chute(t, d, l) {
-  const bate = .42, chega = .9, f = p(bate, chega, t), depois = t - chega, gol = l.tipo === 'gol', c = l.canto;
-  g.save(); if (depois > 0 && depois < .35 && l.tipo !== 'fora') g.translate(R(Math.sin(t * 90) * 3), R(Math.cos(t * 70) * 2));
-  torcida(t, gol && depois > 0);
-  q(-5, 172, L + 10, 30, '#2A2550'); for (let i = 0; i < 5; i++) q(i * 60 - 20, 176, 30, 20, i % 2 ? '#3A3468' : '#332D5E');
-  for (let i = 0; i < 9; i++) q(-5, 200 + i * 34, L + 10, 35, i % 2 ? '#2E8F5B' : '#34A066');
-  const gx = 32, gy = 118, gw = 206, gh = 92, estufa = gol && depois > 0 ? Math.exp(-depois * 3) * 7 * Math.cos(depois * 14) + 3 : 0;
-  g.globalAlpha = .5; for (let i = 0; i <= gw; i += 8) for (let y = 0; y < gh; y += 4) { const px = gx + i, dist = Math.hypot(px - (135 + c * 74), gy + y - 142), des = estufa * Math.exp(-dist / 26); q(px + des * c, gy + y - des, 1, 3, '#fff'); if (y % 8 === 0) q(px, gy + y - des, 8, 1, '#fff'); } g.globalAlpha = 1;
-  const trave = (x, y, w, h) => { q(x - 1, y - 1, w + 2, h + 2, TINTA); q(x, y, w, h, '#fff'); }; trave(gx - 5, gy - 5, gw + 10, 5); trave(gx - 5, gy, 5, gh); trave(gx + gw, gy, 5, gh); q(-5, 210, L + 10, 2, '#E9FFF1');
-  // goleiro: no gol, chega atrasado; na defesa, alcança a bola
-  const o = 1 - l.time, m = suave(p(bate + .12, chega + .08, t)), lado = gol ? -c : c, alc = l.tipo === 'defesa' ? 50 : 40, desce = depois > .1 ? suave(p(.1, .5, depois)) : 0;
-  boneco(o, 1, 135 + lado * alc * m, 211 - m * 26 + desce * 24, 3, { cor: '#46E0AE', giro: lado * m * 1.15, pulo: m > .1, semSombra: m > .1 });
-  // bola
-  const sx = 135 - c * 26, sy = 322, alvo = l.tipo === 'gol' ? [135 + c * 80, 140] : l.tipo === 'defesa' ? [135 + c * 86, 156] : [135 + c * 105, 134];
-  let bx = mix(sx + c * 14, alvo[0], f), by = mix(sy, alvo[1], f) - Math.sin(f * 3.14) * 22, be = mix(3, 1.7, f);
-  if (depois > 0) { if (gol) by = Math.min(203, alvo[1] + depois * depois * 260); else { const k = p(0, .9, depois); bx = alvo[0] + c * (l.tipo === 'defesa' ? 1 : -1) * k * 74; by = alvo[1] - Math.sin(k * 3.14) * 24 + k * 90; be = mix(1.7, 2.6, k); } }
-  if (f > 0 && f < 1) for (let i = 1; i < 6; i++) { const h = Math.max(0, f - i * .07); g.globalAlpha = .5 - i * .08; bolinha(mix(sx + c * 14, alvo[0], h), mix(sy, alvo[1], h) - Math.sin(h * 3.14) * 22, mix(3, 1.7, h)); } g.globalAlpha = 1;
-  if (gol) bolinha(bx, by, be);
-  // quem chutou (de costas); se foi gol, comemora
-  const vem = suave(p(0, bate, t)), festa = gol && depois > .15, pula = festa ? Math.abs(Math.sin(depois * 7)) * 16 : 0;
-  boneco(l.time, l.autor, sx - c * 30 * (1 - vem), 336 + 14 * (1 - vem) - pula, 4.5, { costas: true, passo: t < bate ? t : 0, pulo: festa, giro: t > bate && t < bate + .25 ? -c * .15 : 0 });
-  if (!gol) bolinha(bx, by, be);
-  g.restore();
-  if (gol && depois > 0) for (let i = 0; i < 70; i++) { const y = 60 + ac(i) * 60 + depois * (70 + ac(i + 5) * 110) - 90, x = ac(i + 11) * L + Math.sin(depois * 4 + i) * 8; if (y < 345) q(x, y, 4, i % 2 ? 3 : 5, [D.times[l.time].cor, '#fff', D.times[l.time].sombra][i % 3]); }
-  if (depois > 0) { const k = mola(p(0, .5, depois)); texto(gol ? D.tela.gol : l.tipo === 'defesa' ? D.tela.salvou : D.tela.trave, 135, 94, gol ? 54 : 40, gol ? '#FFE27A' : CLARO, { escala: k, giro: -.05 + Math.sin(t * 6) * .02, max: 226 }); }
-  const ant = l.placar.slice(); if (gol && depois <= 0) ant[l.time]--; placar(t, ant[0], ant[1], l.min, gol && depois > 0 && depois < 1.2 && Math.floor(depois * 8) % 2 === 0);
-}
-function barras(t, y0, passo, quando = i => .15 + i * .3, foco = -1) {
-  ['ataque', 'meio', 'defesa', 'goleiro'].forEach((c, i) => { const y = y0 + i * passo, k = suave(p(quando(i), quando(i) + .5, t)), v = [0, 1].map(n => D.notas[n][c]); if (!k) return;
-    if (foco === i) { q(14, y - 13, 242, 39, DESTAQUE); q(16, y - 11, 238, 35, '#0E2B28'); }
-    texto(D.tela[c], 135, y - 3, 13, CLARO);
-    [0, 1].forEach(n => { const melhor = v[n] >= v[1 - n], w = (v[n] - 50) / 50 * 74 * k, T = D.times[n]; q(n ? 137 : 57, y + 6, 76, 13, TINTA); q(n ? 138 : 132 - w, y + 7, w, 11, T.cor); q(n ? 138 : 132 - w, y + 15, w, 3, T.sombra);
-      texto(String(R(v[n] * k)), n ? 233 : 37, y + 12, melhor ? 23 : 17, melhor ? T.cor : '#9DB8AF'); }); });
-}
-const doisTimes = (y, tam) => D.times.forEach((T, k) => texto(T.nome, k ? 200 : 70, y, tam, T.cor, { max: 118 }));
-
 const CENAS = {
-  gancho(t, d) {
-    const k = suave(p(0, .3, t + .3));                      // já nasce montada: o 1º quadro é a capa nas redes
+  gancho(t, d) {                                             // já nasce montada: o 1º quadro é a capa nas redes
     g.fillStyle = '#5B4310'; g.fillRect(0, 0, L, A); g.fillStyle = '#3A1D5C'; g.beginPath(); g.moveTo(L, 0); g.lineTo(L, A); g.lineTo(0, A); g.lineTo(0, 350); g.lineTo(L, 130); g.fill();
-    for (let i = 0; i < 26; i++) { g.globalAlpha = .16; const x = (i * 24 + t * 30) % 640 - 200; for (let y = 0; y < A; y += 6) q(x + y * .5, y, 7, 6, i % 2 ? '#fff' : '#000'); } g.globalAlpha = 1;
-    const v = Math.abs(Math.sin(t * 5)) * 4; boneco(0, 10, 76, 212 - v, 7); boneco(1, 10, 194, 352 - (4 - v), 7, { vira: true });
-    texto(D.times[0].nome.toUpperCase(), 135, 40 + (1 - k) * -40, 34, D.times[0].cor, { max: 246 }); texto('X', 135, 230, 58 + Math.sin(t * 7) * 4, '#fff', { giro: -.08 });
-    texto(D.times[1].nome.toUpperCase(), 135, 370, 34, D.times[1].cor, { max: 246 }); if (t > d * .6) texto(D.tela.quem, 135, 408, 32, '#fff', { escala: mola(p(d * .6, d * .6 + .4, t)), max: 220 });
+    for (let i = 0; i < 26; i++) { g.globalAlpha = .13; const x = (i * 24 + t * 30) % 640 - 200; for (let y = 0; y < A; y += 6) q(x + y * .5, y, 7, 6, i % 2 ? '#fff' : '#000'); } g.globalAlpha = 1;
+    const v = Math.abs(Math.sin(t * 5)) * 4; boneco(0, 10, 72, 208 - v, 6.5); boneco(1, 10, 198, 372 - (4 - v), 6.5, { vira: true });
+    texto(D.times[0].nome.toUpperCase(), 135, 42, 38, D.times[0].cor, { max: 240 });
+    g.save(); g.translate(135, 222); g.rotate(-.05); q(-122, -15, 244, 30, TINTA); q(-120, -13, 240, 26, '#fff'); g.restore(); texto(D.tela.como, 135, 222.5, 21, TINTA, { contorno: 0, giro: -.05, max: 226 });
+    texto(D.times[1].nome.toUpperCase() + '?', 135, 392, 38, D.times[1].cor, { max: 240 });
+    // riscos de tática saindo de um boneco para o outro
+    seta(122, 150, 214, 186, p(.4, 1.1, t), '#FFE27A'); seta(148, 330, 56, 270, p(.9, 1.6, t), DESTAQUE);
   },
-  palpite(t, d) { fundo(t); quadro(); jogadores(t, -1, 0, null, p(0, 1.3, t)); placar(t, '?', '?', 0);
-    const k = mola(p(.3, .8, t)), y = 206; if (k > 0) { g.save(); g.translate(135, y); g.scale(k, k); g.translate(-135, -y); q(33, y - 38, 204, 76, TINTA); q(36, y - 35, 198, 70, '#fff'); q(66, y + 35, 18, 9, TINTA); q(69, y + 33, 12, 8, '#fff');
-      texto(D.tela.palpite, 135, y - 17, 25, TINTA, { contorno: 0, max: 180 }); texto(Math.floor(t * 2) % 2 ? `_  ${D.tela.vs}  _` : `?  ${D.tela.vs}  ?`, 135, y + 13, 28, DESTAQUE, { contorno: 0 }); g.restore(); } },
-  notas(t, d) { fundo(t); texto(D.tela.notas, 135, 46, 30, CLARO); doisTimes(76, 19); boneco(0, 10, 70, 150, 3, { passo: 0 }); boneco(1, 10, 200, 150, 3, { vira: true }); barras(t, 180, 44, i => .1 + i * d * .17); },
-  regra(t, d) { fundo(t); quadro(); jogadores(t); bolinha(135, C.y + C.h / 2 + Math.sin(t * 9) * 1); placar(t, 0, 0, 0);
-    const k = p(d - 1.1, d - .1, t); if (k > 0) texto('3, 2, 1'.split(', ')[Math.min(2, Math.floor(k * 3))], 135, 190, 80, '#FFE27A', { escala: 1.4 - (k * 3 % 1) * .4 }); },
-  jogada(t, d, b) { const l = b.lance, T = D.times[l.time]; fundo(t); quadro();
-    const av = suave(p(.2, d * .75, t)), quem = jogadores(t, l.time, av, l), P = f => { const o = quem(f); return [o.x + 7, o.y - 3]; }, a = P('inicio'), m = P('passe'), z = P('autor');
-    const t1 = d * .32, t2 = d * .62, gol = [135, l.time ? C.y + C.h - 4 : C.y + 6];
-    seta(...a, ...m, p(t1 - .5, t1, t), '#FFE27A'); seta(...m, ...z, p(t2 - .5, t2, t), '#FFE27A'); seta(...z, ...gol, p(d - .9, d - .4, t), DESTAQUE);
-    const k1 = suave(p(t1, t1 + .4, t)), k2 = suave(p(t2, t2 + .4, t)), de = k2 > 0 ? m : a, ate = k2 > 0 ? z : m, k = k2 > 0 ? k2 : k1; bolinha(mix(de[0], ate[0], k), mix(de[1], ate[1], k) - Math.sin(k * 3.14) * 8, 1.2);
-    const ant = l.placar.slice(); if (l.tipo === 'gol') ant[l.time]--; placar(t, ant[0], ant[1], Math.floor(mix(b.minAntes, l.min, suave(p(0, .7, t))))); },
-  chute(t, d, b) { chute(t, d, b.lance); },
-  fim(t, d) { fundo(t); texto(D.tela.fim, 135, 48, 32, CLARO, { escala: mola(p(0, .4, t) || .01) }); const y = 150, v = Math.abs(Math.sin(t * 4)) * 3;
-    boneco(0, 8, 40, y + 20 - v, 3.5, { pulo: D.placar[0] >= D.placar[1] }); boneco(1, 17, 230, y + 20 - v, 3.5, { pulo: D.placar[1] >= D.placar[0], vira: true }); texto(`${D.placar[0]} ${D.tela.vs} ${D.placar[1]}`, 135, y - 24, 56, '#FFE27A', { max: 112 }); doisTimes(y + 40, 17);
-    const k = suave(p(1.5, 2.3, t)); if (k > 0) { texto(D.tela.mil, 135, 222, 17, CLARO); [[D.times[0].nome, D.chances.a, D.times[0].cor], [D.tela.empate, D.chances.empate, '#9DB8AF'], [D.times[1].nome, D.chances.b, D.times[1].cor]].forEach(([n, x, c], i) => { const yy = 246 + i * 34; texto(n, 24, yy, 13, c, { alinha: 'left', contorno: 2 }); q(24, yy + 8, 180, 13, TINTA); q(25, yy + 9, 178 * x / 100 * k, 11, c); texto(R(x * k) + '%', 246, yy + 14, 18, c, { alinha: 'right' }); }); } },
-  cta(t, d) { fundo(t); texto(D.placar[0] === D.placar[1] ? D.tela.desempata : D.tela.mude, 135, 48, 30, '#FFE27A', { escala: 1 + Math.sin(t * 5) * .02, max: 240 });
-    if (D.placar[0] === D.placar[1]) texto(D.tela.mude, 135, 78, 20, CLARO);
-    const foco = t < d * .5 ? Math.floor(t * 3) % 4 : 2; barras(9, 112, 41, () => 0, foco);
-    // um comentário sendo digitado: mostra ao público exatamente o que escrever
-    const frase = `${D.times[0].nome}: ${D.tela.defesa.toLowerCase()} ${D.notas[0].defesa + 9}`, k = p(d * .42, d * .42 + 1.5, t), y = 296;
-    if (t > d * .3) { texto(D.tela.comente, 24, y - 15, 13, CLARO, { alinha: 'left' }); q(20, y - 6, 230, 30, TINTA); q(22, y - 4, 226, 26, '#fff'); boneco(0, 8, 37, y + 20, 1, { semSombra: true }); texto(frase.slice(0, R(frase.length * k)) + (Math.floor(t * 3) % 2 ? '_' : ' '), 52, y + 9.5, 15, TINTA, { contorno: 0, alinha: 'left', max: 190 }); }
-    if (t > d * .62) texto(D.tela.revanche, 135, 338, 16, DESTAQUE, { max: 236, escala: mola(p(d * .62, d * .62 + .5, t)) }); },
+  quadro(t, d, b) {
+    fundo(t); quadro(); titulo(t, b); const J = onde(b, t), ap = suave(p(.5, 1, t)), T = D.times[b.dono], pisca = .5 + .5 * Math.sin(t * 6);
+    if (b.zona) { const [x, y, w, h] = b.zona, [x1, y1] = pos([x, y + h]), [x2, y2] = pos([x + w, y]), c = b.alerta ? DESTAQUE : T.cor; g.globalAlpha = ap * (.2 + .12 * pisca); q(x1, y1 - 12, x2 - x1, y2 - y1 + 12, c); g.globalAlpha = ap;
+      for (let i = 0; i < x2 - x1; i += 7) { q(x1 + i, y1 - 12, 4, 2, c); q(x1 + i, y2, 4, 2, c); } for (let i = 0; i < y2 - y1 + 12; i += 7) { q(x1, y1 - 12 + i, 2, 4, c); q(x2 - 2, y1 - 12 + i, 2, 4, c); } g.globalAlpha = 1; }
+    // linhas da formação: defesa, meio e ataque ligados por giz
+    for (const l of b.linhas || []) { const g3 = l === 'A' ? [[16, 3, 2, 4], [11, 8, 5], [10, 9, 7]] : [[2, 14, 3, 22], [6, 16, 8], [17, 10, 7]]; g.globalAlpha = .75 * ap; for (const f of g3) for (let i = 1; i < f.length; i++) { const a = J[l + f[i - 1]], z = J[l + f[i]]; g.strokeStyle = D.times[LADO[l]].cor; g.lineWidth = 2.5; g.beginPath(); g.moveTo(a.x, a.y - 9); g.lineTo(z.x, z.y - 9); g.stroke(); } g.globalAlpha = 1; }
+    if (b.ligar) { g.globalAlpha = ap; g.strokeStyle = T.cor; g.lineWidth = 3; g.beginPath(); b.ligar.forEach((f, i) => g[i ? 'lineTo' : 'moveTo'](J[f].x, J[f].y - 8)); g.stroke(); g.globalAlpha = 1; }
+    for (const f of b.corre || []) seta(J[f].de[0], J[f].de[1] - 4, J[f].x, J[f].y - 4, .999, '#FFE27A');
+    for (const [de, ate] of b.setas || []) seta(J[de].x + 8, J[de].y - 6, ...pos(ate), p(d * .5, d * .75, t), DESTAQUE);
+    const lista = Object.values(J).sort((a, z) => a.y - z.y), alvo = new Set(b.olha || []);
+    if (b.passe) seta(J[b.passe[0]].x, J[b.passe[0]].y - 6, J[b.passe[1]].ate[0], J[b.passe[1]].ate[1] - 6, p(d * .3, d * .55, t), '#fff');
+    for (const o of lista) { const f = alvo.has(o.l + o.n), so = b.olha && !f;
+      if (f) { g.globalAlpha = .5 + .4 * pisca; q(o.x - 10, o.y - 3, 20, 6, '#fff'); g.globalAlpha = 1; } g.globalAlpha = so && ap > 0 ? 1 - .42 * ap : 1;
+      g.save(); g.translate(o.x, o.y - (f && !o.anda ? Math.abs(Math.sin(t * 5)) * 1.5 : 0)); if (f) g.scale(1.25, 1.25); boneco(LADO[o.l], o.n, 0, 0, 1, { passo: o.anda ? t : 0, costas: false, cor: o.n === 1 ? '#46E0AE' : null }); g.restore(); g.globalAlpha = 1; }
+    if (b.passe) { const a = J[b.passe[0]], z = J[b.passe[1]], k = suave(p(d * .4, d * .68, t)); bolinha(mix(a.x + 9, z.x + 9, k), mix(a.y - 2, z.y - 2, k) - Math.sin(k * 3.14) * 26, 1.4 + Math.sin(k * 3.14)); }
+    else if (b.bola) bolinha(J[b.bola].x + 9, J[b.bola].y - 2, 1.4);
+    if (b.conta) { const k = mola(p(d * .5, d * .5 + .5, t)), T2 = D.times[b.conta[1]]; if (k > 0) { const [x, y] = [135, 119]; g.save(); g.translate(x, y); g.scale(k, k); q(-33, -12, 66, 24, TINTA); q(-31, -10, 62, 20, T2.cor); texto(b.conta[0], 0, .5, 17, TINTA, { contorno: 0, max: 56 }); g.restore(); } }
+  },
+  cta(t, d) {
+    fundo(t); texto(D.tela.tecnico, 135, 42, 29, '#FFE27A', { max: 236 }); texto(D.tela.como10, 135, 68, 18, CLARO);
+    [['A', D.tela.a, D.tela.a2, .22], ['B', D.tela.b, D.tela.b2, .42]].forEach(([l, s, s2, q0], i) => { const y = 88 + i * 112, k = mola(p(d * q0, d * q0 + .5, t)); if (k <= 0) return;
+      const foco = t > d * .6 && Math.floor(t * 2.2) % 2 === i; g.save(); g.translate(135, y + 50); g.scale(k * (foco ? 1.03 : 1), k * (foco ? 1.03 : 1)); g.translate(-135, -y - 50);
+      q(18, y - 2, 234, 104, foco ? '#fff' : TINTA); q(21, y + 1, 228, 98, i ? '#1D6B57' : '#8A4B1E'); q(21, y + 1, 48, 98, D.times[0].cor); texto(l, 45, y + 51, 56, TINTA, { contorno: 0 });
+      texto(s, 159, y + 15, 19, '#fff', { max: 170 }); texto(s2, 159, y + 91, 12, CLARO, { max: 170, contorno: 2 });
+      if (!i) { const c = Math.sin(t * 2) * 3; boneco(1, 10, 190 + c, y + 76, 1.9); boneco(0, 3, 158 + c, y + 76, 1.9, { passo: t, vira: true }); seta(98, y + 66, 136 + c, y + 66, 1, '#FFE27A'); }
+      else { [11, 8, 10, 5, 7].forEach((n, j) => boneco(0, n, 100 + j * 29, y + 76 + Math.sin(t * 2) * 2, 1.7)); }
+      g.restore(); });
+    const k = mola(p(d * .68, d * .68 + .5, t)); if (k > 0) { g.save(); g.translate(135, 334); const z = k * (1 + Math.sin(t * 7) * .02); g.scale(z, z); q(-104, -16, 208, 32, TINTA); q(-101, -13, 202, 26, DESTAQUE); texto(D.tela.comente, 0, .5, 23, '#fff', { max: 190, contorno: 3 }); g.restore(); }
+  },
 };
-function legenda(t) { const l = D.legendas.find(l => t >= l.de && t < l.ate); if (l) texto(l.texto, 135, 389, 21, '#fff', { max: 226, contorno: 5, escala: mix(.9, 1, suave(p(0, .12, t - l.de))) }); texto(D.tela.sim, 135, 412, 9, '#B9CFC6', { contorno: 2 }); }
+function legenda(t) { const l = D.legendas.find(l => t >= l.de && t < l.ate); if (l) texto(l.texto, 135, 389, 21, '#fff', { max: 226, contorno: 5, escala: mix(.9, 1, suave(p(0, .12, t - l.de))) }); texto(D.tela.aviso, 135, 412, 9, '#B9CFC6', { contorno: 2 }); }
 window.desenhar = t => { g.setTransform(4, 0, 0, 4, 0, 0); const b = D.blocos.find(b => t < b.ate) || D.blocos[D.blocos.length - 1]; CENAS[b.tipo](t - b.de, b.ate - b.de, b); if (b.tipo !== 'gancho') legenda(t); };
 </script>
