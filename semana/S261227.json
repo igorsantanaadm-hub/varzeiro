@@ -1,0 +1,1609 @@
+{
+  "id": "S261227",
+  "formato": "semana",
+  "criada_em": "2026-12-27T17:57:10.070Z",
+  "status": "para_subir",
+  "semana": "21 a 27/12",
+  "tema": "Resumo da semana 21 a 27/12",
+  "edicao": {
+    "nome": "resumo da semana",
+    "tipo": "semana",
+    "publicar_em": "2026-12-27T17:57:10.070Z"
+  },
+  "placar": {
+    "dia": "2026-12-27",
+    "jogos": [
+      {
+        "id": "401879197",
+        "liga": "eng.1",
+        "competicao": "Premier League",
+        "inicio": "2026-12-26T15:00:00.000Z",
+        "dia": "2026-12-26",
+        "estado": "post",
+        "situacao": "STATUS_FULL_TIME",
+        "detalhe": "Finalizado",
+        "adiado": false,
+        "final": true,
+        "mandante": "Everton",
+        "visitante": "Sunderland",
+        "gols_mandante": 0,
+        "gols_visitante": 2,
+        "penaltis": null
+      },
+      {
+        "id": "401878733",
+        "liga": "eng.1",
+        "competicao": "Premier League",
+        "inicio": "2026-12-26T17:30:00.000Z",
+        "dia": "2026-12-26",
+        "estado": "post",
+        "situacao": "STATUS_FULL_TIME",
+        "detalhe": "Finalizado",
+        "adiado": false,
+        "final": true,
+        "mandante": "Hull City",
+        "visitante": "Liverpool",
+        "gols_mandante": 1,
+        "gols_visitante": 1,
+        "penaltis": null
+      },
+      {
+        "id": "401878732",
+        "liga": "eng.1",
+        "competicao": "Premier League",
+        "inicio": "2026-12-26T20:00:00.000Z",
+        "dia": "2026-12-26",
+        "estado": "post",
+        "situacao": "STATUS_FULL_TIME",
+        "detalhe": "Finalizado",
+        "adiado": false,
+        "final": true,
+        "mandante": "Newcastle United",
+        "visitante": "Manchester City",
+        "gols_mandante": 1,
+        "gols_visitante": 2,
+        "penaltis": null
+      },
+      {
+        "id": "401882766",
+        "liga": "esp.1",
+        "competicao": "LaLiga",
+        "inicio": "2026-12-20T17:30:00.000Z",
+        "dia": "2026-12-20",
+        "estado": "post",
+        "situacao": "STATUS_FULL_TIME",
+        "detalhe": "Finalizado",
+        "adiado": false,
+        "final": true,
+        "mandante": "Alavés",
+        "visitante": "Elche",
+        "gols_mandante": 2,
+        "gols_visitante": 0,
+        "penaltis": null
+      },
+      {
+        "id": "401882763",
+        "liga": "esp.1",
+        "competicao": "LaLiga",
+        "inicio": "2026-12-20T20:00:00.000Z",
+        "dia": "2026-12-20",
+        "estado": "post",
+        "situacao": "STATUS_FULL_TIME",
+        "detalhe": "Finalizado",
+        "adiado": false,
+        "final": true,
+        "mandante": "Deportivo La Coruña",
+        "visitante": "Real Madrid",
+        "gols_mandante": 0,
+        "gols_visitante": 3,
+        "penaltis": null
+      },
+      {
+        "id": "401882765",
+        "liga": "esp.1",
+        "competicao": "LaLiga",
+        "inicio": "2026-12-21T20:00:00.000Z",
+        "dia": "2026-12-21",
+        "estado": "post",
+        "situacao": "STATUS_FULL_TIME",
+        "detalhe": "Finalizado",
+        "adiado": false,
+        "final": true,
+        "mandante": "Athletic Club",
+        "visitante": "Real Betis",
+        "gols_mandante": 2,
+        "gols_visitante": 1,
+        "penaltis": null
+      },
+      {
+        "id": "401874785",
+        "liga": "ita.1",
+        "competicao": "Italiano",
+        "inicio": "2026-12-20T14:00:00.000Z",
+        "dia": "2026-12-20",
+        "estado": "post",
+        "situacao": "STATUS_FULL_TIME",
+        "detalhe": "Finalizado",
+        "adiado": false,
+        "final": true,
+        "mandante": "Torino",
+        "visitante": "Cagliari",
+        "gols_mandante": 1,
+        "gols_visitante": 0,
+        "penaltis": null
+      },
+      {
+        "id": "401875045",
+        "liga": "ita.1",
+        "competicao": "Italiano",
+        "inicio": "2026-12-20T17:00:00.000Z",
+        "dia": "2026-12-20",
+        "estado": "post",
+        "situacao": "STATUS_FULL_TIME",
+        "detalhe": "Finalizado",
+        "adiado": false,
+        "final": true,
+        "mandante": "Genoa",
+        "visitante": "Udinese",
+        "gols_mandante": 0,
+        "gols_visitante": 2,
+        "penaltis": null
+      },
+      {
+        "id": "401874777",
+        "liga": "ita.1",
+        "competicao": "Italiano",
+        "inicio": "2026-12-20T19:45:00.000Z",
+        "dia": "2026-12-20",
+        "estado": "post",
+        "situacao": "STATUS_FULL_TIME",
+        "detalhe": "Finalizado",
+        "adiado": false,
+        "final": true,
+        "mandante": "Atalanta",
+        "visitante": "Napoli",
+        "gols_mandante": 2,
+        "gols_visitante": 2,
+        "penaltis": null
+      }
+    ],
+    "fonte": "espn"
+  },
+  "limites": {
+    "duracao_min_seg": 210,
+    "duracao_max_seg": 630
+  },
+  "noticias": [
+    {
+      "manchete": "Retrospectiva 2026: Vini Jr. é o maior artilheiro da Seleção em um ano desde Neymar em 2014",
+      "veiculo": "CBF",
+      "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNdGctY3ZtMnUwOS0yUlo5LWdPOG0zb2JhaVRjeHktSDVQeW9ESFQyZmhQY3U2UEFPUTVjdmdHWmpuMS1LZ2N5R1J6TTlMYlVnTHhpbGhON3Q3cVl0Tk4xa3BEdGxYSXhfTkpTOS05QTVrQUJwR1ZfWW9UWEFIWldUa2RBSUJBMS1yeGdYME95NUhxYWQ4eE8wR1RjWkM2ZFRfSjFkY3JjbzZpaVBvQ0FMME04SDU3YmxhSmZucTE0Q1RvWkZIcmRCSW51SHl6UjFKUENmZXNDMk9OSXNaSi11TW9JR0NVZVU?oc=5",
+      "assunto": "Vini Jr é o maior artilheiro da Seleção em um ano desde 2014",
+      "editoria": "seleção",
+      "nota": 8,
+      "violencia": false,
+      "checagem": {
+        "afirmacoes": [
+          {
+            "texto": "Vini Jr. marcou 11 gols pela Seleção Brasileira em 2026, tornando-se o maior artilheiro da equipe em um único ano desde Neymar em 2014.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2
+            ],
+            "independentes": 2,
+            "oficial": true,
+            "veiculos": [
+              "cbf.com.br",
+              "jogada10.com.br"
+            ],
+            "reconhecidos": 1
+          }
+        ],
+        "fato_central": "Segundo a CBF, Vini Jr. marcou 11 gols em 2026 e se tornou o maior artilheiro da Seleção Brasileira em um ano desde os 15 gols de Neymar em 2014.",
+        "ressalvas": "",
+        "lados": "",
+        "data_do_fato": "21/12/2026",
+        "veredito": "PASSA",
+        "motivo": "O fato central está explicitamente confirmado pela matéria oficial da CBF e corroborado pela manchete da fonte secundária.",
+        "ajustes": []
+      },
+      "fontes": [
+        {
+          "n": 1,
+          "titulo": "Retrospectiva 2026: Vini Jr. é o maior artilheiro da Seleção ...",
+          "url": "https://www.cbf.com.br/selecao-brasileira/noticias/noticias/selecao-masculina/vinicius-jr-e-o-maior-artilheiro-da-selecao-em-um-ano-desde-neymar-em-2014",
+          "dominio": "cbf.com.br",
+          "data": "Mon, 21 Dec 2026 11:00:00 GMT",
+          "trecho": "Os 11 gols marcados pelo atacante Vini Jr. em 2026 o consagraram como o maior artilheiro da Seleção Brasileira em um ano desde os 15 tentos de Neymar em 2014.",
+          "completo": "",
+          "manchete": false
+        },
+        {
+          "n": 2,
+          "titulo": "Retrospectiva 2026: Seleção repete insucesso e segue longe do topo",
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPa3d0MUo1ejlZeDk4NlpSLVB3UlZTVGVqMEIzRDdOd1N3Sm1FdDA2a3VCVi04S2k3V3lnZUdCZ0o1TTJjYjFYY29oYU9kM0JEd1lVVmlKTVpZSkdXMmpscWYzelloRlNWSkNDTXEtQ3paWmt0RVQ5MWhxQ3hsUlQ1ZGZXYjYwMXQxYzJSTUk4U01FLTNz0gGaAUFVX3lxTE43cmE0ZVFkczY0VDBqOW9KN0RpZVgybHRvRGRQWERCYTVhTW1scVJYR3d3WkY4Y3ZXTndEd1VGdzF2eGdLa2JHeU00dG5sMXhWeHpYRVBqTzRqbjZiRk1QTzA4T2hwRVRvQU9vbHROY09fTWk2TktiUFNPRU81QnFmSmdBMGM4Ql9NM1lfMHhHTkloVUJkQjlsbXc?oc=5",
+          "dominio": "jogada10.com.br",
+          "data": "2026-12-19",
+          "trecho": "Retrospectiva 2026: Seleção repete insucesso e segue longe do topo",
+          "completo": "",
+          "manchete": true
+        }
+      ],
+      "n": 1,
+      "_pauta": "V261221-2",
+      "_dia": "2026-12-21T13:37:14.886Z"
+    },
+    {
+      "manchete": "Tottenham chega a 19 meses sem pênalti a favor e técnico critica: 'Prefiro perder a ser desonesto'",
+      "veiculo": "Mais Que Um Jogo",
+      "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOdHdCNzJicnVycHlzNWVTOVhVbEZZdmJfWHozZnlEZzZEeW9JYW0yS1psc1paZ3pXby1xenBDZjhRbUI3WGdkcXd4cEx4TkNoQU9UNlRFNWdXb1JkbTJvdTZwX3JIX3YxZ2dKbjczaXlYLW85NHNCWFB0eXFSVFc4OC1iQTNFWjl3QjNqMUFyeGh3QkY4U0d5dEJFb2hza1pLWmZUS0Z1d2FRTDNyTDBNRll6Z2l2UlJpMGF5Zi1zUmwxUkZ4VTBtQ3hDamxPMUxkM0NPMlBoN3pVU0pHbzZkYw?oc=5",
+      "assunto": "Tottenham chega a 19 meses sem pênalti a favor e técnico critica",
+      "editoria": "futebol internacional",
+      "nota": 5,
+      "violencia": false,
+      "checagem": {
+        "afirmacoes": [
+          {
+            "texto": "O Tottenham está perto de completar 19 meses sem ter um pênalti a favor na Premier League, totalizando 54 partidas, segundo o técnico Roberto De Zerbi.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2,
+              3
+            ],
+            "independentes": 3,
+            "oficial": false,
+            "veiculos": [
+              "ge",
+              "goal.com",
+              "maisqueumjogo.com.br"
+            ],
+            "reconhecidos": 2
+          },
+          {
+            "texto": "O técnico Roberto De Zerbi declarou que prefere perder o jogo a ser desonesto, recusando-se a orientar seus jogadores a exagerarem em contatos na área.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2,
+              3
+            ],
+            "independentes": 3,
+            "oficial": false,
+            "veiculos": [
+              "ge",
+              "goal.com",
+              "maisqueumjogo.com.br"
+            ],
+            "reconhecidos": 2
+          },
+          {
+            "texto": "A insatisfação aumentou após a derrota por 2 a 1 para o Liverpool, no último sábado, quando o árbitro e o VAR não marcaram pênalti em lance de Udogie.",
+            "status": "FONTE ÚNICA",
+            "fontes": [
+              1
+            ],
+            "independentes": 1,
+            "oficial": false,
+            "veiculos": [
+              "ge"
+            ],
+            "reconhecidos": 1
+          },
+          {
+            "texto": "O último pênalti a favor do Tottenham na Premier League aconteceu em 25 de maio de 2025, em partida contra o Brighton.",
+            "status": "FONTE ÚNICA",
+            "fontes": [
+              1
+            ],
+            "independentes": 1,
+            "oficial": false,
+            "veiculos": [
+              "ge"
+            ],
+            "reconhecidos": 1
+          }
+        ],
+        "fato_central": "O Tottenham está perto de completar 19 meses sem pênalti a favor na Premier League, e o técnico Roberto De Zerbi criticou a arbitragem e afirmou que prefere perder a ser desonesto.",
+        "ressalvas": "",
+        "lados": "",
+        "data_do_fato": "22/12/2026",
+        "veredito": "PASSA",
+        "motivo": "Fato recente, amplamente confirmado pelas matérias fornecidas e sem divergências.",
+        "ajustes": [
+          "rebaixei \"A insatisfação aumentou após a derrota por 2 a 1 p…\" (só 1 veículo independente, sem fonte oficial)",
+          "rebaixei \"O último pênalti a favor do Tottenham na Premier L…\" (só 1 veículo independente, sem fonte oficial)"
+        ]
+      },
+      "fontes": [
+        {
+          "n": 1,
+          "titulo": "Tottenham: De Zerbi critica seca de pênaltis na Premier League | Ge",
+          "url": "https://ge.globo.com/futebol/futebol-internacional/noticia/2026/12/23/com-seca-de-penaltis-a-favor-na-premier-league-de-zerbi-desabafa-prefiro-perder-a-ser-desonesto.ghtml",
+          "dominio": "ge.globo.com",
+          "data": "Wed, 23 Dec 2026 10:39:23 GMT",
+          "trecho": "Adicionar O Tottenham está perto de completar 19 meses sem ter um pênalti a favor na Premier League. Incomodado com a sequência de 54 partidas sem uma penalidade marcada a favor da equipe na competição, o técnico Roberto De Zerbi voltou a reclamar da arbitragem nesta terça-feira, mas descartou orientar seus jogadores a exagerarem nos contatos dentro da área para convencer os árbitros. \\- Não, não. Quero ser honesto até o fim. Prefiro perder o jogo a ser desonesto - afirmou. [...] Com seca de pênaltis a favor na Premier League, De Zerbi desabafa — Foto: Reprodução A insatisfação do italiano aumentou após a derrota por 2 a 1 para o Liverpool, no último sábado, em Anfield, pela 16ª rodada do Campeonato Inglês. Quando o placar ainda estava empatado em 1 a 1, o lateral Udogie caiu na área após um contato com o atacante Barcola. O árbitro Chris Kavanagh mandou o jogo seguir, e o VAR confirmou ",
+          "completo": "Veja as 10 ligas de futebol mais fortes do mundo Veja as 10 ligas de futebol mais fortes do mundo Adicione o ge aos Favoritos do Google Adicionar O Tottenham está perto de completar 19 meses sem ter um pênalti a favor na Premier League. Incomodado com a sequência de 54 partidas sem uma penalidade marcada a favor da equipe na competição, o técnico Roberto De Zerbi voltou a reclamar da arbitragem nesta terça-feira, mas descartou orientar seus jogadores a exagerarem nos contatos dentro da área para convencer os árbitros. \\- Não, não. Quero ser honesto até o fim. Prefiro perder o jogo a ser desonesto - afirmou. Com seca de pênaltis a favor na Premier League, De Zerbi desabafa — Foto: Reprodução A insatisfação do italiano aumentou após a derrota por 2 a 1 para o Liverpool, no último sábado, em Anfield, pela 16ª rodada do Campeonato Inglês. Quando o placar ainda estava empatado em 1 a 1, o lateral Udogie caiu na área após um contato com o atacante Barcola. O árbitro Chris Kavanagh mandou o jogo seguir, e o VAR confirmou a decisão de campo. De Zerbi questionou os critérios adotados pela arbitragem e citou dois pênaltis marcados recentemente na competição. Um deles envolveu o brasileiro Gabriel Magalhães, do Arsenal, em disputa com o zagueiro Maguire, do Manchester United, no último domingo. Roberto De Zerbi — Foto: Reuters \\- Vi o pênalti do Manchester United contra o Arsenal e o do Arsenal contra o Bournemouth. Inacreditável. Nunca falei sobre as decisões da arbitragem, mas gostaria de saber o que o Udogie deveria ter feito naquele momento - declarou. \\- Para mim, foi um pênalti claro. Assisti ao lance algumas vezes no vestiário, em Liverpool. Inacreditável. Talvez o Barcola não quisesse fazer o contato, mas o contato com o pé direito foi claro - completou. O último pênalti a favor do Tottenham na Premier League aconteceu em 25 de maio de 2025, na última rodada da temporada 2024/25. Na ocasião, Solanke abriu o placar na derrota por 4 a 1 para o Brighton, em casa. Desde então, o clube disputou as 38 rodadas da temporada passada e as primeiras 16 da atual sem ter uma penalidade a seu favor. Roberto De Zerbi — Foto: Reuters Apesar das reclamações, De Zerbi pediu aos jogadores que mantenham a calma diante das decisões da arbitragem. \\- Meus jogadores precisam manter a calma com os árbitros e respeitá-los até o fim. Se podemos cometer erros, eles também podem. Temos que manter o foco na bola, no campo, e os jogadores não devem dizer nada - concluiu. O Tottenham volta a campo no próximo sábado, quando recebe o Bournemouth, às 12h (de Brasília), pela 17ª rodada da Premier League.",
+          "manchete": false
+        },
+        {
+          "n": 2,
+          "titulo": "“Prefiro perder a ser desonesto”: De Zerbi se recusa a pedir que jogadores do Tottenham cavem pênaltis apesar de jejum de 19 meses na Premier League",
+          "url": "https://news.google.com/rss/articles/CBMiqwJBVV95cUxPbGRsT0dDVFFvUmxGNlhlUjdxcTB1bDdQT3FFa09WWEtkLW1QNXg0bGthQVVTTGFWTkVxMVV0YzkzYjlLT2ZCT2ZBUm9vRG1ndlkwT25vYXZUS1FwSG1ONmk3dnc0MXp3UmEyY21ZRzZWWmd4dXJHYTE3cnRURWpVTDFHZE9DTjJJVkFiaE1lMHZrTndBWWptWUM1UlRMbE12RHpETWE2Q0RDM1M2YVU0eDlmUk1mQ0Z4QlVUaGg5YW00SmNaTEZuRldjNHNUejFGbURkZ1kwNVh1ZzE4NGh3Mkx5TGpZbXJaaFk4VDJDa0owOFdmenFPWEpWcXZ3eHktMzNiTVBtOEhhRTdTV3ZyVEpzVlRFTlBwUnVlR21zcnZOYmJpZW55Ym9jZw?oc=5",
+          "dominio": "goal.com",
+          "data": "2026-12-23",
+          "trecho": "“Prefiro perder a ser desonesto”: De Zerbi se recusa a pedir que jogadores do Tottenham cavem pênaltis apesar de jejum de 19 meses na Premier League",
+          "completo": "",
+          "manchete": true
+        },
+        {
+          "n": 3,
+          "titulo": "Tottenham chega a 19 meses sem pênalti a favor e técnico critica: 'Prefiro perder a ser desonesto'",
+          "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOdHdCNzJicnVycHlzNWVTOVhVbEZZdmJfWHozZnlEZzZEeW9JYW0yS1psc1paZ3pXby1xenBDZjhRbUI3WGdkcXd4cEx4TkNoQU9UNlRFNWdXb1JkbTJvdTZwX3JIX3YxZ2dKbjczaXlYLW85NHNCWFB0eXFSVFc4OC1iQTNFWjl3QjNqMUFyeGh3QkY4U0d5dEJFb2hza1pLWmZUS0Z1d2FRTDNyTDBNRll6Z2l2UlJpMGF5Zi1zUmwxUkZ4VTBtQ3hDamxPMUxkM0NPMlBoN3pVU0pHbzZkYw?oc=5",
+          "dominio": "maisqueumjogo.com.br",
+          "data": "2026-12-23",
+          "trecho": "Tottenham chega a 19 meses sem pênalti a favor e técnico critica: 'Prefiro perder a ser desonesto'",
+          "completo": "",
+          "manchete": true
+        },
+        {
+          "n": 4,
+          "titulo": "De Zerbi critica arbitragem da Premier League após seca de pênaltis",
+          "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPZ1lYb0t6Zk4xcHRoVG1aNVZFdlVzZ0dCMWpJWlYwVVNINzBCaVhSWjNxMGdSeFREbEt4YXQtbXdkLVp2TWt0LUFQOHRGZFpfX1NWV0s3TkwxVGtFTVA3bTZhdkVndTdiamt3aEYybEp1c0I0b0NranpIUGJ3aXZGVjZJRE9MQWR0Nk53eEVtRTBCQk04alhTc0R6aDR1WnFaajJ1WUswdlRUV0pvNFRKX1QxaFhJby13dFhYTjJPV29JSjFSZEJGQ1hqeS14OWNm?oc=5",
+          "dominio": "agoralitoral.com.br",
+          "data": "2026-12-23",
+          "trecho": "De Zerbi critica arbitragem da Premier League após seca de pênaltis",
+          "completo": "",
+          "manchete": true
+        }
+      ],
+      "n": 7,
+      "_pauta": "V261223-1",
+      "_dia": "2026-12-23T13:37:17.073Z"
+    },
+    {
+      "manchete": "ESPECIAL COPA DO BRASIL: Palmeiras leva R$ 96 milhões e conquista a primeira final única",
+      "veiculo": "Futebol Interior",
+      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNUE1RQ0x0b1lfMHZHd2o2dlZja25RTEhFY0JYZjhJUTk3bDJQaWt1YnZfLUF6LWpDUDRLanR2emFzeXhtUXlBR1FRbFI4ZWozekdYU3FNcFpVV1NsSUN2QzFBNDlSQmdiejJobzlIVUtsUEh0b1dWQ3FuQUZ0UDVPbVc2VGdkMWEyRzI4aXBjV2gzZVBYeTkyZTc2VnRIYjAwRGMwNkVOYmR0WjhYZzlic3Ewa3pUQVJaa2p2anlUWQ?oc=5",
+      "assunto": "Palmeiras leva R$ 96 milhões e conquista a Copa do Brasil",
+      "editoria": "copas",
+      "nota": 9,
+      "violencia": false,
+      "checagem": {
+        "afirmacoes": [
+          {
+            "texto": "O Palmeiras conquistou a Copa do Brasil de 2026 ao vencer o Grêmio por 2 a 1 em Brasília, na primeira final em jogo único da história da competição, levando cerca de R$ 96 milhões em premiações.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2,
+              3,
+              4,
+              5
+            ],
+            "independentes": 5,
+            "oficial": true,
+            "veiculos": [
+              "diariodoestadogo.com.br",
+              "lance.com.br",
+              "brasileirao.com.br",
+              "reporterpb.com.br",
+              "cbf.com.br"
+            ],
+            "reconhecidos": 2
+          },
+          {
+            "texto": "O Palmeiras liderou o ranking de premiações do futebol brasileiro em 2026 ao acumular aproximadamente R$ 309 milhões.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2,
+              3
+            ],
+            "independentes": 3,
+            "oficial": false,
+            "veiculos": [
+              "diariodoestadogo.com.br",
+              "lance.com.br",
+              "brasileirao.com.br"
+            ],
+            "reconhecidos": 1
+          },
+          {
+            "texto": "O Flamengo terminou na segunda posição do ranking de premiações de 2026, recebendo cerca de R$ 85 milhões, após se sagrar campeão brasileiro.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2,
+              3
+            ],
+            "independentes": 3,
+            "oficial": false,
+            "veiculos": [
+              "diariodoestadogo.com.br",
+              "lance.com.br",
+              "brasileirao.com.br"
+            ],
+            "reconhecidos": 1
+          },
+          {
+            "texto": "Flamengo e Palmeiras disputarão a Supercopa Rei 2027 no dia 24 de janeiro de 2027, no estádio Mané Garrincha, em Brasília.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              4,
+              5
+            ],
+            "independentes": 2,
+            "oficial": true,
+            "veiculos": [
+              "reporterpb.com.br",
+              "cbf.com.br"
+            ],
+            "reconhecidos": 1
+          }
+        ],
+        "fato_central": "O Palmeiras conquistou o título da Copa do Brasil de 2026 ao vencer o Grêmio por 2 a 1 em jogo único em Brasília, acumulando cerca de R$ 96 milhões com a campanha e liderando o faturamento em premiações no futebol brasileiro no ano.",
+        "ressalvas": "Os valores de premiação são aproximados devido a conversões de moeda e exclusão inicial de repasses específicos da Série A em alguns levantamentos.",
+        "lados": "",
+        "data_do_fato": "06/12/2026",
+        "veredito": "PASSA",
+        "motivo": "Todas as informações centrais sobre a conquista da Copa do Brasil pelo Palmeiras, os valores de premiação e a realização da final única em Brasília estão amplamente confirmadas e detalhadas pelas fontes oficiais e jornalísticas.",
+        "ajustes": []
+      },
+      "fontes": [
+        {
+          "n": 1,
+          "titulo": "Palmeiras lidera premiações de 2026 com Libertadores e Copa do Brasil",
+          "url": "https://diariodoestadogo.com.br/palmeiras-lidera-premiacoes-de-2026-com-libertadores-e-copa-do-brasil",
+          "dominio": "diariodoestadogo.com.br",
+          "data": "Wed, 23 Dec 2026 15:28:19 GMT",
+          "trecho": "FUTEBOL — O Palmeiras foi o grande destaque do futebol brasileiro em 2026, liderando o ranking de premiações ao acumular aproximadamente R$ 309 milhões. O clube se destacou com as conquistas da Libertadores e da Copa do Brasil, eventos que renderam receitas significativas ao Alviverde. A taça da Libertadores, que o Palmeiras levantou no final do ano, garantiu cerca de R$ 190 milhões, enquanto o título da Copa do Brasil contribuiu com aproximadamente R$ 96 milhões. [...] Apesar da eliminação na Copa Intercontinental, a participação no torneio ainda adicionou cerca de R$ 11 milhões à arrecadação. Flamengo em Segundo Lugar Em um ano competitivo, o Flamengo terminou na segunda posição do ranking de premiações, recebendo cerca de R$ 85 milhões. [...] Corinthians Fica em Quinto Essa disparidade entre o sucesso na Libertadores e o desempenho nacional ressalta a necessidade de ajustes para o pró",
+          "completo": "FUTEBOL — O Palmeiras foi o grande destaque do futebol brasileiro em 2026, liderando o ranking de premiações ao acumular aproximadamente R$ 309 milhões. O clube se destacou com as conquistas da Libertadores e da Copa do Brasil, eventos que renderam receitas significativas ao Alviverde. A taça da Libertadores, que o Palmeiras levantou no final do ano, garantiu cerca de R$ 190 milhões, enquanto o título da Copa do Brasil contribuiu com aproximadamente R$ 96 milhões. Apesar da eliminação na Copa Intercontinental, a participação no torneio ainda adicionou cerca de R$ 11 milhões à arrecadação. Flamengo em Segundo Lugar Em um ano competitivo, o Flamengo terminou na segunda posição do ranking de premiações, recebendo cerca de R$ 85 milhões. O clube Rubro-Negro se sagrou campeão do Campeonato Brasileiro, e sua performance na Libertadores, onde alcançou a semifinal, também foi crucial para o resultado financeiro, beneficiando-se da nova distribuição de receitas da Libra, que considera a classificação dos times na competição. Essa combinação de conquistas garantiu uma significativa receita ao clube carioca, que não apenas se destacou em títulos, mas também no desempenho financeiro. Fluminense e Grêmio Fecham o Pódio O Fluminense, por sua vez, ocupa a terceira colocação, com aproximadamente R$ 69 milhões em premiações. O desempenho na Libertadores foi o principal motor para essa arrecadação, com cerca de R$ 51 milhões recebidos, o que equivale a 74% do total das premiações do Tricolor das Laranjeiras ao longo da temporada. O clube mostrou solidez em suas competições, garantindo uma base financeira robusta. O Grêmio encerrou 2026 em quarto lugar, acumulando aproximadamente R$ 62 milhões. O vice-campeonato na Copa do Brasil foi fundamental para essa receita, adicionando cerca de R$ 52 milhões à contabilidade do Tricolor. Apesar de não ter alcançado o título, a performance na competição nacional foi crucial para que o time gaúcho se mantivesse entre os mais premiados do futebol brasileiro. Corinthians Fica em Quinto Completando o top 5, o Corinthians arrecadou cerca de R$ 57 milhões em premiações. A participação na Libertadores foi um fator decisivo, com aproximadamente R$ 40 milhões recebidos pela campanha na competição continental. No entanto, o desempenho do Timão no Campeonato Brasileiro não foi tão expressivo, terminando a competição na 12ª posição. Essa disparidade entre o sucesso na Libertadores e o desempenho nacional ressalta a necessidade de ajustes para o próximo ciclo. — veja mais em lance a lance Estes resultados revelam um ano financeiro positivo para os clubes que dominaram a cena do futebol brasileiro, destacando a importância das competições continentais e nacionais na geração de receitas. O Palmeiras, ao celebrar suas taças, iniciou 2027 com perspectivas promissoras e um elenco motivado. Enquanto isso, o Flamengo, Fluminense, Grêmio e Corinthians continuarão suas respectivas jornadas, buscando melhorar seu desempenho e ampliar suas receitas no próximo ano. Para mais informações sobre o Corinthians, acompanhe as últimas notícias do clube.",
+          "manchete": false
+        },
+        {
+          "n": 2,
+          "titulo": "Retrô 2026: quem mais lucrou no futebol brasileiro",
+          "url": "https://www.lance.com.br/futebol-nacional/retro-2026-quem-mais-lucrou-no-futebol-brasileiro.html",
+          "dominio": "lance.com.br",
+          "data": "Wed, 23 Dec 2026 15:00:00 GMT",
+          "trecho": "Retrô 2026: quem mais lucrou no futebol brasileiro Veja os 5 clubes que mais faturaram em 2026 com premiações A temporada 2026 chegou ao fim com Palmeiras e Flamengo entre os principais protagonistas do futebol brasileiro. Enquanto o clube paulista conquistou a Libertadores e a Copa do Brasil, o Rubro-Negro levantou a taça do Campeonato Brasileiro. Além dos títulos, as campanhas nas principais competições nacionais e internacionais renderam premiações milionárias aos clubes ao longo do ano. ➡️Siga o Lance! no WhatsApp e acompanhe em tempo real as principais notícias do esporte [...] Palmeiras lidera ranking de premiações em 2026 O Palmeiras terminou a temporada com a maior arrecadação em premiações entre os clubes brasileiros. Os títulos da Libertadores e da Copa do Brasil foram determinantes para a liderança alviverde. A conquista da Libertadores 2026 rendeu aproximadamente R$ 190 milhõ",
+          "completo": "Retrô 2026: quem mais lucrou no futebol brasileiro Veja os 5 clubes que mais faturaram em 2026 com premiações Favorite o Lance! no Google Palmeiras celebra o título levantando a taça, cercado pelo elenco com medalhas. A temporada 2026 chegou ao fim com Palmeiras e Flamengo entre os principais protagonistas do futebol brasileiro. Enquanto o clube paulista conquistou a Libertadores e a Copa do Brasil, o Rubro-Negro levantou a taça do Campeonato Brasileiro. Além dos títulos, as campanhas nas principais competições nacionais e internacionais renderam premiações milionárias aos clubes ao longo do ano. ➡️Siga o Lance! no WhatsApp e acompanhe em tempo real as principais notícias do esporte Os valores distribuídos não contemplam apenas os campeões. O avanço às fases decisivas de torneios como Libertadores e Copa do Brasil, além do desempenho nas competições disputadas durante a temporada, também garantiu receitas importantes às equipes. Nesse cenário, o Palmeiras terminou 2026 na liderança do ranking de premiações, seguido por Flamengo, Fluminense, Grêmio e Corinthians. O Alviverde acumulou aproximadamente R$ 309 milhões em premiações, considerando os valores apresentados no levantamento. O Flamengo aparece na segunda colocação, com cerca de R$ 85 milhões, enquanto o Fluminense fecha o pódio, com aproximadamente R$ 69 milhões. Valores estão aproximados devido a premiações em outras moedas, com valores variáveis de conversão. Veja os cinco clubes que mais receberam premiações em 2026 1. Palmeiras – aproximadamente R$ 309 milhões 2. Flamengo – aproximadamente R$ 85 milhões 3. Fluminense – aproximadamente R$ 69 milhões 4. Grêmio – aproximadamente R$ 62 milhões 5. Corinthians – aproximadamente R$ 57 milhões Premiações em 2026: Palmeiras R$ 309 mi, Flamengo R$ 85 mi, Fluminense R$ 69 mi, Grêmio R$ 62 mi e Corinthians R$ 57 mi. Palmeiras lidera ranking de premiações em 2026 O Palmeiras terminou a temporada com a maior arrecadação em premiações entre os clubes brasileiros. Os títulos da Libertadores e da Copa do Brasil foram determinantes para a liderança alviverde. A conquista da Libertadores 2026 rendeu aproximadamente R$ 190 milhões (US$ 32,27 milhões), enquanto o título da Copa do Brasil garantiu cerca de R$ 96 milhões ao clube paulista. Mesmo após a eliminação na Copa Intercontinental, o Palmeiras ainda aumentou sua arrecadação com a participação no torneio, que rendeu aproximadamente R$ 11 milhões (US$ 2 milhões). Palmeiras comemora a Libertadores 2026, levantando o troféu com jogadores e torcedores sob confetes. Flamengo fica na segunda colocação Campeão brasileiro em 2026, o Flamengo aparece na segunda posição do ranking, com aproximadamente R$ 85 milhões em premiações. Além da conquista nacional, o Rubro-Negro também teve uma campanha de destaque na Libertadores, competição na qual chegou à semifinal. O desempenho nas duas competições foi importante para a arrecadação rubro-negra. No Campeonato Brasileiro, o clube também esteve entre os principais beneficiados pela distribuição de receitas da Libra, que considera a classificação final de seus integrantes na competição. Bruno Henrique e Arrascaeta levantam réplica da taça do Brasileiro (Foto: Adriano Fontes/Flamengo) Fluminense tem Libertadores como principal fonte de premiação O Fluminense encerrou 2026 na terceira colocação, com aproximadamente R$ 69 milhões arrecadados em premiações. A campanha na Libertadores foi o principal fator para o resultado financeiro do Tricolor das Laranjeiras. A participação no torneio continental rendeu cerca de R$ 51 milhões ao clube. O valor corresponde a aproximadamente 74% de toda a arrecadação tricolor em premiações nas competições disputadas ao longo da temporada. Jogadores do Fluminense celebram a virada sobre o Inter, com torcida ao fundo. Grêmio aparece em quarto lugar após vice da Copa do Brasil O Grêmio terminou o ano na quarta posição, com aproximadamente R$ 62 milhões em premiações. O principal responsável pelo resultado foi o desempenho na Copa do Brasil, competição na qual o time gaúcho chegou à decisão e terminou como vice-campeão. A campanha garantiu cerca de R$ 52 milhões ao Tricolor. O valor ficou abaixo dos aproximadamente R$ 96 milhões recebidos pelo Palmeiras, campeão do torneio, mas representou a maior parte da arrecadação gremista com premiações em 2026. Elenco do Grêmio comemorando permanência na Série A Corinthians fecha o top 5 O Corinthians completa a lista dos cinco clubes que mais receberam premiações na temporada, com aproximadamente R$ 57 milhões. A participação na Libertadores teve peso importante no resultado financeiro do Timão. A equipe recebeu cerca de R$ 40 milhões pela campanha na competição continental, principal fonte de premiação do clube ao longo do ano. Kaio César, Matheus Bidu e Bidon comemoram gol do Corinthians 📲 De olho no Lance! e no Futebol Nacional. Todas as notícias, informações e acontecimentos em um só lugar. Mais LANCE! Agente revela oferta milionária do Napoli por Giay e expli",
+          "manchete": false
+        },
+        {
+          "n": 3,
+          "titulo": "Palmeiras lidera em premiações e abre R$ 224 milhões sobre o campeão brasileiro em 2026",
+          "url": "https://www.brasileirao.com.br/palmeiras-ranking-premiacoes-2026",
+          "dominio": "brasileirao.com.br",
+          "data": "Wed, 23 Dec 2026 17:45:53 GMT",
+          "trecho": "Como o Palmeiras abriu vantagem nas premiações? A Libertadores e a Copa do Brasil foram as duas maiores fontes de premiação do Palmeiras. O time venceu o Estudiantes na final continental, em Montevidéu, e bateu o Grêmio por 2 a 1 em Brasília, na primeira final em jogo único da história da copa nacional. A conta da Copa do Brasil 01 · Fases anterioresPalmeiras e Grêmio somaram R$ 18 milhões cada antes da final. 02 · Cota da finalR$ 78 milhões para o campeão e R$ 34 milhões para o vice. [...] 03 · Total da campanhaR$ 96 milhões para o Palmeiras e R$ 52 milhões para o Grêmio. Segundo a Confederação Brasileira de Futebol, a cota da final foi de R$ 78 milhões para o campeão e R$ 34 milhões para o vice. Com os valores das fases anteriores, as duas campanhas renderam R$ 96 milhões ao Palmeiras e R$ 52 milhões ao Grêmio, segundo o ge. Leia também: PalmeirasPalmeiras encaminha compra de Fabiano, ",
+          "completo": "Na tabela do Brasileirão, o Flamengo termina à frente. Na conta das premiações de 2026, o Palmeiras lidera com R$ 309,2 milhões no ranking do Gato Mestre, do ge, que exclui os repasses da Série A. A diferença de R$ 224 milhões sobre o rival passa pelas campanhas em dois mata-matas. Como o Palmeiras abriu vantagem nas premiações? A Libertadores e a Copa do Brasil foram as duas maiores fontes de premiação do Palmeiras. O time venceu o Estudiantes na final continental, em Montevidéu, e bateu o Grêmio por 2 a 1 em Brasília, na primeira final em jogo único da história da copa nacional. A conta da Copa do Brasil 01 · Fases anteriores Palmeiras e Grêmio somaram R$ 18 milhões cada antes da final. 02 · Cota da final R$ 78 milhões para o campeão e R$ 34 milhões para o vice. 03 · Total da campanha R$ 96 milhões para o Palmeiras e R$ 52 milhões para o Grêmio. Segundo a Confederação Brasileira de Futebol, a cota da final foi de R$ 78 milhões para o campeão e R$ 34 milhões para o vice. Com os valores das fases anteriores, as duas campanhas renderam R$ 96 milhões ao Palmeiras e R$ 52 milhões ao Grêmio, segundo o ge. Leia também: PalmeirasPalmeiras encaminha compra de Fabiano, que ganhou espaço após completar treino de Abel Foto de Palmeiras PalmeirasPalmeiras se despede de Kate Tapia, que pegou seis pênaltis em duas finais contra o Corinthians Goleira com uniforme verde vista de costas ao saltar para defender um pênalti, em imagem sobre a despedida de Kate Tapia do Palmeiras. PalmeirasPalmeiras pode jogar longe do Nubank Parque em sete rodadas do Brasileirão de 2027, e contra o Flamengo há shows nas duas datas Ilustração do gramado do Nubank Parque com um palco escuro montado atrás de um dos gols. Quais clubes mais faturaram com premiações em 2026? O Flamengo ficou em segundo, com R$ 85,2 milhões , e o Fluminense apareceu logo atrás, com R$ 68,8 milhões. Grêmio e Corinthians completaram o grupo dos cinco primeiros. Os dois ultrapassaram R$ 57 milhões, com a maior fatia vindo de torneios diferentes para cada equipe. O Gato Mestre somou premiações de competições da CBF, da Conmebol, da Fifa e dos estaduais da primeira divisão. Para converter os valores em dólar, o levantamento usou a cotação de R$ 5,7401 de 11 de dezembro. A lista abaixo traz os totais em reais. Recomendados para você: PalmeirasPalmeiras abre espaço para a base no Paulistão e pode recorrer a jovens da Copinha Palmeiras em treino PalmeirasBreno Lopes conta a conversa com Abel antes de deixar o Palmeiras em busca de espaço Foto de Palmeiras x Fortaleza PalmeirasPalmeiras recebe o Mirassol na rodada de cinco clássicos do Brasileirão de 2027 Bola no gramado de um estádio paulista com arquibancadas em verde e amarelo, em alusão a Palmeiras x Mirassol Últimas NotíciasOperário-MS antecipa estreia no Estadual para encaixar a Copa do Brasil no calendário Foto de Manchester United AméricaAmérica e Rayadas batem recorde com 74.095 torcedores no Azteca e superam a ida da final masculina no mesmo estádio Vista ilustrativa do Estádio Azteca com o gramado iluminado e as arquibancadas cheias, em uma noite de futebol feminino. 1. Palmeiras — R$ 309.193.427 2. Flamengo — R$ 85.178.451 3. Fluminense — R$ 68.759.093 4. Grêmio — R$ 62.188.678 5. Corinthians — R$ 57.448.597 De onde veio a maior parte dos prêmios dos rivais? A Libertadores rendeu cerca de R$ 55 milhões ao Flamengo, que chegou à semifinal, e R$ 51 milhões ao Fluminense. Para o Tricolor carioca, só a participação no torneio continental respondeu por 74% do valor registrado na lista. O Corinthians somou cerca de R$ 40 milhões na mesma competição. O Grêmio seguiu outro caminho até o quarto lugar. Do total de R$ 62,2 milhões, cerca de R$ 52 milhões vieram da campanha na Copa do Brasil. A cota pelo vice, somada à das fases anteriores, respondeu por mais de quatro quintos do valor do clube na lista. Por que o Brasileirão ficou fora da conta? A Libra informou os repasses por desempenho aos dez clubes associados que disputaram a Série A. Segundo o ge, a Futebol Forte União ainda não havia divulgado os valores dos seus integrantes quando o levantamento foi publicado. A comparação geral usou apenas as demais competições. Com o repasse da Série A, o Palmeiras chega a R$ 361,3 milhões , segundo o ge. O Flamengo, campeão brasileiro, recebeu cerca de R$ 55 milhões pelo desempenho na liga. Os dois números aparecem à parte porque o mesmo cálculo depende dos dados dos demais clubes. Quanto a Copa Intercontinental acrescentou à conta? A participação na Copa Intercontinental acrescentou US$ 2 milhões à conta do Palmeiras, cerca de R$ 11,5 milhões na cotação usada no levantamento. O clube venceu o Toluca por 2 a 1 em Doha e levou o troféu do Dérbi das Américas da Fifa. Na fase seguinte, o Palmeiras empatou sem gols com o Mamelodi Sundowns e caiu nos pênaltis. A disputa internacional entrou no cálculo ao lado das receitas das campanhas no Paulistão, na Libertadores e na Copa do Brasil, todos conquistados pela equipe de Abel Ferreira e",
+          "manchete": false
+        },
+        {
+          "n": 4,
+          "titulo": "Supercopa Rei 2027: CBF confirma Flamengo x Palmeiras para 24 de janeiro no Mané Garrincha - Repórter PB",
+          "url": "https://www.reporterpb.com.br/noticia/esportes/2026/12/23/supercopa-rei-2027-cbf-confirma-flamengo-x-palmeiras-para-24-de-janeiro-no-mane-garrincha/196132.html",
+          "dominio": "reporterpb.com.br",
+          "data": "Wed, 23 Dec 2026 06:00:00 GMT",
+          "trecho": "A decisão coloca frente a frente o Flamengo, atual campeão brasileiro, e o Palmeiras, vencedor da Copa do Brasil. Esta será a terceira vez que as duas equipes decidem o torneio na capital federal — e cada uma soma uma conquista no retrospecto: 2021: vitória do Flamengo nos pênaltis, após empate por 2 a 2 no tempo normal; 2023: título do Palmeiras, que venceu por 4 a 3. [...] Pelo segundo ano consecutivo, o Flamengo disputa a Supercopa Rei no Mané Garrincha — no início de 2026, o Rubro-Negro acabou derrotado pelo Corinthians e ficou com o vice-campeonato. Já o Palmeiras volta ao estádio cerca de um mês após conquistar o pentacampeonato da Copa do Brasil no mesmo palco, quando venceu o Grêmio por 2 a 1.",
+          "completo": "",
+          "manchete": false
+        },
+        {
+          "n": 5,
+          "titulo": "Supercopa Rei 2027: Flamengo e Palmeiras decidem o primeiro título do ano em Brasília - Confederação Brasileira de Futebol",
+          "url": "https://www.cbf.com.br/futebol-brasileiro/noticias/noticias-supercopa/a/supercopa-rei-2027-flamengo-e-palmeiras-decidem-o-primeiro-titulo-do-ano-em-brasilia",
+          "dominio": "cbf.com.br",
+          "data": "Tue, 22 Dec 2026 16:13:15 GMT",
+          "trecho": "Taça da Supercopa ReiCréditos: Rafael Ribeiro/CBF Brasília será, mais uma vez, o palco do encontro entre os vencedores das principais competições do futebol brasileiro. No dia 24 de janeiro de 2027, às 16h, Flamengo e Palmeiras se enfrentam pela Supercopa Rei, em jogo único, na Arena Elo Mané Garrincha. O duelo colocará frente a frente o campeão do Brasileirão Série A de 2026, o time rubro-negro, e o vencedor da Copa do Brasil da última temporada, a equipe alviverde. [...] O estádio também foi palco da conquista mais recente do Palmeiras. No dia 6 de dezembro de 2026, a equipe paulista venceu o Grêmio por 2 a 1 e conquistou a Copa do Brasil pela quinta vez em sua história. A decisão, disputada em jogo único e acompanhada por mais de 67 mil torcedores, reforçou a capacidade de Brasília de receber grandes finais do futebol nacional. [...] A Arena Elo Mané Garrincha tem recebido partidas de",
+          "completo": "",
+          "manchete": false
+        }
+      ],
+      "n": 10,
+      "_pauta": "V261224-1",
+      "_dia": "2026-12-24T13:37:16.293Z"
+    },
+    {
+      "manchete": "Botafogo aguarda fim de contrato na CBF para anunciar Rodrigo Caetano como CEO do futebol",
+      "veiculo": "Estadão",
+      "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPV1ctMzROemhQUk9wWVllaC11ZTBOa3V3WHYzY2NVZXlJX3VLaWh5NmNPMUJhMXhBc3pjTm9yNnJSX0hhZzhyVUJJR1U5NElHemFDdmppeWY1SUhMRmt1MV8ydElBSEhTTU5hUXphdnJfSlNTZnhKN0Y5YjVtSEhxaEVVLWtiR1YxeVdMZjgzSUs4eGxUYnl3cGRvUGRja3l5MEF6S0R4SkJSZHpzUWpTclRKQmpTeGR0YXpQeXo0NHlFVmlkY1Z2Y0laWlRfbUVGTjBSM1Izc1ByZw?oc=5",
+      "assunto": "Botafogo aguarda fim de contrato na CBF para anunciar Rodrigo Caetano",
+      "editoria": "mercado da bola",
+      "nota": 7,
+      "violencia": false,
+      "checagem": {
+        "afirmacoes": [
+          {
+            "texto": "O Botafogo encaminhou a contratação de Rodrigo Caetano para o cargo de CEO do futebol.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2
+            ],
+            "independentes": 2,
+            "oficial": false,
+            "veiculos": [
+              "futebolrs.com.br",
+              "ge"
+            ],
+            "reconhecidos": 1
+          },
+          {
+            "texto": "O anúncio oficial e a assinatura do contrato devem ocorrer em janeiro de 2027.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2,
+              3
+            ],
+            "independentes": 3,
+            "oficial": false,
+            "veiculos": [
+              "futebolrs.com.br",
+              "ge",
+              "ig.com.br"
+            ],
+            "reconhecidos": 1
+          },
+          {
+            "texto": "O principal entrave é o vínculo contratual de Caetano com a CBF, que vai até 31 de dezembro.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2,
+              5
+            ],
+            "independentes": 3,
+            "oficial": false,
+            "veiculos": [
+              "futebolrs.com.br",
+              "ge",
+              "dongqiudi.com"
+            ],
+            "reconhecidos": 1
+          },
+          {
+            "texto": "Paulo Pezzolano foi anunciado para comandar o Botafogo na Série B de 2027.",
+            "status": "FONTE ÚNICA",
+            "fontes": [
+              3
+            ],
+            "independentes": 1,
+            "oficial": false,
+            "veiculos": [
+              "ig.com.br"
+            ],
+            "reconhecidos": 0
+          }
+        ],
+        "fato_central": "O Botafogo encaminhou a contratação de Rodrigo Caetano como CEO do futebol, aguardando o fim de seu contrato com a CBF para oficializar o acordo em janeiro de 2027.",
+        "ressalvas": "O contrato ainda não foi assinado e a oficialização depende do término do vínculo com a CBF no final do ano.",
+        "lados": "",
+        "data_do_fato": "23/12/2026",
+        "veredito": "PASSA",
+        "motivo": "O fato central está amplamente confirmado pelas matérias principais e é recente.",
+        "ajustes": []
+      },
+      "fontes": [
+        {
+          "n": 1,
+          "titulo": "Botafogo encaminha Rodrigo Caetano como CEO do futebol, mas assinatura fica para janeiro - FutebolRS",
+          "url": "https://www.futebolrs.com.br/noticia/botafogo-encaminha-rodrigo-caetano-como-ceo-do-futebol-mas-assinatura-fica-para-janeiro",
+          "dominio": "futebolrs.com.br",
+          "data": "Wed, 23 Dec 2026 14:20:59 GMT",
+          "trecho": "Botafogo encaminha Rodrigo Caetano como CEO do futebol, mas assinatura fica para janeiro Por que a assinatura espera até janeiro O principal entrave para a formalização é o próprio calendário de Caetano. O executivo segue com vínculo contratual junto à CBF até o dia 31 de dezembro. A entidade já oficializou internamente a saída dele, mas tanto a confederação quanto o Botafogo preferem tratar os trâmites burocráticos com cautela, evitando qualquer sobreposição entre os dois cargos. Por isso, o contrato só deve ser assinado — e o anúncio feito — em janeiro de 2027. [...] O pano de fundo: lista de até 23 negociáveis na Justiça Ficaram fora da lista nomes como Alex Telles, Medina e Ziyech — o meia argentino, inclusive, não deve permanecer no clube, já que o Botafogo decidiu não comprar seus direitos econômicos. Também não entraram jogadores que estão em final de contrato, como Marçal, Allan,",
+          "completo": "Botafogo encaminha Rodrigo Caetano como CEO do futebol, mas assinatura fica para janeiro Faltam poucos dias para o ano virar, mas no Rio de Janeiro o calendário do Botafogo já aponta para 2027. Enquanto a torcida alvinegra ainda espera a confirmação de um nome que mudaria a estrutura de poder do clube, os bastidores já tratam o assunto como resolvido: Rodrigo Caetano é o escolhido para ocupar o cargo de CEO do futebol, o posto mais alto do organograma botafoguense. O detalhe que separa o acordo do anúncio oficial é puramente burocrático — e deve ser resolvido só no início do próximo ano. Por que a assinatura espera até janeiro O principal entrave para a formalização é o próprio calendário de Caetano. O executivo segue com vínculo contratual junto à CBF até o dia 31 de dezembro. A entidade já oficializou internamente a saída dele, mas tanto a confederação quanto o Botafogo preferem tratar os trâmites burocráticos com cautela, evitando qualquer sobreposição entre os dois cargos. Por isso, o contrato só deve ser assinado — e o anúncio feito — em janeiro de 2027. Reuniões intensas e o projeto de Gabriel de Alba Os últimos dias foram de agenda cheia para as lideranças do Botafogo. Tudo começou com a apresentação do projeto de Gabriel de Alba, o novo investidor da SAF alvinegra, que trouxe à mesa a ideia de criar a função de CEO do futebol dentro do clube. A partir daí, as conversas avançaram rápido e culminaram num alinhamento entre as partes, já pensando no trabalho conjunto que começa a valer a partir de 2027. Mesmo sem contrato assinado, Rodrigo Caetano já não trata o Botafogo como um projeto distante. O executivo troca informações com profissionais que atuam no dia a dia do clube, se atualiza sobre a rotina do departamento de futebol e já começou a mapear o mercado — um sinal de que, na prática, o trabalho começou antes mesmo da burocracia ser resolvida. Primeira missão: escolher o novo técnico Entre as tarefas que já estão na mesa de Caetano, a mais urgente é a escolha do próximo técnico do Botafogo. O tema ganha peso diante do calendário do clube para 2027 e da necessidade de alinhar a comissão técnica ao projeto esportivo que começa a ser desenhado ao lado de Gabriel de Alba. Organograma: Caetano ao lado de Iglesias, Léo Coelho permanece Com a chegada de Caetano, o Botafogo passa a ter o cargo de CEO do futebol como o mais alto da estrutura esportiva, dividindo o topo do organograma com Eduardo Iglesias, diretor geral da SAF. Outro nome que segue na engrenagem é o de Léo Coelho: mesmo tendo recebido propostas para deixar o clube, ele deve permanecer no Botafogo e é visto internamente como peça importante dentro da estrutura. O pano de fundo: lista de até 23 negociáveis na Justiça A movimentação em torno do novo CEO do futebol acontece num momento de reorganização mais ampla no departamento de futebol do Botafogo. Na última semana, o clube pediu autorização à Justiça para negociar até 23 jogadores do elenco durante o recesso judicial, que vai até 6 de janeiro de 2027. O pedido não significa que todos esses atletas serão vendidos — o clube listou os nomes de forma preventiva, para não depender de autorização individual caso apareça proposta por algum deles. Ficaram fora da lista nomes como Alex Telles, Medina e Ziyech — o meia argentino, inclusive, não deve permanecer no clube, já que o Botafogo decidiu não comprar seus direitos econômicos. Também não entraram jogadores que estão em final de contrato, como Marçal, Allan, Edenílson e Tiquinho Soares, que não devem seguir no clube carioca em 2027. Diante da repercussão da lista, o Botafogo se manifestou em nota oficial, lamentando o vazamento das informações. \"O pedido tem caráter exclusivamente preventivo.\" — Nota oficial do Botafogo Com o vínculo de Rodrigo Caetano junto à CBF se encerrando no fim deste mês e o recesso judicial que permite negociações seguindo até 6 de janeiro, o início de 2027 promete ser decisivo para o Botafogo. Entre a assinatura do novo CEO do futebol, a escolha do próximo técnico e os desfechos das situações de jogadores como Medina, Alex Telles e Ziyech, o clube carioca entra no novo ano com a estrutura esportiva em plena reconstrução.",
+          "manchete": false
+        },
+        {
+          "n": 2,
+          "titulo": "Rodrigo Caetano no Botafogo: o que falta para a oficialização | Ge",
+          "url": "https://ge.globo.com/futebol/times/botafogo/noticia/2026/12/23/entenda-o-que-falta-para-o-botafogo-oficializar-rodrigo-caetano-como-ceo-do-futebol.ghtml",
+          "dominio": "ge.globo.com",
+          "data": "Wed, 23 Dec 2026 07:00:01 GMT",
+          "trecho": "Tá na Área repercute negociação entre Botafogo e Rodrigo Caetano. Veja os detalhes Tá na Área repercute negociação entre Botafogo e Rodrigo Caetano. Veja os detalhes Adicione o ge aos Favoritos do Google Adicionar O Botafogo encaminhou a contratação de Rodrigo Caetano para o cargo de CEO do futebol. A assinatura do contrato e o anúncio da chegada do executivo, porém, só devem ser feitos em janeiro de 2027. Rodrigo Caetano em entrevista ao ge na CBF — Foto: Cahê Mota / ge [...] O principal motivo é o fato Caetano ter vínculo com a CBF até dia 31. Apesar de a entidade já ter oficializado a saída, o executivo e o Botafogo tratam com cautela os processos burocráticos. Os últimos dias foram de intensas reuniões. No início, a apresentação do projeto de Gabriel de Alba, novo investidor da SAF. Depois, com o avanço das conversas, houve um alinhamento entre as partes, pensando no trabalho em conj",
+          "completo": "Tá na Área repercute negociação entre Botafogo e Rodrigo Caetano. Veja os detalhes Tá na Área repercute negociação entre Botafogo e Rodrigo Caetano. Veja os detalhes Adicione o ge aos Favoritos do Google Adicionar O Botafogo encaminhou a contratação de Rodrigo Caetano para o cargo de CEO do futebol. A assinatura do contrato e o anúncio da chegada do executivo, porém, só devem ser feitos em janeiro de 2027. Rodrigo Caetano em entrevista ao ge na CBF — Foto: Cahê Mota / ge O principal motivo é o fato Caetano ter vínculo com a CBF até dia 31. Apesar de a entidade já ter oficializado a saída , o executivo e o Botafogo tratam com cautela os processos burocráticos. Os últimos dias foram de intensas reuniões. No início, a apresentação do projeto de Gabriel de Alba, novo investidor da SAF. Depois, com o avanço das conversas, houve um alinhamento entre as partes, pensando no trabalho em conjunto a partir de 2027. Tá na Área traz detalhes de possíveis saídas de Danilo e Medina Tá na Área traz detalhes de possíveis saídas de Danilo e Medina Rodrigo Caetano, inclusive, já troca informações com profissionais que estão no Botafogo e busca informações sobre o dia a dia. Além disso, o executivo já mapeia o mercado. A primeira missão é a contratação do técnico. O executivo surgiu como o principal nome depois que Gabriel de Alba decidiu que queria um CEO do futebol. Este será o cargo mais alto do organograma, ao lado de Eduardo Iglesias, que é o diretor geral da SAF. Apesar de ter tido propostas para sair, Léo Coelho deve permanecer e é considerado uma peça importante dentro da estrutura. Assista: tudo sobre o Botafogo no ge, na Globo e no sportv",
+          "manchete": false
+        },
+        {
+          "n": 3,
+          "titulo": "Botafogo espera assinatura e visa anunciar Rodrigo Caetano em janeiro | Botafogo | O Dia",
+          "url": "https://odia.ig.com.br/esporte/botafogo/2026/12/7334233-botafogo-espera-assinatura-e-visa-anunciar-rodrigo-caetano-em-janeiro.html",
+          "dominio": "odia.ig.com.br",
+          "data": "Wed, 23 Dec 2026 17:00:00 GMT",
+          "trecho": "Botafogo. O antigo dirigente da Confederação Brasileira de Futebol (CBF) se agradou do projeto proposto pelo clube e deve ser anunciado nas primeiras semanas do ano de 2027. Quando começa? Paulo Pezzolano, que foi anunciadona quarta-feira (23) para comandar o Botafogo na Série B de 2027. Conhecido pelos cariocas Reportagem do estagiário João André Pombo, sob supervisão de Larissa Amaral",
+          "completo": "Botafogo. O antigo dirigente da Confederação Brasileira de Futebol (CBF) se agradou do projeto proposto pelo clube e deve ser anunciado nas primeiras semanas do ano de 2027. Quando começa? Paulo Pezzolano, que foi anunciadona quarta-feira (23) para comandar o Botafogo na Série B de 2027. Conhecido pelos cariocas Reportagem do estagiário João André Pombo, sob supervisão de Larissa Amaral",
+          "manchete": false
+        },
+        {
+          "n": 4,
+          "titulo": "Botafogo: Rodrigo Caetano quer permanência de Danilo; entenda",
+          "url": "https://www.terra.com.br/esportes/botafogo/botafogo-rodrigo-caetano-quer-permanencia-de-danilo-entenda,c8519df45b33a22ac2de69b55fca0e8a8m3k4l6k.html",
+          "dominio": "terra.com.br",
+          "data": "Wed, 23 Dec 2026 16:08:45 GMT",
+          "trecho": "Botafogo: Rodrigo Caetano quer permanência de Danilo; entenda Volante tem proposta do Palmeiras e sondagens da Europa A diretoria e Caetano tratam o caso com cautela e só pretendem abrir negociações por propostas acima de 25 milhões de euros para ajudar a equilibrar as contas do clube. [...] Rodrigo Caetano tem o caminho aberto para assinar com o Botafogo. Segundo apuração da Agência RTI Esporte, todas as burocracias de contrato foram vencidas nos últimos dias. Desse modo, o profissional deve assinar com o clube nos próximos dias para assumir oficialmente como CEO da SAF em contrato que deve ter duração de três anos. [...] O detalhe é que o antigo dirigente da CBF já trabalha nos bastidores da SAF e acompanha os dados apresentados pelo clube. Rodrigo Caetano já tem conhecimento da realidade da SAF e entende que terá um longo caminho pela frente na resconstrução ao lado de Gabriel de Alba",
+          "completo": "",
+          "manchete": false
+        },
+        {
+          "n": 5,
+          "titulo": "Rodrigo Caetano soll Mitarbeiter von Palmeiras und der Seleção Brasileira zu Botafogo holen | All Football",
+          "url": "https://m.dongqiudi.com/de/news/500154",
+          "dominio": "m.dongqiudi.com",
+          "data": "Wed, 23 Dec 2026 04:33:41 GMT",
+          "trecho": "Rodrigo Caetano soll Mitarbeiter von Palmeiras und der Seleção Brasileira zu Botafogo holen Rodrigo Caetano arbeitet offenbar bereits im Hintergrund an der Planung für 2027, obwohl er noch nicht offiziell als neuer CEO für den Fußballbereich von Botafogo vorgestellt wurde. Der Grund dafür ist sein laufender Vertrag mit der CBF. Das berichtete der Journalist Matheus Medeiros am Dienstag (22/12) in einem Livestream des Kanals „Glorioso Play“. [...] Laut Medeiros ist zudem davon auszugehen, dass der von Präsident João Paulo Magalhães Lins verpflichtete Athletiktrainer Ronaldo Torres und der Assistenztrainer Marcelo Salles nicht bleiben. Ihre Verträge laufen am 31. Dezember aus und sollen nicht verlängert werden. Bei den übrigen Mitgliedern der Fußballabteilung herrscht noch Unklarheit. [...] Nach einem Bericht von FogãoNET: Rodrigo Caetano deve levar profissionais de Palmeiras e Seleção Bra",
+          "completo": "",
+          "manchete": false
+        }
+      ],
+      "n": 15,
+      "_pauta": "V261225-2",
+      "_dia": "2026-12-25T14:21:25.683Z"
+    },
+    {
+      "manchete": "Até seis pontos a menos: nova regra da CBF liga sinal de alerta para Fluminense e rivais",
+      "veiculo": "NETFLU",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPWTRPUThyRW5NWGU2RERFcWpVUEFHYUcxUi1HVDRkU3gyekRqTkNVbENrNkcyR2pFOC14V1Ywd1BEQXhrX19WOWVxVVNFTVpTSGJvUGthYVBZZ085OTVMVWVWUkdVTkh1aTUtSnFMRnAyUERCR2dpYVBvUVk5a0NFOGJQRGhEZTVzTUFfN3BRRmpHTDVUQ01ZdmpTeXpNVVRta1pYckR0X3JObGhSYkV0ZGl4MTA?oc=5",
+      "assunto": "Nova regra da CBF com perda de pontos liga alerta",
+      "editoria": "arbitragem",
+      "nota": 8,
+      "violencia": false,
+      "checagem": {
+        "afirmacoes": [
+          {
+            "texto": "A Fifa retirou seis transfer bans do Corinthians que poderiam resultar na dedução de seis pontos no Campeonato Brasileiro.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              3,
+              4
+            ],
+            "independentes": 3,
+            "oficial": false,
+            "veiculos": [
+              "tufutbolero.com",
+              "infotimao.com.br",
+              "ge"
+            ],
+            "reconhecidos": 1
+          },
+          {
+            "texto": "O Corinthians quitou dívidas com o empresário de André Carrillo e com cinco integrantes da comissão técnica de Vítor Pereira.",
+            "status": "FONTE ÚNICA",
+            "fontes": [
+              1,
+              3
+            ],
+            "independentes": 2,
+            "oficial": false,
+            "veiculos": [
+              "tufutbolero.com",
+              "infotimao.com.br"
+            ],
+            "reconhecidos": 0
+          },
+          {
+            "texto": "O clube continua com dois transfer bans ativos relacionados às contratações de José Martínez e Charles.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              3,
+              4
+            ],
+            "independentes": 3,
+            "oficial": false,
+            "veiculos": [
+              "tufutbolero.com",
+              "infotimao.com.br",
+              "ge"
+            ],
+            "reconhecidos": 1
+          }
+        ],
+        "fato_central": "A Fifa retirou nesta quarta-feira (23) seis transfer bans do Corinthians que ameaçavam o clube com a perda de seis pontos e possível rebaixamento no Campeonato Brasileiro.",
+        "ressalvas": "O clube ainda possui outros dois impedimentos de registro ativos e pendências na CNRD.",
+        "lados": "",
+        "data_do_fato": "23/12/2026",
+        "veredito": "PASSA",
+        "motivo": "O fato central sobre a retirada dos transfer bans da Fifa pelo Corinthians está amplamente confirmado pelas matérias recentes de dezembro de 2026.",
+        "ajustes": [
+          "rebaixei \"O Corinthians quitou dívidas com o empresário de A…\" (só 0 veículo reconhecido entre tufutbolero.com, infotimao.com.br)"
+        ]
+      },
+      "fontes": [
+        {
+          "n": 1,
+          "titulo": "Corinthians escapa de perder seis pontos: Fifa libera registros",
+          "url": "https://www.tufutbolero.com/pt/noticias/corinthians-escapa-de-perder-seis-pontos-fifa-libera-bfcb15",
+          "dominio": "tufutbolero.com",
+          "data": "Thu, 24 Dec 2026 03:10:57 GMT",
+          "trecho": "Voltar ao mural Corinthians escapa de perder seis pontos: Fifa libera registros Por Redação TuFutbolero1 min de leitura Corinthians escapa de perder seis pontos: Fifa libera registros Ao quitar cerca de US$ 1,1 milhão em dívidas, o clube evita a dedução que o levaria à segunda divisão; seguem dois bloqueios, de cerca de R$ 14,6 milhões. Quanto fica? Coloque o seu placar e veja o que diz a galera. [...] A Fifa retirou os seis bloqueios de registro que poderiam tirar seis pontos do Corinthians no Brasileirão, segundo o ge. A dedução levaria o time ao rebaixamento para a segunda divisão, e a decisão veio depois de dias de espera. O clube já tinha informado os pagamentos: no dia 11 de dezembro, a dívida com o empresário Lourenço Beirão, que intermediou a contratação do meia André Carrillo, e no dia 16, as dos cinco integrantes da comissão técnica do treinador português Vítor Pereira. [...] D",
+          "completo": "Voltar ao mural Corinthians escapa de perder seis pontos: Fifa libera registros Por Redação TuFutbolero1 min de leitura Corinthians escapa de perder seis pontos: Fifa libera registros Ao quitar cerca de US$ 1,1 milhão em dívidas, o clube evita a dedução que o levaria à segunda divisão; seguem dois bloqueios, de cerca de R$ 14,6 milhões. Quanto fica? Coloque o seu placar e veja o que diz a galera. A Fifa retirou os seis bloqueios de registro que poderiam tirar seis pontos do Corinthians no Brasileirão, segundo o ge. A dedução levaria o time ao rebaixamento para a segunda divisão, e a decisão veio depois de dias de espera. O clube já tinha informado os pagamentos: no dia 11 de dezembro, a dívida com o empresário Lourenço Beirão, que intermediou a contratação do meia André Carrillo, e no dia 16, as dos cinco integrantes da comissão técnica do treinador português Vítor Pereira. No total, cerca de US$ 1,1 milhão, em torno de R$ 6,2 milhões . A burocracia atrasou o último passo. A Fifa consulta o credor antes de liberar o bloqueio, então a quitação só foi confirmada na noite de quarta-feira, 23 de dezembro. Para pagar, o Corinthians usou a maior parte dos R$ 7 milhões obtidos ao antecipar a renovação do patrocínio com o Banco BMG até o fim de 2027. Corinthians: avisamos você antes de cada jogo Uma hora antes de cada jogo avisamos o horário e onde assistir e, no fim, o resultado. Grátis. Dois bloqueios seguem ativos O clube continua impedido de registrar novos jogadores por dois bloqueios em vigor desde 21 de maio. Deve US$ 1,5 milhão ao Philadelphia Union, pela compra de José Martínez, e 1 milhão de euros ao Midtjylland, da Dinamarca, pela compra de Charles. Juntos, cerca de R$ 14,6 milhões , valor que pode crescer com o câmbio e os juros. A diretoria financeira não tem certeza se conseguirá pagar ainda este ano ou só em 2027. Há ainda um bloqueio da Câmara Nacional de Resolução de Disputas (CNRD), da CBF, por atraso em parcelas de uma renegociação de dívidas. A Justiça suspendeu seus efeitos, mas a suspensão é temporária e a punição pode voltar no ano que vem. A dívida soma R$ 20 milhões: R$ 16 milhões em parcelas atrasadas e R$ 4 milhões de multa. PaulistãoJogos, horários e resultados Fontege.globoLer o artigo original Elaborada a partir das informações publicadas por ge.globo; os resultados dos jogos são conferidos no nosso banco de dados. Como trabalhamos Faça os seus palpites da LaLiga, da Champions e muito mais, e dispute com os seus amigos no TuFutbolero. Criar conta Mais notícias Lesõeshá 1 diaFonte: ge.globo Matheus Bidu acelera recuperação e faz fisioterapia nas férias Operado no dia 13 de dezembro, o lateral ainda não tem previsão de volta aos gramados, mas estará na reapresentação do elenco em 2 de janeiro. Matheus Bidu Notíciashá 1 diaFonte: ge.globo Corinthians adia volta do elenco para 2 de janeiro por desgaste O elenco masculino só se reapresenta em 2 de janeiro, uma semana antes da estreia no Paulistão contra o Novorizontino, no dia 9. Corinthians Transferênciashá 1 diaFonte: ESPN Brasil André Ramalho caminha para renovar com corte de 50% no salário O contrato iria até dezembro de 2027, mas o ataque segue preocupando: Memphis Depay é o único atacante do elenco. André Ramalho Transferênciashá 1 diaFonte: ge.globo Léo Maná é reintegrado ao Corinthians e entra nos planos de Seedorf O lateral de 22 anos precisa se apresentar no CT Joaquim Grava em 26 de dezembro e disputar a vaga com Matheuzinho e Pedro Milans. Léo Maná Transferênciashá 2 diasFonte: Gazeta Esportiva Corinthians sonda Cássio para 2027, com vínculo no Cruzeiro até maio O Corinthians quer saber se o goleiro, de 39 anos e com contrato com o Cruzeiro até maio de 2027, tem interesse em voltar ao Parque São Jorge. Cássio Transferênciashá 2 diasFonte: Bola na Rede Breno Bidon é sondado pelo Sporting, Fenerbahçe e trio inglês Segundo o RTI Esporte, o Sporting fez sondagens pelo meio-campista do Corinthians, e o Fenerbahçe poderia oferecer 25 milhões de euros pelo jogador de 21 anos. Corinthians Transferênciashá 2 diasFonte: ge.globo Yuri Alberto deixa o Corinthians: vínculo termina em 4 de janeiro Abre mão de cerca de R$ 19 milhões em dívidas e deixa o Corinthians com 50% de qualquer venda fechada até 4 de janeiro. Yuri Alberto Transferênciashá 7 min.Fonte: ESPN Brasil São Paulo negocia Kanu, zagueiro do Bahia, para 2027 Diante da saída iminente de Arboleda, as diretorias conversam e o acerto pode sair nos próximos dias, com contrato de dois anos. Kanu",
+          "manchete": false
+        },
+        {
+          "n": 2,
+          "titulo": "Senado aprova MP do Futebol com regras mais brandas para clubes - 13/07/2015 - Esporte - Folha de S.Paulo",
+          "url": "https://www1.folha.uol.com.br/esporte/2015/07/1655248-senado-aprova-mp-do-futebol-com-regras-mais-brandas-para-clubes.shtml",
+          "dominio": "folha.uol.com.br",
+          "data": "Thu, 24 Dec 2026 00:37:00 GMT",
+          "trecho": "Senado aprova MP do Futebol com regras mais brandas para clubes No acordo fechado no Congresso para garantir a aprovao da MP, o governo conseguiu manter a exigncia de contrapartidas para refinanciar as dvidas dos clubes, mas teve que beneficiar federaes e a CBF (Confederao Brasileira de Futebol). [...] Pressionados pela \"bancada da bola\" e pela CBF, os deputados e senadores retiraram a obrigatoriedade de extino do dficit financeiro dos clubes at 2021. Eles ficam autorizados a ter at 5% de dficit a partir de 2019. O percentual tem que chegar em 10% a partir de janeiro de 2017, reduzindo gradualmente at os 5%. [...] A MP determina que todos os clubes limitem em 80% de sua receita bruta os gastos com a folha de futebol profissional. Inicialmente, o valor era de 70%, garantindo maiores valores para outras modalidades ou futebol feminino –mas uma presso de congressistas ligados CBF conseguiu ",
+          "completo": "Senado aprova MP do Futebol com regras mais brandas para clubes Dvidas dos clubes Em uma verso que reduz punies aos clubes de futebol, o Congresso concluiu nesta segunda-feira (13) a votao da medida provisria que refinancia as dvidas fiscais dos clubes com a Unio. Aprovada pelo Senado, a MP estabelece contrapartidas para que eles possam quitar seus dbitos, com regras de transparncia e boa gesto, embora os deputados e senadores tenham suavizado as regras fixadas inicialmente no texto. Os senadores no fizeram mudanas na verso aprovada pela Cmara, na semana passada. Agora, ela segue para sano da presidente Dilma Rousseff. A votao no Senado foi simblica, sem o registro dos votos dos senadores. Alguns pediram para registrar os votos contrrios proposta, como os senadores Reguffe (PDT-DF) e Romrio (PSB-RJ) –que no fez discurso contra a aprovao da medida provisria. No acordo fechado no Congresso para garantir a aprovao da MP, o governo conseguiu manter a exigncia de contrapartidas para refinanciar as dvidas dos clubes, mas teve que beneficiar federaes e a CBF (Confederao Brasileira de Futebol). Pressionados pela \"bancada da bola\" e pela CBF, os deputados e senadores retiraram a obrigatoriedade de extino do dficit financeiro dos clubes at 2021. Eles ficam autorizados a ter at 5% de dficit a partir de 2019. O percentual tem que chegar em 10% a partir de janeiro de 2017, reduzindo gradualmente at os 5%. Na verso inicial, a MP determinava a reduo para zero de dficit a partir de 2021. A exceo vale para clubes com faturamento anual inferior a R$ 5,4 milhes, que no precisaro cumprir as medidas de reduo de dficit. A MP mantm a taxa Selic (taxa bsica de juros) para corrigir o parcelamento das dvidas dos clubes. \"No esto anistiando os clubes, que vo pagar seus dbitos em 240 meses, de acordo com a taxa Selic. O governo no recebe hoje nada dos clubes. O mais importante dessa MP que veio para salvar os clubes de futebol a responsabilidade que esto dando em cima dos dirigentes por gesto temerria\", disse o senador Zez Perrella (PDT-MG), que foi presidente do Cruzeiro. Os clubes tambm tero 240 meses para parcelar suas dvidas, apresentando suas Certides Negativas de Dbitos para poder participar de campeonatos oficiais, sob pena de rebaixamento para a srie inferior. No entanto, s sero punidos quando o processo sobre a emisso da CND chegar Justia. Durante a discusso da MP, os deputados reduziram os descontos que sero aplicados nos juros e multas do dinheiro a ser parcelado. Ficou mantido o abatimento de 100% dos encargos legais para as entidades esportivas que aderirem ao programa de refinanciamento da MP. A MP determina que todos os clubes limitem em 80% de sua receita bruta os gastos com a folha de futebol profissional. Inicialmente, o valor era de 70%, garantindo maiores valores para outras modalidades ou futebol feminino –mas uma presso de congressistas ligados CBF conseguiu alterar o texto. A partir de janeiro de 2016, o clube ter de se adequar a outras exigncias, como no gastar mais de 80% da receita bruta anual com direitos de imagem. Tambm a partir de 2016, o clube dever manter investimentos mnimos na formao de atletas e no futebol feminino. ELEIES Tambm foi retirada do texto a incluso de novos critrios para a formao do colgio eleitoral nas eleies das 27 federaes estaduais de futebol -o que poderia \"democratizar\" a escolha dos dirigentes. O texto incluiu 20 times da srie B na votao para a eleio da cpula da CBF. Atualmente, apenas as federaes e os clubes da Srie A podem votar. Os mandatos dos presidentes sero limitados a quatro anos, com a possibilidade de uma nica reeleio. Essa modificao ter que ser includa nos estatutos dos clubes e das entidades. Os mandatos com prazo definido so uma das regras de \"transparncia\" fixadas pela MP para que o clube se mantenha no Profut (Programa de Modernizao do Futebol Brasileiro), criado pela medida –que prev o refinanciamento das dvidas. H outras como autonomia do conselho fiscal do clube, regularidade das obrigaes trabalhistas e tributrias federais e pagamento em dia dos salrios e outras obrigaes contratuais com os atletas, inclusive direito de imagem. Foi retirada da MP a transformao da seleo brasileira de futebol em patrimnio cultural, o que permitiria o Ministrio Pblico acompanhar a gesto e investigar a CBF, entidade responsvel pela seleo. A medida aprovada pelo Congresso cria duas loterias para beneficiar os clubes, alm da Timemania, que j existe. As premiaes das trs loterias ficam isentas do pagamento de Imposto de Renda e sua explorao pode ser concedida iniciativa privada. Livraria da Folha De Volta Para o Futuro - 30 Aniversrio Trilogia (DVD) Box 100 Shows Para Assistir Antes de Morrer (DVD) Confira os principais eventos esportivos de 2018 Veja quais são os países que disputarão a Copa de 2018 e números de todos os Mundiais Especial conta as histórias por trás de camisas que marcaram as Copas do Mundo Folha vai aos estádios da Série A e verifica onipresença de xingamentos; confira e",
+          "manchete": false
+        },
+        {
+          "n": 3,
+          "titulo": "Fifa retira seis transfer bans do Corinthians e mantém dois",
+          "url": "https://www.infotimao.com.br/post/corinthians-fifa-retira-seis-transfer-bans-rebaixamento-brasileirao-2026",
+          "dominio": "infotimao.com.br",
+          "data": "Thu, 24 Dec 2026 03:09:19 GMT",
+          "trecho": "Fifa retira seis transfer bans do Corinthians que poderiam levar à queda no Brasileirão Corinthians teve seis transfer bans retirados pela Fifa após regularizar dívidas que ameaçavam sua permanência na Série A. Foto: José Manoel Idalgo / Corinthians A Fifa retirou, nesta quarta-feira (23), os seis transfer bans aplicados ao Corinthians no início de dezembro que estavam relacionados ao risco de perda de pontos e de rebaixamento no Campeonato Brasileiro de 2026. [...] Como o Corinthians poderia ser rebaixado mesmo após o fim do Brasileirão? Além da proibição de registrar novos jogadores, a decisão do Comitê Disciplinar da entidade estabelecia uma penalidade adicional para o caso de descumprimento do prazo concedido ao clube. Se as seis pendências não fossem regularizadas até 31 de dezembro, o Corinthians perderia seis pontos na classificação do Brasileirão de 2026, mesmo com a competição j",
+          "completo": "Fifa retira seis transfer bans do Corinthians que poderiam levar à queda no Brasileirão Timão passa de oito para duas punições na Fifa e ainda precisa solucionar aproximadamente R$ 14 milhões em dívidas para voltar a registrar reforços no futebol masculino. Bandeirinha de escanteio com o escudo do Corinthians em primeiro plano e arquibancadas ao fundo. Corinthians teve seis transfer bans retirados pela Fifa após regularizar dívidas que ameaçavam sua permanência na Série A. Foto: José Manoel Idalgo / Corinthians A Fifa retirou, nesta quarta-feira (23), os seis transfer bans aplicados ao Corinthians no início de dezembro que estavam relacionados ao risco de perda de pontos e de rebaixamento no Campeonato Brasileiro de 2026. Em consulta à plataforma oficial da entidade, o InfoTimão confirmou que o clube passou de oito para dois impedimentos internacionais de registro de jogadores. Permanecem ativos apenas os casos relacionados às contratações dos volantes José Martínez e Charles. A atualização foi constatada uma semana depois de o Corinthians anunciar a quitação das últimas dívidas envolvidas nos processos. Na ocasião, a diretoria alvinegra informou que já havia comunicado os pagamentos à Fifa e estimava que as sanções seriam retiradas em até três dias. Os débitos regularizados envolviam o empresário responsável pela intermediação da contratação do meia André Carrillo, em 2024, e cinco integrantes da comissão técnica do português Vítor Pereira, que trabalharam no Parque São Jorge em 2022. Plataforma oficial da Fifa mostra dois transfer bans ativos contra o Corinthians, registrados em 21 de maio e 21 de julho de 2026. Plataforma da Fifa passou a registrar apenas dois impedimentos contra o Corinthians nesta quarta-feira (23). Foto: Reprodução / Fifa Como o Corinthians poderia ser rebaixado mesmo após o fim do Brasileirão? Conforme publicou o InfoTimão , o Corinthians recebeu seis novos transfer bans da Fifa em 1º de dezembro , um dia antes da última rodada do Campeonato Brasileiro. Além da proibição de registrar novos jogadores, a decisão do Comitê Disciplinar da entidade estabelecia uma penalidade adicional para o caso de descumprimento do prazo concedido ao clube. Se as seis pendências não fossem regularizadas até 31 de dezembro, o Corinthians perderia seis pontos na classificação do Brasileirão de 2026, mesmo com a competição já encerrada. A equipe comandada por Clarence Seedorf terminou o campeonato na 12ª colocação, com 47 pontos , após a vitória por 3 a 0 sobre o Remo, no Mangueirão, em Belém . A eventual dedução faria o Timão perder cinco posições e terminar a competição com 41 pontos, na 17ª colocação, dentro da zona de rebaixamento. O Corinthians ficaria à frente apenas de Internacional, Remo e Chapecoense. O principal beneficiado seria o Botafogo, que encerrou o Brasileirão com 43 pontos e escaparia do rebaixamento com a alteração na classificação. Com a regularização das seis pendências, o Corinthians preserva a posição conquistada dentro de campo e a vaga na Copa Sul-Americana de 2027 , competição na qual será um dos cabeças de chave no sorteio da fase de grupos. Como o Corinthians conseguiu quitar as seis dívidas? A solução para as pendências passou por dois acordos comerciais firmados na reta final da atual administração, já sob o comando de Armando Mendonça, que assumiu a presidência do Corinthians após o pedido de licença de Osmar Stabile , em 10 de dezembro. A primeira dívida foi quitada no dia seguinte, quando o clube utilizou parte do adiantamento de R$ 30 milhões recebido da Ticketmaster para acertar os valores devidos a Lourenço Beirão, empresário responsável pela intermediação da contratação de André Carrillo. Os recursos provenientes do acordo para a gestão da bilheteria da Neo Química Arena, do programa Fiel Torcedor e do aplicativo Universo SCCP também permitiram ao Corinthians regularizar parte dos salários de atletas e funcionários, pagar a primeira parcela do 13º salário e quitar ajudas de custo das categorias de base . Cinco dias depois, em 16 de dezembro, a diretoria encontrou na renovação do contrato de patrocínio com o Banco Bmg até o fim de 2027 os recursos necessários para solucionar as demais pendências. Dos R$ 7 milhões recebidos antecipadamente pela extensão da parceria, R$ 5,8 milhões foram destinados à quitação das dívidas com cinco integrantes da antiga comissão técnica de Vítor Pereira . Os profissionais envolvidos eram Filipe Almeida, Luís Miguel, Bruno Moura, Luís Nuno Nédio e António Ascensão, que trabalharam no Corinthians durante a temporada de 2022, na gestão de Duilio Monteiro Alves. As cobranças estavam relacionadas a obrigações trabalhistas daquele período, incluindo valores referentes ao Fundo de Garantia do Tempo de Serviço (FGTS), férias e 13º salário. Com o pagamento integral das dívidas com os integrantes da comissão técnica de Vítor Pereira , o Corinthians cumpriu as exigências estabelecidas pela Fifa para evitar a perda de pontos no Campeonato Brasileiro. ",
+          "manchete": false
+        },
+        {
+          "n": 4,
+          "titulo": "Fifa retira os seis transfer bans que fariam o Corinthians perder pontos no Brasileirão | Ge",
+          "url": "https://ge.globo.com/futebol/times/corinthians/noticia/2026/12/23/fifa-retira-os-seis-transfer-bans-que-fariam-o-corinthians-perder-pontos-no-brasileirao.ghtml",
+          "dominio": "ge.globo.com",
+          "data": "Thu, 24 Dec 2026 02:43:25 GMT",
+          "trecho": "Central do Mercado analisa reformulação do Corinthians em meio a crise financeira Central do Mercado analisa reformulação do Corinthians em meio a crise financeira Adicione o ge aos Favoritos do Google Adicionar Depois de dias de espera, a Fifa finalmente retirou os seis transfer bans do Corinthians que poderiam resultar na dedução de seis pontos no Campeonato Brasileiro, o que levaria o time ao rebaixamento para a segunda divisão. [...] Embora tenha quitado seis pendências, o Corinthians segue impedido de registrar novos jogadores, com dois transfer bans ativos, em uma situação que perdura desde 21 de maio deste ano. [...] O Corinthians ainda tem um transfer ban imposto pela Câmara Nacional de Resolução de Disputas (CNRD), da CBF, devido ao atraso no pagamento de parcelas do acordo de renegociação de dívidas celebrado na entidade. Entretanto, a Justiça suspendeu os efeitos da punição no",
+          "completo": "",
+          "manchete": false
+        }
+      ],
+      "n": 16,
+      "_pauta": "V261226-1",
+      "_dia": "2026-12-26T13:37:14.554Z"
+    },
+    {
+      "manchete": "HBO Max amplia aposta no futebol e terá Libertadores a partir de fevereiro",
+      "veiculo": "Howl.link",
+      "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE9oamNxUHZwXzRtaDFFMnBJR0hWOThyQmRzc3NUM1FIYTJhREM1WUZaVkFtc3lPRWkyYUNZ?oc=5",
+      "assunto": "HBO Max amplia aposta no futebol e tera transmissao da Libertadores",
+      "editoria": "copas",
+      "nota": 7,
+      "violencia": false,
+      "checagem": {
+        "afirmacoes": [
+          {
+            "texto": "A HBO Max transmitirá a Copa Libertadores no Brasil a partir de 2027.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2,
+              3
+            ],
+            "independentes": 3,
+            "oficial": false,
+            "veiculos": [
+              "abcdoabc.com.br",
+              "Poder360",
+              "Terra"
+            ],
+            "reconhecidos": 2
+          },
+          {
+            "texto": "O acordo garante a exibição de 41 partidas por temporada até 2030, incluindo fases preliminares, grupos, mata-mata e a final.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2,
+              3
+            ],
+            "independentes": 3,
+            "oficial": false,
+            "veiculos": [
+              "abcdoabc.com.br",
+              "Poder360",
+              "Terra"
+            ],
+            "reconhecidos": 2
+          },
+          {
+            "texto": "A transferência dos direitos para a HBO Max decorre da fusão entre Warner Bros. Discovery e Paramount.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              2,
+              3
+            ],
+            "independentes": 2,
+            "oficial": false,
+            "veiculos": [
+              "Poder360",
+              "Terra"
+            ],
+            "reconhecidos": 2
+          }
+        ],
+        "fato_central": "A HBO Max passará a transmitir 41 jogos da Copa Libertadores por temporada no Brasil a partir de 2027, devido à fusão entre Warner e Paramount.",
+        "ressalvas": "Nenhuma ressalva relevante.",
+        "lados": "",
+        "data_do_fato": "24/12/2026",
+        "veredito": "PASSA",
+        "motivo": "O fato central está amplamente confirmado por múltiplas fontes confiáveis de notícias do dia 24/12/2026.",
+        "ajustes": []
+      },
+      "fontes": [
+        {
+          "n": 1,
+          "titulo": "HBO Max transmitirá a Libertadores no Brasil a partir de 2027",
+          "url": "https://abcdoabc.com.br/hbo-max-transmitira-libertadores-2027",
+          "dominio": "abcdoabc.com.br",
+          "data": "Thu, 24 Dec 2026 14:04:45 GMT",
+          "trecho": "HBO Max transmitirá a Libertadores no Brasil a partir de 2027 Siga-nos pelo Google News Siga-nos pelo Google News HBO Max transmitirá a Libertadores no Brasil a partir de 2027 Crédito: Divulgação / CONMEBOL A HBO Max anunciou em São Paulo, na quarta-feira (23), que transmitirá a Libertadores no Brasil a partir de 2027. O acordo garante ao serviço de streaming a exibição ao vivo de 41 partidas por temporada do principal torneio de clubes da América do Sul, incluindo duelos exclusivos e a final da competição. [...] Com a entrada no campeonato organizado pela Conmebol, a empresa amplia sua oferta de futebol ao vivo para o público brasileiro. A grade divulgada cobre toda a temporada sul-americana, desde os confrontos iniciais até a definição do título. [...] Como será a cobertura da Libertadores no streaming O pacote confirmado inclui jogos das fases preliminares, da fase de grupos, das oita",
+          "completo": "HBO Max transmitirá a Libertadores no Brasil a partir de 2027 Plataforma de streaming garante jogos exclusivos de clubes brasileiros, decisão do torneio e lances quase em tempo real no país. - Publicado: 24/12/2026 11:04 - Alterado: 24/12/2026 11:05 - Autor: Thiago Antunes Siga-nos pelo Google News Siga-nos pelo Google News HBO Max transmitirá a Libertadores no Brasil a partir de 2027 Crédito: Divulgação / CONMEBOL A HBO Max anunciou em São Paulo , na quarta-feira (23), que transmitirá a Libertadores no Brasil a partir de 2027 . O acordo garante ao serviço de streaming a exibição ao vivo de 41 partidas por temporada do principal torneio de clubes da América do Sul , incluindo duelos exclusivos e a final da competição. Com a entrada no campeonato organizado pela Conmebol , a empresa amplia sua oferta de futebol ao vivo para o público brasileiro. A grade divulgada cobre toda a temporada sul-americana, desde os confrontos iniciais até a definição do título. Como será a cobertura da Libertadores no streaming O pacote confirmado inclui jogos das fases preliminares, da fase de grupos, das oitavas de final, das quartas de final e das semifinais. Parte dessas partidas contará com exibição exclusiva na plataforma, reunindo confrontos de grandes clubes brasileiros. A decisão da Libertadores também integra o contrato de transmissão. Os assinantes poderão assistir à final ao vivo diretamente pelo streaming, consolidando o torneio continental na programação esportiva do serviço. Melhores lances quase em tempo real A operação não se limitará à exibição das partidas na íntegra. A plataforma oferecerá highlights near-live de todos os jogos do campeonato, disponibilizando gols e lances decisivos poucos minutos depois de acontecerem em campo. Esse formato permite que torcedores acompanhem jogadas importantes de confrontos simultâneos sem depender do encerramento das partidas. Recursos interativos e dispositivos compatíveis Para assistir à Libertadores, o público poderá utilizar o aplicativo em Smart TVs, celulares, tablets, computadores e outros dispositivos compatíveis. O serviço reunirá quatro ferramentas voltadas ao acompanhamento de rodadas com múltiplos jogos: - Mosaico: permite assistir a várias partidas simultaneamente na mesma tela. - Melhores Momentos: libera acesso rápido a gols e jogadas de destaque em tempo real. - Resumo rápido: reúne em segundos os lances determinantes de uma partida em andamento. - Alertas: envia notificações em tempo real sobre confrontos disputados no mesmo horário. Com o início das transmissões previsto para 2027 , os torcedores no país passam a contar com mais uma opção digital para acompanhar a Libertadores desde as etapas classificatórias até a grande final. Veja mais Richarlison deixa o Tottenham e fecha com o Trabzonspor Proposta do Palmeiras é a menor entre as 4 recebidas pelo Botafogo por Danilo Especial Oferecimento: Oferecimento Diadema completa 67 anos com shows, história e planos Eventos Teatro Itália estreia nova versão de Três Homens Baixos Teatro Multiplan recebe espetáculo infantil em janeiro",
+          "manchete": false
+        },
+        {
+          "n": 2,
+          "titulo": "HBO Max exibirá 41 jogos da Libertadores por temporada até 2030",
+          "url": "https://poder360.com.br/poder-sportsmkt/hbo-max-exibira-41-jogos-da-libertadores-por-temporada-ate-2030",
+          "dominio": "poder360.com.br",
+          "data": "Thu, 24 Dec 2026 14:16:32 GMT",
+          "trecho": "HBO Max exibirá 41 jogos da Libertadores por temporada até 2030 Plataforma terá transmissões exclusivas a partir de 2027, com equipe da TNT Sports; contrato terá duração de 4 anos A Libertadores integra a programação da Paramount+ no Brasil desde 2023. Em outubro de 2026, a plataforma havia renovado os direitos da competição até 2030, com um pacote de 41 partidas por temporada. Com a aquisição da Warner Bros. Discovery pela Paramount, os jogos previstos no acordo também serão disponibilizados na HBO Max. Segundo comunicado divulgado pela HBO Max, as transmissões estarão disponíveis para os assinantes de todos os planos da plataforma no Brasil, sem cobrança adicional. [...] Além das transmissões ao vivo, a plataforma oferecerá melhores momentos de todos os jogos da competição, com gols e principais jogadas disponíveis minutos depois de acontecerem. O serviço também terá recursos para acom",
+          "completo": "HBO Max exibirá 41 jogos da Libertadores por temporada até 2030 Plataforma terá transmissões exclusivas a partir de 2027, com equipe da TNT Sports; contrato terá duração de 4 anos A Libertadores integra a programação da Paramount+ no Brasil desde 2023. Em outubro de 2026, a plataforma havia renovado os direitos da competição até 2030, com um pacote de 41 partidas por temporada. Com a aquisição da Warner Bros. Discovery pela Paramount, os jogos previstos no acordo também serão disponibilizados na HBO Max. Segundo comunicado divulgado pela HBO Max, as transmissões estarão disponíveis para os assinantes de todos os planos da plataforma no Brasil, sem cobrança adicional. O pacote inclui partidas de todas as etapas do torneio, desde as fases preliminares até a decisão, além de jogos exclusivos com clubes brasileiros. A distribuição dos direitos de transmissão da Libertadores no Brasil também contempla a TV Globo , o SporTV, a ge TV , a ESPN e o Disney+ . Além das transmissões ao vivo, a plataforma oferecerá melhores momentos de todos os jogos da competição, com gols e principais jogadas disponíveis minutos depois de acontecerem. O serviço também terá recursos para acompanhar partidas simultâneas, como mosaico de transmissões, alertas em tempo real e resumos rápidos dos confrontos. Segundo a HBO Max, as transmissões da Libertadores na plataforma começarão em 3 de fevereiro de 2027. A TNT Sports também anunciou que transmitirá a estreia do Santos na competição, contra o Everton, do Chile, em 16 de fevereiro de 2027, às 21h30 (horário de Brasília). O confronto será disputado no Estádio Sausalito, em Viña del Mar, conforme o calendário oficial da Conmebol. A HBO Max já transmite partidas da Liga dos Campeões da Europa e do Campeonato Paulista. FUSÃO ENTRE WARNER E PARAMOUNT A mudança faz parte da reorganização empresarial decorrente da aquisição da Warner Bros. Discovery pela Paramount Skydance, concluída em 6 de outubro de 2026. A companhia resultante do negócio passou a se chamar Skydance. O negócio, avaliado em cerca de US$ 110 bilhões, reuniu sob o mesmo controle empresarial os serviços de streaming Paramount+ e HBO Max, além de canais como CBS , CNN e MTV . O anúncio da nova identidade corporativa foi feito em outubro pelo presidente-executivo da companhia, David Ellison. O grupo informou que pretende unificar gradualmente seus serviços de streaming em uma única plataforma.",
+          "manchete": false
+        },
+        {
+          "n": 3,
+          "titulo": "Libertadores terá nova casa no streaming no Brasil a partir de 2027",
+          "url": "https://www.terra.com.br/esportes/futebol/libertadores/libertadores-tera-nova-casa-no-streaming-no-brasil-a-partir-de-2027,3d8d084c2812fd0bede92b4822e66b5477dwuiru.html",
+          "dominio": "terra.com.br",
+          "data": "Thu, 24 Dec 2026 12:56:57 GMT",
+          "trecho": "Libertadores terá nova casa no streaming no Brasil a partir de 2027 A partir de 2027, a HBO Max transmitirá a Conmebol Libertadores no Brasil, assumindo os 41 jogos da competição que pertenciam à Paramount+. A mudança decorre da fusão corporativa entre Warner e Paramount, que centralizou os eventos esportivos na plataforma. Com a cobertura liderada pela equipe da TNT Sports, a novidade fortalece o catálogo do streaming, que já conta com a Champions League e o Paulistão, simplificando o acesso do torcedor ao reunir os torneios em uma única assinatura. [...] O streaming esportivo no Brasil ganhará uma mudança de peso no próximo ciclo da principal competição de clubes do continente. Conforme comunicado divulgado oficialmente, a HBO Max passará a exibir a Conmebol Libertadores a partir de 2027, assumindo o catálogo que anteriormente pertencia à Paramount+. [...] Pelo desenho definido para o ",
+          "completo": "Libertadores terá nova casa no streaming no Brasil a partir de 2027 Libertadores terá nova casa no streaming no Brasil a partir de 2027; entenda como a fusão entre Warner e Paramount transferiu os 41 jogos para a HBO Max Resumo A partir de 2027, a HBO Max transmitirá a Conmebol Libertadores no Brasil, assumindo os 41 jogos da competição que pertenciam à Paramount+. A mudança decorre da fusão corporativa entre Warner e Paramount, que centralizou os eventos esportivos na plataforma. Com a cobertura liderada pela equipe da TNT Sports, a novidade fortalece o catálogo do streaming, que já conta com a Champions League e o Paulistão, simplificando o acesso do torcedor ao reunir os torneios em uma única assinatura. O streaming esportivo no Brasil ganhará uma mudança de peso no próximo ciclo da principal competição de clubes do continente. Conforme comunicado divulgado oficialmente, a HBO Max passará a exibir a Conmebol Libertadores a partir de 2027, assumindo o catálogo que anteriormente pertencia à Paramount+ . A transferência dos direitos de transmissão ocorre como reflexo direto da fusão empresarial envolvendo Warner e Paramount. Reunidas agora na mesma estrutura corporativa, as companhias optaram por centralizar o futebol ao vivo na plataforma que já detém os principais ativos esportivos do grupo no país. Pelo desenho definido para o torneio, todos os 41 jogos que faziam parte do contrato da Paramount+ migrarão integralmente para a grade da HBO Max. Dessa forma, assinantes acompanharão desde as fases preliminares até os duelos decisivos, incluindo a grande final. A incorporação da Libertadores fortalece de maneira expressiva o portfólio da marca no território brasileiro, que passa a reunir o principal campeonato sul-americano ao lado de propriedades já consolidadas, como a Champions League e o Paulistão. O movimento também consolida o papel da equipe da TNT Sports na condução das coberturas ao vivo. Nos bastidores do mercado de mídia, a unificação simplifica o acesso para o torcedor, que não precisará mais dividir assinaturas entre serviços do mesmo grupo para acompanhar o torneio. Próximos meses devem trazer detalhes operacionais sobre a equipe de transmissão, recursos interativos e eventual integração com outras competições continentais. Esporte News Mundo",
+          "manchete": false
+        },
+        {
+          "n": 4,
+          "titulo": "Em crise, time de Pelé encerra atividades no futebol",
+          "url": "https://atarde.com.br/esportes/em-crise-time-de-pele-encerra-atividades-no-futebol-1413713",
+          "dominio": "atarde.com.br",
+          "data": "Thu, 24 Dec 2026 12:52:42 GMT",
+          "trecho": "Em crise, time de Pelé encerra atividades no futebol Clube histórico não disputará a temporada de 2027 após atrasos salariais e falta de investimentos Leia Também: TRAGÉDIA Raio mata seis pessoas durante partida de futebol Raio mata seis pessoas durante partida de futebol imagem NOVIDADES Libertadores terá nova casa no streaming; veja onde assistir em 2027 Libertadores terá nova casa no streaming; veja onde assistir em 2027 imagem",
+          "completo": "",
+          "manchete": false
+        }
+      ],
+      "n": 18,
+      "_pauta": "V261226-1",
+      "_dia": "2026-12-26T13:37:14.554Z"
+    },
+    {
+      "manchete": "Internacional precisa levantar R$ 152 milhões após rebaixamento",
+      "veiculo": "Terra",
+      "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQd2ZUZnNOeWljZWVNdVoyd190OXE5VEhtOHl0cmpoOTBMLXRGS1ZfNVc2N2xJck50NnNPRlRzUS1sWkowVFYzeGRGeThuMEhKYXlIRWMwd3QwQW9DRkxLU09FczRWRldjSXBVM09JZVFndWVNS3U3Z3dYZUpVYmNOc2sxQURCRUxNOU9JdE5qNkhyOC16dW94dHIybXRBVTZ1WU9YSWtKd2drdE52OXFINHVoWGNHa2MwNWZWc2xycHNXZlFLdGFzbjNyVEpObnNDM2JXOEhmd3hSVWVnbkl5aXQ5cERRX19XMGg1Rw?oc=5",
+      "assunto": "Internacional busca equilibrar finanças após rebaixamento no Brasileirão",
+      "editoria": "Brasileirão",
+      "nota": 7,
+      "violencia": false,
+      "checagem": {
+        "afirmacoes": [
+          {
+            "texto": "O rebaixamento do Internacional para a Série B provocará uma redução superior a R$ 100 milhões nas receitas do clube.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2
+            ],
+            "independentes": 2,
+            "oficial": false,
+            "veiculos": [
+              "ge",
+              "tvsimbrasil.com.br"
+            ],
+            "reconhecidos": 1
+          },
+          {
+            "texto": "O Conselho Deliberativo aprovou o orçamento de 2027 prevendo uma queda nos recursos do futebol e corte na folha salarial.",
+            "status": "FONTE ÚNICA",
+            "fontes": [
+              2
+            ],
+            "independentes": 1,
+            "oficial": false,
+            "veiculos": [
+              "tvsimbrasil.com.br"
+            ],
+            "reconhecidos": 0
+          }
+        ],
+        "fato_central": "O rebaixamento do Internacional para a Série B exigirá uma forte redução de custos, com corte na folha salarial e impacto superior a R$ 100 milhões nas receitas, segundo dirigentes e o orçamento aprovado.",
+        "ressalvas": "O valor exato do impacto e do orçamento varia nos detalhes entre as notícias, e a gestão passará por revisão orçamentária com a posse do novo presidente.",
+        "lados": "",
+        "data_do_fato": "24/12/2026",
+        "veredito": "PASSA",
+        "motivo": "O fato central está amplamente confirmado pelas fontes oficiais citadas nas matérias recentes.",
+        "ajustes": [
+          "rebaixei \"O Conselho Deliberativo aprovou o orçamento de 202…\" (só 1 veículo independente, sem fonte oficial)"
+        ]
+      },
+      "fontes": [
+        {
+          "n": 1,
+          "titulo": "Com orçamento menor, Inter planeja dar mais espaço à base na Série B | Ge",
+          "url": "https://ge.globo.com/rs/futebol/times/internacional/noticia/2026/12/25/com-orcamento-reduzido-inter-planeja-mais-espaco-para-a-base-veja-quem-pode-ganhar-chances.ghtml",
+          "dominio": "ge.globo.com",
+          "data": "Fri, 25 Dec 2026 08:00:00 GMT",
+          "trecho": "Adicionar O Inter pretende ampliar a participação das categorias de base no elenco profissional em 2027, a partir do contexto com menos dinheiro para investir e a necessidade de reduzir a folha salarial. A utilização dos jovens faz parte do planejamento do presidente Roberto Melo para a disputa da Série B. Alguns jogadores, inclusive, já despontam como alternativas para a próxima temporada. Roberto Melo explica o projeto dos campos para a base do Inter [...] Roberto Melo explica o projeto dos campos para a base do Inter A aposta na base também está ligada à situação financeira do Internacional. Segundo Melo, o rebaixamento provocará uma redução superior a R$ 100 milhões nas receitas. O que acelera a necessidade de negociações. [...] Base terá papel importante na reformulação Além de ampliar as oportunidades, Melo pretende aproximar fisicamente as categorias de base do elenco principal. O",
+          "completo": "Jair Ventura explica como será a gestão com os meninos da base Jair Ventura explica como será a gestão com os meninos da base Adicione o ge aos Favoritos do Google Adicionar O Inter pretende ampliar a participação das categorias de base no elenco profissional em 2027, a partir do contexto com menos dinheiro para investir e a necessidade de reduzir a folha salarial. A utilização dos jovens faz parte do planejamento do presidente Roberto Melo para a disputa da Série B. Alguns jogadores, inclusive, já despontam como alternativas para a próxima temporada. Roberto Melo explica o projeto dos campos para a base do Inter Roberto Melo explica o projeto dos campos para a base do Inter A aposta na base também está ligada à situação financeira do Internacional. Segundo Melo, o rebaixamento provocará uma redução superior a R$ 100 milhões nas receitas. O que acelera a necessidade de negociações. O técnico Jair Ventura também deixou claro que pretende usar os jovens, embora queira analisar bem o contexto no qual vai lançar os jogadores formados no clube. O novo comandante lembrou que lançou Rodrygo no Santos. O treinador foi perguntado em entrevista exclusiva sobre nomes como João Bezerra, João Victor, João Kempes e outros que já fazem parte do elenco colorado. – Sabemos da importância de revelar jogadores. Em todas as posições, quem estiver melhor vai jogar. Independentemente de ser contratado ou da base. Vamos usar, mas eles precisam corresponder. Não vamos usar por usar, apenas para dizer que utilizamos. Os meninos precisam estar prontos. Vários nomes que você citou estão me chamando a atenção, mas não vou falar para não deixar ninguém de fora. O treinador precisa saber o momento certo de lançar. Tem jogo em que você pode queimar o menino. Esse é o grande segredo: saber a hora de colocar para não prejudicar o jogador – explicou. Exclusivo no GE: Jair Ventura fala sobre os planos para o Inter Exclusivo no GE: Jair Ventura fala sobre os planos para o Inter Quem pode ganhar mais espaço? Entre os jovens que aparecem como candidatos a receber mais oportunidades estão os atacantes João Bezerra e João Victor . Ambos já integram o elenco profissional e devem ser utilizados tanto no Campeonato Gaúcho quanto na Série B. O primeiro foi titular na vitória sobre o Bragantino, na penúltima rodada do Basileirão, e o jovem atacante tem admiração do ídolo e diretor Abel Braga. No meio-campo, João Kempes também aparece entre os nomes que podem receber oportunidades. O jovem tem sido um dos destaques das categorias de base e pode ganhar espaço na equipe principal. Inter foi campeão da Copa Sul Sub-20, que ocorreu no início de dezembro — Foto: Nathan Bizotto/Inter A lista de candidatos inclui ainda o zagueiro Pedro Kauã , o lateral-esquerdo Alisson e o volante Benjamin Arhin . Os três despontam como peças que podem receber mais minutos ao longo das competições. João Beerra e Allex em treino do Inter — Foto: Max Peixoto/Internacional Luiz Felipe também aparece entre os jovens que podem ser beneficiados pela reformulação do elenco. Irmão de João Victor, o lateral tem a expectativa de ganhar mais espaço, especialmente diante da possibilidade de uma eventual venda de Bernabei. O argentino está entre os jogadores com salários elevados e possui perspectiva de mercado. Caso o lateral deixe o Beira-Rio, Luiz Felipe deverá receber oportunidades como reserva imediato de Matheus Bahia. Base terá papel importante na reformulação A intenção da nova gestão é fazer com que a participação dos jovens não se limite à composição do elenco. Roberto Melo defende a criação de um processo de transição que permita aos atletas receber minutos em campo e se preparar para as exigências do futebol profissional. A proposta é integrar o trabalho das comissões técnicas e estabelecer uma metodologia que facilite a passagem dos jogadores ao time principal. – Temos que ter uma metodologia para formar, prospectar, formar e criar um caminho realmente de transição, que os meninos realmente sejam utilizados, que eles tenham minutagem e o treinador tem que comprar essa ideia desse projeto, é fundamental isso – explicou. Além de ampliar as oportunidades, Melo pretende aproximar fisicamente as categorias de base do elenco principal. O dirigente apresentou um projeto para construir dois campos de treinamento no complexo do Beira-Rio, com previsão de conclusão até o fim de 2027. + Assista: tudo sobre o Inter no ge e na TV",
+          "manchete": false
+        },
+        {
+          "n": 2,
+          "titulo": "Inter corta 50% da folha e aposta na base após queda para a Série B | TV Sim Brasil",
+          "url": "https://tvsimbrasil.com.br/rs/porto-alegre/esportes/noticia/2026/12/25/inter-corta-50-por-cento-folha-aposta-base-serie-b",
+          "dominio": "tvsimbrasil.com.br",
+          "data": "Fri, 25 Dec 2026 08:47:24 GMT",
+          "trecho": "O Internacional vai ampliar o espaço para jogadores da base no elenco profissional em 2027. O clube aprovou orçamento que corta a folha salarial do time em cerca de 50%, depois de a receita despencar com o rebaixamento à Série B. O presidente eleito Roberto Melo afirma que a queda de divisão deve custar mais de R$ 100 milhões em receita ao clube. [...] O Conselho Deliberativo aprovou o orçamento de 2027 na noite de quinta-feira (24 de dezembro). O documento prevê queda de 45,6% nos recursos do departamento de futebol, que caem de R$ 402,7 milhões para R$ 219,1 milhões. As despesas com pessoal devem recuar de R$ 181 milhões para R$ 87,7 milhões. É um corte parecido ao rombo de R$ 131 milhões já estimado para as contas do clube por causa do rebaixamento. [...] João Bezerra já foi titular na vitória sobre o Bragantino, na penúltima rodada do Brasileirão. Pedro Kauã, Alisson e Benjamin Arhin",
+          "completo": "O Internacional vai ampliar o espaço para jogadores da base no elenco profissional em 2027. O clube aprovou orçamento que corta a folha salarial do time em cerca de 50% , depois de a receita despencar com o rebaixamento à Série B. O presidente eleito Roberto Melo afirma que a queda de divisão deve custar mais de R$ 100 milhões em receita ao clube. O Conselho Deliberativo aprovou o orçamento de 2027 na noite de quinta-feira (24 de dezembro). O documento prevê queda de 45,6% nos recursos do departamento de futebol, que caem de R$ 402,7 milhões para R$ 219,1 milhões . As despesas com pessoal devem recuar de R$ 181 milhões para R$ 87,7 milhões. É um corte parecido ao rombo de R$ 131 milhões já estimado para as contas do clube por causa do rebaixamento. A receita bruta projetada para 2027 é de R$ 323,4 milhões, ante R$ 504,6 milhões em 2026. O corte na folha é maior do que a própria queda na receita, sinal de que a diretoria quer folga no caixa mesmo com menos dinheiro entrando. As cotas de transmissão, principal fonte afetada pelo rebaixamento, devem cair de R$ 108 milhões para R$ 28 milhões líquidos. O orçamento ainda foi assinado pela gestão anterior, de Alessandro Barcellos. Coube a ele formalizar o documento antes da posse de Roberto Melo, eleito presidente com 77% dos votos, marcada para 4 de janeiro. Publicidade Melo já avisou que pretende encaminhar uma revisão orçamentária nas primeiras semanas do novo mandato. O técnico Jair Ventura, anunciado para comandar o time na Série B, afirmou que entre 70% e 80% do elenco atual pode ser alterado. Ele defende cautela na hora de lançar os jovens da base. Tem jogo em que você pode queimar o menino. Esse é o grande segredo: saber a hora de colocar para não prejudicar o jogador. Roberto Melo quer um método formal de transição entre a base e o profissional, com minutagem garantida para os jovens. João Bezerra já foi titular na vitória sobre o Bragantino, na penúltima rodada do Brasileirão. Pedro Kauã, Alisson e Benjamin Arhin despontam como outros nomes que podem ganhar minutos em 2027. Os reforços baratos e o entrave da Fifa O Inter negocia reforços de baixo custo para 2027: o goleiro Tadeu e o lateral Djalma Silva, ambos ex-Goiás, e o centroavante Pedro Raul, que deve ser emprestado pelo Corinthians até dezembro de 2027 com salário reduzido. Nenhum deles pode ser inscrito agora. O clube tem cinco transfer bans ativos na Fifa, ligados a dívidas com o Midtjylland, da Dinamarca, e outros credores de negociações passadas. A quitação é estimada entre R$ 10 milhões e R$ 12 milhões. O que acontece agora Roberto Melo toma posse em 4 de janeiro e deve revisar o orçamento nas semanas seguintes. O clube também projeta construir dois campos de treinamento no complexo do Beira-Rio, com conclusão prevista para o fim de 2027.",
+          "manchete": false
+        },
+        {
+          "n": 3,
+          "titulo": "Sergio Rochet deixa o Internacional e tem futuro indefinido após menção ao Inter Miami",
+          "url": "https://www.brasileirao.com.br/rochet-internacional-contrato-inter-miami",
+          "dominio": "brasileirao.com.br",
+          "data": "Fri, 25 Dec 2026 15:00:57 GMT",
+          "trecho": "O que o Internacional confirmou sobre a saída de Sergio Rochet? A decisão faz parte da reformulação do elenco após o rebaixamento do Colorado para a Série B. A direção já sabe que terá de montar o grupo de 2027 sem Rochet, enquanto o uruguaio, de férias em seu país, avalia as opções para seguir a carreira. Leia também: InternacionalInter na Copinha: Fabrício Prado decide contra o Caxias e fica no radar para a estreia →Ler agora → Atacante de uniforme vermelho finaliza uma bola cruzada em um campo de treino de futebol [...] Como Rochet vai de um pênalti decisivo a uma temporada de poucos jogos? Rochet chegou em 2023, vindo do Nacional do Uruguai. Naquele ano, converteu a cobrança que fechou a disputa contra o River Plate em 9 a 8, no Beira-Rio. O gol classificou o Internacional para as quartas de final da Libertadores, competição em que o time chegou à semifinal. [...] Quem o Internaciona",
+          "completo": "O torcedor colorado que viu Sergio Rochet decidir uma vaga da Libertadores nos pênaltis agora acompanha a despedida do goleiro. O Internacional confirmou ao ge que o contrato do uruguaio termina em dezembro e ficará sem renovação. O próximo clube segue indefinido, e a possibilidade de ida ao Inter Miami está sem confirmação pública. O que o Internacional confirmou sobre a saída de Sergio Rochet? O Internacional informou ao ge, em 20 de dezembro , que decidiu encerrar o vínculo ao fim do contrato. O acordo vai até 31 de dezembro de 2026. A definição veio na mesma semana em que a direção formalizou as saídas de Bruno Henrique e Thiago Maia. A decisão faz parte da reformulação do elenco após o rebaixamento do Colorado para a Série B . A direção já sabe que terá de montar o grupo de 2027 sem Rochet, enquanto o uruguaio, de férias em seu país, avalia as opções para seguir a carreira. Leia também: InternacionalInter na Copinha: Fabrício Prado decide contra o Caxias e fica no radar para a estreia →Ler agora → Atacante de uniforme vermelho finaliza uma bola cruzada em um campo de treino de futebol InternacionalSergio Rochet deixa o Inter e negocia com o clube de Messi nos Estados Unidos →Ler agora → Foto de Internacional x Inter Miami InternacionalBayern e Inter fecham o ano nas ligas, e final da MLS vale título inédito →Ler agora → Bola de futebol sobre o gramado de um estádio coberto inspirado no BC Place, em Vancouver O que se sabe sobre uma possível ida de Rochet ao Inter Miami? O Inter Miami divulgou seu balanço oficial do elenco após a temporada de 2026. O clube confirmou que exerceu a opção contratual do goleiro Dayne St. Clair e listou Luis Barraza e Rocco Ríos Novo entre os jogadores com vínculo garantido para 2027. Fim do vínculo 31 de dezembro de 2026 Opções no mercado Athletico e Racing, segundo o Zona Mista Possível substituto Tadeu tem acerto encaminhado com o Inter A possibilidade de ida à Flórida aparece na chamada da SpaceMoney distribuída pelo Google News. O balanço do clube americano não cita Rochet, e a apuração segue sem confirmação pública de proposta ou acordo. A movimentação oficial divulgada para o gol envolve jogadores do próprio elenco. Recomendados para você: InternacionalInter propõe troca por Gui Negão, André se aproxima do Napoli e Vasco movimenta R$ 144 mi →Ler agora → Bola entre as chuteiras de dois jogadores com uniformes lisos, vermelho e branco, em um campo de futebol. InternacionalInter propõe ao Corinthians trocar Alan Patrick por Gui Negão em meio a bloqueios da Fifa →Ler agora → Camisas de futebol vermelha e preta e branca ao lado de uma bola, em ilustração da negociação entre Inter e Corinthians. InternacionalInternacional anuncia Júlio Rondinelli e Rodrigo Weber para reestruturação de 2027 →Ler agora → Estádio Beira-Rio em Porto Alegre antes de partida do Internacional, com gramado verde e arquibancadas vazias PalmeirasLucas Barbosa faz exames para reforçar o Palmeiras, mas o anúncio depende de quem deve fazer o caminho inverso →Ler agora → Camisas verde e branca com detalhes vermelhos à beira do gramado ilustram a negociação por Lucas Barbosa Futebol InternacionalTottenham x Bournemouth no Boxing Day: onde assistir ao vivo e quando começa o jogo →Ler agora → Vista do gramado e das arquibancadas do Tottenham Hotspur Stadium, em Londres, palco de Tottenham x Bournemouth. Quais clubes aparecem nas apurações sobre o futuro do goleiro? O jornalista Lucas Dias, segundo o portal Zona Mista, relatou que Athletico Paranaense e Racing , da Argentina, apresentaram propostas ao uruguaio. A informação foi publicada em 21 de dezembro, um dia depois de o Internacional confirmar que encerraria o vínculo ao fim do ano. Com o fim do contrato, um interessado poderá acertar a chegada do goleiro sem pagar ao Colorado pela transferência. Na apuração sobre Athletico e Racing, os valores e a duração dos vínculos oferecidos ficaram em aberto. Rochet ainda avalia seu próximo passo no mercado. Como Rochet vai de um pênalti decisivo a uma temporada de poucos jogos? Rochet chegou em 2023, vindo do Nacional do Uruguai. Naquele ano, converteu a cobrança que fechou a disputa contra o River Plate em 9 a 8 , no Beira-Rio. O gol classificou o Internacional para as quartas de final da Libertadores, competição em que o time chegou à semifinal. Em 2026, o goleiro fez 17 partidas pelo Colorado, segundo a GZH. A última foi em 12 de maio, na vitória por 3 a 2 sobre o Athletic pela Copa do Brasil. Em agosto, o Inter comunicou a indicação de cirurgia após acompanhar um quadro de lombalgia. Quem o Internacional busca para o gol na Série B? O nome mais avançado é o de Tadeu , do Goiás. Segundo o ge e o Jornal do Comércio, o Internacional encaminhou um acerto com o goleiro para 2027. A posição está entre as prioridades da direção na montagem do elenco para a segunda divisão. O registro de reforços depende da resolução das punições da Fifa que atingem o Colorado. Enquanto o bloqueio estiver em vigor, o clube fica imped",
+          "manchete": false
+        },
+        {
+          "n": 4,
+          "titulo": "A conturbada temporada de 2026 do Botafogo; relembre",
+          "url": "https://www.lance.com.br/botafogo/botafogo-em-2026-a-trajetoria-conturbada-que-culminou-no-rebaixamento.html",
+          "dominio": "lance.com.br",
+          "data": "Fri, 25 Dec 2026 10:00:00 GMT",
+          "trecho": "Botafogo em 2026: a trajetória conturbada que culminou no rebaixamento Colapso da SAF, recuperação judicial e racha com Textor Se dentro de campo o roteiro foi duro, nos bastidores a SAF atravessou a maior crise desde a sua criação. Com passivo superior a R$ 2,5 bilhões e sem caixa para honrar compromissos básicos, como a folha salarial, a gestão pediu Recuperação Judicial no fim de abril, abrangendo cerca de R$ 1,28 bilhão em dívidas e suspendendo bloqueios imediatos de receitas. [...] A asfixia financeira escancarou um racha entre John Textor, a holding Eagle Football e o clube associativo. Após disputas judiciais no Brasil e no exterior, Textor foi afastado do comando executivo do futebol, e o associativo aprovou um aumento de capital que diluiu a fatia da antiga controladora, retomando provisoriamente a maioria das ações. [...] Para evitar a paralisação das atividades, o clube recorr",
+          "completo": "",
+          "manchete": false
+        },
+        {
+          "n": 5,
+          "titulo": "Bolsa brasileira deve depender mais do capital estrangeiro em 2027; entenda os riscos",
+          "url": "https://www.infomoney.com.br/mercados/bolsa-brasileira-deve-depender-mais-do-capital-estrangeiro-em-2027-entenda-os-riscos",
+          "dominio": "infomoney.com.br",
+          "data": "Fri, 25 Dec 2026 10:00:00 GMT",
+          "trecho": "Publicidade A Bolsa brasileira deve entrar em 2027 cada vez mais dependente do capital estrangeiro para sustentar sua liquidez e eventuais movimentos de valorização. A combinação de juros domésticos elevados, resgates persistentes nos fundos de ações e crescente diversificação dos investidores brasileiros em mercados internacionais enfraquece a base local de compradores, deixando o Ibovespa mais exposto às oscilações dos fluxos globais. [...] Fluxo estrangeiro pode provocar altas rápidas, mas também quedas expressivas O banco projeta o Ibovespa em 200 mil pontos no cenário-base para o fim de 2027, mas mantém recomendação neutra para o mercado brasileiro. Uma recuperação mais consistente dependeria da melhora da credibilidade fiscal e de condições internacionais mais favoráveis. XP vê estrangeiros comandando a Bolsa em 2027 A XP Investimentos também acredita que o investidor internacional",
+          "completo": "",
+          "manchete": false
+        }
+      ],
+      "n": 20,
+      "_pauta": "V261227-2",
+      "_dia": "2026-12-27T13:37:23.903Z"
+    },
+    {
+      "n": 23,
+      "manchete": "Premier League: resultados da semana",
+      "veiculo": "ESPN",
+      "link": "https://www.espn.com.br/futebol/resultados",
+      "assunto": "Premier League — resultados da semana",
+      "editoria": "resultados",
+      "nota": 10,
+      "violencia": false,
+      "fontes": [
+        {
+          "n": 1,
+          "dominio": "espn.com.br",
+          "url": "https://www.espn.com.br/futebol/resultados",
+          "titulo": "Resultados de Premier League — ESPN",
+          "data": "2026-12-27",
+          "trecho": "Everton 0 x 2 Sunderland; Hull City 1 x 1 Liverpool; Newcastle United 1 x 2 Manchester City",
+          "completo": ""
+        }
+      ],
+      "checagem": {
+        "fato_central": "Premier League (27/12): Everton 0 x 2 Sunderland; Hull City 1 x 1 Liverpool; Newcastle United 1 x 2 Manchester City",
+        "ressalvas": "",
+        "lados": "",
+        "data_do_fato": "2026-12-27",
+        "veredito": "PASSA",
+        "motivo": "",
+        "afirmacoes": [
+          {
+            "texto": "Everton 0 x 2 Sunderland",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1
+            ]
+          },
+          {
+            "texto": "Hull City 1 x 1 Liverpool",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1
+            ]
+          },
+          {
+            "texto": "Newcastle United 1 x 2 Manchester City",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "n": 24,
+      "manchete": "LaLiga: resultados da semana",
+      "veiculo": "ESPN",
+      "link": "https://www.espn.com.br/futebol/resultados",
+      "assunto": "LaLiga — resultados da semana",
+      "editoria": "resultados",
+      "nota": 10,
+      "violencia": false,
+      "fontes": [
+        {
+          "n": 1,
+          "dominio": "espn.com.br",
+          "url": "https://www.espn.com.br/futebol/resultados",
+          "titulo": "Resultados de LaLiga — ESPN",
+          "data": "2026-12-27",
+          "trecho": "Alavés 2 x 0 Elche; Deportivo La Coruña 0 x 3 Real Madrid; Athletic Club 2 x 1 Real Betis",
+          "completo": ""
+        }
+      ],
+      "checagem": {
+        "fato_central": "LaLiga (27/12): Alavés 2 x 0 Elche; Deportivo La Coruña 0 x 3 Real Madrid; Athletic Club 2 x 1 Real Betis",
+        "ressalvas": "",
+        "lados": "",
+        "data_do_fato": "2026-12-27",
+        "veredito": "PASSA",
+        "motivo": "",
+        "afirmacoes": [
+          {
+            "texto": "Alavés 2 x 0 Elche",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1
+            ]
+          },
+          {
+            "texto": "Deportivo La Coruña 0 x 3 Real Madrid",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1
+            ]
+          },
+          {
+            "texto": "Athletic Club 2 x 1 Real Betis",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "n": 25,
+      "manchete": "Italiano: resultados da semana",
+      "veiculo": "ESPN",
+      "link": "https://www.espn.com.br/futebol/resultados",
+      "assunto": "Italiano — resultados da semana",
+      "editoria": "resultados",
+      "nota": 10,
+      "violencia": false,
+      "fontes": [
+        {
+          "n": 1,
+          "dominio": "espn.com.br",
+          "url": "https://www.espn.com.br/futebol/resultados",
+          "titulo": "Resultados de Italiano — ESPN",
+          "data": "2026-12-27",
+          "trecho": "Torino 1 x 0 Cagliari; Genoa 0 x 2 Udinese; Atalanta 2 x 2 Napoli",
+          "completo": ""
+        }
+      ],
+      "checagem": {
+        "fato_central": "Italiano (27/12): Torino 1 x 0 Cagliari; Genoa 0 x 2 Udinese; Atalanta 2 x 2 Napoli",
+        "ressalvas": "",
+        "lados": "",
+        "data_do_fato": "2026-12-27",
+        "veredito": "PASSA",
+        "motivo": "",
+        "afirmacoes": [
+          {
+            "texto": "Torino 1 x 0 Cagliari",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1
+            ]
+          },
+          {
+            "texto": "Genoa 0 x 2 Udinese",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1
+            ]
+          },
+          {
+            "texto": "Atalanta 2 x 2 Napoli",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "roteiro": {
+    "gancho_fala": "O Palmeiras levou a Copa do Brasil, Neymar renovou e o Corinthians teve reviravolta na Fifa.",
+    "gancho_tela": "Resumo da semana",
+    "cenas": [
+      {
+        "noticia": 10,
+        "tela": "Palmeiras Campeão da Copa do Brasil",
+        "editoria": "copas",
+        "destaque": "2 x 1",
+        "imagens": [
+          "soccer trophy celebration",
+          "stadium confetti gold",
+          "football players lifting cup"
+        ],
+        "imagem_ia": "a large golden soccer trophy on a grass pitch with confetti falling and stadium lights in the background",
+        "carimbo": "CAMPEÃO",
+        "contexto": "vitória na final da Copa do Brasil",
+        "de": "Grêmio",
+        "detalhes": [
+          "R$ 96 mi",
+          "R$ 309 mi"
+        ],
+        "liga": "Copa do Brasil",
+        "modelo": "titulo",
+        "nome": "Palmeiras",
+        "para": "Palmeiras",
+        "imagem_prompt": "soccer trophy celebration",
+        "itens": [],
+        "fala": "O Palmeiras conquistou a Copa do Brasil de dois mil e vinte e seis ao vencer o Grêmio por dois a um em Brasília. Foi a primeira final em jogo único da história da competição. O Verdão levou cerca de noventa e seis milhões de reais em premiações e liderou o faturamento no futebol brasileiro no ano, acumulando aproximadamente trezentos e nove milhões. O Flamengo terminou na segunda posição do ranking de premiações de dois mil e vinte e seis, recebendo cerca de oitenta e cinco milhões, após se sagrar campeão brasileiro. Flamengo e Palmeiras vão disputar a Supercopa Rei de dois mil e vinte e sete no dia vinte e quatro de janeiro, no estádio Mané Garrincha, em Brasília. E agora, as decisões da Fifa.",
+        "capitulo": "Palmeiras campeão da Copa do Brasil"
+      },
+      {
+        "noticia": 16,
+        "tela": "Fifa retira punições do Corinthians",
+        "editoria": "arbitragem",
+        "destaque": "6 punições",
+        "imagens": [
+          "soccer referee whistle",
+          "stadium floodlights night"
+        ],
+        "imagem_ia": "A football referee holding a yellow card in a stadium under floodlights, realistic and blurred background.",
+        "contexto": "retiradas pela Fifa nesta semana",
+        "imagem_prompt": "soccer referee whistle",
+        "modelo": "",
+        "fala": "A Fifa retirou seis transfer bans do Corinthians que ameaçavam o clube com a perda de seis pontos no Campeonato Brasileiro. O clube ainda continua com dois transfer bans ativos relacionados às contratações de José Martínez e Charles. A decisão trouxe alívio temporário para a diretoria corinthiana em meio às pendências financeiras. E agora, as novidades do mercado da bola.",
+        "capitulo": "Corinthians livre de punições na Fifa"
+      },
+      {
+        "noticia": 1,
+        "tela": "Vini Jr é o artilheiro do ano",
+        "editoria": "seleção",
+        "destaque": "11 gols",
+        "imagens": [
+          "brazilian soccer player celebrating",
+          "stadium crowd celebrating goal"
+        ],
+        "imagem_ia": "a football player celebrating a goal with arms wide open in a packed stadium under bright floodlights, dramatic shadows, photorealistic",
+        "contexto": "maior artilheiro da seleção no ano",
+        "modelo": "recorde",
+        "nome": "Vini Jr",
+        "para": "Seleção Brasileira",
+        "imagem_prompt": "brazilian soccer player celebrating",
+        "carimbo": "RECORDE",
+        "de": "",
+        "liga": "",
+        "itens": [],
+        "detalhes": [],
+        "fala": "Segundo a Confederação Brasileira de Futebol, Vini Júnior marcou onze gols pela Seleção Brasileira em dois mil e vinte e seis, tornando-se o maior artilheiro da equipe em um único ano desde os quinze gols de Neymar em dois mil e catorze. O desempenho do atacante destacou sua importância com a Amarelinha. E agora, as novidades da Copa Libertadores.",
+        "capitulo": "Vini Jr. artilheiro da Seleção"
+      },
+      {
+        "noticia": 18,
+        "tela": "HBO Max na Copa Libertadores",
+        "editoria": "copas",
+        "destaque": "41 jogos",
+        "imagens": [
+          "stadium crowd night",
+          "soccer ball on grass"
+        ],
+        "imagem_ia": "A modern football stadium illuminated at night with empty stands, professional sports broadcast setting.",
+        "imagem_prompt": "stadium crowd night",
+        "contexto": "",
+        "modelo": "",
+        "fala": "Na Libertadores, a HBO Max vai transmitir quarenta e uma partidas por temporada a partir de dois mil e vinte e sete. O acordo garante a exibição de confrontos importantes da competição sul-americana até o final do ciclo de direitos. A transferência dos direitos para a HBO Max decorre da fusão entre Warner Bros Discovery e Paramount. Seguindo para o noticiário dos clubes brasileiros.",
+        "capitulo": "HBO Max vai transmitir a Libertadores"
+      },
+      {
+        "noticia": 15,
+        "tela": "Botafogo busca CEO",
+        "editoria": "mercado da bola",
+        "destaque": "Rodrigo Caetano",
+        "imagens": [
+          "soccer board room",
+          "contract signing pen"
+        ],
+        "imagem_ia": "a modern office desk with a contract and a pen ready for signing",
+        "contexto": "encaminhado para o cargo de CEO do futebol",
+        "imagem_prompt": "soccer board room",
+        "modelo": "",
+        "fala": "O Botafogo encaminhou a contratação de Rodrigo Caetano para o cargo de CEO do futebol. O anúncio oficial e a assinatura do contrato devem ocorrer em janeiro de dois mil e vinte e sete. O principal entrave é o vínculo contratual de Caetano com a Confederação Brasileira de Futebol, que vai até o final de dezembro. E no Brasileirão...",
+        "capitulo": "Botafogo encaminha Rodrigo Caetano"
+      },
+      {
+        "noticia": 20,
+        "tela": "Internacional reduz custos na Série B",
+        "editoria": "Brasileirão",
+        "destaque": "R$ 100 mi",
+        "imagens": [
+          "soccer ball on grass pitch",
+          "empty stadium seats view"
+        ],
+        "imagem_ia": "A soccer ball resting on the penalty spot, empty stadium seats in the background, daylight.",
+        "contexto": "impacto nas receitas do clube",
+        "modelo": "titulo",
+        "nome": "Internacional",
+        "para": "Série B",
+        "imagem_prompt": "soccer ball on grass pitch",
+        "carimbo": "CAIU",
+        "de": "",
+        "liga": "",
+        "itens": [],
+        "detalhes": [],
+        "fala": "No Brasileirão, o rebaixamento do Internacional para a Série B provocará uma redução superior a cem milhões de reais nas receitas do clube. O valor exato do impacto e do orçamento varia nos detalhes entre as notícias, e a gestão passará por revisão orçamentária com a posse do novo presidente. E na arbitragem internacional...",
+        "capitulo": "Impacto do rebaixamento do Internacional"
+      },
+      {
+        "noticia": 7,
+        "tela": "Tottenham sem pênalti há 19 meses",
+        "editoria": "futebol internacional",
+        "destaque": "54 partidas",
+        "imagens": [
+          "referee whistle pitch",
+          "stadium floodlights night",
+          "soccer manager sideline"
+        ],
+        "imagem_ia": "a football stadium pitch at night with referee holding a whistle under bright floodlights.",
+        "carimbo": "ARBITRAGEM",
+        "contexto": "sem pênalti a favor na Premier League",
+        "modelo": "arbitragem",
+        "nome": "Tottenham",
+        "para": "Premier League",
+        "imagem_prompt": "referee whistle pitch",
+        "de": "",
+        "liga": "",
+        "itens": [],
+        "detalhes": [],
+        "fala": "O Tottenham está perto de completar dezenove meses sem ter um pênalti a favor na Premier League, totalizando cinquenta e quatro partidas, segundo o técnico Roberto De Zerbi. O técnico Roberto De Zerbi declarou que prefere perder o jogo a ser desonesto, recusando-se a orientar seus jogadores a exagerarem em contatos na área. E no futebol internacional...",
+        "capitulo": "Polêmica com arbitragem na Inglaterra"
+      },
+      {
+        "noticia": 23,
+        "editoria": "resultados",
+        "tela": "Premier League",
+        "destaque": "",
+        "imagens": [],
+        "imagem_prompt": "scoreboard",
+        "imagem_ia": "",
+        "fala": "Agora, os placares que marcaram a semana. Na Premier League: Everton zero, Sunderland dois. Hull City um, Liverpool um. Newcastle United um, Manchester City dois.",
+        "placar": {
+          "competicao": "Premier League",
+          "liga": "eng.1",
+          "dia": "2026-12-27",
+          "jogos": [
+            {
+              "id": "401879197",
+              "liga": "eng.1",
+              "competicao": "Premier League",
+              "inicio": "2026-12-26T15:00:00.000Z",
+              "dia": "2026-12-26",
+              "estado": "post",
+              "situacao": "STATUS_FULL_TIME",
+              "detalhe": "Finalizado",
+              "adiado": false,
+              "final": true,
+              "mandante": "Everton",
+              "visitante": "Sunderland",
+              "gols_mandante": 0,
+              "gols_visitante": 2,
+              "penaltis": null
+            },
+            {
+              "id": "401878733",
+              "liga": "eng.1",
+              "competicao": "Premier League",
+              "inicio": "2026-12-26T17:30:00.000Z",
+              "dia": "2026-12-26",
+              "estado": "post",
+              "situacao": "STATUS_FULL_TIME",
+              "detalhe": "Finalizado",
+              "adiado": false,
+              "final": true,
+              "mandante": "Hull City",
+              "visitante": "Liverpool",
+              "gols_mandante": 1,
+              "gols_visitante": 1,
+              "penaltis": null
+            },
+            {
+              "id": "401878732",
+              "liga": "eng.1",
+              "competicao": "Premier League",
+              "inicio": "2026-12-26T20:00:00.000Z",
+              "dia": "2026-12-26",
+              "estado": "post",
+              "situacao": "STATUS_FULL_TIME",
+              "detalhe": "Finalizado",
+              "adiado": false,
+              "final": true,
+              "mandante": "Newcastle United",
+              "visitante": "Manchester City",
+              "gols_mandante": 1,
+              "gols_visitante": 2,
+              "penaltis": null
+            }
+          ]
+        },
+        "capitulo": "Placares: Premier League"
+      },
+      {
+        "noticia": 24,
+        "editoria": "resultados",
+        "tela": "LaLiga",
+        "destaque": "",
+        "imagens": [],
+        "imagem_prompt": "scoreboard",
+        "imagem_ia": "",
+        "fala": "Na LaLiga: Alavés dois, Elche zero. Deportivo La Coruña zero, Real Madrid três. Athletic Club dois, Real Betis um.",
+        "placar": {
+          "competicao": "LaLiga",
+          "liga": "esp.1",
+          "dia": "2026-12-27",
+          "jogos": [
+            {
+              "id": "401882766",
+              "liga": "esp.1",
+              "competicao": "LaLiga",
+              "inicio": "2026-12-20T17:30:00.000Z",
+              "dia": "2026-12-20",
+              "estado": "post",
+              "situacao": "STATUS_FULL_TIME",
+              "detalhe": "Finalizado",
+              "adiado": false,
+              "final": true,
+              "mandante": "Alavés",
+              "visitante": "Elche",
+              "gols_mandante": 2,
+              "gols_visitante": 0,
+              "penaltis": null
+            },
+            {
+              "id": "401882763",
+              "liga": "esp.1",
+              "competicao": "LaLiga",
+              "inicio": "2026-12-20T20:00:00.000Z",
+              "dia": "2026-12-20",
+              "estado": "post",
+              "situacao": "STATUS_FULL_TIME",
+              "detalhe": "Finalizado",
+              "adiado": false,
+              "final": true,
+              "mandante": "Deportivo La Coruña",
+              "visitante": "Real Madrid",
+              "gols_mandante": 0,
+              "gols_visitante": 3,
+              "penaltis": null
+            },
+            {
+              "id": "401882765",
+              "liga": "esp.1",
+              "competicao": "LaLiga",
+              "inicio": "2026-12-21T20:00:00.000Z",
+              "dia": "2026-12-21",
+              "estado": "post",
+              "situacao": "STATUS_FULL_TIME",
+              "detalhe": "Finalizado",
+              "adiado": false,
+              "final": true,
+              "mandante": "Athletic Club",
+              "visitante": "Real Betis",
+              "gols_mandante": 2,
+              "gols_visitante": 1,
+              "penaltis": null
+            }
+          ]
+        },
+        "capitulo": "Placares: LaLiga"
+      },
+      {
+        "noticia": 25,
+        "editoria": "resultados",
+        "tela": "Italiano",
+        "destaque": "",
+        "imagens": [],
+        "imagem_prompt": "scoreboard",
+        "imagem_ia": "",
+        "fala": "No Italiano: Torino um, Cagliari zero. Genoa zero, Udinese dois. Atalanta dois, Napoli dois.",
+        "placar": {
+          "competicao": "Italiano",
+          "liga": "ita.1",
+          "dia": "2026-12-27",
+          "jogos": [
+            {
+              "id": "401874785",
+              "liga": "ita.1",
+              "competicao": "Italiano",
+              "inicio": "2026-12-20T14:00:00.000Z",
+              "dia": "2026-12-20",
+              "estado": "post",
+              "situacao": "STATUS_FULL_TIME",
+              "detalhe": "Finalizado",
+              "adiado": false,
+              "final": true,
+              "mandante": "Torino",
+              "visitante": "Cagliari",
+              "gols_mandante": 1,
+              "gols_visitante": 0,
+              "penaltis": null
+            },
+            {
+              "id": "401875045",
+              "liga": "ita.1",
+              "competicao": "Italiano",
+              "inicio": "2026-12-20T17:00:00.000Z",
+              "dia": "2026-12-20",
+              "estado": "post",
+              "situacao": "STATUS_FULL_TIME",
+              "detalhe": "Finalizado",
+              "adiado": false,
+              "final": true,
+              "mandante": "Genoa",
+              "visitante": "Udinese",
+              "gols_mandante": 0,
+              "gols_visitante": 2,
+              "penaltis": null
+            },
+            {
+              "id": "401874777",
+              "liga": "ita.1",
+              "competicao": "Italiano",
+              "inicio": "2026-12-20T19:45:00.000Z",
+              "dia": "2026-12-20",
+              "estado": "post",
+              "situacao": "STATUS_FULL_TIME",
+              "detalhe": "Finalizado",
+              "adiado": false,
+              "final": true,
+              "mandante": "Atalanta",
+              "visitante": "Napoli",
+              "gols_mandante": 2,
+              "gols_visitante": 2,
+              "penaltis": null
+            }
+          ]
+        },
+        "capitulo": "Placares: Italiano"
+      }
+    ],
+    "fechamento_fala": "Esse foi o resumo da semana. Todo dia tem giro da bola no VARzeiro, e no domingo tem resumo. Se inscreve no canal e conta nos comentários: qual foi o assunto mais importante da semana?",
+    "fechamento_tela": "Inscreva-se no *VARzeiro*",
+    "serie": "Resumo da semana",
+    "titulo": "Resumo da semana: Palmeiras campeão e Neymar no Santos | VARzeiro",
+    "capa_texto": "Palmeiras campeão",
+    "descricao": "Veja tudo o que aconteceu de mais importante no futebol nesta semana. O título do Palmeiras, a renovação de Neymar, as novidades do Corinthians e o mercado da bola.",
+    "pergunta": "Qual foi o assunto mais importante da semana? 👇",
+    "hashtags": [
+      "futebol",
+      "resumodasemana",
+      "palmeiras",
+      "futebolbrasileiro"
+    ]
+  },
+  "duracao_estimada": 237,
+  "alertas": [
+    "Na dúvida, fica de fora: capítulo(s) da notícia 2, 3, 4, 5, 9 cortado(s) pelo revisor"
+  ],
+  "giros": [
+    "V261221-2",
+    "V261223-1",
+    "V261224-1",
+    "V261225-2",
+    "V261226-1",
+    "V261227-2"
+  ],
+  "historico": [
+    {
+      "ts": "2026-12-27T17:57:10.070Z",
+      "acao": "roteiro escrito"
+    },
+    {
+      "ts": "2026-12-27T18:13:20.850Z",
+      "acao": "para subir à mão (faltam os segredos do YouTube (docs/youtube-automatico.md))"
+    }
+  ],
+  "estilo": "camadas",
+  "video": {
+    "produzido_em": "2026-12-27T18:13:20.850Z",
+    "duracao": 222.6,
+    "minutos_producao": 15.7,
+    "voz": "Gemini (Puck)",
+    "trilha": {
+      "arquivo": "propria-pulso.mp3",
+      "id": "propria-pulso",
+      "titulo": "Pulso — eletrônico, baixo pulsando, bumbo reto (110 bpm)",
+      "autor": "Robô Jararaca (ferramentas/compor.py)",
+      "licenca": "própria",
+      "fonte": "composta por código, sem amostras de terceiros; copiada do Jararaca (mesmo dono)",
+      "adicionada_em": "2026-11-24T00:00:00.000Z"
+    },
+    "capitulos": [
+      {
+        "inicio": 0,
+        "titulo": "Palmeiras campeão da Copa do Brasil"
+      },
+      {
+        "inicio": 46.089,
+        "titulo": "Corinthians livre de punições na Fifa"
+      },
+      {
+        "inicio": 68.19999999999999,
+        "titulo": "Vini Jr. artilheiro da Seleção"
+      },
+      {
+        "inicio": 89.77099999999997,
+        "titulo": "HBO Max vai transmitir a Libertadores"
+      },
+      {
+        "inicio": 112.949,
+        "titulo": "Botafogo encaminha Rodrigo Caetano"
+      },
+      {
+        "inicio": 132.04,
+        "titulo": "Impacto do rebaixamento do Internacional"
+      },
+      {
+        "inicio": 153.938,
+        "titulo": "Polêmica com arbitragem na Inglaterra"
+      },
+      {
+        "inicio": 178.55900000000003,
+        "titulo": "Placares: Premier League"
+      },
+      {
+        "inicio": 191.44000000000003,
+        "titulo": "Placares: LaLiga e Placares: Italiano"
+      }
+    ],
+    "montagem": "animada",
+    "problemas": [],
+    "creditos": [
+      "Pixabay / ahrr_791 (imagem adaptada)",
+      "shawnzrossi / CC BY 2.0 (imagem adaptada)",
+      "david.torcivia / CC BY 2.0 (imagem adaptada)",
+      "Julie, Dave & Family / CC BY-SA 2.0 (imagem adaptada)",
+      "s.yume / CC BY 2.0 (imagem adaptada)",
+      "Pixabay / Vimeo-Free-Videos (imagem adaptada)",
+      "chrismear / CC BY 2.0 (imagem adaptada)",
+      "joebeone / CC BY 2.0 (imagem adaptada)"
+    ]
+  },
+  "descricao_youtube": "Veja tudo o que aconteceu de mais importante no futebol nesta semana. O título do Palmeiras, a renovação de Neymar, as novidades do Corinthians e o mercado da bola.\n\nCapítulos:\n0:00 Palmeiras campeão da Copa do Brasil\n0:46 Corinthians livre de punições na Fifa\n1:08 Vini Jr. artilheiro da Seleção\n1:29 HBO Max vai transmitir a Libertadores\n1:52 Botafogo encaminha Rodrigo Caetano\n2:12 Impacto do rebaixamento do Internacional\n2:33 Polêmica com arbitragem na Inglaterra\n2:58 Placares: Premier League\n3:11 Placares: LaLiga e Placares: Italiano\n\nFontes (cada notícia foi checada em 2 veículos ou fonte oficial):\n• cbf.com.br: https://www.cbf.com.br/selecao-brasileira/noticias/noticias/selecao-masculina/vinicius-jr-e-o-maior-artilheiro-da-selecao-em-um-ano-desde-neymar-em-2014\n• ge: https://ge.globo.com/futebol/futebol-internacional/noticia/2026/12/23/com-seca-de-penaltis-a-favor-na-premier-league-de-zerbi-desabafa-prefiro-perder-a-ser-desonesto.ghtml\n• Poder360: https://poder360.com.br/poder-sportsmkt/hbo-max-exibira-41-jogos-da-libertadores-por-temporada-ate-2030\n• Terra: https://www.terra.com.br/esportes/futebol/libertadores/libertadores-tera-nova-casa-no-streaming-no-brasil-a-partir-de-2027,3d8d084c2812fd0bede92b4822e66b5477dwuiru.html\n\nPlacares: ESPN (dados públicos), cartões só com texto, sem escudos. Vídeo narrado por IA. Imagens ilustrativas, sem ligação com os clubes.\n\nQual foi o assunto mais importante da semana? 👇\n\n#futebol #resumodasemana #palmeiras #futebolbrasileiro #varzeiro",
+  "cortes": [
+    {
+      "titulo": "Palmeiras campeão da Copa do Brasil",
+      "duracao": 39.3
+    },
+    {
+      "titulo": "HBO Max vai transmitir a Libertadores",
+      "duracao": 23.2
+    }
+  ]
+}
