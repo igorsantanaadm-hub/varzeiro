@@ -42,7 +42,7 @@ Secrets and variables → Actions → New repository secret** (nome exatamente c
 - Na primeira publicação, confira no app se apareceu o rótulo de IA da Meta; se não, marque à mão.
 
 ## Dia a dia
-- **7h20**: placar de ontem (resultados da ESPN) para 8h, se houve jogo. **10h37**: o giro das notícias para 12h30. **23h20**: fechamento da noite para 23h50, se houve jogo.
+- **10h37**: o giro das notícias (com os placares de ontem) para 12h30. **16h43**: a tática para 19h (temas em `tatica_temas.yml`; `/voto B` diz quem ganhou a votação).
 - O editor automático aprova, produz e agenda sozinho. Você recebe as decisões e os avisos de ERRO (desde 07/12/2026 não chega mais "🚀 no ar", "📊 Uso", resumo noturno nem relatório de segunda).
 - Se algo travar, o aviso chega no Telegram com o nome do passo; as repescagens (7h47, 11h17, 11h47, 23h29) tentam de novo.
 - **21h37**: o robô confere o token da Meta e só avisa se ele estiver vencendo ou inválido.

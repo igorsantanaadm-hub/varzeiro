@@ -252,3 +252,9 @@
 - ESPN testada: escalação e formação completas nos jogos atuais; nos antigos varia (2010 sem jogadores; antes de 2011, sem formação).
 - Falta: a IA escolher o tema e escrever o roteiro sozinha, a checagem de 2 fontes, e trocar a grade (`config.yml`, `pautas.yml` e a recepção da Cloudflare).
 - Ajuste do Igor: a votação do fim oferece o mesmo tipo de vídeo. Time em alta → outros times em alta (Flamengo, Arsenal, PSG); histórico → outros históricos (Brasil 82, Santos 62, Milan 89); duelos só no duelo.
+
+## 27/12/2026 — nova grade ligada: notícias 12h30 e tática 19h
+- `config.yml` com 2 edições (saem placar 8h e fechamento 23h50; o código fica); `placar_de_ontem: true` no giro; crons e largadas novos. **Precisa rodar "Instalar a recepção (Cloudflare)" depois do merge.**
+- `robo/tatica.js`: o código escolhe tema, cenas e desenhos; a IA lê as matérias e escreve. Fato sem 2 veículos não vira cena. Time sem ficha usa boneco padrão; escalação sem número confirmado sai sem número.
+- Votos: a Meta não nos deixa ler comentários (falta permissão), então o Igor manda `/voto B`. Sem voto, vai a 1ª opção. A fala agora diz "o mais votado ganha vídeo".
+- A reserva cobre também as 19h. "Teste do Telegram" ganhou a opção de fazer um vídeo de tática sem publicar.
