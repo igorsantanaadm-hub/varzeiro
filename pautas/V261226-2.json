@@ -1,7 +1,7 @@
 {
   "id": "V261226-2",
   "criada_em": "2026-12-27T02:20:19.586Z",
-  "status": "aprovada",
+  "status": "video_aprovado",
   "categoria": "placar",
   "edicao": {
     "nome": "fechamento",
@@ -399,6 +399,18 @@
     {
       "ts": "2026-12-27T02:20:46.540Z",
       "acao": "aprovada pelo agente revisor"
+    },
+    {
+      "ts": "2026-12-27T02:26:30.657Z",
+      "acao": "vídeo produzido"
+    },
+    {
+      "ts": "2026-12-27T02:26:30.660Z",
+      "acao": "vídeo aprovado"
+    },
+    {
+      "ts": "2026-12-27T02:26:30.662Z",
+      "acao": "vídeo aprovado pelo agente revisor"
     }
   ],
   "revisor": {
@@ -420,8 +432,39 @@
   },
   "telegram_msg": 270,
   "mensagens": [
-    270
+    270,
+    272
   ],
   "aprovada_em": "2026-12-27T02:20:46.540Z",
-  "producao_pedida": "2026-12-27T02:20:46.540Z"
+  "producao_pedida": "2026-12-27T02:20:46.540Z",
+  "estilo": "natural",
+  "video": {
+    "produzido_em": "2026-12-27T02:26:30.657Z",
+    "duracao": 31.375,
+    "tamanho_mb": 4.2,
+    "file_id": "BAACAgEAAxkDAAIBEGswd1bIw4Qg0D73rCAOCXJJ3_CLAALnCgACfP6BRTUHcgIFfSHLPQQ",
+    "telegram_msg": 272,
+    "prompts": [],
+    "minutos_producao": 1,
+    "voz": "Gemini (Puck)",
+    "trilha": {
+      "arquivo": "propria-documentario.mp3",
+      "id": "propria-documentario",
+      "titulo": "Documentário — piano de feltro e cordas, sem bateria forte (80 bpm)",
+      "autor": "Robô Jararaca (ferramentas/compor.py)",
+      "licenca": "própria",
+      "fonte": "composta por código, sem amostras de terceiros; copiada do Jararaca (mesmo dono)",
+      "adicionada_em": "2026-11-24T00:00:00.000Z"
+    },
+    "problemas": [],
+    "avisos_fabrica": [],
+    "consertos_fabrica": [],
+    "versao": 1,
+    "imagens": [
+      []
+    ],
+    "creditos": [],
+    "aprovado_em": "2026-12-27T02:26:30.660Z"
+  },
+  "revisor_agendar": "2026-12-27T02:26:30.662Z"
 }
