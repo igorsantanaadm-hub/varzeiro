@@ -275,7 +275,7 @@ async function produzir(pauta, pasta, opcoes = {}) {
   // "todo dia às 12h30": o horário do giro (as edições de placar não entram nesta frase)
   const rotuloFechamento = ag.edicoes(cfg).filter(e => e.tipo === 'giro').map(e => 'às ' + e.texto.replace(':', 'h')).join(' e ');
   // cartão de placar: a competição e os jogos (a abertura mostra o jogo de destaque); os placares vêm da pauta (dados da ESPN)
-  const pl = pauta.placar || null;
+  const pl = pauta.placar || pauta.placar_ontem || null;   // placar_ontem: a cena rápida dentro do giro (27/12/2026)
   const subtitulo = !pl ? '' : semana ? 'Resultados da semana'
     : (pauta.edicao && pauta.edicao.tipo === 'fechamento' ? 'Jogos encerrados · ' : 'Resultados · ') + pl.dia.slice(8, 10) + '/' + pl.dia.slice(5, 7);
   const fonteDoPlacar = pl && pl.fonte === 'noticias' ? 'manchetes de 2 veículos' : 'ESPN';
@@ -290,7 +290,7 @@ async function produzir(pauta, pasta, opcoes = {}) {
   // dados de cada tela (os mesmos nos dois caminhos: animado e parado). A abertura segue a 1ª notícia (foto ou cartão).
   // Na edição de placar a tela final diz de onde vêm os resultados ("Fonte: ESPN"), não "checados em 2 veículos".
   // (no resumo da semana a tela final é a do giro: as notícias são checadas, os placares são só um capítulo)
-  const fonteFinal = pl && !semana ? 'Fonte: ' + fonteDoPlacar : '';
+  const fonteFinal = pauta.placar && !semana ? 'Fonte: ' + fonteDoPlacar : '';
   const dadosDe = s => {
     const cena = s.tipo === 'cena' ? k.cenas[s.cena] : null;
     const base = cena || (s.tipo === 'gancho' ? principal : null);

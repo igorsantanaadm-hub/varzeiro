@@ -486,6 +486,7 @@ function legendaRede(pauta, rede) {
   const fontes = fontesDoGiro(pauta);
   if (rede === 'youtube') { linhas.push('Fontes:'); for (const f of fontes) linhas.push('• ' + nomeVeiculo(f.dominio) + ' — ' + f.url); }
   else linhas.push('Fontes: ' + [...new Set(fontes.map(f => nomeVeiculo(f.dominio)))].join(', '));
+  if (pauta.placar_ontem) linhas.push('Placares: ESPN');
   // crédito das imagens com licença (07/12/2026, do Giro 60: CC BY e as agências públicas pedem autor e licença)
   const creditos = ((pauta.video && pauta.video.creditos) || []).filter(Boolean).slice(0, 8);
   if (creditos.length) linhas.push('Imagens: ' + creditos.join(' · '));

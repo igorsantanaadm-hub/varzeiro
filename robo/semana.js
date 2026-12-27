@@ -88,7 +88,7 @@ function noticiasDaSemana(giros) {
 function jogosDaSemana(pautas, agora = new Date(), dias = 7, porLiga = 3) {
   const vistos = new Map();
   for (const p of pautas || []) {
-    if (!p || !p.placar || !dentro(p, agora, dias + 1)) continue;
+    if (!p || !(p.placar || p.placar_ontem) || !dentro(p, agora, dias + 1)) continue;
     for (const cena of (p.roteiro && p.roteiro.cenas) || []) {
       for (const j of (cena.placar && cena.placar.jogos) || []) {
         if (j && j.id && j.final !== false && j.estado !== 'pre' && Number.isFinite(j.gols_mandante)) vistos.set(j.id, j);

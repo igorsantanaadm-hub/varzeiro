@@ -337,6 +337,7 @@ async function refazerRoteiro(cfg, pauta, instrucao) {
   pauta.versao = (pauta.versao || 1) + 1;
   pauta.duracao_estimada = r.estimarDuracao(novo);
   pauta.alertas = r.travas(novo, pauta.noticias, cfg).concat(await revisar(cfg, novo, pauta.noticias));
+  if (pauta.placar_ontem) require('./placar').porPlacares(pauta, cfg);   // o roteiro novo não traz os placares: o código põe de volta
   (pauta.historico = pauta.historico || []).push({ ts: new Date().toISOString(), acao: 'ajuste: ' + instrucao.slice(0, 120) });
   return pauta;
 }
@@ -580,6 +581,15 @@ async function principal() {
       await c.telegram('🗑 ' + id + ' — ' + rv.textoDecisao(decisao, modoRev) + '\n' +
         (buscou ? '🔁 Buscando outro giro para a edição da ' + edicao.nome + ' agora.' : '🔁 O robô busca outro giro na próxima repescagem.'));
       return;
+    }
+
+    // 6c. placares de ontem no fim do giro (27/12/2026; config.yml → edicoes → placar_de_ontem). Escritos pelo código, depois do editor.
+    if ((ag.edicoes(cfg).find(e => e.nome === edicao.nome) || {}).placar_de_ontem) {
+      passo = 'placares de ontem';
+      const pl = require('./placar');
+      try { pauta.placar_ontem = await pl.ontemParaOGiro(cfg, edicao); pl.porPlacares(pauta, cfg); }
+      catch (e) { c.log('placares de ontem ficaram de fora: ' + e.message); }
+      c.salvarJson(path.join(c.ARQ.pautas, id + '.json'), pauta);
     }
 
     // 7 e 8. Telegram e, aprovada pelo revisor, o mesmo caminho do ✅ Aprovar (já chama a produção do vídeo)

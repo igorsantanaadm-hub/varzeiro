@@ -244,3 +244,10 @@
 - Autorizado por ele só aqui: nomes reais e uniformes reais (sem escudo nem marca). Câmera que aproxima, bonecos com cabelo e barba de cada um, "antes e depois" e votação A/B/C do próximo vídeo.
 - Um canal, dois idiomas: a imagem é uma só, sem texto em português ou inglês, e as duas narrações duram o mesmo. A faixa em inglês sobe à mão no YouTube Studio (a API não aceita).
 - Fontes do jeito de jogar em `confronto/times.json`. Não publica nada; voz Kokoro (zero cota). `ferramentas/voz.py` ganhou o campo `idioma` (padrão pt-br).
+
+## 27/12/2026 — testes dos modelos da nova grade (1 post de notícia + 1 de tática por dia)
+- Decisão do Igor: notícia às 12h30, já com os placares de ontem rapidinho; o 2º post é tática (duelo, time histórico ou time em alta), em português com legenda e pronto para o inglês. **Ainda não ligado**: os horários do `config.yml` não mudaram.
+- Giro: `placar.js → porPlacares` põe 1 cena no fim (até 7 jogos na tela, 3 na voz), escrita pelo código. Liga com `placar_de_ontem: true` na edição do `config.yml` (hoje desligado). ESPN fora do ar: o giro sai sem ela.
+- Tática: `confronto/movimentos.js` tem 11 movimentos prontos em 7 formações (os lugares seguem a ordem da ESPN), legenda na tela e 2 vídeos novos: `holanda-74` e `barcelona-hoje`. +2 testes (152).
+- ESPN testada: escalação e formação completas nos jogos atuais; nos antigos varia (2010 sem jogadores; antes de 2011, sem formação).
+- Falta: a IA escolher o tema e escrever o roteiro sozinha, a checagem de 2 fontes, e trocar a grade (`config.yml`, `pautas.yml` e a recepção da Cloudflare).

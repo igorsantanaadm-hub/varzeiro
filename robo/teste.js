@@ -2312,12 +2312,13 @@ function testeMelhorias() {
 // 27/12/2026: pilotos de tática (pasta confronto/)
 t('confronto: 11 de cada lado sem ninguém tapado, destaques existem, falas nos dois idiomas sem placar e votação no fim', () => {
   const { VIDEOS } = require('../confronto/duelo'), T = require('../confronto/times.json');
-  const camisas = { A: Object.keys(T.brasil70.jogadores), B: Object.keys(T.barcelona11.jogadores) };
+  const { ELENCO } = require('../confronto/duelo');
   for (const [nome, blocos] of Object.entries(VIDEOS)) {
+    const [ta, tb] = ELENCO[nome], camisas = { A: Object.keys(T[ta].jogadores), B: tb ? Object.keys(T[tb].jogadores) : [] };
     assert.strictEqual(blocos[blocos.length - 1].tipo, 'voto', nome + ': o público escolhe o próximo');
     for (const [i, b] of blocos.entries()) {
       const onde = nome + ' bloco ' + i; assert.ok(b.pt && b.en, onde + ' sem fala');
-      assert.ok(!/\d+ ?[ax] ?\d+|vence|ganha|\bwins?\b/i.test(b.pt + ' ' + b.en), onde + ': não prevê placar nem vencedor');
+      if (tb) assert.ok(!/\d+ ?[ax] ?\d+|vence|ganha|\bwins?\b/i.test(b.pt + ' ' + b.en), onde + ': duelo não prevê placar nem vencedor');
       for (const q of b.quadros || (b.estado ? [b] : [])) {
         for (const e of [q.estado, q.antes].filter(Boolean)) {
           for (const l in e) assert.deepStrictEqual(Object.keys(e[l]).sort(), camisas[l].slice().sort(), onde);
@@ -2328,6 +2329,32 @@ t('confronto: 11 de cada lado sem ninguém tapado, destaques existem, falas nos 
       }
     }
   }
+});
+
+t('tática: todo movimento funciona em toda formação (11 em campo, ninguém em cima de ninguém, dentro do campo)', () => {
+  const m = require('../confronto/movimentos'), lugares = Object.fromEntries(Array.from({ length: 11 }, (_, i) => [i + 1, i + 1]));
+  for (const formacao of Object.keys(m.BASES)) {
+    const time = { formacao, lugares };
+    assert.deepStrictEqual(m.linhasDe(time).map(l => l.length), formacao.split('-').map(Number), formacao + ': linhas');
+    for (const movimento of Object.keys(m.MOVIMENTOS)) for (const lado of ['dir', 'esq']) {
+      const b = m.montarBloco(time, { movimento, lado, pt: 'x', en: 'x' }), pos = Object.entries(b.estado.A), onde = [formacao, movimento, lado].join(' ');
+      assert.strictEqual(pos.length, 11, onde);
+      for (const [n, [x, y]] of pos) assert.ok(x >= 4 && x <= 96 && y >= 4 && y <= 92, onde + ': ' + n + ' fora do campo');
+      for (const [i, [n, a]] of pos.entries()) for (const [k, z] of pos.slice(i + 1)) assert.ok(Math.abs(a[0] - z[0]) >= 6 || Math.abs(a[1] - z[1]) >= 6, onde + ': ' + n + ' em cima de ' + k);
+    }
+  }
+  assert.throws(() => m.montarBloco({ formacao: '4-3-3', lugares }, { movimento: 'inventado' }), /não existe/);
+});
+t('giro: placares de ontem entram no fim, sem duplicar, com os números certos, e a voz lê no máximo 3', () => {
+  const pl = require('./placar'), jogo = (id, liga, m, gm, gv, v) => ({ id, liga, competicao: liga === 'bra.1' ? 'Brasileirão' : 'Premier League', inicio: '2026-12-26T1' + id + ':00:00Z', mandante: m, visitante: v, gols_mandante: gm, gols_visitante: gv, penaltis: null });
+  const ligas = [{ codigo: 'bra.1', nome: 'Brasileirão' }, { codigo: 'eng.1', nome: 'Premier League' }];
+  const jogos = [jogo('1', 'eng.1', 'Arsenal', 3, 2, 'Fulham'), jogo('2', 'bra.1', 'Santos', 1, 0, 'Bahia'), jogo('3', 'eng.1', 'Everton', 0, 0, 'Leeds'), jogo('4', 'eng.1', 'Chelsea', 1, 1, 'Brentford')];
+  const p = { noticias: [{ n: 1 }, { n: 2 }], placar_ontem: { dia: '2026-12-26', fonte: 'espn', jogos }, roteiro: { gancho_fala: 'a', fechamento_fala: 'b', cenas: [{ noticia: 2, fala: 'x', tela: 'x' }] } };
+  pl.porPlacares(p, { duracao_max_seg: 75, placar: { ligas } }); pl.porPlacares(p, { duracao_max_seg: 75, placar: { ligas } });
+  assert.strictEqual(p.roteiro.cenas.length, 2); const cena = p.roteiro.cenas[1];
+  assert.strictEqual(cena.noticia, 3); assert.strictEqual(cena.placar.jogos.length, 4); assert.strictEqual(p.limites.duracao_max_seg, 95);
+  assert.match(cena.fala, /No Brasileirão: Santos um, Bahia zero\. Na Premier League: Arsenal três, Fulham dois\. Chelsea um, Brentford um\. O outro placar está na tela\./);
+  assert.strictEqual(pl.porPlacares({ placar_ontem: null, roteiro: { cenas: [] } }).roteiro.cenas.length, 0);
 });
 
 // 22/12/2026: vídeo pronto e aprovado não se perde porque o Telegram caiu

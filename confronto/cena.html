@@ -24,7 +24,7 @@ function numero(n, cx, y, cor, e = 1) { const s = String(n), w = s.length * 4 - 
 // boneco: x,y = pés; e = escala; o.passo = tempo da corrida; o.uni/o.vis = uniforme e visual (sem eles, usa os do jogador)
 function boneco(l, n, x, y, e = 1, o = {}) {
   const T = D.times[l] || {}, J = (T.jogadores || {})[n] || {}, U = o.uni || T.uniforme, [ip, cab, corCab, barba, alt] = o.vis || J.visual || [1, 'curto', '#2A1B16'];
-  const pele = PELE[ip], gol = !o.uni && n === 1, cam = gol ? '#3FBF9B' : U.camisa, cal = gol ? '#1C5E50' : U.calcao, h = alt || 0;
+  const pele = PELE[ip], gol = !o.uni && n === (T.goleiro || 1), cam = gol ? '#3FBF9B' : U.camisa, cal = gol ? '#1C5E50' : U.calcao, h = alt || 0;
   const pe = o.passo ? (Math.floor(o.passo * 9 + n) % 2 ? 1 : -1) : 0, s = (pe ? -1 : 0) - Math.max(0, h), b = (a, c, w, k, cor) => { g.fillStyle = cor; g.fillRect(a, c, w, k); };
   g.save(); g.translate(x, y); g.scale(e, e * (h < 0 ? .94 : 1)); if (o.vira) g.scale(-1, 1);
   g.globalAlpha *= .35; b(-6, -1, 12, 3, '#000'); g.globalAlpha /= .35;
@@ -52,6 +52,7 @@ function seta(x1, y1, x2, y2, k, cor) {        // risco de giz tracejado, que se
 
 // ---------------------------------------------------------------- o quadro tático
 const C = { x: 24, y: 70, w: 222, h: 316 }, TELA_CHEIA = { x: 12, y: 60, w: 246, h: 336 };
+const comLeg = () => !!(D.legendas && D.legendas.length), telaDoCampo = () => (comLeg() ? { ...TELA_CHEIA, h: 284 } : TELA_CHEIA);   // com legenda na tela, o campo encolhe para ela caber embaixo
 function fundo(t) { q(0, 0, L, A, '#0E2B28'); for (let i = 0; i < 60; i++) { const y = (ac(i) * A + t * (4 + ac(i + 9) * 6)) % A; g.globalAlpha = .25; q(ac(i + 40) * L, A - y, 2, 2, GIZ); } g.globalAlpha = 1; }
 function quadro() {
   q(C.x - 9, C.y - 9, C.w + 18, C.h + 18, '#3B2417'); q(C.x - 8, C.y - 8, C.w + 16, C.h + 16, '#A8693A'); q(C.x - 8, C.y - 8, C.w + 16, 2, '#C98A55'); q(C.x - 4, C.y - 4, C.w + 8, C.h + 8, '#3B2417');
@@ -72,13 +73,13 @@ function onde(b, t, d) {   // cada um sai de onde estava no bloco anterior e vai
 function etiqueta(s, x, y, tam, cor, fundoCor = TINTA) { g.font = `${tam * 1.32}px Pixel`; const w = g.measureText(s).width + tam * .7; g.fillStyle = fundoCor; g.fillRect(x - w / 2, y - tam * .62, w, tam * 1.24); texto(s, x, y + tam * .04, tam, cor, { contorno: 0 }); }
 // desenha o quadro dentro da janela r, visto pela câmera cam = [x, y, aproximação]
 function janela(b, t, d, r, cam, simples) {
-  const z = cam[2] * r.w / 246, vw = r.w / z, vh = r.h / z; let [cx, cy] = pos(cam); const mx = C.x + C.w / 2, my = C.y + C.h / 2, fx = Math.max(0, 123 - vw / 2), fy = Math.max(0, 168 - vh / 2); cx = lim(cx, mx - fx, mx + fx); cy = lim(cy, my - fy, my + fy);
+  const z = cam[2] * r.w / 246 * (comLeg() && !simples ? 284 / 336 : 1), vw = r.w / z, vh = r.h / z; let [cx, cy] = pos(cam); const mx = C.x + C.w / 2, my = C.y + C.h / 2, fx = Math.max(0, 123 - vw / 2), fy = Math.max(0, 168 - vh / 2); cx = lim(cx, mx - fx, mx + fx); cy = lim(cy, my - fy, my + fy);
   g.save(); g.beginPath(); g.rect(r.x, r.y, r.w, r.h); g.clip(); g.translate(r.x + r.w / 2, r.y + r.h / 2); g.scale(z, z); g.translate(-cx, -cy);
   quadro(); const J = onde(b, simples ? 99 : t, d), ap = simples ? 1 : suave(p(.6, 1.1, t)), pisca = .5 + .5 * Math.sin(t * 6), cor = corDe(b.dono);
   if (b.zona) { const [x, y, w, h] = b.zona, [x1, y0] = pos([x, y + h]), [x2, y2] = pos([x + w, y]), y1 = y0 - 10, c = b.alerta ? RUIM : b.bom ? VERDE : cor; g.globalAlpha = ap * (.22 + .13 * pisca); q(x1, y1, x2 - x1, y2 - y1, c); g.globalAlpha = ap;
     for (let i = 0; i < x2 - x1 - 3; i += 7) { q(x1 + i, y1, 4, 2, c); q(x1 + i, y2, 4, 2, c); } for (let i = 0; i < y2 - y1 - 3; i += 7) { q(x1, y1 + i, 2, 4, c); q(x2 - 2, y1 + i, 2, 4, c); } g.globalAlpha = 1; }
   const traco = (lista, w) => { g.strokeStyle = cor; g.lineWidth = w; g.beginPath(); lista.forEach((f, i) => g[i ? 'lineTo' : 'moveTo'](J[f].x, J[f].y - 9)); g.stroke(); };
-  if (b.linhas) { g.globalAlpha = .8 * ap; (b.dono === 'A' ? [['A16', 'A3', 'A2', 'A4'], ['A11', 'A8', 'A5'], ['A10', 'A9', 'A7']] : [['B22', 'B3', 'B14', 'B2'], ['B8', 'B16', 'B6'], ['B7', 'B10', 'B17']]).forEach(f => traco(f, 2.5)); g.globalAlpha = 1; }
+  if (b.linhas) { g.globalAlpha = .8 * ap; (D.times[b.dono].linhas || (b.dono === 'A' ? [['A16', 'A3', 'A2', 'A4'], ['A11', 'A8', 'A5'], ['A10', 'A9', 'A7']] : [['B22', 'B3', 'B14', 'B2'], ['B8', 'B16', 'B6'], ['B7', 'B10', 'B17']])).forEach(f => traco(f, 2.5)); g.globalAlpha = 1; }
   if (b.ligar) { g.globalAlpha = ap; traco(b.ligar, 3.5); g.globalAlpha = 1; }
   if (!simples) for (const f of b.corre || []) seta(J[f].de[0], J[f].de[1] - 4, J[f].x, J[f].y - 4, .999, '#FFE27A');
   if (b.seta) seta(J[b.seta[0]].x + (pos(b.seta[1])[0] > J[b.seta[0]].x ? 9 : -9), J[b.seta[0]].y - 6, ...pos(b.seta[1]), p(d * .55, d * .75, t), RUIM);
@@ -99,25 +100,37 @@ function visto(bom, x, y, k) { g.save(); g.translate(x, y); g.scale(k, k); q(-15
 const CENAS = {
   capa(t, d, b) {                                             // já nasce montada: o 1º quadro é a capa nas redes
     const [[l1, n1], [l2, n2]] = b.capa, U1 = D.times[l1].uniforme, U2 = D.times[l2].uniforme;
-    const faixa = (l, U) => { for (let i = -2; i < 16; i++) q(i * 30 + (t * 12) % 60, 0, 30, A, i % 2 ? (U.listra || '#E9B800') : (U.listra ? U.camisa : '#F7CB12')); };
+    const faixa = (l, U) => { for (let i = -2; i < 16; i++) q(i * 30 + (t * 12) % 60, 0, 30, A, i % 2 ? (U.listra || U.camisa) : U.camisa); if (!U.listra) for (let i = -2; i < 16; i += 2) { g.globalAlpha = .12; q(i * 30 + (t * 12) % 60, 0, 30, A, '#000'); g.globalAlpha = 1; }; };
     faixa(l1, U1); g.save(); g.beginPath(); g.moveTo(L, 150); g.lineTo(L, A); g.lineTo(0, A); g.lineTo(0, 330); g.fill(); g.clip(); faixa(l2, U2); g.restore();
     g.strokeStyle = '#fff'; g.lineWidth = 7; g.beginPath(); g.moveTo(-5, 332); g.lineTo(L + 5, 148); g.stroke();
     g.globalAlpha = .28; q(0, 0, L, A, '#06101E'); g.globalAlpha = 1;
     const v = Math.abs(Math.sin(t * 5)) * 3, z = 1 + p(0, d, t) * .05; boneco(l1, n1, 78, 218 - v, 6.8 * z); boneco(l2, n2, 194, 384 - 3 + v, 6.8 * z, { vira: true });
-    texto(D.times[l1].nome.toUpperCase(), 135, 38, 35, '#fff', { max: 240 }); texto(D.times[l2].nome.toUpperCase(), 135, 410, 35, '#fff', { max: 240 });
+    texto(D.times[l1].nome.toUpperCase(), 135, 38, 35, '#fff', { max: 240 }); texto(b.rotulo ? b.rotulo[D.idioma || 'pt'] : D.times[l2].nome.toUpperCase(), 135, comLeg() ? 428 : 410, 35, b.rotulo ? '#FFE27A' : '#fff', { max: 240 });
     if (b.pergunta) { texto('?', 205, 142, 105 + Math.sin(t * 6) * 5, '#FFE27A', { giro: .1 }); etiqueta(D.times[l1].jogadores[n1].nome.toUpperCase(), 78, 232, 19, '#fff'); }
-    else texto('+', 135, 240, 60 + Math.sin(t * 6) * 4, '#FFE27A');
+    else if (!b.rotulo) texto('+', 135, 240, 60 + Math.sin(t * 6) * 4, '#FFE27A');
   },
-  quadro(t, d, b) { fundo(t); const k = suave(p(0, 1.2, t)), a = b.camAntes; janela(b, t, d, TELA_CHEIA, b.cam.map((v, i) => mix(a[i], v, k))); cabeca(t, b); },
-  compara(t, d, b) { fundo(t); b.quadros.forEach((c, i) => { const y = 26 + i * 190, k = suave(p(i * d * .4, i * d * .4 + .35, t + (i ? 0 : .35))); if (k <= 0) return; g.save(); g.translate((1 - k) * (i ? L : -L), 0);
-      q(10, y - 2, 250, 184, c.alerta ? RUIM : c.bom ? VERDE : TINTA); janela(c, t, d, { x: 13, y: y + 1, w: 244, h: 178 }, c.cam, true);
+  quadro(t, d, b) { fundo(t); const k = suave(p(0, 1.2, t)), a = b.camAntes; janela(b, t, d, telaDoCampo(), b.cam.map((v, i) => mix(a[i], v, k))); cabeca(t, b); },
+  compara(t, d, b) { fundo(t); b.quadros.forEach((c, i) => { const alt = comLeg() ? 160 : 190, y = 26 + i * alt, k = suave(p(i * d * .4, i * d * .4 + .35, t + (i ? 0 : .35))); if (k <= 0) return; g.save(); g.translate((1 - k) * (i ? L : -L), 0);
+      q(10, y - 2, 250, alt - 6, c.alerta ? RUIM : c.bom ? VERDE : TINTA); janela(c, t, d, { x: 13, y: y + 1, w: 244, h: alt - 12 }, c.cam, true);
       if (b.quadros.some(x => x.alerta)) visto(!!c.bom, 240, y + 18, Math.max(.01, mola(p(i * d * .4 + .3, i * d * .4 + .8, t)))); else etiqueta(D.times[c.dono].nome.toUpperCase(), 64, y + 13, 13, corDe(c.dono)); g.restore(); }); },
+  numeros(t, d, b) { fundo(t); const T = D.times[b.dono], U = T.uniforme; for (let i = 0; i < 9; i++) q(i * 30, 0, 30, 58, i % 2 ? (U.listra || U.detalhe) : U.camisa); q(0, 58, L, 3, TINTA); texto(T.nome.toUpperCase(), 135, 31, 32, '#fff', { max: 240 });   // os números da campanha
+    b.itens.forEach(([n, rot], i) => { const y = 74 + i * 92, k = suave(p(.1 + i * .45, .5 + i * .45, t)); if (k <= 0) return; g.save(); g.translate((1 - k) * (i % 2 ? L : -L), 0); q(14, y, 242, 82, TINTA); q(14, y, 6, 82, corDe(b.dono)); texto(String(Math.round(n * suave(p(.3 + i * .45, 1 + i * .45, t)))), 72, y + 43, 58, '#FFE27A', { max: 96 }); texto(rot[D.idioma || 'pt'].toUpperCase(), 186, y + 43, 23, CLARO, { contorno: 0, max: 118 }); g.restore(); }); },
   voto(t, d, b) { fundo(t);
     b.opcoes.forEach((o, i) => { const y = 34 + i * 108, k = mola(p(.15 + i * .35, .65 + i * .35, t)); if (k <= 0) return; const foco = t > 1.8 && Math.floor(t * 2.2) % 3 === i;
       g.save(); g.translate(135, y + 48); const z = k * (foco ? 1.03 : 1); g.scale(z, z); g.translate(-135, -y - 48); q(12, y - 3, 246, 102, foco ? '#FFE27A' : TINTA); q(15, y, 240, 96, '#17483F'); q(15, y, 44, 96, foco ? '#FFE27A' : CLARO); texto(o.letra, 37.5, y + 49, 52, TINTA, { contorno: 0 });
-      o.times.forEach(([nome, uni], j) => { const x = 108 + j * 98; boneco(null, 10, x, y + 70 - (foco ? Math.abs(Math.sin(t * 8)) * 3 : 0), 2.5, { uni, semNumero: true, vira: !!j, vis: [[1, 'longo', '#5A3620'], [1, 'curto', '#2A1B16'], [4, 'curto', '#17120F'], [2, 'curto', '#17120F'], [2, 'entradas', '#17120F'], [3, 'careca', '#17120F']][i * 2 + j] }); texto(nome, x, y + 84, 16, '#fff', { max: 94 }); });
+      o.times.forEach(([sigla, uni], j) => { const nome = sigla.pt ? sigla[D.idioma || 'pt'] : sigla; const x = 108 + j * 98; boneco(null, 10, x, y + 70 - (foco ? Math.abs(Math.sin(t * 8)) * 3 : 0), 2.5, { uni, semNumero: true, vira: !!j, vis: [[1, 'longo', '#5A3620'], [1, 'curto', '#2A1B16'], [4, 'curto', '#17120F'], [2, 'curto', '#17120F'], [2, 'entradas', '#17120F'], [3, 'careca', '#17120F']][i * 2 + j] }); texto(nome, x, y + 84, 16, '#fff', { max: 94 }); });
       texto('×', 157, y + 44, 24, '#FFE27A'); g.restore(); });
-    const k = mola(p(d * .45, d * .45 + .5, t)); if (k > 0) { g.save(); g.translate(135, 380); const z = k * (1 + Math.sin(t * 7) * .02); g.scale(z, z); q(-85, -19, 170, 36, TINTA); q(-82, -16, 164, 30, '#fff'); q(-60, 14, 12, 8, '#fff'); texto('A ?   B ?   C ?', 0, -.5, 23, RUIM, { contorno: 0, max: 150 }); g.restore(); } },
+    const k = comLeg() ? 0 : mola(p(d * .45, d * .45 + .5, t)); if (k > 0) { g.save(); g.translate(135, 380); const z = k * (1 + Math.sin(t * 7) * .02); g.scale(z, z); q(-85, -19, 170, 36, TINTA); q(-82, -16, 164, 30, '#fff'); q(-60, 14, 12, 8, '#fff'); texto('A ?   B ?   C ?', 0, -.5, 23, RUIM, { contorno: 0, max: 150 }); g.restore(); } },
 };
-window.desenhar = t => { g.setTransform(4, 0, 0, 4, 0, 0); const b = D.blocos.find(b => t < b.ate) || D.blocos[D.blocos.length - 1]; CENAS[b.tipo](t - b.de, b.ate - b.de, b); };
+// legenda queimada na tela: o pedaço da vez, em até 2 linhas, com a palavra falada em destaque (igual aos outros vídeos do canal)
+function legenda(t) {
+  const l = (D.legendas || []).find(x => t >= x.de && t < x.ate); if (!l) return;
+  const pal = l.texto.split(' '), tam = 18; g.font = `${R(tam * 1.32)}px Pixel`; const esp = g.measureText(' ').width, larg = pal.map(w => g.measureText(w).width), soma = a => a.reduce((x, y) => x + y, 0) + esp * (a.length - 1);
+  let corte = pal.length; if (soma(larg) > 232) { let melhor = 1e9; for (let i = 1; i < pal.length; i++) { const m = Math.max(soma(larg.slice(0, i)), soma(larg.slice(i))); if (m < melhor) { melhor = m; corte = i; } } }
+  const linhas = [[0, corte], [corte, pal.length]].filter(([a, b]) => b > a), h = linhas.length * 22 + 8, y0 = 375 - h / 2, maior = Math.max(...linhas.map(([a, b]) => soma(larg.slice(a, b)))), z = Math.min(1, 236 / maior);
+  const pesos = pal.map(w => w.length + 1), total = pesos.reduce((a, b) => a + b, 0); let ac2 = 0, vez = pal.length - 1; for (let i = 0; i < pal.length; i++) { ac2 += pesos[i]; if ((t - l.de) / (l.ate - l.de) < ac2 / total) { vez = i; break; } }
+  g.save(); g.translate(135, 0); q(-maior * z / 2 - 8, y0, maior * z + 16, h, 'rgba(8,24,22,.92)'); g.font = `${R(tam * 1.32)}px Pixel`; g.textAlign = 'left'; g.textBaseline = 'middle';
+  linhas.forEach(([a, b], i) => { let x = -soma(larg.slice(a, b)) * z / 2; const y = y0 + 15.5 + i * 22; for (let k = a; k < b; k++) { if (k === vez) { q(x - 2, y - 10, larg[k] * z + 4, 20, '#FFE27A'); } g.save(); g.translate(x, y); g.scale(z, 1); g.fillStyle = k === vez ? TINTA : CLARO; g.fillText(pal[k], 0, 1); g.restore(); x += (larg[k] + esp) * z; } }); g.restore();
+}
+window.desenhar = t => { g.setTransform(4, 0, 0, 4, 0, 0); const b = D.blocos.find(b => t < b.ate) || D.blocos[D.blocos.length - 1]; CENAS[b.tipo](t - b.de, b.ate - b.de, b); legenda(t); };
 </script>

@@ -27,7 +27,7 @@ const COBERTURA = junta(LANCAMENTO, { B: { 16: [50, 79], 14: [25, 82], 3: [70, 8
 
 // Votação: siglas e anos servem nos dois idiomas. Cores = camisa (e listra) de cada boneco.
 const OPCOES = [
-  { letra: 'A', times: [['NED 74', { camisa: '#FF7A1A', calcao: '#FFFFFF', meia: '#FF7A1A', detalhe: '#17120F' }], ['ESP 2010', { camisa: '#D5202E', calcao: '#1D2F66', meia: '#1D2F66', detalhe: '#FFD21F' }]] },
+  { letra: 'A', times: [[{ pt: 'HOL 74', en: 'NED 74' }, { camisa: '#FF7A1A', calcao: '#FFFFFF', meia: '#FF7A1A', detalhe: '#17120F' }], ['ESP 2010', { camisa: '#D5202E', calcao: '#1D2F66', meia: '#1D2F66', detalhe: '#FFD21F' }]] },
   { letra: 'B', times: [['SANTOS 62', { camisa: '#FFFFFF', calcao: '#FFFFFF', meia: '#FFFFFF', detalhe: '#D8DCE2' }], ['MILAN 89', { camisa: '#C8102E', listra: '#17120F', calcao: '#FFFFFF', meia: '#FFFFFF', detalhe: '#17120F' }]] },
   { letra: 'C', times: [['BRA 2002', { camisa: '#FFD21F', calcao: '#1F5FD0', meia: '#FFFFFF', detalhe: '#0B8F47' }], ['FRA 98', { camisa: '#2348A8', calcao: '#FFFFFF', meia: '#D5202E', detalhe: '#FFFFFF' }]] },
 ];
@@ -76,4 +76,27 @@ const VIDEOS = {
     VOTO,
   ],
 };
-module.exports = { VIDEOS };
+// ---------------------------------------------------------------- um time só, com os movimentos prontos (confronto/movimentos.js)
+const T = require('./times.json'), { montarApresentacao } = require('./movimentos');
+VIDEOS['holanda-74'] = montarApresentacao(T.holanda74, [   // modelo "time histórico"
+  { tipo: 'capa', capa: [['A', 14], ['A', 13]], rotulo: { pt: 'COMO JOGAVA?', en: 'HOW THEY PLAYED' }, pt: 'Um time em que ninguém guardava posição. Como jogava a Holanda de setenta e quatro?', en: 'A team where nobody held a position. How did Holland seventy four play?' },
+  { movimento: 'formacao', destaca: ['centroavante'], pt: 'No papel, era um quatro três três. Na prática, todo mundo trocava de lugar.', en: 'On paper, a four three three. In practice, everyone swapped places.' },
+  { movimento: 'centroavante_circula', lado: 'dir', pt: 'O Cruyff era o centroavante, mas aparecia no ataque inteiro.', en: 'Cruyff was the centre forward, but showed up all over the attack.' },
+  { movimento: 'ponta_abre_lateral', lado: 'esq', pt: 'Na esquerda, o Rensenbrink vinha para dentro, e soltava o Krol no corredor.', en: 'On the left, Rensenbrink cut inside, and released Krol down the flank.' },
+  { movimento: 'meia_persegue', lado: 'dir', pt: 'Sem a bola, o Neeskens perseguia o armador rival, até dentro do campo dele.', en: "Without the ball, Neeskens chased the other team's playmaker, deep into his own half." },
+  { movimento: 'linha_alta', pt: 'E o time subia junto: a defesa ficava quase no meio de campo. O risco era a bola nas costas.', en: 'And they moved up together: the defence sat near the halfway line. The risk was the ball in behind.' },
+  VOTO,
+]);
+VIDEOS['barcelona-hoje'] = montarApresentacao(T.barcelona26, [   // modelo "time em alta" (dados da ESPN de 27/12/2026)
+  { tipo: 'capa', capa: [['A', 11], ['A', 17]], rotulo: { pt: 'COMO JOGA?', en: 'HOW THEY PLAY' }, pt: 'Dezoito jogos, dezessete vitórias. Por que ninguém segura esse Barcelona?', en: 'Eighteen games, seventeen wins. Why can nobody stop this Barcelona?' },
+  { tipo: 'numeros', dono: 'A', itens: [[17, { pt: 'vitórias', en: 'wins' }], [1, { pt: 'derrota', en: 'loss' }], [71, { pt: 'gols', en: 'goals' }]], pt: 'No Campeonato Espanhol, só uma derrota, e setenta e um gols marcados.', en: 'In the Spanish league, just one loss, and seventy one goals scored.' },
+  { movimento: 'formacao', destaca: ['centroavante'], pt: 'É um quatro três três. E o Raphinha, que era ponta, virou centroavante.', en: 'It is a four three three. And Raphinha, once a winger, is now the centre forward.' },
+  { movimento: 'centroavante_recua', pt: 'Só que ele não fica na área. Ele recua para buscar a bola, e puxa o zagueiro junto.', en: 'But he does not stay in the box. He drops to get the ball, and drags the centre back with him.' },
+  { movimento: 'ponta_ataca_espaco', lado: 'esq', continua: true, pt: 'Aí abre o espaço. O Gordon arranca, e a bola chega na frente dele.', en: 'That opens the space. Gordon takes off, and the ball lands in front of him.' },
+  { movimento: 'volante_na_saida', pt: 'Quem começa a jogada é o Rodri. Ele encosta nos zagueiros, e os dois meias sobem.', en: 'Rodri starts the move. He sits next to the centre backs, and both midfielders push up.' },
+  { movimento: 'linha_alta', pt: 'O ponto fraco? A defesa joga adiantada, e sobra campo nas costas.', en: 'The weak spot? The defence plays high, and leaves grass behind.' },
+  VOTO,
+]);
+// que times entram em cada vídeo: [A, B]
+const ELENCO = { 'como-jogavam': ['brasil70', 'barcelona11'], 'dois-duelos': ['brasil70', 'barcelona11'], 'holanda-74': ['holanda74'], 'barcelona-hoje': ['barcelona26'] };
+module.exports = { VIDEOS, ELENCO };
