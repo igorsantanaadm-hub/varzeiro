@@ -1,0 +1,427 @@
+{
+  "id": "V261226-2",
+  "criada_em": "2026-12-27T02:20:19.586Z",
+  "status": "aprovada",
+  "categoria": "placar",
+  "edicao": {
+    "nome": "fechamento",
+    "tipo": "fechamento",
+    "texto": "23:50",
+    "publicar_em": "2026-12-27T02:50:00.000Z"
+  },
+  "vence_em": "2026-12-27T05:20:19.586Z",
+  "tema": "Fechamento da noite: Premier League",
+  "placar": {
+    "dia": "2026-12-26",
+    "fonte": "espn",
+    "incompleto": false,
+    "falhas": [],
+    "jogos": [
+      {
+        "id": "401878737",
+        "liga": "eng.1",
+        "competicao": "Premier League",
+        "inicio": "2026-12-26T12:30:00.000Z",
+        "dia": "2026-12-26",
+        "estado": "post",
+        "situacao": "STATUS_FULL_TIME",
+        "detalhe": "Finalizado",
+        "adiado": false,
+        "final": true,
+        "mandante": "Aston Villa",
+        "visitante": "Leeds United",
+        "gols_mandante": 2,
+        "gols_visitante": 0,
+        "penaltis": null
+      },
+      {
+        "id": "401879197",
+        "liga": "eng.1",
+        "competicao": "Premier League",
+        "inicio": "2026-12-26T15:00:00.000Z",
+        "dia": "2026-12-26",
+        "estado": "post",
+        "situacao": "STATUS_FULL_TIME",
+        "detalhe": "Finalizado",
+        "adiado": false,
+        "final": true,
+        "mandante": "Everton",
+        "visitante": "Sunderland",
+        "gols_mandante": 0,
+        "gols_visitante": 2,
+        "penaltis": null
+      },
+      {
+        "id": "401878734",
+        "liga": "eng.1",
+        "competicao": "Premier League",
+        "inicio": "2026-12-26T15:00:00.000Z",
+        "dia": "2026-12-26",
+        "estado": "post",
+        "situacao": "STATUS_FULL_TIME",
+        "detalhe": "Finalizado",
+        "adiado": false,
+        "final": true,
+        "mandante": "Fulham",
+        "visitante": "Brighton & Hove Albion",
+        "gols_mandante": 0,
+        "gols_visitante": 4,
+        "penaltis": null
+      },
+      {
+        "id": "401879196",
+        "liga": "eng.1",
+        "competicao": "Premier League",
+        "inicio": "2026-12-26T15:00:00.000Z",
+        "dia": "2026-12-26",
+        "estado": "post",
+        "situacao": "STATUS_FULL_TIME",
+        "detalhe": "Finalizado",
+        "adiado": false,
+        "final": true,
+        "mandante": "Ipswich Town",
+        "visitante": "Brentford",
+        "gols_mandante": 0,
+        "gols_visitante": 0,
+        "penaltis": null
+      },
+      {
+        "id": "401878731",
+        "liga": "eng.1",
+        "competicao": "Premier League",
+        "inicio": "2026-12-26T15:00:00.000Z",
+        "dia": "2026-12-26",
+        "estado": "post",
+        "situacao": "STATUS_FULL_TIME",
+        "detalhe": "Finalizado",
+        "adiado": false,
+        "final": true,
+        "mandante": "Tottenham Hotspur",
+        "visitante": "AFC Bournemouth",
+        "gols_mandante": 1,
+        "gols_visitante": 0,
+        "penaltis": null
+      },
+      {
+        "id": "401878733",
+        "liga": "eng.1",
+        "competicao": "Premier League",
+        "inicio": "2026-12-26T17:30:00.000Z",
+        "dia": "2026-12-26",
+        "estado": "post",
+        "situacao": "STATUS_FULL_TIME",
+        "detalhe": "Finalizado",
+        "adiado": false,
+        "final": true,
+        "mandante": "Hull City",
+        "visitante": "Liverpool",
+        "gols_mandante": 1,
+        "gols_visitante": 1,
+        "penaltis": null
+      },
+      {
+        "id": "401878732",
+        "liga": "eng.1",
+        "competicao": "Premier League",
+        "inicio": "2026-12-26T20:00:00.000Z",
+        "dia": "2026-12-26",
+        "estado": "post",
+        "situacao": "STATUS_FULL_TIME",
+        "detalhe": "Finalizado",
+        "adiado": false,
+        "final": true,
+        "mandante": "Newcastle United",
+        "visitante": "Manchester City",
+        "gols_mandante": 1,
+        "gols_visitante": 2,
+        "penaltis": null
+      }
+    ],
+    "cortados": [],
+    "em_andamento": 0
+  },
+  "limites": {
+    "duracao_min_seg": 10,
+    "duracao_max_seg": 90
+  },
+  "noticias": [
+    {
+      "n": 1,
+      "manchete": "Premier League: resultados de 26/12",
+      "veiculo": "ESPN",
+      "link": "https://www.espn.com.br/futebol/resultados",
+      "assunto": "Premier League — resultados de 26/12",
+      "editoria": "resultados",
+      "nota": 10,
+      "violencia": false,
+      "fontes": [
+        {
+          "n": 1,
+          "dominio": "espn.com.br",
+          "url": "https://www.espn.com.br/futebol/resultados",
+          "titulo": "Resultados de Premier League — ESPN",
+          "data": "2026-12-26",
+          "trecho": "Aston Villa 2 x 0 Leeds United; Everton 0 x 2 Sunderland; Fulham 0 x 4 Brighton & Hove Albion; Ipswich Town 0 x 0 Brentford; Tottenham Hotspur 1 x 0 AFC Bournemouth; Hull City 1 x 1 Liverpool; Newcastle United 1 x 2 Manchester City",
+          "completo": ""
+        }
+      ],
+      "checagem": {
+        "fato_central": "Premier League (26/12): Aston Villa 2 x 0 Leeds United; Everton 0 x 2 Sunderland; Fulham 0 x 4 Brighton & Hove Albion; Ipswich Town 0 x 0 Brentford; Tottenham Hotspur 1 x 0 AFC Bournemouth; Hull City 1 x 1 Liverpool; Newcastle United 1 x 2 Manchester City",
+        "ressalvas": "",
+        "lados": "",
+        "data_do_fato": "2026-12-26",
+        "veredito": "PASSA",
+        "motivo": "",
+        "afirmacoes": [
+          {
+            "texto": "Aston Villa 2 x 0 Leeds United",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1
+            ]
+          },
+          {
+            "texto": "Everton 0 x 2 Sunderland",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1
+            ]
+          },
+          {
+            "texto": "Fulham 0 x 4 Brighton & Hove Albion",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1
+            ]
+          },
+          {
+            "texto": "Ipswich Town 0 x 0 Brentford",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1
+            ]
+          },
+          {
+            "texto": "Tottenham Hotspur 1 x 0 AFC Bournemouth",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1
+            ]
+          },
+          {
+            "texto": "Hull City 1 x 1 Liverpool",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1
+            ]
+          },
+          {
+            "texto": "Newcastle United 1 x 2 Manchester City",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "noticias_fora": [],
+  "roteiro": {
+    "gancho_fala": "Brighton & Hove Albion vence Fulham por quatro a zero.",
+    "gancho_tela": "Fechamento da noite",
+    "gancho_jogo": "401878734",
+    "cenas": [
+      {
+        "noticia": 1,
+        "editoria": "resultados",
+        "tela": "Premier League",
+        "destaque": "",
+        "imagens": [],
+        "imagem_prompt": "scoreboard",
+        "imagem_ia": "",
+        "fala": "Na Premier League: Aston Villa dois, Leeds United zero. Everton zero, Sunderland dois. Fulham zero, Brighton & Hove Albion quatro. Ipswich Town zero, Brentford zero. Tottenham Hotspur um, AFC Bournemouth zero. Hull City um, Liverpool um. Newcastle United um, Manchester City dois.",
+        "placar": {
+          "competicao": "Premier League",
+          "liga": "eng.1",
+          "dia": "2026-12-26",
+          "jogos": [
+            {
+              "id": "401878737",
+              "liga": "eng.1",
+              "competicao": "Premier League",
+              "inicio": "2026-12-26T12:30:00.000Z",
+              "dia": "2026-12-26",
+              "estado": "post",
+              "situacao": "STATUS_FULL_TIME",
+              "detalhe": "Finalizado",
+              "adiado": false,
+              "final": true,
+              "mandante": "Aston Villa",
+              "visitante": "Leeds United",
+              "gols_mandante": 2,
+              "gols_visitante": 0,
+              "penaltis": null
+            },
+            {
+              "id": "401879197",
+              "liga": "eng.1",
+              "competicao": "Premier League",
+              "inicio": "2026-12-26T15:00:00.000Z",
+              "dia": "2026-12-26",
+              "estado": "post",
+              "situacao": "STATUS_FULL_TIME",
+              "detalhe": "Finalizado",
+              "adiado": false,
+              "final": true,
+              "mandante": "Everton",
+              "visitante": "Sunderland",
+              "gols_mandante": 0,
+              "gols_visitante": 2,
+              "penaltis": null
+            },
+            {
+              "id": "401878734",
+              "liga": "eng.1",
+              "competicao": "Premier League",
+              "inicio": "2026-12-26T15:00:00.000Z",
+              "dia": "2026-12-26",
+              "estado": "post",
+              "situacao": "STATUS_FULL_TIME",
+              "detalhe": "Finalizado",
+              "adiado": false,
+              "final": true,
+              "mandante": "Fulham",
+              "visitante": "Brighton & Hove Albion",
+              "gols_mandante": 0,
+              "gols_visitante": 4,
+              "penaltis": null
+            },
+            {
+              "id": "401879196",
+              "liga": "eng.1",
+              "competicao": "Premier League",
+              "inicio": "2026-12-26T15:00:00.000Z",
+              "dia": "2026-12-26",
+              "estado": "post",
+              "situacao": "STATUS_FULL_TIME",
+              "detalhe": "Finalizado",
+              "adiado": false,
+              "final": true,
+              "mandante": "Ipswich Town",
+              "visitante": "Brentford",
+              "gols_mandante": 0,
+              "gols_visitante": 0,
+              "penaltis": null
+            },
+            {
+              "id": "401878731",
+              "liga": "eng.1",
+              "competicao": "Premier League",
+              "inicio": "2026-12-26T15:00:00.000Z",
+              "dia": "2026-12-26",
+              "estado": "post",
+              "situacao": "STATUS_FULL_TIME",
+              "detalhe": "Finalizado",
+              "adiado": false,
+              "final": true,
+              "mandante": "Tottenham Hotspur",
+              "visitante": "AFC Bournemouth",
+              "gols_mandante": 1,
+              "gols_visitante": 0,
+              "penaltis": null
+            },
+            {
+              "id": "401878733",
+              "liga": "eng.1",
+              "competicao": "Premier League",
+              "inicio": "2026-12-26T17:30:00.000Z",
+              "dia": "2026-12-26",
+              "estado": "post",
+              "situacao": "STATUS_FULL_TIME",
+              "detalhe": "Finalizado",
+              "adiado": false,
+              "final": true,
+              "mandante": "Hull City",
+              "visitante": "Liverpool",
+              "gols_mandante": 1,
+              "gols_visitante": 1,
+              "penaltis": null
+            },
+            {
+              "id": "401878732",
+              "liga": "eng.1",
+              "competicao": "Premier League",
+              "inicio": "2026-12-26T20:00:00.000Z",
+              "dia": "2026-12-26",
+              "estado": "post",
+              "situacao": "STATUS_FULL_TIME",
+              "detalhe": "Finalizado",
+              "adiado": false,
+              "final": true,
+              "mandante": "Newcastle United",
+              "visitante": "Manchester City",
+              "gols_mandante": 1,
+              "gols_visitante": 2,
+              "penaltis": null
+            }
+          ]
+        }
+      }
+    ],
+    "fechamento_fala": "Esse foi o fechamento do VARzeiro. Amanhã cedo tem o placar completo: segue o canal.",
+    "fechamento_tela": "Amanhã cedo tem *placar*",
+    "serie": "Fechamento da noite",
+    "titulo": "Fechamento da noite (26/12): Premier League | VARzeiro",
+    "descricao": "Os resultados de 26/12 (jogos já encerrados; os outros vêm no placar de amanhã cedo), competição por competição. Fonte: ESPN.",
+    "pergunta": "Qual resultado mais te surpreendeu? 👇",
+    "hashtags": [
+      "futebol",
+      "placar",
+      "PremierLeague"
+    ]
+  },
+  "duracao_estimada": 28,
+  "alertas": [],
+  "historico": [
+    {
+      "ts": "2026-12-27T02:20:19.586Z",
+      "acao": "criada (fechamento, espn)"
+    },
+    {
+      "ts": "2026-12-27T02:20:45.827Z",
+      "acao": "revisor (placar): aprovar"
+    },
+    {
+      "ts": "2026-12-27T02:20:46.540Z",
+      "acao": "aprovada"
+    },
+    {
+      "ts": "2026-12-27T02:20:46.540Z",
+      "acao": "aprovada pelo agente revisor"
+    }
+  ],
+  "revisor": {
+    "modo": "sozinho",
+    "problemas": [
+      "revisor: abertura: Abertura destaca apenas uma partida e nao o fato mais forte ou o resumo principal do giro."
+    ],
+    "conferencia": [],
+    "decisao": "aprovar",
+    "motivos": [],
+    "avisos": [
+      "a IA comentou (os placares conferem com a ESPN): revisor: abertura: Abertura destaca apenas uma partida e nao o fato mais forte ou o resumo principal do giro."
+    ],
+    "tentativas": 0,
+    "passos": [
+      "aprovar"
+    ],
+    "em": "2026-12-27T02:20:45.827Z"
+  },
+  "telegram_msg": 270,
+  "mensagens": [
+    270
+  ],
+  "aprovada_em": "2026-12-27T02:20:46.540Z",
+  "producao_pedida": "2026-12-27T02:20:46.540Z"
+}
