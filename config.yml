@@ -280,6 +280,24 @@ palavras_proibidas:
   - bambi
   - urubu
 
+# Termos AMBÍGUOS (18/12/2026, auditoria de 12/12): palavra que soa como caso de polícia ("Rodrigo Caetano procurado").
+# Só gera alerta GRAVE quando a notícia NÃO é policial (as matérias não falam em nenhuma palavra de contexto_policial).
+# Formato: palavra: "troca sugerida" (a troca vai no alerta para o editor corrigir). Para completar, acrescente uma linha.
+termos_ambiguos:
+  procurado: "o clube procura Fulano / Fulano é sondado"
+  procurada: "o clube procura / é sondada"
+  alvo: "na mira do clube / interesse do clube"
+  preso: "segue no clube / tem contrato até"
+  presa: "segue no clube / tem contrato até"
+  flagrado: "aparece em vídeo / foi visto"
+  denunciado: "diga o fato (ex.: foi citado por)"
+  foragido: "diga o fato"
+  cacado: "diga o fato (ex.: muito disputado)"
+  capturado: "diga o fato (ex.: contratado)"
+contexto_policial: [policia, policial, delegacia, delegado, inquerito, prisao, mandado, investigacao, investigado, crime, ministerio publico, justica, tribunal, denuncia]
+# Promessa na TELA do que o vídeo não mostra (o canal não pode passar trecho de jogo): alerta GRAVE na abertura, no título e nas telas.
+promessas_visuais: [golaco, golacos, veja o gol, veja os gols, assista, olha esse gol, olha esse lance, confira o lance, confira o gol, imagens do gol, video do gol, lance a lance, o lance do jogo]
+
 # ------------------------------------------------------------------ estilos visuais (24/12/2026)
 # A cada vídeo o robô redesenha as fotos num estilo diferente: usa sempre o que está há mais tempo sem aparecer.
 # Texto, legenda, números, gráficos e mapas não mudam. Falhou? O vídeo sai com a foto natural.

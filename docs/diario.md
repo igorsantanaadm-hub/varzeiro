@@ -232,3 +232,9 @@
 ## 26/12/2026 — vídeo com estilo pontilhado não passa mais do tamanho
 - No Giro 60, "risografia" e "jornal em retícula" deram 96 e 56 MB (o limite do Telegram é 50). O robô refazia no visual natural: perdia o estilo e gastava o dobro.
 - A montagem final agora tem teto de tamanho (`fabrica` → `tetoDeTamanho`). Vídeo leve sai igual.
+
+## 27/12/2026 — auditoria de 12/12, item 6: palavra de polícia fora de contexto e promessa sem entrega
+- Caso real: "Rodrigo Caetano procurado" (V261210-1) soava como caso de polícia; "Golaço de Mbappé" prometia na tela um gol que o canal não pode mostrar (este já fica fora desde o PR #3/#8, `ehLance`).
+- Novas listas no `config.yml`, fáceis de completar: `termos_ambiguos` (palavra → troca sugerida), `contexto_policial` e `promessas_visuais`. `regras.js → termosAmbiguos` só reclama se as matérias da notícia NÃO forem policiais; `promessasVisuais` olha abertura, título e telas. Os dois alertas são GRAVES no editor (corrige até 2×, senão corta).
+- Prompt do roteiro ganhou as duas regras com exemplos ("Atlético procura Rodrigo Caetano"; "Mbappé marca e Real vence"). Em todos os giros guardados, só o V261210-1 é barrado, nos 2 casos. +1 teste (149).
+- Fica para o Igor: "procurado por clube" é sondagem; hoje o robô troca a palavra, não corta a notícia.

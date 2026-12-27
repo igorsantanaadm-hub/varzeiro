@@ -25,7 +25,7 @@ const modo = cfg => MODOS.includes(String((cfg || {}).revisor || '').trim()) ? S
 const SEM_IA = /revisão automática não rodou|leitura final do revisor não rodou/i;
 const NAO_ASSISTIU = /não conseguiu assistir/i;
 // problema de CONTEÚDO (risco para o canal): esse não vai ao ar. O resto é forma (abertura fraca, português, duração).
-const GRAVE = /palavra proibida|culpad|condena|crime|opini|adjetivo|sem fonte|engan|isca|toma(r)? lado|induz|partid|misturad|sensacional|medo|tom inadequado|piada|não aparece nas matérias|violência/i;
+const GRAVE = /palavra proibida|culpad|condena|crime|opini|adjetivo|sem fonte|engan|isca|toma(r)? lado|induz|partid|misturad|sensacional|medo|tom inadequado|piada|não aparece nas matérias|violência|promete na tela/i;
 const CAMPOS = [['titulo', /t[íi]tulo/i], ['pergunta', /pergunta/i], ['descricao', /descri[çc][ãa]o/i]];
 const tentativasMax = cfg => Number.isFinite(cfg.revisor_tentativas) ? cfg.revisor_tentativas : 2;
 const vencido = (pauta, agora) => pauta.vence_em && new Date(agora).getTime() > Date.parse(pauta.vence_em);

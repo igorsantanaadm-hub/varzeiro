@@ -719,6 +719,27 @@ t('métricas: nomes de cada rede viram os mesmos campos; tempo do Instagram em s
     { visualizacoes: 210, alcance: 150, curtidas: 4, comentarios: 1, compartilhamentos: 2, tempo_medio_s: 21.4 });
 });
 
+t('roteiro (auditoria 12/12): palavra de polícia fora de notícia policial e promessa de lance na tela viram alerta grave', () => {
+  const cfg = c.lerConfig();
+  const futebol = { n: 3, manchete: 'De saída da CBF, Rodrigo Caetano é procurado por gigante do Brasil', checagem: { afirmacoes: [{ texto: 'O Atlético procurou Rodrigo Caetano.' }] } };
+  const policial = { n: 4, manchete: 'Polícia prende ex-dirigente procurado pela Justiça', checagem: { afirmacoes: [{ texto: 'A polícia cumpriu o mandado de prisão.' }] } };
+  const k = { gancho_fala: 'Golaço de Mbappé na Inglaterra.', gancho_tela: 'Golaço de Mbappé', titulo: 'Real Madrid e Corinthians | VARzeiro',
+    cenas: [{ noticia: 3, fala: 'Rodrigo Caetano foi procurado pelo Atlético.', tela: 'Rodrigo Caetano procurado' },
+      { noticia: 4, fala: 'Ex-dirigente procurado pela Justiça foi preso.', tela: 'Ex-dirigente preso' }] };
+  const amb = r.termosAmbiguos(k, [futebol, policial], cfg);
+  assert.ok(amb.some(a => /cena 1: .*"procurado"/.test(a) && /troque por/.test(a)), 'Rodrigo Caetano procurado tinha de ser barrado');
+  assert.ok(!amb.some(a => /cena 2/.test(a)), 'notícia policial pode usar "procurado" e "preso"');
+  const prom = r.promessasVisuais(k, cfg);
+  assert.ok(prom.some(a => /abertura: promete na tela.*golaco/.test(a)));
+  assert.ok(r.travas(k, [futebol, policial], cfg).some(a => /sugere crime/.test(a) && /promete/.test(r.travas(k, [futebol, policial], cfg).join(' '))));
+  // o editor trata os dois como problema GRAVE (corrige até 2 vezes; se não resolver, a notícia sai)
+  const rv = fs.readFileSync(path.join(__dirname, 'revisor.js'), 'utf8');
+  assert.ok(/promete na tela/.test(rv) && /crime/.test(rv.match(/const GRAVE = .*/)[0]));
+  // normal não alerta
+  assert.deepStrictEqual(r.promessasVisuais({ gancho_tela: 'Mbappé marca e Real vence', cenas: [{ tela: 'Real vence o Arsenal' }] }, cfg), []);
+  assert.ok(cfg.termos_ambiguos.procurado && cfg.promessas_visuais.includes('golaco'), 'as listas ficam no config.yml');
+});
+
 t('títulos (auditoria 12/12): "Em Maiúscula Em Toda Palavra" vira o jeito normal; nome próprio e sigla ficam', () => {
   const noticias = [{ manchete: 'Messi renova com o Inter Miami até 2027', fontes: [{ titulo: 'Messi fica no Inter Miami - 08/12/2026 - Esporte' }],
     checagem: { afirmacoes: [{ texto: 'O Corinthians anunciou Ricardinho como executivo.' }] } }];
