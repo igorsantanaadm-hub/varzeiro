@@ -175,8 +175,8 @@ function jogadasDosFatos(time, afirmacoes) {
 }
 const esquema = props => ({ type: 'OBJECT', properties: props, required: Object.keys(props) });
 const TXT = { type: 'STRING' }, lista = items => ({ type: 'ARRAY', items });
-// enciclopédia aberta ou escrita por IA, rede social e jogo de videogame não são matéria
-const NAO_VALE = /grokipedia|wikipedia|fandom|reddit|quora|pinterest|facebook|instagram|tiktok|youtube|fmscout|sofifa|futbin|(^|\.)ea\.com/i;
+// loja, enciclopédia aberta ou escrita por IA, rede social e jogo de videogame não são matéria
+const NAO_VALE = /lazada|shopee|amazon|aliexpress|mercadoli|ebay|grokipedia|wikipedia|fandom|reddit|quora|pinterest|facebook|instagram|tiktok|youtube|fmscout|sofifa|futbin|(^|\.)ea\.com/i;
 async function buscarFatos(cfg, alvo, time, emAlta, agora = new Date()) {
   // análise tática boa sai pouco em português: aqui vale matéria em qualquer língua (a regra dos 2 veículos é a mesma)
   const conf = Object.assign({}, cfg, { atemporal: true, qualquer_idioma: true, max_texto: 9000 }), extras = (cfg.veiculos_extras || []).concat(lerTemas().veiculos || []);
