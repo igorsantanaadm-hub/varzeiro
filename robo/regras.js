@@ -346,6 +346,40 @@ function numeros(texto) {
 }
 
 // Travas: devolvem a lista de alertas (⚠️) que aparecem no Telegram. Não bloqueiam: quem decide é você.
+// ------------------------------------------------------------------ termos ambíguos e promessas (18/12/2026, auditoria de 12/12)
+// Listas em config.yml → termos_ambiguos, contexto_policial e promessas_visuais (fáceis de completar). Puras, testáveis.
+const temTermo = (textoNorm, termo) => (' ' + textoNorm + ' ').includes(' ' + norm(termo).trim() + ' ');
+// a notícia é policial? (as matérias dela falam em polícia, inquérito, prisão…)
+function noticiaPolicial(noticia, cfg) {
+  const t = norm(textosDasNoticias([noticia]).join(' . ')).replace(/[^\p{L}\p{N} ]/gu, ' ');
+  return (cfg.contexto_policial || []).some(p => temTermo(t, p));
+}
+function termosAmbiguos(roteiro, noticias, cfg) {
+  const lista = cfg.termos_ambiguos || {};
+  const out = [];
+  const checa = (onde, texto, noticia) => {
+    if (noticia && noticiaPolicial(noticia, cfg)) return;
+    const t = norm(texto).replace(/[^\p{L}\p{N} ]/gu, ' ');
+    for (const [termo, troca] of Object.entries(lista))
+      if (temTermo(t, termo)) out.push(onde + ': termo que sugere crime fora de notícia policial: "' + termo + '"' + (troca ? ' (troque por: ' + troca + ')' : ''));
+  };
+  (roteiro.cenas || []).forEach((c, i) => { if (!c.placar) checa('cena ' + (i + 1), [c.fala, c.tela].join(' . '), (noticias || []).find(n => n.n === c.noticia)); });
+  // abertura e título: valem para a notícia da 1ª cena
+  const n1 = (noticias || []).find(n => n.n === ((roteiro.cenas || [])[0] || {}).noticia);
+  checa('abertura', [roteiro.gancho_fala, roteiro.gancho_tela, roteiro.titulo].join(' . '), n1);
+  return out;
+}
+function promessasVisuais(roteiro, cfg) {
+  const out = [];
+  const checa = (onde, texto) => {
+    const t = norm(texto).replace(/[^\p{L}\p{N} ]/gu, ' ');
+    for (const p of cfg.promessas_visuais || []) if (temTermo(t, p)) out.push(onde + ': promete na tela o que o vídeo não mostra: "' + p + '"');
+  };
+  checa('abertura', [roteiro.gancho_fala, roteiro.gancho_tela, roteiro.titulo].join(' . '));
+  (roteiro.cenas || []).forEach((c, i) => { if (!c.placar) checa('cena ' + (i + 1), c.tela); });
+  return out;
+}
+
 function travas(roteiro, noticias, cfg) {
   const alertas = [];
   const dur = estimarDuracao(roteiro);
@@ -377,6 +411,10 @@ function travas(roteiro, noticias, cfg) {
   if (cfg.atemporal) alertas.push(...tempoSemBase(roteiro, noticias));
   // estoque de reserva: nada que envelheça o vídeo
   if (cfg.atemporal) for (const p of oQueEnvelhece(falas(roteiro).concat(telas(roteiro), [roteiro.descricao, roteiro.pergunta]))) alertas.push('palavra proibida (envelhece o vídeo): "' + p + '"');
+  // termos ambíguos (18/12/2026): palavra de caso de polícia fora de notícia policial → grave (o editor troca ou corta)
+  alertas.push(...termosAmbiguos(roteiro, noticias, cfg));
+  // promessa na tela do que o vídeo não mostra (18/12/2026): "Golaço de Mbappé" sem poder mostrar o gol → grave
+  alertas.push(...promessasVisuais(roteiro, cfg));
   // palavras proibidas (opinião e imputação de crime)
   const tudo = norm(falas(roteiro).concat(telas(roteiro), [roteiro.descricao, roteiro.pergunta]).join(' '));
   for (const p of cfg.palavras_proibidas || []) {
@@ -460,7 +498,7 @@ function legendaRede(pauta, rede) {
   return texto.slice(0, LIMITE_LEGENDA[rede] || 2200);
 }
 
-module.exports = { emTitleCase, nomesProprios, capitalizacaoNormal, maiusculasDasTelas,
+module.exports = { termosAmbiguos, promessasVisuais, noticiaPolicial, emTitleCase, nomesProprios, capitalizacaoNormal, maiusculasDasTelas,
   norm, palavras, host, limpa, naoConta, ehOficial, ehReconhecido, RECONHECIDOS, grupoSite, nomeVeiculo, emPortugues, chaves, mesmoAssunto, relevantes,
   dec, lerRss, naoENoticia, ehLance, intercalar, STATUS, aplicarRegras, fontesUsadas, escolherNoticias,
   PALAVRAS_POR_SEG, FECHAMENTO_FALA, FECHAMENTO_TELA, SERIES, serieDaEdicao, PARTES_ATEMPORAL, oQueEnvelhece, cfgDoFormato, nomeDoCanal, estimarDuracao, numeros, travas,

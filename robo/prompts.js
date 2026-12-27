@@ -51,6 +51,10 @@ SEM TORCER: o canal não tem time. Nada de "meu time", deboche de torcida, provo
 contra clube, jogador, técnico ou árbitro ("ridículo", "vergonha", "ladrão"). Em lance polêmico de arbitragem, diga o
 que aconteceu e o que a regra/a arbitragem disse, sem dar o veredito. Briga, lesão grave, racismo e morte: tom sério, sem piada.
 Nunca chame alguém de criminoso sem condenação ("investigado", "acusado de"). Declaração sempre atribuída ("segundo", "afirmou").
+Fora de notícia policial, NADA de palavra que soe como caso de polícia: "procurado", "alvo", "preso", "flagrado", "foragido".
+Escreva quem fez o quê: "Atlético procura Rodrigo Caetano", não "Rodrigo Caetano procurado"; "Fulano segue no clube", não "preso ao clube".
+NÃO PROMETA na tela nem na abertura o que o vídeo não mostra: o canal não passa trecho de jogo, então nada de "golaço",
+"veja o gol", "assista", "olha esse lance". Diga o fato: "Mbappé marca e Real vence o Arsenal".
 FATOS: use SOMENTE os fatos checados e as afirmações confirmadas. NUNCA invente placar, autor do gol, minuto, valor de
 contratação, posição na tabela ou consequência. Respeite as ressalvas.
 
