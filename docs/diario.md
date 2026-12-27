@@ -238,3 +238,9 @@
 - Novas listas no `config.yml`, fáceis de completar: `termos_ambiguos` (palavra → troca sugerida), `contexto_policial` e `promessas_visuais`. `regras.js → termosAmbiguos` só reclama se as matérias da notícia NÃO forem policiais; `promessasVisuais` olha abertura, título e telas. Os dois alertas são GRAVES no editor (corrige até 2×, senão corta).
 - Prompt do roteiro ganhou as duas regras com exemplos ("Atlético procura Rodrigo Caetano"; "Mbappé marca e Real vence"). Em todos os giros guardados, só o V261210-1 é barrado, nos 2 casos. +1 teste (149).
 - Fica para o Igor: "procurado por clube" é sondagem; hoje o robô troca a palavra, não corta a notícia.
+
+## 27/12/2026 — piloto de partidas fictícias (`confronto/`)
+- Pedido do Igor: Brasil 70 x Barcelona 2011, quadro tático + bonecos em pixel art, em português e inglês, com chamada forte para comentar.
+- O placar vem de um simulador com notas (código, não IA); o piloto deu 1 a 1 na primeira rodada oficial. A chamada: "comenta uma nota que você mudaria; a mais pedida vale na revanche".
+- Não publica nada nem mexe nas edições; `ferramentas/voz.py` ganhou o campo `idioma` (padrão pt-br). Voz Kokoro: zero cota.
+- Falta: conferir camisas e gols por jogador do Barcelona, e o Igor decidir sobre o canal novo.

@@ -2309,6 +2309,22 @@ function testeMelhorias() {
   n++; console.log('✅ melhorias: defeito que sobra refaz uma vez, e a IA recebe o que rendeu no canal');
 }
 
+// 27/12/2026: piloto das partidas fictícias (pasta confronto/)
+t('confronto: notas calculadas, resultado repetível, lances batem com o placar e roteiro nos dois idiomas', () => {
+  const sm = require('../confronto/simulador'), ro = require('../confronto/roteiro'), T = require('../confronto/times.json');
+  const a = T.brasil70, b = T.barcelona11;
+  assert.deepStrictEqual(sm.notas(a), { ataque: 94, meio: 93, defesa: 81, goleiro: 78 });
+  for (const x of [a, b]) assert.ok(x.jogadores.length === 11 && new Set(x.jogadores.map(j => j.n)).size === 11);
+  assert.deepStrictEqual(sm.jogar(a, b, 'x'), sm.jogar(a, b, 'x'), 'mesma semente, mesmo jogo');
+  const ch = sm.muitas(a, b, 'x', 300); assert.strictEqual(ch.a + ch.b + ch.empate, 100);
+  for (let i = 0; i < 60; i++) {
+    const j = sm.jogar(a, b, 's' + i), l = sm.melhores(j.lances), gols = j.lances.filter(x => x.tipo === 'gol');
+    assert.deepStrictEqual(j.placar, [0, 1].map(k => gols.filter(g => g.time === k).length));
+    if (gols.length) assert.ok(l.includes(gols[gols.length - 1]), 'o último gol sempre aparece');
+    for (const id of ['pt', 'en']) for (const bl of ro.escrever(a, b, j, ch, l, id)) assert.ok(bl.fala && !/undefined|NaN/.test(bl.fala), bl.tipo + ' ' + id);
+  }
+});
+
 // 22/12/2026: vídeo pronto e aprovado não se perde porque o Telegram caiu
 async function testeVideoSemTelegram() {
   testeMelhorias();
