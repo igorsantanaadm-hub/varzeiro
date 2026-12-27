@@ -411,6 +411,10 @@
     {
       "ts": "2026-12-27T02:26:30.662Z",
       "acao": "vídeo aprovado pelo agente revisor"
+    },
+    {
+      "ts": "2026-12-27T02:27:04.585Z",
+      "acao": "agendado para 2026-12-27T02:50:00.000Z"
     }
   ],
   "revisor": {
@@ -466,5 +470,5 @@
     "creditos": [],
     "aprovado_em": "2026-12-27T02:26:30.660Z"
   },
-  "revisor_agendar": "2026-12-27T02:26:30.662Z"
+  "agendado": "2026-12-27T02:50:00.000Z"
 }
