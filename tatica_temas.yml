@@ -87,3 +87,22 @@ duelos:
   - [brasil70, barcelona11]
   - [alemanha14, espanha12]
   - [bayern20, barcelona11]
+
+# Veículos de futebol que contam como "reconhecidos" só na tática (além dos do config.yml). Cada fato segue precisando de 2 sites diferentes.
+veiculos:
+  - trivela.com.br
+  - tntsports.com.br
+  - espn.com
+  - uefa.com
+  - bundesliga.com
+  - premierleague.com
+  - skysports.com
+  - coachesvoice.com
+  - thesefootballtimes.co
+  - marca.com
+  - as.com
+  - mundodeportivo.com
+  - sport.es
+  - gazzetta.it
+  - kicker.de
+  - lequipe.fr

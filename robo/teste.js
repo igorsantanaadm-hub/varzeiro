@@ -1437,6 +1437,14 @@ t('placar: config — ligas com código e nome, edições com tipo e largada', (
     assert.ok(!/undefined/.test(pa.formatarPauta(p)));
     assert.strictEqual(require('./revisor').decidirVideo(p, { checagem: { problemas: [] } }, cfgReal, new Date('2026-12-28T20:00:00Z')).acao, 'aprovar');
   });
+  t('tática: a legenda mostra algarismo (time e formação) e a falta de acento é apontada', () => {
+    const leg = (times, x) => tt.trocasDaLegenda(times).reduce((v, [de, para]) => v.replaceAll(de, para), x);
+    assert.strictEqual(leg([santos, holanda], 'Santos de sessenta e dois e Holanda de setenta e quatro, no quatro três três.'), 'Santos de 62 e Holanda de 74, no 4-3-3.');
+    assert.strictEqual(leg([{ nome: 'Flamengo 2019', formacao: '4-4-2' }], 'O Flamengo de dois mil e dezenove, no quatro quatro dois.'), 'O Flamengo de 2019, no 4-4-2.');
+    const cenas = tt.cenasDeUmTime(holanda, []), k = pt => ({ cenas: cenas.map((_, i) => ({ n: i + 1, pt, en: 'x' })) });
+    assert.ok(/acento/.test(tt.conferirTexto(k('Todo mundo voltava ate o meio.'), cenas)[0].problema));
+    assert.deepStrictEqual(tt.conferirTexto(k('Só o Cruyff não voltava até a área.'), cenas), []);
+  });
   t('tática: lê a escalação da ESPN; incompleta ou com formação que não sabemos desenhar, não serve', () => {
     const rost = { formation: '4-3-3', team: { displayName: 'Time', color: 'ffffff', alternateColor: '0b1426' }, roster: Array.from({ length: 11 }, (_, i) => ({ starter: true, jersey: String(i + 1), formationPlace: String(i + 1), athlete: { displayName: 'Jogador Número' + i } })) };
     const T = tt.lerTime(rost);

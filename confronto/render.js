@@ -34,7 +34,7 @@ async function renderizar(o) {
   let t = 0; const eventos = [{ t: 0.05, tipo: 'apito' }], srt = { pt: [], en: [] }, legendas = [];
   blocos.forEach((x, i) => {
     x.de = t; x.voz = t + 0.05; x.ate = x.voz + Math.max(...idiomas.map(id => audios[id][i].duracao)) + (x.tipo === 'voto' ? 0.6 : 0.05);
-    for (const id of idiomas) { const f = voz.frases(naLegenda(x[id])).flatMap(s => semSobra(voz.dividirLegenda(s))); let u = x.voz; voz.repartirDuracao(f, audios[id][i].duracao - 0.25).forEach((d, k) => { if (!dois) legendas.push({ de: u, ate: u + d, texto: f[k] }); srt[id].push(`${srt[id].length + 1}\n${hora(u)} --> ${hora(u + d)}\n${f[k]}\n`); u += d; }); }
+    for (const id of idiomas) { const f = voz.frases(o.trocas ? o.trocas.reduce((s, [de, para]) => s.replaceAll(de, para), x[id]) : naLegenda(x[id])).flatMap(s => semSobra(voz.dividirLegenda(s))); let u = x.voz; voz.repartirDuracao(f, audios[id][i].duracao - 0.25).forEach((d, k) => { if (!dois) legendas.push({ de: u, ate: u + d, texto: f[k] }); srt[id].push(`${srt[id].length + 1}\n${hora(u)} --> ${hora(u + d)}\n${f[k]}\n`); u += d; }); }
     if (legendas.length) legendas[legendas.length - 1].ate = x.ate;   // a legenda fica até a cena acabar
     const d = x.ate - x.de;
     if (x.passe) eventos.push({ t: t + d * .35, tipo: 'chute' });

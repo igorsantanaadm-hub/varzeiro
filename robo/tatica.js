@@ -138,7 +138,7 @@ const TEM_LADO = m => MOVIMENTOS[m].faz.length > 0;
 const destacados = (time, m, lado) => (MOVIMENTOS[m].faz(lado).olha || []).map(p => time.jogadores[camisaDe(time, p)].nome);
 const mesmoNome = (a, b) => { const x = r.norm(a).split(' '), y = r.norm(b).split(' '); return !!a && !!b && (x.every(p => y.includes(p)) || y.every(p => x.includes(p))); };
 // Jogadas em que um jogador faz o papel sozinho: o fato tem que falar DELE (senão o desenho mostraria o jogador errado)
-const DE_UM = ['centroavante_recua', 'centroavante_circula', 'ponta_ataca_espaco', 'ponta_abre_lateral', 'volante_na_saida', 'meia_persegue'];
+const DE_UM = ['ponta_por_dentro', 'lateral_por_dentro', 'lateral_sobe', 'meia_chega_na_area', 'centroavante_recua', 'centroavante_circula', 'ponta_ataca_espaco', 'ponta_abre_lateral', 'volante_na_saida', 'meia_persegue'];
 // Fatos confirmados → jogadas que dá para desenhar (puro, testável)
 function jogadasDosFatos(time, afirmacoes) {
   const saida = [];
@@ -159,20 +159,45 @@ function jogadasDosFatos(time, afirmacoes) {
 const esquema = props => ({ type: 'OBJECT', properties: props, required: Object.keys(props) });
 const TXT = { type: 'STRING' }, lista = items => ({ type: 'ARRAY', items });
 async function buscarFatos(cfg, alvo, time, emAlta, agora = new Date()) {
-  const conf = Object.assign({}, cfg, emAlta ? { dias_busca: 75 } : { atemporal: true });
+  // análise tática boa sai pouco em português: aqui vale matéria em qualquer língua (a regra dos 2 veículos é a mesma)
+  const conf = Object.assign({}, cfg, { atemporal: true, qualquer_idioma: true, max_texto: 9000 }), extras = (cfg.veiculos_extras || []).concat(lerTemas().veiculos || []);
+  // a matéria tem que falar do time (nome em português, em inglês ou o nome inteiro da ESPN) e de pelo menos 2 titulares
+  const chaves = [alvo.nome, alvo.en, (alvo.time || {}).displayName].filter(Boolean).map(x => r.norm(x).split(' ')[0]).concat(/^Holanda/.test(alvo.nome) ? ['dutch', 'netherlands'] : []);
+  const boa = f => { const t = r.norm(f.titulo + ' ' + (f.completo || f.trecho)); return chaves.some(k => t.includes(k)) && Object.values(time.jogadores).filter(j => t.includes(r.norm(j.nome))).length >= 2; };
   const nomes = Object.values(time.jogadores).map(j => j.nome), papel = p => time.jogadores[camisaDe(time, p)].nome, ano = c.partesBR(new Date(agora)).ano;
-  const perguntas = emAlta ? ['como joga o ' + alvo.nome + ' análise tática esquema ' + ano, alvo.nome + ' ' + papel('centroavante') + ' ' + papel('volante') + ' posicionamento tática pressão laterais']
-    : ['como jogava ' + alvo.busca + ' esquema tático análise', alvo.busca + ' tática posicionamento ' + papel('centroavante') + ' ' + papel('volante') + ' laterais marcação'];
+  const temporada = (c.partesBR(new Date(agora)).mes >= 7 ? ano : ano - 1), t2 = temporada + '-' + String(temporada + 1).slice(2);
+  const perguntas = emAlta ? ['como joga o ' + alvo.nome + ' análise tática esquema temporada ' + t2, alvo.nome + ' tactical analysis ' + t2 + ' ' + papel('centroavante') + ' ' + papel('volante') + ' full-backs pressing']
+    : [(alvo.en || alvo.nome) + ' tactical analysis how they played ' + papel('centroavante') + ' ' + papel('volante') + ' full-backs pressing', 'como jogava ' + alvo.busca + ' esquema tático análise', ].slice(0, 2);
   const urls = new Set(), fontes = [];
-  for (const q of perguntas) for (const f of await s.pesquisar(q, conf)) if (!urls.has(f.url)) { urls.add(f.url); fontes.push(f); }
-  const boas = fontes.sort((a, b) => r.ehReconhecido(b.dominio, cfg.veiculos_extras) - r.ehReconhecido(a.dominio, cfg.veiculos_extras)).slice(0, 10).map((f, i) => Object.assign(f, { n: i + 1 }));
+  const buscar = async (q, max = 8) => { let n = 0; for (const f of await s.pesquisar(q, conf)) if (n < max && !urls.has(f.url) && boa(f)) { urls.add(f.url); fontes.push(f); n++; } };
+  for (const q of perguntas) await buscar(q);
+  const conhecido = f => r.ehOficial(f.dominio) || r.ehReconhecido(f.dominio, extras);
+  let boas = fontes.sort((a, b) => conhecido(b) - conhecido(a)).slice(0, 10).map((f, i) => Object.assign(f, { n: i + 1 }));
   if (boas.length < 2) return { afirmacoes: [], fontes: boas };
   const schema = esquema({ afirmacoes: lista(esquema({ texto: TXT, movimento: { type: 'STRING', enum: JOGADAS.concat('nenhum') }, lado: { type: 'STRING', enum: ['dir', 'esq', 'nenhum'] },
     jogadores: lista(TXT), status: { type: 'STRING', enum: r.STATUS }, fontes: lista({ type: 'INTEGER' }) })) });
-  const pedido = 'HOJE: ' + c.dataBR() + '\nTIME: ' + alvo.nome + (emAlta ? ' (temporada atual)' : ' (' + alvo.busca + ')') + '\nTITULARES: ' + nomes.join(', ') +
+  const pedido = () => 'HOJE: ' + c.dataBR() + '\nTIME: ' + alvo.nome + (emAlta ? ' (temporada atual)' : ' (' + alvo.busca + ')') + '\nTITULARES: ' + nomes.join(', ') +
     '\n\nJOGADAS QUE SABEMOS DESENHAR:\n' + JOGADAS.map(m => '- ' + m + ': ' + MOVIMENTOS[m].diz).join('\n') + '\n\nMATÉRIAS:\n' + boas.map(f => '[' + f.n + '] ' + f.dominio + (f.data ? ' (' + f.data + ')' : '') + ' — ' + f.titulo + '\n' + (f.completo || f.trecho)).join('\n\n');
-  const k = r.aplicarRegras(Object.assign({ veredito: '' }, await s.gemini(conf, P.TATICA_CHECAGEM, pedido, schema, 0.1, 'Checagem da tática')), boas, cfg.veiculos_extras || [], 1);
+  const checar = async () => r.aplicarRegras(Object.assign({ veredito: '' }, await s.gemini(capricho(conf), P.TATICA_CHECAGEM, pedido(), schema, 0.1, 'Checagem da tática')), boas, extras, 1);
+  let k = await checar();
+  // faltou fonte? busca dirigida para até 2 fatos de fonte única que sabemos desenhar, e checa tudo de novo
+  if (jogadasDosFatos(time, k.afirmacoes).length < 3) {
+    const sos = k.afirmacoes.filter(a => a.status === 'FONTE ÚNICA' && jogadasDosFatos(time, [{ ...a, status: 'CONFIRMADO' }]).length).slice(0, 2), antes = fontes.length;
+    for (const a of sos) await buscar(alvo.nome + ': ' + a.texto, 4);
+    if (fontes.length > antes) { c.log('  busca dirigida: +' + (fontes.length - antes) + ' matérias'); boas = boas.concat(fontes.filter(f => !f.n)).map((f, i) => Object.assign(f, { n: i + 1 })); k = await checar(); }
+  }
+  await conferirDesenhos(conf, time, k.afirmacoes);
   return { afirmacoes: k.afirmacoes, ajustes: k.ajustes, fontes: boas };
+}
+// Modelo mais caprichado para ler muita matéria e para escrever; se a cota dele acabar, o de sempre assume
+const capricho = cfg => (cfg.modelo_reserva ? Object.assign({}, cfg, { modelo: cfg.modelo_reserva, modelo_reserva: cfg.modelo }) : cfg);
+// 2ª leitura: o desenho mostra mesmo o que o fato diz? (no 1º teste, "aperta em bloco" virou o desenho de recuar) Sem resposta = não desenha.
+async function conferirDesenhos(cfg, time, afirmacoes) {
+  const itens = afirmacoes.filter(a => a.status === 'CONFIRMADO' && a.movimento !== 'nenhum' && jogadasDosFatos(time, [a]).length);
+  if (!itens.length) return;
+  const v = await s.gemini(cfg, P.TATICA_DESENHO, itens.map((a, i) => { const j = jogadasDosFatos(time, [a])[0]; return (i + 1) + '. FATO: ' + a.texto + '\n   DESENHO: ' + MOVIMENTOS[a.movimento].diz + ' (em destaque: ' + (destacados(time, j.movimento, j.lado).join(', ') || 'o time todo') + ')'; }).join('\n'),
+    esquema({ itens: lista(esquema({ n: { type: 'INTEGER' }, combina: { type: 'BOOLEAN' } })) }), 0, 'Conferência dos desenhos');
+  itens.forEach((a, i) => { const x = (v.itens || []).find(y => Number(y.n) === i + 1); if (!x || x.combina !== true) { c.log('  desenho não combina: [' + a.movimento + '] ' + a.texto); a.movimento = 'nenhum'; } });
 }
 // Time histórico não muda: os fatos confirmados ficam guardados e não gastam busca de novo
 async function fatosDoTime(cfg, alvo, time, emAlta) {
@@ -218,6 +243,7 @@ function cenasDoDuelo(A, B, jogA, jogB) {
   return lista;
 }
 const RUINS = /\b(venceria|ganharia|perderia|golearia|empataria|favorito|quem (?:ganha|vence|leva)|melhor time)\b/;
+const SEM_ACENTO = /(?<![\p{L}])(ate|saida|nao|voce|tatica|adversario|entao|tambem|area|so|proprio|espaco|direcao|posicao|marcacao|pressao|atras|tres)(?![\p{L}])/iu;
 // Conferência do texto pelo código (puro, testável): devolve [{ cena, problema }]
 function conferirTexto(k, cenas, cfg = {}) {
   const probs = [], porN = new Map((k.cenas || []).map(x => [Number(x.n), x]));
@@ -226,6 +252,7 @@ function conferirTexto(k, cenas, cfg = {}) {
     if (!x || !String(x.pt || '').trim() || !String(x.en || '').trim()) return diz('faltou a fala em português ou em inglês');
     const n = x.pt.trim().split(/\s+/).length;
     if (n > (c0.papel === 'capa' ? 18 : 30)) diz('fala longa demais (' + n + ' palavras)');
+    if (SEM_ACENTO.test(x.pt)) diz('falta acento: "' + x.pt.match(SEM_ACENTO)[0] + '"');
     if (/\d/.test(x.pt)) diz('número em algarismo na fala: escreva por extenso');
     const t = r.norm(x.pt);
     if (RUINS.test(t)) diz('não diga quem venceria nem quem é melhor');
@@ -255,7 +282,7 @@ async function escrever(cfg, tipo, times, cenas) {
   const base = 'TIPO: ' + NOMES[tipo] + '\nTIMES: ' + times.map(t => t.nome + ' (titulares: ' + Object.values(t.jogadores).map(j => j.nome).join(', ') + ')').join(' | ') + '\n\n' + blocoCenas(cenas);
   let k = null, probs = [];
   for (let t = 0; t < 3; t++) {
-    k = await s.gemini(cfg, P.TATICA_ROTEIRO, base + (k ? '\n\nSUA VERSÃO ANTERIOR (JSON):\n' + JSON.stringify(k) + '\n\nCORRIJA SÓ ISTO:\n' + probs.map(p => '- cena ' + p.cena + ': ' + p.problema).join('\n') : ''), schema, 0.6, 'Roteiro da tática');
+    k = await s.gemini(capricho(cfg), P.TATICA_ROTEIRO, base + (k ? '\n\nSUA VERSÃO ANTERIOR (JSON):\n' + JSON.stringify(k) + '\n\nCORRIJA SÓ ISTO:\n' + probs.map(p => '- cena ' + p.cena + ': ' + p.problema).join('\n') : ''), schema, 0.6, 'Roteiro da tática');
     probs = conferirTexto(k, cenas, cfg);
     if (!probs.length) {
       const v = await s.gemini(cfg, P.TATICA_REVISAO, base + '\n\nROTEIRO:\n' + k.cenas.map(x => 'CENA ' + x.n + ': pt "' + x.pt + '" | en "' + x.en + '" | tela "' + x.tela + '"').join('\n') + '\nTÍTULO: ' + k.titulo + '\nDESCRIÇÃO: ' + k.descricao,
@@ -305,7 +332,7 @@ function montarPauta(m, id, edicao, agora, validade) {
   const iso = new Date(agora).toISOString();
   const roteiro = { serie: NOMES[m.tipo], gancho_fala: falas[0], gancho_tela: nome, cenas: jog.map((b, i) => ({ noticia: b.dono === 'B' ? 2 : 1, fala: b.pt, tela: m.telas[i + 1] || nome, editoria: 'tática' })),
     fechamento_fala: falas[falas.length - 1], fechamento_tela: m.opcoes.map(o => o.letra + ' ' + o.nome).join(' · '), titulo: String(m.k.titulo || nome).trim().slice(0, 95), descricao: String(m.k.descricao || '').trim(),
-    pergunta: 'Qual você quer ver agora? ' + m.opcoes.map(o => o.letra + ') ' + o.nome).join('  '), hashtags: ['futebol', 'tatica'].concat(m.k.hashtags || []).slice(0, 6) };
+    pergunta: 'Qual você quer ver agora? ' + m.opcoes.map(o => o.letra + ') ' + o.nome).join('  '), hashtags: [...new Set(['futebol', 'tatica'].concat((m.k.hashtags || []).map(h => r.norm(h).replace(/[^a-z0-9]/g, '')).filter(Boolean)))].slice(0, 6) };
   return { id, criada_em: iso, status: 'aguardando', categoria: 'tatica', edicao, vence_em: new Date(new Date(agora).getTime() + validade * 3600000).toISOString(), tema: NOMES[m.tipo] + ': ' + nome,
     tatica: { tipo: m.tipo, chave: m.chave, opcoes: m.opcoes.map(({ letra, chave, nome: n }) => ({ letra, chave, nome: n })), times: m.times, blocos: m.blocos },
     noticias, noticias_fora: [], roteiro, duracao_estimada: r.estimarDuracao(roteiro), alertas: [], historico: [{ ts: iso, acao: 'criada (tática, ' + m.tipo + ')' }] };
@@ -351,10 +378,21 @@ async function produzir(pauta, pasta, cfg = c.lerConfig()) {
   c.log('1/2 narração: ' + x.blocos.length + ' blocos');
   const narr = await voz.gerar(x.blocos.map(b => ({ texto: b.pt })), cfg, pasta);
   c.log('2/2 desenho e montagem');
-  const v = await renderizar({ nome: 'tatica', blocos: x.blocos, times: x.times, idiomas: ['pt'], pasta, audios: { pt: narr.audios } });
+  const v = await renderizar({ nome: 'tatica', blocos: x.blocos, times: x.times, idiomas: ['pt'], pasta, audios: { pt: narr.audios }, trocas: trocasDaLegenda(x.times) });
   const segs = v.blocos.map((b, i) => ({ tipo: i === 0 ? 'gancho' : i === v.blocos.length - 1 ? 'fechamento' : 'cena', cena: i - 1, duracao: b.ate - b.de }));
   return { mp4: v.mp4, checagem: video.conferir(v.mp4, Object.assign({}, cfg, LIMITES)), voz: narr.motor, trilha: { titulo: 'trilha própria' }, animado: true, segs, semFoto: 0, cartoes: 0, prompts: [], imagensPorCena: [], creditos: [] };
 }
+// na fala, por extenso; na legenda, do jeito que se lê: "Brasil 82", "4-3-3" (puro, testável)
+function trocasDaLegenda(times) {
+  const { extenso } = require('./placar'), trocas = [];
+  for (const t of times) {
+    const ano = (t.nome.match(/\d+$/) || [])[0];
+    if (ano) { const n = Number(ano) % 100, dois = n < 20 ? extenso(n) : dezena(n); trocas.push([(Number(ano) > 1999 ? 'dois mil e ' : '') + dois, ano]); if (Number(ano) > 1999) trocas.push([dois, String(n)]); else trocas.unshift(['mil novecentos e ' + dois, '19' + ano]); }
+    trocas.push([t.formacao.split('-').map(x => extenso(Number(x))).join(' '), t.formacao]);
+  }
+  return trocas.sort((a, b) => b[0].length - a[0].length);
+}
+const dezena = n => ['', '', 'vinte', 'trinta', 'quarenta', 'cinquenta', 'sessenta', 'setenta', 'oitenta', 'noventa'][Math.floor(n / 10)] + (n % 10 ? ' e ' + ['', 'um', 'dois', 'três', 'quatro', 'cinco', 'seis', 'sete', 'oito', 'nove'][n % 10] : '');
 const LIMITES = { duracao_min_seg: 18, duracao_max_seg: 75 };
 
 // Teste sem publicar nem gravar pauta: node robo/tatica.js --teste [em_alta|historico|duelo] (workflow "Teste do Telegram", opção tática)
@@ -372,5 +410,5 @@ async function teste() {
   await c.telegramArquivo('sendVideo', { caption: ('🧪 TESTE da tática — nada foi publicado\n📌 ' + pauta.tema + '\n🎙️ ' + res.voz + '\n\n' + r.legendaRede(pauta, 'instagram')).slice(0, 1000), supports_streaming: true }, { video: res.mp4 });
 }
 
-module.exports = { TIPOS, NOMES, ARQ, ehTatica, lerTemas, proximoTipo, votacao, ordenarTemas, registrarVoto, nomeCurto, uniformeEspn, lerTime, timeDaLista, lideres, jogadasDosFatos, cenasDeUmTime, cenasDoDuelo, conferirTexto, fechar, montarPauta, criar, principal, produzir };
+module.exports = { trocasDaLegenda, TIPOS, NOMES, ARQ, ehTatica, lerTemas, proximoTipo, votacao, ordenarTemas, registrarVoto, nomeCurto, uniformeEspn, lerTime, timeDaLista, lideres, jogadasDosFatos, cenasDeUmTime, cenasDoDuelo, conferirTexto, fechar, montarPauta, criar, principal, produzir };
 if (require.main === module && process.argv[2] === '--teste') teste().catch(async e => { await c.avisarErro('teste da tática', e); process.exit(1); });

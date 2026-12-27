@@ -219,10 +219,10 @@ async function pesquisar(consulta, cfg = {}, dominios) {
   }
   const j = await resp.json();
   return (j.results || []).filter(x => x && x.url && !r.naoConta(r.host(x.url), cfg.fontes_ignoradas || []))
-    .filter(x => r.ehOficial(r.host(x.url)) || r.emPortugues((x.title || '') + ' ' + (x.content || '')))
+    .filter(x => cfg.qualquer_idioma || r.ehOficial(r.host(x.url)) || r.emPortugues((x.title || '') + ' ' + (x.content || '')))
     .map(x => ({
       titulo: x.title || '', url: x.url, dominio: r.host(x.url), data: x.published_date || '',
-      trecho: r.limpa(x.content).slice(0, 900), completo: r.limpa(x.raw_content).slice(0, 5000),
+      trecho: r.limpa(x.content).slice(0, 900), completo: r.limpa(x.raw_content).slice(0, cfg.max_texto || 5000),
     }));
 }
 
