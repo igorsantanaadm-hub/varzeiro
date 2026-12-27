@@ -332,7 +332,8 @@ REGRAS:
 - Cada fala: 1 a 3 frases curtas, de 10 a 24 palavras no total. A capa: até 14 palavras, com uma pergunta que cita jogador ou problema concreto.
 - Todo número POR EXTENSO na fala, inclusive formação ("quatro três três") e o ano do time ("oitenta e dois").
 - Português certo, com TODOS os acentos (até, saída, não, você, tática, adversário). Time histórico: verbos no passado. Time em alta: presente.
-- Sem jargão solto ("amplitude", "terço final", "choque de estilos"): diga o que o jogador faz. Sem adjetivo vazio, sem deboche, sem torcer. Não use travessão.
+- Inglês de comentarista: "playing out from the back", "The answer?" (nunca "ball exit" nem "the way out would be").
+- Sem jargão solto ("amplitude", "terço final", "volume ofensivo", "choque de estilos"): diga o que o jogador faz. Sem adjetivo vazio, sem deboche, sem torcer. Não use travessão.
 - Cada cena puxa a próxima; não comece duas falas do mesmo jeito. Não peça para seguir nem fale da votação: o sistema põe.
 PARA CADA CENA: n (número dela), pt (a fala), en (a mesma fala em inglês natural, com números por extenso), tela (até 5 palavras, resumo da jogada).
 - titulo: até 70 caracteres, com o nome do time (no duelo, os dois) como está em TIMES, com ALGARISMOS. descricao: 1 ou 2 frases sobre o que o vídeo

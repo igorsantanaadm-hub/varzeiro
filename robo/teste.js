@@ -1437,6 +1437,22 @@ t('placar: config — ligas com código e nome, edições com tipo e largada', (
     assert.ok(!/undefined/.test(pa.formatarPauta(p)));
     assert.strictEqual(require('./revisor').decidirVideo(p, { checagem: { problemas: [] } }, cfgReal, new Date('2026-12-28T20:00:00Z')).acao, 'aprovar');
   });
+  t('tática: quem recua no desenho é quem a matéria cita; apelido e uniforme dos clubes de hoje', () => {
+    const nomes = ['Goleiro', 'Rafinha', 'Filipe Luís', 'Gerson', 'Caio', 'Marí', 'Arrascaeta', 'Willian Arão', 'Gabigol', 'Everton Ribeiro', 'Bruno Henrique'];
+    const fla = tt.timeDaLista({ nome: 'Flamengo 2019', formacao: '4-2-3-1', lugares: nomes, uniforme: { camisa: '#C8102E', detalhe: '#17120F' } });
+    const f = jogadores => [{ texto: 'x', movimento: 'volante_na_saida', status: 'CONFIRMADO', lado: 'nenhum', jogadores }];
+    assert.strictEqual(tt.jogadasDosFatos(fla, f(['Willian Arão'])).length, 0, 'sem trocar, o desenho mostraria o Gerson');
+    const certo = tt.acertarVolante(fla, f(['Willian Arão']));
+    assert.strictEqual(certo.jogadores[certo.lugares[4]].nome, 'Willian Arão');
+    assert.strictEqual(certo.jogadores[certo.lugares[8]].nome, 'Gerson');
+    assert.strictEqual(tt.jogadasDosFatos(certo, f(['Willian Arão'])).length, 1);
+    assert.strictEqual(tt.acertarVolante(fla, f(['Gabigol'])), fla, 'atacante não vira volante');
+    assert.strictEqual(tt.nomeCurto({ displayName: 'Gabriel Barbosa' }), 'Gabigol');
+    assert.strictEqual(tt.nomeCurto({ displayName: 'Bruno Henrique' }, true), 'Bruno Henrique');
+    for (const [n, u] of Object.entries(tt.lerTemas().uniformes)) for (const k of ['camisa', 'detalhe', 'calcao', 'meia', 'numero']) assert.match(u[k], /^#[0-9A-F]{6}$/i, n);
+    assert.strictEqual(tt.uniformeDoClube({ displayName: 'Arsenal' }).camisa, '#DB0007');
+    assert.strictEqual(tt.uniformeDoClube({ displayName: 'Clube Qualquer' }), null);
+  });
   t('tática: a legenda mostra algarismo (time e formação) e a falta de acento é apontada', () => {
     const leg = (times, x) => tt.trocasDaLegenda(times).reduce((v, [de, para]) => v.replaceAll(de, para), x);
     assert.strictEqual(leg([santos, holanda], 'Santos de sessenta e dois e Holanda de setenta e quatro, no quatro três três.'), 'Santos de 62 e Holanda de 74, no 4-3-3.');
