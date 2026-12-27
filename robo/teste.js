@@ -2316,6 +2316,7 @@ t('confronto: 11 de cada lado sem ninguém tapado, destaques existem, falas nos 
   for (const [nome, blocos] of Object.entries(VIDEOS)) {
     const [ta, tb] = ELENCO[nome], camisas = { A: Object.keys(T[ta].jogadores), B: tb ? Object.keys(T[tb].jogadores) : [] };
     assert.strictEqual(blocos[blocos.length - 1].tipo, 'voto', nome + ': o público escolhe o próximo');
+    for (const o of blocos[blocos.length - 1].opcoes) assert.strictEqual(o.times.length, nome === 'dois-duelos' ? 2 : 1, nome + ': a votação oferece o mesmo tipo de vídeo (duelo só no duelo)');
     for (const [i, b] of blocos.entries()) {
       const onde = nome + ' bloco ' + i; assert.ok(b.pt && b.en, onde + ' sem fala');
       if (tb) assert.ok(!/\d+ ?[ax] ?\d+|vence|ganha|\bwins?\b/i.test(b.pt + ' ' + b.en), onde + ': duelo não prevê placar nem vencedor');

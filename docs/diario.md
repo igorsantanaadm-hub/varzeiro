@@ -251,3 +251,4 @@
 - Tática: `confronto/movimentos.js` tem 11 movimentos prontos em 7 formações (os lugares seguem a ordem da ESPN), legenda na tela e 2 vídeos novos: `holanda-74` e `barcelona-hoje`. +2 testes (152).
 - ESPN testada: escalação e formação completas nos jogos atuais; nos antigos varia (2010 sem jogadores; antes de 2011, sem formação).
 - Falta: a IA escolher o tema e escrever o roteiro sozinha, a checagem de 2 fontes, e trocar a grade (`config.yml`, `pautas.yml` e a recepção da Cloudflare).
+- Ajuste do Igor: a votação do fim oferece o mesmo tipo de vídeo. Time em alta → outros times em alta (Flamengo, Arsenal, PSG); histórico → outros históricos (Brasil 82, Santos 62, Milan 89); duelos só no duelo.

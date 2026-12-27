@@ -25,13 +25,26 @@ const ALVES_SOBE = junta(BLOCO, { B: { 2: [9, 45] } });
 const LANCAMENTO = junta(ALVES_SOBE, { A: { 11: [14, 74], 10: [38, 61], 7: [80, 52] }, B: { 2: [9, 57] } });
 const COBERTURA = junta(LANCAMENTO, { B: { 16: [50, 79], 14: [25, 82], 3: [70, 80] } });
 
-// Votação: siglas e anos servem nos dois idiomas. Cores = camisa (e listra) de cada boneco.
+// Votação (27/12/2026, Igor): cada modelo pergunta sobre o próprio tipo. Duelo oferece duelos; time em alta, outros times em alta; histórico, outros históricos.
+// Votação do duelo: siglas e anos servem nos dois idiomas. Cores = camisa (e listra) de cada boneco.
 const OPCOES = [
   { letra: 'A', times: [[{ pt: 'HOL 74', en: 'NED 74' }, { camisa: '#FF7A1A', calcao: '#FFFFFF', meia: '#FF7A1A', detalhe: '#17120F' }], ['ESP 2010', { camisa: '#D5202E', calcao: '#1D2F66', meia: '#1D2F66', detalhe: '#FFD21F' }]] },
   { letra: 'B', times: [['SANTOS 62', { camisa: '#FFFFFF', calcao: '#FFFFFF', meia: '#FFFFFF', detalhe: '#D8DCE2' }], ['MILAN 89', { camisa: '#C8102E', listra: '#17120F', calcao: '#FFFFFF', meia: '#FFFFFF', detalhe: '#17120F' }]] },
   { letra: 'C', times: [['BRA 2002', { camisa: '#FFD21F', calcao: '#1F5FD0', meia: '#FFFFFF', detalhe: '#0B8F47' }], ['FRA 98', { camisa: '#2348A8', calcao: '#FFFFFF', meia: '#D5202E', detalhe: '#FFFFFF' }]] },
 ];
 const VOTO = { tipo: 'voto', opcoes: OPCOES, pt: 'Qual você quer ver agora: A, B ou C? Comenta a letra! A mais votada vira o próximo vídeo.', en: 'Which one is next: A, B or C? Comment the letter! The top pick becomes our next video.' };
+
+const votoDeTime = times => ({ tipo: 'voto', opcoes: times.map((t, i) => ({ letra: 'ABC'[i], times: [t] })),
+  pt: 'Qual time você quer ver agora: A, B ou C? Comenta a letra! O mais votado vira o próximo vídeo.', en: 'Which team is next: A, B or C? Comment the letter! The top pick becomes our next video.' });
+const VOTO_HISTORICO = votoDeTime([
+  [{ pt: 'BRASIL 82', en: 'BRAZIL 82' }, { camisa: '#FFD21F', calcao: '#1F5FD0', meia: '#FFFFFF', detalhe: '#0B8F47' }],
+  ['SANTOS 62', { camisa: '#FFFFFF', calcao: '#FFFFFF', meia: '#FFFFFF', detalhe: '#D8DCE2' }],
+  ['MILAN 89', { camisa: '#C8102E', listra: '#17120F', calcao: '#FFFFFF', meia: '#FFFFFF', detalhe: '#17120F' }]]);
+// ESPN em 27/12/2026: Flamengo terminou o Brasileirão em 1º; Arsenal e PSG lideram o Inglês e o Francês
+const VOTO_EM_ALTA = votoDeTime([
+  ['FLAMENGO', { camisa: '#C8102E', faixa: '#17120F', calcao: '#FFFFFF', meia: '#C8102E', detalhe: '#17120F' }],
+  ['ARSENAL', { camisa: '#DB1A2B', manga: '#FFFFFF', calcao: '#FFFFFF', meia: '#DB1A2B', detalhe: '#FFFFFF' }],
+  ['PSG', { camisa: '#12224F', calcao: '#12224F', meia: '#12224F', detalhe: '#D5202E' }]]);
 
 // olha = em destaque, com nome · corre = deixa rastro · zona [x, y, largura, altura] · nota = etiqueta grande · passe [de, para]
 const VIDEOS = {
@@ -53,7 +66,7 @@ const VIDEOS = {
       pt: 'Atrás, o Busquets entrava entre os zagueiros, e os laterais subiam.', en: 'At the back, Busquets dropped between the centre backs, and the full backs flew forward.' },
     { tipo: 'compara', quadros: [{ estado: BRA_CORREDOR, dono: 'A', olha: ['A7', 'A4'], zona: [77, 54, 21, 34], bom: 1, cam: [70, 72, 1.4] }, { estado: BAR_PONTAS, dono: 'B', olha: ['B10', 'B7', 'B17'], zona: [36, 72, 28, 17], bom: 1, cam: [50, 75, 1.4] }],
       pt: 'Quarenta e um anos de diferença, e a mesma ideia: sair do lugar para abrir espaço.', en: 'Forty one years apart, and the same idea: leave your spot to open up space.' },
-    VOTO,
+    VOTO_HISTORICO,
   ],
   'dois-duelos': [
     { tipo: 'capa', capa: [['B', 10], ['A', 3]], pergunta: 1, pt: 'Quem marca o Messi, se ele sai da área?', en: 'Who marks Messi, if he leaves the box?' },
@@ -85,7 +98,7 @@ VIDEOS['holanda-74'] = montarApresentacao(T.holanda74, [   // modelo "time hist�
   { movimento: 'ponta_abre_lateral', lado: 'esq', pt: 'Na esquerda, o Rensenbrink vinha para dentro, e soltava o Krol no corredor.', en: 'On the left, Rensenbrink cut inside, and released Krol down the flank.' },
   { movimento: 'meia_persegue', lado: 'dir', pt: 'Sem a bola, o Neeskens perseguia o armador rival, até dentro do campo dele.', en: "Without the ball, Neeskens chased the other team's playmaker, deep into his own half." },
   { movimento: 'linha_alta', pt: 'E o time subia junto: a defesa ficava quase no meio de campo. O risco era a bola nas costas.', en: 'And they moved up together: the defence sat near the halfway line. The risk was the ball in behind.' },
-  VOTO,
+  VOTO_HISTORICO,
 ]);
 VIDEOS['barcelona-hoje'] = montarApresentacao(T.barcelona26, [   // modelo "time em alta" (dados da ESPN de 27/12/2026)
   { tipo: 'capa', capa: [['A', 11], ['A', 17]], rotulo: { pt: 'COMO JOGA?', en: 'HOW THEY PLAY' }, pt: 'Dezoito jogos, dezessete vitórias. Por que ninguém segura esse Barcelona?', en: 'Eighteen games, seventeen wins. Why can nobody stop this Barcelona?' },
@@ -95,7 +108,7 @@ VIDEOS['barcelona-hoje'] = montarApresentacao(T.barcelona26, [   // modelo "time
   { movimento: 'ponta_ataca_espaco', lado: 'esq', continua: true, pt: 'Aí abre o espaço. O Gordon arranca, e a bola chega na frente dele.', en: 'That opens the space. Gordon takes off, and the ball lands in front of him.' },
   { movimento: 'volante_na_saida', pt: 'Quem começa a jogada é o Rodri. Ele encosta nos zagueiros, e os dois meias sobem.', en: 'Rodri starts the move. He sits next to the centre backs, and both midfielders push up.' },
   { movimento: 'linha_alta', pt: 'O ponto fraco? A defesa joga adiantada, e sobra campo nas costas.', en: 'The weak spot? The defence plays high, and leaves grass behind.' },
-  VOTO,
+  VOTO_EM_ALTA,
 ]);
 // que times entram em cada vídeo: [A, B]
 const ELENCO = { 'como-jogavam': ['brasil70', 'barcelona11'], 'dois-duelos': ['brasil70', 'barcelona11'], 'holanda-74': ['holanda74'], 'barcelona-hoje': ['barcelona26'] };
