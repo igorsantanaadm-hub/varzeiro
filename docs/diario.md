@@ -253,3 +253,7 @@
 - `regras.js → ehSondagem` barra antes da IA "procurado por", "sonda", "interesse", "pode ser", "cogitado", "na mira", "perto de"; fica se a manchete já traz o fato (acerta, anuncia, oficializa, fecha com…). Proposta recebida e negociação oficial continuam. Triagem (nota 0) e encomenda também.
 - Nas manchetes reais, barrou "Rodrigo Caetano é procurado por gigante" e "Vasco fica perto de reforço". +1 teste.
 - A reserva do YouTube que eu tinha feito no mesmo PR saiu: o main já sobe pela API primeiro, com o Buffer de reserva (PR #31/#33).
+
+## 28/12/2026 — [motor] trilhas próprias
+- Pedido do Igor. Só havia 2 trilhas, iguais nos robôs. O compositor do Giro 60 (robo/compor.js) gerou mais 10 só deste canal, na paleta esporte, sem direito de terceiros e sem custo.
+- O sorteio evita as últimas 5. Para gerar mais: aumentar trilhas.quantas no config.yml e rodar node robo/compor.js.

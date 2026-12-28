@@ -211,6 +211,12 @@ cartoes:
 # sequência e próximo jogo vêm da ESPN. Sem modelo que sirva, a notícia sai com foto, como antes. false = desliga.
 modelos: true
 video_fps: 24                     # quadros por segundo do vídeo animado (24 = cinema; mais = mais minutos do GitHub)
+# Trilhas (28/12/2026, [motor], veio do Giro 60): músicas próprias feitas por código (robo/compor.js), uma paleta por canal
+# (noticia, esporte, leve). Eram só 2, iguais nos robôs. Para gerar as que faltam: node robo/compor.js.
+trilhas:
+  canal: VARzeiro
+  paleta: esporte
+  quantas: 10
 # Voz: "gemini" (mais natural; 1 pedido por vídeo na cota grátis) ou "kokoro" (roda no servidor).
 # Se o Gemini falhar, o vídeo sai com o Kokoro (avisa no Telegram). Rode "Amostras de voz" para ouvir as opções.
 voz_motor: gemini

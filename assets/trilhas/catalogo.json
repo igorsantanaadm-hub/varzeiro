@@ -16,5 +16,275 @@
     "licenca": "própria",
     "fonte": "composta por código, sem amostras de terceiros; copiada do Jararaca (mesmo dono)",
     "adicionada_em": "2026-11-24T00:00:00.000Z"
+  },
+  {
+    "arquivo": "propria-varzeiro-01.mp3",
+    "id": "propria-varzeiro-01",
+    "titulo": "pluck · menor · batida reta (119 bpm)",
+    "autor": "robo/compor.js (código próprio)",
+    "licenca": "própria",
+    "fonte": "composta por código, sem amostras de terceiros",
+    "receita": {
+      "id": "propria-varzeiro-01",
+      "canal": "VARzeiro",
+      "paleta": "esporte",
+      "n": 1,
+      "bpm": 119,
+      "tom": 45,
+      "modo": "menor",
+      "acordes": [
+        0,
+        6,
+        5,
+        6
+      ],
+      "timbre": "pluck",
+      "batida": "reta",
+      "semente": 909578535
+    },
+    "adicionada_em": "2026-12-28T23:52:31.746Z"
+  },
+  {
+    "arquivo": "propria-varzeiro-02.mp3",
+    "id": "propria-varzeiro-02",
+    "titulo": "pluck · menor · batida quebrada (119 bpm)",
+    "autor": "robo/compor.js (código próprio)",
+    "licenca": "própria",
+    "fonte": "composta por código, sem amostras de terceiros",
+    "receita": {
+      "id": "propria-varzeiro-02",
+      "canal": "VARzeiro",
+      "paleta": "esporte",
+      "n": 2,
+      "bpm": 119,
+      "tom": 48,
+      "modo": "menor",
+      "acordes": [
+        0,
+        6,
+        5,
+        6
+      ],
+      "timbre": "pluck",
+      "batida": "quebrada",
+      "semente": 997891295
+    },
+    "adicionada_em": "2026-12-28T23:52:37.253Z"
+  },
+  {
+    "arquivo": "propria-varzeiro-03.mp3",
+    "id": "propria-varzeiro-03",
+    "titulo": "eletrico · menor · batida quebrada (125 bpm)",
+    "autor": "robo/compor.js (código próprio)",
+    "licenca": "própria",
+    "fonte": "composta por código, sem amostras de terceiros",
+    "receita": {
+      "id": "propria-varzeiro-03",
+      "canal": "VARzeiro",
+      "paleta": "esporte",
+      "n": 3,
+      "bpm": 125,
+      "tom": 47,
+      "modo": "menor",
+      "acordes": [
+        0,
+        5,
+        2,
+        6
+      ],
+      "timbre": "eletrico",
+      "batida": "quebrada",
+      "semente": 353057125
+    },
+    "adicionada_em": "2026-12-28T23:52:41.949Z"
+  },
+  {
+    "arquivo": "propria-varzeiro-04.mp3",
+    "id": "propria-varzeiro-04",
+    "titulo": "eletrico · menor · batida reta (120 bpm)",
+    "autor": "robo/compor.js (código próprio)",
+    "licenca": "própria",
+    "fonte": "composta por código, sem amostras de terceiros",
+    "receita": {
+      "id": "propria-varzeiro-04",
+      "canal": "VARzeiro",
+      "paleta": "esporte",
+      "n": 4,
+      "bpm": 120,
+      "tom": 48,
+      "modo": "menor",
+      "acordes": [
+        0,
+        6,
+        5,
+        6
+      ],
+      "timbre": "eletrico",
+      "batida": "reta",
+      "semente": 799847896
+    },
+    "adicionada_em": "2026-12-28T23:52:48.121Z"
+  },
+  {
+    "arquivo": "propria-varzeiro-05.mp3",
+    "id": "propria-varzeiro-05",
+    "titulo": "pluck · maior · batida quebrada (120 bpm)",
+    "autor": "robo/compor.js (código próprio)",
+    "licenca": "própria",
+    "fonte": "composta por código, sem amostras de terceiros",
+    "receita": {
+      "id": "propria-varzeiro-05",
+      "canal": "VARzeiro",
+      "paleta": "esporte",
+      "n": 5,
+      "bpm": 120,
+      "tom": 45,
+      "modo": "maior",
+      "acordes": [
+        3,
+        0,
+        4,
+        5
+      ],
+      "timbre": "pluck",
+      "batida": "quebrada",
+      "semente": 369602223
+    },
+    "adicionada_em": "2026-12-28T23:52:53.999Z"
+  },
+  {
+    "arquivo": "propria-varzeiro-06.mp3",
+    "id": "propria-varzeiro-06",
+    "titulo": "pluck · maior · batida reta (125 bpm)",
+    "autor": "robo/compor.js (código próprio)",
+    "licenca": "própria",
+    "fonte": "composta por código, sem amostras de terceiros",
+    "receita": {
+      "id": "propria-varzeiro-06",
+      "canal": "VARzeiro",
+      "paleta": "esporte",
+      "n": 6,
+      "bpm": 125,
+      "tom": 47,
+      "modo": "maior",
+      "acordes": [
+        3,
+        0,
+        4,
+        5
+      ],
+      "timbre": "pluck",
+      "batida": "reta",
+      "semente": 360833561
+    },
+    "adicionada_em": "2026-12-28T23:52:58.999Z"
+  },
+  {
+    "arquivo": "propria-varzeiro-07.mp3",
+    "id": "propria-varzeiro-07",
+    "titulo": "pluck · menor · batida reta (117 bpm)",
+    "autor": "robo/compor.js (código próprio)",
+    "licenca": "própria",
+    "fonte": "composta por código, sem amostras de terceiros",
+    "receita": {
+      "id": "propria-varzeiro-07",
+      "canal": "VARzeiro",
+      "paleta": "esporte",
+      "n": 7,
+      "bpm": 117,
+      "tom": 50,
+      "modo": "menor",
+      "acordes": [
+        0,
+        3,
+        5,
+        4
+      ],
+      "timbre": "pluck",
+      "batida": "reta",
+      "semente": 554798184
+    },
+    "adicionada_em": "2026-12-28T23:53:03.994Z"
+  },
+  {
+    "arquivo": "propria-varzeiro-08.mp3",
+    "id": "propria-varzeiro-08",
+    "titulo": "eletrico · maior · batida reta (122 bpm)",
+    "autor": "robo/compor.js (código próprio)",
+    "licenca": "própria",
+    "fonte": "composta por código, sem amostras de terceiros",
+    "receita": {
+      "id": "propria-varzeiro-08",
+      "canal": "VARzeiro",
+      "paleta": "esporte",
+      "n": 8,
+      "bpm": 122,
+      "tom": 48,
+      "modo": "maior",
+      "acordes": [
+        0,
+        5,
+        3,
+        4
+      ],
+      "timbre": "eletrico",
+      "batida": "reta",
+      "semente": 458522803
+    },
+    "adicionada_em": "2026-12-28T23:53:08.565Z"
+  },
+  {
+    "arquivo": "propria-varzeiro-09.mp3",
+    "id": "propria-varzeiro-09",
+    "titulo": "pluck · maior · batida reta (119 bpm)",
+    "autor": "robo/compor.js (código próprio)",
+    "licenca": "própria",
+    "fonte": "composta por código, sem amostras de terceiros",
+    "receita": {
+      "id": "propria-varzeiro-09",
+      "canal": "VARzeiro",
+      "paleta": "esporte",
+      "n": 9,
+      "bpm": 119,
+      "tom": 47,
+      "modo": "maior",
+      "acordes": [
+        0,
+        3,
+        5,
+        4
+      ],
+      "timbre": "pluck",
+      "batida": "reta",
+      "semente": 203972517
+    },
+    "adicionada_em": "2026-12-28T23:53:14.748Z"
+  },
+  {
+    "arquivo": "propria-varzeiro-10.mp3",
+    "id": "propria-varzeiro-10",
+    "titulo": "pluck · menor · batida quebrada (118 bpm)",
+    "autor": "robo/compor.js (código próprio)",
+    "licenca": "própria",
+    "fonte": "composta por código, sem amostras de terceiros",
+    "receita": {
+      "id": "propria-varzeiro-10",
+      "canal": "VARzeiro",
+      "paleta": "esporte",
+      "n": 10,
+      "bpm": 118,
+      "tom": 48,
+      "modo": "menor",
+      "acordes": [
+        0,
+        5,
+        2,
+        6
+      ],
+      "timbre": "pluck",
+      "batida": "quebrada",
+      "semente": 624227768
+    },
+    "adicionada_em": "2026-12-28T23:53:21.061Z"
   }
 ]
