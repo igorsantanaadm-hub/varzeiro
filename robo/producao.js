@@ -260,6 +260,13 @@ async function produzir(pauta, pasta, opcoes = {}) {
         (n === 0 ? await fotosBanco.buscarFoto(fotosBanco.reservaDaEditoria(cena.editoria), destino, usadas) : null) || null);
     }
   }
+  // fundo dos cartões (28/12/2026): foto do acervo aprovado por tema atrás do número, para a tela não ficar só de cor.
+  // O vídeo que o editor mandou refazer sai sem fundo (o cartão liso é o caminho seguro).
+  const fundos = [];
+  if (cfg.cartao_com_fundo !== false && !((pauta.revisor_video || {}).refeitos)) for (const [i, cena] of (k.cenas || []).entries()) {
+    if (!cartoes[i] || cena.sem_imagem) continue;
+    fundos[i] = await imagemDaCena(pauta, cena, 0, '', path.join(pasta, 'fundo' + i + '.jpg'), usadas, Object.assign({}, cfg, { ordem_imagens: ['temas'] }), mem.ultima);
+  }
   // estilo visual (24/12/2026, robo/estilos.js): redesenha as fotos num estilo diferente a cada vídeo; falhou, ficam as naturais
   const est = require('./estilos');
   const estilo = est.decidir(cfg, pauta, c.ARQ.pautas, { rapido: !!opcoes.blocosPorVoz }), viraram = est.cartoesParaCena(estilo, fotos, cartoes, i => nFotos.get(i), pasta);
@@ -268,7 +275,9 @@ async function produzir(pauta, pasta, opcoes = {}) {
     { id: pauta.id, texto: est.textoDaPauta(pauta), abrirNavegador: v.abrirNavegador, log: c.log, cfg: cfg,
       ia: (sistema, pedido, esquema) => require('./servicos').gemini(cfg, sistema, pedido, esquema, null, 'diretor de cena') });
   est.fecharCartoes(viraram, pauta.estilo, fotos, cartoes);
-  const fotoDoSegmento = s => s.tipo === 'fechamento' ? null : ((fotos[s.tipo === 'gancho' ? 0 : s.cena] || [])[s.tipo === 'gancho' ? 0 : s.foto] || null);
+  cartoes.forEach((x, i) => { if (!x) fundos[i] = null; else if (fundos[i]) cartoes[i] = Object.assign({}, x, { fundo: fundos[i].arquivo }); });
+  const abre = cartoes[0] ? fundos[0] : null;   // 1ª notícia em cartão: a abertura mostra a foto inteira, e o cartão vem depois
+  const fotoDoSegmento = s => s.tipo === 'fechamento' ? null : s.tipo === 'gancho' && abre ? abre : ((fotos[s.tipo === 'gancho' ? 0 : s.cena] || [])[s.tipo === 'gancho' ? 0 : s.foto] || null);
   // fonte na tela: os 2 veículos principais de cada notícia (o diferencial do canal: checagem aparecendo)
   const fonteDaCena = cena => {
     const n = (pauta.noticias || []).find(x => x.n === cena.noticia);
@@ -305,7 +314,7 @@ async function produzir(pauta, pasta, opcoes = {}) {
   const dadosDe = s => {
     const cena = s.tipo === 'cena' ? k.cenas[s.cena] : null;
     const base = cena || (s.tipo === 'gancho' ? principal : null);
-    const cartao = s.tipo === 'fechamento' ? null : (cena ? cartoes[s.cena] : cartoes[0]) || null;
+    const cartao = s.tipo === 'fechamento' ? null : (cena ? cartoes[s.cena] : abre ? null : cartoes[0]) || null;
     return { tela: s.tela, editoria: cena ? cena.editoria : (cartao ? principal.editoria : ''), indice: s.cena + 1, total,
       rotulo: s.tipo === 'fechamento' ? rotuloFechamento : rotulo, serie: k.serie || '',
       destaque: base ? base.destaque : '', contexto: cartao && base ? base.contexto || '' : '', cartao,
@@ -320,7 +329,7 @@ async function produzir(pauta, pasta, opcoes = {}) {
   if (cfg.animacao !== false && !opcoes.semAnimacao) {
     try {
       const anim = require('./animacao');
-      const cenas = anim.linhaDoTempo(segs, fotoDoSegmento, dadosDe);
+      const cenas = anim.cortarAbertura(anim.linhaDoTempo(segs, fotoDoSegmento, dadosDe), abre ? null : (fotos[0] || [])[1], cfg.abertura_corte_seg == null ? 1.5 : Number(cfg.abertura_corte_seg));
       c.log('3/4 filmagem animada: ' + cenas.length + ' cenas');
       const semSom = await anim.filmar(cenas, path.join(pasta, 'sem-som-animado.mp4'), cfg.video_fps || 24);
       c.log('4/4 áudio');
@@ -346,12 +355,13 @@ async function produzir(pauta, pasta, opcoes = {}) {
     mp4 = video.montar(segs, audios, pasta, destino, trilha);
   }
   const todas = [].concat(...fotos);
+  const comFundo = fotos.map((l, i) => fundos[i] ? l.concat(fundos[i]) : l);   // o fundo do cartão também leva crédito e descansa
   return { mp4, segs, frases, prompts, imagens: [...new Set(todas.filter(Boolean).map(f => f.arquivo))],
     semFoto: fotos.filter((l, i) => !l[0] && !cartoes[i] && !((k.cenas || [])[i] || {}).placar).length, cartoes: cartoes.filter(Boolean).length,
     // o que entrou em cada cena (para o revisor recusar e para o crédito na legenda das redes)
-    imagensPorCena: fotos.map(l => [...new Map(l.filter(Boolean).map(f => [f.id || f.arquivo, { id: f.id || '', banco: f.banco || '',
+    imagensPorCena: comFundo.map(l => [...new Map(l.filter(Boolean).map(f => [f.id || f.arquivo, { id: f.id || '', banco: f.banco || '',
       credito: f.credito || '', ia: !!f.ia, video: !!f.video, do_acervo: !!f.do_acervo }])).values()]),
-    creditos: creditosDasImagens(fotos), cotaIA: imagensIA.USO.cota_esgotada,
+    creditos: creditosDasImagens(comFundo), cotaIA: imagensIA.USO.cota_esgotada,
     // limites da edição (placar: 10 a 90 s) valem sobre os gerais do config
     voz: narr.motor, trilha: trilha && trilha.info, animado, falhaAnimacao, checagem: video.conferir(mp4, Object.assign({}, cfg, pauta.limites || {})) };
 }

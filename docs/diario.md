@@ -259,3 +259,8 @@
 - Novo robo/temas.js + assets/temas.json: acervo aprovado a olho por tema, achado pelas palavras da notícia. Vale com a conferência fora do ar.
 - Imagem usada descansa 5 dias (config descanso_imagens_dias) e a recusada numa pauta (editor ou "cena N: ...") não volta em nenhuma; as do acervo saem com 2 recusas.
 - O roteiro agora diz imagem_mostra e imagem_evita, e a conferência reprova pelo que não pode aparecer. Falta ver com o Gemini de verdade.
+
+## 28/12/2026 — [motor] aberturas, fundo dos cartões
+- Pedido do Igor. Abertura: a imagem chega com impulso e a 2ª entra a 1,5 s (config abertura_corte_seg); se a 1ª notícia é cartão, a abertura mostra a foto e o cartão vem depois. O título da abertura tem que dar para entender sem som.
+- Cartões ganham atrás uma foto do acervo aprovado por tema, escurecida (config cartao_com_fundo). Vídeo que o editor mandou refazer sai com o cartão liso.
+- Edições de placar: o título da abertura é o resultado do jogo de destaque, não "Fechamento da noite".

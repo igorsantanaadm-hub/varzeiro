@@ -202,6 +202,8 @@ tentativas_imagem: 2              # quantas vezes cada imagem de IA é gerada at
 pausa_cota_imagens_horas: 4       # acabou a cota da Cloudflare: fica X horas sem tentar a IA (vai direto para as fotos de banco)
 acervo_dias: 2                    # imagens aprovadas ficam guardadas X dias: o "refazer vídeo" reaproveita e só troca as reclamadas
 descanso_imagens_dias: 5          # imagem que saiu nos últimos X dias não volta antes disso (0 = desliga)
+cartao_com_fundo: true             # foto aprovada por tema, escurecida, atrás dos cartões (false = só a cor)
+abertura_corte_seg: 1.5           # a 2ª imagem entra na abertura aos X segundos (0 = sem corte)
 # Cartões (07/12/2026): estas editorias NÃO usam foto. A tela vira um cartão com o número principal grande, a frase-chave
 # e um ícone (colunas, grafico, moeda, balanca, apito, cartoes). O ícone muda sozinho pelo assunto (ex.: cartão vermelho →
 # cartões). Arbitragem: foto de árbitro quase sempre é de alguém reconhecível ou de outro jogo. Para voltar a usar foto

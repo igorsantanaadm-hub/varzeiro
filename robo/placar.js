@@ -151,7 +151,7 @@ function montarRoteiro(tipo, blocos, dia, opcoes = {}) {
   const nomes = blocos.map(b => b.competicao);
   const quando = tipo === 'placar' ? 'Placar de ontem' : 'Fechamento da noite';
   return r.nomeDoCanal({
-    gancho_fala: destaque ? falaGancho(destaque) : serie.nome + '.', gancho_tela: serie.nome + (opcoes.incompleto ? ' (pode estar incompleto)' : ''),
+    gancho_fala: destaque ? falaGancho(destaque) : serie.nome + '.', gancho_tela: (destaque ? destaque.mandante + ' ' + destaque.gols_mandante + ' x ' + destaque.gols_visitante + ' ' + destaque.visitante : serie.nome) + (opcoes.incompleto ? ' (pode estar incompleto)' : ''),
     gancho_jogo: destaque ? destaque.id : null,
     cenas, fechamento_fala: serie.fala, fechamento_tela: serie.tela, serie: serie.nome,
     titulo: quando + ' (' + dataCurta(dia) + '): ' + nomes.slice(0, 3).join(', ') + (nomes.length > 3 ? ' e mais' : '') + ' | VARzeiro',
