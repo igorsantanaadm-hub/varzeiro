@@ -189,3 +189,5 @@
 {"video_id":"V261227-3","data":"2026-12-28T02:23:15.878Z","status":"aprovado","titulo":"Fechamento da noite (27/12): Premier League | VARzeiro","duracao":21.541667,"edicao":"fechamento"}
 {"video_id":"V261227-3","data":"2026-12-28T02:50:57.463Z","status":"publicado","rede":"instagram","url":"https://www.instagram.com/reel/DheeCy-TGML/","agendada":true,"titulo":"Fechamento da noite (27/12): Premier League | VARzeiro"}
 {"video_id":"V261227-3","data":"2026-12-28T02:51:06.400Z","status":"publicado","rede":"facebook","url":"https://www.facebook.com/reel/1556528679632492/","agendada":true,"titulo":"Fechamento da noite (27/12): Premier League | VARzeiro"}
+{"video_id":"V261228-1","data":"2026-12-28T10:23:38.385Z","status":"aguardando_aprovacao","categoria":"placar","duracao":20.375,"gancho":"Chelsea vence Conventry City por três a um.","titulo":"Placar de ontem (27/12): Premier League | VARzeiro","cenas":1,"imagens":0,"minutos_producao":0.7,"trilha":"propria-documentario.mp3"}
+{"video_id":"V261228-1","data":"2026-12-28T10:23:38.387Z","status":"aprovado","titulo":"Placar de ontem (27/12): Premier League | VARzeiro","duracao":20.375,"edicao":"placar"}
