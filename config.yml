@@ -252,6 +252,9 @@ buffer_auto:
 # Chave do Buffer (BUFFER_API_KEY) criada em 04/12/2026 e VENCE EM 04/12/2027: antes disso, gere outra
 # em Buffer → Settings → API e troque o segredo no GitHub.
 # redes que vão no pacote manual (você sobe no Buffer e toca em "✅ Agendado no Buffer")
+# YouTube direto (28/12/2026): true = os vídeos curtos sobem pela API oficial do YouTube, assim que os 3 segredos estiverem
+# no GitHub (docs/youtube-automatico.md). O Buffer fica de reserva: sem os segredos, ou se a API recusar, vai por ele.
+youtube_direto: true
 youtube_categoria: "17"           # categoria do vídeo no YouTube (obrigatória no Buffer): 17 = Esportes
 buffer_manual: []                 # vazio: YouTube e TikTok vão no automático, no mesmo horário do Instagram
 
