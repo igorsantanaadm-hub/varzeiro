@@ -1,0 +1,263 @@
+{
+  "id": "V261228-1",
+  "criada_em": "2026-12-28T10:20:24.928Z",
+  "status": "aprovada",
+  "categoria": "placar",
+  "edicao": {
+    "nome": "placar",
+    "tipo": "placar",
+    "texto": "08:00",
+    "publicar_em": "2026-12-28T11:00:00.000Z"
+  },
+  "vence_em": "2026-12-28T14:20:24.928Z",
+  "tema": "Placar de ontem: Premier League",
+  "placar": {
+    "dia": "2026-12-27",
+    "fonte": "espn",
+    "incompleto": false,
+    "falhas": [],
+    "jogos": [
+      {
+        "id": "401878736",
+        "liga": "eng.1",
+        "competicao": "Premier League",
+        "inicio": "2026-12-27T14:00:00.000Z",
+        "dia": "2026-12-27",
+        "estado": "post",
+        "situacao": "STATUS_FULL_TIME",
+        "detalhe": "Finalizado",
+        "adiado": false,
+        "final": true,
+        "mandante": "Conventry City",
+        "visitante": "Chelsea",
+        "gols_mandante": 1,
+        "gols_visitante": 3,
+        "penaltis": null
+      },
+      {
+        "id": "401879195",
+        "liga": "eng.1",
+        "competicao": "Premier League",
+        "inicio": "2026-12-27T16:30:00.000Z",
+        "dia": "2026-12-27",
+        "estado": "post",
+        "situacao": "STATUS_FULL_TIME",
+        "detalhe": "Finalizado",
+        "adiado": false,
+        "final": true,
+        "mandante": "Manchester United",
+        "visitante": "Nottingham Forest",
+        "gols_mandante": 2,
+        "gols_visitante": 0,
+        "penaltis": null
+      },
+      {
+        "id": "401878735",
+        "liga": "eng.1",
+        "competicao": "Premier League",
+        "inicio": "2026-12-27T19:00:00.000Z",
+        "dia": "2026-12-27",
+        "estado": "post",
+        "situacao": "STATUS_FULL_TIME",
+        "detalhe": "Finalizado",
+        "adiado": false,
+        "final": true,
+        "mandante": "Crystal Palace",
+        "visitante": "Arsenal",
+        "gols_mandante": 1,
+        "gols_visitante": 1,
+        "penaltis": null
+      }
+    ],
+    "cortados": [],
+    "em_andamento": 0
+  },
+  "limites": {
+    "duracao_min_seg": 10,
+    "duracao_max_seg": 90
+  },
+  "noticias": [
+    {
+      "n": 1,
+      "manchete": "Premier League: resultados de 27/12",
+      "veiculo": "ESPN",
+      "link": "https://www.espn.com.br/futebol/resultados",
+      "assunto": "Premier League — resultados de 27/12",
+      "editoria": "resultados",
+      "nota": 10,
+      "violencia": false,
+      "fontes": [
+        {
+          "n": 1,
+          "dominio": "espn.com.br",
+          "url": "https://www.espn.com.br/futebol/resultados",
+          "titulo": "Resultados de Premier League — ESPN",
+          "data": "2026-12-27",
+          "trecho": "Conventry City 1 x 3 Chelsea; Manchester United 2 x 0 Nottingham Forest; Crystal Palace 1 x 1 Arsenal",
+          "completo": ""
+        }
+      ],
+      "checagem": {
+        "fato_central": "Premier League (27/12): Conventry City 1 x 3 Chelsea; Manchester United 2 x 0 Nottingham Forest; Crystal Palace 1 x 1 Arsenal",
+        "ressalvas": "",
+        "lados": "",
+        "data_do_fato": "2026-12-27",
+        "veredito": "PASSA",
+        "motivo": "",
+        "afirmacoes": [
+          {
+            "texto": "Conventry City 1 x 3 Chelsea",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1
+            ]
+          },
+          {
+            "texto": "Manchester United 2 x 0 Nottingham Forest",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1
+            ]
+          },
+          {
+            "texto": "Crystal Palace 1 x 1 Arsenal",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "noticias_fora": [],
+  "roteiro": {
+    "gancho_fala": "Chelsea vence Conventry City por três a um.",
+    "gancho_tela": "Placar de ontem",
+    "gancho_jogo": "401878736",
+    "cenas": [
+      {
+        "noticia": 1,
+        "editoria": "resultados",
+        "tela": "Premier League",
+        "destaque": "",
+        "imagens": [],
+        "imagem_prompt": "scoreboard",
+        "imagem_ia": "",
+        "fala": "Na Premier League: Conventry City um, Chelsea três. Manchester United dois, Nottingham Forest zero. Crystal Palace um, Arsenal um.",
+        "placar": {
+          "competicao": "Premier League",
+          "liga": "eng.1",
+          "dia": "2026-12-27",
+          "jogos": [
+            {
+              "id": "401878736",
+              "liga": "eng.1",
+              "competicao": "Premier League",
+              "inicio": "2026-12-27T14:00:00.000Z",
+              "dia": "2026-12-27",
+              "estado": "post",
+              "situacao": "STATUS_FULL_TIME",
+              "detalhe": "Finalizado",
+              "adiado": false,
+              "final": true,
+              "mandante": "Conventry City",
+              "visitante": "Chelsea",
+              "gols_mandante": 1,
+              "gols_visitante": 3,
+              "penaltis": null
+            },
+            {
+              "id": "401879195",
+              "liga": "eng.1",
+              "competicao": "Premier League",
+              "inicio": "2026-12-27T16:30:00.000Z",
+              "dia": "2026-12-27",
+              "estado": "post",
+              "situacao": "STATUS_FULL_TIME",
+              "detalhe": "Finalizado",
+              "adiado": false,
+              "final": true,
+              "mandante": "Manchester United",
+              "visitante": "Nottingham Forest",
+              "gols_mandante": 2,
+              "gols_visitante": 0,
+              "penaltis": null
+            },
+            {
+              "id": "401878735",
+              "liga": "eng.1",
+              "competicao": "Premier League",
+              "inicio": "2026-12-27T19:00:00.000Z",
+              "dia": "2026-12-27",
+              "estado": "post",
+              "situacao": "STATUS_FULL_TIME",
+              "detalhe": "Finalizado",
+              "adiado": false,
+              "final": true,
+              "mandante": "Crystal Palace",
+              "visitante": "Arsenal",
+              "gols_mandante": 1,
+              "gols_visitante": 1,
+              "penaltis": null
+            }
+          ]
+        }
+      }
+    ],
+    "fechamento_fala": "Esses foram os placares de ontem. Ao meio-dia tem o giro da bola: segue o VARzeiro.",
+    "fechamento_tela": "Meio-dia tem *giro*",
+    "serie": "Placar de ontem",
+    "titulo": "Placar de ontem (27/12): Premier League | VARzeiro",
+    "descricao": "Os resultados de 27/12, competição por competição. Fonte: ESPN.",
+    "pergunta": "Qual resultado mais te surpreendeu? 👇",
+    "hashtags": [
+      "futebol",
+      "placar",
+      "PremierLeague"
+    ]
+  },
+  "duracao_estimada": 19,
+  "alertas": [],
+  "historico": [
+    {
+      "ts": "2026-12-28T10:20:24.928Z",
+      "acao": "criada (placar, espn)"
+    },
+    {
+      "ts": "2026-12-28T10:21:23.518Z",
+      "acao": "revisor (placar): aprovar"
+    },
+    {
+      "ts": "2026-12-28T10:21:24.135Z",
+      "acao": "aprovada"
+    },
+    {
+      "ts": "2026-12-28T10:21:24.136Z",
+      "acao": "aprovada pelo agente revisor"
+    }
+  ],
+  "revisor": {
+    "modo": "sozinho",
+    "problemas": [
+      "revisor: abertura: A abertura cita apenas um jogo e falha em trazer o fato mais forte ou um panorama geral do giro."
+    ],
+    "conferencia": [],
+    "decisao": "aprovar",
+    "motivos": [],
+    "avisos": [
+      "a IA comentou (os placares conferem com a ESPN): revisor: abertura: A abertura cita apenas um jogo e falha em trazer o fato mais forte ou um panorama geral do giro."
+    ],
+    "tentativas": 0,
+    "passos": [
+      "aprovar"
+    ],
+    "em": "2026-12-28T10:21:23.518Z"
+  },
+  "telegram_msg": 311,
+  "mensagens": [
+    311
+  ],
+  "aprovada_em": "2026-12-28T10:21:24.135Z",
+  "producao_pedida": "2026-12-28T10:21:24.135Z"
+}
