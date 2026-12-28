@@ -7,6 +7,11 @@ O Buffer só publica **Shorts** (até 3 min, vertical). O resumo da semana do VA
 
 Enquanto os 3 segredos abaixo não estiverem no GitHub, o robô manda o vídeo e o pacote (título, descrição, capa) para você subir à mão.
 
+**Vídeos curtos também (28/12/2026):** o Buffer grátis aceita só 1 vídeo por dia no YouTube. Com estes mesmos 3 segredos e
+`config.yml → youtube_direto: true`, os vídeos curtos sobem direto pela API, logo depois do horário. **O Buffer é a reserva:** sem os
+segredos, vai tudo por ele, como antes; se a API recusar (token revogado, canal errado, cota ou limite do dia) ou falhar 3 vezes,
+o vídeo vai pelo Buffer na hora, com aviso no Telegram. Se o Buffer também recusar, chega o pacote para subir à mão.
+
 ## 1. Criar o app no Google Cloud (uma vez só, ~10 min)
 1. Abra **console.cloud.google.com**, com a conta Google que administra o canal do VARzeiro.
    Pode usar o projeto `robos-metricas` (o da chave de métricas) ou criar um novo.
