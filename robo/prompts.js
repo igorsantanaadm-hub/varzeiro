@@ -11,7 +11,7 @@ título, rebaixamento, classificação, lance de arbitragem/VAR que o país inte
 jogador ou técnico de time grande (confirmada), lesão de jogador importante, convocação, recorde, Champions e ligas da
 Europa quando envolvem brasileiros ou jogo histórico.
 Nota média (5 a 7): resultados de jogos menores, bastidores com fato concreto, calendário e tabela.
-Nota 0: especulação sem fonte ("pode ser", "interessa", "sonda"), coluna de opinião, palpite, odds e casa de aposta,
+Nota 0: especulação e sondagem, mesmo com fonte ("pode ser", "interessa", "sonda", "procurado por", "na mira", "cogitado", "perto de"), coluna de opinião, palpite, odds e casa de aposta,
 vídeo de melhores momentos sem fato novo, notícia cujo assunto é o LANCE em si (golaço, gol bonito, drible, defesa,
 "gol que correu o mundo": o canal não pode mostrar a imagem do lance; resultado do jogo e arbitragem/VAR continuam valendo), fofoca de vida pessoal de jogador, briga de torcida com detalhe mórbido,
 outros esportes (vôlei, F1, basquete…), futebol feminino, publicidade, promoção, manchete que não diz o fato.

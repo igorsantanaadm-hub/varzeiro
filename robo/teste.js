@@ -732,6 +732,17 @@ t('métricas: nomes de cada rede viram os mesmos campos; tempo do Instagram em s
     { visualizacoes: 210, alcance: 150, curtidas: 4, comentarios: 1, compartilhamentos: 2, tempo_medio_s: 21.4 });
 });
 
+t('sondagem não é notícia (27/12): "procurado por", "interesse", "pode ser" saem antes da IA; fato confirmado fica', () => {
+  assert.ok(r.ehSondagem('De saída da CBF, Rodrigo Caetano é procurado por gigante do Brasil para assumir direção de futebol'));
+  assert.ok(r.ehSondagem('Palmeiras tem interesse em atacante do Boca'));
+  assert.ok(r.ehSondagem('Fluminense fecha negócio com a MLS; Vasco fica perto de reforço do Cruzeiro'));
+  assert.ok(!r.ehSondagem('Especulado no Vasco, Richarlison acerta com novo clube'), 'já tem o fato: acerta');
+  assert.ok(!r.ehSondagem('Vasco recebe proposta do Atlético de Madrid de 10 milhões de euros por Andrey'), 'proposta recebida é fato');
+  assert.ok(!r.ehSondagem('Brasil negocia amistosos com seis seleções europeias para março'), 'negociação oficial é fato');
+  assert.ok(!r.ehSondagem('Van Dijk vira alvo de acusações'));
+  assert.ok(/ehSondagem/.test(fs.readFileSync(path.join(__dirname, 'pautas.js'), 'utf8')) && /ehSondagem/.test(fs.readFileSync(path.join(__dirname, 'encomenda.js'), 'utf8')));
+});
+
 t('roteiro (auditoria 12/12): palavra de polícia fora de notícia policial e promessa de lance na tela viram alerta grave', () => {
   const cfg = c.lerConfig();
   const futebol = { n: 3, manchete: 'De saída da CBF, Rodrigo Caetano é procurado por gigante do Brasil', checagem: { afirmacoes: [{ texto: 'O Atlético procurou Rodrigo Caetano.' }] } };

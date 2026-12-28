@@ -139,6 +139,13 @@ const LANCE = new RegExp('\\b(golacos?|golaco|gols? de placa|gols? (de |da )?(bi
   'puskas|melhores momentos|gols da rodada|veja (o|os) gols?|assista (ao|aos) gols?|corre(u)? o mundo|viraliza|viralizou)\\b');
 const ehLance = titulo => LANCE.test(norm(titulo));
 
+// Sondagem (27/12/2026, pedido do Igor; linha editorial do CLAUDE.md): "procurado por clube", "interesse", "pode ser" não é
+// notícia. Sai antes da IA. Fica quando a manchete já traz o fato ("acerta", "anuncia", "oficializa", "fecha", "assina").
+// Proposta recebida e negociação oficial (CBF negocia amistosos) NÃO entram aqui: são fato.
+const SONDAGEM = /\b(sonda|sondam|sondou|sondad[oa]s?|sondagem|interesse|interessa|interessad[oa]s?|procurad[oa]s? (por|pelo|pela)|pode (ser|deixar|trocar|reforcar|chegar|assinar|jogar)|especulad[oa]s?|especula|cogitad[oa]s?|na mira|perto de (acertar|fechar|reforco|contratar)|fica perto de|quer contratar|deseja contratar)\b/;
+const FATO_CONFIRMADO = /\b(acerta|acertou|acertad[oa]|anuncia|anunciou|anunciad[oa]|oficializa|oficializou|fecha com|fechou com|assina|assinou|contrata|contratou|contratad[oa]|confirma|confirmou|renova|renovou)\b/;
+const ehSondagem = titulo => { const t = norm(titulo); return SONDAGEM.test(t) && !FATO_CONFIRMADO.test(t); };
+
 // Rodízio entre listas: 1º de cada fonte, depois o 2º de cada… (cada lista já vem da mais nova para a mais velha)
 function intercalar(listas) {
   const saida = [];
@@ -514,7 +521,7 @@ function legendaRede(pauta, rede) {
 
 module.exports = { ehConfiavel, FONTES_UNICAS_CONFIAVEIS, termosAmbiguos, promessasVisuais, noticiaPolicial, emTitleCase, nomesProprios, capitalizacaoNormal, maiusculasDasTelas,
   norm, palavras, host, limpa, naoConta, ehOficial, ehReconhecido, RECONHECIDOS, grupoSite, nomeVeiculo, emPortugues, chaves, mesmoAssunto, relevantes,
-  dec, lerRss, naoENoticia, ehLance, intercalar, STATUS, aplicarRegras, fontesUsadas, escolherNoticias,
+  dec, lerRss, naoENoticia, ehLance, ehSondagem, intercalar, STATUS, aplicarRegras, fontesUsadas, escolherNoticias,
   PALAVRAS_POR_SEG, FECHAMENTO_FALA, FECHAMENTO_TELA, SERIES, serieDaEdicao, PARTES_ATEMPORAL, oQueEnvelhece, cfgDoFormato, nomeDoCanal, estimarDuracao, numeros, travas,
   legendaRede, hashtagsFinais, linhaPlacar, AVISO_PLACAR, fontesDoGiro, fontesParaMostrar, AVISO_IA, AVISO_IA_META,
 };

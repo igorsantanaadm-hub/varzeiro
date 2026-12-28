@@ -248,3 +248,8 @@
 - Pedido do Igor: "se tiver uma fonte única e ela for confiável, pode aprovar". Antes, fato com 1 veículo só (sem fonte oficial) era rebaixado e o fato central derrubava a notícia.
 - Agora vale se o veículo for de confiança: Agência Brasil, g1, O Globo, Valor, ge, Folha, Estadão, CNN Brasil, BBC, Reuters, AP e AFP (`regras.js → FONTES_UNICAS_CONFIAVEIS`; mais nomes em `config.yml → fontes_unicas_confiaveis`). Fica anotado em `fonte_unica_confiavel`.
 - O resto da grande imprensa (R7, Terra, Metrópoles…) continua precisando de um 2º veículo. O veto da IA continua valendo. +1 teste.
+
+## 28/12/2026 — sondagem fora do giro (pedido do Igor)
+- `regras.js → ehSondagem` barra antes da IA "procurado por", "sonda", "interesse", "pode ser", "cogitado", "na mira", "perto de"; fica se a manchete já traz o fato (acerta, anuncia, oficializa, fecha com…). Proposta recebida e negociação oficial continuam. Triagem (nota 0) e encomenda também.
+- Nas manchetes reais, barrou "Rodrigo Caetano é procurado por gigante" e "Vasco fica perto de reforço". +1 teste.
+- A reserva do YouTube que eu tinha feito no mesmo PR saiu: o main já sobe pela API primeiro, com o Buffer de reserva (PR #31/#33).

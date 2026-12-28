@@ -112,6 +112,7 @@ async function coletar(cfg, usados, agora = Date.now()) {
     vistos.add(chave);
     if (n.data < limite) { foraDoTempo++; continue; }
     if (r.naoENoticia(n.titulo) || r.ehLance(n.titulo)) { naoNoticia++; continue; }   // lance/golaço: sem imagem do lance, não serve (10/12/2026)
+    if (r.ehSondagem(n.titulo)) { naoNoticia++; continue; }   // sondagem não é notícia (27/12/2026, pedido do Igor)
     if (kUsados.some(u => r.mesmoAssunto(r.chaves(n.titulo), u))) { repetidas++; continue; }
     candidatos.push(n);
     if (candidatos.length >= (cfg.max_candidatos || 120)) break;
