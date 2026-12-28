@@ -1,7 +1,7 @@
 {
   "id": "V261228-4",
   "criada_em": "2026-12-28T13:47:05.197Z",
-  "status": "aprovada",
+  "status": "video_aprovado",
   "categoria": "giro",
   "edicao": {
     "nome": "dia",
@@ -486,6 +486,18 @@
     {
       "ts": "2026-12-28T13:57:51.282Z",
       "acao": "aprovada pelo agente revisor"
+    },
+    {
+      "ts": "2026-12-28T14:00:43.380Z",
+      "acao": "vídeo produzido"
+    },
+    {
+      "ts": "2026-12-28T14:00:43.383Z",
+      "acao": "vídeo aprovado"
+    },
+    {
+      "ts": "2026-12-28T14:00:43.385Z",
+      "acao": "vídeo aprovado pelo agente revisor"
     }
   ],
   "descartes_edicao": 2,
@@ -507,8 +519,41 @@
   "telegram_msg": 319,
   "mensagens": [
     318,
-    319
+    319,
+    321
   ],
   "aprovada_em": "2026-12-28T13:57:51.282Z",
-  "producao_pedida": "2026-12-28T13:57:51.282Z"
+  "producao_pedida": "2026-12-28T13:57:51.282Z",
+  "estilo": "natural",
+  "video": {
+    "produzido_em": "2026-12-28T14:00:43.380Z",
+    "duracao": 40.4,
+    "tamanho_mb": 6.2,
+    "file_id": "BAACAgEAAxkDAAIBQWsya4qW1fGIMnvU2dywF3zqseHxAAIPDQACHteRRSyE9DHUXALCPQQ",
+    "telegram_msg": 321,
+    "prompts": [],
+    "minutos_producao": 1.3,
+    "voz": "Gemini (Puck)",
+    "trilha": {
+      "arquivo": "propria-pulso.mp3",
+      "id": "propria-pulso",
+      "titulo": "Pulso — eletrônico, baixo pulsando, bumbo reto (110 bpm)",
+      "autor": "Robô Jararaca (ferramentas/compor.py)",
+      "licenca": "própria",
+      "fonte": "composta por código, sem amostras de terceiros; copiada do Jararaca (mesmo dono)",
+      "adicionada_em": "2026-11-24T00:00:00.000Z"
+    },
+    "problemas": [],
+    "avisos_fabrica": [],
+    "consertos_fabrica": [],
+    "versao": 1,
+    "imagens": [
+      [],
+      [],
+      []
+    ],
+    "creditos": [],
+    "aprovado_em": "2026-12-28T14:00:43.383Z"
+  },
+  "revisor_agendar": "2026-12-28T14:00:43.385Z"
 }
