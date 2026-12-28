@@ -207,7 +207,7 @@ async function checar(cfg, x, fontes) {
   }, required: ['afirmacoes', 'fato_central', 'ressalvas', 'lados', 'data_do_fato', 'veredito', 'motivo'] };
   const pedido = 'HOJE: ' + c.dataBR() + '\nMANCHETE: ' + x.titulo + ' (' + x.veiculo + ')\nAssunto: ' + x.assunto + '\n\nMATÉRIAS ENCONTRADAS:\n' + texto;
   return r.aplicarRegras(await s.gemini(cfg, cfg.atemporal ? P.CHECAGEM_ATEMPORAL : P.CHECAGEM, pedido, schema, 0.1, 'Checagem'), fontes, cfg.veiculos_extras || [],
-    cfg.veiculos_reconhecidos_minimo != null ? cfg.veiculos_reconhecidos_minimo : 1);
+    cfg.veiculos_reconhecidos_minimo != null ? cfg.veiculos_reconhecidos_minimo : 1, cfg.fontes_unicas_confiaveis || []);
 }
 
 // ------------------------------------------------------------------ 4. roteiro do giro
