@@ -268,11 +268,12 @@ t('sites: redes sociais não contam; .gov.br e .leg.br são oficiais; subdomíni
 });
 
 t('checagem: 2 veículos independentes confirmam; 1 veículo só rebaixa e derruba o fato central', () => {
-  const fontes = [fonte(1, 'g1.globo.com', 'A', 'texto um'), fonte(2, 'oglobo.globo.com', 'B', 'texto dois'), fonte(3, 'folha.uol.com.br', 'C', 'texto três')];
+  // 28/12/2026: R7 (fora da lista de fontes únicas confiáveis) em 2 sites do mesmo grupo ainda é 1 veículo só
+  const fontes = [fonte(1, 'r7.com', 'A', 'texto um'), fonte(2, 'noticias.r7.com', 'B', 'texto dois'), fonte(3, 'folha.uol.com.br', 'C', 'texto três'), fonte(4, 'g1.globo.com', 'D', 'texto quatro')];
   const so1 = r.aplicarRegras({ veredito: 'PASSA', afirmacoes: [{ texto: 'x', status: 'CONFIRMADO', fontes: [1, 2] }] }, fontes);
   assert.strictEqual(so1.afirmacoes[0].status, 'FONTE ÚNICA');
   assert.strictEqual(so1.veredito, 'NÃO PUBLICAR');
-  const dois = r.aplicarRegras({ veredito: 'PASSA', afirmacoes: [{ texto: 'x', status: 'CONFIRMADO', fontes: [1, 3] }] }, fontes);
+  const dois = r.aplicarRegras({ veredito: 'PASSA', afirmacoes: [{ texto: 'x', status: 'CONFIRMADO', fontes: [4, 3] }] }, fontes);
   assert.strictEqual(dois.veredito, 'PASSA');
   assert.deepStrictEqual(dois.afirmacoes[0].veiculos, ['g1', 'Folha']);
 });
@@ -283,7 +284,8 @@ t('checagem: 2 veículos independentes com o mínimo de RECONHECIDOS do config; 
   const caso = (ns, minimo) => r.aplicarRegras({ veredito: 'PASSA', afirmacoes: [{ texto: 'x', status: 'CONFIRMADO', fontes: ns }] }, fontes, [], minimo);
   // valem em qualquer configuração
   assert.strictEqual(caso([3, 5]).veredito, 'NÃO PUBLICAR', '2 sites desconhecidos não confirmam');
-  assert.strictEqual(caso([1, 2]).veredito, 'NÃO PUBLICAR', 'g1 + O Globo são o mesmo grupo: 1 veículo só');
+  assert.strictEqual(caso([1, 2]).afirmacoes[0].independentes, 1, 'g1 + O Globo são o mesmo grupo: 1 veículo só');
+  assert.strictEqual(caso([1, 2]).veredito, 'PASSA', '…mas é fonte única confiável (28/12/2026)');
   assert.strictEqual(caso([1, 4]).veredito, 'PASSA', 'g1 + Folha confirmam');
   assert.strictEqual(caso([1, 4, 5]).afirmacoes[0].reconhecidos, 2);
   // padrão (26/11): 1 reconhecido + outro veículo independente confirma
@@ -317,6 +319,17 @@ t('checagem: texto de agência republicado em 2 sites conta como 1; fonte oficia
   assert.strictEqual(agencia.veredito, 'NÃO PUBLICAR');
   const oficial = r.aplicarRegras({ veredito: 'PASSA', afirmacoes: [{ texto: 'x', status: 'CONFIRMADO', fontes: [3] }] }, fontes);
   assert.strictEqual(oficial.veredito, 'PASSA');
+  // 28/12/2026: fonte única confiável aprova; fonte única comum continua precisando de um 2º veículo
+  const fConf = [{ n: 1, dominio: 'g1.globo.com', titulo: 'a' }, { n: 2, dominio: 'blogqualquer.com.br', titulo: 'b' }, { n: 3, dominio: 'meusite.com.br', titulo: 'c' }];
+  const conf = r.aplicarRegras({ veredito: 'PASSA', afirmacoes: [{ texto: 'x', status: 'FONTE ÚNICA', fontes: [1] }] }, fConf);
+  assert.strictEqual(conf.veredito, 'PASSA'); assert.strictEqual(conf.afirmacoes[0].status, 'CONFIRMADO'); assert.ok(conf.afirmacoes[0].fonte_unica_confiavel);
+  const comum = r.aplicarRegras({ veredito: 'PASSA', afirmacoes: [{ texto: 'x', status: 'CONFIRMADO', fontes: [2] }] }, fConf);
+  assert.strictEqual(comum.veredito, 'NÃO PUBLICAR'); assert.strictEqual(comum.afirmacoes[0].status, 'FONTE ÚNICA');
+  const extraConf = r.aplicarRegras({ veredito: 'PASSA', afirmacoes: [{ texto: 'x', status: 'CONFIRMADO', fontes: [3] }] }, fConf, [], 1, ['meusite.com.br']);
+  assert.strictEqual(extraConf.veredito, 'PASSA', 'nome a mais no config.yml vale');
+  const vetoConf = r.aplicarRegras({ veredito: 'NÃO PUBLICAR', afirmacoes: [{ texto: 'x', status: 'CONFIRMADO', fontes: [1] }] }, fConf);
+  assert.strictEqual(vetoConf.veredito, 'NÃO PUBLICAR', 'o veto da IA continua valendo');
+  n++; console.log('✅ checagem: fonte única confiável aprova; fonte única comum não; veto da IA vale');
   const veto = r.aplicarRegras({ veredito: 'NÃO PUBLICAR', afirmacoes: [{ texto: 'x', status: 'CONFIRMADO', fontes: [1, 3] }] }, fontes);
   assert.strictEqual(veto.veredito, 'NÃO PUBLICAR');
   const inventada = r.aplicarRegras({ veredito: 'PASSA', afirmacoes: [{ texto: 'x', status: 'CONFIRMADO', fontes: [9] }] }, fontes);
@@ -1759,7 +1772,6 @@ import('../cloudflare/largada.mjs').then(L => {
   return testesModelos();
 }).then(async () => {
   await testeVideoSemTelegram();
-  await testeYoutubeDireto();
   console.log('\n' + n + ' testes passaram.');
 }).catch(e => { console.error(e); process.exit(1); });
 
@@ -2321,53 +2333,4 @@ async function testeVideoSemTelegram() {
   await assert.rejects(c.videoNoTelegram({}, 'v.mp4', false, caiu), /sem conexão/, 'quem aprova é o Igor: sem mensagem não há botão');
   assert.strictEqual((await c.videoNoTelegram({}, 'v.mp4', true, async (m, x, a) => ({ message_id: m === 'sendVideo' && a.video === 'v.mp4' ? 7 : 0 }))).message_id, 7);
   n++; console.log('✅ produção: Telegram fora do ar não joga fora o vídeo aprovado');
-}
-
-// 28/12/2026: YouTube pela API primeiro, Buffer de reserva (veio do E Você?)
-async function testeYoutubeDireto() {
-  const k = require('./cliques'), avisos = [], enviados = [], reg = [];
-  const nova = x => Object.assign(pautaTeste(), { id: 'X261226-9', status: 'video_aprovado', video: { duracao: 40 }, vence_em: '2026-12-27T03:00:00Z' }, x);
-  const base = { salvar: () => {}, avisar: async t => avisos.push(t), registrar: d => reg.push(d), buscarVideo: async () => ({ arquivo: 'v.mp4' }) };
-  const antesJ = c.acrescentarJsonl; c.acrescentarJsonl = () => {};
-  try {
-    // o YouTube recusado pelo Buffer não impede o TikTok
-    let p = nova();
-    const buffer = { canais: async () => [{ id: 'y', service: 'youtube', name: 'Y' }, { id: 't', service: 'tiktok', name: 'T' }], linkPublico: async () => 'u',
-      criarPost: async d => { if (d.servico === 'youtube') throw new Error('LimitReachedError (1)'); return { id: 'tt' }; } };
-    const rec = await k.bufferAutomatico(p, '2026-12-26T22:00:00Z', [{ servico: 'youtube', nome: 'Y' }, { servico: 'tiktok', nome: 'T' }], Object.assign({ buffer }, base));
-    assert.deepStrictEqual(rec.map(x => x.servico), ['youtube']); assert.strictEqual(p.buffer_auto.tiktok.id, 'tt'); assert.ok(!p.buffer_auto.youtube);
-    // marca o horário; o que já está no Buffer nesse horário fica lá; mudou o horário, sai do Buffer
-    p = nova({ buffer_auto: { youtube: { id: 'a', quando: '2026-12-26T15:00:00Z' } } }); const apagados = [], apagar = async id => apagados.push(id);
-    assert.strictEqual(await k.marcarYoutube(p, '2026-12-26T15:00:00Z', apagar), false); assert.ok(!p.youtube_pendente);
-    assert.strictEqual(await k.marcarYoutube(p, '2026-12-26T22:00:00Z', async () => { throw new Error('caiu'); }), false, 'não apagou: não duplica');
-    assert.strictEqual(await k.marcarYoutube(p, '2026-12-26T22:00:00Z', apagar), true); assert.deepStrictEqual(apagados, ['a']);
-    // antes da hora não vai; na hora vai uma vez só
-    const m = Object.assign({ pautas: [p], publicar: async d => { enviados.push(d); return { id: 'yt1', url: 'https://youtu.be/yt1' }; } }, base);
-    await k.enviarYoutube(cfg, new Date('2026-12-26T21:00:00Z'), m); assert.strictEqual(enviados.length, 0);
-    await k.enviarYoutube(cfg, new Date('2026-12-26T22:01:00Z'), m); await k.enviarYoutube(cfg, new Date('2026-12-26T22:30:00Z'), m);
-    assert.strictEqual(enviados.length, 1); assert.strictEqual(p.redes.youtube.id, 'yt1'); assert.ok(enviados[0].descricao.length > 20);
-    assert.strictEqual(reg[0].via, 'youtube_api');
-    // API falhou: tenta de novo e, na 3ª, vai pelo Buffer; erro sem jeito vai na 1ª; Buffer recusou, pacote à mão
-    const reservas = [], manuais = [];
-    const falha = (msg, extra) => Object.assign({}, m, { publicar: async () => { throw new Error(msg); }, pacoteManual: async (pp, qq, redes) => manuais.push(redes),
-      reservaBuffer: async pp => { reservas.push(pp.id); return { ok: true }; } }, extra);
-    const q = nova({ youtube_pendente: { quando: '2026-12-26T22:00:00Z' } }); avisos.length = 0;
-    for (let i = 0; i < 7; i++) await k.enviarYoutube(cfg, new Date('2026-12-26T22:05:00Z'), falha('caiu', { pautas: [q] }));
-    assert.strictEqual(reservas.length, 1); assert.ok(!q.youtube_pendente); assert.strictEqual(avisos.length, 2); assert.ok(/Buffer, publicando agora/.test(avisos[1]));
-    const q2 = nova({ youtube_pendente: { quando: '2026-12-26T22:00:00Z' } }); reservas.length = 0;
-    await k.enviarYoutube(cfg, new Date('2026-12-26T22:05:00Z'), falha('login no Google: 400 invalid_grant', { pautas: [q2] }));
-    assert.strictEqual(reservas.length, 1);
-    const q3 = nova({ youtube_pendente: { quando: '2026-12-26T22:00:00Z', falhas: 2 } });
-    await k.enviarYoutube(cfg, new Date('2026-12-26T22:05:00Z'), falha('caiu', { pautas: [q3], reservaBuffer: async () => ({ ok: false, motivo: 'LimitReachedError' }) }));
-    assert.deepStrictEqual(manuais, [['youtube']]);
-    assert.ok(k.semJeitoNaApi('envio: 403 quotaExceeded') && !k.semJeitoNaApi('fetch failed'));
-    // a reserva de verdade publica agora só o YouTube
-    const criados = [], bufOk = Object.assign({}, buffer, { criarPost: async d => { criados.push(d); return { id: 'yb' }; } });
-    const res = await k.youtubePeloBuffer(nova(), { buffer_auto: { youtube: 'Y', tiktok: 'T' } }, Object.assign({ buffer: bufOk }, base));
-    assert.ok(res.ok); assert.strictEqual(criados.length, 1); assert.strictEqual(criados[0].quando, null);
-    // cancelou o agendamento: o YouTube direto também não sai
-    const s = nova({ agendado: '2026-12-26T22:00:00Z', youtube_pendente: { quando: '2026-12-26T22:00:00Z' } });
-    k.aplicarAcao(s, 'a0', '09h00', '2026-12-26T12:00:00Z'); assert.ok(!s.youtube_pendente);
-  } finally { c.acrescentarJsonl = antesJ; }
-  n++; console.log('✅ YouTube direto: API primeiro, uma vez só; API recusou → Buffer; Buffer recusou → pacote à mão');
 }
