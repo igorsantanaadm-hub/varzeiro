@@ -1,7 +1,7 @@
 {
   "id": "V261229-1",
   "criada_em": "2026-12-29T13:37:26.278Z",
-  "status": "aprovada",
+  "status": "video_aprovado",
   "categoria": "giro",
   "edicao": {
     "nome": "dia",
@@ -820,6 +820,18 @@
     {
       "ts": "2026-12-29T13:41:53.627Z",
       "acao": "aprovada pelo agente revisor"
+    },
+    {
+      "ts": "2026-12-29T13:51:43.665Z",
+      "acao": "vídeo produzido"
+    },
+    {
+      "ts": "2026-12-29T13:51:43.668Z",
+      "acao": "vídeo aprovado"
+    },
+    {
+      "ts": "2026-12-29T13:51:43.670Z",
+      "acao": "vídeo aprovado pelo agente revisor"
     }
   ],
   "descartes_edicao": 0,
@@ -853,8 +865,55 @@
   "mensagens": [
     327,
     328,
-    329
+    329,
+    331
   ],
   "aprovada_em": "2026-12-29T13:41:53.627Z",
-  "producao_pedida": "2026-12-29T13:41:53.627Z"
+  "producao_pedida": "2026-12-29T13:41:53.627Z",
+  "estilo": "natural",
+  "video": {
+    "produzido_em": "2026-12-29T13:51:43.665Z",
+    "duracao": 61.125,
+    "tamanho_mb": 9.8,
+    "file_id": "BAACAgEAAxkDAAIBS2szuu6BAiXWGcX2b1IT_UDqiV0eAALsDQACh7-hRThfvizv72g5PQQ",
+    "telegram_msg": 331,
+    "prompts": [
+      "soccer player running on field"
+    ],
+    "minutos_producao": 8.3,
+    "voz": "Gemini (Puck)",
+    "trilha": {
+      "arquivo": "propria-documentario.mp3",
+      "id": "propria-documentario",
+      "titulo": "Documentário — piano de feltro e cordas, sem bateria forte (80 bpm)",
+      "autor": "Robô Jararaca (ferramentas/compor.py)",
+      "licenca": "própria",
+      "fonte": "composta por código, sem amostras de terceiros; copiada do Jararaca (mesmo dono)",
+      "adicionada_em": "2026-11-24T00:00:00.000Z"
+    },
+    "problemas": [],
+    "avisos_fabrica": [],
+    "consertos_fabrica": [],
+    "versao": 1,
+    "imagens": [
+      [
+        {
+          "id": "tema:openverse:9747acf2-c2d9-4194-800e-f6f34c54d903",
+          "banco": "temas",
+          "credito": "joncandy / CC BY-SA 2.0",
+          "ia": false,
+          "video": false,
+          "do_acervo": false
+        }
+      ],
+      [],
+      [],
+      []
+    ],
+    "creditos": [
+      "joncandy / CC BY-SA 2.0"
+    ],
+    "aprovado_em": "2026-12-29T13:51:43.668Z"
+  },
+  "revisor_agendar": "2026-12-29T13:51:43.670Z"
 }
