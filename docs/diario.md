@@ -239,6 +239,26 @@
 - Prompt do roteiro ganhou as duas regras com exemplos ("Atlético procura Rodrigo Caetano"; "Mbappé marca e Real vence"). Em todos os giros guardados, só o V261210-1 é barrado, nos 2 casos. +1 teste (149).
 - Fica para o Igor: "procurado por clube" é sondagem; hoje o robô troca a palavra, não corta a notícia.
 
+## 27/12/2026 — pilotos de tática com times históricos (`confronto/`)
+- Pedido do Igor, em 3 rodadas: a versão com notas, simulação e placar foi descartada; a de 3 duelos virou dois vídeos de ~48 s: `como-jogavam` (sem duelos) e `dois-duelos`.
+- Autorizado por ele só aqui: nomes reais e uniformes reais (sem escudo nem marca). Câmera que aproxima, bonecos com cabelo e barba de cada um, "antes e depois" e votação A/B/C do próximo vídeo.
+- Um canal, dois idiomas: a imagem é uma só, sem texto em português ou inglês, e as duas narrações duram o mesmo. A faixa em inglês sobe à mão no YouTube Studio (a API não aceita).
+- Fontes do jeito de jogar em `confronto/times.json`. Não publica nada; voz Kokoro (zero cota). `ferramentas/voz.py` ganhou o campo `idioma` (padrão pt-br).
+
+## 27/12/2026 — testes dos modelos da nova grade (1 post de notícia + 1 de tática por dia)
+- Decisão do Igor: notícia às 12h30, já com os placares de ontem rapidinho; o 2º post é tática (duelo, time histórico ou time em alta), em português com legenda e pronto para o inglês. **Ainda não ligado**: os horários do `config.yml` não mudaram.
+- Giro: `placar.js → porPlacares` põe 1 cena no fim (até 7 jogos na tela, 3 na voz), escrita pelo código. Liga com `placar_de_ontem: true` na edição do `config.yml` (hoje desligado). ESPN fora do ar: o giro sai sem ela.
+- Tática: `confronto/movimentos.js` tem 11 movimentos prontos em 7 formações (os lugares seguem a ordem da ESPN), legenda na tela e 2 vídeos novos: `holanda-74` e `barcelona-hoje`. +2 testes (152).
+- ESPN testada: escalação e formação completas nos jogos atuais; nos antigos varia (2010 sem jogadores; antes de 2011, sem formação).
+- Falta: a IA escolher o tema e escrever o roteiro sozinha, a checagem de 2 fontes, e trocar a grade (`config.yml`, `pautas.yml` e a recepção da Cloudflare).
+- Ajuste do Igor: a votação do fim oferece o mesmo tipo de vídeo. Time em alta → outros times em alta (Flamengo, Arsenal, PSG); histórico → outros históricos (Brasil 82, Santos 62, Milan 89); duelos só no duelo.
+
+## 27/12/2026 — nova grade ligada: notícias 12h30 e tática 19h
+- `config.yml` com 2 edições (saem placar 8h e fechamento 23h50; o código fica); `placar_de_ontem: true` no giro; crons e largadas novos. **Precisa rodar "Instalar a recepção (Cloudflare)" depois do merge.**
+- `robo/tatica.js`: o código escolhe tema, cenas e desenhos; a IA lê as matérias e escreve. Fato sem 2 veículos não vira cena. Time sem ficha usa boneco padrão; escalação sem número confirmado sai sem número.
+- Votos: a Meta não nos deixa ler comentários (falta permissão), então o Igor manda `/voto B`. Sem voto, vai a 1ª opção. A fala agora diz "o mais votado ganha vídeo".
+- A reserva cobre também as 19h. "Teste do Telegram" ganhou a opção de fazer um vídeo de tática sem publicar.
+
 ## 28/12/2026 — [motor] YouTube: API primeiro, Buffer de reserva (veio do E Você?)
 - Pedido do Igor: o Buffer grátis só aceita 1 vídeo por dia no YouTube, e muitos vídeos não entravam lá. Agora o curto sobe pela API oficial (`youtube_direto: true`, `cliques.js → enviarYoutube`), logo depois do horário.
 - O Buffer fica de reserva: sem os 3 segredos, vai por ele como antes; API recusou (token, canal, cota) ou falhou 3 vezes → Buffer na hora; Buffer recusou → pacote à mão. Uma rede recusada no Buffer não derruba mais a outra (TikTok sai mesmo se o YouTube for recusado).
@@ -264,3 +284,8 @@
 - Pedido do Igor: saber quanta gente fica nos 3 primeiros segundos, na metade e no fim de cada vídeo do YouTube (API oficial YouTube Analytics, grátis, só leitura). Roda com as métricas de todo dia e grava dados/retencao.jsonl.
 - Falta o Igor ligar a API no Google Cloud e autorizar o canal de novo (docs/youtube-automatico.md → "Medir a retenção"). Até lá só pula; o envio dos vídeos não muda.
 - Relatório das melhores e piores aberturas: node robo/retencao.js relatorio. Ainda não testado com o YouTube de verdade.
+## 29/12/2026 — Redator final: a última leitura do texto antes da voz **[motor]**
+- Pedido do Igor: um passo de redator/editor final em todos os canais, para prevenir erro. O editor apontava o defeito, mas quem consertava era a reescrita do roteiro inteiro; se o defeito voltava, saía com "ficou assim". Foi ao ar, no E Você?, "Agora e com voce", sem nenhum acento.
+- `robo/redator.js` (igual nos 5 canais): 1) limpeza pelo código (acento que falta, palavra dobrada, pontuação), que roda também logo antes de gravar a voz (pega placar, história e ajuste à mão); 2) 1 pedido à IA por pauta, que devolve só o trecho errado e o certo. O código recusa correção que mexa em número, nome, negação ou "segundo/investigado", e desfaz a que cria alerta.
+- O que contradiz os fatos volta para o editor: 1 chance de corrigir; insistiu, vale a regra de sempre (corta ou descarta).
+- Fica gravado em `pauta.redator` o que ele mudou, recusou e barrou. IA fora do ar: vale a limpeza do código. Desliga em `config.yml → redator_final`. Testes em `robo/teste-redator.js`.

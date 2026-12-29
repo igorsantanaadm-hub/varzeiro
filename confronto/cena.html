@@ -1,0 +1,137 @@
+<!doctype html><meta charset="utf-8"><style>body{margin:0;background:#000}canvas{display:block}</style><canvas id="c" width="1080" height="1920"></canvas>
+<script>
+// 🎨 Quadro tático com bonecos em pixel art. O mundo tem 270×480 "pixels grandes" (cada um vira 4×4 na tela).
+// desenhar(t) depende só do instante t: o vídeo sai sempre igual. Dados em window.D (montados pelo piloto.js).
+const g = document.getElementById('c').getContext('2d'); g.imageSmoothingEnabled = false;
+const L = 270, A = 480, lim = (x, a = 0, b = 1) => Math.min(b, Math.max(a, x)), mix = (a, b, k) => a + (b - a) * k;
+const p = (a, b, t) => lim((t - a) / (b - a)), suave = k => k * k * (3 - 2 * k), mola = k => k <= 0 ? 0 : k >= 1 ? 1 : 1 - Math.exp(-6 * k) * Math.cos(k * 11);
+const ac = n => { const x = Math.sin(n * 127.1 + 311.7) * 43758.5453; return x - Math.floor(x); };
+const R = Math.round, q = (x, y, w, h, c) => { g.fillStyle = c; g.fillRect(R(x), R(y), R(w), R(h)); };
+const LOUSA = '#143F38', LOUSA2 = '#17483F', GIZ = '#CFE8DC', TINTA = '#0B1F1D', CLARO = '#FFF8E7', DESTAQUE = '#FF5D5D';
+const PELE = ['#F6D0AE', '#E8B78F', '#C98B5E', '#9A6240', '#6B4129'], VERDE = '#46D07A', RUIM = '#FF5D5D';
+
+// texto nítido, com contorno; tamanho em pixels grandes
+function texto(s, x, y, tam, cor = CLARO, o = {}) {
+  g.save(); g.font = `${R(tam * 1.32)}px Pixel`; g.textAlign = o.alinha || 'center'; g.textBaseline = 'middle';
+  const larg = g.measureText(s).width, max = o.max || 236, k = Math.min(1, max / larg) * (o.escala == null ? 1 : o.escala);
+  g.translate(x, y); if (o.giro) g.rotate(o.giro); g.scale(k, k);
+  if (o.contorno !== 0) { g.lineJoin = 'round'; g.lineWidth = o.contorno || Math.max(2, tam / 6); g.strokeStyle = o.corContorno || TINTA; g.strokeText(s, 0, 0); }
+  g.fillStyle = cor; g.fillText(s, 0, 0); g.restore();
+}
+const DIGITOS = { 0: '111101101101111', 1: '010110010010111', 2: '111001111100111', 3: '111001111001111', 4: '101101111001001', 5: '111100111001111', 6: '111100111101111', 7: '111001010010010', 8: '111101111101111', 9: '111101111001111' };
+function numero(n, cx, y, cor, e = 1) { const s = String(n), w = s.length * 4 - 1; let x = Math.ceil(cx - w * e / 2); for (const d of s) { [...DIGITOS[d]].forEach((b, i) => { if (b === '1') q(x + (i % 3) * e, y + Math.floor(i / 3) * e, e, e, cor); }); x += 4 * e; } }
+
+// boneco: x,y = pés; e = escala; o.passo = tempo da corrida; o.uni/o.vis = uniforme e visual (sem eles, usa os do jogador)
+function boneco(l, n, x, y, e = 1, o = {}) {
+  const T = D.times[l] || {}, J = (T.jogadores || {})[n] || {}, U = o.uni || T.uniforme, [ip, cab, corCab, barba, alt] = o.vis || J.visual || [1, 'curto', '#2A1B16'];
+  const pele = PELE[ip], gol = !o.uni && n === (T.goleiro || 1), cam = gol ? '#3FBF9B' : U.camisa, cal = gol ? '#1C5E50' : U.calcao, h = alt || 0;
+  const pe = o.passo ? (Math.floor(o.passo * 9 + n) % 2 ? 1 : -1) : 0, s = (pe ? -1 : 0) - Math.max(0, h), b = (a, c, w, k, cor) => { g.fillStyle = cor; g.fillRect(a, c, w, k); };
+  g.save(); g.translate(x, y); g.scale(e, e * (h < 0 ? .94 : 1)); if (o.vira) g.scale(-1, 1);
+  g.globalAlpha *= .35; b(-6, -1, 12, 3, '#000'); g.globalAlpha /= .35;
+  for (const [px, up] of [[-4, pe > 0], [1, pe < 0]]) { const u = up ? -1 : 0; b(px, -5 + u - Math.max(0, h), 3, 2 + Math.max(0, h), pele); b(px, -3 + u, 3, 2, gol ? '#1C5E50' : U.meia); b(px, -1 + u, 3, 1, '#15151F'); }   // perna, meia, chuteira
+  b(-6, -8 + s, 12, 4, TINTA); b(-5, -8 + s, 10, 3, cal); if (!gol && U.detalhe) { b(-5, -8 + s, 1, 3, U.meia); b(4, -8 + s, 1, 3, U.meia); }
+  b(-6, -16 + s, 12, 9, TINTA); b(-5, -15 + s, 10, 8, cam); if (!gol && U.listra) for (const k of [-4, 0, 4]) b(k - 1, -15 + s, 2, 8, U.listra);
+  if (!gol && U.faixa) for (const k of [-13, -9]) b(-5, k + s, 10, 2, U.faixa);
+  if (!gol) b(-2, -15 + s, 4, 1, U.detalhe);
+  const mg = (!gol && U.manga) || cam; b(-7, -14 + s, 2, 3, mg); b(5, -14 + s, 2, 3, mg); if (!gol) { b(-7, -12 + s, 2, 1, U.detalhe); b(5, -12 + s, 2, 1, U.detalhe); } b(-7, -11 + s, 2, 3, pele); b(5, -11 + s, 2, 3, pele);
+  b(-4, -23 + s, 8, 8, TINTA); b(-3, -22 + s, 6, 6, pele);                                             // cabeça e cabelo
+  if (cab === 'curto') { b(-3, -23 + s, 6, 2, corCab); b(-4, -22 + s, 1, 3, corCab); b(3, -22 + s, 1, 3, corCab); }
+  if (cab === 'longo') { b(-4, -24 + s, 8, 3, corCab); b(-4, -21 + s, 1, 5, corCab); b(3, -21 + s, 1, 5, corCab); b(-3, -21 + s, 2, 1, corCab); }
+  if (cab === 'afro') { b(-4, -25 + s, 8, 4, corCab); b(-5, -24 + s, 10, 3, corCab); }
+  if (cab === 'entradas') { b(-4, -22 + s, 1, 4, corCab); b(3, -22 + s, 1, 4, corCab); b(-1, -23 + s, 2, 1, corCab); }
+  b(-2, -19 + s, 1, 1, '#15151F'); b(1, -19 + s, 1, 1, '#15151F');
+  if (barba === 'bigode') b(-2, -18 + s, 4, 1, corCab); if (barba === 'barba') { b(-3, -17 + s, 6, 1, corCab); b(-3, -18 + s, 1, 1, corCab); b(2, -18 + s, 1, 1, corCab); } if (barba === 'cavanhaque') b(-1, -17 + s, 2, 1, corCab);
+  if (!o.semNumero && !T.semNumero) { g.save(); if (o.vira) g.scale(-1, 1); numero(n, 0, -13 + s, gol ? '#fff' : U.numero); g.restore(); }
+  g.restore();
+}
+function bolinha(x, y, e = 1) { q(x - 3 * e, y - 2 * e, 6 * e, 4 * e, TINTA); q(x - 2 * e, y - 3 * e, 4 * e, 6 * e, TINTA); q(x - 2 * e, y - 2 * e, 4 * e, 4 * e, '#fff'); q(x - e / 2, y - e / 2, e, e, TINTA); }
+function seta(x1, y1, x2, y2, k, cor) {        // risco de giz tracejado, que se desenha
+  const d = Math.hypot(x2 - x1, y2 - y1), n = Math.floor(d / 4), a = Math.atan2(y2 - y1, x2 - x1);
+  for (let i = 0; i < n * k; i++) if (i % 3 !== 2) q(x1 + Math.cos(a) * i * 4, y1 + Math.sin(a) * i * 4, 3, 3, cor);
+  if (k >= 1) for (let i = 1; i < 5; i++) for (const s of [-1, 1]) q(x2 - Math.cos(a + s * .6) * i * 3, y2 - Math.sin(a + s * .6) * i * 3, 3, 3, cor);
+}
+
+// ---------------------------------------------------------------- o quadro tático
+const C = { x: 24, y: 70, w: 222, h: 316 }, TELA_CHEIA = { x: 12, y: 60, w: 246, h: 336 };
+const comLeg = () => !!(D.legendas && D.legendas.length), telaDoCampo = () => (comLeg() ? { ...TELA_CHEIA, h: 284 } : TELA_CHEIA);   // com legenda na tela, o campo encolhe para ela caber embaixo
+function fundo(t) { q(0, 0, L, A, '#0E2B28'); for (let i = 0; i < 60; i++) { const y = (ac(i) * A + t * (4 + ac(i + 9) * 6)) % A; g.globalAlpha = .25; q(ac(i + 40) * L, A - y, 2, 2, GIZ); } g.globalAlpha = 1; }
+function quadro() {
+  q(C.x - 9, C.y - 9, C.w + 18, C.h + 18, '#3B2417'); q(C.x - 8, C.y - 8, C.w + 16, C.h + 16, '#A8693A'); q(C.x - 8, C.y - 8, C.w + 16, 2, '#C98A55'); q(C.x - 4, C.y - 4, C.w + 8, C.h + 8, '#3B2417');
+  for (let i = 0; i < 8; i++) q(C.x - 3, C.y - 3 + i * (C.h + 6) / 8, C.w + 6, (C.h + 6) / 8 + 1, i % 2 ? LOUSA : LOUSA2);
+  g.globalAlpha = .6; const l = (x, y, w, h) => { q(x, y, w, 1, GIZ); q(x, y + h, w + 1, 1, GIZ); q(x, y, 1, h, GIZ); q(x + w, y, 1, h, GIZ); };
+  const cx = C.x + C.w / 2, cy = C.y + C.h / 2; l(C.x + 2, C.y + 2, C.w - 4, C.h - 4); q(C.x + 2, cy, C.w - 4, 1, GIZ); q(cx - 1, cy - 1, 3, 3, GIZ);
+  for (let i = 0; i < 100; i++) q(cx + Math.cos(i / 100 * 6.283) * 29, cy + Math.sin(i / 100 * 6.283) * 29, 1, 1, GIZ);
+  l(cx - 50, C.y + 2, 100, 40); l(cx - 22, C.y + 2, 44, 15); l(cx - 50, C.y + C.h - 42, 100, 40); l(cx - 22, C.y + C.h - 17, 44, 15); g.globalAlpha = 1;
+}
+const pos = ([x, y]) => [C.x + 12 + x / 100 * (C.w - 24), C.y + C.h - 2 - y / 100 * (C.h - 26)];
+const corDe = l => D.times[l].cor, E = 1.12;
+function onde(b, t, d) {   // cada um sai de onde estava no bloco anterior e vai para o lugar deste bloco
+  const k = suave(p(.2, Math.min(1.8, d * .6), t)), r = {};
+  for (const l in b.estado) for (const n in b.estado[l]) { const z = b.estado[l][n], a = ((b.antes || {})[l] || {})[n] || z, m = Math.hypot(z[0] - a[0], z[1] - a[1]) > 1.5 && k > 0 && k < 1;
+    const [x, y] = pos([mix(a[0], z[0], k) + Math.sin(t * 1.6 + n * 2.1) * .3, mix(a[1], z[1], k) + Math.cos(t * 1.3 + n * 1) * .25]); r[l + n] = { l, n: +n, x, y, anda: m, de: pos(a), ate: pos(z) }; }
+  return r;
+}
+function etiqueta(s, x, y, tam, cor, fundoCor = TINTA) { g.font = `${tam * 1.32}px Pixel`; const w = g.measureText(s).width + tam * .7; g.fillStyle = fundoCor; g.fillRect(x - w / 2, y - tam * .62, w, tam * 1.24); texto(s, x, y + tam * .04, tam, cor, { contorno: 0 }); }
+// desenha o quadro dentro da janela r, visto pela câmera cam = [x, y, aproximação]
+function janela(b, t, d, r, cam, simples) {
+  const z = cam[2] * r.w / 246 * (comLeg() && !simples ? 284 / 336 : 1), vw = r.w / z, vh = r.h / z; let [cx, cy] = pos(cam); const mx = C.x + C.w / 2, my = C.y + C.h / 2, fx = Math.max(0, 123 - vw / 2), fy = Math.max(0, 168 - vh / 2); cx = lim(cx, mx - fx, mx + fx); cy = lim(cy, my - fy, my + fy);
+  g.save(); g.beginPath(); g.rect(r.x, r.y, r.w, r.h); g.clip(); g.translate(r.x + r.w / 2, r.y + r.h / 2); g.scale(z, z); g.translate(-cx, -cy);
+  quadro(); const J = onde(b, simples ? 99 : t, d), ap = simples ? 1 : suave(p(.6, 1.1, t)), pisca = .5 + .5 * Math.sin(t * 6), cor = corDe(b.dono);
+  if (b.zona) { const [x, y, w, h] = b.zona, [x1, y0] = pos([x, y + h]), [x2, y2] = pos([x + w, y]), y1 = y0 - 10, c = b.alerta ? RUIM : b.bom ? VERDE : cor; g.globalAlpha = ap * (.22 + .13 * pisca); q(x1, y1, x2 - x1, y2 - y1, c); g.globalAlpha = ap;
+    for (let i = 0; i < x2 - x1 - 3; i += 7) { q(x1 + i, y1, 4, 2, c); q(x1 + i, y2, 4, 2, c); } for (let i = 0; i < y2 - y1 - 3; i += 7) { q(x1, y1 + i, 2, 4, c); q(x2 - 2, y1 + i, 2, 4, c); } g.globalAlpha = 1; }
+  const traco = (lista, w) => { g.strokeStyle = cor; g.lineWidth = w; g.beginPath(); lista.forEach((f, i) => g[i ? 'lineTo' : 'moveTo'](J[f].x, J[f].y - 9)); g.stroke(); };
+  if (b.linhas) { g.globalAlpha = .8 * ap; (D.times[b.dono].linhas || (b.dono === 'A' ? [['A16', 'A3', 'A2', 'A4'], ['A11', 'A8', 'A5'], ['A10', 'A9', 'A7']] : [['B22', 'B3', 'B14', 'B2'], ['B8', 'B16', 'B6'], ['B7', 'B10', 'B17']])).forEach(f => traco(f, 2.5)); g.globalAlpha = 1; }
+  if (b.ligar) { g.globalAlpha = ap; traco(b.ligar, 3.5); g.globalAlpha = 1; }
+  if (!simples) for (const f of b.corre || []) seta(J[f].de[0], J[f].de[1] - 4, J[f].x, J[f].y - 4, .999, '#FFE27A');
+  if (b.seta) seta(J[b.seta[0]].x + (pos(b.seta[1])[0] > J[b.seta[0]].x ? 9 : -9), J[b.seta[0]].y - 6, ...pos(b.seta[1]), p(d * .55, d * .75, t), RUIM);
+  if (b.passe) seta(J[b.passe[0]].x, J[b.passe[0]].y - 6, J[b.passe[1]].ate[0], J[b.passe[1]].ate[1] - 6, p(d * .25, d * .5, t), '#fff');
+  const alvo = new Set(b.olha || []), lista = Object.values(J).sort((a, c) => (alvo.has(a.l + a.n) - alvo.has(c.l + c.n)) || a.y - c.y);
+  for (const o of lista) { const f = alvo.has(o.l + o.n); if (f) { g.globalAlpha = .5 + .4 * pisca; q(o.x - 10, o.y - 3, 20, 6, '#fff'); } g.globalAlpha = f ? 1 : 1 - .4 * ap;
+    boneco(o.l, o.n, o.x, o.y - (f && !o.anda ? Math.abs(Math.sin(t * 5)) * 1.5 : 0), f ? E * 1.18 : E, { passo: o.anda ? t : 0 }); g.globalAlpha = 1; }
+  if (b.passe) { const a = J[b.passe[0]], c = J[b.passe[1]], k = suave(p(d * .35, d * .65, t)); bolinha(mix(a.x + 10, c.x + 10, k), mix(a.y - 2, c.y - 2, k) - Math.sin(k * 3.14) * 26, 1.3 + Math.sin(k * 3.14)); }
+  else if (b.bola) bolinha(J[b.bola].x + 10, J[b.bola].y - 2, 1.3);
+  const vistos = [];                                          // nome embaixo de quem está em destaque, sempre do mesmo tamanho e sem um tapar o outro
+  g.globalAlpha = ap; for (const f of [...alvo].map(f => J[f]).sort((a, c) => a.x - c.x)) { const s = D.times[f.l].jogadores[f.n].nome.toUpperCase(), tam = 11.5 / z; g.font = `${tam * 1.32}px Pixel`; const w = g.measureText(s).width + tam; let y = f.y + tam * .95;
+    const lx = lim(f.x, cx - vw / 2 + w / 2 + 2, cx + vw / 2 - w / 2 - 2); for (let v = 0; v < 3; v++) for (const o of vistos) if (Math.abs(o.x - lx) < (o.w + w) / 2 && Math.abs(o.y - y) < tam * 1.35) y = o.y + tam * 1.4; vistos.push({ x: lx, y, w }); etiqueta(s, lx, y, tam, corDe(f.l)); } g.globalAlpha = 1;
+  g.restore();
+}
+function cabeca(t, b) { const l = b.dono; q(12, 26, 246, 30, TINTA); q(12, 26, 6, 30, D.times[l].uniforme.camisa); q(18, 26, 6, 30, D.times[l].uniforme.listra || D.times[l].uniforme.detalhe); texto(D.times[l].nome.toUpperCase(), 32, 41.5, 21, corDe(l), { contorno: 0, alinha: 'left', max: b.nota ? 142 : 218 });
+  if (b.nota) { const k = mola(p(.7, 1.2, t)); if (k > 0) { g.save(); g.translate(218, 41); g.scale(k, k); q(-37, -12, 74, 24, corDe(l)); texto(b.nota, 0, .5, 19, TINTA, { contorno: 0, max: 68 }); g.restore(); } } }
+function visto(bom, x, y, k) { g.save(); g.translate(x, y); g.scale(k, k); q(-15, -15, 30, 30, TINTA); q(-13, -13, 26, 26, bom ? VERDE : RUIM); const m = bom ? [[-8, 0], [-5, 3], [-2, 6], [1, 3], [4, 0], [7, -3], [9, -6]] : [[-7, -7], [-4, -4], [-1, -1], [2, 2], [5, 5], [5, -7], [2, -4], [-4, 2], [-7, 5]]; for (const [a, b] of m) q(a - 1, b - 1, 4, 4, '#fff'); g.restore(); }
+const CENAS = {
+  capa(t, d, b) {                                             // já nasce montada: o 1º quadro é a capa nas redes
+    const [[l1, n1], [l2, n2]] = b.capa, U1 = D.times[l1].uniforme, U2 = D.times[l2].uniforme;
+    const faixa = (l, U) => { for (let i = -2; i < 16; i++) q(i * 30 + (t * 12) % 60, 0, 30, A, i % 2 ? (U.listra || U.camisa) : U.camisa); if (!U.listra) for (let i = -2; i < 16; i += 2) { g.globalAlpha = .12; q(i * 30 + (t * 12) % 60, 0, 30, A, '#000'); g.globalAlpha = 1; }; };
+    faixa(l1, U1); g.save(); g.beginPath(); g.moveTo(L, 150); g.lineTo(L, A); g.lineTo(0, A); g.lineTo(0, 330); g.fill(); g.clip(); faixa(l2, U2); g.restore();
+    g.strokeStyle = '#fff'; g.lineWidth = 7; g.beginPath(); g.moveTo(-5, 332); g.lineTo(L + 5, 148); g.stroke();
+    g.globalAlpha = .28; q(0, 0, L, A, '#06101E'); g.globalAlpha = 1;
+    const v = Math.abs(Math.sin(t * 5)) * 3, z = 1 + p(0, d, t) * .05; boneco(l1, n1, 78, 218 - v, 6.8 * z); boneco(l2, n2, 194, 384 - 3 + v, 6.8 * z, { vira: true });
+    texto(D.times[l1].nome.toUpperCase(), 135, 38, 35, '#fff', { max: 240 }); texto(b.rotulo ? b.rotulo[D.idioma || 'pt'] : D.times[l2].nome.toUpperCase(), 135, comLeg() ? 428 : 410, 35, b.rotulo ? '#FFE27A' : '#fff', { max: 240 });
+    if (b.pergunta) { texto('?', 205, 142, 105 + Math.sin(t * 6) * 5, '#FFE27A', { giro: .1 }); etiqueta(D.times[l1].jogadores[n1].nome.toUpperCase(), 78, 232, 19, '#fff'); }
+    else if (!b.rotulo) texto(b.versus ? '×' : '+', 135, 240, 60 + Math.sin(t * 6) * 4, '#FFE27A');
+  },
+  quadro(t, d, b) { fundo(t); const k = suave(p(0, 1.2, t)), a = b.camAntes; janela(b, t, d, telaDoCampo(), b.cam.map((v, i) => mix(a[i], v, k))); cabeca(t, b); },
+  compara(t, d, b) { fundo(t); b.quadros.forEach((c, i) => { const alt = comLeg() ? 160 : 190, y = 26 + i * alt, k = suave(p(i * d * .4, i * d * .4 + .35, t + (i ? 0 : .35))); if (k <= 0) return; g.save(); g.translate((1 - k) * (i ? L : -L), 0);
+      q(10, y - 2, 250, alt - 6, c.alerta ? RUIM : c.bom ? VERDE : TINTA); janela(c, t, d, { x: 13, y: y + 1, w: 244, h: alt - 12 }, c.cam, true);
+      if (b.quadros.some(x => x.alerta)) visto(!!c.bom, 240, y + 18, Math.max(.01, mola(p(i * d * .4 + .3, i * d * .4 + .8, t)))); else etiqueta(D.times[c.dono].nome.toUpperCase(), 64, y + 13, 13, corDe(c.dono)); g.restore(); }); },
+  numeros(t, d, b) { fundo(t); const T = D.times[b.dono], U = T.uniforme; for (let i = 0; i < 9; i++) q(i * 30, 0, 30, 58, i % 2 ? (U.listra || U.detalhe) : U.camisa); q(0, 58, L, 3, TINTA); texto(T.nome.toUpperCase(), 135, 31, 32, '#fff', { max: 240 });   // os números da campanha
+    b.itens.forEach(([n, rot], i) => { const y = 74 + i * 92, k = suave(p(.1 + i * .45, .5 + i * .45, t)); if (k <= 0) return; g.save(); g.translate((1 - k) * (i % 2 ? L : -L), 0); q(14, y, 242, 82, TINTA); q(14, y, 6, 82, corDe(b.dono)); texto(String(Math.round(n * suave(p(.3 + i * .45, 1 + i * .45, t)))), 72, y + 43, 58, '#FFE27A', { max: 96 }); texto(rot[D.idioma || 'pt'].toUpperCase(), 186, y + 43, 23, CLARO, { contorno: 0, max: 118 }); g.restore(); }); },
+  voto(t, d, b) { fundo(t);
+    b.opcoes.forEach((o, i) => { const y = 34 + i * 108, k = mola(p(.15 + i * .35, .65 + i * .35, t)); if (k <= 0) return; const foco = t > 1.8 && Math.floor(t * 2.2) % 3 === i;
+      g.save(); g.translate(135, y + 48); const z = k * (foco ? 1.03 : 1); g.scale(z, z); g.translate(-135, -y - 48); q(12, y - 3, 246, 102, foco ? '#FFE27A' : TINTA); q(15, y, 240, 96, '#17483F'); q(15, y, 44, 96, foco ? '#FFE27A' : CLARO); texto(o.letra, 37.5, y + 49, 52, TINTA, { contorno: 0 });
+      o.times.forEach(([sigla, uni], j) => { const nome = sigla.pt ? sigla[D.idioma || 'pt'] : sigla; const so = o.times.length === 1, x = so ? 96 : 108 + j * 98; boneco(null, 10, x, y + (so ? 82 : 70) - (foco ? Math.abs(Math.sin(t * 8)) * 3 : 0), so ? 3 : 2.5, { uni, semNumero: true, vira: !!j, vis: [[1, 'longo', '#5A3620'], [1, 'curto', '#2A1B16'], [4, 'curto', '#17120F'], [2, 'curto', '#17120F'], [2, 'entradas', '#17120F'], [3, 'careca', '#17120F']][i * 2 + j] }); if (so) texto(nome, 188, y + 49, 27, '#fff', { max: 122 }); else texto(nome, x, y + 84, 16, '#fff', { max: 94 }); });
+      if (o.times.length > 1) texto('×', 157, y + 44, 24, '#FFE27A'); g.restore(); });
+    const k = comLeg() ? 0 : mola(p(d * .45, d * .45 + .5, t)); if (k > 0) { g.save(); g.translate(135, 380); const z = k * (1 + Math.sin(t * 7) * .02); g.scale(z, z); q(-85, -19, 170, 36, TINTA); q(-82, -16, 164, 30, '#fff'); q(-60, 14, 12, 8, '#fff'); texto('A ?   B ?   C ?', 0, -.5, 23, RUIM, { contorno: 0, max: 150 }); g.restore(); } },
+};
+// legenda queimada na tela: o pedaço da vez, em até 2 linhas, com a palavra falada em destaque (igual aos outros vídeos do canal)
+function legenda(t) {
+  const l = (D.legendas || []).find(x => t >= x.de && t < x.ate); if (!l) return;
+  const pal = l.texto.split(' '), tam = 18; g.font = `${R(tam * 1.32)}px Pixel`; const esp = g.measureText(' ').width, larg = pal.map(w => g.measureText(w).width), soma = a => a.reduce((x, y) => x + y, 0) + esp * (a.length - 1);
+  let corte = pal.length; if (soma(larg) > 232) { let melhor = 1e9; for (let i = 1; i < pal.length; i++) { const m = Math.max(soma(larg.slice(0, i)), soma(larg.slice(i))); if (m < melhor) { melhor = m; corte = i; } } }
+  const linhas = [[0, corte], [corte, pal.length]].filter(([a, b]) => b > a), h = linhas.length * 22 + 8, y0 = 375 - h / 2, maior = Math.max(...linhas.map(([a, b]) => soma(larg.slice(a, b)))), z = Math.min(1, 236 / maior);
+  const pesos = pal.map(w => w.length + 1), total = pesos.reduce((a, b) => a + b, 0); let ac2 = 0, vez = pal.length - 1; for (let i = 0; i < pal.length; i++) { ac2 += pesos[i]; if ((t - l.de) / (l.ate - l.de) < ac2 / total) { vez = i; break; } }
+  g.save(); g.translate(135, 0); q(-maior * z / 2 - 8, y0, maior * z + 16, h, 'rgba(8,24,22,.92)'); g.font = `${R(tam * 1.32)}px Pixel`; g.textAlign = 'left'; g.textBaseline = 'middle';
+  linhas.forEach(([a, b], i) => { let x = -soma(larg.slice(a, b)) * z / 2; const y = y0 + 15.5 + i * 22; for (let k = a; k < b; k++) { if (k === vez) { q(x - 2, y - 10, larg[k] * z + 4, 20, '#FFE27A'); } g.save(); g.translate(x, y); g.scale(z, 1); g.fillStyle = k === vez ? TINTA : CLARO; g.fillText(pal[k], 0, 1); g.restore(); x += (larg[k] + esp) * z; } }); g.restore();
+}
+window.desenhar = t => { g.setTransform(4, 0, 0, 4, 0, 0); const b = D.blocos.find(b => t < b.ate) || D.blocos[D.blocos.length - 1]; CENAS[b.tipo](t - b.de, b.ate - b.de, b); legenda(t); };
+</script>
