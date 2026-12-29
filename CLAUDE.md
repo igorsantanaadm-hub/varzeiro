@@ -41,6 +41,11 @@ Igor: pouca experiência com programação, constrói com IA. Portanto:
    repescagens, novo giro se o editor descartar); a checagem nunca afrouxa. Freio de emergência: `revisor: desligado`.
 7. **Notícia estraga.** Cada giro tem `vence_em` (config `validade_horas`); depois disso o robô não produz nem publica.
 
+## Redator final (29/12/2026)
+`robo/redator.js` (igual nos 5 canais, testes em `robo/teste-redator.js`): última leitura do texto antes da voz ou da arte. Limpeza pelo código + 1 pedido
+à IA, que devolve só trechos. O código recusa troca de número, nome, negação ou ressalva; o que contradiz os fatos volta para o editor (`revisor.js`).
+Mudou aqui? Leve o mesmo arquivo para os outros canais (`[motor]`). Desliga em `config.yml` → `redator_final`.
+
 ## Linha editorial (checada por código, não só por prompt)
 - **Notícias e resultados do futebol, com humor de resenha e SEM TORCER** (02/12/2026). Pode vocabulário de futebol e
   piada leve sobre o jogo; nunca deboche de torcida, clube, jogador ou árbitro, nem veredito em lance polêmico

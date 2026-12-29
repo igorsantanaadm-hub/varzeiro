@@ -76,6 +76,7 @@ placar:
 # 🛑 Para frear o robô na hora: troque para "desligado" aqui pelo site do GitHub (lápis ✏️ → Commit changes).
 revisor: sozinho
 revisor_tentativas: 2             # quantas vezes ele tenta corrigir o roteiro antes de chamar você
+redator_final: true               # 29/12/2026: última leitura do texto antes da voz; conserta português e frase sem sentido (1 pedido a mais à IA por pauta). false = desliga
 
 # ---------------------------------------------------------------- pautas
 noticias_por_giro: 5              # MÁXIMO de notícias num giro: a IA escolhe de noticias_minimo a este número, na ordem de impacto

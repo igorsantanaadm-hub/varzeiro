@@ -279,3 +279,9 @@
 - Novo robo/temas.js + assets/temas.json: acervo aprovado a olho por tema, achado pelas palavras da notícia. Vale com a conferência fora do ar.
 - Imagem usada descansa 5 dias (config descanso_imagens_dias) e a recusada numa pauta (editor ou "cena N: ...") não volta em nenhuma; as do acervo saem com 2 recusas.
 - O roteiro agora diz imagem_mostra e imagem_evita, e a conferência reprova pelo que não pode aparecer. Falta ver com o Gemini de verdade.
+
+## 29/12/2026 — Redator final: a última leitura do texto antes da voz **[motor]**
+- Pedido do Igor: um passo de redator/editor final em todos os canais, para prevenir erro. O editor apontava o defeito, mas quem consertava era a reescrita do roteiro inteiro; se o defeito voltava, saía com "ficou assim". Foi ao ar, no E Você?, "Agora e com voce", sem nenhum acento.
+- `robo/redator.js` (igual nos 5 canais): 1) limpeza pelo código (acento que falta, palavra dobrada, pontuação), que roda também logo antes de gravar a voz (pega placar, história e ajuste à mão); 2) 1 pedido à IA por pauta, que devolve só o trecho errado e o certo. O código recusa correção que mexa em número, nome, negação ou "segundo/investigado", e desfaz a que cria alerta.
+- O que contradiz os fatos volta para o editor: 1 chance de corrigir; insistiu, vale a regra de sempre (corta ou descarta).
+- Fica gravado em `pauta.redator` o que ele mudou, recusou e barrou. IA fora do ar: vale a limpeza do código. Desliga em `config.yml → redator_final`. Testes em `robo/teste-redator.js`.
