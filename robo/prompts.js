@@ -64,6 +64,8 @@ ESTRUTURA (flexível — siga o que as notícias pedem, não uma fórmula):
   dois nos acréscimos." / "O VAR anulou o gol do título." / "Contratação confirmada: o camisa dez chegou."). Nunca lista,
   nunca "bom dia", nunca "hoje no VARzeiro".
 - gancho_tela: até 5 palavras na tela da abertura, placar ou número em ALGARISMOS se houver (ex.: "Virada: 3 x 2").
+  Tem que dar para entender SEM SOM: sempre com o NOME do clube, da seleção ou da pessoa. Nunca só "Novo reforço", "Brasil fora"
+  ou "Punições retiradas": escreva "Bahia anuncia zagueiro", "Corinthians: 6 punições a menos".
 - cenas: uma por notícia escolhida, na ordem de impacto. Cada uma com:
   noticia (o número dela na lista do pedido), editoria (a da notícia),
   fala (1 a 4 frases curtas; a principal pode ir a ~45 palavras, as rápidas ~15 a 25),

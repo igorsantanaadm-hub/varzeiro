@@ -48,6 +48,9 @@ function iconeDoCartao(padrao, texto) {
   if (/%|juros|inflacao|\bpib\b|selic|dolar|bolsa|\balta\b|queda|cresc/.test(t)) return 'grafico';
   return ICONES[padrao] ? padrao : 'grafico';
 }
+// Fundo do cartão (28/12/2026, [motor]): foto do acervo aprovado por tema, escurecida, atrás do número. Sem foto, o fundo de cor.
+const fundoDoCartao = d => d.cartao && d.cartao.fundo
+  ? `<div class="fundo-cartao"><img id="fcart" src="${arq(d.cartao.fundo)}"></div><div class="credito-ia" id="cred">Imagem ilustrativa</div>` : '';
 // A cena vira cartão? config.yml → cartoes: { editoria: ícone padrão } (ou lista de editorias). Devolve { icone } ou null.
 // Cartão de RESERVA (18/12/2026, auditoria de 12/12): a cena ficou sem imagem que combine (nada passou na conferência ou
 // o editor tirou a imagem). Antes entrava uma "foto genérica da editoria" sem conferência (veio xícara de café e jornal
@@ -68,6 +71,9 @@ function cartaoDaCena(cfg, cena) {
 // 22/12/2026: de 9 a 12 letras cabe em 1 linha; maior que isso, as 2 linhas cabem acima do contexto ("quatro cores" cobria o texto)
 const tamCartao = d => { const n = String(d || '').length; return n <= 8 ? 190 : n <= 12 ? Math.floor(1400 / n) : n <= 18 ? 104 : 88; };
 const CSS_CARTAO = `
+.fundo-cartao{position:absolute;inset:0;overflow:hidden;z-index:-1}
+.fundo-cartao img{width:100%;height:100%;object-fit:cover;filter:brightness(.8) saturate(.85)}
+.fundo-cartao::after{content:'';position:absolute;inset:0;background:radial-gradient(circle at 50% 28%, var(--cor) -40%, rgba(7,20,40,.45) 60%),linear-gradient(rgba(7,20,40,.35),rgba(7,20,40,.8))}
 body.cartao{background:radial-gradient(circle at 50% 28%, var(--cor) 0%, rgba(0,0,0,0) 62%), linear-gradient(160deg, ${COR.noite2} 0%, ${COR.noite} 55%, #071428 100%)}
 .icone{position:absolute;left:50%;top:330px;width:240px;height:240px;margin-left:-120px;color:#fff;z-index:1}
 .icone svg{width:100%;height:100%;display:block}
@@ -373,7 +379,7 @@ function fotos(t){
   const imgs=$$('.fx'); let atual=0;
   imgs.forEach((im,k)=>{ const f=C.fotos[k]; if(!f) return;
     const op=k===0?easeOut((t+.35)/.35):(t<f.inicio?0:easeOut((t-f.inicio)/.3)); im.style.opacity=op;
-    const p=clamp((t-f.inicio)/Math.max(.5,f.fim-f.inicio+.3)); const s=k%2?1.13-.1*p:1.03+.1*p;
+    const p=clamp((t-f.inicio)/Math.max(.5,f.fim-f.inicio+.3)); const s=C.tipo==='gancho'&&k===0?1.16-.12*easeOut(t/.8)+.06*p:k%2?1.13-.1*p:1.03+.1*p;   // abertura: a imagem chega com impulso
     im.style.transform='scale('+s.toFixed(4)+')'; if(t>=f.inicio) atual=k; });
   const cr=$('#cred'); if(cr&&C.fotos[atual]) cr.textContent=C.fotos[atual].ia?'Imagem gerada por IA':(C.fotos[atual].video?'Vídeo ilustrativo':'Imagem ilustrativa')+(C.fotos[atual].credito?' · '+C.fotos[atual].credito:'');
 }
@@ -402,6 +408,7 @@ window.setT=function(t){
     dt.style.opacity=clamp((te-t0)/.12); dt.style.transform='scale('+(.6+.4*p)+') rotate('+((1-clamp((te-t0)/.35))*-4)+'deg)';
     dt.textContent=contagem(C.destaque,(te-t0)/.9); }
   const fo=$('#fonte'); if(fo) fo.style.opacity=clamp((te-.6)/.3);
+  const fc=$('#fcart'); if(fc) fc.style.transform='scale('+(1.04+.1*clamp(t/C.duracao)).toFixed(4)+')';
   const ic=$('.icone'); if(ic){ const p=easeBack((te-.1)/.4); ic.style.opacity=clamp((te-.1)/.2)*.92; ic.style.transform='scale('+(.5+.5*p)+')'; }
   entra($('#ctx'),.9,te,30);
   // modelos de cartão (15/12/2026): o carimbo bate na tela e os pedaços entram um depois do outro
@@ -446,11 +453,11 @@ function htmlAnimado(cena) {
     if (d.cartao && d.cartao.desenho) {
       // MODELO de cartão por tipo de notícia (15/12/2026): carimbo, nome e o desenho do tipo (seta, tabela, lista…)
       h = h.replace('</style>', CSS_CARTAO + CSS_MODELO + '</style>').replace('<body>', `<body class="cartao modelo" style="--cor:${corEditoria(d.editoria)}aa">`);
-      h += corpoDoModelo(d.cartao, d, !!cena.parado) + (d.fonte ? `<div class="fonte" id="fonte"${cena.parado ? ' style="opacity:1"' : ''}>Fonte: ${esc(d.fonte)}</div>` : '');
+      h += fundoDoCartao(d) + corpoDoModelo(d.cartao, d, !!cena.parado) + (d.fonte ? `<div class="fonte" id="fonte"${cena.parado ? ' style="opacity:1"' : ''}>Fonte: ${esc(d.fonte)}</div>` : '');
     } else if (d.cartao) {
       // CARTÃO (07/12/2026, do Giro 60): ícone, número grande, frase-chave e manchete, sem foto
       h = h.replace('</style>', CSS_CARTAO + '</style>').replace('<body>', `<body class="cartao" style="--cor:${corEditoria(d.editoria)}aa">`);
-      h += `<div class="icone" style="opacity:0">${ICONES[d.cartao.icone] || ICONES.grafico}</div>` +
+      h += fundoDoCartao(d) + `<div class="icone" style="opacity:0">${ICONES[d.cartao.icone] || ICONES.grafico}</div>` +
         (d.contexto ? `<div class="contexto" id="ctx" style="opacity:0">${esc(d.contexto)}</div>` : '') +
         (d.fonte ? `<div class="fonte" id="fonte">Fonte: ${esc(d.fonte)}</div>` : '') +
         (d.destaque ? `<div class="destaque" style="font-size:${tamCartao(d.destaque)}px">${esc(d.destaque)}</div>` : '');
