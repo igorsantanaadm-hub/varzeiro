@@ -9,6 +9,7 @@ const r = require('./regras');
 const ag = require('./agenda');
 const fotosBanco = require('./fotos');
 const imagensIA = require('./imagens');
+const temas = require('./temas');
 const acervo = require('./acervo');
 const v = require('./visual');
 const voz = require('./voz');
@@ -99,7 +100,7 @@ function calcularZoom(segs) {
 // Ordem em que o robô procura cada imagem (config.yml → ordem_imagens; padrão abaixo). A 1ª que passar na
 // conferência da IA (comparada com a NOTÍCIA) fica. "video" só vale na 1ª parte de cada notícia (fundo_video);
 // "ia" sai da lista com "imagens: banco". Puro, testável.
-const ORDEM_PADRAO = ['agencias', 'video', 'openverse', 'wikimedia', 'pixabay', 'ia'];
+const ORDEM_PADRAO = ['agencias', 'temas', 'video', 'openverse', 'wikimedia', 'pixabay', 'ia'];
 function ordemImagens(cfg, n) {
   let ordem = Array.isArray(cfg.ordem_imagens) && cfg.ordem_imagens.length ? cfg.ordem_imagens.map(x => String(x).trim()) : ORDEM_PADRAO.slice();
   if (cfg.imagens === 'banco') ordem = ordem.filter(x => x !== 'ia');
@@ -108,18 +109,19 @@ function ordemImagens(cfg, n) {
 }
 
 // A notícia de uma cena, para a conferência e para a foto da matéria (puro, testável)
+const noticiaDaCena = (pauta, cena) => (pauta.noticias || []).find(x => x.n === cena.noticia) || {};
 function contextoDaCena(pauta, cena) {
-  const n = (pauta.noticias || []).find(x => x.n === cena.noticia) || {};
+  const n = noticiaDaCena(pauta, cena);
   return {
     fontes: [...new Set([n.link].concat((n.fontes || []).map(f => f.url)).filter(Boolean))],
     noticia: { manchete: String(cena.tela || n.manchete || '').replace(/\*/g, ''), fato: (n.checagem && n.checagem.fato_central) || n.assunto || '',
-      editoria: cena.editoria || n.editoria || '' },
+      editoria: cena.editoria || n.editoria || '', mostra: cena.imagem_mostra || '', evita: cena.imagem_evita || '' },
   };
 }
 
 // Imagem n de uma cena: percorre a ordem_imagens (bancos com conferência; IA conferida) e devolve
 // { arquivo, credito, id, banco, video?, ia?, conferida } ou null. A de IA vem marcada (ia: true): a tela diz "Imagem gerada por IA".
-async function imagemDaCena(pauta, cena, n, termo, destino, usadas, cfg = c.lerConfig()) {
+async function imagemDaCena(pauta, cena, n, termo, destino, usadas, cfg = c.lerConfig(), ultima = new Map()) {
   const ctx = contextoDaCena(pauta, cena);
   const conta = { feitas: 0 };
   const conferir = (arquivo, cand) => imagensIA.conferirCandidata(arquivo,
@@ -128,6 +130,11 @@ async function imagemDaCena(pauta, cena, n, termo, destino, usadas, cfg = c.lerC
   // uma personagem 3D de decote para um vídeo sobre futebol feminino. Na dúvida fica de fora: a cena vira cartão ou segue com a foto anterior.
   const exigir = cfg.conferir_imagens !== false;
   for (const fonte of ordemImagens(cfg, n)) {
+    if (fonte === 'temas') {   // acervo aprovado por tema (28/12/2026): vale mesmo com a conferência fora do ar
+      const t = await temas.buscar({ cena, noticia: noticiaDaCena(pauta, cena), destino, evitar: usadas, ultima, conferir: exigir ? conferir : null });
+      if (t) return t;
+      continue;
+    }
     if (fonte !== 'ia') {
       if (exigir && imagensIA.CONFERENCIA.desligada) continue;   // conferência fora do ar: nem baixa
       const f = await fotosBanco.buscarImagem({ termo, destino, evitar: usadas, banco: fonte, contexto: ctx, conferir, conta,
@@ -136,13 +143,14 @@ async function imagemDaCena(pauta, cena, n, termo, destino, usadas, cfg = c.lerC
       if (f) { c.log('2/4   ' + fonte + (f.conferida ? ' (conferida)' : '') + ': ' + (f.credito || f.id)); return f; }
       continue;
     }
-    if (!imagensIA.temContaImagens()) continue;
+    if (!imagensIA.temContaImagens() || (exigir && imagensIA.CONFERENCIA.desligada)) continue;   // ninguém para conferir: nem gera
     const pausa = imagensIA.cotaPausada(Date.now(), cfg);
     if (pausa) { imagensIA.USO.cota_esgotada = true; c.log('2/4   IA em pausa (cota da Cloudflare acabou) até ' + c.horaBR(pausa)); continue; }
     const arq = destino.replace(/\.\w+$/, '-ia.jpg');
     try {
       const feita = await imagensIA.gerarConferida(imagensIA.promptDaImagem(cena, n), arq, { cfg, contexto: { noticia: ctx.noticia } });
       imagensIA.liberarCota();   // gerou: a cota voltou (fim da pausa)
+      if (feita.aprovada && exigir && !feita.conferida) { c.log('2/4   imagem de IA sem conferência: fica de fora'); continue; }
       if (feita.aprovada) return { arquivo: arq, credito: '', ia: true, id: 'ia:' + path.basename(arq), banco: 'ia', conferida: feita.conferida };
       c.log('2/4   imagem de IA reprovada ' + feita.tentativas + 'x: ' + feita.problemas.join(', ').slice(0, 160));
     } catch (e) {
@@ -202,7 +210,10 @@ async function produzir(pauta, pasta, opcoes = {}) {
   const refazer = new Set(pauta.imagens_refazer || []);
   const prompts = [];
   const fotos = [];   // fotos[cena][n]
-  const usadas = new Set(pauta.imagens_recusadas || []);   // o revisor já recusou: não volta
+  // não volta: o que foi recusado nesta pauta ou em qualquer outra, e o que saiu nos últimos dias (28/12/2026, robo/temas.js).
+  // No resumo da semana (narração em partes) não há descanso: ele repassa os assuntos da própria semana.
+  const mem = temas.memoria(lerPautas(), opcoes.blocosPorVoz ? 0 : cfg.descanso_imagens_dias == null ? 5 : Number(cfg.descanso_imagens_dias) || 0, pauta.id);
+  const usadas = new Set([...(pauta.imagens_recusadas || []), ...mem.recusadas, ...mem.descansando]);
   // cena de placar não vira cartão de editoria: ela já é o cartão de placar
   const cartoes = (k.cenas || []).map(cena => cena.placar ? null : v.cartaoDaCena(cfg, cena));
   for (const [i, cena] of (k.cenas || []).entries()) {
@@ -236,7 +247,7 @@ async function produzir(pauta, pasta, opcoes = {}) {
         usadas.add(guardada.id); fotos[i].push(guardada); continue;
       }
       c.log('2/4 notícia ' + (i + 1) + ' (' + (n + 1) + '/' + nFotos.get(i) + '): ' + termo);
-      const f = await imagemDaCena(pauta, cena, n, termo, destino, usadas, cfg);
+      const f = await imagemDaCena(pauta, cena, n, termo, destino, usadas, cfg, mem.ultima);
       if (f && f.conferida) acervo.guardar(pauta.id, chave, f);
       // se a 2ª ou 3ª não vier, a cena continua com a anterior. A 1ª: nada passou na conferência → cartão de texto
       // (18/12/2026; config imagem_reserva: foto volta à foto genérica da editoria, sem conferência)
