@@ -185,6 +185,10 @@ async function narrarEmPartes(blocos, cfg, pasta, porVez) {
 
 // ------------------------------------------------------------------ principal
 async function produzir(pauta, pasta, opcoes = {}) {
+  // redator final (29/12/2026): limpeza pelo código logo antes da voz; pega também texto ajustado à mão, placar e história
+  const rd = require('./redator');
+  if (rd.ligado(c.lerConfig())) { const f = rd.limpar(pauta.roteiro); if (f.length) c.log('redator final (código): ' + f.map(x => '"' + x.antes.slice(0, 60) + '" → "' + x.depois.slice(0, 60) + '"').join(' | ')); }
+  if (pauta.categoria === 'tatica') return require('./tatica').produzir(pauta, pasta);   // quadro tático em pixel art
   const k = pauta.roteiro;
   r.maiusculasDasTelas(k, pauta.noticias || []);   // 18/12/2026: de novo aqui, porque o editor pode ter reescrito a tela
   const cfg = r.cfgDoFormato(c.lerConfig(), pauta);
@@ -286,7 +290,7 @@ async function produzir(pauta, pasta, opcoes = {}) {
   // "todo dia às 12h30": o horário do giro (as edições de placar não entram nesta frase)
   const rotuloFechamento = ag.edicoes(cfg).filter(e => e.tipo === 'giro').map(e => 'às ' + e.texto.replace(':', 'h')).join(' e ');
   // cartão de placar: a competição e os jogos (a abertura mostra o jogo de destaque); os placares vêm da pauta (dados da ESPN)
-  const pl = pauta.placar || null;
+  const pl = pauta.placar || pauta.placar_ontem || null;   // placar_ontem: a cena rápida dentro do giro (27/12/2026)
   const subtitulo = !pl ? '' : semana ? 'Resultados da semana'
     : (pauta.edicao && pauta.edicao.tipo === 'fechamento' ? 'Jogos encerrados · ' : 'Resultados · ') + pl.dia.slice(8, 10) + '/' + pl.dia.slice(5, 7);
   const fonteDoPlacar = pl && pl.fonte === 'noticias' ? 'manchetes de 2 veículos' : 'ESPN';
@@ -301,7 +305,7 @@ async function produzir(pauta, pasta, opcoes = {}) {
   // dados de cada tela (os mesmos nos dois caminhos: animado e parado). A abertura segue a 1ª notícia (foto ou cartão).
   // Na edição de placar a tela final diz de onde vêm os resultados ("Fonte: ESPN"), não "checados em 2 veículos".
   // (no resumo da semana a tela final é a do giro: as notícias são checadas, os placares são só um capítulo)
-  const fonteFinal = pl && !semana ? 'Fonte: ' + fonteDoPlacar : '';
+  const fonteFinal = pauta.placar && !semana ? 'Fonte: ' + fonteDoPlacar : '';
   const dadosDe = s => {
     const cena = s.tipo === 'cena' ? k.cenas[s.cena] : null;
     const base = cena || (s.tipo === 'gancho' ? principal : null);

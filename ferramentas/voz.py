@@ -23,7 +23,7 @@ def main(caminho_pedido):
     for i, t in enumerate(p['trechos']):
         inicio = time.time()
         audio, sr = k.create(t['texto'], voice=p.get('voz', 'pf_dora'),
-                             speed=float(p.get('velocidade', 1.0)), lang='pt-br')
+                             speed=float(p.get('velocidade', 1.0)), lang=p.get('idioma', 'pt-br'))
         audio = np.concatenate([audio, np.zeros(int(sr * PAUSA_FIM), dtype=audio.dtype)])
         sf.write(t['destino'], audio, sr)
         dur = len(audio) / sr

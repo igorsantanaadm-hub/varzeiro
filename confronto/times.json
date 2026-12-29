@@ -1,0 +1,122 @@
+{
+  "brasil70": {
+    "nome": "Brasil 70",
+    "cor": "#FFD21F",
+    "formacao": "4-3-3",
+    "como_jogava": [
+      "No papel 4-2-4, na prática 4-3-3: o 11 (ponta-esquerda) recuava para o meio com o 5 e o 8 (blogdomaximus.com, 25/06/2020)",
+      "Sem a bola: 4-5-1, todo mundo atrás da linha da bola e só o 9 na frente (Zagallo, na ESPN: espn.com/soccer/story/_/id/37582683)",
+      "O 4 subia quase como ponta; 2, 3 e 16 ficavam (blogdomaximus.com)",
+      "Na final, o 7 saía da ponta para levar o marcador e abrir o corredor para o 4 (Zagallo, em fifa.com: Brazil's history-making Hurricane)"
+    ],
+    "jogadores": {
+      "1": { "nome": "Félix", "visual": [1, "curto", "#2A1B16"] },
+      "4": { "nome": "Carlos Alberto", "visual": [3, "curto", "#17120F"] },
+      "2": { "nome": "Brito", "visual": [3, "curto", "#17120F"] },
+      "3": { "nome": "Piazza", "visual": [1, "curto", "#3B2A20"] },
+      "16": { "nome": "Everaldo", "visual": [4, "curto", "#17120F"] },
+      "5": { "nome": "Clodoaldo", "visual": [3, "afro", "#17120F"] },
+      "8": { "nome": "Gérson", "visual": [0, "entradas", "#3B2A20"] },
+      "7": { "nome": "Jairzinho", "visual": [4, "afro", "#17120F"] },
+      "9": { "nome": "Tostão", "visual": [0, "curto", "#5A3620"] },
+      "10": { "nome": "Pelé", "visual": [4, "curto", "#17120F"] },
+      "11": { "nome": "Rivellino", "visual": [1, "longo", "#2A1B16", "bigode"] }
+    },
+    "uniforme": {
+      "camisa": "#FFD21F",
+      "detalhe": "#0B8F47",
+      "calcao": "#1F5FD0",
+      "meia": "#FFFFFF",
+      "numero": "#0B7A3D"
+    }
+  },
+  "barcelona11": {
+    "nome": "Barcelona 2011",
+    "cor": "#E0486F",
+    "formacao": "4-3-3",
+    "como_jogava": [
+      "Escalação e camisas da final de 28/05/2011 (worldfootball.net e skysports.com)",
+      "O 10 sai da área e o time fica sem centroavante fixo (medium.com/@christophthetactician; fm-base.co.uk)",
+      "O 16 recua entre os zagueiros, formando linha de 3, e os laterais sobem muito (zonalmarking.net, 20/09/2010)",
+      "O 2 ataca o tempo todo e deixa espaço nas costas (soumyajit.substack.com, How to play against Pep Guardiola's Barcelona)"
+    ],
+    "jogadores": {
+      "1": { "nome": "Valdés", "visual": [1, "curto", "#2A1B16"] },
+      "2": { "nome": "Daniel Alves", "visual": [3, "curto", "#17120F"] },
+      "14": { "nome": "Mascherano", "visual": [1, "careca", "#3B2A20", "barba"] },
+      "3": { "nome": "Piqué", "visual": [0, "curto", "#5A3620", "barba", 2] },
+      "22": { "nome": "Abidal", "visual": [4, "careca", "#17120F"] },
+      "16": { "nome": "Busquets", "visual": [1, "curto", "#17120F", "", 2] },
+      "6": { "nome": "Xavi", "visual": [1, "curto", "#17120F"] },
+      "8": { "nome": "Iniesta", "visual": [0, "entradas", "#6B4A32"] },
+      "17": { "nome": "Pedro", "visual": [2, "curto", "#17120F"] },
+      "10": { "nome": "Messi", "visual": [1, "longo", "#5A3620", "", -1] },
+      "7": { "nome": "Villa", "visual": [1, "curto", "#17120F", "cavanhaque"] }
+    },
+    "uniforme": {
+      "camisa": "#1E4FA8",
+      "listra": "#A3123F",
+      "detalhe": "#FFD21F",
+      "calcao": "#17408F",
+      "meia": "#1E4FA8",
+      "numero": "#FFE04A"
+    }
+  },
+  "holanda74": {
+    "nome": "Holanda 74",
+    "cor": "#FF8A2B",
+    "formacao": "4-3-3",
+    "como_jogava": [
+      "Time preferido de Michels: Jongbloed; Suurbier, Haan, Rijsbergen, Krol; Jansen, Neeskens, Van Hanegem; Rep, Cruyff, Rensenbrink (the42.ie/5927936; a ESPN lista os mesmos 11 na final)",
+      "Camisas: lista oficial da Copa (en.wikipedia.org/wiki/1974_FIFA_World_Cup_squads)",
+      "Ninguém guardava posição fixa; o 14 flutuava por todos os setores do ataque (lance.com.br e jovempan.com.br, achados na busca)",
+      "O 15 cortava para dentro e soltava o 12 na esquerda (skysports.com, west-germany-1974)",
+      "O 13 perseguia o armador rival até o campo dele (irishtimes.com, 08/10/2024)",
+      "Jogava em bloco, com a linha de impedimento quase no círculo central (efdeportes.com, futebol-obrigado-carrossel-holandes)"
+    ],
+    "lugares": { "1": 8, "2": 20, "3": 12, "4": 6, "5": 2, "6": 17, "7": 13, "8": 3, "9": 14, "10": 16, "11": 15 },
+    "goleiro": 8,
+    "jogadores": {
+      "8": { "nome": "Jongbloed", "visual": [0, "entradas", "#5A3620"] },
+      "20": { "nome": "Suurbier", "visual": [0, "longo", "#C79A52"] },
+      "2": { "nome": "Haan", "visual": [0, "longo", "#6B4A32"] },
+      "17": { "nome": "Rijsbergen", "visual": [0, "longo", "#C79A52", "barba"] },
+      "12": { "nome": "Krol", "visual": [0, "longo", "#5A3620"] },
+      "6": { "nome": "Jansen", "visual": [0, "longo", "#A8743A"] },
+      "13": { "nome": "Neeskens", "visual": [0, "longo", "#8A5A30"] },
+      "3": { "nome": "Van Hanegem", "visual": [0, "longo", "#3B2A20"] },
+      "16": { "nome": "Rep", "visual": [0, "longo", "#D9B25F"] },
+      "14": { "nome": "Cruyff", "visual": [0, "longo", "#6B4A32"] },
+      "15": { "nome": "Rensenbrink", "visual": [0, "longo", "#3B2A20"] }
+    },
+    "uniforme": { "camisa": "#FF7A1A", "detalhe": "#17120F", "calcao": "#FFFFFF", "meia": "#FF7A1A", "numero": "#17120F" }
+  },
+  "barcelona26": {
+    "nome": "Barcelona 26/27",
+    "cor": "#F0567C",
+    "formacao": "4-3-3",
+    "como_jogava": [
+      "Campanha, formação, camisas e lugares: ESPN, em 27/12/2026 (18 jogos, 17 vitórias, 71 gols; 4-3-3 em 5 dos últimos 6 jogos; time de 19/12, sem Yamal)",
+      "O 11 recua para buscar a bola e puxa o zagueiro (everythingbarca.com; tacticalfootball.substack.com)",
+      "O 17 ataca o corredor esquerdo quando o 11 solta a bola (querychart.io; tacticalfootballanalysis.com)",
+      "O 16 é a saída dos zagueiros e deixa os meias começarem mais à frente (querychart.io)",
+      "Linha de defesa muito adiantada, que é também o ponto fraco (riazor.org; goal.com, PSG x Barcelona)"
+    ],
+    "lugares": { "1": 1, "2": 23, "3": 18, "4": 16, "5": 5, "6": 24, "7": 7, "8": 20, "9": 11, "10": 14, "11": 17 },
+    "goleiro": 1,
+    "jogadores": {
+      "1": { "nome": "Joan García", "visual": [1, "curto", "#2A1B16", "barba"] },
+      "23": { "nome": "Koundé", "visual": [4, "longo", "#17120F"] },
+      "18": { "nome": "Gerard Martín", "visual": [0, "curto", "#5A3620"] },
+      "16": { "nome": "Rodri", "visual": [0, "curto", "#3B2A20", "barba", 2] },
+      "5": { "nome": "Cubarsí", "visual": [0, "curto", "#5A3620"] },
+      "24": { "nome": "Eric García", "visual": [1, "curto", "#3B2A20"] },
+      "7": { "nome": "Fermín", "visual": [0, "curto", "#A8743A"] },
+      "20": { "nome": "Olmo", "visual": [1, "curto", "#3B2A20", "barba"] },
+      "11": { "nome": "Raphinha", "visual": [2, "curto", "#17120F", "cavanhaque"] },
+      "14": { "nome": "Adeyemi", "visual": [3, "curto", "#17120F"] },
+      "17": { "nome": "Gordon", "visual": [0, "curto", "#C79A52"] }
+    },
+    "uniforme": { "camisa": "#0D5FC2", "listra": "#A3123F", "detalhe": "#FFD21F", "calcao": "#19377A", "meia": "#19377A", "numero": "#FFE04A" }
+  }
+}
