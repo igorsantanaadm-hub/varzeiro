@@ -3,11 +3,10 @@
   "criada_em": "2026-12-22T18:53:11.434Z",
   "status": "video_aprovado",
   "categoria": "atemporal",
-  "reserva": true,
   "edicao": {
     "nome": "reserva",
     "texto": "reserva",
-    "publicar_em": null,
+    "publicar_em": "2026-12-29T22:00:00.000Z",
     "formato": "atemporal"
   },
   "vence_em": "2027-02-05T18:53:11.434Z",
@@ -1040,6 +1039,26 @@
     {
       "ts": "2026-12-23T21:17:09.093Z",
       "acao": "vídeo aprovado pelo agente revisor"
+    },
+    {
+      "ts": "2026-12-29T23:30:24.976Z",
+      "acao": "reserva usada no horário de 2026-12-29T22:00:00.000Z"
+    },
+    {
+      "ts": "2026-12-29T23:30:40.518Z",
+      "acao": "tiktok agendado pelo Buffer"
+    },
+    {
+      "ts": "2026-12-29T23:31:20.478Z",
+      "acao": "publicado no instagram"
+    },
+    {
+      "ts": "2026-12-29T23:31:30.504Z",
+      "acao": "publicado no facebook"
+    },
+    {
+      "ts": "2026-12-29T23:31:30.511Z",
+      "acao": "publicado no youtube"
     }
   ],
   "revisor": {
@@ -1187,7 +1206,6 @@
     230,
     242
   ],
-  "revisor_agendar": "2026-12-23T21:17:09.093Z",
   "imagens_recusadas": [
     "openverse:85862c31-2c58-45c2-a9be-629d5430e020",
     "pixabayv:202749",
@@ -1196,5 +1214,32 @@
     "openverse:9d0b044d-6f14-4582-abed-d7e378b4c921",
     "openverse:0684c229-cc5b-4130-bd33-3d525acdd78e",
     "openverse:e1a795fe-ea2a-4fb6-8fc3-25dbba0ae38b"
-  ]
+  ],
+  "usada_no_lugar": "2026-12-29T22:00:00.000Z",
+  "buffer_auto": {
+    "tiktok": {
+      "id": "6b344296ee76f8b08e331bb3",
+      "quando": null,
+      "conta": "canal.varzeiro",
+      "criado_em": "2026-12-29T23:30:40.518Z"
+    }
+  },
+  "redes": {
+    "instagram": {
+      "id": "17996669489859801",
+      "permalink": "https://www.instagram.com/reel/DhjQyYzIqXG/",
+      "quando": "2026-12-29T23:31:15+0000"
+    },
+    "facebook": {
+      "id": "2255781114973950",
+      "permalink": "https://www.facebook.com/reel/2255781114973950/",
+      "quando": "2026-12-29T23:31:30.504Z"
+    },
+    "youtube": {
+      "id": "fydeE7OFm6A",
+      "permalink": "https://youtu.be/fydeE7OFm6A",
+      "quando": "2026-12-29T23:31:30.511Z",
+      "via": "youtube"
+    }
+  }
 }
