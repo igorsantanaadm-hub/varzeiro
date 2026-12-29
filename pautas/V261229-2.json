@@ -1,7 +1,7 @@
 {
   "id": "V261229-2",
   "criada_em": "2026-12-29T19:43:22.052Z",
-  "status": "aprovada",
+  "status": "com_video",
   "categoria": "tatica",
   "edicao": {
     "nome": "tatica",
@@ -908,7 +908,7 @@
     "fechamento_tela": "A Barcelona · B Lázio · C Arsenal",
     "titulo": "Como joga o PSG de Luis Enrique",
     "descricao": "Uma análise tática mostrando a formação, a pressão alta e a movimentação do Paris Saint-Germain.",
-    "pergunta": "Qual você quer ver agora? A) Barcelona  B) Lázio  C) Arsenal",
+    "pergunta": "Qual você quer ver agora? A) Barcelona B) Lázio C) Arsenal",
     "hashtags": [
       "futebol",
       "tatica",
@@ -931,6 +931,10 @@
     {
       "ts": "2026-12-29T19:52:47.569Z",
       "acao": "aprovada pelo agente revisor"
+    },
+    {
+      "ts": "2026-12-29T19:55:43.699Z",
+      "acao": "vídeo produzido"
     }
   ],
   "revisor": {
@@ -940,8 +944,31 @@
   },
   "telegram_msg": 334,
   "mensagens": [
-    334
+    334,
+    336
   ],
   "aprovada_em": "2026-12-29T19:52:47.569Z",
-  "producao_pedida": "2026-12-29T19:52:47.569Z"
+  "producao_pedida": "2026-12-29T19:52:47.569Z",
+  "video": {
+    "produzido_em": "2026-12-29T19:55:43.699Z",
+    "duracao": 45.93,
+    "tamanho_mb": 4.4,
+    "file_id": "BAACAgEAAxkDAAIBUGs0ED9rxJXDMQABeCgtOmSnCAKO3wACHA4AAoe_oUUcSuduMaSAdD0E",
+    "telegram_msg": 336,
+    "prompts": [],
+    "minutos_producao": 1.5,
+    "voz": "Gemini (Puck)",
+    "trilha": {
+      "titulo": "trilha própria"
+    },
+    "problemas": [],
+    "avisos_fabrica": [],
+    "consertos_fabrica": [
+      "imagem parada por 6,2 s (a partir de 4,8 s)",
+      "volume em -15,9 LUFS (o certo é -14)"
+    ],
+    "versao": 1,
+    "imagens": [],
+    "creditos": []
+  }
 }
