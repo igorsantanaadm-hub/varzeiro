@@ -1,0 +1,947 @@
+{
+  "id": "V261229-2",
+  "criada_em": "2026-12-29T19:43:22.052Z",
+  "status": "aprovada",
+  "categoria": "tatica",
+  "edicao": {
+    "nome": "tatica",
+    "tipo": "tatica",
+    "texto": "19:00",
+    "publicar_em": "2026-12-29T22:00:00.000Z"
+  },
+  "vence_em": "2026-12-30T05:43:22.052Z",
+  "tema": "Time em alta: PSG",
+  "tatica": {
+    "tipo": "em_alta",
+    "chave": "espn160",
+    "opcoes": [
+      {
+        "letra": "A",
+        "chave": "espn83",
+        "nome": "Barcelona"
+      },
+      {
+        "letra": "B",
+        "chave": "espn112",
+        "nome": "Lázio"
+      },
+      {
+        "letra": "C",
+        "chave": "espn359",
+        "nome": "Arsenal"
+      }
+    ],
+    "times": [
+      {
+        "nome": "PSG",
+        "cor": "#8595AD",
+        "uniforme": {
+          "camisa": "#0B2A5B",
+          "detalhe": "#DA1F2E",
+          "calcao": "#0B2A5B",
+          "meia": "#0B2A5B",
+          "numero": "#FFFFFF"
+        },
+        "formacao": "4-3-3",
+        "formacao_da_espn": true,
+        "lugares": {
+          "1": 39,
+          "2": 2,
+          "3": 21,
+          "4": 17,
+          "5": 5,
+          "6": 51,
+          "7": 33,
+          "8": 27,
+          "9": 9,
+          "10": 47,
+          "11": 22
+        },
+        "goleiro": 39,
+        "jogadores": {
+          "2": {
+            "nome": "Hakimi",
+            "inteiro": "Achraf Hakimi",
+            "visual": [
+              2,
+              "curto",
+              "#2A1B16"
+            ]
+          },
+          "5": {
+            "nome": "Marquinhos",
+            "inteiro": "Marquinhos",
+            "visual": [
+              2,
+              "curto",
+              "#2A1B16"
+            ]
+          },
+          "9": {
+            "nome": "Torres",
+            "inteiro": "Ferran Torres",
+            "visual": [
+              2,
+              "curto",
+              "#2A1B16"
+            ]
+          },
+          "17": {
+            "nome": "Vitinha",
+            "inteiro": "Vitinha",
+            "visual": [
+              2,
+              "curto",
+              "#2A1B16"
+            ]
+          },
+          "21": {
+            "nome": "Hernández",
+            "inteiro": "Lucas Hernández",
+            "visual": [
+              2,
+              "curto",
+              "#2A1B16"
+            ]
+          },
+          "22": {
+            "nome": "Godts",
+            "inteiro": "Mika Godts",
+            "visual": [
+              2,
+              "curto",
+              "#2A1B16"
+            ]
+          },
+          "27": {
+            "nome": "Fernández",
+            "inteiro": "Dro Fernández",
+            "visual": [
+              2,
+              "curto",
+              "#2A1B16"
+            ]
+          },
+          "33": {
+            "nome": "Zaïre-Emery",
+            "inteiro": "Warren Zaïre-Emery",
+            "visual": [
+              2,
+              "curto",
+              "#2A1B16"
+            ]
+          },
+          "39": {
+            "nome": "Safonov",
+            "inteiro": "Matvei Safonov",
+            "visual": [
+              2,
+              "curto",
+              "#2A1B16"
+            ]
+          },
+          "47": {
+            "nome": "Ndjantou",
+            "inteiro": "Quentin Ndjantou",
+            "visual": [
+              2,
+              "curto",
+              "#2A1B16"
+            ]
+          },
+          "51": {
+            "nome": "Pacho",
+            "inteiro": "Willian Pacho",
+            "visual": [
+              2,
+              "curto",
+              "#2A1B16"
+            ]
+          }
+        },
+        "vezes": 5,
+        "de": 6
+      }
+    ],
+    "blocos": [
+      {
+        "tipo": "capa",
+        "capa": [
+          [
+            "A",
+            9
+          ],
+          [
+            "A",
+            47
+          ]
+        ],
+        "rotulo": {
+          "pt": "COMO JOGA?",
+          "en": "HOW THEY PLAY"
+        },
+        "pt": "Como joga o PSG nesta temporada?",
+        "en": "How does PSG play this season?"
+      },
+      {
+        "tipo": "numeros",
+        "dono": "A",
+        "itens": [
+          [
+            11,
+            {
+              "pt": "vitórias",
+              "en": "wins"
+            }
+          ],
+          [
+            1,
+            {
+              "pt": "derrota",
+              "en": "loss"
+            }
+          ],
+          [
+            31,
+            {
+              "pt": "gols",
+              "en": "goals"
+            }
+          ]
+        ],
+        "pt": "No campeonato nacional, foram quatorze jogos, onze vitórias, dois empates e uma derrota, com trinta e um gols marcados.",
+        "en": "In the national championship, there were fourteen games, eleven wins, two draws and one defeat, with thirty-one goals scored."
+      },
+      {
+        "tipo": "quadro",
+        "estado": {
+          "A": {
+            "2": [
+              86,
+              30
+            ],
+            "5": [
+              62,
+              20
+            ],
+            "9": [
+              50,
+              79
+            ],
+            "17": [
+              50,
+              38
+            ],
+            "21": [
+              14,
+              30
+            ],
+            "22": [
+              16,
+              72
+            ],
+            "27": [
+              34,
+              50
+            ],
+            "33": [
+              66,
+              50
+            ],
+            "39": [
+              50,
+              6
+            ],
+            "47": [
+              84,
+              72
+            ],
+            "51": [
+              38,
+              20
+            ]
+          }
+        },
+        "dono": "A",
+        "cam": [
+          50,
+          50,
+          1
+        ],
+        "linhas": 1,
+        "nota": "4-3-3",
+        "olha": [
+          "A9"
+        ],
+        "corre": [],
+        "pt": "A formação base foi o quatro três três, com o Torres na frente do ataque.",
+        "en": "The base formation was four three three, with Torres at the front of the attack."
+      },
+      {
+        "tipo": "quadro",
+        "estado": {
+          "A": {
+            "2": [
+              86,
+              30
+            ],
+            "5": [
+              62,
+              20
+            ],
+            "9": [
+              50,
+              86
+            ],
+            "17": [
+              50,
+              56
+            ],
+            "21": [
+              14,
+              30
+            ],
+            "22": [
+              24,
+              83
+            ],
+            "27": [
+              36,
+              68
+            ],
+            "33": [
+              64,
+              68
+            ],
+            "39": [
+              50,
+              6
+            ],
+            "47": [
+              76,
+              83
+            ],
+            "51": [
+              38,
+              20
+            ]
+          }
+        },
+        "dono": "A",
+        "cam": [
+          50,
+          70,
+          1.15
+        ],
+        "zona": [
+          14,
+          62,
+          72,
+          26
+        ],
+        "olha": [
+          "A9",
+          "A47",
+          "A22"
+        ],
+        "corre": [],
+        "pt": "Sem a bola, Torres, Ndjantou e Godts apertam lá na frente para tentar roubar a bola.",
+        "en": "Without the ball, Torres, Ndjantou and Godts press high up front to try and win the ball back."
+      },
+      {
+        "tipo": "quadro",
+        "estado": {
+          "A": {
+            "2": [
+              86,
+              30
+            ],
+            "5": [
+              68,
+              21
+            ],
+            "9": [
+              50,
+              79
+            ],
+            "17": [
+              50,
+              26
+            ],
+            "21": [
+              14,
+              30
+            ],
+            "22": [
+              16,
+              72
+            ],
+            "27": [
+              34,
+              57
+            ],
+            "33": [
+              66,
+              57
+            ],
+            "39": [
+              50,
+              6
+            ],
+            "47": [
+              84,
+              72
+            ],
+            "51": [
+              32,
+              21
+            ]
+          }
+        },
+        "dono": "A",
+        "cam": [
+          50,
+          38,
+          1.15
+        ],
+        "olha": [
+          "A17",
+          "A33",
+          "A27"
+        ],
+        "corre": [
+          "A17",
+          "A5",
+          "A51",
+          "A33",
+          "A27"
+        ],
+        "ligar": [
+          "A51",
+          "A17",
+          "A5"
+        ],
+        "bola": "A17",
+        "pt": "O volante Vitinha recua para iniciar a jogada, enquanto Zaïre-Emery e Fernández avançam pelo meio.",
+        "en": "Midfielder Vitinha drops back to start the play, while Zaïre-Emery and Fernández push forward through the middle."
+      },
+      {
+        "tipo": "quadro",
+        "estado": {
+          "A": {
+            "2": [
+              89,
+              61
+            ],
+            "5": [
+              62,
+              20
+            ],
+            "9": [
+              50,
+              79
+            ],
+            "17": [
+              50,
+              38
+            ],
+            "21": [
+              11,
+              61
+            ],
+            "22": [
+              16,
+              72
+            ],
+            "27": [
+              34,
+              50
+            ],
+            "33": [
+              66,
+              50
+            ],
+            "39": [
+              50,
+              6
+            ],
+            "47": [
+              84,
+              72
+            ],
+            "51": [
+              38,
+              20
+            ]
+          }
+        },
+        "dono": "A",
+        "cam": [
+          50,
+          52,
+          1.05
+        ],
+        "olha": [
+          "A2",
+          "A21"
+        ],
+        "corre": [
+          "A2",
+          "A21"
+        ],
+        "pt": "Pelas pontas, Hakimi e Hernández sobem juntos para dar largura ao time.",
+        "en": "On the flanks, Hakimi and Hernández move up together to provide width for the team."
+      },
+      {
+        "tipo": "quadro",
+        "estado": {
+          "A": {
+            "2": [
+              86,
+              47
+            ],
+            "5": [
+              61,
+              44
+            ],
+            "9": [
+              50,
+              79
+            ],
+            "17": [
+              50,
+              57
+            ],
+            "21": [
+              14,
+              47
+            ],
+            "22": [
+              16,
+              72
+            ],
+            "27": [
+              34,
+              65
+            ],
+            "33": [
+              66,
+              65
+            ],
+            "39": [
+              50,
+              15
+            ],
+            "47": [
+              84,
+              72
+            ],
+            "51": [
+              39,
+              44
+            ]
+          }
+        },
+        "dono": "A",
+        "cam": [
+          50,
+          40,
+          1.05
+        ],
+        "zona": [
+          12,
+          20,
+          76,
+          18
+        ],
+        "alerta": 1,
+        "olha": [
+          "A5",
+          "A51",
+          "A2",
+          "A21"
+        ],
+        "corre": [],
+        "pt": "Com Marquinhos e Pacho mantendo a linha alta, sobra muito campo nas costas da defesa.",
+        "en": "With Marquinhos and Pacho maintaining a high line, there is plenty of space left behind the defense."
+      },
+      {
+        "tipo": "voto",
+        "opcoes": [
+          {
+            "letra": "A",
+            "times": [
+              [
+                "BARCELONA",
+                {
+                  "camisa": "#A50044",
+                  "listra": "#1D3F8F",
+                  "detalhe": "#1D3F8F",
+                  "calcao": "#1D3F8F",
+                  "meia": "#1D3F8F",
+                  "numero": "#FFD84A"
+                }
+              ]
+            ]
+          },
+          {
+            "letra": "B",
+            "times": [
+              [
+                "LÁZIO",
+                {
+                  "camisa": "#87CEEB",
+                  "detalhe": "#FFFFFF",
+                  "calcao": "#FFFFFF",
+                  "meia": "#FFFFFF",
+                  "numero": "#1B2A4A"
+                }
+              ]
+            ]
+          },
+          {
+            "letra": "C",
+            "times": [
+              [
+                "ARSENAL",
+                {
+                  "camisa": "#DB0007",
+                  "detalhe": "#FFFFFF",
+                  "calcao": "#FFFFFF",
+                  "meia": "#DB0007",
+                  "numero": "#FFFFFF"
+                }
+              ]
+            ]
+          }
+        ],
+        "pt": "Qual time você quer ver agora: A, B ou C? Comenta a letra! O mais votado ganha vídeo.",
+        "en": "Which team is next: A, B or C? Comment the letter! The top pick gets a video."
+      }
+    ]
+  },
+  "noticias": [
+    {
+      "n": 1,
+      "manchete": "Tática: PSG",
+      "assunto": "tática PSG",
+      "editoria": "tática",
+      "nota": 0,
+      "checagem": {
+        "fato_central": "Como joga o PSG",
+        "afirmacoes": [
+          {
+            "texto": "O PSG adota uma estrutura em 4-3-3 que se transforma em 2-3-5 durante as fases com bola.",
+            "movimento": "nenhum",
+            "lado": "nenhum",
+            "jogadores": [],
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2,
+              8
+            ],
+            "independentes": 3,
+            "oficial": false,
+            "veiculos": [
+              "mundodeportivo.com",
+              "goal.com",
+              "dongqiudi.com"
+            ],
+            "reconhecidos": 2
+          },
+          {
+            "texto": "O time de Luis Enrique realiza uma pressão alta e contínua para recuperar a bola no campo adversário.",
+            "movimento": "pressao_alta",
+            "lado": "nenhum",
+            "jogadores": [],
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              3,
+              5,
+              9
+            ],
+            "independentes": 4,
+            "oficial": false,
+            "veiculos": [
+              "mundodeportivo.com",
+              "merbleuesoleil.fr",
+              "footballmanagerblog.org",
+              "rotowire.com"
+            ],
+            "reconhecidos": 1
+          },
+          {
+            "texto": "Vitinha atua como o único volante central, conectando a defesa ao ataque e controlando o ritmo.",
+            "movimento": "volante_na_saida",
+            "lado": "nenhum",
+            "jogadores": [
+              "Vitinha"
+            ],
+            "status": "CONFIRMADO",
+            "fontes": [
+              2,
+              4,
+              8
+            ],
+            "independentes": 3,
+            "oficial": false,
+            "veiculos": [
+              "goal.com",
+              "lentedesportiva.com",
+              "dongqiudi.com"
+            ],
+            "reconhecidos": 1
+          },
+          {
+            "texto": "Ousmane Dembélé atua mais centralizado para influenciar o jogo em espaços reduzidos e ajudar na construção.",
+            "movimento": "ponta_por_dentro",
+            "lado": "nenhum",
+            "jogadores": [
+              "Dembélé"
+            ],
+            "status": "CONFIRMADO",
+            "fontes": [
+              2,
+              4
+            ],
+            "independentes": 2,
+            "oficial": false,
+            "veiculos": [
+              "goal.com",
+              "lentedesportiva.com"
+            ],
+            "reconhecidos": 1
+          },
+          {
+            "texto": "A defesa do PSG mantém uma linha alta, deixando grandes espaços nas costas que os adversários exploram em transições rápidas.",
+            "movimento": "linha_alta",
+            "lado": "nenhum",
+            "jogadores": [],
+            "status": "CONFIRMADO",
+            "fontes": [
+              2,
+              8
+            ],
+            "independentes": 2,
+            "oficial": false,
+            "veiculos": [
+              "goal.com",
+              "dongqiudi.com"
+            ],
+            "reconhecidos": 1
+          },
+          {
+            "texto": "Os alas e laterais sobem constantemente para dar largura ao ataque do Paris Saint-Germain.",
+            "movimento": "laterais_sobem",
+            "lado": "nenhum",
+            "jogadores": [
+              "Hakimi"
+            ],
+            "status": "CONFIRMADO",
+            "fontes": [
+              2,
+              7
+            ],
+            "independentes": 2,
+            "oficial": false,
+            "veiculos": [
+              "goal.com",
+              "greenball360.com"
+            ],
+            "reconhecidos": 1
+          },
+          {
+            "texto": "Formação 4-3-3 e escalação",
+            "status": "CONFIRMADO",
+            "fontes": [
+              99
+            ],
+            "veiculos": [
+              "ESPN"
+            ]
+          },
+          {
+            "texto": "Campeonato Francês: 1º lugar, 14 jogos, 11 vitórias, 2 empates, 1 derrotas, 31 gols marcados (ESPN, 29/12/2026)",
+            "status": "CONFIRMADO",
+            "fontes": [
+              99
+            ],
+            "veiculos": [
+              "ESPN"
+            ]
+          }
+        ],
+        "ressalvas": "",
+        "lados": "",
+        "veredito": "PASSA"
+      },
+      "fontes": [
+        {
+          "n": 1,
+          "titulo": "PSG vs Paris FC: pronóstico, cuotas y alineaciones probables | Ligue 1",
+          "url": "https://www.mundodeportivo.com/us/apuestas-latam/ec/pronosticos/psg-vs-paris-fc-pronostico-cuotas-y-alineaciones-probables-ligue-1-12-12-26",
+          "dominio": "mundodeportivo.com",
+          "data": "",
+          "trecho": "Análisis táctico de PSG vs. Paris FC El PSG apuesta por un sistema 4-3-3, con los extremos abiertos para ampliar el campo y los mediocampistas interiores incorporándose al ataque desde la segunda línea. Este planteamiento obliga a los rivales a defender en bloque bajo durante largos períodos y a man"
+        },
+        {
+          "n": 2,
+          "titulo": "PSG vs AS Roma: The tactics board - stalemates and substitution masterclasses at the Parc des Princes | Goal.com US",
+          "url": "https://www.goal.com/en-us/news/psg-roma-tactical-analysis-and-key-moments-champions-league/bltd8277ba857afc47a",
+          "dominio": "goal.com",
+          "data": "",
+          "trecho": "PSG's tactical setup PSG lined up in a 4-3-3 that functioned more as a 2-3-5 in possession. Vitinha acted as the single pivot, completing 90 accurate passes and serving as the primary link between the defensive line and the advanced echelons. The pressing triggers were focused heavily on Roma’s wing"
+        },
+        {
+          "n": 3,
+          "titulo": "PSG de luis enrique : le plan de pression qui transforme le jeu parisien dès 2026-2027 - Mer Bleue Soleil – Football, rugby & sports variés",
+          "url": "https://merbleuesoleil.fr/psg-de-luis-enrique-le-plan-de-pression-qui-transforme-le-jeu-parisien-des-2026-2027",
+          "dominio": "merbleuesoleil.fr",
+          "data": "",
+          "trecho": "PSG de luis enrique : le plan de pression qui transforme le jeu parisien dès 2026-2027 Ferran Torres au PSG : un signal tactique qui se lit dans les détails Pour comprendre le “pourquoi” derrière ce type d’impact, il faut distinguer deux niveaux. Le premier niveau concerne l’attaque : une conversion"
+        },
+        {
+          "n": 4,
+          "titulo": "Aposta tática de Enrique: PSG muda de planos para contrariar o Chelsea - Lentedesportiva",
+          "url": "https://lentedesportiva.com/pt/aposta-tatica-de-enrique-psg-muda-de-planos-para-contrariar-o-chelsea",
+          "dominio": "lentedesportiva.com",
+          "data": "",
+          "trecho": "Aposta tática de Enrique: PSG muda de planos para contrariar o Chelsea Um sistema baseado no movimento Luis Enrique não se prende a uma formação fixa, mas privilegia uma estrutura que evolui à medida que o jogo avança. O PSG pode começar com um aparente 4-3-3, mas esta formação muda rapidamente cons"
+        },
+        {
+          "n": 5,
+          "titulo": "Luis Enrique’s PSG FM26 Tactic - Wins the Sextuple",
+          "url": "https://www.footballmanagerblog.org/2025/11/fm26-luis-enrique-psg-tactic-sextuple.html",
+          "dominio": "footballmanagerblog.org",
+          "data": "",
+          "trecho": "Luis Enrique’s PSG FM26 Tactic - Wins the Sextuple In this article, I’ll be providing my brief analysis on what makes PSG so superb, before demonstrating my recreation of their tactics in Football Manager 2026 and showcasing the excellent results said tactics achieved in testing. Firstly, let’s anal"
+        },
+        {
+          "n": 6,
+          "titulo": "Lille vs PSG 2026-27 Ligue 1: H2H, Form and Team News | Greenball360",
+          "url": "https://www.greenball360.com/news/match-analysis/lille-vs-psg-2026-27-ligue-1-h2h-last-10-meetings-form-and-team-news",
+          "dominio": "greenball360.com",
+          "data": "",
+          "trecho": "Tactical Match Analysis PSG will expect to dominate the ball. Vitinha's ability to control midfield and move possession through pressure should help Luis Enrique's side establish territory around Lille's penalty area. The challenge will be turning that possession into clear chances. Lille have been "
+        },
+        {
+          "n": 7,
+          "titulo": "PSG vs Bayern Munich 2026: Champions League Semi-Final First-Leg Preview | Greenball360",
+          "url": "https://www.greenball360.com/news/match-analysis/psg-vs-bayern-munich-head-to-head-2026-last-10-matches-team-injuries-current-form",
+          "dominio": "greenball360.com",
+          "data": "",
+          "trecho": "Vitinha Is Available Again By April 27, the outlook had improved considerably. Vitinha was available again and took part in PSG's pre-match media activities, giving Luis Enrique the option of restoring one of the most important players in his midfield. His return could be crucial against Bayern. Vit"
+        },
+        {
+          "n": 8,
+          "titulo": "Goal Tactical Analysis: PSG 2-2 Roma, a high-level tactical battle | All Football",
+          "url": "https://m.dongqiudi.com/en/article/100058789",
+          "dominio": "m.dongqiudi.com",
+          "data": "",
+          "trecho": "Goal Tactical Analysis: PSG 2-2 Roma, a high-level tactical battle Vitinha operated as the lone holding midfielder, completing 90 accurate passes as the hub for progressing the ball from deep. The front three tucked inside to press Roma's two full-backs, forcing rushed clearances. Goalkeeper Matvey "
+        },
+        {
+          "n": 9,
+          "titulo": "Marseille vs PSG Prediction, Lineups & Best Bets | RotoWire",
+          "url": "https://www.rotowire.com/soccer/article/marseille-vs-psg-prediction-predicted-lineups-best-bets-ligue-1-gw5-134611",
+          "dominio": "rotowire.com",
+          "data": "",
+          "trecho": "Marseille vs PSG: Le Classique Prediction, Predicted Lineups & Best Bets / Ligue 1 GW5 Marseille vs PSG Tactical Analysis Paixao's direct running and Gouiri's ability to drift into the channels could force Zaire-Emery into uncomfortable defensive situations. Marseille will need to exploit those mome"
+        },
+        {
+          "n": 99,
+          "dominio": "espn.com.br",
+          "url": "https://www.espn.com.br/futebol/",
+          "titulo": "Escalações, formações e tabela — ESPN",
+          "data": "",
+          "trecho": ""
+        }
+      ]
+    }
+  ],
+  "noticias_fora": [],
+  "roteiro": {
+    "serie": "Time em alta",
+    "gancho_fala": "Como joga o PSG nesta temporada?",
+    "gancho_tela": "PSG",
+    "cenas": [
+      {
+        "noticia": 1,
+        "fala": "No campeonato nacional, foram quatorze jogos, onze vitórias, dois empates e uma derrota, com trinta e um gols marcados.",
+        "tela": "Campanha do PSG",
+        "editoria": "tática"
+      },
+      {
+        "noticia": 1,
+        "fala": "A formação base foi o quatro três três, com o Torres na frente do ataque.",
+        "tela": "Formação do PSG",
+        "editoria": "tática"
+      },
+      {
+        "noticia": 1,
+        "fala": "Sem a bola, Torres, Ndjantou e Godts apertam lá na frente para tentar roubar a bola.",
+        "tela": "Pressão alta",
+        "editoria": "tática"
+      },
+      {
+        "noticia": 1,
+        "fala": "O volante Vitinha recua para iniciar a jogada, enquanto Zaïre-Emery e Fernández avançam pelo meio.",
+        "tela": "Saída de bola",
+        "editoria": "tática"
+      },
+      {
+        "noticia": 1,
+        "fala": "Pelas pontas, Hakimi e Hernández sobem juntos para dar largura ao time.",
+        "tela": "Subida dos laterais",
+        "editoria": "tática"
+      },
+      {
+        "noticia": 1,
+        "fala": "Com Marquinhos e Pacho mantendo a linha alta, sobra muito campo nas costas da defesa.",
+        "tela": "Espaço nas costas",
+        "editoria": "tática"
+      }
+    ],
+    "fechamento_fala": "Qual time você quer ver agora: A, B ou C? Comenta a letra! O mais votado ganha vídeo.",
+    "fechamento_tela": "A Barcelona · B Lázio · C Arsenal",
+    "titulo": "Como joga o PSG de Luis Enrique",
+    "descricao": "Uma análise tática mostrando a formação, a pressão alta e a movimentação do Paris Saint-Germain.",
+    "pergunta": "Qual você quer ver agora? A) Barcelona  B) Lázio  C) Arsenal",
+    "hashtags": [
+      "futebol",
+      "tatica",
+      "psg",
+      "vitinha",
+      "luisenrique"
+    ]
+  },
+  "duracao_estimada": 48,
+  "alertas": [],
+  "historico": [
+    {
+      "ts": "2026-12-29T19:43:22.052Z",
+      "acao": "criada (tática, em_alta)"
+    },
+    {
+      "ts": "2026-12-29T19:52:47.569Z",
+      "acao": "aprovada"
+    },
+    {
+      "ts": "2026-12-29T19:52:47.569Z",
+      "acao": "aprovada pelo agente revisor"
+    }
+  ],
+  "revisor": {
+    "modo": "sozinho",
+    "decisao": "aprovar",
+    "em": "2026-12-29T19:52:47.041Z"
+  },
+  "telegram_msg": 334,
+  "mensagens": [
+    334
+  ],
+  "aprovada_em": "2026-12-29T19:52:47.569Z",
+  "producao_pedida": "2026-12-29T19:52:47.569Z"
+}
