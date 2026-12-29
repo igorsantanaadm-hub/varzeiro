@@ -2598,3 +2598,4 @@ async function testeYoutubeDireto() {
   n++; console.log('✅ YouTube direto: API primeiro, uma vez só; API recusou → Buffer; Buffer recusou → pacote à mão');
 }
 require('./teste-redator');   // redator final (29/12/2026)
+require('./teste-retencao');   // retenção no YouTube (28/12/2026)
