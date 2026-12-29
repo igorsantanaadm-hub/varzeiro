@@ -1,0 +1,860 @@
+{
+  "id": "V261229-1",
+  "criada_em": "2026-12-29T13:37:26.278Z",
+  "status": "aprovada",
+  "categoria": "giro",
+  "edicao": {
+    "nome": "dia",
+    "tipo": "giro",
+    "texto": "12:30",
+    "publicar_em": "2026-12-29T15:30:00.000Z"
+  },
+  "vence_em": "2026-12-29T23:37:26.278Z",
+  "tema": "Santos garante vaga na Libertadores e mantém técnico Cuca · Goiás anuncia a contratação de Patrick de Paula · CBF divulga tabela e calendário oficial da Copa do Brasil 2027 · Raphinha fecha ano em alta no Barça mas oscila na Seleção",
+  "noticias": [
+    {
+      "manchete": "Santos reage no Brasileiro, garante vaga na Libertadores e mantém Cuca",
+      "veiculo": "Antenados no Futebol",
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOS01DN3FpbmM2eThHZ1RhTkJwOU5wZG9QQmtxRTZwUkpXVTR3Ukc2d2hBeXJwU2FoSUx1dUx5bEhDa2JaLXp1bEZra29nWlJTZUhiWUlkdzF4b1hYOHY0M0x0OEktX2FNZTFROUdkcVdJVEVVdHdPTFN2bHZhRjFtTEdLRnU3R3U3WkFkSnkyU2pmWTBLNW5vbTZsRi1ENW5fVkhmT0xlYw?oc=5",
+      "assunto": "Santos garante vaga na Libertadores e mantém técnico Cuca",
+      "editoria": "Brasileirão",
+      "nota": 8,
+      "violencia": false,
+      "checagem": {
+        "afirmacoes": [
+          {
+            "texto": "O Santos encerrou o Campeonato Brasileiro na 7ª colocação e garantiu vaga na fase preliminar da próxima Libertadores.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              3
+            ],
+            "independentes": 2,
+            "oficial": false,
+            "veiculos": [
+              "UOL",
+              "bolavip.com"
+            ],
+            "reconhecidos": 1
+          },
+          {
+            "texto": "O técnico Cuca teve sua continuidade e planejamento mantidos no comando do Santos para a temporada de 2027.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2,
+              5
+            ],
+            "independentes": 3,
+            "oficial": false,
+            "veiculos": [
+              "UOL",
+              "revistaoeste.com",
+              "bolavip.com"
+            ],
+            "reconhecidos": 1
+          }
+        ],
+        "fato_central": "O Santos encerrou o Campeonato Brasileiro na 7ª colocação, garantiu vaga na fase preliminar da Copa Libertadores e manteve o técnico Cuca.",
+        "ressalvas": "",
+        "lados": "",
+        "data_do_fato": "27/12/2026",
+        "veredito": "PASSA",
+        "motivo": "O fato central sobre a vaga na Libertadores, a posição no Brasileirão e a manutenção do técnico Cuca está confirmado pelas fontes oficiais e jornalísticas apresentadas.",
+        "ajustes": []
+      },
+      "fontes": [
+        {
+          "n": 1,
+          "titulo": "Santos fecha 2026 com 'Neymanager', 'Vingadores' e vaga na Libertadores",
+          "url": "https://www.uol.com.br/esporte/futebol/ultimas-noticias/2026/12/27/santos-fecha-2026-com-neymanager-vingadores-e-vaga-na-libertadores.ghtm",
+          "dominio": "uol.com.br",
+          "data": "Sun, 27 Dec 2026 08:30:00 GMT",
+          "trecho": "Santos fecha 2026 com 'Neymanager', 'Vingadores' e vaga na Libertadores Ainda assim, o resultado final da temporada foi satisfatório. Com participação direta de Neymar, dentro e fora de campo, o Peixe encerrou o Campeonato Brasileiro na 7ª colocação, com a terceira melhor campanha do returno, e garantiu uma vaga na fase preliminar da próxima Libertadores. [...] Paulistão frustrante e demissão de Vojvoda Apesar das chegadas de Veríssimo e Gabigol, o Santos precisou de apenas 16 partidas em 2026 para mudar o seu planejamento. Eliminado nas quartas de final do Campeonato Paulista para o Novorizontino e com apenas quatro vitórias nesse recorte de jogos, a diretoria resolveu trocar a comissão técnica. Juan Pablo Vojvoda, há sete meses no cargo, foi demitido, e Cuca acabou contratado. [...] Transfer ban e 'Era Neymanager' Na reta final dessa pausa, enquanto Cuca, no início de julho, comandava ",
+          "completo": "Santos fecha 2026 com 'Neymanager', 'Vingadores' e vaga na Libertadores Os 'Vingadores' da Vila após o Santos confirmar classificação para a Libertadores O Santos começou a temporada 2026 alimentando as esperanças da sua torcida com reforços de peso. Logo no terceiro dia do ano, o Peixe anunciou o retorno de Gabigol, contratado por empréstimo junto ao Cruzeiro para atuar ao lado de Neymar. Dois meses mais tarde, o zagueiro Lucas Veríssimo também voltava à Vila Belmiro após ser comprado ao Al-Duhail, do Catar. E isso era só o começo. Mas, junto com essas contratações relevantes, não demorou para os problemas financeiros aparecerem. Ao longo de boa parte da temporada, o Santos conviveu com atrasos salariais, condenações em diferentes esferas esportivas e transfer bans. Ainda assim, o resultado final da temporada foi satisfatório. Com participação direta de Neymar, dentro e fora de campo, o Peixe encerrou o Campeonato Brasileiro na 7ª colocação, com a terceira melhor campanha do returno, e garantiu uma vaga na fase preliminar da próxima Libertadores. Os problemas financeiros citados acima afetaram consideravelmente os cofres do Santos. De acordo com o balancete do 3º trimestre de 2026 feito pelo Conselho Fiscal do clube, a dívida total do Peixe está na casa de R$ 1,3 bilhão. Isso, porém, não abalou a confiança do associado no presidente Marcelo Teixeira. Apoiado por Neymar Pai, contratado em novembro para exercer o cargo de CEO, o mandatário foi reeleito com 59% dos votos e dará início ao seu 8º mandato. Presidente Marcelo Teixeira após resultado da eleição do Santos, em 2026 Paulistão frustrante e demissão de Vojvoda Apesar das chegadas de Veríssimo e Gabigol, o Santos precisou de apenas 16 partidas em 2026 para mudar o seu planejamento. Eliminado nas quartas de final do Campeonato Paulista para o Novorizontino e com apenas quatro vitórias nesse recorte de jogos, a diretoria resolveu trocar a comissão técnica. Juan Pablo Vojvoda, há sete meses no cargo, foi demitido, e Cuca acabou contratado. O início do novo trabalho também não foi fácil. Mesmo com Neymar atuando regularmente com o objetivo de ser convocado por Carlo Ancelotti para defender a seleção brasileira na Copa do Mundo, o Santos oscilou bastante. A equipe, inclusive, se viu em situações delicadas no Campeonato Brasileiro e, principalmente, na Copa Sul-Americana, em um grupo com times tecnicamente humildes como Deportivo Cuenca, do Equador, e Deportivo Recoleta, do Paraguai, além do tradicional San Lorenzo, da Argentina. Em meio aos tropeços, o Peixe se manteve vivo na competição continental. Já sem Neymar, convocado por Ancelotti e se recuperando de uma lesão na panturrilha, o Santos, liderado por Gabigol, assegurou a segunda colocação da chave e foi para a pausa no calendário por conta da Copa do Mundo classificado à repescagem da Sul-Americana. Transfer ban e 'Era Neymanager' Na reta final dessa pausa, enquanto Cuca, no início de julho, comandava a equipe em uma intertemporada no CT Rei Pelé, o Santos foi punido pela Fifa com um transfer ban em razão do não pagamento integral pela compra do volante Jean Lucas, em 2023, que pertencia ao Monaco. A dívida era de 2 milhões de euros (R$ 12 milhões na cotação da época). Foi então que teve início a 'Era Neymanager' na Vila Belmiro. Entre os dois confrontos contra a Universidad Central da Venezuela (UCV), pela repescagem da Sul-Americana, nos quais o Santos avançou com um placar agregado de 8 a 3, a diretoria, com aporte financeiro da NR Sports (empresa de Neymar), quitou o transfer ban na Fifa e acertou a contratação do meio-campista Arthur, convencido pelo camisa 10. Na sequência, o lateral-direito Rodinei e o atacante Everton Cebolinha também chegaram. Para fechar o pacote de reforços, Neymar convenceu Philippe Coutinho a desistir da aposentadoria e voltar a jogar depois de sete meses. Estavam formados os 'Vingadores da Vila'. Philippe Coutinho e Rodinei apresentados como jogadores do Santos Duras eliminações, mas volta à Libertadores Com Neymar mais leve após a frustrante Copa do Mundo e rodeado dos amigos pessoais que elevaram a qualidade técnica da equipe, o Santos engatou uma sequência de vitórias no Brasileirão, principalmente como visitante, deixou a parte de baixo da tabela e confirmou presença na próxima fase preliminar da Libertadores, em que terá o Everton, do Chile, como adversário. O desempenho do Santos em 2026, principalmente a partir do segundo semestre, só não foi mais positivo para a torcida porque os resultados nas copas foram amargos. O Peixe acabou eliminado nas quartas de final da Copa do Brasil e da Sul-Americana para Palmeiras e Atlético-MG, respectivamente. A desclassificação para o Galo, nos pênaltis, foi a mais difícil de digerir. Renovações de dirigentes e atletas Mantido na presidência 10 dias depois do fim do Brasileirão, Teixeira tratou de iniciar as renovações contratuais para 2027. Em seu primeiro discurso após ser reeleito, o dirigente confirmou a continuidade de Neymar",
+          "manchete": false
+        },
+        {
+          "n": 2,
+          "titulo": "Notícias do Santos hoje: negociações por Gabigol e Emerson Palmieri",
+          "url": "https://revistaoeste.com/esporte/noticias-do-santos-hoje-28-12-2026",
+          "dominio": "revistaoeste.com",
+          "data": "Mon, 28 Dec 2026 11:30:14 GMT",
+          "trecho": "O Santos tenta manter Gabigol e abrir caminho para a chegada de Emerson Palmieri. Veja as negociações, as renovações e o plano de Cuca para o início de 2027. 01Santos insiste em novo empréstimo de Gabigol O Santos voltou a discutir a permanência de Gabigol por empréstimo, informou o ge no domingo (27). A cessão atual termina em 31 de dezembro, e o Cruzeiro prefere uma venda. [...] 03Santos mantém Neymar e mais três titulares A manutenção da base dá continuidade ao trabalho de Cuca para a Libertadores. Philippe Coutinho tem acordo noticiado, mas ainda não teve renovação anunciada. 04Marcelo Teixeira confirma Atibaia para a pré-temporada O presidente confirmou ao Diário do Peixe, no domingo (27), que o clube fará a preparação em Atibaia. A reapresentação está prevista para 4 de janeiro.",
+          "completo": "O Santos tenta manter Gabigol e abrir caminho para a chegada de Emerson Palmieri. Veja as negociações, as renovações e o plano de Cuca para o início de 2027. 01Santos insiste em novo empréstimo de Gabigol O Santos voltou a discutir a permanência de Gabigol por empréstimo, informou o ge no domingo (27). A cessão atual termina em 31 de dezembro, e o Cruzeiro prefere uma venda. Ainda não há acordo para renovar o vínculo. Caso fique, o Santos preserva o jogador que fez 26 gols em 53 partidas em 2026. 02Emerson Palmieri tenta liberação na França O lateral tem viagem prevista para esta segunda (28) para tentar deixar o Olympique de Marselha antes de junho de 2027. A informação é do canal Eu Vim de Santos, confirmada pelo Diário do Peixe. O encaminhamento com o Santos não resolve o vínculo com os franceses. A chegada no início da temporada depende da liberação e da possibilidade de registrar reforços. 03Santos mantém Neymar e mais três titulares Neymar, Everton Cebolinha, Arthur Melo e Willian Arão estão entre as renovações confirmadas no balanço da Oeste Esporte de domingo (27). Leia também Santos garante Neymar e mais 3 para 2027, mas ainda busca o primeiro reforço; veja os nomes A manutenção da base dá continuidade ao trabalho de Cuca para a Libertadores. Philippe Coutinho tem acordo noticiado, mas ainda não teve renovação anunciada. 04Marcelo Teixeira confirma Atibaia para a pré-temporada O presidente confirmou ao Diário do Peixe, no domingo (27), que o clube fará a preparação em Atibaia. A reapresentação está prevista para 4 de janeiro. O elenco terá poucos dias de trabalho antes do Paulistão. Com o gramado da Vila Belmiro em troca, a estreia será em São José dos Campos. 05Cuca conta como lida com Neymar nos treinos Em entrevista ao Mesa Redonda, de Curitiba, repercutida pelo Diário do Peixe, Cuca disse que Neymar costuma orientar os colegas e que os dois nem sempre concordam. O técnico tratou as discordâncias como parte do trabalho. Ambos renovaram e têm em comum a meta de conquistar um título pelo clube. Quando é o próximo jogo do Santos? O Santos enfrenta o Guarani em 10 de janeiro, às 16h (de Brasília), em São José dos Campos, pela primeira rodada do Paulistão, segundo a Federação Paulista de Futebol. A transmissão específica não foi confirmada nesta apuração.",
+          "manchete": false
+        },
+        {
+          "n": 3,
+          "titulo": "Jogos de hoje, 28/12: Porto x Nacional e mais na TV",
+          "url": "https://br.bolavip.com/futebol/jogos-de-hoje-28-12-2026-futebol-na-tv",
+          "dominio": "br.bolavip.com",
+          "data": "Mon, 28 Dec 2026 09:00:00 GMT",
+          "trecho": "Por aqui, a temporada 2026 do Brasileirão já terminou, com o Flamengo campeão. O Palmeiras encerrou o ano com as taças da Libertadores e da Copa do Brasil, e o Santos garantiu vaga na fase preliminar da Libertadores de 2027. A 16ª rodada portuguesa ainda reserva o clássico entre Benfica e Sporting, marcado para 29 de dezembro, às 17h45 de Brasília. A partida está programada na ESPN 3 e no Disney+, mais uma opção para o torcedor que acompanha o futebol europeu no fim do ano.",
+          "completo": "Portugal concentra as atenções nos jogos desta segunda-feira (28/12): Porto x Nacional, pelo Campeonato Português, começa às 17h45 (horário de Brasília), com ESPN e Disney+. A grade tem três partidas, e Marítimo x Braga e Al Ahly x Al Ittihad, ambas às 15h, completam a programação. O Porto, atual campeão português, recebe o Nacional no Estádio do Dragão pela 16ª rodada da Liga Portugal. Para quem está no Brasil, o duelo ocupa o fim da tarde, com ESPN na TV por assinatura e Disney+ no streaming. Mais cedo, o Braga viaja à Ilha da Madeira para enfrentar o Marítimo, também pela 16ª rodada. A bola rola às 15h, nos mesmos canais da partida do Porto, o que permite acompanhar os dois confrontos em sequência. Por aqui, a temporada 2026 do Brasileirão já terminou, com o Flamengo campeão. O Palmeiras encerrou o ano com as taças da Libertadores e da Copa do Brasil, e o Santos garantiu vaga na fase preliminar da Libertadores de 2027. A 16ª rodada portuguesa ainda reserva o clássico entre Benfica e Sporting, marcado para 29 de dezembro, às 17h45 de Brasília. A partida está programada na ESPN 3 e no Disney+, mais uma opção para o torcedor que acompanha o futebol europeu no fim do ano. Confira os jogos de hoje, segunda-feira, 28 de dezembro: Campeonato Português 15h Marítimo x Braga – ESPN e Disney+ 17h45 Porto x Nacional – ESPN e Disney+",
+          "manchete": false
+        },
+        {
+          "n": 4,
+          "titulo": "Renato celebra permanência de Neymar e projeta 2027 do Santos",
+          "url": "https://www.lance.com.br/santos/renato-celebra-permanencia-de-neymar-e-projeta-2027-do-santos.html",
+          "dominio": "lance.com.br",
+          "data": "Sun, 27 Dec 2026 22:44:47 GMT",
+          "trecho": "Renato celebra permanência de Neymar e projeta 2027 do Santos Santos mais alegre – Voltou a ter alegria. Nos últimos anos, eram equipes brigando para não cair; não víamos essa alegria no vestiário. Os jogadores mais velhos assumiram a responsabilidade com alguns atletas da base. Cuca soube trabalhar. O Santos fez um segundo turno espetacular, o que ajudou o time a chegar à Pré-Libertadores. Com o elenco atual e as contratações que podem chegar, o clube pode brigar lá em cima. Sem banco para disputar as três competições, você acaba ficando nas três e passando mal – avaliou. [...] Brazão lidera minutos no ano pelo Santos, Gabigol domina 2º semestre e Rodinei se consolida Gabriel Brazão, goleiro do Santos - (Foto: Raul Baretta/ Santos FC.) Elano detalha planejamento do Santos para a Copinha e prevê integração com Cuca Equipe viaja dia 2 de janeiro para Araras e estreia no dia 3, contra a Ol",
+          "completo": "",
+          "manchete": false
+        },
+        {
+          "n": 5,
+          "titulo": "Cuca expõe bastidores de Neymar no Santos: \"Fácil de lidar\"",
+          "url": "https://br.bolavip.com/santos/cuca-bastidores-neymar-santos-facil-lidar",
+          "dominio": "br.bolavip.com",
+          "data": "Sun, 27 Dec 2026 06:00:00 GMT",
+          "trecho": "Cuca trabalhou pela primeira vez com Neymar nesta sua quarta passagem pelo Santos e exaltou o comprometimento do atacante no dia a dia e nos treinamentos. O treinador lembrou que o camisa 10 cumpre à risca o que está em seu contrato e e citou as dificuldades que o atacante tem na concentração em hotéis por ser muito procurado para tirar fotos com torcedores. Contudo, Cuca destacou que Neymar sempre tenta atender o máximo de pessoas possíveis durante as viagens. [...] Técnico expõe mais bastidores Técnico vê Neymar com lenha para queimar no futebol Cuca entende que Neymar ainda pode render muito com a camisa do Santos. Com 34 anos, o camisa 10 renovou com o Peixe até o fim de 2027 e vai voltar a disputar a Copa Libertadores. “Tem muito para entregar. Você viu aqui há pouco tempo em Curitiba (contra o Coritiba) as jogadas que ele faz… Só ele que consegue”, finalizou o técnico ao Mesa Redon",
+          "completo": "",
+          "manchete": false
+        }
+      ],
+      "n": 1
+    },
+    {
+      "manchete": "Goiás anuncia Patrick de Paula, tricampeão da Libertadores por Palmeiras e Botafogo",
+      "veiculo": "O Fluminense",
+      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE85X0NseDd6SVdYUEMxeGp5RkgwUXdQQkQwZHZUX2RrTUw3T21QUVhQQTYzNUM0UlE1cWJIMm9qRGdkZEpYMkxwaWRqbVlJU0x0Y2RkZHhucThJVDZCUUdOVGp0azFfclNxcXNnWmFnMDQ3RHZlMXNtbUNWbw?oc=5",
+      "assunto": "Goiás anuncia a contratação de Patrick de Paula",
+      "editoria": "mercado da bola",
+      "nota": 8,
+      "violencia": false,
+      "checagem": {
+        "afirmacoes": [
+          {
+            "texto": "O Goiás encaminhou a contratação do volante Patrick de Paula, de 27 anos, para a temporada 2027.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8
+            ],
+            "independentes": 5,
+            "oficial": false,
+            "veiculos": [
+              "lance.com.br",
+              "brasileirao.com.br",
+              "R7",
+              "noticiasaominuto.com.br",
+              "ofluminense.com.br",
+              "itatiaia.com.br"
+            ],
+            "reconhecidos": 2
+          },
+          {
+            "texto": "O jogador já assinou contrato com o clube esmeraldino para a disputa da Série B, segundo o Lance! e Venê Casagrande.",
+            "status": "FONTE ÚNICA",
+            "fontes": [
+              1
+            ],
+            "independentes": 1,
+            "oficial": false,
+            "veiculos": [
+              "lance.com.br"
+            ],
+            "reconhecidos": 1
+          },
+          {
+            "texto": "O acerto foi divulgado inicialmente pelo repórter André Rodrigues, da BandNews FM Goiás.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2
+            ],
+            "independentes": 2,
+            "oficial": false,
+            "veiculos": [
+              "lance.com.br",
+              "brasileirao.com.br"
+            ],
+            "reconhecidos": 1
+          },
+          {
+            "texto": "Patrick de Paula conquistou três títulos da Copa Libertadores, dois pelo Palmeiras e um pelo Botafogo.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2
+            ],
+            "independentes": 2,
+            "oficial": false,
+            "veiculos": [
+              "lance.com.br",
+              "brasileirao.com.br"
+            ],
+            "reconhecidos": 1
+          }
+        ],
+        "fato_central": "O Goiás encaminhou a contratação do volante Patrick de Paula, de 27 anos, para a temporada 2027, segundo informações divulgadas pela imprensa e confirmadas por veículos esportivos.",
+        "ressalvas": "Embora algumas matérias citem que o jogador assinou, veículos como o brasileirao.com.br apontam que o clube ainda não fez o anúncio oficial e o atleta não aparece na relação do elenco profissional.",
+        "lados": "",
+        "data_do_fato": "28/12/2026",
+        "veredito": "PASSA",
+        "motivo": "A notícia principal sobre o acordo/encaminhamento de Patrick de Paula com o Goiás está amplamente sustentada pelas fontes fornecidas e é recente.",
+        "ajustes": [
+          "rebaixei \"O jogador já assinou contrato com o clube esmerald…\" (só 1 veículo independente, sem fonte oficial)"
+        ]
+      },
+      "fontes": [
+        {
+          "n": 1,
+          "titulo": "Tricampeão da Libertadores fecha com clube da Série B",
+          "url": "https://www.lance.com.br/futebol-nacional/tricampeao-da-libertadores-fecha-com-clube-da-serie-b.html",
+          "dominio": "lance.com.br",
+          "data": "Mon, 28 Dec 2026 13:41:28 GMT",
+          "trecho": "Tricampeão da Libertadores fecha com clube da Série B Patrick de Paula, de 27 anos, tem acerto com o Goiás para a temporada 2027 Patrick de Paula, do Palmeiras, sorri e ergue o troféu da Copa Libertadores de 2021 diante da torcida [...] O Goiás encaminhou a contratação do volante Patrick de Paula, de 27 anos, para a temporada 2027. O meio-campista, que acumula passagens por Palmeiras e Botafogo, já assinou contrato com o clube esmeraldino e será reforço para a disputa da Série B do Campeonato Brasileiro. ➡️Siga o Lance! no WhatsApp e acompanhe em tempo real as principais notícias do esporte [...] A informação sobre o acerto foi divulgada inicialmente pelo repórter André Rodrigues, da BandNews FM Goiás. Posteriormente, o jornalista Venê Casagrande noticiou que o jogador assinou com o Goiás. Patrick de Paula chega ao clube goiano com um currículo de títulos importantes no futebol brasileir",
+          "completo": "Tricampeão da Libertadores fecha com clube da Série B Patrick de Paula, de 27 anos, tem acerto com o Goiás para a temporada 2027 Patrick de Paula, do Palmeiras, sorri e ergue o troféu da Copa Libertadores de 2021 diante da torcida O Goiás encaminhou a contratação do volante Patrick de Paula, de 27 anos, para a temporada 2027. O meio-campista, que acumula passagens por Palmeiras e Botafogo, já assinou contrato com o clube esmeraldino e será reforço para a disputa da Série B do Campeonato Brasileiro. ➡️Siga o Lance! no WhatsApp e acompanhe em tempo real as principais notícias do esporte A informação sobre o acerto foi divulgada inicialmente pelo repórter André Rodrigues, da BandNews FM Goiás . Posteriormente, o jornalista Venê Casagrande noticiou que o jogador assinou com o Goiás. Patrick de Paula chega ao clube goiano com um currículo de títulos importantes no futebol brasileiro e sul-americano. Revelado pelo Palmeiras, o volante conquistou duas Libertadores com a equipe paulista e outra pelo Botafogo. Patrick de Paula acumula passagens por três clubes em 2026 A última temporada foi marcada por diferentes passagens para o meio-campista. Em 2026, Patrick de Paula defendeu Sport, Remo e Estoril Praia, de Portugal. Aos 27 anos, o jogador busca dar sequência à carreira no futebol brasileiro com a camisa do Goiás. O volante teve maior destaque no início da carreira pelo Palmeiras e também passou pelo Botafogo, clube pelo qual conquistou sua terceira Libertadores. Patrick de Paula, meio-campista do Remo (Foto: Luis Carlos/Remo) Volante conquistou três Libertadores na carreira Revelado pelo Palmeiras, Patrick de Paula esteve no elenco campeão da Libertadores de 2020 e 2021. Em 2024, conquistou o torneio continental novamente pelo Botafogo. Além dos três títulos da principal competição sul-americana, o volante também conquistou a Copa do Brasil, Campeonato Brasileiro, Recopa Sul-Americana e dois Campeonatos Paulistas durante sua carreira. 📲 De olho no Lance! e no Futebol Nacional. Todas as notícias, informações e acontecimentos em um só lugar. Mais LANCE! Alvo do São Paulo, Adson foi revelado pelo Corinthians e passou pelo futebol francês Atacante retornou ao futebol brasileiro em 2024 e recuperou espaço no Vasco Adson, jogador do Corinthians, veste uniforme preto e branco durante uma partida. Bahia anuncia Wagner Leonardo e provoca o Vitória nas redes sociais Zagueiro de 27 anos chega para a temporada de 2027 a pedido de Rogério Ceni; defensor apagou fotos com a camisa rubro-negra do Instagram Wagner Leonardo em ação pelo Grêmio (Foto: Jorge Rodrigues/AGIF) Mercado da bola: saiba as principais movimentações desta segunda-feira (28/12) Lance! atualiza notícias da janela de transferências em tempo real Arte sobre o mercado da bola em 28/12, com uma bola de futebol e o logotipo do Lance! Torcedores do Palmeiras elegem o melhor jogador da temporada de 2026 Atacante argentino supera Gustavo Gómez e Carlos Miguel em votação realizada pelo Lance! Jogadores e comissão do Palmeiras comemoram um título no gramado, reunidos com medalhas no estádio. Veja a tabela de jogos do Palmeiras na Copinha de 2027 Verdão disputará os três compromissos da primeira fase em Barueri Troféu da Copinha com representação do Estádio Municipal Paulo Machado de Carvalho. Ano das sequências: a temporada do Atlético-MG em 2026 Equipe demorou para engrenar na temporada, mas caiu no pior momento possível Cuello, jogador de futebol, com as mãos na cabeça Santos tem semana decisiva para tentar manter Gabigol Empréstimo do atacante se encerra nos próximos dias Gabigol durante a última partida pelo Peixe na temporada Artilheiro do Fluminense: confira números de John Kennedy em 2026 Mesmo com menos jogos que demais atacantes tricolores, jogador foi o artilheiro da equipe John Kennedy comemora gol pelo Fluminense Jogadores do Atlético-MG se reapresentam nesta segunda-feira; confira cronograma Primeiro grupo se reapresentou no dia 14 Jogadores do Atlético-MG treinam com bola na Cidade do Galo, enquanto colegas observam ao fundo. Defesa do Fogão: confira raio-x dos zagueiros do Botafogo em 2026 Mesmo fora da equipe, Barboza liderou algumas estatísticas Ferraresi em ação Confira como foi o primeiro dia de trabalho dos jogadores do Cruzeiro após as férias Elenco se reapresentou no último domingo Matheus Pereira passa por exames físicos Despedida? Zico diz que Jogo das Estrelas pode ter sido seu último Ídolo do Flamengo destacou o esforço para conseguir entrar em campo Zico conduz a bola durante o Jogo das Estrelas, com outros jogadores ao fundo. Cristian fala sobre possibilidade de assumir cargo na base do Corinthians: 'Não posso dizer não' Ex-jogador é cotado para trabalhar no clube em 2027 Cristian concede entrevista no Jogo das Estrelas diante de um painel de patrocinadores. Renato celebra permanência de Neymar e projeta 2027 do Santos Ex-jogador do Santos destacou a importância do camisa 10 na equipe Renato concede entrevista diante do painel do Jogo das E",
+          "manchete": false
+        },
+        {
+          "n": 2,
+          "titulo": "Goiás encaminha acerto com tricampeão da Libertadores para reforçar o meio em 2027",
+          "url": "https://www.brasileirao.com.br/goias-patrick-paula-contratacao",
+          "dominio": "brasileirao.com.br",
+          "data": "Mon, 28 Dec 2026 16:13:55 GMT",
+          "trecho": "Enquanto o torcedor do Goiás acompanha a montagem do elenco para a Série B, um tricampeão da Libertadores se aproxima da Serrinha. O alvo é Patrick de Paula, volante de 27 anos que terminou 2026 no Sport e tem um acerto encaminhado para defender o Esmeraldino em 2027, segundo a BandNews FM Goiás, ainda sem anúncio oficial. [...] Em que pé está a contratação pelo Goiás? Na relação do elenco profissional publicada pelo próprio Goiás, Patrick ainda não aparece entre os volantes. O clube já lista reforços como Fábio Alemão e Igor Cariús. O prazo do novo contrato e a data de apresentação do jogador seguem sem confirmação pública. Leia também: LibertadoresPatrick de Paula troca a Série A pela B em 2026 após três títulos da Libertadores Palmeiras x Botafogo em ação LibertadoresLibertadores em pontos corridos? A simulação de Fiago vai além da América do Sul [...] Quando o Goiás volta a campo? Pa",
+          "completo": "Enquanto o torcedor do Goiás acompanha a montagem do elenco para a Série B, um tricampeão da Libertadores se aproxima da Serrinha. O alvo é Patrick de Paula , volante de 27 anos que terminou 2026 no Sport e tem um acerto encaminhado para defender o Esmeraldino em 2027, segundo a BandNews FM Goiás, ainda sem anúncio oficial. Em que pé está a contratação pelo Goiás? O repórter André Rodrigues, da BandNews FM Goiás, informou que o volante já acertou com o clube para 2027. A informação foi repercutida pelo Mais Goiás nesta segunda-feira, 28 de dezembro. O Diário de Goiás também publicou que as partes chegaram a um acordo. Na relação do elenco profissional publicada pelo próprio Goiás, Patrick ainda não aparece entre os volantes. O clube já lista reforços como Fábio Alemão e Igor Cariús. O prazo do novo contrato e a data de apresentação do jogador seguem sem confirmação pública. Leia também: LibertadoresPatrick de Paula troca a Série A pela B em 2026 após três títulos da Libertadores Palmeiras x Botafogo em ação LibertadoresLibertadores em pontos corridos? A simulação de Fiago vai além da América do Sul Foto de Cruzeiro LibertadoresSão Caetano vence no Paraguai na final da Libertadores de 2002 e vê um brasileiro ser campeão pelo Olímpia no Pacaembu Cena ilustrativa de uma cobrança de pênalti no Pacaembu, com um jogador de uniforme branco e preto diante do gol Por onde Patrick de Paula passou em 2026? O ano começou com o fim antecipado da primeira experiência do volante na Europa. Em janeiro, o Estoril Praia comunicou o encerramento do empréstimo acertado com o Botafogo. Patrick somou nove jogos na liga portuguesa e marcou um gol contra o Moreirense. As três Libertadores do volante 2020 Palmeiras 2021 Palmeiras 2024 Botafogo Recomendados para você: LibertadoresParamount não renova com PVC e Nivaldo Prieto após mudança na Libertadores, diz Folha Dois microfones em uma cabine de transmissão com um campo de futebol brasileiro ao fundo CruzeiroCruzeiro pode pegar Santos ou Athletico na Libertadores: qual é a condição? Time do Cruzeiro após a vitória sobre o Internacional por 3 a 2. Foto de arquivo; não retrata necessariamente o acontecimento noticiado. CruzeiroCruzeiro pula a pré-Libertadores: o que o sorteio de dezembro define? Time do Cruzeiro após a vitória sobre o Internacional por 3 a 2. Foto de arquivo; não retrata necessariamente o acontecimento noticiado. Últimas NotíciasMessi recebe apelo por colchões e dá primeiro passo para ajudar famílias na Argentina Foto de Cruzeiro x São Paulo Últimas NotíciasSócio-torcedor tenta cancelar o plano antes da próxima cobrança e esbarra numa cláusula que dá ao clube a última palavra Sócio-torcedor consulta o celular diante das catracas de um estádio de futebol. Na volta ao Brasil, o volante foi apresentado pelo Remo e, no segundo semestre, passou a defender o Sport na Série B. Segundo o 365Scores, Patrick encerrou o ano no clube pernambucano com 12 partidas e dois gols. O Sport permaneceu na segunda divisão. Como o volante ganhou espaço no Palmeiras? Segundo o Palmeiras , Patrick foi descoberto no futebol amador do Rio de Janeiro em 2017, ano em que disputou a Taça das Favelas. Começou como meia e passou a atuar mais recuado na base alviverde, onde conquistou o Brasileiro Sub-20 de 2018. No profissional, converteu o pênalti que decidiu o Paulistão de 2020 contra o Corinthians. Na Libertadores da mesma edição, marcou de fora da área na goleada por 5 a 0 sobre o Delfín e foi titular na final contra o Santos, no Maracanã. Onde ele conquistou as três Libertadores? Patrick ganhou as duas primeiras pelo Palmeiras, nas edições de 2020 e 2021 . Na segunda campanha, balançou a rede nas duas partidas das quartas de final contra o São Paulo. O primeiro gol, no Morumbi, garantiu o empate alviverde no jogo de ida. O terceiro título veio pelo Botafogo , clube que o contratou em 2022. Patrick integrou o elenco da conquista de 2024, a primeira Libertadores da história do clube carioca. Na decisão, disputada em Buenos Aires, o Botafogo venceu o Atlético-MG por 3 a 1. Como o Goiás monta o elenco para 2027? O Goiás terminou a Série B de 2026 em oitavo, duas posições abaixo da zona dos playoffs de acesso. Para a temporada seguinte, o clube contratou Roger Silva, que levou o Atlético-GO à fase decisiva e foi eliminado pelo Vila Nova na disputa pela vaga. O elenco oficial já inclui Jean Lucas, meia que veio do Avaí, Fábio Alemão, zagueiro que estava no CRB, e Igor Cariús, lateral-esquerdo que subiu com o Vila Nova. Se confirmado, Patrick ampliará as opções de Roger Silva para o meio-campo. Quando o Goiás volta a campo? O primeiro compromisso do Goiás em 2027 está previsto para 7 de janeiro , contra o Anápolis, em casa, pelo Campeonato Goiano. Campeão estadual em 2026, o Esmeraldino também terá pela frente a Copa do Brasil, a Copa Centro-Oeste e a Série B. Para saber se Patrick poderá jogar já na abertura do estadual, o torcedor precisa acompanhar o anúncio do Goiás, o registro do atleta e a prim",
+          "manchete": false
+        },
+        {
+          "n": 3,
+          "titulo": "Botafogo quer atacante do Fluminense para 2027 e propõe abater dívida por Savarino",
+          "url": "https://www.lance.com.br/futebol-nacional/botafogo-quer-atacante-do-fluminense-para-2027-e-propoe-abater-divida-por-savarino.html",
+          "dominio": "lance.com.br",
+          "data": "Mon, 28 Dec 2026 14:33:36 GMT",
+          "trecho": "Botafogo quer atacante do Fluminense para 2027 e propõe abater dívida por Savarino Athirson aponta vantagem para Joaquín Papa no Flamengo e destaca elenco Athirson Fla Botafogo vence concorrência do Peñarol e acerta contratação de Gastón Benedetti, lateral do Estudiantes Lateral-esquerdo argentino também despertou o interesse do time uruguaio, mas Glorioso avançou nas negociações por empréstimo com opção de compra goias-estudiantes-gaston-benedetti-futebol-latino-lance Tricampeão da Libertadores fecha com clube da Série B Patrick de Paula, de 27 anos, tem acerto com o Goiás para a temporada 2027 [...] Patrick de Paula, do Palmeiras, sorri e ergue o troféu da Copa Libertadores de 2021 diante da torcida Alvo do São Paulo, Adson foi revelado pelo Corinthians e passou pelo futebol francês Atacante retornou ao futebol brasileiro em 2024 e recuperou espaço no Vasco Adson, jogador do Corinthian",
+          "completo": "Botafogo quer atacante do Fluminense para 2027 e propõe abater dívida por Savarino Alvinegro tem interesse em Joaquín Lavega, que defendeu o Coritiba em 2026 Lavega recebeu minutos na vitória do Fluminense (Foto: Marcelo Gonçalves/Fluminense) O Botafogo voltou a olhar para o elenco do Fluminense em busca de reforços para 2027. Depois de tentar a contratação de Samuel Xavier, que está a caminho do Vitória, o clube alvinegro tem interesse em Joaquín Lavega, atacante uruguaio de 21 anos. A proposta apresentada envolve o abatimento de parte da dívida tricolor pela transferência de Savarino. ➡️Siga o Lance! no WhatsApp e acompanhe em tempo real as principais notícias do esporte Lavega defendeu o Coritiba por empréstimo em 2026 e teve boas atuações na Série A do Campeonato Brasileiro. O atacante, porém, ainda não conseguiu espaço no Fluminense desde que chegou ao clube. O Botafogo vê o jogador com potencial e sugeriu ao rival utilizar o débito envolvendo Savarino para viabilizar a negociação. A informação é do ge . O Fluminense ainda não respondeu à possibilidade, mas já está ciente do interesse alvinegro. A prioridade do clube das Laranjeiras não é negociar jogadores com rivais, mas a necessidade de fazer caixa pode abrir espaço para um acordo que ajude a reduzir a dívida. Lavega Coritiba Lavega tem mercado após passagem pelo Coritiba A situação do uruguaio é diferente da tentativa envolvendo Samuel Xavier. No caso do lateral-direito, o Fluminense havia dado liberdade para o jogador definir seu futuro, sem criar obstáculos para uma eventual transferência. Lavega, por outro lado, tem mercado e despertou interesse de outras equipes depois de retornar do empréstimo ao Coritiba. O atacante recebeu sondagens de clubes brasileiros e também do exterior. O Fluminense ainda não tomou uma decisão sobre o futuro do jogador. O clube também acompanha o interesse do mercado em outros pontas do elenco e não descarta negociar o uruguaio. 📲 De olho no Lance! e no Futebol Nacional. Todas as notícias, informações e acontecimentos em um só lugar. Mais LANCE! Grêmio anuncia contratação de João Klauss para reforçar o ataque Centroavante de 29 anos retorna ao clube que o revelou após passagem pela MLS e chega para ocupar a vaga deixada por Carlos Vinícius João Klauss, do LASK Linz, abraça um companheiro durante comemoração em campo. Athirson aponta vantagem para Joaquín Papa no Flamengo e destaca elenco Ex-jogador esteve no Jogo das Estrelas nesse domingo (27) Athirson Fla Botafogo vence concorrência do Peñarol e acerta contratação de Gastón Benedetti, lateral do Estudiantes Lateral-esquerdo argentino também despertou o interesse do time uruguaio, mas Glorioso avançou nas negociações por empréstimo com opção de compra goias-estudiantes-gaston-benedetti-futebol-latino-lance Tricampeão da Libertadores fecha com clube da Série B Patrick de Paula, de 27 anos, tem acerto com o Goiás para a temporada 2027 Patrick de Paula, do Palmeiras, sorri e ergue o troféu da Copa Libertadores de 2021 diante da torcida Alvo do São Paulo, Adson foi revelado pelo Corinthians e passou pelo futebol francês Atacante retornou ao futebol brasileiro em 2024 e recuperou espaço no Vasco Adson, jogador do Corinthians, veste uniforme preto e branco durante uma partida. Bahia anuncia Wagner Leonardo e provoca o Vitória nas redes sociais Zagueiro de 27 anos chega para a temporada de 2027 a pedido de Rogério Ceni; defensor apagou fotos com a camisa rubro-negra do Instagram Wagner Leonardo em ação pelo Grêmio (Foto: Jorge Rodrigues/AGIF) Mercado da bola: saiba as principais movimentações desta segunda-feira (28/12) Lance! atualiza notícias da janela de transferências em tempo real Arte sobre o mercado da bola em 28/12, com uma bola de futebol e o logotipo do Lance! Torcedores do Palmeiras elegem o melhor jogador da temporada de 2026 Atacante argentino supera Gustavo Gómez e Carlos Miguel em votação realizada pelo Lance! Jogadores e comissão do Palmeiras comemoram um título no gramado, reunidos com medalhas no estádio. Veja a tabela de jogos do Palmeiras na Copinha de 2027 Verdão disputará os três compromissos da primeira fase em Barueri Troféu da Copinha com representação do Estádio Municipal Paulo Machado de Carvalho. Ano das sequências: a temporada do Atlético-MG em 2026 Equipe demorou para engrenar na temporada, mas caiu no pior momento possível Cuello, jogador de futebol, com as mãos na cabeça Santos tem semana decisiva para tentar manter Gabigol Empréstimo do atacante se encerra nos próximos dias Gabigol durante a última partida pelo Peixe na temporada Artilheiro do Fluminense: confira números de John Kennedy em 2026 Mesmo com menos jogos que demais atacantes tricolores, jogador foi o artilheiro da equipe John Kennedy comemora gol pelo Fluminense Jogadores do Atlético-MG se reapresentam nesta segunda-feira; confira cronograma Primeiro grupo se reapresentou no dia 14 Jogadores do Atlético-MG treinam com bola na Cidade do Galo, enquanto colegas observam ao fundo. De",
+          "manchete": false
+        },
+        {
+          "n": 4,
+          "titulo": "Inter perde preparador físico recém-anunciado para time da Série A",
+          "url": "https://www.lance.com.br/futebol-nacional/inter-perde-preparador-fisico-recem-anunciado-para-2027-para-o-bahia.html",
+          "dominio": "lance.com.br",
+          "data": "Mon, 28 Dec 2026 15:10:22 GMT",
+          "trecho": "Inter perde preparador físico recém-anunciado para 2027 para o Bahia Botafogo vence concorrência do Peñarol e acerta contratação de Gastón Benedetti, lateral do Estudiantes goias-estudiantes-gaston-benedetti-futebol-latino-lance Tricampeão da Libertadores fecha com clube da Série B Patrick de Paula, de 27 anos, tem acerto com o Goiás para a temporada 2027 Patrick de Paula, do Palmeiras, sorri e ergue o troféu da Copa Libertadores de 2021 diante da torcida Alvo do São Paulo, Adson foi revelado pelo Corinthians e passou pelo futebol francês Atacante retornou ao futebol brasileiro em 2024 e recuperou espaço no Vasco",
+          "completo": "",
+          "manchete": false
+        },
+        {
+          "n": 5,
+          "titulo": "Goiás anuncia Patrick de Paula, ex-Palmeiras e Botafogo, para 2027",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQTjJCSjBoUzZ4aFZJaHlvc1ZieTRXd0hKUDhVTnFRb3ViR1gyWW5HSHRCM3NlQnY4aElTSmxmUFdqeFZRYk1lWUlNWndCYjd5WkM2R3U1R2tJX3BmRTlwOC1PZklFTW9RS0pOVjNlOE40ekxjSF9nd2R0YnFDb1hkQnlfV2JKbDY3Q0lmVkN0VWptMWE5UWVEWkhRZHppYllfeXBqbHJkMFRfWExZ?oc=5",
+          "dominio": "esportes.r7.com",
+          "data": "2026-12-28",
+          "trecho": "Goiás anuncia Patrick de Paula, ex-Palmeiras e Botafogo, para 2027",
+          "completo": "",
+          "manchete": true
+        },
+        {
+          "n": 6,
+          "titulo": "Goiás anuncia Patrick de Paula, ex-Palmeiras e Botafogo, como reforço",
+          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQdEZIM1lLUE9IdERQT2FGZDRVaFpJZDkzOExzWnplWXZsS0lJbEFjaFhTbjVVMjZvUW94RlpJUmhpTHBUYWNFT29ENm5Tc2pkQi1yVUpMSFRFUS1vTEZ1NWhJazhyZ3k4cUloRmduTkxvN29yaW10b1d5c2x2Um5aNE9zTGQtTjRWUGFkeXZ3Zlp4MS1rQUNKSE9tekxlS25MUXdGeDFnYVk5b1B2ZGdPc2oxRkZiZmdRakM4?oc=5",
+          "dominio": "noticiasaominuto.com.br",
+          "data": "2026-12-28",
+          "trecho": "Goiás anuncia Patrick de Paula, ex-Palmeiras e Botafogo, como reforço",
+          "completo": "",
+          "manchete": true
+        },
+        {
+          "n": 7,
+          "titulo": "Goiás anuncia Patrick de Paula, tricampeão da Libertadores por Palmeiras e Botafogo",
+          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE85X0NseDd6SVdYUEMxeGp5RkgwUXdQQkQwZHZUX2RrTUw3T21QUVhQQTYzNUM0UlE1cWJIMm9qRGdkZEpYMkxwaWRqbVlJU0x0Y2RkZHhucThJVDZCUUdOVGp0azFfclNxcXNnWmFnMDQ3RHZlMXNtbUNWbw?oc=5",
+          "dominio": "ofluminense.com.br",
+          "data": "2026-12-29",
+          "trecho": "Goiás anuncia Patrick de Paula, tricampeão da Libertadores por Palmeiras e Botafogo",
+          "completo": "",
+          "manchete": true
+        },
+        {
+          "n": 8,
+          "titulo": "Tricampeão da Libertadores, meia ex-Palmeiras fecha com tradicional clube da Série B",
+          "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxOVm05RzBxYnZBS0k1OGo1TnZCOUd6RWJ6X2VpUXZKS0oybVNISmxvRDhUaWFTTHhZLTVYNzk4S2taQzlSRWwxRm5lYkc2ZFFwY0lleEpoTWQyU3ZfWGk3VlNtT0RZQVk3R29TTTRYR0gzdlJkNTIyeC1JSHBNdHNfS2RuMTAyUlFuYm1xajFjeG55cVU1TXB0czJSTkY1ZjZ0Q29hd0pxTjRoMmpkWlZXdkJ3bWtsNEprOXRzR2I4TFpMdVl4V245RnpzQWxyZHNJeU5pVG1VSHZfYlo2RXpWcVNOVTdmaDlLNnItUk1vaWRLdlVHRnF6X2NMdnhaRHZqNm1fM2ZYeWZ4Q1k?oc=5",
+          "dominio": "itatiaia.com.br",
+          "data": "2026-12-28",
+          "trecho": "Tricampeão da Libertadores, meia ex-Palmeiras fecha com tradicional clube da Série B",
+          "completo": "",
+          "manchete": true
+        }
+      ],
+      "n": 2
+    },
+    {
+      "manchete": "Copa do Brasil 2027: tabela, participantes da 1ª fase e calendário oficial da CBF",
+      "veiculo": "Portal Canaã",
+      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQVzVYLV9ySFZWV3FOaU5rWDFDX1J5OXBRZGg1azB6VHhnRTFNSy1BdnNaeVNzbGtTSUpuaVZkOXAxWXZORzI1VTgweUlJOEpadFFNLWJWZWZoYzNpZEpnWTZPZjJnUGx6WHg1azRUT2MtZEJRbmt6bHBtdXVBcmkzY3ZLTlRXcGZza3hGcmFnTC1mcTRLbi1sb2Y3M3BfLVBnSzQzM2NfRktsNW1peW0wOWlqSUlTUQ?oc=5",
+      "assunto": "CBF divulga tabela e calendário oficial da Copa do Brasil 2027",
+      "editoria": "copas",
+      "nota": 8,
+      "violencia": false,
+      "checagem": {
+        "afirmacoes": [
+          {
+            "texto": "A CBF divulgou a tabela e o calendário oficial da Copa do Brasil 2027.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              3,
+              4
+            ],
+            "independentes": 2,
+            "oficial": false,
+            "veiculos": [
+              "brasileirao.com.br",
+              "clicrbs.com.br"
+            ],
+            "reconhecidos": 1
+          },
+          {
+            "texto": "A primeira fase da Copa do Brasil de 2027 está programada para acontecer de 5 a 7 de janeiro.",
+            "status": "FONTE ÚNICA",
+            "fontes": [
+              1
+            ],
+            "independentes": 1,
+            "oficial": false,
+            "veiculos": [
+              "brasileirao.com.br"
+            ],
+            "reconhecidos": 0
+          },
+          {
+            "texto": "A edição de 2027 da Copa do Brasil contará com 128 clubes ao todo.",
+            "status": "FONTE ÚNICA",
+            "fontes": [
+              1
+            ],
+            "independentes": 1,
+            "oficial": false,
+            "veiculos": [
+              "brasileirao.com.br"
+            ],
+            "reconhecidos": 0
+          }
+        ],
+        "fato_central": "A CBF divulgou a tabela detalhada e o calendário oficial da Copa do Brasil 2027, com a primeira fase marcada para ocorrer entre 5 e 7 de janeiro e um total de 128 clubes participantes.",
+        "ressalvas": "Matérias citam números diferentes para o total de participantes em edições passadas ou balanços (como 126), mas a edição de 2027 é informada com 128 clubes.",
+        "lados": "",
+        "data_do_fato": "28/12/2026",
+        "veredito": "PASSA",
+        "motivo": "A notícia sobre a divulgação da tabela da Copa do Brasil 2027 e suas datas pela CBF está amplamente confirmada pelas fontes oficiais e esportivas.",
+        "ajustes": [
+          "rebaixei \"A primeira fase da Copa do Brasil de 2027 está pro…\" (só 1 veículo independente, sem fonte oficial)",
+          "rebaixei \"A edição de 2027 da Copa do Brasil contará com 128…\" (só 1 veículo independente, sem fonte oficial)"
+        ]
+      },
+      "fontes": [
+        {
+          "n": 1,
+          "titulo": "Copa do Brasil deixa a taça de lado no novo logo que aparece para a edição de 2027",
+          "url": "https://www.brasileirao.com.br/copa-brasil-novo-logo-2027",
+          "dominio": "brasileirao.com.br",
+          "data": "Mon, 28 Dec 2026 12:15:24 GMT",
+          "trecho": "Como a mudança chega às transmissões? A programação divulgada pela CBF identifica onde assistir a cada confronto da primeira fase. A disponibilidade depende da partida. O anúncio da tabela também indica onde acompanhar os duelos que ficarem fora da seleção das emissoras e das plataformas que compraram os direitos. [...] Quando a Copa do Brasil de 2027 começa? A tabela detalhada da CBF programa a primeira fase para 5 a 7 de janeiro, com cinco partidas na terça-feira, 11 na quarta e quatro na quinta. A edição terá 128 clubes ao todo, com 40 deles em campo na rodada de abertura. [...] Para acompanhar a estreia do seu time, consulte a tabela detalhada da CBF por confronto. Ela reúne horário de Brasília, estádio e indicação de transmissão. Nessa fase, cada duelo é disputado em jogo único e só o vencedor avança para a segunda etapa.",
+          "completo": "Ao abrir a página de um jogo, o torcedor costuma reconhecer o campeonato pelo símbolo. Para a Copa do Brasil de 2027, a imagem reproduzida pelo Jogada10 no Terra mostra a troca da taça estilizada por um emblema geométrico azul-marinho . O desenho apareceu na área de credenciamento da CBF, segundo a reportagem. Como é o novo logo da Copa do Brasil? Na versão reproduzida na reportagem, quatro pontas triangulares cercam um círculo com detalhes em azul e branco. O nome do torneio aparece abaixo, em letras azuis. Na marca anterior, as curvas verdes, amarelas e azuis desenhavam a silhueta da taça ao lado do nome. A imagem dá uma pista de como o torneio pode aparecer nos materiais da temporada. O comunicado de dezembro da Confederação Brasileira de Futebol apresenta a identidade geral das competições nacionais. A versão da Copa foi mostrada pelo Jogada10 a partir da página de credenciamento. Leia também: Copa do BrasilCastanhal vence dois amistosos e já tem rival para o mata-mata da Copa do Brasil Foto de Atlético-MG Copa do BrasilUnião-TO volta ao palco da virada e mira terceira vitória em estreias na Copa do Brasil Foto de Atlético-MG VascoVasco estreia três fases depois do Botafogo: onde o ranking pesa? Camisa do Vasco. Foto de arquivo; não retrata necessariamente o acontecimento noticiado. Por que a CBF muda o visual da Copa do Brasil? Em 3 de dezembro, a CBF apresentou a marca Futebol do Brasil durante a premiação dos destaques da Série A masculina e do Brasileirão Feminino A1, em São Paulo. Segundo a confederação, as competições nacionais, da base ao profissional, terão identidades derivadas dessa mesma marca. Destaque O desenho divulgado tem um emblema azul-marinho no lugar da taça. Contexto Futebol do Brasil é a marca comum dos torneios nacionais da CBF. Evidência O Jogada10 reproduziu a imagem da página de credenciamento. A entidade organizou sua comunicação em três frentes: a própria CBF, as seleções brasileiras e as competições do país. Para os torneios, o plano prevê aplicar a nova identidade na bola, nos distintivos das mangas, nas vinhetas, nos troféus e nas cerimônias de premiação. Recomendados para você: PalmeirasVasco caiu para o Palmeiras nos pênaltis, mas fechou o top 5 da CBF Camisa do Vasco. Foto de arquivo; não retrata necessariamente o acontecimento noticiado. PalmeirasFlaco López faz gol no penta do Palmeiras e celebra com bolo imaginário Flaco López celebra gol pelo Palmeiras contra o Fluminense. Foto de arquivo; não retrata necessariamente o acontecimento noticiado. PalmeirasCapitão do Palmeiras, Gustavo Gómez iguala Marcos em vitórias na Copa do Brasil Bruno Santos, do Mirassol, e Gustavo Gómez, do Palmeiras. Foto de arquivo; não retrata necessariamente o acontecimento noticiado. BotafogoBotafogo x PSG no Mundial: onde assistir ao duelo dos campeões na íntegra Botafogo x PSG em ação Atletico-MGEscalação do Atlético-MG no Mineiro tem disputa no gol após duas baixas para a estreia Atlético-MG x Palmeiras em ação Como a mudança chega às transmissões? A CBF TV produzirá as imagens de todos os jogos e enviará um sinal único às empresas com direitos de exibição. Segundo a confederação, o modelo dará à Copa um padrão visual comum na TV e no streaming já no ciclo de 2027 a 2030. A programação divulgada pela CBF identifica onde assistir a cada confronto da primeira fase. A disponibilidade depende da partida. O anúncio da tabela também indica onde acompanhar os duelos que ficarem fora da seleção das emissoras e das plataformas que compraram os direitos. - Grupo Globo. Os direitos incluem TV Globo, sportv, ge tv e Premiere. A indicação ao lado do confronto na tabela detalhada informa quais dessas opções exibem a partida. - Disney. O pacote inclui ESPN e Disney+. Assim como para os canais do Grupo Globo, a referência para o torcedor é a programação de cada partida na tabela da competição. - Amazon. O Prime Video começa a exibir jogos a partir da quinta fase. O pacote integra o ciclo de direitos que vai até 2030. - CBF TV. Segundo a confederação, os confrontos que ficarem fora da programação das emissoras e plataformas detentoras dos direitos estarão disponíveis na CBF TV. O que acontece com a taça do campeão? O artigo 3º do regulamento de 2027 prevê a entrega de um troféu ao campeão, que ficará com a peça. O texto também estabelece 50 medalhas douradas para atletas, comissão técnica e dirigentes do vencedor, além de 50 medalhas prateadas para o vice. A diretoria de competições da CBF publicará as orientações para a entrega do troféu e das medalhas, conforme o regulamento. O emblema visto no credenciamento antecipa a identidade gráfica do torneio. A cerimônia da final seguirá as diretrizes que a entidade ainda vai divulgar. Quando a Copa do Brasil de 2027 começa? A tabela detalhada da CBF programa a primeira fase para 5 a 7 de janeiro , com cinco partidas na terça-feira, 11 na quarta e quatro na quinta. A edição terá 128 clubes ao todo, com 40 deles em campo na rodada de abertura. Para acompanhar a e",
+          "manchete": false
+        },
+        {
+          "n": 2,
+          "titulo": "Hyundai Bayon já tem data para estrear no Brasil; veja quando o SUV será apresentado",
+          "url": "https://www.terra.com.br/noticias/hyundai-bayon-ja-tem-data-para-estrear-no-brasil-veja-quando-o-suv-sera-apresentado,83a56be60fb62a6e948756431d652958gbhejoud.html",
+          "dominio": "terra.com.br",
+          "data": "Mon, 28 Dec 2026 16:07:16 GMT",
+          "trecho": "Hyundai Bayon já tem data para estrear no Brasil; veja quando o SUV será apresentado Vale lembrar que a fabricante sul-coreana também patrocina as edições femininas do Brasileirão e da Copa do Brasil. Segundo o calendário divulgado pela CBF, o primeiro torneio deve começar em 14 de fevereiro de 2027 e o segundo, em 7 de abril.",
+          "completo": "Hyundai Bayon já tem data para estrear no Brasil; veja quando o SUV será apresentado Rival de Volkswagen Tera e Jeep Avenger, novo SUV de entrada da Hyundai terá motor 1.0 turbo e ganhará opção híbrida em uma segunda etapa Resumo Com produção em Piracicaba a partir de fevereiro de 2027, o novo SUV de entrada Hyundai Bayon estreia no Brasil em março. Posicionado entre o i20 e o Creta, o modelo custará de R$ 120 mil a R$ 160 mil e terá motor 1.0 turbo flex de 115 cv com câmbio automático, além de porta-malas de 440 litros. Uma versão híbrida chegará em um segundo momento. A marca usará grandes eventos esportivos, como a Copa do Mundo Feminina e a Libertadores, para promover o lançamento nacional. O Hyundai Bayon será apresentado oficialmente no Brasil em março de 2027, apurou o Jornal do Carro . Inicialmente, a fabricante sul-coreana deve mostrar as versões de topo de seu novo SUV de entrada, entre as quais a de apelo esportivo — já flagrada em testes no País. É possível que o público conheça o Bayon já em fevereiro, em pleno Carnaval de São Paulo. Apuramos que a fabricante estuda uma ação publicitária com o carro durante a folia paulistana (a Hyundai é patrocinadora do evento). As chances, porém, são pequenas. Boa parte da verba para a divulgação do novo SUV já está concentrada em março. Em fevereiro, começa a produção em série do SUV na fábrica de Piracicaba, no interior de São Paulo. O Jornal do Carro confirmou a informação, antecipada pelos sites Autos Segredos e Mobiauto. A Hyundai monta desde novembro protótipos do Bayon na unidade, de onde também saem HB20, i20 e Creta. A fabricante sul-coreana deve mostrar inicialmente as versões mais equipadas do SUV. Uma das candidatas a aparecer em março é a N Line, de apelo esportivo. A revista Autoesporte já flagrou a configuração em testes no País. Assim como fez com o i20, a Hyundai irá aproveitar os eventos que patrocina para manter o Bayon em evidência por um longo períod. E, pelo segundo ano seguido, a marca terá uma Copa do Mundo para divulgar um carro novo. Como o Jornal do Carro havia adiantado com exclusividade, a Hyundai apresentou o i20 em junho deste ano, durante o Mundial masculino. Já o Bayon será uma das atrações da marca na Copa do Mundo Feminina, que o Brasil recebe de 24 de junho a 25 de julho de 2027. Vale lembrar que a fabricante sul-coreana também patrocina as edições femininas do Brasileirão e da Copa do Brasil. Segundo o calendário divulgado pela CBF, o primeiro torneio deve começar em 14 de fevereiro de 2027 e o segundo, em 7 de abril. Além disso, a reportagem apurou que a Hyundai deve renovar o contrato de patrocínio com a Conmebol por mais três anos. Assim, seguirá como patrocinadora da Copa Libertadores da América e poderá se valer do alcance da competição para divulgar o Bayon ao longo do ano. O futebol europeu também faz parte dos planos da Hyundai para o SUV deste lado do Atlântico. No Brasil, a montadora vai aproveitar a UEFA Champions League para realizar ações publicitárias com o Bayon. Como é o Hyundai Bayon Na gama da Hyundai, o Bayon ficará entre o i20 e o Creta — com preços na faixa de R$ 120 mil a R$ 160 mil. Curiosamente, a ordem muda quando se abre o porta-malas. Isso porque o modelo deve manter os 440 litros da versão apresentada em outubro no Salão de Paris. Com isso, o novo SUV terá 94 litros a mais de capacidade que o i20 e 18 litros a mais que o Creta. Com 4,25 m de comprimento, o Bayon é 8,5 cm mais curto que o Creta nacional. O novo SUV tem ainda 1,81 m de largura e 1,57 m de altura. O entre-eixos é de 2,60 m, apenas 2 cm a mais que o do i20, com o qual divide a plataforma K3. No exterior, é difícil confundir os dois. No Bayon, o capô termina na assinatura luminosa de fina faixa. Os faróis ficam um andar abaixo, nos cantos do para-choque. De perfil, chamam a atenção os recortes meio quadradões das caixas de roda. Na traseira, uma faixa escura une as lanternas. Na configuração N Line exibida em Paris, as molduras das caixas de roda têm acabamento em preto brilhante. A versão traz ainda rodas de 18 polegadas com desenho exclusivo e duas saídas de escapamento integradas ao difusor traseiro. No interior, o parentesco com o i20 fica ainda mais evidente. Das saídas de ar verticais aos botões de ajuste da temperatura, quase tudo está no mesmo lugar. Nas versões mais equipadas do SUV, o quadro de instrumentos e a central multimídia ocupam, cada um, uma tela de 12,3 polegadas. Na Europa, o Bayon também pode ter câmera 360 graus, bancos dianteiros com aquecimento e ventilação e chave digital, que permite abrir e ligar o carro pelo celular. Para o Brasil, são esperados itens como controlador de velocidade adaptativo, frenagem automática de emergência e assistente de permanência em faixa. Na estreia, todas as versões nacionais terão motor a combustão, sem quaisquer auxílios elétricos. O conjunto será o mesmo das configurações mais caras do i20: propulsor 1.0 turbo flex de três cilindros, com injeção direta, que entrega 115 cv e ",
+          "manchete": false
+        },
+        {
+          "n": 3,
+          "titulo": "Inter terá calendário cheio no começo de 2027; confira a programação da temporada | GZH",
+          "url": "https://gauchazh.clicrbs.com.br/esportes/inter/noticia/2026/12/inter-tera-calendario-cheio-no-comeco-de-2027-confira-a-programacao-da-temporada-cmy3divav01hy012vb48lqlqm.html",
+          "dominio": "gauchazh.clicrbs.com.br",
+          "data": "Sun, 27 Dec 2026 07:00:08 GMT",
+          "trecho": "Copa do Brasil É o torneio que embolará o início de ano colorado. A CBF definiu a disputa da competição entre 6 de janeiro e 5 de dezembro. Como não está na Primeira Divisão, o Inter terá de disputar as etapas iniciais. Os colorados terão de jogar a segunda, a terceira e a quarta fases. As equipes que jogam o Brasileirão entram em campo a partir da quinta fase. As datas (27 de janeiro, 3 de março e 10 de março) coincidem com as primeiras rodadas do Brasileirão. [...] Essas fases serão disputadas em jogo único. Em caso de empate, a vaga será definida nos pênaltis. Para 2027, a CBF regionalizará as primeiras etapas da Copa do Brasil. Os clubes jogarão contra adversários localizados a, no máximo, 800 quilômetros de distância em linha reta. Série B O principal objetivo do Inter na temporada terá início em 20 de março. A última rodada está programada para 27 de novembro de 2027.",
+          "completo": "Ricardo Duarte / SC Internacional Será uma temporada dura para o Inter a de 2027. Mais uma vez, o clube estará longe dos holofotes das principais competições. Ainda assim, a queda para a Série B não significará um calendário menos movimentado. O Colorado terá uma agenda recheada de jogos , especialmente nos primeiros meses do novo ano. Além da Segunda Divisão , o time do técnico Jair Ventura disputará outras duas competições. Entrará em campo no Gauchão e também na Copa do Brasil . O calendário na segunda metade do ano também fica um pouco espremido durante a pausa nas partidas para a disputa da Copa do Mundo Feminina. Serão 41 dias de paralisação , entre 17 de junho e 28 de julho. Confira o calendário do Inter em 2027 Gauchão A competição regional começa em 9 de janeiro . A final está prevista para 7 de março. A fórmula é a mesma deste ano, com seis jogos na fase de grupos, quartas de final em jogo único, semifinais em ida e volta e final em ida e volta. Ao todo, a duração do Gauchão será de 58 dias . Copa do Brasil É o torneio que embolará o início de ano colorado . A CBF definiu a disputa da competição entre 6 de janeiro e 5 de dezembro . Como não está na Primeira Divisão, o Inter terá de disputar as etapas iniciais. Os colorados terão de jogar a segunda, a terceira e a quarta fases . As equipes que jogam o Brasileirão entram em campo a partir da quinta fase. As datas (27 de janeiro, 3 de março e 10 de março) coincidem com as primeiras rodadas do Brasileirão. Essas fases serão disputadas em jogo único . Em caso de empate, a vaga será definida nos pênaltis. Para 2027, a CBF regionalizará as primeiras etapas da Copa do Brasil. Os clubes jogarão contra adversários localizados a, no máximo, 800 quilômetros de distância em linha reta. Série B O principal objetivo do Inter na temporada terá início em 20 de março . A última rodada está programada para 27 de novembro de 2027. O torneio conta com 20 clubes e apenas os dois primeiros colocados conquistam vaga direta para a Série A. Quem ficar entre a terceira e a sexta colocações participará de um playoff , com o terceiro jogando contra o sexto e terceiro e quarto se enfrentando. Os vencedores sobem de divisão. 📩 Receba as principais notícias do Inter direto no seu e-mail. Clique aqui e inscreva-se na newsletter do Colorado.",
+          "manchete": false
+        },
+        {
+          "n": 4,
+          "titulo": "Castanhal vence dois amistosos e já tem rival para o mata-mata da Copa do Brasil",
+          "url": "https://www.brasileirao.com.br/castanhal-amistosos-estreia-copa-brasil",
+          "dominio": "brasileirao.com.br",
+          "data": "Sun, 27 Dec 2026 00:13:23 GMT",
+          "trecho": "Quando o Castanhal estreia na Copa do Brasil? Segundo a tabela detalhada da Confederação Brasileira de Futebol, Castanhal e São José-AP se enfrentam em 6 de janeiro, às 19h30, no Estádio Modelão, em Castanhal. A partida da primeira fase abre o calendário oficial do Japiim em 2027. 1. 01Tuna Luso Vitória por 2 a 0 2. 02Urumajó Vitória por 3 a 1 3. 03São José-AP Jogo único pelo torneio nacional",
+          "completo": "",
+          "manchete": false
+        },
+        {
+          "n": 5,
+          "titulo": "CBF fecha 2026 com avanços em competições, arbitragem e desenvolvimento do futebol brasileiro - Confederação Brasileira de Futebol",
+          "url": "https://www.cbf.com.br/a-cbf/noticias/a-cbf-noticias/a/cbf-fecha-2026-com-avancos-em-competicoes-arbitragem-e-desenvolvimento-do-futebol-brasileiro",
+          "dominio": "cbf.com.br",
+          "data": "Mon, 28 Dec 2026 11:00:00 GMT",
+          "trecho": "Uma das principais mudanças esteve no calendário do futebol masculino. A CBF ampliou o número de participantes da Copa do Brasil, aumentou as vagas da Série D e criou novas competições regionais. As alterações resultaram em 82 novas vagas em torneios nacionais organizados pela entidade. No balanço divulgado em maio, a Confederação informou ter investido R$ 1,3 bilhão na organização de competições. [...] Copa do Brasil: final única e negociação histórica A Copa do Brasil viveu uma temporada de mudanças importantes. Além da ampliação para 126 participantes, a competição adotou pela primeira vez o formato de final única, encerrando o calendário nacional do futebol profissional masculino. A decisão foi disputada em Brasília, na Arena Mané Garrincha, e reuniu 67.072 torcedores para acompanhar a vitória do Palmeiras sobre o Grêmio por 2 a 1. [...] A reformulação da competição também contribuiu",
+          "completo": "",
+          "manchete": false
+        }
+      ],
+      "n": 3
+    },
+    {
+      "manchete": "Raphinha fecha 2026 em alta no Barcelona, mas vive contraste com a Seleção Brasileira",
+      "veiculo": "Surgiu",
+      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQTVQ4V1pMSV9Pd3ZOM2dGekFGeFlPME1aUmJHdWl2Z0diNzBEeGg0NV9TVEF5ckJROWVydlZHX1VTbGpiVHVNX2hOd1owRnVZWU5WN1lDek5sSXNaSVpuUHRPVjRPck5VNlY3ZEZXeTQwUkZuUFlFc2ZVLWkzMy05ZjVYX2xQVG5FcERFdjN1eFM1MFk1ZHpycHoxUlZBeVhST3BtLVZfN1laVV9tTzJVMEZheFN3VkYyZlE?oc=5",
+      "assunto": "Raphinha fecha ano em alta no Barça mas oscila na Seleção",
+      "editoria": "seleção",
+      "nota": 7,
+      "violencia": false,
+      "checagem": {
+        "afirmacoes": [
+          {
+            "texto": "Raphinha fechou o ano de 2026 em alta no Barcelona, alcançando 24 gols na La Liga e vivendo um contraste com a Seleção Brasileira.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2,
+              3
+            ],
+            "independentes": 3,
+            "oficial": false,
+            "veiculos": [
+              "brasileirao.com.br",
+              "ESPN",
+              "surgiu.com.br"
+            ],
+            "reconhecidos": 1
+          },
+          {
+            "texto": "Segundo o boletim oficial do Barcelona, Raphinha chegou a 24 gols no Espanhol após marcar duas vezes contra a Real Sociedad na última partida do clube em 2026.",
+            "status": "FONTE ÚNICA",
+            "fontes": [
+              1
+            ],
+            "independentes": 1,
+            "oficial": false,
+            "veiculos": [
+              "brasileirao.com.br"
+            ],
+            "reconhecidos": 0
+          },
+          {
+            "texto": "Raphinha é o único brasileiro presente no top 20 do ranking dos 100 melhores jogadores do mundo do jornal The Guardian em 2026, ocupando a 12ª posição.",
+            "status": "FONTE ÚNICA",
+            "fontes": [
+              2
+            ],
+            "independentes": 1,
+            "oficial": false,
+            "veiculos": [
+              "ESPN"
+            ],
+            "reconhecidos": 1
+          }
+        ],
+        "fato_central": "Raphinha fechou 2026 em alta pelo Barcelona, acumulando 24 gols na La Liga e figurando entre os melhores do mundo, em contraste com a situação da Seleção Brasileira.",
+        "ressalvas": "O desempenho na Seleção Brasileira é citado em tom de contraste e análise, sem menção a partidas recentes específicas da equipe nacional.",
+        "lados": "",
+        "data_do_fato": "27/12/2026",
+        "veredito": "PASSA",
+        "motivo": "A notícia principal sobre a fase de Raphinha no Barcelona e o destaque no ranking do The Guardian está amplamente confirmada pelas fontes confiáveis.",
+        "ajustes": [
+          "rebaixei \"Segundo o boletim oficial do Barcelona, Raphinha c…\" (só 1 veículo independente, sem fonte oficial)",
+          "rebaixei \"Raphinha é o único brasileiro presente no top 20 d…\" (só 1 veículo independente, sem fonte oficial)"
+        ]
+      },
+      "fontes": [
+        {
+          "n": 1,
+          "titulo": "Raphinha põe recorde de Messi em jogo após arrancada de gols na La Liga",
+          "url": "https://www.brasileirao.com.br/raphinha-recorde-messi-liga",
+          "dominio": "brasileirao.com.br",
+          "data": "Sun, 27 Dec 2026 17:32:33 GMT",
+          "trecho": "Como Raphinha chega à pausa de fim de ano? Segundo o boletim oficial do Barcelona, Raphinha chegou a 24 gols no Espanhol na vitória por 3 a 0 de 19 de dezembro. Nove desses gols saíram em suas últimas cinco partidas no campeonato, sequência que explica por que a marca voltou à conversa. [...] Recomendados para você: - Campeonato Espanhol: os 24 gols nesta edição compõem o saldo que vale na disputa com a marca de Messi. Cada gol na competição reduz a distância. - Liga dos Campeões: os cinco gols europeus elevam o total de Raphinha na temporada a 29, dos quais 24 entram na conta do recorde espanhol. - Ano civil: o balanço oficial do Barcelona atribui 43 gols ao atacante em 2026, um recorte que reúne partidas de duas temporadas do clube. [...] O que mudou na posição de Raphinha? O Barcelona aponta a mudança de posição como um dos marcos do ano do brasileiro. Raphinha começou 2026 atuando pr",
+          "completo": "Parte da torcida ainda se acomodava no Camp Nou quando o Barcelona já vencia a Real Sociedad por 2 a 0, com dois gols do mesmo jogador. A arrancada de Raphinha na La Liga fez o brasileiro admitir que pode igualar o recorde de 50 gols de Lionel Messi em uma edição do Espanhol se mantiver o ritmo. Como Raphinha chega à pausa de fim de ano? Segundo o boletim oficial do Barcelona, Raphinha chegou a 24 gols no Espanhol na vitória por 3 a 0 de 19 de dezembro. Nove desses gols saíram em suas últimas cinco partidas no campeonato, sequência que explica por que a marca voltou à conversa. O primeiro gol contra a Real Sociedad saiu aos 33 segundos, depois de o atacante driblar o goleiro. O segundo veio em uma cobrança de falta de ângulo fechado. Os dois lances aconteceram nos primeiros cinco minutos da última partida do clube em 2026. Leia também: LaLigaRaphinha marca duas vezes em cinco minutos pelo Barcelona e coloca o recorde de 50 gols de Messi na mira na LaLiga Atacante de azul e grená arma um chute no Camp Nou em imagem ilustrativa sobre Raphinha. LaLigaCamisa retrô do Barcelona vaza com visual da época de Rivaldo e pode aparecer em um único jogo da La Liga em 2027 Camisa listrada em azul e grená com gola polo escura em um banco à beira do gramado, em referência ao Barcelona de 2001/02 LaLigaBarcelona põe sequência de nove vitórias à prova contra o lanterna Málaga Raphinha e Lamine Yamal em goleada do Barcelona diante do Rayo Vallecano. Foto de arquivo; não retrata necessariamente o acontecimento noticiado. Quanto falta para alcançar o recorde de Messi? O arquivo do Barcelona registra os 50 gols de Messi em 2011/12 . Com 24 em 17 partidas, Raphinha precisa marcar mais 26 para igualar o argentino e 27 para superá-lo. A comparação considera apenas gols no Campeonato Espanhol em uma única temporada. 24 Gols de Raphinha na liga 50 Recorde de Messi em 2011/12 26 Gols que faltam para igualar 27 Gols que faltam para superar Ao Mundo Deportivo, o brasileiro condicionou a possibilidade à manutenção do rendimento. Ele contou que tem uma meta pessoal acima dos 30 gols , cujo número exato prefere guardar, e tratou uma eventual chegada aos 50 como motivo de orgulho. Recomendados para você: Atletico-MGEx-Atlético, Coudet é favorito no Elche, mas acerto passa por Bragarnik Eduardo Coudet. Foto de arquivo; não retrata necessariamente o acontecimento noticiado. LaLigaVini Jr. leva soco na área, sai irritado com Mourinho e vê Barça abrir 8 pontos sobre o Real Jogadores do Real Madrid comemoram gol. Foto de arquivo; não retrata necessariamente o acontecimento noticiado. LaLigaRaphinha faz dois em 25 minutos, chega a 100 gols no Barcelona e cola em Neymar no ranking Raphinha e Lamine Yamal em goleada do Barcelona diante do Rayo Vallecano. Foto de arquivo; não retrata necessariamente o acontecimento noticiado. PalmeirasFlaco López muda 15 resultados do Palmeiras em 2026 e marca em jogo que vale taça Atacante com uniforme verde cobra pênalti em um estádio de Brasília, com a torcida ao fundo. Premier LeagueJoão Pedro faz três no 3 a 1 do Chelsea sobre o Coventry e liga alerta na Premier League Foto de Chelsea x Seleção Brasileira - Campeonato Espanhol: os 24 gols nesta edição compõem o saldo que vale na disputa com a marca de Messi. Cada gol na competição reduz a distância. - Liga dos Campeões: os cinco gols europeus elevam o total de Raphinha na temporada a 29, dos quais 24 entram na conta do recorde espanhol. - Ano civil: o balanço oficial do Barcelona atribui 43 gols ao atacante em 2026, um recorte que reúne partidas de duas temporadas do clube. O que mudou na posição de Raphinha? O Barcelona aponta a mudança de posição como um dos marcos do ano do brasileiro. Raphinha começou 2026 atuando principalmente pela esquerda e passou a jogar como centroavante sob o comando de Hansi Flick, depois das saídas de Robert Lewandowski e Ferran Torres. Na entrevista ao Mundo Deportivo, o atacante disse que se surpreendeu com o rendimento na nova função. Ele atribuiu parte dos gols ao desempenho coletivo e explicou que, como jogador mais adiantado, precisa aproveitar as chances que o Barcelona consegue criar. Quais marcas brasileiras estão mais perto? Antes de chegar aos 50, Raphinha tem outras duas referências de brasileiros com a camisa do Barcelona. Romário marcou 30 gols no Espanhol de 1993/94, enquanto Ronaldo fez 34 na edição de 1996/97, segundo os registros da liga e do clube. Seis gols separam o capitão da marca de Romário e dez, da de Ronaldo. São dois pontos de comparação ao longo da mesma campanha, e ambos podem ser alcançados mesmo que o atacante termine a temporada distante do recorde de Messi. - A marca de Romário foi suficiente para que ele terminasse como artilheiro do Espanhol de 1993/94. Raphinha precisa chegar aos 31 para ultrapassar aquele total. - No caso de Ronaldo, o Barcelona registra 34 gols em 37 partidas do Espanhol de 1996/97. Raphinha ultrapassa esse total se chegar aos 35. Quando Raphinha pode voltar a marcar na La Lig",
+          "manchete": false
+        },
+        {
+          "n": 2,
+          "titulo": "OPINIÃO: O ranking que mostra um erro grave de Ancelotti e futuro assustador para ele na Seleção - ESPN",
+          "url": "https://www.espn.com.br/futebol/artigo/_/id/xxxxx/santos-tite-cuca-vojvoda-2026-03-17",
+          "dominio": "espn.com.br",
+          "data": "Mon, 28 Dec 2026 13:07:00 GMT",
+          "trecho": "Desde 2012, o jornal inglês “The Guardian”, um dos mais importantes do mundo, faz uma lista anual com os 100 melhores jogadores do mundo. Na edição de 2016, há 10 anos, a Espanha tinha 12 atletas na lista, apenas um a mais que o Brasil. Na versão deste ano, publicada nos últimos dias, o país europeu, campeão da Copa de 2026, tem 18 representantes, contra apenas sete do Brasil, que não passou das oitavas de final do Mundial. [...] A Espanha tem cinco jogadores no top 20 do ranking: Lamine Yamal (2º), Rodri (7º), Fabian Ruíz (14º), Pau Cubarsí (16º) e Pedri (17º). Pelo lado brasileiro, o único entre os 20 melhores do mundo é Raphinha (12º) E a projeção para a próxima Copa, em 2030, é assustadora para Carlo Ancelotti. Nenhum dos sete brasileiros da lista do “Guardian” têm menos de 25 anos. Três, Raphinha, Marquinhos e Alisson, já passaram dos 30. [...] No lado espanhol, são cinco jogadores ",
+          "completo": "Desde 2012, o jornal inglês “The Guardian”, um dos mais importantes do mundo, faz uma lista anual com os 100 melhores jogadores do mundo. Na edição de 2016, há 10 anos, a Espanha tinha 12 atletas na lista, apenas um a mais que o Brasil. Na versão deste ano, publicada nos últimos dias, o país europeu, campeão da Copa de 2026, tem 18 representantes, contra apenas sete do Brasil, que não passou das oitavas de final do Mundial. A Espanha tem cinco jogadores no top 20 do ranking: Lamine Yamal (2º), Rodri (7º), Fabian Ruíz (14º), Pau Cubarsí (16º) e Pedri (17º). Pelo lado brasileiro, o único entre os 20 melhores do mundo é Raphinha (12º) E a projeção para a próxima Copa, em 2030, é assustadora para Carlo Ancelotti. Nenhum dos sete brasileiros da lista do “Guardian” têm menos de 25 anos. Três, Raphinha, Marquinhos e Alisson, já passaram dos 30. No lado espanhol, são cinco jogadores com menos de 25 anos: Lamine Yamal, Pau Cubarsí, Pedri, Fermín Lopez e Nico Williams. Dos 18 espanhóis no top 100 do futebol de 2026, 17 foram para a Copa. A única exceção foi Fermín Lopes, que sofreu grave lesão pouco antes do Mundial. Já no Brasil, com sua lista bem mais minguada na elite do futebol hoje, Carlo Ancelotti optou por deixar João Pedro, o 85º melhor do mundo, fora da lista para levar Neymar, ainda mais machucado, para a Copa. A realidade impede qualquer patriotada na linha que o jornal inglês só olha para o que acontece na Europa. O “Guardian” só deixa claro que o futebol da Espanha hoje amassa o brasileiro. E que Ancelotti errou feio. E que é difícil acreditar que ele possa fazer algo diferente em 2030 com o raro talento que o Brasil tem hoje.",
+          "manchete": false
+        },
+        {
+          "n": 3,
+          "titulo": "Raphinha fecha 2026 em alta no Barcelona, mas vive contraste com a Seleção Brasileira",
+          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQTVQ4V1pMSV9Pd3ZOM2dGekFGeFlPME1aUmJHdWl2Z0diNzBEeGg0NV9TVEF5ckJROWVydlZHX1VTbGpiVHVNX2hOd1owRnVZWU5WN1lDek5sSXNaSVpuUHRPVjRPck5VNlY3ZEZXeTQwUkZuUFlFc2ZVLWkzMy05ZjVYX2xQVG5FcERFdjN1eFM1MFk1ZHpycHoxUlZBeVhST3BtLVZfN1laVV9tTzJVMEZheFN3VkYyZlE?oc=5",
+          "dominio": "surgiu.com.br",
+          "data": "2026-12-29",
+          "trecho": "Raphinha fecha 2026 em alta no Barcelona, mas vive contraste com a Seleção Brasileira",
+          "completo": "",
+          "manchete": true
+        }
+      ],
+      "n": 5
+    }
+  ],
+  "noticias_fora": [
+    {
+      "manchete": "Casa de Marquinhos, do PSG, é alvo de tentativa de assalto na França",
+      "veiculo": "UOL Esporte",
+      "link": "https://www.uol.com.br/esporte/futebol/ultimas-noticias/2026/12/29/capitao-do-psg-tem-casa-alvo-de-tentativa-de-invasao-na-franca.ghtm",
+      "assunto": "Casa de Marquinhos, do PSG, é alvo de tentativa de assalto",
+      "editoria": "futebol internacional",
+      "nota": 7,
+      "violencia": true,
+      "checagem": {
+        "afirmacoes": [
+          {
+            "texto": "A casa de Marquinhos, jogador do PSG, foi alvo de tentativa de assalto na França.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              3,
+              4,
+              5,
+              6
+            ],
+            "independentes": 3,
+            "oficial": false,
+            "veiculos": [
+              "UOL",
+              "Metrópoles",
+              "Terra",
+              "abola.pt"
+            ],
+            "reconhecidos": 3
+          }
+        ],
+        "fato_central": "A residência de Marquinhos, jogador do PSG, foi alvo de uma tentativa de assalto na França.",
+        "ressalvas": "Detalhes específicos sobre a dinâmica do ocorrido não foram detalhados nas matérias além das manchetes.",
+        "lados": "",
+        "data_do_fato": "",
+        "veredito": "PASSA",
+        "motivo": "O fato central está confirmado por múltiplas manchetes de fontes jornalísticas.",
+        "ajustes": []
+      },
+      "fontes": [
+        {
+          "n": 1,
+          "titulo": "PM reage a tentativa de assalto e mata suspeito no portão de casa",
+          "url": "https://www.gazetaweb.com/noticias/brasil/pm-reage-a-tentativa-de-assalto-e-mata-suspeito-no-portao-de-casa-967786",
+          "dominio": "gazetaweb.com",
+          "data": "Sun, 27 Dec 2026 16:22:26 GMT",
+          "trecho": "PM reage a tentativa de assalto e mata suspeito no portão de casa Segundo a PM, suspeito armado exigiu anel e colar do policial militar. O agente reagiu e atirou contra o assaltante Metrópoles \\- há XX semanas Siga a GazetaWeb no Google Um policial militar (PM) foi vítima de uma tentativa de assalto, nesse sábado (26/12), ao chegar em casa na Rua Joanópolis, em Santo André, região metropolitana de São Paulo. Ele reagiu e matou o suspeito armado. [...] Tudo em um só lugar. Receba notícias da GazetaWeb no seu WhatsApp e fique por dentro de tudo! ACESSE O GRUPO &gt; Aplicativo na whatsapp Store Uma câmera de segurança registrou o momento em que os suspeitos abordam o policial, às 17h42. Um dos homens desce da moto apontando uma arma na direção do policial, enquanto o outro fica no veículo esperando. O portão da casa se fecha com o suspeito armado do lado de dentro do imóvel. [...] Leia tamb",
+          "completo": "PM reage a tentativa de assalto e mata suspeito no portão de casa Segundo a PM, suspeito armado exigiu anel e colar do policial militar. O agente reagiu e atirou contra o assaltante Metrópoles \\- há XX semanas Siga a GazetaWeb no Google Um policial militar (PM) foi vítima de uma tentativa de assalto, nesse sábado (26/12), ao chegar em casa na Rua Joanópolis, em Santo André, região metropolitana de São Paulo. Ele reagiu e matou o suspeito armado. Tudo em um só lugar. Receba notícias da GazetaWeb no seu WhatsApp e fique por dentro de tudo! ACESSE O GRUPO &gt; Aplicativo na whatsapp Store Uma câmera de segurança registrou o momento em que os suspeitos abordam o policial, às 17h42. Um dos homens desce da moto apontando uma arma na direção do policial, enquanto o outro fica no veículo esperando. O portão da casa se fecha com o suspeito armado do lado de dentro do imóvel. Leia também Um minuto depois, o comparsa que ficou do lado de fora larga a moto no chão e sai correndo da cena. Leia a matéria completa em Metrópoles Shorts Youtube De Jaraguá ao Benedito Bentes, PM anuncia esquema de segurança para o Réveillon 27/12/26 Réveillon em Alagoas terá mais policiais nas ruas e embarcações nas águas 27/12/26 Réveillon em Alagoas terá mais policiais nas ruas e embarcações nas águas 27/12/26 Turista vem a Alagoas porque pode andar com segurança na orla, diz comandante da PM 27/12/26 Turista vem a Alagoas porque pode andar com segurança na orla, diz comandante da PM 27/12/26 \"Preparados para fazer o Réveillon mais seguro de toda a nossa gestão”, diz Paulo Amorim 27/12/26 \"Preparados para fazer o Réveillon mais seguro de toda a nossa gestão”, diz Paulo Amorim 27/12/26 Grandes festas, turistas e segurança reforçada no Réveillon de Alagoas",
+          "manchete": false
+        },
+        {
+          "n": 2,
+          "titulo": "Marquinhos e Carol Cabrino renovam votos em cerimônia de luxo ao lado dos filhos; fotos e vídeo",
+          "url": "https://revistaquem.globo.com/eventos/casamentos/noticia/2026/12/marquinhos-e-carol-cabrino-renovam-votos-de-casamento-em-cerimonia-de-luxo-ao-lado-dos-filhos.ghtml",
+          "dominio": "revistaquem.globo.com",
+          "data": "Sun, 27 Dec 2026 20:52:04 GMT",
+          "trecho": "Casal celebrou os 10 anos de união em evento ao ar livre no interior de São Paulo; festa contou com show do Ferrugem Marquinhos, jogador do Paris Saint-Germain, e a esposa, Carol Cabrino, renovaram os votos de casamento na última quinta-feira (24), em uma cerimônia especial ao lado dos quatro filhos: Maria Eduarda, de 8 anos, Enrico, de 6, e Martina, de 2, e Filippo, 9 meses. A celebração aconteceu no Ville La Rochelle, espaço de eventos em Jarinu, no interior de São Paulo, e marcou os 10 anos de união do casal. [...] Marquinhos e Carol Cabrino renovam votos em cerimônia de luxo ao lado dos filhos; fotos e vídeo História de amor O relacionamento avançou rapidamente. Como Marquinhos morava em Paris por conta da carreira no futebol, o pedido de casamento aconteceu poucos meses depois, em um cenário romântico sob a Torre Eiffel. Carol se mudou para a capital francesa para viver com o jogado",
+          "completo": "Marquinhos e Carol Cabrino renovam votos em cerimônia de luxo ao lado dos filhos; fotos e vídeo Casal celebrou os 10 anos de união em evento ao ar livre no interior de São Paulo; festa contou com show do Ferrugem Marquinhos e Carol Cabrino Marquinhos , jogador do Paris Saint-Germain, e a esposa, Carol Cabrino, renovaram os votos de casamento na última quinta-feira (24), em uma cerimônia especial ao lado dos quatro filhos: Maria Eduarda , de 8 anos, Enrico , de 6, e Martina , de 2, e Filippo , 9 meses. A celebração aconteceu no Ville La Rochelle, espaço de eventos em Jarinu, no interior de São Paulo, e marcou os 10 anos de união do casal. “10 anos, 4 filhos e uma história de amor”, escreveu a cantora ao compartilhar registros da ocasião. Na cerimônia ao ar livre, realizada em meio aos jardins do local, Carol entrou acompanhada pelas filhas, enquanto o jogador caminhou ao lado dos meninos. Marquinhos e Carol Cabrino renovam votos de casamento em cerimônia de luxo ao lado dos filhos — Foto: @torinzanette Para a ocasião, a noiva escolheu um vestido branco tomara que caia, com corpete ajustado e saia em camadas. Marquinhos apostou em um traje claro, composto por terno, camisa e gravata. As crianças também vestiram branco. Com arquitetura inspirada nos antigos manoirs franceses da região da Normandia, o local escolhido combina construções de pedras aparentes e madeira com jardins e áreas verdes, criando um cenário que remete aos vilarejos europeus. Marquinhos e Carol Cabrino renovam votos de casamento em cerimônia de luxo ao lado dos filhos — Foto: @torinzanette O espaço tem capacidade para receber até 300 convidados e oferece diferentes possibilidades para a realização de casamentos. Entre os serviços disponíveis estão o jantar pré-wedding, uma celebração intimista para reunir familiares e amigos antes do grande dia, e o ensaio fotográfico pré-wedding, realizado na própria propriedade. A estrutura também conta com a casa La Mansonnière, que dispõe de piscina, jardins e espaços para hospedagem. O imóvel tem cinco dormitórios, além de duas suítes externas, com capacidade para acomodar até 18 pessoas. A festa também contou com apresentação do cantor Ferrugem. Marquinhos e Carol Cabrino renovam votos de casamento em cerimônia de luxo. Vídeo: @nkgfilmes Marquinhos e Carol Cabrino renovam votos de casamento em cerimônia de luxo. Vídeo: @nkgfilmes História de amor A história de Marquinhos e Carol Cabrino começou em 2013, quando o jogador viu a cantora se apresentar no programa Raul Gil . Na época, Carol participava de programas de televisão, cantava em concursos de calouros e chegou a abrir shows da banda Restart. Encantado, o zagueiro passou a procurá-la pelas redes sociais, mas precisou insistir por meses até conquistar a atenção da artista. Os dois se conheceram pela internet e passaram cerca de cinco meses conversando por WhatsApp e Facetime antes do primeiro encontro, que aconteceu durante as férias do atleta. Uma semana depois, ele pediu Carol em namoro. Marquinhos e Carol Cabrino renovam votos de casamento em cerimônia de luxo ao lado dos filhos — Foto: @torinzanette O relacionamento avançou rapidamente. Como Marquinhos morava em Paris por conta da carreira no futebol, o pedido de casamento aconteceu poucos meses depois, em um cenário romântico sob a Torre Eiffel. Carol se mudou para a capital francesa para viver com o jogador e, após pouco mais de um ano morando juntos, os dois começaram a organizar a cerimônia. Em 2016, o casal oficializou a união em um casamento na praia, em Trancoso, na Bahia. Em julho deste ano, a cantora publicou um vídeo relembrando do dia em que disse o especial \"sim\": \"Eu me lembro de cada segundo. Estava tão ansiosa neste dia, mas meu coração estava tranquilo. Eu estava ali, fazendo a maior escolha da minha vida. Estava escolhendo o pai dos meus futuros filhos e também a pessoa que iria caminhar do meu lado para o resto da minha vida\", contou. Marquinhos e Carol Cabrino renovam votos de casamento em cerimônia de luxo ao lado dos filhos — Foto: @torinzanette Marquinhos e Carol Cabrino renovam votos de casamento em cerimônia de luxo ao lado dos filhos — Foto: @torinzanette Marquinhos e Carol Cabrino renovam votos de casamento em cerimônia de luxo ao lado dos filhos — Foto: @torinzanette Marquinhos e Carol Cabrino renovam votos de casamento em cerimônia de luxo ao lado dos filhos — Foto: @torinzanette Marquinhos e Carol Cabrino renovam votos de casamento em cerimônia de luxo ao lado dos filhos — Foto: @torinzanette Marquinhos e Carol Cabrino renovam votos de casamento em cerimônia de luxo ao lado dos filhos — Foto: @torinzanette Marquinhos e Carol Cabrino renovam votos de casamento em cerimônia de luxo ao lado dos filhos — Foto: @torinzanette Marquinhos e Carol Cabrino renovam votos de casamento em cerimônia de luxo ao lado dos filhos — Foto: @torinzanette Marquinhos e Carol Cabrino renovam votos de casamento em cerimônia de luxo ao lado dos filhos — Foto: @torinzanette Mais recente Próxi",
+          "manchete": false
+        },
+        {
+          "n": 3,
+          "titulo": "Casa de Marquinhos, do PSG, é alvo de tentativa de assalto na França",
+          "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNZkg0N3NLYUl5eVRsTDJWWWxLM3FDbzRWcXE5c3d1Sl9ObVhVclEyOHpKM3cwcTFpejY0LXNCbGFEblJZQjdQTkI5ZTNXRVp6RVVoLXZ1VmhtY3BGOHZxQkZuY091M004NTkwZVZCOE9zTDZrNWlmNVYyckRoRWF3Q3lxVURtYzQ5aVhEU3ZINEY5alhCVUdsQ3NkaEpjaFZLRjJ2LTl2d0djZE1QMmFvajR4a2E3QlhMTVJGRzA3MXI5QnlhbWcya0lHQTVsdkE?oc=5",
+          "dominio": "uol.com.br",
+          "data": "2026-12-29",
+          "trecho": "Casa de Marquinhos, do PSG, é alvo de tentativa de assalto na França",
+          "completo": "",
+          "manchete": true
+        },
+        {
+          "n": 4,
+          "titulo": "PSG: residência de Marquinhos é alvo de tentativa de assalto na França",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPMWRGemdjTzZ0RVRGSkRtdUFNMU1DUDg3elFSZHVndThTcHJ2QV96R0V6QldvXzNjQkpZR1RFOWo5anB1WTBmanV0dXAzTUFIdENnYS1jVWFkck15eFdhQVV0cWlsWjJYcUl3Q3lnRG5CdXFjV29FZUF5YmVtVUxWb2lwV21xU19mNnRyM2w3bWgzckZxa3NaMlFpUFJlSkR5eDV3R1NITUI?oc=5",
+          "dominio": "metropoles.com",
+          "data": "2026-12-29",
+          "trecho": "PSG: residência de Marquinhos é alvo de tentativa de assalto na França",
+          "completo": "",
+          "manchete": true
+        },
+        {
+          "n": 5,
+          "titulo": "Casa de Marquinhos, do PSG, é alvo de tentativa de assalto na noite de Natal",
+          "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNRGh1LUZ0a1RXV21CMFVkRXJtQU1USUVKRkhlNzl5MzZibFR2RjlVbHU0anFFS2phcFRGbkZrNnlnQUNyWFg1Q0RvUzlVM3NpWDdkZnZCdGNQZGFIa19jcmIzYS1VbUVQM3hLSDBCU21Ud21NVU5NZHB0OWxYbHJ6Y2lQWjdiTllrbnJ2NlE2S21yZjFmeGFVbXBUR3lNaE1LQ1BXYzk4cVFXbFpaVnY1QVE5VDEyUVkyTG1NZVhBaHNMVUJlUVBNckZCV3NiVnlDdTl5SXNsaVo0QU9nak1CZGhiT1lsc0M0OTRlOHpBMFpGSkZM?oc=5",
+          "dominio": "terra.com.br",
+          "data": "2026-12-29",
+          "trecho": "Casa de Marquinhos, do PSG, é alvo de tentativa de assalto na noite de Natal",
+          "completo": "",
+          "manchete": true
+        },
+        {
+          "n": 6,
+          "titulo": "Mais um caso: capitão do PSG alvo de tentativa de assalto",
+          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPZUVDZjl3TDNNVGZmeXgwbXdQblRxV3c0N3VGQUZRUV85WEJZVnBOV3VEVXJqaS1CQ19scUtQelE5YVVKZ2FBZkhweTN0VThFMENsUFB5TFZRaXpSZmkzRVFydHBvS2VaTXJrTjRHdFZRaG0ycWpGLVRQRjJIZEhTSXdRQ0hQNzN6T1AzOUJCWE9MT0tUcDRzTUhPVEVyZG1Va2RORXhPbjMwUQ?oc=5",
+          "dominio": "abola.pt",
+          "data": "2026-12-29",
+          "trecho": "Mais um caso: capitão do PSG alvo de tentativa de assalto",
+          "completo": "",
+          "manchete": true
+        }
+      ],
+      "n": 4
+    }
+  ],
+  "roteiro": {
+    "gancho_fala": "Santos garante vaga na Libertadores e mantém o técnico.",
+    "gancho_tela": "Santos: vaga na Libertadores",
+    "cenas": [
+      {
+        "noticia": 1,
+        "fala": "O Santos fechou o Campeonato Brasileiro na sétima colocação. Com isso, o Peixe garantiu vaga na fase preliminar da Copa Libertadores e confirmou a continuidade do técnico Cuca para a próxima temporada.",
+        "tela": "Santos na Libertadores e Cuca garantido",
+        "editoria": "Brasileirão",
+        "destaque": "7º lugar",
+        "imagens": [
+          "stadium floodlights night",
+          "soccer goal net close up",
+          "football coach on sidelines"
+        ],
+        "imagem_ia": "A football stadium at night seen from the stands with floodlights on and a ball on the grass.",
+        "imagem_mostra": "gramado de estádio de futebol profissional, à noite, com refletores acesos",
+        "imagem_evita": "futebol americano, estádio vazio de dia, crianças jogando",
+        "carimbo": "TABELA",
+        "contexto": "posição final no Brasileirão",
+        "de": "Santos",
+        "detalhes": [
+          "7º lugar",
+          "2027"
+        ],
+        "liga": "Brasileirão",
+        "modelo": "classificacao",
+        "nome": "Santos",
+        "para": "Libertadores",
+        "imagem_prompt": "stadium floodlights night",
+        "itens": [
+          "5º Bahia 60 pts",
+          "6º Athletico-PR 58 pts",
+          "7º Santos 56 pts",
+          "8º Bragantino 53 pts",
+          "9º Vasco da Gama 53 pts"
+        ],
+        "espn": {
+          "tabela": [
+            {
+              "pos": 5,
+              "time": "Bahia",
+              "id": "9967",
+              "pontos": 60,
+              "jogos": 38,
+              "saldo": 6,
+              "sobe": 0
+            },
+            {
+              "pos": 6,
+              "time": "Athletico-PR",
+              "id": "3458",
+              "pontos": 58,
+              "jogos": 38,
+              "saldo": 6,
+              "sobe": 0
+            },
+            {
+              "pos": 7,
+              "time": "Santos",
+              "id": "2674",
+              "pontos": 56,
+              "jogos": 38,
+              "saldo": 5,
+              "sobe": 0
+            },
+            {
+              "pos": 8,
+              "time": "Bragantino",
+              "id": "6079",
+              "pontos": 53,
+              "jogos": 38,
+              "saldo": 5,
+              "sobe": 0
+            },
+            {
+              "pos": 9,
+              "time": "Vasco da Gama",
+              "id": "3454",
+              "pontos": 53,
+              "jogos": 38,
+              "saldo": 0,
+              "sobe": 0
+            }
+          ],
+          "time": "Santos",
+          "liga": "Brasileirão"
+        }
+      },
+      {
+        "noticia": 2,
+        "fala": "No mercado da bola, o Goiás encaminhou a contratação do volante Patrick de Paula, de vinte e sete anos, para a temporada de dois mil e vinte e sete.",
+        "tela": "Goiás encaminha Patrick de Paula",
+        "editoria": "mercado da bola",
+        "destaque": "27 anos",
+        "imagens": [
+          "soccer player running on field",
+          "midfielder holding soccer ball",
+          "soccer training ground turf"
+        ],
+        "imagem_ia": "A football player in a plain jersey running on the grass during training.",
+        "imagem_mostra": "jogador de futebol em gramado verde treinando",
+        "imagem_evita": "futebol de praia, basquete, torcida com bandeira",
+        "contexto": "para a temporada 2027",
+        "modelo": "",
+        "imagem_prompt": "soccer player running on field"
+      },
+      {
+        "noticia": 3,
+        "fala": "A Confederação Brasileira de Futebol divulgou a tabela detalhada e o calendário oficial da Copa do Brasil de dois mil e vinte e sete. A competição conta com a participação de cento e vinte e oito clubes.",
+        "tela": "Copa do Brasil: tabela divulgada",
+        "editoria": "copas",
+        "destaque": "128 clubes",
+        "imagens": [
+          "referee holding yellow card",
+          "soccer match kickoff center circle",
+          "stadium scoreboard numbers"
+        ],
+        "imagem_ia": "A scoreboard in a football stadium showing numbers during a match.",
+        "imagem_mostra": "placar eletrônico de estádio de futebol com números",
+        "imagem_evita": "tabela de basquete, relógio de parede, computadores de escritório",
+        "carimbo": "MUDOU",
+        "contexto": "calendário oficial da competição",
+        "de": "CBF",
+        "detalhes": [
+          "128 clubes",
+          "2027"
+        ],
+        "liga": "Copa do Brasil",
+        "modelo": "mudanca",
+        "nome": "Copa do Brasil",
+        "para": "2027",
+        "imagem_prompt": "referee holding yellow card",
+        "itens": []
+      },
+      {
+        "noticia": 5,
+        "fala": "E no futebol internacional, Raphinha fechou o ano de dois mil e vinte e seis em alta no Barcelona. O atacante acumulou vinte e quatro gols na La Liga, vivendo um momento bem diferente da Seleção Brasileira.",
+        "tela": "Raphinha brilha no Barcelona",
+        "editoria": "futebol internacional",
+        "destaque": "24 gols",
+        "imagens": [
+          "striker shooting ball",
+          "football player celebrating goal",
+          "soccer ball hitting net"
+        ],
+        "imagem_ia": "A football player shooting the ball towards the goal net during a match.",
+        "imagem_mostra": "atacante chutando a bola em direção ao gol",
+        "imagem_evita": "futebol americano, comemoração de basquete, torcida com faixas",
+        "carimbo": "MARCA",
+        "contexto": "gols marcados na La Liga",
+        "de": "Barcelona",
+        "detalhes": [
+          "24 gols",
+          "2026"
+        ],
+        "liga": "LaLiga",
+        "modelo": "recorde",
+        "nome": "Raphinha",
+        "para": "Barcelona",
+        "imagem_prompt": "striker shooting ball",
+        "itens": []
+      }
+    ],
+    "titulo": "Brasileirão: Santos garante vaga na Libertadores | VARzeiro",
+    "descricao": "O Santos garantiu vaga na Libertadores, o Goiás busca reforço e o calendário da Copa do Brasil foi divulgado.",
+    "pergunta": "Quem vai levar o título da Copa do Brasil em 2027? 👇",
+    "hashtags": [
+      "futebol",
+      "brasileirao",
+      "copadobrasil",
+      "santos"
+    ],
+    "cartao_avisos": [
+      "notícia 2: tirado do cartão (não está nas matérias da notícia): cartão de negociação confirmada (ainda não fechada) sem itens: a cena volta a ser de foto"
+    ],
+    "fechamento_fala": "Esse foi o giro da bola do VARzeiro. Amanhã tem mais: segue o canal.",
+    "fechamento_tela": "Amanhã tem *mais*",
+    "serie": "Giro da bola"
+  },
+  "duracao_estimada": 65,
+  "alertas": [
+    "notícia 2: tirado do cartão (não está nas matérias da notícia): cartão de negociação confirmada (ainda não fechada) sem itens: a cena volta a ser de foto"
+  ],
+  "historico": [
+    {
+      "ts": "2026-12-29T13:37:26.278Z",
+      "acao": "criada"
+    },
+    {
+      "ts": "2026-12-29T13:40:44.314Z",
+      "acao": "ajuste: O revisor do canal achou estes problemas. Corrija TODOS, mudando só o texto (os fatos e as fontes não mudam):\n- notícia "
+    },
+    {
+      "ts": "2026-12-29T13:41:10.867Z",
+      "acao": "ajuste: O revisor do canal achou estes problemas. Corrija TODOS, mudando só o texto (os fatos e as fontes não mudam):\n- detalhe "
+    },
+    {
+      "ts": "2026-12-29T13:41:27.701Z",
+      "acao": "revisor: aprovar depois de 2 correção(ões)"
+    },
+    {
+      "ts": "2026-12-29T13:41:53.627Z",
+      "acao": "aprovada"
+    },
+    {
+      "ts": "2026-12-29T13:41:53.627Z",
+      "acao": "aprovada pelo agente revisor"
+    }
+  ],
+  "descartes_edicao": 0,
+  "revisor": {
+    "modo": "sozinho",
+    "problemas": [],
+    "decisao": "aprovar",
+    "motivos": [],
+    "avisos": [
+      "ficou assim (forma, não conteúdo): notícia 2: tirado do cartão (não está nas matérias da notícia): cartão de negociação confirmada (ainda não fechada) sem itens: a cena volta a ser de foto"
+    ],
+    "tentativas": 2,
+    "passos": [
+      "ajustar (3 problemas)",
+      "ajustar (1 problema)",
+      "aprovar"
+    ],
+    "em": "2026-12-29T13:41:27.701Z"
+  },
+  "versao": 3,
+  "redator": {
+    "corrigiu": [],
+    "recusou": [],
+    "barrou": [],
+    "avisos": [],
+    "em": "2026-12-29T13:41:27.701Z",
+    "vez": 1
+  },
+  "placar_ontem": null,
+  "telegram_msg": 329,
+  "mensagens": [
+    327,
+    328,
+    329
+  ],
+  "aprovada_em": "2026-12-29T13:41:53.627Z",
+  "producao_pedida": "2026-12-29T13:41:53.627Z"
+}
