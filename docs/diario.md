@@ -254,6 +254,12 @@
 - Nas manchetes reais, barrou "Rodrigo Caetano é procurado por gigante" e "Vasco fica perto de reforço". +1 teste.
 - A reserva do YouTube que eu tinha feito no mesmo PR saiu: o main já sobe pela API primeiro, com o Buffer de reserva (PR #31/#33).
 
+## 28/12/2026 — [motor] evitar imagem fora do assunto
+- Pedido do Igor. Imagem de IA também só entra conferida.
+- Novo robo/temas.js + assets/temas.json: acervo aprovado a olho por tema, achado pelas palavras da notícia. Vale com a conferência fora do ar.
+- Imagem usada descansa 5 dias (config descanso_imagens_dias) e a recusada numa pauta (editor ou "cena N: ...") não volta em nenhuma; as do acervo saem com 2 recusas.
+- O roteiro agora diz imagem_mostra e imagem_evita, e a conferência reprova pelo que não pode aparecer. Falta ver com o Gemini de verdade.
+
 ## 28/12/2026 — [motor] voz sem áudio e quadro preto (conserto de 25/12 trazido para a versão de hoje)
 - O Gemini às vezes responde "ok" sem áudio, e o vídeo saía com a voz de reserva à toa: `voz.js` pede mais 1 vez antes. Vale para todo vídeo.
 - Vídeo longo em tela cheia (hoje desligado): fotos de ensaio antes da primeira, para não abrir com 1 quadro preto.

@@ -38,8 +38,8 @@ function arrumarAtemporal(k, noticias, cfg = {}) {
 
 async function escreverAtemporal(cfg, noticias, extra) {
   const parte = { type: 'OBJECT', properties: { fala: { type: 'STRING' }, tela: { type: 'STRING' }, destaque: { type: 'STRING' },
-    contexto: { type: 'STRING' }, imagens: { type: 'ARRAY', items: { type: 'STRING' } }, imagem_ia: { type: 'STRING' } },
-    required: ['fala', 'tela', 'destaque', 'contexto', 'imagens', 'imagem_ia'] };
+    contexto: { type: 'STRING' }, imagens: { type: 'ARRAY', items: { type: 'STRING' } }, imagem_ia: { type: 'STRING' }, imagem_mostra: { type: 'STRING' }, imagem_evita: { type: 'STRING' } },
+    required: ['fala', 'tela', 'destaque', 'contexto', 'imagens', 'imagem_ia', 'imagem_mostra', 'imagem_evita'] };
   const schema = { type: 'OBJECT', properties: { gancho_fala: { type: 'STRING' }, gancho_tela: { type: 'STRING' }, partes: { type: 'ARRAY', items: parte },
     titulo: { type: 'STRING' }, descricao: { type: 'STRING' }, pergunta: { type: 'STRING' }, hashtags: { type: 'ARRAY', items: { type: 'STRING' } } },
     required: ['gancho_fala', 'gancho_tela', 'partes', 'titulo', 'descricao', 'pergunta', 'hashtags'] };

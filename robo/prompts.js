@@ -79,7 +79,11 @@ ESTRUTURA (flexível — siga o que as notícias pedem, não uma fórmula):
   monitor de VAR, chuteiras. PROIBIDO: rosto de pessoa, jogador reconhecível, escudo, uniforme ou cores de clube real,
   logotipo, patrocinador, troféu oficial, texto. Pessoas só de costas, ao longe ou desfocadas, com uniforme liso;
   ex. "a football stadium at night seen from the stands, floodlights on, ball resting on the penalty spot").
-  imagens (de 1 a 3 TERMOS DE BUSCA EM INGLÊS, 2 a 5 palavras, genéricos de futebol, nunca nome de clube ou jogador;
+  imagem_mostra (em português, até 15 palavras: o que PRECISA aparecer na tela para a pessoa entender esta parte: a coisa, o
+  lugar e a época; ex.: "gramado de estádio de futebol profissional, à noite, com público"),
+  imagem_evita (em português, até 20 palavras: o que enganaria nesta parte: outro esporte, outra época, futebol infantil ou de
+  rua, outro país; ex.: "futebol americano, crianças jogando, bola antiga de couro"),
+  imagens (de 1 a 3 TERMOS DE BUSCA EM INGLÊS para achar o que está em imagem_mostra, 2 a 5 palavras, genéricos de futebol, nunca nome de clube ou jogador;
   ex.: ["soccer ball net goal", "stadium crowd night", "referee whistle"]). Os termos (e o imagem_ia) mostram a AÇÃO do fato,
   não só o lugar: gol ou golaço → bola entrando na rede, chute, goleiro batido, comemoração de costas ("soccer ball hitting net",
   "striker shooting ball", "goalkeeper diving save"); contratação → caneta assinando contrato; dinheiro → cédulas, cofre;
@@ -211,6 +215,9 @@ REPROVE (aprovada = false) se acontecer qualquer um destes:
 - crianças ou futebol amador de rua em notícia de futebol profissional;
 - notícia de GOL, golaço ou lance (10/12/2026): a imagem tem que mostrar a AÇÃO (bola na rede ou indo para o gol, chute,
   goleiro batido, jogador comemorando de costas ou ao longe); estádio, gramado, torcida ou bola parada sozinhos NÃO servem;
+- aparece algo da linha NÃO PODE APARECER, quando ela vier no pedido;
+- a imagem não mostra nada do que a linha O QUE A CENA PRECISA MOSTRAR pede, nem algo equivalente (mesma coisa, mesmo tipo de
+  lugar, mesma época); enquadramento e detalhe diferentes PODEM;
 - o sujeito principal da descrição (objeto, lugar, bicho) não aparece, ou aparece outro no lugar;
 - escudo, uniforme ou cores de clube real reconhecíveis, logotipo, patrocinador, troféu oficial, marca d'água;
 - imagem chocante (sangue, ferido), constrangedora ou sensual; mapa, gráfico, tabela, print de tela ou montagem com texto;
@@ -282,6 +289,7 @@ Devolva:
   mais forte DESTA parte, até 3 palavras ou um número com unidade; número e ano SEMPRE em ALGARISMOS, ex.: "1954"; tem que estar nos fatos), contexto (frase-chave do destaque, até 8
   palavras, sem repetir o número), imagem_ia (DESCRIÇÃO EM INGLÊS de uma cena CONCRETA para um gerador de imagens, 1 ou 2 frases, com UM
   sujeito principal; NUNCA escudo, uniforme ou cores de clube real, logotipo, troféu oficial nem rosto de jogador; nunca texto legível; não escreva estilo) e
+  imagem_mostra (até 15 palavras em português: o que PRECISA aparecer, com lugar e época), imagem_evita (até 20 palavras: o que enganaria: outro país, outra época, objeto parecido),
   imagens (1 a 3 TERMOS DE BUSCA EM INGLÊS, 2 a 5 palavras, coisa ou lugar). As 4 partes com imagens DIFERENTES entre si.
   TODA imagem tem de mostrar FUTEBOL (bola, gramado, trave, apito, chuteira, arquibancada vazia, bola antiga de couro), mesmo quando a parte
   fala de outra coisa: jornal, paisagem ou desenho é recusado na conferência. Ex.: "vintage leather soccer ball", "empty stadium stands".
