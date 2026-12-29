@@ -1,0 +1,157 @@
+# 🧠 Temas do post de tática (19h). Pode acrescentar, trocar a ordem ou apagar pelo site do GitHub.
+# Os três tipos se revezam: time em alta → time histórico → duelo. O robô pega o mais votado (/voto no Telegram) ou o primeiro ainda não usado.
+
+# Time em alta: o robô olha a tabela destas ligas (ESPN) e pega um dos líderes
+em_alta:
+  - { codigo: eng.1, nome: Campeonato Inglês, en: Premier League }
+  - { codigo: bra.1, nome: Brasileirão, en: Brazilian league }
+  - { codigo: esp.1, nome: Campeonato Espanhol, en: Spanish league }
+  - { codigo: ita.1, nome: Campeonato Italiano, en: Italian league }
+  - { codigo: ger.1, nome: Campeonato Alemão, en: German league }
+  - { codigo: fra.1, nome: Campeonato Francês, en: French league }
+
+# Times históricos.
+#   jogo: { liga, data, time } = a escalação, a formação e as camisas vêm da ESPN (completa de 2011 em diante; "time" é a sigla de lá)
+#   lugares = escalação escrita à mão, do goleiro ao ponta-esquerda (ordem em confronto/movimentos.js). Sai sem número na camisa.
+#   ficha = time que já está pronto em confronto/times.json
+#   busca = o que procurar nas matérias · uniforme = cores (listra = em pé, faixa = deitada)
+historicos:
+  - chave: brasil82
+    nome: Brasil 82
+    en: Brazil 82
+    busca: seleção brasileira de 1982 Telê Santana
+    formacao: 4-2-3-1
+    lugares: [Waldir Peres, Leandro, Júnior, Falcão, Oscar, Luizinho, Sócrates, Toninho Cerezo, Serginho, Zico, Éder]
+    uniforme: { camisa: '#FFD21F', detalhe: '#0B8F47', calcao: '#1F5FD0', meia: '#FFFFFF', numero: '#0B7A3D' }
+  - chave: flamengo19
+    nome: Flamengo 2019
+    busca: Flamengo 2019 Jorge Jesus
+    jogo: { liga: conmebol.libertadores, data: '20191123', time: FLA }
+    uniforme: { camisa: '#C8102E', faixa: '#17120F', detalhe: '#17120F', calcao: '#FFFFFF', meia: '#C8102E', numero: '#FFFFFF' }
+  - chave: milan89
+    nome: Milan 89
+    busca: Milan de Arrigo Sacchi 1989
+    formacao: 4-4-2
+    lugares: [Galli, Tassotti, Maldini, Rijkaard, Costacurta, Baresi, Colombo, Ancelotti, Van Basten, Gullit, Donadoni]
+    uniforme: { camisa: '#C8102E', listra: '#17120F', detalhe: '#17120F', calcao: '#FFFFFF', meia: '#FFFFFF', numero: '#FFFFFF' }
+  - chave: santos62
+    nome: Santos 62
+    busca: Santos de Pelé 1962
+    formacao: 4-2-4
+    lugares: [Gilmar, Lima, Dalmo, Zito, Mauro, Calvet, Dorval, Mengálvio, Coutinho, Pelé, Pepe]
+    uniforme: { camisa: '#FFFFFF', detalhe: '#D8DCE2', calcao: '#FFFFFF', meia: '#FFFFFF', numero: '#17120F' }
+  - chave: barcelona11
+    nome: Barcelona 2011
+    busca: Barcelona de Guardiola 2011
+    ficha: barcelona11
+    camisas: [1, 2, 22, 16, 14, 3, 6, 8, 10, 17, 7]
+  - chave: alemanha14
+    nome: Alemanha 2014
+    en: Germany 2014
+    busca: Alemanha campeã da Copa de 2014 Joachim Löw
+    jogo: { liga: fifa.world, data: '20140713', time: GER }
+    uniforme: { camisa: '#FFFFFF', detalhe: '#D5202E', calcao: '#FFFFFF', meia: '#FFFFFF', numero: '#17120F' }
+  - chave: holanda74
+    nome: Holanda 74
+    en: Holland 74
+    busca: Holanda de 1974 Laranja Mecânica Rinus Michels
+    ficha: holanda74
+  - chave: bayern20
+    nome: Bayern 2020
+    busca: Bayern de Munique 2020 Hansi Flick
+    jogo: { liga: uefa.champions, data: '20200823', time: MUN }
+    uniforme: { camisa: '#D5202E', detalhe: '#FFFFFF', calcao: '#D5202E', meia: '#D5202E', numero: '#FFFFFF' }
+  - chave: brasil70
+    nome: Brasil 70
+    en: Brazil 70
+    busca: seleção brasileira de 1970 Zagallo
+    ficha: brasil70
+    camisas: [1, 4, 16, 5, 2, 3, 10, 8, 9, 7, 11]
+  - chave: liverpool19
+    nome: Liverpool 2019
+    busca: Liverpool de Jürgen Klopp 2019
+    jogo: { liga: uefa.champions, data: '20190601', time: LIV }
+    uniforme: { camisa: '#C8102E', detalhe: '#FFFFFF', calcao: '#C8102E', meia: '#C8102E', numero: '#FFFFFF' }
+  - chave: espanha12
+    nome: Espanha 2012
+    en: Spain 2012
+    busca: Espanha campeã da Eurocopa 2012 Del Bosque falso 9
+    jogo: { liga: uefa.euro, data: '20120701', time: ESP }
+    uniforme: { camisa: '#D5202E', detalhe: '#FFD21F', calcao: '#1D2F66', meia: '#1D2F66', numero: '#FFD21F' }
+
+# Duelos: as chaves da lista de cima
+duelos:
+  - [santos62, milan89]
+  - [brasil82, holanda74]
+  - [flamengo19, liverpool19]
+  - [brasil70, barcelona11]
+  - [alemanha14, espanha12]
+  - [bayern20, barcelona11]
+
+# Veículos de futebol que contam como "reconhecidos" só na tática (além dos do config.yml). Cada fato segue precisando de 2 sites diferentes.
+veiculos:
+  - trivela.com.br
+  - tntsports.com.br
+  - espn.com
+  - uefa.com
+  - bundesliga.com
+  - premierleague.com
+  - skysports.com
+  - coachesvoice.com
+  - thesefootballtimes.co
+  - marca.com
+  - as.com
+  - mundodeportivo.com
+  - sport.es
+  - gazzetta.it
+  - kicker.de
+  - lequipe.fr
+
+# Como a torcida chama: nome na ESPN → nome no vídeo
+apelidos:
+  Gabriel Barbosa: Gabigol
+  Giorgian de Arrascaeta: Arrascaeta
+  Éverton Ribeiro: Everton Ribeiro
+  Fermín López: Fermín
+  Gabriel Magalhães: Gabriel
+  Gabriel Martinelli: Martinelli
+
+# Camisa titular dos clubes de hoje (listra = em pé, faixa = deitada). Clube fora da lista usa as cores da ESPN.
+uniformes:
+  Barcelona: { camisa: '#A50044', listra: '#1D3F8F', detalhe: '#1D3F8F', calcao: '#1D3F8F', meia: '#1D3F8F', numero: '#FFD84A' }
+  Real Madrid: { camisa: '#FFFFFF', detalhe: '#C9A227', calcao: '#FFFFFF', meia: '#FFFFFF', numero: '#1B2A4A' }
+  Atlético Madrid: { camisa: '#D0202E', listra: '#FFFFFF', detalhe: '#1B2A4A', calcao: '#1B2A4A', meia: '#D0202E', numero: '#1B2A4A' }
+  Arsenal: { camisa: '#DB0007', detalhe: '#FFFFFF', calcao: '#FFFFFF', meia: '#DB0007', numero: '#FFFFFF' }
+  Manchester City: { camisa: '#7CB8E6', detalhe: '#FFFFFF', calcao: '#FFFFFF', meia: '#7CB8E6', numero: '#1B2A4A' }
+  Liverpool: { camisa: '#C8102E', detalhe: '#FFFFFF', calcao: '#C8102E', meia: '#C8102E', numero: '#FFFFFF' }
+  Chelsea: { camisa: '#0A4BA8', detalhe: '#FFFFFF', calcao: '#0A4BA8', meia: '#FFFFFF', numero: '#FFFFFF' }
+  Manchester United: { camisa: '#DA291C', detalhe: '#FFFFFF', calcao: '#FFFFFF', meia: '#17120F', numero: '#FFFFFF' }
+  Tottenham Hotspur: { camisa: '#FFFFFF', detalhe: '#132257', calcao: '#132257', meia: '#FFFFFF', numero: '#132257' }
+  Aston Villa: { camisa: '#7A1F3D', detalhe: '#95BFE5', calcao: '#FFFFFF', meia: '#95BFE5', numero: '#FFFFFF' }
+  Newcastle United: { camisa: '#FFFFFF', listra: '#17120F', detalhe: '#17120F', calcao: '#17120F', meia: '#17120F', numero: '#D0202E' }
+  Paris Saint-Germain: { camisa: '#0B2A5B', detalhe: '#DA1F2E', calcao: '#0B2A5B', meia: '#0B2A5B', numero: '#FFFFFF' }
+  Marseille: { camisa: '#FFFFFF', detalhe: '#2FAEE0', calcao: '#FFFFFF', meia: '#FFFFFF', numero: '#2FAEE0' }
+  Lazio: { camisa: '#87CEEB', detalhe: '#FFFFFF', calcao: '#FFFFFF', meia: '#FFFFFF', numero: '#1B2A4A' }
+  Internazionale: { camisa: '#0A4BA8', listra: '#17120F', detalhe: '#17120F', calcao: '#17120F', meia: '#17120F', numero: '#FFFFFF' }
+  AC Milan: { camisa: '#C8102E', listra: '#17120F', detalhe: '#17120F', calcao: '#FFFFFF', meia: '#17120F', numero: '#FFFFFF' }
+  Juventus: { camisa: '#FFFFFF', listra: '#17120F', detalhe: '#17120F', calcao: '#FFFFFF', meia: '#FFFFFF', numero: '#C9A227' }
+  Napoli: { camisa: '#1E90D8', detalhe: '#FFFFFF', calcao: '#FFFFFF', meia: '#1E90D8', numero: '#FFFFFF' }
+  AS Roma: { camisa: '#8E1F2F', detalhe: '#F0A92E', calcao: '#8E1F2F', meia: '#8E1F2F', numero: '#F0A92E' }
+  Bayern Munich: { camisa: '#DC052D', detalhe: '#FFFFFF', calcao: '#DC052D', meia: '#DC052D', numero: '#FFFFFF' }
+  Bayer Leverkusen: { camisa: '#E32219', detalhe: '#17120F', calcao: '#17120F', meia: '#E32219', numero: '#FFFFFF' }
+  Borussia Dortmund: { camisa: '#FDE100', detalhe: '#17120F', calcao: '#17120F', meia: '#FDE100', numero: '#17120F' }
+  SC Freiburg: { camisa: '#D0202E', detalhe: '#FFFFFF', calcao: '#17120F', meia: '#D0202E', numero: '#FFFFFF' }
+  RB Leipzig: { camisa: '#FFFFFF', detalhe: '#DD0741', calcao: '#DD0741', meia: '#FFFFFF', numero: '#DD0741' }
+  Flamengo: { camisa: '#C8102E', faixa: '#17120F', detalhe: '#17120F', calcao: '#FFFFFF', meia: '#C8102E', numero: '#FFFFFF' }
+  Palmeiras: { camisa: '#0B6B3A', detalhe: '#FFFFFF', calcao: '#FFFFFF', meia: '#0B6B3A', numero: '#FFFFFF' }
+  Cruzeiro: { camisa: '#1546A0', detalhe: '#FFFFFF', calcao: '#FFFFFF', meia: '#1546A0', numero: '#FFFFFF' }
+  Botafogo: { camisa: '#FFFFFF', listra: '#17120F', detalhe: '#17120F', calcao: '#17120F', meia: '#17120F', numero: '#D0202E' }
+  Corinthians: { camisa: '#FFFFFF', detalhe: '#17120F', calcao: '#17120F', meia: '#FFFFFF', numero: '#17120F' }
+  São Paulo: { camisa: '#FFFFFF', detalhe: '#D0202E', calcao: '#FFFFFF', meia: '#FFFFFF', numero: '#17120F' }
+  Fluminense: { camisa: '#7A1F3D', listra: '#0B6B3A', detalhe: '#FFFFFF', calcao: '#FFFFFF', meia: '#FFFFFF', numero: '#FFFFFF' }
+  Grêmio: { camisa: '#1E90D8', listra: '#17120F', detalhe: '#FFFFFF', calcao: '#17120F', meia: '#FFFFFF', numero: '#FFFFFF' }
+  Internacional: { camisa: '#D0202E', detalhe: '#FFFFFF', calcao: '#FFFFFF', meia: '#FFFFFF', numero: '#FFFFFF' }
+  Atlético-MG: { camisa: '#FFFFFF', listra: '#17120F', detalhe: '#17120F', calcao: '#17120F', meia: '#FFFFFF', numero: '#17120F' }
+  Bahia: { camisa: '#FFFFFF', detalhe: '#1546A0', calcao: '#1546A0', meia: '#D0202E', numero: '#1546A0' }
+  Vasco da Gama: { camisa: '#17120F', detalhe: '#FFFFFF', calcao: '#17120F', meia: '#17120F', numero: '#FFFFFF' }
+  Santos: { camisa: '#FFFFFF', detalhe: '#17120F', calcao: '#FFFFFF', meia: '#FFFFFF', numero: '#17120F' }

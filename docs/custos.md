@@ -19,6 +19,7 @@ com o Jararaca e o Sabia Não? tudo o que usa a mesma conta ou a mesma chave. Es
 | Cloudflare Workers (recepção) | grátis, mesma conta | 100 mil chamadas/dia | algumas dezenas | 24/11/2026 |
 | Buffer (YouTube e TikTok) | Free | 3 canais por organização; 10 posts na fila por canal | 2 posts por dia por rede | 24/11/2026 |
 | **ESPN** (placares, API pública não oficial) | grátis, sem chave nem conta | não publicado (é a API do site deles; pode mudar ou sair do ar sem aviso: aí o robô usa as manchetes) | ~17 ligas × 3 dias = ~51 pedidos por edição de placar, 2 por dia (+ até 5 releituras no fechamento) | 07/12/2026 |
+| **Post de tática** (Tavily, Gemini, voz; mesmas chaves) | grátis | as cotas de cima | Tavily: 2 créditos por time pesquisado (até 6 no dia ruim) ≈ 60 a 120/mês, e time histórico já confirmado não gasta de novo; Gemini: 3 a 8 chamadas + 1 voz + 1 vídeo assistido; ESPN: ~25 pedidos | 27/12/2026 |
 | **Openverse** (fotos livres) | grátis, sem chave | anônimo: 100 pedidos/min e 1.000/dia (por IP; no Actions o IP muda) | 1 a 2 buscas por cena ≈ 10 a 20 por vídeo | 07/12/2026 |
 | **Wikimedia Commons** (fotos livres) | grátis, sem chave | sem cota fixa (pede User-Agent e uso moderado) | 1 a 2 buscas por cena | 07/12/2026 |
 | Agência Brasil, Agência Senado, Agência Câmara (foto da matéria) | grátis, sem chave | citar a agência e o autor | quase nunca no futebol (só quando a agência é fonte da notícia) | 07/12/2026 |
