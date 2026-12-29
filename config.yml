@@ -12,38 +12,28 @@ groq_modelo: openai/gpt-oss-120b          # texto (triagem, checagem, roteiro, r
 groq_modelo_visao: qwen/qwen3.8-27b       # olha quadros do vídeo quando o Gemini não consegue assistir
 groq_raciocinio: medium                   # low = gasta menos cota; high = pensa mais
 
-# ---------------------------------------------------------------- edições (07/12/2026: 3 por dia)
+# ---------------------------------------------------------------- edições (27/12/2026: 2 por dia)
 # "publica": horário da edição no Instagram, Facebook, YouTube e TikTok (botão 📅 do agendamento).
 # "largada": hora em que o robô começa a montar a edição (a recepção da Cloudflare chama no minuto certo).
-# "tipo": giro (notícias do dia) · placar (resultados de ontem, da ESPN) · fechamento (jogos de hoje que já terminaram).
+# "tipo": giro (notícias do dia) · tatica (quadro tático, temas em tatica_temas.yml).
+#   Também existem, desligados desde 27/12/2026: placar (resultados de ontem) e fechamento (jogos de hoje que já terminaram).
+# "placar_de_ontem": true = o giro termina com os placares do dia anterior, rapidinho.
 # "atraso_max_min": se a rodada atrasar, até quantos minutos DEPOIS do horário da edição ela ainda sai (publica na hora).
 #   Nunca pula para o dia seguinte (bug corrigido em 07/12/2026).
 # Se mudar um horário aqui: mude o cron de reserva do .github/workflows/pautas.yml e rode de novo
 # "Instalar a recepção (Cloudflare)" (ela lê as largadas daqui).
 edicoes:
-  - nome: placar
-    tipo: placar
-    publica: "08:00"            # "Placar de ontem": todos os resultados do dia anterior (só sai se houve jogo)
-    largada: "07:20"
-    repescagens: ["07:47"]      # a Cloudflare chama de novo (11/12/2026: o GitHub travou a largada e nem rodou as reservas)
-    atraso_max_min: 120         # atrasou mais que isso (10h), não sai: o giro do meio-dia já vem
-    validade_horas: 4
-    duracao_min_seg: 10         # placar com 1 jogo só é curto, e tudo bem
-    duracao_max_seg: 90
   - nome: dia
     tipo: giro
     publica: "12:30"            # meio-dia e meia: as notícias do dia
     largada: "10:37"
     repescagens: ["11:17", "11:47"]   # se o giro já saiu, a rodada só confere e para
-  - nome: fechamento
-    tipo: fechamento
-    publica: "23:50"            # só em noite com jogo: os jogos de hoje que JÁ terminaram (os outros ficam para o placar)
-    largada: "23:20"
-    repescagens: ["23:29"]
-    atraso_max_min: 40
-    validade_horas: 3
-    duracao_min_seg: 10
-    duracao_max_seg: 90
+    placar_de_ontem: true
+  - nome: tatica
+    tipo: tatica
+    publica: "19:00"            # time em alta, time histórico e duelo, um por dia
+    largada: "16:43"
+    repescagens: ["17:23", "17:53"]
 validade_horas: 10                # giro não publicado X horas depois de criado vira notícia velha: o robô não publica (a edição pode ter a sua)
 
 # ---------------------------------------------------------------- placar (07/12/2026)
@@ -158,7 +148,7 @@ fontes_ignoradas:
 
 # ---------------------------------------------------------------- estoque de reserva (22/12/2026)
 # Notícia não se guarda. O estoque é de vídeos que não envelhecem ("Curiosidade da bola", temas em reserva_temas.yml), checados e
-# aprovados pelo editor. Se 90 min depois do horário (12h30; placar e fechamento não contam: sem jogo é normal não sair)
+# aprovados pelo editor. Se 90 min depois do horário (12h30 e 19h)
 # não saiu nem está agendado nada, sai a reserva mais antiga. Faz no máximo 1 por dia, até completar.
 reserva:
   ativo: true                     # false = sem estoque e sem conferência

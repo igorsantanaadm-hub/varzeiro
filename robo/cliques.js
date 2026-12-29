@@ -316,12 +316,13 @@ function resumoFila(pautas) {
 
 const AJUDA = ['🤖 Comandos do Robô VARzeiro',
   '/pauta <fato> — o robô checa esse fato agora e, se passar, ele entra no próximo giro (ex.: /pauta Palmeiras anuncia novo técnico)',
+  '/voto <letra> — diz qual opção ganhou a votação do último vídeo de tática (ex.: /voto B)',
   '/fila — como estão os giros (esperando, em produção, agendados)',
   '/ajuda — esta lista',
   '',
   'Para ajustar o texto de um giro com suas palavras: responda a mensagem do giro.',
   'Para trocar uma foto: responda a mensagem do VÍDEO com "cena 2: termos em inglês".',
-  'Edições (config.yml → edicoes): placar de ontem às 8h, giro às 12h30 e fechamento às 23h50 (só em noite com jogo).',
+  'Edições (config.yml → edicoes): notícias com os placares de ontem às 12h30 e tática às 19h.',
   'O editor automático monta, confere e agenda sozinho; você recebe só os avisos de erro e de decisão.'].join('\n');
 
 // ------------------------------------------------------------------ Telegram
@@ -750,6 +751,10 @@ async function principal() {
         await pacoteBuffer(pauta, pauta.agendado);
       } else if (cmd && cmd.comando === 'fila') {
         await c.telegram(resumoFila(todasPautas()));
+      } else if (cmd && cmd.comando === 'voto') {
+        const tat = require('./tatica'), v = tat.registrarVoto(cmd.resto, todasPautas());
+        if (v.registro) c.acrescentarJsonl(tat.ARQ.votos, v.registro);
+        await c.telegram(v.aviso);
       } else if (cmd && cmd.comando === 'pauta') {
         // pauta sob encomenda: chama o workflow "Pauta sob encomenda", que checa o fato agora (robo/encomenda.js)
         const pedido = require('./encomenda').limparPedido(cmd.resto);

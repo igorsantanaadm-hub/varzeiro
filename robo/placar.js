@@ -204,6 +204,46 @@ function conferirPlacares(roteiro, oficiais, ligas = []) {
   return problemas;
 }
 
+// ------------------------------------------------------------------ placares de ontem DENTRO do giro (27/12/2026, pedido do Igor)
+// Uma cena só, no fim das notícias: o cartão mostra até 7 jogos (uma página) e a voz lê os 3 primeiros; "os outros estão na tela".
+// Escrita pelo código, com os dados da ESPN: a IA não encosta. Fica em pauta.placar_ontem = { dia, fonte, jogos }.
+const NA_TELA = 7, NA_VOZ = 3;
+function cenaDeOntem(jogos, dia, ligas = [], n = 1) {
+  const { blocos } = montarBlocos(jogos, ligas, NA_TELA);
+  if (!blocos.length) return null;
+  const todos = [].concat(...blocos.map(b => b.jogos));
+  // na voz: os mais movimentados da competição mais importante primeiro; na tela, a ordem do cartão
+  const gols = j => j.gols_mandante + j.gols_visitante;
+  const lidos = [];
+  for (const b of blocos) lidos.push(...b.jogos.slice().sort((x, y) => gols(y) - gols(x)).slice(0, Math.max(0, NA_VOZ - lidos.length)));
+  const partes = blocos.map(b => Object.assign({}, b, { jogos: b.jogos.filter(j => lidos.includes(j)) })).filter(b => b.jogos.length);
+  const resto = todos.length - lidos.length;
+  return { noticia: n, editoria: 'resultados', tela: 'Placares de ontem', destaque: '', imagens: [], imagem_prompt: 'scoreboard', imagem_ia: '',
+    fala: 'E ontem teve bola rolando. ' + partes.map(b => falaDoBloco(b, ligas)).join(' ') + (resto > 1 ? ' Os outros placares estão na tela.' : resto ? ' O outro placar está na tela.' : ''),
+    placar: { competicao: blocos.length === 1 ? blocos[0].competicao : 'Placares de ontem', liga: blocos[0].liga, dia, jogos: todos.map(j => Object.assign({}, j)) } };
+}
+// Põe (ou refaz) a cena no fim do roteiro. Pode chamar de novo depois de um ajuste: nunca duplica (puro, testável).
+function porPlacares(pauta, cfg = {}) {
+  const po = pauta.placar_ontem;
+  if (!po || !(po.jogos || []).length) return pauta;
+  const k = pauta.roteiro;
+  k.cenas = (k.cenas || []).filter(x => !x.placar);
+  const maior = Math.max(0, ...k.cenas.map(x => Number(x.noticia) || 0), ...(pauta.noticias || []).map(x => Number(x.n) || 0));
+  const cena = cenaDeOntem(po.jogos, po.dia, (cfg.placar || {}).ligas || [], maior + 1);
+  if (cena) k.cenas.push(cena);
+  // o vídeo pode passar um pouco do limite do giro: a cena tem uns 15 s
+  if (Number.isFinite(cfg.duracao_max_seg)) pauta.limites = Object.assign({}, pauta.limites, { duracao_max_seg: cfg.duracao_max_seg + 20 });
+  pauta.duracao_estimada = r.estimarDuracao(k);
+  return pauta;
+}
+// Busca os jogos de ontem para o giro. ESPN fora do ar ou dia sem jogo: o giro sai sem a cena (nunca segura as notícias).
+async function ontemParaOGiro(cfg, edicao) {
+  const dia = isoDiaBR(new Date(Date.parse(edicao.publicar_em) - 86400000));
+  const res = await buscarJogos(cfg, dia);
+  if (res.falhas.length) c.log('placares de ontem: a ESPN falhou em ' + res.falhas.join(', '));
+  return res.jogos.length ? { dia, fonte: 'espn', jogos: res.jogos } : null;
+}
+
 // ------------------------------------------------------------------ internet: ESPN
 async function lerLiga(codigo, data) {
   let ultimo;
@@ -347,5 +387,5 @@ async function principal(cfg, edicao, agora = new Date()) {
 const cfgDoPlacar = (cfg, pauta) => Object.assign({}, cfg, { noticias_minimo: 1 }, pauta.limites || {});
 
 module.exports = { ESPN, urlPlacar, isoDiaBR, diaAlvo, datasConsulta, nomeTime, lerJogos, jogosDoDia, montarBlocos, extenso, nomeFalado, artigo,
-  placarFalado, falaDoBloco, falaGancho, jogoDestaque, montarRoteiro, noticiasDoPlacar, conferirPlacares, confirmarPelasManchetes,
+  placarFalado, falaDoBloco, falaGancho, jogoDestaque, montarRoteiro, noticiasDoPlacar, conferirPlacares, confirmarPelasManchetes, cenaDeOntem, porPlacares, ontemParaOGiro,
   buscarJogos, placarDasNoticias, principal, cfgDoPlacar };

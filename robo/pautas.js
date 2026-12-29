@@ -328,6 +328,7 @@ async function revisar(cfg, roteiro, noticias) {
 // Ajuste pedido pelo Telegram (novo gancho, mais curto, instrução livre): reescreve e reconfere.
 // Os fatos e as fontes nunca mudam: só o texto.
 async function refazerRoteiro(cfg, pauta, instrucao) {
+  if (pauta.categoria === 'tatica') throw new Error('o vídeo de tática não aceita ajuste de texto pelo Telegram (cada fala acompanha um desenho). Descarte, se não gostou.');
   cfg = r.cfgDoFormato(cfg, pauta);   // vídeo do estoque: 1 tema, duração própria
   const todas = (pauta.noticias || []).concat(pauta.noticias_fora || []);   // pode trazer de volta uma que ficou de fora
   const novo = await escrever(cfg, todas, pauta.edicao,
@@ -340,6 +341,7 @@ async function refazerRoteiro(cfg, pauta, instrucao) {
   pauta.versao = (pauta.versao || 1) + 1;
   pauta.duracao_estimada = r.estimarDuracao(novo);
   pauta.alertas = r.travas(novo, pauta.noticias, cfg).concat(await revisar(cfg, novo, pauta.noticias));
+  if (pauta.placar_ontem) require('./placar').porPlacares(pauta, cfg);   // o roteiro novo não traz os placares: o código põe de volta
   (pauta.historico = pauta.historico || []).push({ ts: new Date().toISOString(), acao: 'ajuste: ' + instrucao.slice(0, 120) });
   return pauta;
 }
@@ -414,7 +416,7 @@ async function entregar(cfg, pauta, decisao, modoRev) {
   if (!res.salvar) throw new Error('o revisor aprovou, mas a pauta não aceitou: ' + res.aviso);
   pauta.historico.push({ ts: new Date().toISOString(), acao: 'aprovada pelo agente revisor' });
   c.salvarJson(path.join(c.ARQ.pautas, pauta.id + '.json'), pauta);
-  for (const reg of res.registros || []) if (pauta.categoria !== 'placar' || reg.arquivo !== 'temas') c.acrescentarJsonl(c.ARQ[reg.arquivo], reg.dados);
+  for (const reg of res.registros || []) if ((pauta.categoria !== 'placar' && pauta.categoria !== 'tatica') || reg.arquivo !== 'temas') c.acrescentarJsonl(c.ARQ[reg.arquivo], reg.dados);
   // a produção espera esta rodada salvar no repositório (mesmo grupo "giro-dados") e então começa
   if (!(await c.dispararWorkflow('producao.yml', {})))
     await c.avisarErro('revisor — chamar a produção', 'a pauta ' + pauta.id + ' foi aprovada, mas não consegui começar a produção. ' +
@@ -446,8 +448,9 @@ async function principal() {
   }
   c.log('edição ' + edicao.nome + ' (' + edicao.tipo + ') de ' + ag.diaHoraBR(edicao.publicar_em));
   if (edicao.tipo !== 'giro') {
-    try { await require('./placar').principal(cfg, edicao, agora); }
-    catch (e) { await c.avisarErro('placar — ' + edicao.nome, e); process.exitCode = 1; }
+    const modulo = edicao.tipo === 'tatica' ? 'tatica' : 'placar';
+    try { await require('./' + modulo).principal(cfg, edicao, agora); }
+    catch (e) { await c.avisarErro(modulo + ' — ' + edicao.nome, e); process.exitCode = 1; }
     return;
   }
   let passo = 'encomendas';
@@ -583,6 +586,15 @@ async function principal() {
       await c.telegram('🗑 ' + id + ' — ' + rv.textoDecisao(decisao, modoRev) + '\n' +
         (buscou ? '🔁 Buscando outro giro para a edição da ' + edicao.nome + ' agora.' : '🔁 O robô busca outro giro na próxima repescagem.'));
       return;
+    }
+
+    // 6c. placares de ontem no fim do giro (27/12/2026; config.yml → edicoes → placar_de_ontem). Escritos pelo código, depois do editor.
+    if ((ag.edicoes(cfg).find(e => e.nome === edicao.nome) || {}).placar_de_ontem) {
+      passo = 'placares de ontem';
+      const pl = require('./placar');
+      try { pauta.placar_ontem = await pl.ontemParaOGiro(cfg, edicao); pl.porPlacares(pauta, cfg); }
+      catch (e) { c.log('placares de ontem ficaram de fora: ' + e.message); }
+      c.salvarJson(path.join(c.ARQ.pautas, id + '.json'), pauta);
     }
 
     // 7 e 8. Telegram e, aprovada pelo revisor, o mesmo caminho do ✅ Aprovar (já chama a produção do vídeo)

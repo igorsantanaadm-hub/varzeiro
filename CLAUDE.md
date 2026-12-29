@@ -1,10 +1,10 @@
 # CLAUDE.md — Robô VARzeiro
 
 ## O que é este repositório
-Robô que produz **3 edições por dia** para o canal **VARzeiro** (07/12/2026): **8h "Placar de ontem"** (todos os resultados do
-dia anterior, só se houve jogo), **12h30 "Giro da bola"** (vídeo vertical de 30 a 75 s com 3 a 5 notícias, na ordem de impacto,
-narrado por IA, com imagens ilustrativas) e **23h50 "Fechamento da noite"** (só em noite com jogo: os jogos do dia já encerrados).
-As edições de placar usam a **API pública da ESPN** (grátis, sem chave, não oficial) e cartões de placar só com texto (sem escudo).
+Robô que produz **2 posts por dia** para o canal **VARzeiro** (27/12/2026): **12h30 "Giro da bola"** (vídeo vertical de 30 a 75 s
+com 3 a 5 notícias, na ordem de impacto, narrado por IA, e no fim os placares de ontem, rapidinho) e **19h tática** em pixel art
+(`robo/tatica.js`: time em alta, time histórico e duelo, um por dia). As edições "Placar de ontem" (8h) e "Fechamento da noite" (23h50)
+saíram da grade; o código delas continua (`robo/placar.js`). Placares e escalações: **API pública da ESPN** (grátis, sem chave, não oficial).
 Criado em 02/12/2026 a partir do motor do **Giro 60** (mesmo código, outra linha editorial).
 **Resumo da semana** (fase 2, 15/12/2026): todo domingo às 9h07, um vídeo LONGO e DEITADO (16:9, 4 a 9 min) para o YouTube
 com as notícias que foram ao ar nos giros da semana e os placares da semana (`robo/semana.js`, `robo/horizontal.js`,
@@ -51,6 +51,8 @@ Igor: pouca experiência com programação, constrói com IA. Portanto:
 - **Nunca imputar crime sem condenação**: "investigado", "suspeito", "acusado de".
 - Cada notícia: fato central (placar, autor do gol, contratação) confirmado por **2 veículos independentes** ou **1 fonte
   oficial** (cbf.com.br, conmebol.com, site do clube…). Agência republicada conta como 1 veículo (`regras.js → aplicarRegras`).
+- **Exceção: post de tática** (27/12/2026, decisão do Igor): nomes reais e cores de uniforme reais, em bonecos de pixel art. Nunca escudo, marca ou
+  patrocinador, nem placar, nota ou quem venceria.
 - **Imagens sem escudo, uniforme ou cores de clube real, sem logotipo, troféu oficial nem rosto de jogador**; nada de trecho
   de jogo (direitos de transmissão). Imagem de IA marcada "Imagem gerada por IA" e com rótulo de IA ligado nas redes.
   Fontes de imagem na ordem de `ordem_imagens` (fotos livres do Openverse/Wikimedia só com as licenças de `licencas_imagem`,
@@ -61,7 +63,7 @@ Igor: pouca experiência com programação, constrói com IA. Portanto:
 - Legenda da rede sempre com os veículos de cada notícia e o aviso de IA (montada por código em `legendaRede`).
 
 ## Arquitetura
-- **GitHub Actions** faz tudo: `pautas.yml` (largadas 7h20, 10h37 e 23h20 + repescagens), `cliques.yml`, `producao.yml`, `rotina.yml` (só o token da Meta),
+- **GitHub Actions** faz tudo: `pautas.yml` (largadas 10h37 e 16h43 + repescagens), `cliques.yml`, `producao.yml`, `rotina.yml` (só o token da Meta),
   `recepcao.yml`, e os testes manuais (`teste.yml`, `meta.yml`, `buffer.yml`, `amostra_voz.yml`).
 - **Telegram** é a interface; a **recepção na Cloudflare** (`cloudflare/`) acorda o robô na hora do clique e do agendamento.
 - **Estado em arquivos no repo**, gravados pelo workflow: `pautas/<id>.json` (um giro), `dados/temas.jsonl`
@@ -69,11 +71,18 @@ Igor: pouca experiência com programação, constrói com IA. Portanto:
 - **MP4 nunca no repo**: artefato do Actions (7 dias) + cópia no Telegram.
 - Node 22, `js-yaml` e `playwright-core` (Chrome do servidor). FFmpeg e Kokoro só na produção.
 
-## Fluxo das edições de placar (`robo/placar.js`)
+## Fluxo das edições de placar (`robo/placar.js`, fora da grade desde 27/12/2026)
 ESPN (`scoreboard?dates=AAAAMMDD&lang=pt&region=br`, 3 dias por causa do fuso) → só jogos encerrados do dia → um bloco por competição
 (ordem de `config.yml → placar.ligas`) → roteiro escrito pelo CÓDIGO (placar por extenso) → editor (`revisarPlacar`: confere cada placar
 contra a ESPN; errado é remontado, depois cortado) → produção com cartões de placar (`visual.js → htmlPlacar`) → agenda.
 ESPN fora do ar: placar pelas manchetes (2 veículos por resultado), com aviso "pode estar incompleto" e alerta ⚠️.
+
+## Fluxo do post de tática (`robo/tatica.js`, temas em `tatica_temas.yml`)
+Tipos em rodízio → tema (o mais votado: `/voto B` no Telegram; senão, o 1º ainda não usado) → escalação, formação, camisas e tabela da ESPN (ou escalação
+escrita no arquivo) → Tavily + Gemini listam afirmações táticas → `aplicarRegras` (a mesma regra das notícias) → só fato CONFIRMADO vira cena, ligado a um
+movimento pronto (`confronto/movimentos.js`; duelos em `respostas.js`) → a IA escreve as falas (pt e en) → código e 2ª leitura conferem; cena ruim sai →
+menos de 2 jogadas: troca o tema (até 3 por tipo) → `confronto/render.js` → revisor assiste → 19h. Fato de time histórico fica em `dados/tatica_fatos.json`.
+Teste sem publicar: Actions → "Teste do Telegram" → escolher o tipo.
 
 ## Fluxo de um giro
 `pautas.js`: RSS (rodízio entre feeds) → filtro de não-notícia e assunto repetido → triagem pela IA (nota, assunto,
@@ -83,7 +92,7 @@ Com `revisor: desligado`, os botões do Telegram (`cliques.js`) voltam a esperar
 
 ## Estoque de reserva (22/12/2026: `robo/reserva.js`, `robo/atemporal.js`, `reserva_temas.yml`, `reserva.yml`)
 Uma vez por dia, se há menos de 3 guardados, faz um vídeo que não envelhece ("Curiosidade da bola", 1 tema em 4 partes), com a mesma checagem,
-editor e produção do giro. Fica guardado (`reserva: true`) e só sai se, 90 min depois do horário (12h30; placar e fechamento não contam), nada saiu nem está agendado.
+editor e produção do giro. Fica guardado (`reserva: true`) e só sai se, 90 min depois do horário (12h30 e 19h), nada saiu nem está agendado.
 
 ## Fluxo do resumo da semana (`robo/semana.js`)
 Giros com status `video_aprovado` dos últimos 7 dias → uma notícia por cena, sem repetir assunto (fica a mais nova) → a IA

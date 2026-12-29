@@ -144,7 +144,7 @@ function decidirVideo(pauta, res, cfg, agora = new Date(), visao = null) {
   if (!motivos.length) return { acao: 'aprovar', motivos: [], avisos };
   if (modo(cfg) !== 'sozinho') return { acao: 'chamar', motivos };
   const refeitos = (pauta.revisor_video && pauta.revisor_video.refeitos) || 0;
-  if (pauta.categoria === 'placar') {
+  if (pauta.categoria === 'placar' || pauta.categoria === 'tatica') {   // tática: o desenho também é do código, não há imagem para trocar
     // placar: o cartão é texto feito dos dados da ESPN (já conferidos). Refaz 1 vez se algo saiu errado na tela/som; depois vai.
     if (refeitos === 0) return { acao: 'refazer', motivos, trocas: [] };
     const quebrado = ((res.checagem && res.checagem.problemas) || []).filter(m => /sem áudio|sem imagem|tamanho/i.test(m));
@@ -225,7 +225,7 @@ async function assistirVideo(cfg, pauta, mp4, segs) {
   let arquivo = null;
   try {
     arquivo = await s.enviarArquivo(mp4, 'video/mp4', pauta.id + '.mp4');
-    const v = await s.gemini(cfg, P.REVISOR_VIDEO, pedido, schema, 0, 'Revisor do vídeo', [arquivo]);
+    const v = await s.gemini(cfg, P.REVISOR_VIDEO + (pauta.categoria === 'tatica' ? P.TATICA_VIDEO : ''), pedido, schema, 0, 'Revisor do vídeo', [arquivo]);
     const total = (k.cenas || []).length;
     return { problemas: (v.problemas || []).map(p => 'no vídeo: ' + comoCena(String(p).slice(0, 200))), avisos: [],
       trocas: (v.trocar_imagem || []).filter(x => x.noticia >= 1 && x.noticia <= total && String(x.termos || '').trim())
@@ -265,7 +265,7 @@ async function olharQuadros(cfg, pauta, mp4, segs) {
     });
     const pedido = 'FATOS CHECADOS:\n' + blocoNoticias([noticia]) + '\n\nNARRAÇÃO DESTA PARTE: "' + cena.fala + '"\nTEXTO DA TELA: "' + cena.tela + '"' +
       (cena.destaque ? '\nDESTAQUE: "' + cena.destaque + '"' : '') + '\n\nAs 3 imagens são quadros desta parte do vídeo, em ordem.';
-    const v = await s.groq(cfg, P.REVISOR_QUADROS, require('./estilos').avisoAoRevisor(pauta.estilo) + '\n' + pedido, schema, 'Revisor (quadros da notícia ' + (i + 1) + ')', quadros);
+    const v = await s.groq(cfg, P.REVISOR_QUADROS + (pauta.categoria === 'tatica' ? P.TATICA_VIDEO : ''), require('./estilos').avisoAoRevisor(pauta.estilo) + '\n' + pedido, schema, 'Revisor (quadros da notícia ' + (i + 1) + ')', quadros);
     olhadas++;
     for (const p of v.problemas || []) problemas.push('no vídeo (cena ' + (i + 1) + '): ' + String(p).slice(0, 200));
     if (v.imagem_combina === false) trocas.push({ cena: i + 1, termos: String(v.termos || cena.imagem_prompt || '').trim().slice(0, 120) });

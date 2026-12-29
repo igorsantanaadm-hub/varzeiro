@@ -18,10 +18,10 @@ const prontas = (pautas, agora = new Date()) => pautas.filter(p => p.reserva && 
 const noEstoque = (pautas, agora = new Date()) => pautas.filter(p => p.reserva && p.status !== 'descartada' && !noAr(p) && viva(p, agora)).length;
 const faltaReserva = (cfg, pautas, agora = new Date()) => { const r = cfgReserva(cfg); return !!r.ativo && noEstoque(pautas, agora) < r.minimo; };
 
-// os horários dos giros de um dia (Brasília), em ISO. Placar e fechamento não contam: em dia sem jogo é normal não sair nada.
+// os horários dos giros e da tática de um dia (Brasília), em ISO. Placar e fechamento não contam: em dia sem jogo é normal não sair nada.
 function horarios(cfg, agora = new Date()) {
   const p = c.partesBR(new Date(agora));
-  const textos = ag.edicoes(cfg).filter(e => !e.tipo || e.tipo === 'giro').map(e => e.texto);
+  const textos = ag.edicoes(cfg).filter(e => !e.tipo || ['giro', 'tatica'].includes(e.tipo)).map(e => e.texto);
   return [...new Set(textos)].map(t => { const [hh, mm] = t.split(':').map(Number); return new Date(Date.UTC(p.ano, p.mes - 1, p.dia, hh + 3, mm || 0)).toISOString(); }).sort();
 }
 // Horário coberto = algo já foi ao ar perto dele, está agendado perto dele, ou a pauta dele está no ar/agendada.

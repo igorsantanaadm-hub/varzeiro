@@ -3,6 +3,12 @@ name: Teste do Telegram
 # Só roda quando você clica em "Run workflow" (aba Actions).
 on:
   workflow_dispatch:
+    inputs:
+      tatica:
+        description: 'Fazer um vídeo de tática de TESTE (manda no Telegram, não publica nada)'
+        type: choice
+        options: ['não', em_alta, historico, duelo]
+        default: 'não'
 
 permissions:
   contents: read
@@ -10,7 +16,7 @@ permissions:
 jobs:
   ola:
     runs-on: ubuntu-latest
-    timeout-minutes: 5
+    timeout-minutes: 40
     steps:
       - name: Baixar o código
         uses: actions/checkout@v4
@@ -36,7 +42,45 @@ jobs:
         run: node robo/teste.js
 
       - name: Mandar "olá" no Telegram
+        if: inputs.tatica == 'não' || inputs.tatica == ''
         env:
           TELEGRAM_TOKEN: ${{ secrets.TELEGRAM_TOKEN }}
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
         run: node robo/ola.js
+
+      # 🧠 27/12/2026: vídeo de tática de ponta a ponta (pesquisa, checagem, roteiro, voz, desenho e revisor), sem gravar pauta nem publicar
+      - name: Preparar o Python
+        if: inputs.tatica && inputs.tatica != 'não'
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Guardar o modelo de voz entre as execuções
+        if: inputs.tatica && inputs.tatica != 'não'
+        uses: actions/cache@v4
+        with:
+          path: .kokoro
+          key: kokoro-v1.0-fp32
+      - name: Instalar o FFmpeg e a voz de reserva
+        if: inputs.tatica && inputs.tatica != 'não'
+        run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg && pip install --quiet kokoro-onnx soundfile
+      - name: Fazer o vídeo de tática de teste
+        if: inputs.tatica && inputs.tatica != 'não'
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
+          TAVILY_API_KEY: ${{ secrets.TAVILY_API_KEY }}
+          TELEGRAM_TOKEN: ${{ secrets.TELEGRAM_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          TIPO: ${{ inputs.tatica }}
+        run: node robo/tatica.js --teste "$TIPO"
+      - name: Guardar o resultado do teste
+        if: always() && inputs.tatica && inputs.tatica != 'não'
+        uses: actions/upload-artifact@v4
+        with:
+          name: tatica-${{ inputs.tatica }}
+          path: |
+            saida/tatica/*.mp4
+            saida/tatica/*.json
+            saida/tatica/q*.jpg
+          retention-days: 7
+          if-no-files-found: ignore
