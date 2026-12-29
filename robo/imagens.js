@@ -96,8 +96,8 @@ async function gerarImagem(prompt, destino, { seed, passos } = {}) {
 // a descrição pedida: em 7 de 10 vídeos o revisor mandou refazer por imagem errada vinda do banco (Copacabana para
 // Amazônia, castelo para Pix, Capitólio dos EUA para o Ministério da Fazenda). Reprovou: o robô tenta a próxima.
 // Cota: cada conferência é 1 pedido ao Gemini com 1 tentativa só; falhou (cota, 503), o resto do vídeo vai direto para
-// o Groq. Se nem o Groq responder, segue sem conferência no resto do vídeo (melhor do que travar).
-// Teto por vídeo: config conferencias_max (depois disso, segue sem conferir).
+// o Groq. Se nem o Groq responder, ou no teto do vídeo (config conferencias_max), imagem sem conferir NÃO entra: a cena
+// usa o acervo aprovado por tema ou vira cartão de texto (28/12/2026).
 const CONFERENCIA = { desligada: false, semGemini: false, feitas: 0 };
 const SCHEMA_CONFERE = { type: 'OBJECT', properties: {
   aprovada: { type: 'BOOLEAN' },
@@ -122,6 +122,8 @@ function pedidoConferencia(contexto) {
   return ['TIPO: ' + (TIPOS[x.tipo] || TIPOS.foto),
     n.manchete || n.fato ? 'NOTÍCIA: ' + [n.manchete, n.fato].filter(Boolean).join(' — ') : '',
     n.editoria ? 'EDITORIA: ' + n.editoria : '',
+    n.mostra ? 'O QUE A CENA PRECISA MOSTRAR: ' + n.mostra : '',
+    n.evita ? 'NÃO PODE APARECER: ' + n.evita : '',
     x.descricao ? (x.tipo === 'ia' ? 'DESCRIÇÃO PEDIDA: ' : 'BUSCA USADA: ') + x.descricao : '',
     x.credito ? 'CRÉDITO: ' + x.credito : ''].filter(Boolean).join('\n');
 }
@@ -148,7 +150,7 @@ async function conferirImagem(arquivo, contexto, cfg) {
 
 // Confere uma imagem candidata (de banco ou de IA). Devolve { aprovada, problemas, conferida }.
 // conferida = false quando a conferência está desligada, fora do ar ou no teto do vídeo. Quem chama decide: foto de banco
-// sem conferir não entra (producao.imagemDaCena); a de IA, que segue o nosso pedido, entra.
+// sem conferir não entra (producao.imagemDaCena); desde 28/12/2026 a de IA também não.
 async function conferirCandidata(arquivo, contexto, { cfg, conferir = conferirImagem } = {}) {
   cfg = cfg || c.lerConfig();
   if (cfg.conferir_imagens === false || CONFERENCIA.desligada) return { aprovada: true, problemas: [], conferida: false };
