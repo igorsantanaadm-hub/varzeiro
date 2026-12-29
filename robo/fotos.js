@@ -341,5 +341,5 @@ async function buscarFoto(termo, destino, evitar = new Set(), editoria) {
   return null;
 }
 
-module.exports = { momentosDosQuadros, quadrosDoVideo, buscarImagem, buscarFoto, fotoServe, termosDeBusca, escolherArquivoDeVideo, reservaDaEditoria, licencaLivre, licencasAceitas, tipoLicenca, nomeLicenca,
+module.exports = { baixar, momentosDosQuadros, quadrosDoVideo, buscarImagem, buscarFoto, fotoServe, termosDeBusca, escolherArquivoDeVideo, reservaDaEditoria, licencaLivre, licencasAceitas, tipoLicenca, nomeLicenca,
   creditoComLicenca, fotoDaMateria, agenciaDe, bancoDisponivel, BANCOS, AGENCIAS, USO };

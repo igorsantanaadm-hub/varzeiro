@@ -298,6 +298,9 @@ function trocarImagem(pauta, texto) {
   const cenas = pauta.roteiro.cenas || [];
   const i = m[2] ? Number(m[2]) - 1 : 0;
   if (!(i >= 0 && i < cenas.length)) return 'O giro tem ' + cenas.length + ' cenas; não achei a cena ' + m[2] + '.';
+  // a imagem que estava ali foi recusada: não volta em vídeo nenhum (28/12/2026, robo/temas.js)
+  const tiradas = ((((pauta.video || {}).imagens || [])[i]) || []).map(f => f && f.id).filter(id => id && !/^ia:/.test(id));
+  if (tiradas.length) pauta.imagens_recusadas = [...new Set((pauta.imagens_recusadas || []).concat(tiradas))];
   cenas[i].imagem_prompt = desc;
   cenas[i].imagens = [desc];   // a lista de fotos da cena passa a ser só esta
   cenas[i].imagem_ia = desc;   // e a imagem gerada por IA segue a mesma descrição

@@ -254,6 +254,12 @@
 - Nas manchetes reais, barrou "Rodrigo Caetano é procurado por gigante" e "Vasco fica perto de reforço". +1 teste.
 - A reserva do YouTube que eu tinha feito no mesmo PR saiu: o main já sobe pela API primeiro, com o Buffer de reserva (PR #31/#33).
 
+## 28/12/2026 — [motor] evitar imagem fora do assunto
+- Pedido do Igor. Imagem de IA também só entra conferida.
+- Novo robo/temas.js + assets/temas.json: acervo aprovado a olho por tema, achado pelas palavras da notícia. Vale com a conferência fora do ar.
+- Imagem usada descansa 5 dias (config descanso_imagens_dias) e a recusada numa pauta (editor ou "cena N: ...") não volta em nenhuma; as do acervo saem com 2 recusas.
+- O roteiro agora diz imagem_mostra e imagem_evita, e a conferência reprova pelo que não pode aparecer. Falta ver com o Gemini de verdade.
+
 ## 28/12/2026 — [motor] trilhas próprias
 - Pedido do Igor. Só havia 2 trilhas, iguais nos robôs. O compositor do Giro 60 (robo/compor.js) gerou mais 10 só deste canal, na paleta esporte, sem direito de terceiros e sem custo.
 - O sorteio evita as últimas 5. Para gerar mais: aumentar trilhas.quantas no config.yml e rodar node robo/compor.js.
