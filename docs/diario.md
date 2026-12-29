@@ -284,6 +284,11 @@
 - Pedido do Igor. Abertura: a imagem chega com impulso e a 2ª entra a 1,5 s (config abertura_corte_seg); se a 1ª notícia é cartão, a abertura mostra a foto e o cartão vem depois. O título da abertura tem que dar para entender sem som.
 - Cartões ganham atrás uma foto do acervo aprovado por tema, escurecida (config cartao_com_fundo). Vídeo que o editor mandou refazer sai com o cartão liso.
 - Edições de placar: o título da abertura é o resultado do jogo de destaque, não "Fechamento da noite".
+## 28/12/2026 — [motor] voz sem áudio e quadro preto (conserto de 25/12 trazido para a versão de hoje)
+- O Gemini às vezes responde "ok" sem áudio, e o vídeo saía com a voz de reserva à toa: `voz.js` pede mais 1 vez antes. Vale para todo vídeo.
+- Vídeo longo em tela cheia (hoje desligado): fotos de ensaio antes da primeira, para não abrir com 1 quadro preto.
+- Resumo da semana: `semana.semPromessaVazia` troca abertura, capa, título e descrição que citem notícia que ficou de fora (o VARzeiro prometeu Neymar).
+- Falta ver no Actions: o quadro preto só aparece lá.
 ## 29/12/2026 — Redator final: a última leitura do texto antes da voz **[motor]**
 - Pedido do Igor: um passo de redator/editor final em todos os canais, para prevenir erro. O editor apontava o defeito, mas quem consertava era a reescrita do roteiro inteiro; se o defeito voltava, saía com "ficou assim". Foi ao ar, no E Você?, "Agora e com voce", sem nenhum acento.
 - `robo/redator.js` (igual nos 5 canais): 1) limpeza pelo código (acento que falta, palavra dobrada, pontuação), que roda também logo antes de gravar a voz (pega placar, história e ajuste à mão); 2) 1 pedido à IA por pauta, que devolve só o trecho errado e o certo. O código recusa correção que mexa em número, nome, negação ou "segundo/investigado", e desfaz a que cria alerta.
