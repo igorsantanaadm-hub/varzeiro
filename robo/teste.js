@@ -688,6 +688,24 @@ t('voz: separa frases, corta a legenda em lugar natural e reparte a duração', 
   assert.deepStrictEqual(vz.escolherCortes(sil, 12, [20, 60, 20]), [2.3, 10]);
 });
 
+t('voz: o corte entre as falas cai na pausa de verdade, não na pausinha da vírgula [motor]', () => {
+  const corta = require('./voz').escolherCortes;
+  const sil = [[3.3, 5.36], [5.6, 5.75], [6.72, 7.06], [9.44, 11.49], [12.43, 13.63], [15.65, 17.87]].map(([inicio, fim]) => ({ inicio, fim }));
+  assert.deepStrictEqual(corta(sil, 21.7, [64, 63, 65, 76]), [4.33, 10.465, 16.76]);
+  assert.deepStrictEqual(corta([{ inicio: 31, fim: 31.2 }, { inicio: 35.8, fim: 36.6 }], 58, [50, 50]), [31.1], 'não salta para uma pausa longe');
+});
+
+t('legenda: cada palavra acende na hora em que é dita [motor]', () => {
+  const { acertar } = require('./palavras');
+  const h = [['Não', 0.2, 0.4], ['importa,', 0.4, 1], ['Marcos!', 1.6, 2]].map(([p, ini, fim]) => ({ p, ini, fim }));
+  const s = acertar([{ legenda: 'Não importa,', duracao: 1 }, { legenda: 'Marcos!', duracao: 1.5 }], h, 2.5);
+  assert.deepStrictEqual(s.map(x => Number(x.duracao.toFixed(3))), [1.6, 0.9], 'a 2ª legenda entra com a palavra dela');
+  assert.deepStrictEqual(s[0].palavras, [{ p: 'Não', inicio: 0.2, fim: 0.4 }, { p: 'importa,', inicio: 0.4, fim: 1.6 }]);
+  const k = acertar([0, 1, 2].map(ativa => ({ legenda: 'Não importa, Marcos!', ativa, duracao: 1 })), h, 2.5);
+  assert.deepStrictEqual(k.map(x => Number(x.duracao.toFixed(3))), [0.4, 1.2, 0.9], 'karaokê: um trecho por palavra');
+  assert.strictEqual(acertar([{ legenda: 'outro texto bem maior', duracao: 1 }], h, 2.5)[0].duracao, 1, 'texto que não bate: não mexe');
+});
+
 t('visual: tela mostra manchete, editoria, progresso, foto com crédito; texto perigoso é neutralizado', () => {
   const h = v.htmlTela('cena', { tela: 'Inflação de *outubro*: 0,4%', legenda: 'segundo o IBGE', imagem: '/tmp/f.jpg', credito: 'Pexels / Ana',
     editoria: 'economia', indice: 2, total: 5, rotulo: 'ter., 24/11 · manhã' });
