@@ -2395,3 +2395,4 @@ async function testeYoutubeDireto() {
   } finally { c.acrescentarJsonl = antesJ; }
   n++; console.log('✅ YouTube direto: API primeiro, uma vez só; API recusou → Buffer; Buffer recusou → pacote à mão');
 }
+require('./teste-retencao');   // retenção no YouTube (28/12/2026)

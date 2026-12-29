@@ -253,3 +253,8 @@
 - `regras.js → ehSondagem` barra antes da IA "procurado por", "sonda", "interesse", "pode ser", "cogitado", "na mira", "perto de"; fica se a manchete já traz o fato (acerta, anuncia, oficializa, fecha com…). Proposta recebida e negociação oficial continuam. Triagem (nota 0) e encomenda também.
 - Nas manchetes reais, barrou "Rodrigo Caetano é procurado por gigante" e "Vasco fica perto de reforço". +1 teste.
 - A reserva do YouTube que eu tinha feito no mesmo PR saiu: o main já sobe pela API primeiro, com o Buffer de reserva (PR #31/#33).
+
+## 28/12/2026 — [motor] retenção no YouTube
+- Pedido do Igor: saber quanta gente fica nos 3 primeiros segundos, na metade e no fim de cada vídeo do YouTube (API oficial YouTube Analytics, grátis, só leitura). Roda com as métricas de todo dia e grava dados/retencao.jsonl.
+- Falta o Igor ligar a API no Google Cloud e autorizar o canal de novo (docs/youtube-automatico.md → "Medir a retenção"). Até lá só pula; o envio dos vídeos não muda.
+- Relatório das melhores e piores aberturas: node robo/retencao.js relatorio. Ainda não testado com o YouTube de verdade.
