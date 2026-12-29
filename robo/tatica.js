@@ -176,7 +176,7 @@ function jogadasDosFatos(time, afirmacoes) {
 const esquema = props => ({ type: 'OBJECT', properties: props, required: Object.keys(props) });
 const TXT = { type: 'STRING' }, lista = items => ({ type: 'ARRAY', items });
 // loja, enciclopédia aberta ou escrita por IA, rede social e jogo de videogame não são matéria
-const NAO_VALE = /lazada|shopee|amazon|aliexpress|mercadoli|ebay|grokipedia|wikipedia|fandom|reddit|quora|pinterest|facebook|instagram|tiktok|youtube|fmscout|sofifa|futbin|(^|\.)ea\.com/i;
+const NAO_VALE = /lazada|shopee|amazon|aliexpress|mercadoli|ebay|grokipedia|wikipedia|fandom|reddit|quora|pinterest|facebook|instagram|tiktok|youtube|fmscout|footballmanager|rotowire|sofifa|futbin|(^|\.)ea\.com/i;
 async function buscarFatos(cfg, alvo, time, emAlta, agora = new Date()) {
   // análise tática boa sai pouco em português: aqui vale matéria em qualquer língua (a regra dos 2 veículos é a mesma)
   const conf = Object.assign({}, cfg, { atemporal: true, qualquer_idioma: true, max_texto: 9000 }), extras = (cfg.veiculos_extras || []).concat(lerTemas().veiculos || []);
@@ -406,7 +406,7 @@ async function produzir(pauta, pasta, cfg = c.lerConfig()) {
   c.log('2/2 desenho e montagem');
   const v = await renderizar({ nome: 'tatica', blocos: x.blocos, times: x.times, idiomas: ['pt'], pasta, audios: { pt: narr.audios }, trocas: trocasDaLegenda(x.times) });
   const segs = v.blocos.map((b, i) => ({ tipo: i === 0 ? 'gancho' : i === v.blocos.length - 1 ? 'fechamento' : 'cena', cena: i - 1, duracao: b.ate - b.de }));
-  return { mp4: v.mp4, checagem: video.conferir(v.mp4, Object.assign({}, cfg, LIMITES)), voz: narr.motor, trilha: { titulo: 'trilha própria' }, animado: true, segs, semFoto: 0, cartoes: 0, prompts: [], imagensPorCena: [], creditos: [] };
+  return { mp4: v.mp4, checagem: video.conferir(v.mp4, Object.assign({}, cfg, LIMITES)), voz: narr.motor, trilha: { titulo: 'trilha própria' }, animado: true, segs, semFoto: 0, cartoes: 0, prompts: [], imagens: [], imagensPorCena: [], creditos: [] };
 }
 // na fala, por extenso; na legenda, do jeito que se lê: "Brasil 82", "4-3-3" (puro, testável)
 function trocasDaLegenda(times) {

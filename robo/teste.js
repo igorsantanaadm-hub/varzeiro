@@ -1480,6 +1480,13 @@ t('placar: config — ligas com código e nome, edições com tipo e largada', (
     assert.strictEqual(tt.uniformeDoClube({ displayName: 'Arsenal' }).camisa, '#DB0007');
     assert.strictEqual(tt.uniformeDoClube({ displayName: 'Clube Qualquer' }), null);
   });
+  t('tática: a produção recebe todas as listas que usa (29/12: faltou "imagens" e a estreia travou depois do vídeo pronto)', () => {
+    const fs = require('fs'), path = require('path'), ler = f => fs.readFileSync(path.join(__dirname, f), 'utf8');
+    const corpo = ler('producao.js').split('async function principal()')[1];
+    const usa = [...new Set([...corpo.matchAll(/\bres\.(\w+)/g)].map(m => m[1]))].filter(x => !['add', 'falhaAnimacao', 'cotaIA'].includes(x));   // estes a produção já aceita vazios
+    const volta = ler('tatica.js').split('async function produzir(')[1].match(/return \{ mp4:.*\};/)[0];
+    for (const x of usa) assert.match(volta, new RegExp('\\b' + (x === 'mp' ? 'mp4' : x) + '[:,]'), 'faltou "' + x + '"');
+  });
   t('tática: a legenda mostra algarismo (time e formação) e a falta de acento é apontada', () => {
     const leg = (times, x) => tt.trocasDaLegenda(times).reduce((v, [de, para]) => v.replaceAll(de, para), x);
     assert.strictEqual(leg([santos, holanda], 'Santos de sessenta e dois e Holanda de setenta e quatro, no quatro três três.'), 'Santos de 62 e Holanda de 74, no 4-3-3.');
