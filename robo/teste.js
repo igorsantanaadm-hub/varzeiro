@@ -284,11 +284,12 @@ t('sites: redes sociais não contam; .gov.br e .leg.br são oficiais; subdomíni
 });
 
 t('checagem: 2 veículos independentes confirmam; 1 veículo só rebaixa e derruba o fato central', () => {
-  const fontes = [fonte(1, 'g1.globo.com', 'A', 'texto um'), fonte(2, 'oglobo.globo.com', 'B', 'texto dois'), fonte(3, 'folha.uol.com.br', 'C', 'texto três')];
+  // 28/12/2026: R7 (fora da lista de fontes únicas confiáveis) em 2 sites do mesmo grupo ainda é 1 veículo só
+  const fontes = [fonte(1, 'r7.com', 'A', 'texto um'), fonte(2, 'noticias.r7.com', 'B', 'texto dois'), fonte(3, 'folha.uol.com.br', 'C', 'texto três'), fonte(4, 'g1.globo.com', 'D', 'texto quatro')];
   const so1 = r.aplicarRegras({ veredito: 'PASSA', afirmacoes: [{ texto: 'x', status: 'CONFIRMADO', fontes: [1, 2] }] }, fontes);
   assert.strictEqual(so1.afirmacoes[0].status, 'FONTE ÚNICA');
   assert.strictEqual(so1.veredito, 'NÃO PUBLICAR');
-  const dois = r.aplicarRegras({ veredito: 'PASSA', afirmacoes: [{ texto: 'x', status: 'CONFIRMADO', fontes: [1, 3] }] }, fontes);
+  const dois = r.aplicarRegras({ veredito: 'PASSA', afirmacoes: [{ texto: 'x', status: 'CONFIRMADO', fontes: [4, 3] }] }, fontes);
   assert.strictEqual(dois.veredito, 'PASSA');
   assert.deepStrictEqual(dois.afirmacoes[0].veiculos, ['g1', 'Folha']);
 });
@@ -299,7 +300,8 @@ t('checagem: 2 veículos independentes com o mínimo de RECONHECIDOS do config; 
   const caso = (ns, minimo) => r.aplicarRegras({ veredito: 'PASSA', afirmacoes: [{ texto: 'x', status: 'CONFIRMADO', fontes: ns }] }, fontes, [], minimo);
   // valem em qualquer configuração
   assert.strictEqual(caso([3, 5]).veredito, 'NÃO PUBLICAR', '2 sites desconhecidos não confirmam');
-  assert.strictEqual(caso([1, 2]).veredito, 'NÃO PUBLICAR', 'g1 + O Globo são o mesmo grupo: 1 veículo só');
+  assert.strictEqual(caso([1, 2]).afirmacoes[0].independentes, 1, 'g1 + O Globo são o mesmo grupo: 1 veículo só');
+  assert.strictEqual(caso([1, 2]).veredito, 'PASSA', '…mas é fonte única confiável (28/12/2026)');
   assert.strictEqual(caso([1, 4]).veredito, 'PASSA', 'g1 + Folha confirmam');
   assert.strictEqual(caso([1, 4, 5]).afirmacoes[0].reconhecidos, 2);
   // padrão (26/11): 1 reconhecido + outro veículo independente confirma
@@ -333,6 +335,17 @@ t('checagem: texto de agência republicado em 2 sites conta como 1; fonte oficia
   assert.strictEqual(agencia.veredito, 'NÃO PUBLICAR');
   const oficial = r.aplicarRegras({ veredito: 'PASSA', afirmacoes: [{ texto: 'x', status: 'CONFIRMADO', fontes: [3] }] }, fontes);
   assert.strictEqual(oficial.veredito, 'PASSA');
+  // 28/12/2026: fonte única confiável aprova; fonte única comum continua precisando de um 2º veículo
+  const fConf = [{ n: 1, dominio: 'g1.globo.com', titulo: 'a' }, { n: 2, dominio: 'blogqualquer.com.br', titulo: 'b' }, { n: 3, dominio: 'meusite.com.br', titulo: 'c' }];
+  const conf = r.aplicarRegras({ veredito: 'PASSA', afirmacoes: [{ texto: 'x', status: 'FONTE ÚNICA', fontes: [1] }] }, fConf);
+  assert.strictEqual(conf.veredito, 'PASSA'); assert.strictEqual(conf.afirmacoes[0].status, 'CONFIRMADO'); assert.ok(conf.afirmacoes[0].fonte_unica_confiavel);
+  const comum = r.aplicarRegras({ veredito: 'PASSA', afirmacoes: [{ texto: 'x', status: 'CONFIRMADO', fontes: [2] }] }, fConf);
+  assert.strictEqual(comum.veredito, 'NÃO PUBLICAR'); assert.strictEqual(comum.afirmacoes[0].status, 'FONTE ÚNICA');
+  const extraConf = r.aplicarRegras({ veredito: 'PASSA', afirmacoes: [{ texto: 'x', status: 'CONFIRMADO', fontes: [3] }] }, fConf, [], 1, ['meusite.com.br']);
+  assert.strictEqual(extraConf.veredito, 'PASSA', 'nome a mais no config.yml vale');
+  const vetoConf = r.aplicarRegras({ veredito: 'NÃO PUBLICAR', afirmacoes: [{ texto: 'x', status: 'CONFIRMADO', fontes: [1] }] }, fConf);
+  assert.strictEqual(vetoConf.veredito, 'NÃO PUBLICAR', 'o veto da IA continua valendo');
+  n++; console.log('✅ checagem: fonte única confiável aprova; fonte única comum não; veto da IA vale');
   const veto = r.aplicarRegras({ veredito: 'NÃO PUBLICAR', afirmacoes: [{ texto: 'x', status: 'CONFIRMADO', fontes: [1, 3] }] }, fontes);
   assert.strictEqual(veto.veredito, 'NÃO PUBLICAR');
   const inventada = r.aplicarRegras({ veredito: 'PASSA', afirmacoes: [{ texto: 'x', status: 'CONFIRMADO', fontes: [9] }] }, fontes);
@@ -736,6 +749,17 @@ t('métricas: nomes de cada rede viram os mesmos campos; tempo do Instagram em s
     { visualizacoes: 210, alcance: 150, curtidas: 4, comentarios: 1, compartilhamentos: 2, tempo_medio_s: 21.4 });
 });
 
+t('sondagem não é notícia (27/12): "procurado por", "interesse", "pode ser" saem antes da IA; fato confirmado fica', () => {
+  assert.ok(r.ehSondagem('De saída da CBF, Rodrigo Caetano é procurado por gigante do Brasil para assumir direção de futebol'));
+  assert.ok(r.ehSondagem('Palmeiras tem interesse em atacante do Boca'));
+  assert.ok(r.ehSondagem('Fluminense fecha negócio com a MLS; Vasco fica perto de reforço do Cruzeiro'));
+  assert.ok(!r.ehSondagem('Especulado no Vasco, Richarlison acerta com novo clube'), 'já tem o fato: acerta');
+  assert.ok(!r.ehSondagem('Vasco recebe proposta do Atlético de Madrid de 10 milhões de euros por Andrey'), 'proposta recebida é fato');
+  assert.ok(!r.ehSondagem('Brasil negocia amistosos com seis seleções europeias para março'), 'negociação oficial é fato');
+  assert.ok(!r.ehSondagem('Van Dijk vira alvo de acusações'));
+  assert.ok(/ehSondagem/.test(fs.readFileSync(path.join(__dirname, 'pautas.js'), 'utf8')) && /ehSondagem/.test(fs.readFileSync(path.join(__dirname, 'encomenda.js'), 'utf8')));
+});
+
 t('roteiro (auditoria 12/12): palavra de polícia fora de notícia policial e promessa de lance na tela viram alerta grave', () => {
   const cfg = c.lerConfig();
   const futebol = { n: 3, manchete: 'De saída da CBF, Rodrigo Caetano é procurado por gigante do Brasil', checagem: { afirmacoes: [{ texto: 'O Atlético procurou Rodrigo Caetano.' }] } };
@@ -1044,6 +1068,9 @@ t('agente revisor assiste o vídeo: imagem ruim → troca; ainda ruim → fica d
   // a troca usa o mesmo caminho do "cena 2: termos" do Igor
   const p = pautaTeste();
   assert.ok(/trocada/.test(k.trocarImagem(p, 'cena 2: satellite in orbit')));
+  // 28/12/2026: a imagem que estava na cena entra na lista de erros; e cena sem imagem vira cartão, não foto genérica
+  p.video = { imagens: [[], [{ id: 'openverse:9' }, { id: 'ia:x.jpg' }]] };
+  k.trocarImagem(p, 'cena 2: satellite in orbit'); assert.deepStrictEqual(p.imagens_recusadas, ['openverse:9']);
   assert.deepStrictEqual(p.roteiro.cenas[1].imagens, ['satellite in orbit']);
   // linha do tempo: em que segundo começa cada parte
   const lt = rv.linhaDoTempo([{ tipo: 'gancho', cena: -1, duracao: 3 }, { tipo: 'cena', cena: 0, duracao: 5 }, { tipo: 'cena', cena: 0, duracao: 4 },
@@ -1515,7 +1542,7 @@ t('foto da matéria: Agência Brasil, Senado e Câmara com crédito da casa; Reu
 t('imagens: ordem do config; notícia da cena; conta própria da Cloudflare; pausa quando a cota acaba', () => {
   assert.deepStrictEqual(pr.ordemImagens({}, 0), pr.ORDEM_PADRAO);
   assert.ok(pr.ORDEM_PADRAO.indexOf('pixabay') === pr.ORDEM_PADRAO.length - 2, 'Pixabay é o último banco antes da IA');
-  assert.deepStrictEqual(pr.ordemImagens({ imagens: 'banco' }, 1), ['agencias', 'openverse', 'wikimedia', 'pixabay'], 'sem IA e sem vídeo fora da 1ª parte');
+  assert.deepStrictEqual(pr.ordemImagens({ imagens: 'banco' }, 1), ['agencias', 'temas', 'openverse', 'wikimedia', 'pixabay'], 'sem IA e sem vídeo fora da 1ª parte');
   assert.deepStrictEqual(pr.ordemImagens({ ordem_imagens: ['ia', 'pixabay', 'video'], fundo_video: false }, 0), ['ia', 'pixabay']);
   assert.deepStrictEqual(cfg.ordem_imagens, pr.ORDEM_PADRAO, 'o config.yml segue a ordem pedida (Pixabay por último antes da IA)');
   assert.strictEqual(cfg.tentativas_imagem, 2);
@@ -1543,6 +1570,33 @@ t('imagens: ordem do config; notícia da cena; conta própria da Cloudflare; pau
   assert.strictEqual(im.pausaDaCota(null, Date.now(), 4), null);
   assert.strictEqual(require('./servicos').mimeDaImagem(Buffer.from('RIFF0000WEBPVP8 ')), 'image/webp');
   assert.strictEqual(require('./servicos').mimeDaImagem(Buffer.from([0xff, 0xd8, 0xff, 0xe0])), 'image/jpeg');
+});
+
+t('acervo por tema: tema pelas palavras, descanso de dias e imagem recusada que não volta', () => {
+  const tm = require('./temas'), lista = tm.lerTemas(), ids = [];
+  for (const x of lista) for (const i of x.imagens) {
+    ids.push(x.tema + i.id);
+    assert.ok(/^https:/.test(i.url) && i.credito && i.licenca && i.foco >= 0 && i.foco <= 100, x.tema + ' ' + i.id);
+    assert.ok(!/NC|ND/.test(i.licenca), 'licença que deixa usar e modificar');
+  }
+  assert.strictEqual(new Set(ids).size, ids.length);
+  const nomes = cena => tm.temasDaCena(cena, {}, lista).map(x => x.tema);
+  assert.deepStrictEqual(nomes({ tela: 'STJD marca data' }), ['julgamento']);
+  assert.ok(nomes({ tela: 'Clube paga R$ 5 milhões' }).includes('dinheiro'));
+  assert.deepStrictEqual(nomes({ tela: 'Técnico fala com a imprensa' }), [], 'sem tema claro, segue a busca normal');
+  const agora = Date.parse('2026-12-28T12:00:00Z');
+  const v = (id, dias, imagens, recusadas) => ({ id, video: { produzido_em: new Date(agora - dias * 86400000).toISOString(), imagens }, imagens_recusadas: recusadas });
+  const m = tm.memoria([v('A', 2, [[{ id: 'pixabay:1' }, { id: 'agencia:9' }]]), v('B', 9, [[{ id: 'pixabay:2' }]], ['pixabay:3', 'tema:x']), v('C', 1, [[{ id: 'pixabay:4' }]], ['pixabay:5'])], 5, 'C', agora);
+  assert.deepStrictEqual([...m.descansando], ['pixabay:1'], 'descansa a recente; a foto da matéria, a antiga e a própria pauta não');
+  assert.deepStrictEqual([...m.recusadas], ['pixabay:3'], 'recusada em outra pauta não volta; a do acervo só sai com duas recusas');
+  assert.strictEqual(tm.memoria([v('A', 1, [[{ id: 'p' }]])], 0, 'C', agora).descansando.size, 0, '0 desliga o descanso');
+  const todas = tm.candidatas({ tela: 'Rodada do Brasileirão' }, {}, new Set(), new Map(), lista).filter(x => x.tema === 'estádio');
+  assert.ok(todas.length > 1);
+  assert.notStrictEqual(tm.candidatas({ tela: 'Rodada do Brasileirão' }, {}, new Set(), new Map([[todas[0].id, agora]]), lista)[0].id, todas[0].id, 'a que saiu por último vai para o fim');
+  assert.ok(!tm.candidatas({ tela: 'Rodada do Brasileirão' }, {}, new Set([todas[0].id]), new Map(), lista).some(x => x.id === todas[0].id));
+  const cena = { noticia: 1, tela: 'x', imagem_mostra: 'plenário em Brasília', imagem_evita: 'Capitólio' };
+  const pedido = require('./imagens').pedidoConferencia ? String(require('./imagens').pedidoConferencia({ tipo: 'foto', noticia: pr.contextoDaCena(pautaTeste(), cena).noticia })) : '';
+  assert.ok(/PRECISA MOSTRAR: plenário em Brasília/.test(pedido) && /NÃO PODE APARECER: Capitólio/.test(pedido), 'o roteiro diz à conferência o que procurar e o que recusar');
 });
 
 t('acervo: imagem aprovada volta no refazer; termos novos mudam a chave; giro velho é apagado', () => {
@@ -1874,6 +1928,7 @@ import('../cloudflare/largada.mjs').then(L => {
   return testesModelos();
 }).then(async () => {
   await testeVideoSemTelegram();
+  await testeYoutubeDireto();
   console.log('\n' + n + ' testes passaram.');
 }).catch(e => { console.error(e); process.exit(1); });
 
@@ -2108,6 +2163,14 @@ async function testesBancos(ta) {
         assert.ok(await tentar(Object.assign({}, ordemBancos, { conferir_imagens: false })), 'só entra se a conferência foi desligada de propósito');
         im.conferirCandidata = falsa; im.CONFERENCIA.desligada = true;
         const antes = pedidos.length; assert.strictEqual(await tentar(ordemBancos), null); assert.strictEqual(pedidos.length, antes);
+        // acervo por tema (28/12/2026): aprovado a olho, vale mesmo com a conferência fora do ar
+        const tm = require('./temas'), buscar = tm.buscar; let recebeu;
+        tm.buscar = async o => { recebeu = o; return { id: 'tema:x', arquivo: o.destino }; };
+        try { assert.strictEqual((await tentar(Object.assign({}, cfgX, { ordem_imagens: ['openverse', 'temas'] }))).id, 'tema:x'); assert.ok(recebeu.conferir); } finally { tm.buscar = buscar; }
+        const olhar = nota => tm.buscar({ cena: { tela: 'teste' }, noticia: {}, destino: path.join(pasta, 't.jpg'), evitar: new Set(), conferir: async () => nota,
+          baixar: async () => true, temas: [{ tema: 't', palavras: ['teste'], imagens: [{ id: '1', url: 'u', credito: 'c' }] }] });
+        assert.strictEqual((await olhar({ aprovada: true, conferida: false })).id, 'tema:1');
+        assert.strictEqual(await olhar({ aprovada: false, problemas: ['outro país'] }), null, 'não combina com esta notícia: não entra');
         im.CONFERENCIA.desligada = false;
         // cota esgotada há pouco e nada nos bancos: não chama a Cloudflare, devolve null (a produção usa a foto genérica)
         ft.BANCOS.wikimedia = async () => [];
@@ -2484,4 +2547,53 @@ async function testeVideoSemTelegram() {
   await assert.rejects(c.videoNoTelegram({}, 'v.mp4', false, caiu), /sem conexão/, 'quem aprova é o Igor: sem mensagem não há botão');
   assert.strictEqual((await c.videoNoTelegram({}, 'v.mp4', true, async (m, x, a) => ({ message_id: m === 'sendVideo' && a.video === 'v.mp4' ? 7 : 0 }))).message_id, 7);
   n++; console.log('✅ produção: Telegram fora do ar não joga fora o vídeo aprovado');
+}
+
+// 28/12/2026: YouTube pela API primeiro, Buffer de reserva (veio do E Você?)
+async function testeYoutubeDireto() {
+  const k = require('./cliques'), avisos = [], enviados = [], reg = [];
+  const nova = x => Object.assign(pautaTeste(), { id: 'X261226-9', status: 'video_aprovado', video: { duracao: 40 }, vence_em: '2026-12-27T03:00:00Z' }, x);
+  const base = { salvar: () => {}, avisar: async t => avisos.push(t), registrar: d => reg.push(d), buscarVideo: async () => ({ arquivo: 'v.mp4' }) };
+  const antesJ = c.acrescentarJsonl; c.acrescentarJsonl = () => {};
+  try {
+    // o YouTube recusado pelo Buffer não impede o TikTok
+    let p = nova();
+    const buffer = { canais: async () => [{ id: 'y', service: 'youtube', name: 'Y' }, { id: 't', service: 'tiktok', name: 'T' }], linkPublico: async () => 'u',
+      criarPost: async d => { if (d.servico === 'youtube') throw new Error('LimitReachedError (1)'); return { id: 'tt' }; } };
+    const rec = await k.bufferAutomatico(p, '2026-12-26T22:00:00Z', [{ servico: 'youtube', nome: 'Y' }, { servico: 'tiktok', nome: 'T' }], Object.assign({ buffer }, base));
+    assert.deepStrictEqual(rec.map(x => x.servico), ['youtube']); assert.strictEqual(p.buffer_auto.tiktok.id, 'tt'); assert.ok(!p.buffer_auto.youtube);
+    // marca o horário; o que já está no Buffer nesse horário fica lá; mudou o horário, sai do Buffer
+    p = nova({ buffer_auto: { youtube: { id: 'a', quando: '2026-12-26T15:00:00Z' } } }); const apagados = [], apagar = async id => apagados.push(id);
+    assert.strictEqual(await k.marcarYoutube(p, '2026-12-26T15:00:00Z', apagar), false); assert.ok(!p.youtube_pendente);
+    assert.strictEqual(await k.marcarYoutube(p, '2026-12-26T22:00:00Z', async () => { throw new Error('caiu'); }), false, 'não apagou: não duplica');
+    assert.strictEqual(await k.marcarYoutube(p, '2026-12-26T22:00:00Z', apagar), true); assert.deepStrictEqual(apagados, ['a']);
+    // antes da hora não vai; na hora vai uma vez só
+    const m = Object.assign({ pautas: [p], publicar: async d => { enviados.push(d); return { id: 'yt1', url: 'https://youtu.be/yt1' }; } }, base);
+    await k.enviarYoutube(cfg, new Date('2026-12-26T21:00:00Z'), m); assert.strictEqual(enviados.length, 0);
+    await k.enviarYoutube(cfg, new Date('2026-12-26T22:01:00Z'), m); await k.enviarYoutube(cfg, new Date('2026-12-26T22:30:00Z'), m);
+    assert.strictEqual(enviados.length, 1); assert.strictEqual(p.redes.youtube.id, 'yt1'); assert.ok(enviados[0].descricao.length > 20);
+    assert.strictEqual(reg[0].via, 'youtube_api');
+    // API falhou: tenta de novo e, na 3ª, vai pelo Buffer; erro sem jeito vai na 1ª; Buffer recusou, pacote à mão
+    const reservas = [], manuais = [];
+    const falha = (msg, extra) => Object.assign({}, m, { publicar: async () => { throw new Error(msg); }, pacoteManual: async (pp, qq, redes) => manuais.push(redes),
+      reservaBuffer: async pp => { reservas.push(pp.id); return { ok: true }; } }, extra);
+    const q = nova({ youtube_pendente: { quando: '2026-12-26T22:00:00Z' } }); avisos.length = 0;
+    for (let i = 0; i < 7; i++) await k.enviarYoutube(cfg, new Date('2026-12-26T22:05:00Z'), falha('caiu', { pautas: [q] }));
+    assert.strictEqual(reservas.length, 1); assert.ok(!q.youtube_pendente); assert.strictEqual(avisos.length, 2); assert.ok(/Buffer, publicando agora/.test(avisos[1]));
+    const q2 = nova({ youtube_pendente: { quando: '2026-12-26T22:00:00Z' } }); reservas.length = 0;
+    await k.enviarYoutube(cfg, new Date('2026-12-26T22:05:00Z'), falha('login no Google: 400 invalid_grant', { pautas: [q2] }));
+    assert.strictEqual(reservas.length, 1);
+    const q3 = nova({ youtube_pendente: { quando: '2026-12-26T22:00:00Z', falhas: 2 } });
+    await k.enviarYoutube(cfg, new Date('2026-12-26T22:05:00Z'), falha('caiu', { pautas: [q3], reservaBuffer: async () => ({ ok: false, motivo: 'LimitReachedError' }) }));
+    assert.deepStrictEqual(manuais, [['youtube']]);
+    assert.ok(k.semJeitoNaApi('envio: 403 quotaExceeded') && !k.semJeitoNaApi('fetch failed'));
+    // a reserva de verdade publica agora só o YouTube
+    const criados = [], bufOk = Object.assign({}, buffer, { criarPost: async d => { criados.push(d); return { id: 'yb' }; } });
+    const res = await k.youtubePeloBuffer(nova(), { buffer_auto: { youtube: 'Y', tiktok: 'T' } }, Object.assign({ buffer: bufOk }, base));
+    assert.ok(res.ok); assert.strictEqual(criados.length, 1); assert.strictEqual(criados[0].quando, null);
+    // cancelou o agendamento: o YouTube direto também não sai
+    const s = nova({ agendado: '2026-12-26T22:00:00Z', youtube_pendente: { quando: '2026-12-26T22:00:00Z' } });
+    k.aplicarAcao(s, 'a0', '09h00', '2026-12-26T12:00:00Z'); assert.ok(!s.youtube_pendente);
+  } finally { c.acrescentarJsonl = antesJ; }
+  n++; console.log('✅ YouTube direto: API primeiro, uma vez só; API recusou → Buffer; Buffer recusou → pacote à mão');
 }

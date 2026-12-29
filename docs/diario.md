@@ -258,3 +258,24 @@
 - `robo/tatica.js`: o código escolhe tema, cenas e desenhos; a IA lê as matérias e escreve. Fato sem 2 veículos não vira cena. Time sem ficha usa boneco padrão; escalação sem número confirmado sai sem número.
 - Votos: a Meta não nos deixa ler comentários (falta permissão), então o Igor manda `/voto B`. Sem voto, vai a 1ª opção. A fala agora diz "o mais votado ganha vídeo".
 - A reserva cobre também as 19h. "Teste do Telegram" ganhou a opção de fazer um vídeo de tática sem publicar.
+
+## 28/12/2026 — [motor] YouTube: API primeiro, Buffer de reserva (veio do E Você?)
+- Pedido do Igor: o Buffer grátis só aceita 1 vídeo por dia no YouTube, e muitos vídeos não entravam lá. Agora o curto sobe pela API oficial (`youtube_direto: true`, `cliques.js → enviarYoutube`), logo depois do horário.
+- O Buffer fica de reserva: sem os 3 segredos, vai por ele como antes; API recusou (token, canal, cota) ou falhou 3 vezes → Buffer na hora; Buffer recusou → pacote à mão. Uma rede recusada no Buffer não derruba mais a outra (TikTok sai mesmo se o YouTube for recusado).
+- Métricas do vídeo que subiu direto vêm do YouTube. Falta: o Igor criar os 3 segredos (`docs/youtube-automatico.md`); dá para usar o mesmo app do Google dos outros canais. +1 teste.
+
+## 28/12/2026 — [motor] fonte única confiável aprova
+- Pedido do Igor: "se tiver uma fonte única e ela for confiável, pode aprovar". Antes, fato com 1 veículo só (sem fonte oficial) era rebaixado e o fato central derrubava a notícia.
+- Agora vale se o veículo for de confiança: Agência Brasil, g1, O Globo, Valor, ge, Folha, Estadão, CNN Brasil, BBC, Reuters, AP e AFP (`regras.js → FONTES_UNICAS_CONFIAVEIS`; mais nomes em `config.yml → fontes_unicas_confiaveis`). Fica anotado em `fonte_unica_confiavel`.
+- O resto da grande imprensa (R7, Terra, Metrópoles…) continua precisando de um 2º veículo. O veto da IA continua valendo. +1 teste.
+
+## 28/12/2026 — sondagem fora do giro (pedido do Igor)
+- `regras.js → ehSondagem` barra antes da IA "procurado por", "sonda", "interesse", "pode ser", "cogitado", "na mira", "perto de"; fica se a manchete já traz o fato (acerta, anuncia, oficializa, fecha com…). Proposta recebida e negociação oficial continuam. Triagem (nota 0) e encomenda também.
+- Nas manchetes reais, barrou "Rodrigo Caetano é procurado por gigante" e "Vasco fica perto de reforço". +1 teste.
+- A reserva do YouTube que eu tinha feito no mesmo PR saiu: o main já sobe pela API primeiro, com o Buffer de reserva (PR #31/#33).
+
+## 28/12/2026 — [motor] evitar imagem fora do assunto
+- Pedido do Igor. Imagem de IA também só entra conferida.
+- Novo robo/temas.js + assets/temas.json: acervo aprovado a olho por tema, achado pelas palavras da notícia. Vale com a conferência fora do ar.
+- Imagem usada descansa 5 dias (config descanso_imagens_dias) e a recusada numa pauta (editor ou "cena N: ...") não volta em nenhuma; as do acervo saem com 2 recusas.
+- O roteiro agora diz imagem_mostra e imagem_evita, e a conferência reprova pelo que não pode aparecer. Falta ver com o Gemini de verdade.

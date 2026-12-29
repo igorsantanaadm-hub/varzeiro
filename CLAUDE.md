@@ -79,7 +79,7 @@ ESPN fora do ar: placar pelas manchetes (2 veículos por resultado), com aviso "
 
 ## Fluxo do post de tática (`robo/tatica.js`, temas em `tatica_temas.yml`)
 Tipos em rodízio → tema (o mais votado: `/voto B` no Telegram; senão, o 1º ainda não usado) → escalação, formação, camisas e tabela da ESPN (ou escalação
-escrita no arquivo) → Tavily + Gemini listam afirmações táticas → `aplicarRegras` (2 veículos ou 1 oficial) → só fato CONFIRMADO vira cena, ligado a um
+escrita no arquivo) → Tavily + Gemini listam afirmações táticas → `aplicarRegras` (a mesma regra das notícias) → só fato CONFIRMADO vira cena, ligado a um
 movimento pronto (`confronto/movimentos.js`; duelos em `respostas.js`) → a IA escreve as falas (pt e en) → código e 2ª leitura conferem; cena ruim sai →
 menos de 2 jogadas: troca o tema (até 3 por tipo) → `confronto/render.js` → revisor assiste → 19h. Fato de time histórico fica em `dados/tatica_fatos.json`.
 Teste sem publicar: Actions → "Teste do Telegram" → escolher o tipo.

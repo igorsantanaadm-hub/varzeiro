@@ -197,7 +197,7 @@ async function buscarFatos(cfg, alvo, time, emAlta, agora = new Date()) {
     jogadores: lista(TXT), status: { type: 'STRING', enum: r.STATUS }, fontes: lista({ type: 'INTEGER' }) })) });
   const pedido = () => 'HOJE: ' + c.dataBR() + '\nTIME: ' + alvo.nome + (emAlta ? ' (temporada atual)' : ' (' + alvo.busca + ')') + '\nTITULARES: ' + nomes.join(', ') +
     '\n\nJOGADAS QUE SABEMOS DESENHAR:\n' + JOGADAS.map(m => '- ' + m + ': ' + MOVIMENTOS[m].diz).join('\n') + '\n\nMATÉRIAS:\n' + boas.map(f => '[' + f.n + '] ' + f.dominio + (f.data ? ' (' + f.data + ')' : '') + ' — ' + f.titulo + '\n' + (f.completo || f.trecho)).join('\n\n');
-  const checar = async () => r.aplicarRegras(Object.assign({ veredito: '' }, await s.gemini(capricho(conf), P.TATICA_CHECAGEM, pedido(), schema, 0.1, 'Checagem da tática')), boas, extras, 1);
+  const checar = async () => r.aplicarRegras(Object.assign({ veredito: '' }, await s.gemini(capricho(conf), P.TATICA_CHECAGEM, pedido(), schema, 0.1, 'Checagem da tática')), boas, extras, 1, cfg.fontes_unicas_confiaveis || []);
   let k = await checar();
   // faltou fonte? busca dirigida para até 2 fatos de fonte única que sabemos desenhar, e checa tudo de novo
   if (jogadasDosFatos(acertarVolante(time, k.afirmacoes), k.afirmacoes).length < 3) {

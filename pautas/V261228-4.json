@@ -1,0 +1,604 @@
+{
+  "id": "V261228-4",
+  "criada_em": "2026-12-28T13:47:05.197Z",
+  "status": "video_aprovado",
+  "categoria": "giro",
+  "edicao": {
+    "nome": "dia",
+    "tipo": "giro",
+    "texto": "12:30",
+    "publicar_em": "2026-12-28T15:30:00.000Z"
+  },
+  "vence_em": "2026-12-28T23:47:05.197Z",
+  "tema": "Técnico do Chelsea exalta atacante brasileiro e o chama de destaque · Perfil de jogadora da selecao de beach soccer presa · Jeffinho se reapresenta ao Botafogo, mas deve deixar o clube",
+  "noticias": [
+    {
+      "manchete": "Quem é Lelê Villar, jogadora da seleção brasileira de beach soccer que ficou presa na Rússia",
+      "veiculo": "Folha Vitória",
+      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOeEs4LVNTRWozeExiVG53MGoxbXE4cnJLMnQ4RU1aY2RIQ3NfWTFJRTk0V3VOTjl4dlNsbGFpQmhhN1p2Qm0wV3g1MW8yOVBtbEpweU5UQ2w1c1FWbkJoUlpOUTlCdURIcmxrZU1XWHczQWdpdXItYllnSDlrUnR5RFpfVFpxSkEzMVM5WmZKUXhhZkhsT0ZUV0lmbENMUnh3WDFoZGdNWkVBNVNfVTh0UDJhSmFxV0xxMmlmaDZXVFQzYnVTYjdyQ3M3MmtlQQ?oc=5",
+      "assunto": "Perfil de jogadora da selecao de beach soccer presa",
+      "editoria": "seleção",
+      "nota": 8,
+      "violencia": false,
+      "checagem": {
+        "afirmacoes": [
+          {
+            "texto": "A jogadora brasileira de futebol de areia Letícia Villar Pais, a Lelê Villar, voltou ao Brasil neste domingo (27/12) após passar mais de um ano presa na Rússia.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2
+            ],
+            "independentes": 2,
+            "oficial": false,
+            "veiculos": [
+              "Metrópoles",
+              "Folha"
+            ],
+            "reconhecidos": 2
+          },
+          {
+            "texto": "Ela desembarcou em Brasília no mesmo voo que outros cinco brasileiros que também estavam detidos no país, após expulsão decorrente de negociações diplomáticas.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2
+            ],
+            "independentes": 2,
+            "oficial": false,
+            "veiculos": [
+              "Metrópoles",
+              "Folha"
+            ],
+            "reconhecidos": 2
+          },
+          {
+            "texto": "A libertação ocorreu no mesmo contexto em que o governo brasileiro concluiu a extradição do espião russo Serguei Tcherkasov para a Rússia, com base em decisão do STF.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2
+            ],
+            "independentes": 2,
+            "oficial": false,
+            "veiculos": [
+              "Metrópoles",
+              "Folha"
+            ],
+            "reconhecidos": 2
+          }
+        ],
+        "fato_central": "A jogadora brasileira de beach soccer Lelê Villar foi libertada e voltou ao Brasil neste domingo (27/12), após mais de um ano presa na Rússia, no mesmo contexto em que o governo brasileiro extraditou o espião russo Serguei Tcherkasov.",
+        "ressalvas": "O governo brasileiro não afirmou oficialmente que a expulsão dos brasileiros foi uma contrapartida direta à extradição do russo.",
+        "lados": "",
+        "data_do_fato": "27/12/2026",
+        "veredito": "PASSA",
+        "motivo": "A notícia é recente, central aos fatos fornecidos e devidamente corroborada pelas matérias oficiais e jornalísticas.",
+        "ajustes": []
+      },
+      "fontes": [
+        {
+          "n": 1,
+          "titulo": "Jogadora presa na Rússia volta ao Brasil após entrega de espião russo",
+          "url": "https://www.metropoles.com/brasil/jogadora-presa-na-russia-volta-ao-brasil-apos-troca-envolvendo-espiao-russo",
+          "dominio": "metropoles.com",
+          "data": "Sun, 27 Dec 2026 17:38:00 GMT",
+          "trecho": "Brasil Jogadora presa na Rússia volta ao Brasil após entrega de espião russo Lelê Villar chegou a Brasília com outros cinco brasileiros que estavam presos na Rússia e foram expulsos após negociações diplomáticas Jogadora presa na Rússia volta ao Brasil após entrega de espião russo [...] A jogadora brasileira de futebol de areia Letícia Villar Pais, a Lelê Villar, voltou ao Brasil neste domingo (27/12), depois de passar mais de um ano presa na Rússia. Ela desembarcou em Brasília no mesmo voo que outros cinco brasileiros que também estavam detidos no país. A libertação ocorreu no mesmo contexto em que o governo brasileiro concluiu a extradição de um espião russo que estava preso no país, em cumprimento a uma decisão do Supremo Tribunal Federal (STF). [...] Lelê chegou a capital federal na manhã deste domingo, acompanhada de outros cinco brasileiros que também estavam detidos na Rússia. A i",
+          "completo": "Brasil Jogadora presa na Rússia volta ao Brasil após entrega de espião russo Lelê Villar chegou a Brasília com outros cinco brasileiros que estavam presos na Rússia e foram expulsos após negociações diplomáticas Jogadora presa na Rússia volta ao Brasil após entrega de espião russo A jogadora brasileira de futebol de areia Letícia Villar Pais, a Lelê Villar, voltou ao Brasil neste domingo (27/12), depois de passar mais de um ano presa na Rússia. Ela desembarcou em Brasília no mesmo voo que outros cinco brasileiros que também estavam detidos no país. A libertação ocorreu no mesmo contexto em que o governo brasileiro concluiu a extradição de um espião russo que estava preso no país, em cumprimento a uma decisão do Supremo Tribunal Federal (STF). Lelê chegou a capital federal na manhã deste domingo, acompanhada de outros cinco brasileiros que também estavam detidos na Rússia. A informação foi divulgada em nota conjunta dos ministérios da Justiça e Segurança Pública (MJSP) e das Relações Exteriores (MRE). A atleta cumpria pena de cinco anos de prisão na Rússia por uma acusação relacionada a drogas. Enquanto esteve detida, recebeu assistência consular da Embaixada do Brasil em Moscou. Entre no canal de WhatsApp do Metrópoles Segundo os ministérios, os seis brasileiros voltaram depois que as autoridades russas decidiram expulsá-los, na sequência de negociações diplomáticas entre os dois países. Receba no seu email as notícias de Boletim Metrópoles Frequência de envio: Diário Ver todas Ver todas as newsletters Extradição de cidadão russo No mesmo comunicado, o governo informou que concluiu a extradição de um espião russo que cumpria pena no Brasil. A medida cumpriu uma decisão definitiva do STF e foi feita com base no tratado bilateral de extradição assinado por Brasil e Rússia em 2002. O homem foi entregue às autoridades russas e vai responder no país por suspeita de tráfico de drogas e formação de quadrilha. Apesar de as duas medidas terem sido anunciadas na mesma nota, o governo brasileiro não disse que a expulsão dos seis brasileiros foi uma contrapartida direta à extradição do russo.",
+          "manchete": false
+        },
+        {
+          "n": 2,
+          "titulo": "Atleta Lelê Villar é libertada de prisão na Rússia - 27/12/2026 - Mundo - Folha",
+          "url": "https://www1.folha.uol.com.br/mundo/2026/12/atleta-lele-villar-e-libertada-de-prisao-na-russia-e-esta-em-voo-para-vitoria.shtml",
+          "dominio": "folha.uol.com.br",
+          "data": "Sun, 27 Dec 2026 14:30:00 GMT",
+          "trecho": "A jogadora Letícia \"Lelê\" Villar, 33, encarcerada em uma das piores prisões da Rússia, chegou em Vitória (ES), onde vivia com a família, após ser expulsa com outros cinco brasileiros que estavam cumprindo pena ou detidos no país. Em troca, o Brasil extraditou o russo Serguei Tcherkasov, acusado de espionagem, que cumpria pena no Brasil desde 2023. Os seis brasileiros vieram em um avião do governo russo que pousou em Brasília na manhã de domingo (27) e levou Tcherkasov para Moscou. [...] O voo de Villar pousou no aeroporto de Vitória às 17h06, e ela seguiu para a casa de sua mãe. Lá reencontrou a mãe, Joelma, sua irmã, Bruna, seus sobrinhos, amigos e seus cachorros, Nina, Luna e Afonso. Villar também conheceu a sobrinha Caetana, que nasceu enquanto estava presa. Segundo a Folha revelou, a atleta foi presa na Rússia em julho de 2025 com 6,13 gramas de haxixe para uso pessoal. [...] Eleita ",
+          "completo": "A jogadora Letícia \"Lelê\" Villar, 33, encarcerada em uma das piores prisões da Rússia, chegou em Vitória (ES), onde vivia com a família, após ser expulsa com outros cinco brasileiros que estavam cumprindo pena ou detidos no país. Em troca, o Brasil extraditou o russo Serguei Tcherkasov, acusado de espionagem, que cumpria pena no Brasil desde 2023. Os seis brasileiros vieram em um avião do governo russo que pousou em Brasília na manhã de domingo (27) e levou Tcherkasov para Moscou. À Folha Lelê disse, por mensagem de áudio enviada do aeroporto de Brasília, que queria agradecer a todos que a ajudaram a \"se livrar do pesadelo que eu estava vivendo\". \"O Brasil ajudou neste movimento, meu eterno obrigada.\" O voo de Villar pousou no aeroporto de Vitória às 17h06, e ela seguiu para a casa de sua mãe. Lá reencontrou a mãe, Joelma, sua irmã, Bruna, seus sobrinhos, amigos e seus cachorros, Nina, Luna e Afonso. Villar também conheceu a sobrinha Caetana, que nasceu enquanto estava presa. Segundo a Folha revelou, a atleta foi presa na Rússia em julho de 2025 com 6,13 gramas de haxixe para uso pessoal. Eleita uma das três melhores jogadoras de futebol de areia do mundo em 2017, a brasileira havia passado dois meses jogando pelo Barcelona na Espanha e estava cruzando da Estônia para a Rússia, onde iria jogar no Lokomotiv, de São Petersburgo. Ela foi a primeira camisa 10 da seleção brasileira de futebol de areia e conquistou uma medalha de bronze nos Jogos Mundiais de Praia. A brasileira foi condenada a cinco anos e dois meses, em janeiro deste ano, por porte de droga e contrabando (por ter cruzado a fronteira da Estônia com a Rússia) e cumpria pena em centros de detenção. Ela recorreu e teve a sentença confirmada em julho. Em agosto, foi transferida para a colônia penal IK-2 em Yavas, a 500 quilômetros de Moscou, onde cumpre pena de trabalhos forçados. Na prisão em Yavas, Villar trabalhava das 6h às 21h fazendo moldes para a costura de uniformes de soldados russos que lutam na Ucrânia. Ficava exposta a temperaturas de -15°C a -20°C na colônia penal. Segundo a Folha informou, Villar relatou estar sofrendo retaliações após enviar, no mês passado, uma carta pedindo ajuda ao presidente Lula. Na mensagem, obtida pela reportagem, ela solicita ser transferida para uma penitenciária no Brasil. Descrevendo as condições na colônia penal, diz: \"Somos escravas disfarçadas de presidiárias\". Entre os brasileiros libertados neste domingo, estão três pessoas condenadas por tráfico de drogas, uma por roubo de celular e outra por entrar na Rússia com medicamentos restritos. Em troca, o Brasil extraditou para a Rússia de Serguei Tcherkasov, russo acusado de espionagem que cumpre pena em uma penitenciária em Brasília. Em reuniões sigilosas nas últimas semanas, diplomatas e autoridades da Rússia e do Brasil discutiram essa possibilidade. Procurado, o embaixador da Rússia no Brasil, Alexey Labetskiy, disse que ainda não iria se pronunciar sobre a extradiçãp de Tcherkasov. A libertação de Villar foi revelada pelo Washington Post. Em maio, um alto diplomata da Rússia esteve no Ministério da Justiça e afirmou esperar que o governo brasileiro extraditasse Tcherkasov para dar andamento ao processo de transferência de Villar e de outros brasileiros presos na Rússia. Em mensagens ao advogado de Villar, outro diplomata russo indicou o mesmo objetivo. O imbróglio diplomático envolvia o Brasil, a Rússia e os Estados Unidos. O governo americano pediu ao Brasil, em 2023, a extradição de Tcherkasov para os EUA, onde o russo é acusado pelo FBI de atuar como agente de um país estrangeiro e cometer fraude imigratória e bancária. Desde 2023, Tcherkasov cumpre pena de cinco anos e dois meses de prisão (a mesma duração imposta a Villar) por falsidade ideológica, em regime fechado na Penitenciária Federal de Brasília. Segundo a Polícia Federal, ele é um agente de inteligência russo e usava identidade brasileira falsa, com o nome Victor Muller Ferreira. Villar estava na mesma prisão em que a estrela americana do basquete Brittney Griner ficou presa em 2022. Os casos são muito semelhantes. A americana foi presa no aeroporto de Moscou com óleo de haxixe em sua bagagem, para uso pessoal. Griner também foi alvo de pressões do governo russo, que demandava a extradição do espião russo Vadim Krasikov, em troca da libertação da atleta. Após intervenção direta do então presidente Joe Biden, Griner foi transferida para os EUA em troca da libertação do traficante de armas Viktor Bout, que cumpria pena em solo americano. Interlocutores do governo brasileiro afirmaram não temer retaliações do governo Trump à extradição de Tcherkasov, uma vez que Washington fez a mesma coisa no caso de Griner.",
+          "manchete": false
+        },
+        {
+          "n": 3,
+          "titulo": "Sénégal: Rétro 2026 - Les dix événements et personnalités qui ont marqué le sport sénégalais - allAfrica.com",
+          "url": "https://fr.allafrica.com/stories/202612260149.html",
+          "dominio": "fr.allafrica.com",
+          "data": "Sat, 26 Dec 2026 21:39:44 GMT",
+          "trecho": "2026 aura été l'année de la confirmation pour Saly Sarr. Médaillée mondiale en salle, championne d'Afrique à Accra et victorieuse de la finale de la Diamond League à Bruxelles, la spécialiste du triple saut a porté son record national à 15,08 m. À 23 ans, elle s'affirme parmi les meilleures mondiales et vise désormais une médaille olympique à Los Angeles en 2028. 8. Beach soccer : les Lions ajoutent une neuvième couronne à leur collection [...] À Saly, les Lions du beach soccer ont remporté leur neuvième titre continental, le sixième consécutif, en dominant le Maroc (7-5) en finale, le 6 décembre. Les hommes de Ngalla Sylla ont ainsi confirmé leur hégémonie sur le sable africain. La soirée a également été marquée par l'hommage au capitaine Al Seyni Ndiaye, après vingt années au service de la sélection. 9. Mamadou Diagna Ndiaye : le dernier grand rendez-vous d'un bâtisseur",
+          "completo": "Du sacre continental des Lions, confirmé par le TAS, à la médaille de bronze historique des Lionceaux U17 au Mondial, sans oublier les premiers JOJ organisés en Afrique, 2026 aura été une année intense pour le sport sénégalais. Exploits, consécrations et défis organisationnels ont marqué ces douze mois, portés par des femmes et des hommes qui ont contribué à écrire une nouvelle page de son histoire. 1. CAN 2025 : les Lions récupèrent leur deuxième étoile Le Sénégal a été sacré champion d'Afrique après sa victoire (1-0) face au Maroc, à Rabat. Ce titre a toutefois été contesté après la décision du jury d'appel de la CAF de le retirer aux Lions au profit des Marocains. L'affaire a alors été portée devant le Tribunal arbitral du sport (TAS), donnant lieu à un long feuilleton judiciaire entre les deux pays. 2.TAS : le Sénégal rétabli dans ses droits Suivez-nous sur WhatsApp LinkedIn pour les derniers titres Le Sénégal a définitivement conservé son titre de champion d'Afrique le 24 novembre 2026, après que le Tribunal arbitral du sport (TAS) a annulé la décision de forfait prononcée à son encontre. Le Maroc a essuyé même un nouveau revers le 17 décembre suivant, avec le rejet de sa requête en récusation visant l'arbitre Ulrich Haas. 3. Mondial U17 : les Lionceaux décrochent un bronze historique En dominant la France (1-0), le 13 décembre pour le match de la troisième place, les Lionceaux ont décroché à Doha la première médaille sénégalaise en Coupe du monde sur gazon. Auteur de huit buts, Séga Fall Mbodji, sacré Soulier d'or, a marqué cette épopée historique. Une génération qui a fait rêver tout un pays et confirmé le potentiel du football sénégalais chez les jeunes. 4. JOJ Dakar 2026 : l'Afrique entre dans l'histoire olympique Du 31 octobre au 13 novembre, Dakar, Diamniadio et Saly ont accueilli les premiers Jeux olympiques organisés en Afrique. Un défi logistique, sécuritaire et sportif relevé avec près de 2 700 jeunes athlètes. Sixième au classement, le Sénégal a récolté 12 médailles, dont cinq en or et sept en bronze. Au-delà du bilan sportif, ces Jeux ont offert au pays une vitrine internationale, avec un autre défi en perspective : la gestion de leur héritage. 5. Sa Thiès : le Volcan entre dans la cour des rois Le 5 avril 2026, Sa Thiès a détrôné Modou Lô en moins d'une minute trente, mettant ainsi fin à un règne entamé en 2019. Le frère cadet de Balla Gaye 2 a marché sur les traces de son aîné en accédant, à son tour, au trône de roi des arènes. Une victoire célébrée en grande pompe dans son fief, à Guédiawaye, et qui ouvre une nouvelle page de l'histoire de la lutte sénégalaise. Son prochain défi : défendre sa couronne face à Siteu, détenteur du titre d'empereur, le 3 janvier 2027. 6. Sadio Mané : le champion qui n'oublie pas son village À Bambali, son village natal, Sadio Mané poursuit son engagement pour le développement local. En septembre, l'international sénégalais a présenté SM10 Agro, un projet de parc agro-industriel de 11,7 milliards de FCFA destiné notamment à valoriser la filière mangue et à créer des emplois dans la région de Sédhiou. Un engagement social salué à l'échelle internationale. Lors des CAF Awards 2026, organisés le 2 décembre à Lagos, au Nigeria, Sadio Mané a reçu le Prix de l'Excellence du président de la CAF. 7. Saly Sarr : une ambition olympique pour Los Angeles 2028 2026 aura été l'année de la confirmation pour Saly Sarr. Médaillée mondiale en salle, championne d'Afrique à Accra et victorieuse de la finale de la Diamond League à Bruxelles, la spécialiste du triple saut a porté son record national à 15,08 m. À 23 ans, elle s'affirme parmi les meilleures mondiales et vise désormais une médaille olympique à Los Angeles en 2028. 8. Beach soccer : les Lions ajoutent une neuvième couronne à leur collection À Saly, les Lions du beach soccer ont remporté leur neuvième titre continental, le sixième consécutif, en dominant le Maroc (7-5) en finale, le 6 décembre. Les hommes de Ngalla Sylla ont ainsi confirmé leur hégémonie sur le sable africain. La soirée a également été marquée par l'hommage au capitaine Al Seyni Ndiaye, après vingt années au service de la sélection. 9. Mamadou Diagna Ndiaye : le dernier grand rendez-vous d'un bâtisseur Près de deux décennies à la tête de l'olympisme sénégalais et un dernier grand défi : faire de Dakar 2026 une réussite. Mamadou Diagna Ndiaye a porté ce projet jusqu'à son aboutissement, avec l'organisation des premiers JOJ sur le continent africain. Discret dans la lumière, mais présent dans les grands dossiers du sport national, le président du CNOSS a annoncé qu'il ne briguerait pas un nouveau mandat. Ces Jeux auront ainsi valeur de point d'orgue à un long parcours consacré au mouvement sportif sénégalais. 10. Khady Diène Gaye et Djirèye Clotilde Coly : deux femmes, un même défi pour le sport En 2026, Khady Diène Gaye a passé le relais à Djirèye Clotilde Coly, nommée le 1er juin. Son passage à la tête du ministère aura notamment été marqué par le deu",
+          "manchete": false
+        },
+        {
+          "n": 4,
+          "titulo": "Gabi Guimarães e a volta por cima no ano da vaga olímpica",
+          "url": "https://www.lance.com.br/volei/gabi-guimaraes-e-a-volta-por-cima-no-ano-da-vaga-olimpica.html",
+          "dominio": "lance.com.br",
+          "data": "Sun, 27 Dec 2026 11:00:00 GMT",
+          "trecho": "Gabi Guimarães e a volta por cima no ano da vaga olímpica Retorno triunfal e vaga em Los Angeles 2028 O aguardado retorno de Gabi Guimarães aconteceu na estreia, contra a Venezuela. Titular, a ponteira disputou dois sets na vitória por 3 a 0, marcando seis pontos (cinco de ataque e um de bloqueio). No terceiro, foi poupada pelo técnico José Roberto Guimarães. [...] Aos poucos, a capitã reconquistou seu espaço e contribuiu na campanha invicta da Seleção feminina, que terminou com título sobre a Argentina, vaga garantida nas Olimpíadas e festa verde-amarela no Maracanãzinho. Eleita melhor jogadora do torneio, a 10 do Brasil foi responsável por 50 pontos em cinco partidas, além de ter tido a terceira melhor recepção. [...] Carolana celebra retorno ao vôlei após período de incertezas A central Carolana, do Nebraska, sorri e posa para foto Com nova pausa, Duda e Ana Patrícia terminam 2026 em ",
+          "completo": "",
+          "manchete": false
+        }
+      ],
+      "n": 1
+    },
+    {
+      "manchete": "Técnico do Chelsea exalta atacante brasileiro: 'Um dos melhores do mundo'",
+      "veiculo": "Band",
+      "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOU2hObDZ4cG5Xcm84MThwTjFvWFdvU0RTVEx2M3dPTXNkbm5ZS3pwVXZZeENkanl5cVYyQWhwcXh1dzFjRUFvcHAtS19kYi1vSmhqcDZkeDVHS29NOTE0djU5dmoyaHJEVFllYnd2TUlkWElLdFFlUHhHd3NHUjFsSDVSWFhGeHJFZTNoVG9oMHF2cnNzR0cxSVZFUWlOS0NhVmsyQ3c1RTY1YUNaRkJSUnIwS1BxX2FUUzd6Ql8zNURGZ0U4Ym5DQVM2REpSdExDMTdIV3RpZFluWEhYY040MG41NlBOLVBjRHgxNg?oc=5",
+      "assunto": "Técnico do Chelsea exalta atacante brasileiro e o chama de destaque",
+      "editoria": "futebol internacional",
+      "nota": 7,
+      "violencia": false,
+      "checagem": {
+        "afirmacoes": [
+          {
+            "texto": "O Chelsea derrotou o Coventry City por 3 a 1 pela Premier League.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              3,
+              4
+            ],
+            "independentes": 2,
+            "oficial": false,
+            "veiculos": [
+              "clicrbs.com.br",
+              "brasileirao.com.br"
+            ],
+            "reconhecidos": 1
+          },
+          {
+            "texto": "O atacante brasileiro João Pedro marcou os três gols da vitória do Chelsea.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              3,
+              4
+            ],
+            "independentes": 2,
+            "oficial": false,
+            "veiculos": [
+              "clicrbs.com.br",
+              "brasileirao.com.br"
+            ],
+            "reconhecidos": 1
+          },
+          {
+            "texto": "João Pedro retornou à equipe titular do Chelsea após ficar afastado por lesão.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              3,
+              4
+            ],
+            "independentes": 2,
+            "oficial": false,
+            "veiculos": [
+              "clicrbs.com.br",
+              "brasileirao.com.br"
+            ],
+            "reconhecidos": 1
+          },
+          {
+            "texto": "O jogador deixou o campo no segundo tempo após sentir dores.",
+            "status": "FONTE ÚNICA",
+            "fontes": [
+              3
+            ],
+            "independentes": 1,
+            "oficial": false,
+            "veiculos": [
+              "brasileirao.com.br"
+            ],
+            "reconhecidos": 0
+          }
+        ],
+        "fato_central": "O atacante brasileiro João Pedro marcou três gols na vitória do Chelsea por 3 a 1 sobre o Coventry City, em partida da Premier League realizada em 27 de dezembro de 2026.",
+        "ressalvas": "A gravidade do incômodo no joelho sentido por João Pedro ao sair de campo ainda não havia sido divulgada pelo clube nas matérias.",
+        "lados": "",
+        "data_do_fato": "27/12/2026",
+        "veredito": "PASSA",
+        "motivo": "O fato central sobre a atuação e os gols de João Pedro na vitória do Chelsea sobre o Coventry está amplamente confirmado pelas fontes recentes.",
+        "ajustes": [
+          "rebaixei \"O jogador deixou o campo no segundo tempo após sen…\" (só 1 veículo independente, sem fonte oficial)"
+        ]
+      },
+      "fontes": [
+        {
+          "n": 1,
+          "titulo": "Atacante brasileiro marca três gols em vitória do Chelsea na Premier League | GZH",
+          "url": "https://gauchazh.clicrbs.com.br/esportes/noticia/2026/12/atacante-brasileiro-marca-tres-gols-em-vitoria-do-chelsea-na-premier-league-cmy61ykej01oh017mqsddseqr.html",
+          "dominio": "gauchazh.clicrbs.com.br",
+          "data": "Sun, 27 Dec 2026 16:18:19 GMT",
+          "trecho": "Adrian Dennis / AFP O Chelsea não encontrou dificuldades para derrotar o Coventry City, por 3 a 1, na manhã deste domingo (27), na CBS Arena, em Coventry. A equipe de Xabi Alonso contou com a atuação de gala do brasileiro João Pedro, que anotou os três gols da equipe no retorno aos titulares após mais de dois meses. [...] Com o centroavante entre os titulares, o Chelsea tem um aproveitamento quase perfeito na Inglaterra: cinco vitórias, um empate e uma derrota. Com os três gols deste domingo, João chegou a marca de oito gols em nove partidas na atual temporada, além de três assistências. [...] Outro destaque do duelo foi o meio-campista inglês Cole Palmer. Ele deu assistência para os dois primeiros gols do camisa 9, com direito a uma excelente jogada no segundo. E também participou do terceiro, encontrando Morgan Rogers livre no meio de campo para servir o brasileiro.",
+          "completo": "Adrian Dennis / AFP O Chelsea não encontrou dificuldades para derrotar o Coventry City , por 3 a 1 , na manhã deste domingo (27), na CBS Arena, em Coventry. A equipe de Xabi Alonso contou com a atuação de gala do brasileiro João Pedro , que anotou os três gols da equipe no retorno aos titulares após mais de dois meses. João Pedro não marcava desde o dia 10 de outubro , na vitória diante do Bournemouth, por 5 a 1, também pelo nacional. O camisa 9 sofreu uma lesão muscular na coxa no final de outubr o e ficou afastado dos gramados nas últimas semanas. Ele retornou na derrota para o Aston Villa, no dia 21, saindo do banco de reservas. Com o centroavante entre os titulares, o Chelsea tem um aproveitamento quase perfeito na Inglaterra: cinco vitórias, um empate e uma derrota. Com os três gols deste domingo, João chegou a marca de oito gols em nove partidas na atual temporada, além de três assistências . Outro destaque do duelo foi o meio-campista inglês Cole Palmer . Ele deu assistência para os dois primeiros gols do camisa 9 , com direito a uma excelente jogada no segundo. E também participou do terceiro, encontrando Morgan Rogers livre no meio de campo para servir o brasileiro. Já o garoto Estêvão ficou no banco de reservas e foi preterido por Xabi Alonso, que acionou Welbeck, Lavia, Quenda, Barco e Fofana durante o embate. O brasileiro recebeu uma chance entre os titulares contra o Aston Villa e não teve boa atuação. A equipe de Londres retorna aos gramados na quarta-feira (30), diante do Ipswich Town, na última partida do ano. Já o Coventry joga no mesmo dia, novamente em casa, contra o Brentford. O jogo Mesmo fora de casa, o Chelsea começou tomando a iniciativa no duelo e abriu o placar com seis minutos de bola rolando . Após uma boa troca de passes desde o campo de defesa, Cole Palmer acionou Malo Gusto em velocidade. O lateral avançou pelo lado direito e rolou para João Pedro dentro da área, que bateu de primeira para vencer o goleiro Rushworth . O Coventry tentou criar algumas jogadas durante a primeira etapa e conseguiu chegar ao ataque em algumas oportunidades. Mesmo assim, Dibu Martínez não fez grandes intervenções e o time de Londres ficou com a vantagem para a segunda metade do duelo . Aos 11 minutos do segundo tempo, Cole Palmer armou boa jogada no campo de ataque e trocou passe com os companheiros até invadir a grande área. Com muita calma, o camisa 10 rolou para João Pedro, que apenas empurrou para o fundo das redes e anotou pela segunda vez no duelo. A estrela do brasileiro brilhou novamente quatro minutos mais tarde, após belo passe de Morgan Rogers. O centroavante se projetou entre os zagueiros e recebeu livre. Ele bateu rasteiro e o goleiro não conseguiu realizar a intervenção. João Pedro volta a marcar um hat-trick após nove meses . A equipe do Coventry descontou aos 30 minutos , quando o brasileiro Gustavo Hamer recuperou a bola no campo de defesa e acionou Asante em velocidade. O jogador saiu do campo de defesa, ganhou dos defensores e rolou para Mason-Clark, que chutou livre, sem chances para Dibu. O lance chegou a ser revisado pelo VAR.",
+          "manchete": false
+        },
+        {
+          "n": 2,
+          "titulo": "Coventry x Chelsea na Premier League: onde assistir ao vivo, horário e escalações - Estadão",
+          "url": "https://www.estadao.com.br/esportes/futebol/coventry-x-chelsea-na-premier-league-onde-assistir-ao-vivo-horario-e-escalacoes",
+          "dominio": "estadao.com.br",
+          "data": "Sun, 27 Dec 2026 13:30:00 GMT",
+          "trecho": "O Chelsea enfrenta o Coventry City neste domingo, às 11h, pela 17ª rodada da Premier League. O jogo marca o reencontro com Frank Lampard, ídolo do Chelsea e atual técnico do Coventry. O Chelsea, em 10º lugar com 23 pontos, busca a primeira vitória desde 5 de dezembro. O Coventry, 16º com 16 pontos, tenta se afastar da zona de rebaixamento. Xabi Alonso não terá Reece James e Cole Palmer, enquanto Lampard não contará com Josh Eccles e Taiwo Awoniyi por lesão. [...] O Chelsea enfrenta o Coventry City neste domingo (27), às 11h (de Brasília), fora de casa, pela 17ª rodada da Premier League. A partida marca o reencontro do clube londrino com Frank Lampard, um dos maiores ídolos de sua história e atual treinador do adversário. A equipe de Xabi Alonso busca a primeira vitória desde o dia 5 de dezembro, quando superou o Liverpool por 3 a 0. Nas últimas duas rodadas, o Chelsea empatou com o Manch",
+          "completo": "Por que a Netflix não pode comprar Copa do Mundo com exclusividade no Brasil como nos EUA Negociações para 2030 envolvem gigantes do mercado, mas legislação brasileira impõe restrições e pode mudar o modelo de transmissão. Crédito: Colunista: Marcel Rizzo Edição: Luma Oliveira O Chelsea enfrenta o Coventry City neste domingo, às 11h, pela 17ª rodada da Premier League. O jogo marca o reencontro com Frank Lampard, ídolo do Chelsea e atual técnico do Coventry. O Chelsea, em 10º lugar com 23 pontos, busca a primeira vitória desde 5 de dezembro. O Coventry, 16º com 16 pontos, tenta se afastar da zona de rebaixamento. Xabi Alonso não terá Reece James e Cole Palmer, enquanto Lampard não contará com Josh Eccles e Taiwo Awoniyi por lesão. O Chelsea enfrenta o Coventry City neste domingo (27), às 11h (de Brasília), fora de casa, pela 17ª rodada da Premier League . A partida marca o reencontro do clube londrino com Frank Lampard , um dos maiores ídolos de sua história e atual treinador do adversário. A equipe de Xabi Alonso busca a primeira vitória desde o dia 5 de dezembro, quando superou o Liverpool por 3 a 0. Nas últimas duas rodadas, o Chelsea empatou com o Manchester City por 3 a 3 e perdeu para o Aston Villa por 2 a 0. Chelsea enfrenta o Coventry City fora de casa Com 23 pontos, os Blues ocupam a décima colocação do Campeonato Inglês e tentam se aproximar da zona de classificação para a próxima edição da Liga dos Campeões. De volta à elite do futebol inglês nesta temporada, o Coventry soma 16 pontos e ocupa a 16ª colocação, com três de vantagem sobre o Ipswich Town, primeiro time da zona de rebaixamento. Para o confronto, Xabi Alonso não poderá contar com Reece James, lesionado, e Cole Palmer, suspenso. A presença do brasileiro João Pedro entre os titulares ainda é dúvida. Do outro lado, Lampard tem dois desfalques por lesão: Josh Eccles e Taiwo Awoniyi. Leia também - Zagueiro do Real Madrid manda recado a Endrick sobre saída e defende Vinícius Júnior - Flaco López e Gustavo Gómez concorrem contra Messi no Rei da América; veja finalistas e histórico COVENTRY X CHELSEA: SAIBA TUDO SOBRE O JOGO DA PREMIER LEAGUE - Data : 27/12 (domingo) - Horário : 11h (de Brasília) - Local : Ricoh Arena, Coventry ONDE ASSISTIR COVENTRY X CHELSEA AO VIVO - Disney+ (streaming) PROVÁVEL ESCALAÇÃO DO COVENTRY Coventry: Rushworth; Thomas, Amenda e Pinnock; Ewijk, Yirenkyi, Torp e Mfuni; Rudoni, Hamer e Thomas-Asante. Técnico: Frank Lampard. PROVÁVEL ESCALAÇÃO DO CHELSEA Chelsea : Dibu Martínez; Gusto, Acheampong, Fofana e Chavarría; Caicedo, Lavia e Rogers; Estevão, Pedro Neto e Welbeck. Técnico: Xabi Alonso. Foto do autor Mauro BetingMauro BetingFoto do autor Marcel RizzoMarcel RizzoFoto do autor Rodrigo CapeloRodrigo Capelo",
+          "manchete": false
+        },
+        {
+          "n": 3,
+          "titulo": "João Pedro faz três no 3 a 1 do Chelsea sobre o Coventry e liga alerta na Premier League",
+          "url": "https://www.brasileirao.com.br/joao-pedro-chelsea-coventry-gols",
+          "dominio": "brasileirao.com.br",
+          "data": "Sun, 27 Dec 2026 17:14:46 GMT",
+          "trecho": "Quatro minutos separaram o terceiro gol da saída de campo. De volta ao time titular neste domingo (27), João Pedro marcou todos os gols do Chelsea na vitória por 3 a 1 sobre o Coventry City, pela Premier League, e foi substituído após sentir dores no joelho direito. Danny Welbeck entrou no lugar do brasileiro. [...] Por que a volta de João Pedro chamou atenção? Segundo o Chelsea, o brasileiro voltou a começar uma partida pela primeira vez desde outubro, quando enfrentou o Everton. O atacante passou cerca de dois meses afastado por uma lesão na coxa. Contra o Coventry, voltou a liderar o ataque na escalação de Xabi Alonso. [...] O que aconteceu depois do terceiro gol? De acordo com a Associated Press, João Pedro esticou a perna para tentar alcançar a bola, sentiu o joelho direito e pediu atendimento. O brasileiro deixou o campo aos 66 minutos e conversou brevemente com Xabi Alonso a camin",
+          "completo": "Quatro minutos separaram o terceiro gol da saída de campo. De volta ao time titular neste domingo (27), João Pedro marcou todos os gols do Chelsea na vitória por 3 a 1 sobre o Coventry City, pela Premier League, e foi substituído após sentir dores no joelho direito . Danny Welbeck entrou no lugar do brasileiro. Por que a volta de João Pedro chamou atenção? Segundo o Chelsea, o brasileiro voltou a começar uma partida pela primeira vez desde outubro, quando enfrentou o Everton. O atacante passou cerca de dois meses afastado por uma lesão na coxa. Contra o Coventry, voltou a liderar o ataque na escalação de Xabi Alonso. A volta aos gramados já havia acontecido na derrota por 2 a 0 para o Aston Villa, em 21 de dezembro. João Pedro saiu do banco no segundo tempo e chegou a balançar a rede, em um lance anulado por impedimento, conforme o relato oficial do Chelsea. Leia também: Premier LeagueSadio Mané faz três gols em 2 minutos e 56 segundos na Premier League e descobre o recorde numa conversa após o apito final Ilustração do recorde de Sadio Mané com atacante de costas e bola junto à rede no St Mary's Stadium. Premier LeagueCoventry City 1 x 3 Chelsea na Premier League: quem decide o jogo na volta ao time Foto de Chelsea Premier LeaguePremier League tem três jogos neste domingo e guarda um clássico para fechar a rodada Foto de Chelsea x Manchester United Como João Pedro marcou os três gols? O primeiro saiu aos 7 minutos , em uma jogada pela direita. Cole Palmer acionou Malo Gusto, que cruzou para João Pedro finalizar de perto. O gol deu ao Chelsea a vantagem que o time levou para o intervalo na casa do Coventry. 3 a 1 3 26 8º lugar Na etapa final, Cole Palmer deu o passe para o segundo gol, aos 56. Aos 62, Morgan Rogers encontrou o atacante em movimento. João Pedro bateu rasteiro e cruzado para ampliar a vantagem, em uma finalização diferente das duas primeiras, concluídas perto da meta. Recomendados para você: Premier LeagueAlisson faz 57 defesas no Campeonato Inglês e fica 70 atrás do goleiro que lidera o ranking da temporada 2025/26 Goleiro de uniforme azul espalma uma bola junto à trave em um estádio inglês Premier LeagueHaaland faz dois contra o Hull City, marca em Newcastle e muda de novo sua posição na artilharia histórica da Premier League Ilustração de um atacante de azul-claro finalizando contra o gol em Newcastle, em alusão à marca de Erling Haaland. Premier LeagueEverton leva 2 a 0 do Sunderland na Premier League e ouve vaias no jogo 600 de Moyes Bola na área diante do gol e das arquibancadas do estádio do Everton em Liverpool Últimas NotíciasMatheus Cunha fica fora até do banco do United contra o Forest e Pochettino explica Camisa vermelha sem escudo sobre um assento vazio no banco de reservas, com o gramado de Old Trafford ao fundo. FlamengoRossi entra na mira do River Plate e o prazo do contrato pesa para o Flamengo River Plate x Flamengo em ação O que aconteceu depois do terceiro gol? De acordo com a Associated Press, João Pedro esticou a perna para tentar alcançar a bola, sentiu o joelho direito e pediu atendimento. O brasileiro deixou o campo aos 66 minutos e conversou brevemente com Xabi Alonso a caminho do banco de reservas. O Coventry descontou depois da saída do atacante. Ephron Mason-Clark marcou em uma jogada que passou por revisão do VAR. O placar de 3 a 1 deu ao Chelsea a oitava posição naquele momento da 17ª rodada do Campeonato Inglês, com 26 pontos. - Antes do intervalo O Chelsea abriu o placar cedo. Palmer participou da construção da jogada, enquanto Malo Gusto deu o último passe para a conclusão do brasileiro. - Na volta do intervalo João Pedro marcou duas vezes em seis minutos. Palmer serviu o atacante dentro da área e Rogers deu o passe em profundidade para o terceiro gol. - Depois da substituição Welbeck terminou a partida no comando do ataque do Chelsea. O time de Frank Lampard descontou com Mason-Clark, que também havia começado o jogo no banco. Quando João Pedro perdeu jogos pela Seleção Brasileira? Em setembro, João Pedro estava na lista de Carlo Ancelotti para os amistosos contra Austrália e Índia. A Confederação Brasileira de Futebol anunciou em 16 de setembro que Martinelli , meio-campista do Fluminense, assumiria a vaga do atacante, cortado por lesão antes da apresentação. Segundo o ge, naquele episódio o atacante machucou o joelho ao cair após uma disputa pelo alto diante do Hull City. Ele seguiu em campo e chegou a marcar, mas continuou com dores e passou por exames antes do corte da Seleção Brasileira. O que o Chelsea tem pela frente? O próximo compromisso é contra o Ipswich Town , em 30 de dezembro, fora de casa, segundo o calendário oficial do Chelsea. Na sequência, a equipe recebe o Newcastle em Stamford Bridge, em 3 de janeiro, na primeira partida do clube em 2027. Até a publicação, o Chelsea ainda não havia divulgado um diagnóstico para o incômodo no joelho direito nem confirmado se João Pedro estará à disposição contra o Ipswich. Welbeck, que começou a partida c",
+          "manchete": false
+        },
+        {
+          "n": 4,
+          "titulo": "João Pedro brilha com três gols e Chelsea vence na visita ao Coventry (3-1) | GZH",
+          "url": "https://gauchazh.clicrbs.com.br/esportes/noticia/2026/12/joao-pedro-brilha-com-tres-gols-e-chelsea-vence-na-visita-ao-coventry-3-1-cmy63lj6201pq012vrcft16qq.html",
+          "dominio": "gauchazh.clicrbs.com.br",
+          "data": "Sun, 27 Dec 2026 17:04:11 GMT",
+          "trecho": "João Pedro foi o protagonista ao marcar três gols na vitória do Chelsea por 3 a 1, fora de casa, sobre o Coventry, neste domingo (27), pela 17ª rodada da Premier League. O atacante brasileiro comemorou em grande estilo seu retorno à equipe titular dos 'Blues', pela primeira vez em dois meses e após se recuperar de uma lesão. [...] Após um susto inicial, uma chance clara criada pelo Coventry, o brasileiro aproveitou um cruzamento de Malo Gusto para balançar a rede aos 7 minutos. O Coventry ainda criou outras duas oportunidades que levaram perigo (30' e 47'), mas sem sucesso. A equipe londrina, por sua vez, mostrou maior eficiência com mais dois gols de João Pedro no segundo tempo (56' e 62'), que definiram a partida. Nesses dois lances, ele recebeu assistências de Cole Palmer e Morgan Rogers. [...] \"I'm back! (Eu voltei!)\", gritou o jogador brasileiro para uma câmera de televisão após con",
+          "completo": "",
+          "manchete": false
+        },
+        {
+          "n": 5,
+          "titulo": "Cria do Grêmio faz mais gols que Haaland na Premier League",
+          "url": "https://www.terra.com.br/esportes/brasil/cria-do-gremio-faz-mais-gols-que-haaland-na-premier-league,9a9a0ffc6055ed804216e220bc59a99cqvx50sre.html",
+          "dominio": "terra.com.br",
+          "data": "Sun, 27 Dec 2026 17:15:19 GMT",
+          "trecho": "Cria do Grêmio faz mais gols que Haaland na Premier League Com cinco gols nos últimos quatro jogos, o brasileiro começa a reunir argumentos para entrar no radar da Seleção Brasileira. A atuação mais recente foi particularmente marcante. Na vitória por 2 a 0 sobre o Chelsea, em Stamford Bridge, no dia 21 de dezembro, ele brilhou em campo. Alysson marcou os dois gols da equipe comandada por Unai Emery. O resultado confirmou a importância crescente do jovem atacante, que voltou a decidir em um dos palcos mais exigentes do futebol inglês. [...] Mais eficiente do que Erling Haaland Do Grêmio para o radar da Seleção Na Inglaterra, encontrou um contexto competitivo diferente e precisou de tempo para se adaptar, também condicionado por problemas físicos. Unai Emery foi importante nesse processo. O treinador espanhol não apressou a integração do brasileiro e permitiu que o atacante ganhasse exper",
+          "completo": "",
+          "manchete": false
+        }
+      ],
+      "n": 2
+    },
+    {
+      "manchete": "Jeffinho se reapresenta ao Botafogo, mas não deve continuar no clube em 2027",
+      "veiculo": "ge",
+      "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQblFKT2U1OWhyRjh3OUFFd2s0U1Bmdlh5ZEJpcjc4TGQ2Q21BQm5sdkVZY1k2Ui1FeVdCRWxIQ0NEb3RiWm40SnJfX0VyUzFmY2d0dmc2NEpZbW9tUVJ5NEZFMmt3NEJ2TFlfdzVFOXg4cXc5c2ZCWE9rWG9ab2c4T0tpWnU4OENHbUNNbW9ENVJ3d3F5R0VlNU0weEhDQTlfUkR0Um84R3NSVGV3ZU9pRWM3emUwaEFhb1AwR1doRTJ5clB5eFRxYnp5Z2thQ2pERFVGLTZaT2tTWHVT0gHrAUFVX3lxTFBGQWI5OE5FNnlrQ1VENWdKX3lmaG5CY0ZEbTJsTjVvQlprV0VJanhLb3ZfbTl5Q3YzbFU5ckR2UDVKRF8zSl9EZXZQbXpOdnRLbHdDX2ZFQmtKX0NJLTlTVXgzeWlmZFlzZG1ITkVRblowZU9NQzNxbDJzZW13WWJyX1FUSVJNd3pNTzlQWnpDYnFuSUgwX3B0MGVILUpJTnRQaHA4V09WcW9iVWJOS3lpWlhKUU5PQktJS2ItMEdoT2hVaGd1N19iMVg3VmdIQlNjWnVFVHQwcmdwMm5iYTBNbGFLd0ZMOHZYWmc?oc=5",
+      "assunto": "Jeffinho se reapresenta ao Botafogo, mas deve deixar o clube",
+      "editoria": "mercado da bola",
+      "nota": 7,
+      "violencia": false,
+      "checagem": {
+        "afirmacoes": [
+          {
+            "texto": "Jeffinho se reapresentou ao Botafogo junto com parte do elenco neste sábado para iniciar a preparação para o Campeonato Carioca.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              5
+            ],
+            "independentes": 2,
+            "oficial": false,
+            "veiculos": [
+              "ge",
+              "Correio Braziliense"
+            ],
+            "reconhecidos": 2
+          },
+          {
+            "texto": "O atacante Jeffinho retorna de empréstimo ao clube.",
+            "status": "FONTE ÚNICA",
+            "fontes": [
+              1
+            ],
+            "independentes": 1,
+            "oficial": false,
+            "veiculos": [
+              "ge"
+            ],
+            "reconhecidos": 1
+          }
+        ],
+        "fato_central": "Jeffinho se reapresentou ao Botafogo neste sábado para iniciar a preparação para o Carioca, retornando de empréstimo.",
+        "ressalvas": "A manchete menciona que ele não deve continuar no clube em 2027, mas o fato central das matérias traz apenas a reapresentação.",
+        "lados": "",
+        "data_do_fato": "26/12/2026",
+        "veredito": "PASSA",
+        "motivo": "O fato central sobre a reapresentação de Jeffinho ao Botafogo está confirmado pelas fontes encontradas e é recente.",
+        "ajustes": [
+          "rebaixei \"O atacante Jeffinho retorna de empréstimo ao clube…\" (só 1 veículo independente, sem fonte oficial)"
+        ]
+      },
+      "fontes": [
+        {
+          "n": 1,
+          "titulo": "Com Jeffinho, Botafogo se apresenta e inicia preparação para o Carioca | Ge",
+          "url": "https://ge.globo.com/futebol/times/botafogo/noticia/2026/12/26/com-jeffinho-botafogo-se-apresenta-e-inicia-preparacao-para-o-carioca.ghtml",
+          "dominio": "ge.globo.com",
+          "data": "Sat, 26 Dec 2026 20:05:07 GMT",
+          "trecho": "Após rebaixamento para Série B, Botafogo se reapresenta hoje Após rebaixamento para Série B, Botafogo se reapresenta hoje Adicione o ge aos Favoritos do Google Adicionar Parte do elenco do Botafogo se apresentou neste sábado para a preparação para o Carioca. O grupo é formado pela maioria dos jovens do sub-20. As atividades serão feitas por Rodrigo Bellão. Jovens do Botafogo se apresentam — Foto: Arthur Barreto / BFR [...] Jeffinho, que retorna de empréstimo, se apresentou junto ao elenco. Com poucas oportunidades, Domingo Andrade também teve a apresentação antecipada. O restante do elenco irá se apresentar no dia 3 de janeiro, junto com o técnico Pezzolano e sua nova comissão técnica. Apresentação do Botafogo — Foto: Arthur Barreto / BFR As duas primeiras rodadas do Carioca serão feitas com Rodrigo Bellão e o grupo que se apresentou neste sábado. Depois, Pezzolano e o elenco principal i",
+          "completo": "Após rebaixamento para Série B, Botafogo se reapresenta hoje Após rebaixamento para Série B, Botafogo se reapresenta hoje Adicione o ge aos Favoritos do Google Adicionar Parte do elenco do Botafogo se apresentou neste sábado para a preparação para o Carioca. O grupo é formado pela maioria dos jovens do sub-20. As atividades serão feitas por Rodrigo Bellão. Jovens do Botafogo se apresentam — Foto: Arthur Barreto / BFR Jeffinho, que retorna de empréstimo, se apresentou junto ao elenco. Com poucas oportunidades, Domingo Andrade também teve a apresentação antecipada. O restante do elenco irá se apresentar no dia 3 de janeiro, junto com o técnico Pezzolano e sua nova comissão técnica. Apresentação do Botafogo — Foto: Arthur Barreto / BFR As duas primeiras rodadas do Carioca serão feitas com Rodrigo Bellão e o grupo que se apresentou neste sábado. Depois, Pezzolano e o elenco principal iniciam a temporada. Veja lista: Goleiros: Cleber Lucas e Rhyan Luca Defensores: Abdias, Anthony, Justino, Marquinhos e Riquelme Meias: Bernardo Valim, Caio Valle, Cauã Zappelini, Domingos Andrade, Santiago e Wallace Davi Atacantes: Felipe Januário, Jeffinho, Juninho, Kadir, Kauan Toledo, Lucas Emanuel e Matheusinho. Assista: tudo sobre o Botafogo no ge, na Globo e no sportv",
+          "manchete": false
+        },
+        {
+          "n": 2,
+          "titulo": "Botafogo revê folha de R$ 25 milhões mensais após a queda e muda os planos para a Série B",
+          "url": "https://www.brasileirao.com.br/botafogo-folha-salarial-serie-b-2027",
+          "dominio": "brasileirao.com.br",
+          "data": "Sun, 27 Dec 2026 13:49:39 GMT",
+          "trecho": "Leia também: BotafogoBotafogo se reapresenta com Jeffinho e começa o Carioca com o grupo da base Botafogo em ação De quanto é o corte previsto na folha? O ge informou que o futebol alvinegro gastava R$ 25 milhões mensais com salários em 2026. Se o Botafogo fechar a folha dentro da faixa projetada para a próxima temporada, a despesa mensal cairá de R$ 10 milhões a R$ 13 milhões sobre essa referência. O gasto mensal em dois cenários Valores mensais segundo o ge. [...] Que contratos entram na conta do Botafogo? A diretoria começou pelo grupo de jogadores em fim de contrato. O caso mais claro é o de Allan, que confirmou a despedida em entrevista ao jornal italiano Corriere dello Sport em 23 de dezembro. O vínculo do volante vai até o fim do mês. [...] O ge identificou Marçal entre os jogadores cujos contratos chegam ao fim de 2026. O mesmo levantamento apontou que o Botafogo avaliava manter ",
+          "completo": "Quando a temporada termina, o torcedor costuma olhar para a lista de reforços. No Botafogo, as decisões de mercado passam pelo orçamento. Depois do rebaixamento, a folha salarial do Botafogo tem projeção de R$ 12 milhões a R$ 15 milhões por mês para a Série B, segundo o ge. O ajuste passa por renovações e possíveis vendas. Como o Botafogo caiu para a Série B? A queda foi confirmada na última rodada do Brasileirão de 2026. Em 2 de dezembro, o Santos venceu por 4 a 0 na Vila Belmiro, conforme o registro oficial da Confederação Brasileira de Futebol. O resultado deixou o clube carioca dependente dos placares dos concorrentes. O Grêmio venceu o Mirassol por 1 a 0 e ultrapassou o Botafogo, que terminou na 17ª posição, com 43 pontos . A queda marcou a volta à segunda divisão depois de cinco temporadas na elite. A última participação na Série B havia sido em 2021. Leia também: BotafogoBotafogo acerta com Jair e evita um custo na chegada do volante do Vasco Botafogo x Atlético-MG em ação BotafogoBotafogo encaminha chegada de Ademir após reviravolta no contrato com o Bahia Foto de Botafogo x Bahia BotafogoBotafogo se reapresenta com Jeffinho e começa o Carioca com o grupo da base Botafogo em ação De quanto é o corte previsto na folha? O ge informou que o futebol alvinegro gastava R$ 25 milhões mensais com salários em 2026. Se o Botafogo fechar a folha dentro da faixa projetada para a próxima temporada, a despesa mensal cairá de R$ 10 milhões a R$ 13 milhões sobre essa referência. O gasto mensal em dois cenários Valores mensais segundo o ge. Recomendados para você: BotafogoBotafogo acerta com Jair após saída do Vasco e reencontro pesa na negociação Camisa listrada em preto e branco e bola junto à lateral de um campo de futebol, em alusão ao Botafogo. BotafogoBotafogo encaminha acerto com Jair após impasse salarial tirar o volante do Vasco Chuteiras pretas e brancas junto a uma bola na lateral de um campo de futebol no Rio de Janeiro BotafogoBotafogo traz Pezzolano e um trio de confiança com experiência de acesso para a Série B Bolas e cones de treino junto a coletes pretos e brancos na lateral de um gramado, em alusão ao Botafogo. Champions LeagueTorcedor vê dois clubes da mesma cidade com mando na mesma rodada da Champions League e descobre quando a UEFA pode inverter um deles Torcedor consulta o celular diante de catracas de um estádio europeu em ilustração sobre a tabela da Champions League. VascoVasco acerta venda de Nuno Moreira ao Santos Laguna e ainda tem uma etapa pela frente Vasco x Santos em ação A redução seria de 40% a 52% , conforme o valor final da folha. É no patamar de R$ 12 milhões que o gasto ficaria perto da metade do registrado em 2026. Se a folha chegar a R$ 15 milhões, o corte será de 40%. Que contratos entram na conta do Botafogo? A diretoria começou pelo grupo de jogadores em fim de contrato. O caso mais claro é o de Allan , que confirmou a despedida em entrevista ao jornal italiano Corriere dello Sport em 23 de dezembro. O vínculo do volante vai até o fim do mês. O ge identificou Marçal entre os jogadores cujos contratos chegam ao fim de 2026. O mesmo levantamento apontou que o Botafogo avaliava manter Tiquinho Soares, mesmo sem o atacante ter atingido a meta que acionaria a renovação automática. Cada vínculo pode ter um desfecho próprio. Quais jogadores podem ser negociados? O planejamento divulgado pelo ge inclui avaliar ofertas por jogadores com salários altos e valor de mercado. Na apuração de 14 de dezembro, Danilo aparecia entre os nomes com chance de sair, ao lado do centroavante Arthur Cabral e de Artur, emprestado ao São Paulo. A SAF do Botafogo pediu autorização preventiva para negociar durante o recesso judicial. Segundo a ESPN, em informação repercutida pelo Terra, a Justiça autorizou operações envolvendo 23 jogadores da lista até 6 de janeiro, desde que sejam respeitados os valores mínimos apresentados no processo. Como Pezzolano entra no planejamento? O clube anunciou Paulo Pezzolano em 23 de dezembro. O técnico assinou até dezembro de 2027, com renovação automática por mais um ano em caso de acesso. Ele tem experiência na disputa, pois comandou o Cruzeiro na campanha do título da Série B de 2022. Segundo o ge, a diretoria marcou uma reunião com Pezzolano e o departamento de futebol para comparar os nomes oferecidos ao clube com os atletas já monitorados. Rodrigo Caetano, apontado pela reportagem como futuro executivo, participaria a distância enquanto ainda tinha vínculo com a CBF. O que falta definir antes da Série B? O primeiro compromisso previsto é contra o Sampaio Corrêa, em 13 de janeiro, pelo Campeonato Carioca. A CBF prevê que a Série B comece em 20 de março e termine em 27 de novembro. Os playoffs de acesso estão marcados para 23 e 27 de novembro. As próximas decisões que ajudam a medir o ajuste são as renovações, as transferências efetivadas e as contratações para o elenco de Pezzolano. O gasto mensal de 2027 será conhecido quando a folha estiver consolidada, com os s",
+          "manchete": false
+        },
+        {
+          "n": 3,
+          "titulo": "Botafogo acerta com Jair e evita um custo na chegada do volante do Vasco",
+          "url": "https://www.brasileirao.com.br/botafogo-jair-vasco-transferencia",
+          "dominio": "brasileirao.com.br",
+          "data": "Sat, 26 Dec 2026 23:24:34 GMT",
+          "trecho": "De São Januário para o outro lado da rivalidade carioca, o volante Jair vai trocar de clube sem taxa de transferência. O Botafogo acertou com o jogador por duas temporadas, segundo o ge. O Vasco ofereceu renovação com redução salarial, e o reencontro com Rodrigo Caetano, com quem Jair trabalhou no Atlético-MG, pesou na escolha. [...] Leia também: Foto de Botafogo x Bahia BotafogoBotafogo se reapresenta com Jeffinho e começa o Carioca com o grupo da base Botafogo em ação BotafogoBotafogo acerta com Jair após saída do Vasco e reencontro pesa na negociação Camisa listrada em preto e branco e bola junto à lateral de um campo de futebol, em alusão ao Botafogo.",
+          "completo": "De São Januário para o outro lado da rivalidade carioca, o volante Jair vai trocar de clube sem taxa de transferência . O Botafogo acertou com o jogador por duas temporadas, segundo o ge. O Vasco ofereceu renovação com redução salarial, e o reencontro com Rodrigo Caetano , com quem Jair trabalhou no Atlético-MG, pesou na escolha. Por que o Botafogo não paga pela transferência de Jair? O vínculo de Jair com o Vasco termina na virada do ano. Segundo o ge, o meio-campista fica livre a partir de 1º de janeiro. Assim, o Botafogo pode acertar as condições diretamente com o jogador, sem pagar ao rival pela liberação. O acerto em três pontos Livre a partir de 1º de janeiro Sem taxa ao Vasco Duas temporadas Leia também: BotafogoBotafogo encaminha chegada de Ademir após reviravolta no contrato com o Bahia Foto de Botafogo x Bahia BotafogoBotafogo se reapresenta com Jeffinho e começa o Carioca com o grupo da base Botafogo em ação BotafogoBotafogo acerta com Jair após saída do Vasco e reencontro pesa na negociação Camisa listrada em preto e branco e bola junto à lateral de um campo de futebol, em alusão ao Botafogo. O acerto foi noticiado pela ESPN Brasil neste sábado, 26 de dezembro. O ge informou que Jair assinou por duas temporadas , enquanto o Bolavip descreveu o negócio como um acordo verbal pelo mesmo período. A duração coincide nas duas apurações. Como terminou a negociação para Jair ficar no Vasco? O Vasco tentou manter o volante com uma proposta que previa redução salarial , segundo o ge. Jair recusou as condições e se despediu do clube nas redes sociais em 22 de dezembro, quando agradeceu à torcida e a profissionais com quem trabalhou. Recomendados para você: BotafogoBotafogo encaminha acerto com Jair após impasse salarial tirar o volante do Vasco Chuteiras pretas e brancas junto a uma bola na lateral de um campo de futebol no Rio de Janeiro BotafogoBotafogo traz Pezzolano e um trio de confiança com experiência de acesso para a Série B Bolas e cones de treino junto a coletes pretos e brancos na lateral de um gramado, em alusão ao Botafogo. BotafogoBotafogo fica perto de Ademir para a Série B de 2027 e aguarda assinatura, diz jornalista Chuteiras ao lado de uma bola na linha lateral de um campo de futebol no Rio de Janeiro Premier LeagueHaaland faz dois contra o Hull City, marca em Newcastle e muda de novo sua posição na artilharia histórica da Premier League Ilustração de um atacante de azul-claro finalizando contra o gol em Newcastle, em alusão à marca de Erling Haaland. Últimas NotíciasQuem leva bandeira com mastro de bambu ao clássico descobre que a forma de torcer pode decidir se fica na arquibancada Torcedor de costas ergue uma bandeira listrada em mastro de bambu na arquibancada de um estádio brasileiro. O anúncio oficial do Vasco na chegada do jogador registra que ele foi contratado do Atlético-MG em janeiro de 2023 . Jair passou quatro temporadas em São Januário e fez 91 partidas pelo clube, com seis gols, segundo o levantamento do FogãoNET. Quem ajudou a levar Jair para o Botafogo? Rodrigo Caetano trabalhou com Jair no Atlético-MG em 2021. Segundo o ge, a relação entre os dois foi importante para a escolha do volante. O FogãoNET, com base na apuração de Venê Casagrande, informou que o dirigente procurou o jogador durante as negociações. O ge também relatou sondagens de Internacional e Grêmio, sem informar que os clubes gaúchos tenham apresentado propostas. No sábado do acerto, Caetano participou de reuniões de planejamento com Paulo Pezzolano e o departamento de futebol do Botafogo para discutir a montagem do elenco. Onde Jair se destacou antes de chegar ao Botafogo? O período mais vitorioso do volante foi no Atlético-MG. Jair integrou o elenco campeão do Brasileirão e da Copa do Brasil em 2021 e da Supercopa em 2022. Também fez parte do grupo que venceu três edições consecutivas do Campeonato Mineiro. A torcida do Botafogo já viu Jair marcar em um clássico recente. Conforme a ficha oficial do clube, ele fez o gol do Vasco no empate por 1 a 1 em São Januário, na ida das quartas de final da Copa do Brasil de 2025. - No início da carreira, Jair estreou como profissional pelo Internacional em 2012. Depois de passagens por equipes como Veranópolis e Boa Esporte, ganhou espaço no Juventude em 2018. - A passagem seguinte foi pelo Sport. Segundo o Vasco, o desempenho do volante na reta final do Brasileirão de 2018 o levou ao Atlético-MG no ano seguinte. - No clássico de agosto de 2025, Arthur Cabral abriu o placar para o Botafogo aos oito minutos. Jair empatou aos 17, ainda no primeiro tempo em São Januário. Quando Jair é esperado no Botafogo? O volante é esperado no início de 2027, segundo o ge. O Botafogo prepara o elenco para a Série B após o rebaixamento na última rodada do Brasileiro de 2026. A CBF registra a derrota por 4 a 0 para o Santos na Vila Belmiro. Jair chega como opção para o meio-campo de Pezzolano. O ge informou a previsão de chegada, sem indicar uma data de apresentação. A primeira relação",
+          "manchete": false
+        },
+        {
+          "n": 4,
+          "titulo": "Botafogo encaminha chegada de Ademir após reviravolta no contrato com o Bahia",
+          "url": "https://www.brasileirao.com.br/botafogo-ademir-contrato-bahia",
+          "dominio": "brasileirao.com.br",
+          "data": "Sat, 26 Dec 2026 22:56:43 GMT",
+          "trecho": "Em que pé está a negociação do Botafogo por Ademir? Na ficha oficial do jogador, o Bahia informa que o vínculo vai até o fim de 2026. Segundo o ge, a saída deixaria Ademir livre para defender outro clube sem taxa de transferência ao Tricolor. Esse é o cenário em que o Alvinegro negocia. Leia também: BotafogoBotafogo se reapresenta com Jeffinho e começa o Carioca com o grupo da base Botafogo em ação BotafogoBotafogo acerta com Jair após saída do Vasco e reencontro pesa na negociação",
+          "completo": "",
+          "manchete": false
+        },
+        {
+          "n": 5,
+          "titulo": "Primeiro dos cariocas: veja como foi a reapresentação do Botafogo",
+          "url": "https://www.correiobraziliense.com.br/esportes/2026/12/7559996-primeiro-dos-cariocas-veja-como-foi-a-reapresentacao-do-botafogo.html",
+          "dominio": "correiobraziliense.com.br",
+          "data": "Sun, 27 Dec 2026 12:10:31 GMT",
+          "trecho": "A reapresentação contou com alguns nomes que atuaram no profissional durante a temporada de 2026. Entre eles, o zagueiro Justino, o meia Domingos Andrade e os atacantes Jeffinho, Kadir, Kauan Toledo, Lucas Emanuel. Joias como os meias Cauã Zappelini e Wallace Davi, além do zagueiro Anthony, que ainda não estreou desde que chegou ao Botafogo, em agosto. [...] Rebaixado para a Série B do Brasileirão, o Botafogo passará por uma reformulação para a próxima temporada. Com dívidas bilionárias e a receita impactada por causa do rebaixamento, o Glorioso prevê cortes de gastos e redução significativa da folha salarial para 2027. Dessa forma, o clube planeja montar um elenco com uma folha de R$ 12 milhões a R$ 15 milhões. [...] Veja a lista da reapresentação do Botafogo: Goleiros: Cleber Lucas e Rhyan Luca Defensores: Abdias, Anthony, Justino, Marquinhos e Riquelme Meio-campistas: Bernardo Valim, ",
+          "completo": "",
+          "manchete": false
+        }
+      ],
+      "n": 3
+    }
+  ],
+  "noticias_fora": [],
+  "roteiro": {
+    "gancho_fala": "Brasileira presa na Rússia volta ao Brasil.",
+    "gancho_tela": "De volta ao Brasil",
+    "cenas": [
+      {
+        "noticia": 1,
+        "fala": "A jogadora Lelê Villar voltou ao Brasil neste domingo após passar mais de um ano presa na Rússia. Ela desembarcou em Brasília no mesmo voo de outros cinco brasileiros.",
+        "tela": "Lelê Villar volta ao Brasil",
+        "editoria": "seleção",
+        "destaque": "1 ano",
+        "imagens": [
+          "airport terminal arrivals",
+          "brazilian flag sports",
+          "soccer ball net goal"
+        ],
+        "imagem_ia": "A wide shot of a soccer field with goalposts under bright sunlight, empty stands in the background.",
+        "carimbo": "DE VOLTA",
+        "contexto": "libertada apos prisao na Russia",
+        "de": "Rússia",
+        "detalhes": [
+          "vinte e sete de dezembro"
+        ],
+        "itens": [
+          "Brasília"
+        ],
+        "liga": "Amistoso da Seleção",
+        "modelo": "volta",
+        "nome": "Lelê Villar",
+        "para": "Brasil",
+        "imagem_prompt": "airport terminal arrivals"
+      },
+      {
+        "noticia": 2,
+        "fala": "Na Premier League, o atacante brasileiro João Pedro marcou três gols na vitória do Chelsea por três a um sobre o Coventry City, voltando à equipe titular.",
+        "tela": "Chelsea vence com três de João Pedro",
+        "editoria": "futebol internacional",
+        "destaque": "3 x 1",
+        "imagens": [
+          "soccer ball hitting net",
+          "striker shooting ball",
+          "goalkeeper diving save"
+        ],
+        "imagem_ia": "A football stadium at night seen from the stands, floodlights on, ball resting on the penalty spot.",
+        "carimbo": "FIM DE JOGO",
+        "contexto": "vitoria pela Premier League",
+        "de": "Chelsea",
+        "detalhes": [
+          "três gols"
+        ],
+        "itens": [
+          "Chelsea 3 x 1 Coventry City"
+        ],
+        "liga": "Premier League",
+        "modelo": "resultado",
+        "nome": "João Pedro",
+        "para": "Coventry City",
+        "imagem_prompt": "soccer ball hitting net"
+      },
+      {
+        "noticia": 3,
+        "fala": "E no mercado da bola, Jeffinho se reapresentou ao Botafogo neste sábado para iniciar a preparação visando o Campeonato Carioca, retornando de empréstimo.",
+        "tela": "Jeffinho se reapresenta ao Botafogo",
+        "editoria": "mercado da bola",
+        "destaque": "Retorno",
+        "imagens": [
+          "soccer training ground",
+          "player running pitch",
+          "stadium tunnel view"
+        ],
+        "imagem_ia": "A green soccer pitch with white lines under daytime stadium lights, empty benches nearby.",
+        "carimbo": "EMPRESTADO",
+        "contexto": "retorno ao clube para nova temporada",
+        "de": "clube anterior",
+        "detalhes": [
+          "Carioca"
+        ],
+        "itens": [
+          "Botafogo"
+        ],
+        "liga": "Carioca",
+        "modelo": "emprestimo",
+        "nome": "Jeffinho",
+        "para": "Botafogo",
+        "imagem_prompt": "soccer training ground"
+      }
+    ],
+    "titulo": "Seleção: Lelê Villar volta ao Brasil após prisão na Rússia | VARzeiro",
+    "descricao": "Lelê Villar volta ao Brasil, João Pedro brilha pelo Chelsea e Jeffinho se reapresenta ao Botafogo.",
+    "pergunta": "Qual foi o destaque do dia no futebol? 👇",
+    "hashtags": [
+      "futebol",
+      "selecao",
+      "botafogo"
+    ],
+    "cartao_avisos": [],
+    "fechamento_fala": "Esse foi o giro da bola do VARzeiro. Amanhã tem mais: segue o canal.",
+    "fechamento_tela": "Amanhã tem *mais*",
+    "serie": "Giro da bola"
+  },
+  "duracao_estimada": 42,
+  "alertas": [],
+  "historico": [
+    {
+      "ts": "2026-12-28T13:47:05.197Z",
+      "acao": "criada"
+    },
+    {
+      "ts": "2026-12-28T13:57:22.947Z",
+      "acao": "ajuste: O revisor do canal achou estes problemas. Corrija TODOS, mudando só o texto (os fatos e as fontes não mudam):\n- revisor:"
+    },
+    {
+      "ts": "2026-12-28T13:57:41.812Z",
+      "acao": "ajuste: O revisor do canal achou estes problemas. Corrija TODOS, mudando só o texto (os fatos e as fontes não mudam):\n- revisor:"
+    },
+    {
+      "ts": "2026-12-28T13:57:48.791Z",
+      "acao": "revisor: aprovar depois de 2 correção(ões)"
+    },
+    {
+      "ts": "2026-12-28T13:57:51.282Z",
+      "acao": "aprovada"
+    },
+    {
+      "ts": "2026-12-28T13:57:51.282Z",
+      "acao": "aprovada pelo agente revisor"
+    },
+    {
+      "ts": "2026-12-28T14:00:43.380Z",
+      "acao": "vídeo produzido"
+    },
+    {
+      "ts": "2026-12-28T14:00:43.383Z",
+      "acao": "vídeo aprovado"
+    },
+    {
+      "ts": "2026-12-28T14:00:43.385Z",
+      "acao": "vídeo aprovado pelo agente revisor"
+    },
+    {
+      "ts": "2026-12-28T14:01:10.619Z",
+      "acao": "agendado para 2026-12-28T15:30:00.000Z"
+    },
+    {
+      "ts": "2026-12-28T14:01:19.052Z",
+      "acao": "youtube agendado pelo Buffer"
+    },
+    {
+      "ts": "2026-12-28T14:01:20.648Z",
+      "acao": "tiktok agendado pelo Buffer"
+    },
+    {
+      "ts": "2026-12-28T15:31:07.484Z",
+      "acao": "publicado no instagram"
+    },
+    {
+      "ts": "2026-12-28T15:31:14.969Z",
+      "acao": "publicado no facebook"
+    }
+  ],
+  "descartes_edicao": 2,
+  "revisor": {
+    "modo": "sozinho",
+    "problemas": [],
+    "decisao": "aprovar",
+    "motivos": [],
+    "avisos": [],
+    "tentativas": 2,
+    "passos": [
+      "ajustar (1 problema)",
+      "ajustar (1 problema)",
+      "aprovar"
+    ],
+    "em": "2026-12-28T13:57:48.791Z"
+  },
+  "versao": 3,
+  "telegram_msg": 319,
+  "mensagens": [
+    318,
+    319,
+    321
+  ],
+  "aprovada_em": "2026-12-28T13:57:51.282Z",
+  "producao_pedida": "2026-12-28T13:57:51.282Z",
+  "estilo": "natural",
+  "video": {
+    "produzido_em": "2026-12-28T14:00:43.380Z",
+    "duracao": 40.4,
+    "tamanho_mb": 6.2,
+    "file_id": "BAACAgEAAxkDAAIBQWsya4qW1fGIMnvU2dywF3zqseHxAAIPDQACHteRRSyE9DHUXALCPQQ",
+    "telegram_msg": 321,
+    "prompts": [],
+    "minutos_producao": 1.3,
+    "voz": "Gemini (Puck)",
+    "trilha": {
+      "arquivo": "propria-pulso.mp3",
+      "id": "propria-pulso",
+      "titulo": "Pulso — eletrônico, baixo pulsando, bumbo reto (110 bpm)",
+      "autor": "Robô Jararaca (ferramentas/compor.py)",
+      "licenca": "própria",
+      "fonte": "composta por código, sem amostras de terceiros; copiada do Jararaca (mesmo dono)",
+      "adicionada_em": "2026-11-24T00:00:00.000Z"
+    },
+    "problemas": [],
+    "avisos_fabrica": [],
+    "consertos_fabrica": [],
+    "versao": 1,
+    "imagens": [
+      [],
+      [],
+      []
+    ],
+    "creditos": [],
+    "aprovado_em": "2026-12-28T14:00:43.383Z"
+  },
+  "buffer_auto": {
+    "youtube": {
+      "id": "6b326baec365997e430549d9",
+      "quando": "2026-12-28T15:30:00.000Z",
+      "conta": "Varzeiro",
+      "criado_em": "2026-12-28T14:01:19.052Z"
+    },
+    "tiktok": {
+      "id": "6b326bb0c365997e43054a20",
+      "quando": "2026-12-28T15:30:00.000Z",
+      "conta": "canal.varzeiro",
+      "criado_em": "2026-12-28T14:01:20.648Z"
+    }
+  },
+  "redes": {
+    "instagram": {
+      "id": "18115588310261694",
+      "permalink": "https://www.instagram.com/reel/Dhf1BjbtrP0/",
+      "quando": "2026-12-28T15:31:01+0000"
+    },
+    "facebook": {
+      "id": "2086417955388874",
+      "permalink": "https://www.facebook.com/reel/2086417955388874/",
+      "quando": "2026-12-28T15:31:14.969Z"
+    }
+  }
+}

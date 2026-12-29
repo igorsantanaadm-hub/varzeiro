@@ -112,6 +112,7 @@ async function coletar(cfg, usados, agora = Date.now()) {
     vistos.add(chave);
     if (n.data < limite) { foraDoTempo++; continue; }
     if (r.naoENoticia(n.titulo) || r.ehLance(n.titulo)) { naoNoticia++; continue; }   // lance/golaço: sem imagem do lance, não serve (10/12/2026)
+    if (r.ehSondagem(n.titulo)) { naoNoticia++; continue; }   // sondagem não é notícia (27/12/2026, pedido do Igor)
     if (kUsados.some(u => r.mesmoAssunto(r.chaves(n.titulo), u))) { repetidas++; continue; }
     candidatos.push(n);
     if (candidatos.length >= (cfg.max_candidatos || 120)) break;
@@ -207,7 +208,7 @@ async function checar(cfg, x, fontes) {
   }, required: ['afirmacoes', 'fato_central', 'ressalvas', 'lados', 'data_do_fato', 'veredito', 'motivo'] };
   const pedido = 'HOJE: ' + c.dataBR() + '\nMANCHETE: ' + x.titulo + ' (' + x.veiculo + ')\nAssunto: ' + x.assunto + '\n\nMATÉRIAS ENCONTRADAS:\n' + texto;
   return r.aplicarRegras(await s.gemini(cfg, cfg.atemporal ? P.CHECAGEM_ATEMPORAL : P.CHECAGEM, pedido, schema, 0.1, 'Checagem'), fontes, cfg.veiculos_extras || [],
-    cfg.veiculos_reconhecidos_minimo != null ? cfg.veiculos_reconhecidos_minimo : 1);
+    cfg.veiculos_reconhecidos_minimo != null ? cfg.veiculos_reconhecidos_minimo : 1, cfg.fontes_unicas_confiaveis || []);
 }
 
 // ------------------------------------------------------------------ 4. roteiro do giro
@@ -227,12 +228,12 @@ async function escrever(cfg, noticias, edicao, extra) {
     gancho_fala: { type: 'STRING' }, gancho_tela: { type: 'STRING' },
     cenas: { type: 'ARRAY', items: { type: 'OBJECT', properties: {
       noticia: { type: 'INTEGER' }, fala: { type: 'STRING' }, tela: { type: 'STRING' }, editoria: { type: 'STRING' },
-      destaque: { type: 'STRING' }, contexto: { type: 'STRING' }, imagens: { type: 'ARRAY', items: { type: 'STRING' } }, imagem_ia: { type: 'STRING' },
+      destaque: { type: 'STRING' }, contexto: { type: 'STRING' }, imagens: { type: 'ARRAY', items: { type: 'STRING' } }, imagem_ia: { type: 'STRING' }, imagem_mostra: { type: 'STRING' }, imagem_evita: { type: 'STRING' },
       // cartão por tipo de notícia (15/12/2026): o código confere cada nome e número contra as matérias (robo/modelos.js)
       modelo: { type: 'STRING', enum: M.CHAVES.concat(['foto']) }, carimbo: { type: 'STRING' }, nome: { type: 'STRING' },
       de: { type: 'STRING' }, para: { type: 'STRING' }, liga: { type: 'STRING' },
       itens: { type: 'ARRAY', items: { type: 'STRING' } }, detalhes: { type: 'ARRAY', items: { type: 'STRING' } },
-    }, required: ['noticia', 'fala', 'tela', 'editoria', 'destaque', 'imagens', 'imagem_ia'] } },
+    }, required: ['noticia', 'fala', 'tela', 'editoria', 'destaque', 'imagens', 'imagem_ia', 'imagem_mostra', 'imagem_evita'] } },
     titulo: { type: 'STRING' }, descricao: { type: 'STRING' }, pergunta: { type: 'STRING' }, hashtags: { type: 'ARRAY', items: { type: 'STRING' } },
   }, required: ['gancho_fala', 'gancho_tela', 'cenas', 'titulo', 'descricao', 'pergunta', 'hashtags'] };
   const serie = r.serieDaEdicao(edicao && edicao.nome);
@@ -282,6 +283,8 @@ function arrumarRoteiro(k, noticias, serie, porNoticia = 1, cfg = {}) {
     x.destaque = String(x.destaque || '').trim().slice(0, 30);
     x.contexto = x.destaque ? String(x.contexto || '').trim().slice(0, 60) : '';   // frase-chave do cartão (07/12/2026)
     x.imagem_ia = String(x.imagem_ia || '').trim().slice(0, 600) || x.imagem_prompt;   // descrição para a imagem gerada por IA
+    x.imagem_mostra = String(x.imagem_mostra || '').trim().slice(0, 160);   // o que a cena precisa mostrar e o que não pode (28/12/2026): vão para a conferência
+    x.imagem_evita = String(x.imagem_evita || '').trim().slice(0, 200);
   }
   // cartão por tipo de notícia (15/12/2026): o que não está nas matérias daquela notícia sai do cartão
   k.cartao_avisos = [];

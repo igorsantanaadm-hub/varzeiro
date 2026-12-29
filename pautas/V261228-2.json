@@ -1,0 +1,380 @@
+{
+  "id": "V261228-2",
+  "criada_em": "2026-12-28T13:37:17.905Z",
+  "status": "descartada",
+  "categoria": "giro",
+  "edicao": {
+    "nome": "dia",
+    "tipo": "giro",
+    "texto": "12:30",
+    "publicar_em": "2026-12-28T15:30:00.000Z"
+  },
+  "vence_em": "2026-12-28T23:37:17.905Z",
+  "tema": "Bahia anuncia Wagner Leonardo e provoca rival nas redes · Corinthians acerta venda de Andre ao futebol italiano · Retrospectiva aponta títulos do Palmeiras e queda da seleção",
+  "noticias": [
+    {
+      "manchete": "Corinthians acerta venda de André ao futebol italiano; veja valores",
+      "veiculo": "Terra",
+      "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNWWJxb2dEZVM3ekxOOHhFZ05sRUVXY1BQSzBvQ2EzQVQyckJYU1Zia0VWVExVQjhkTk1LaXd6OWs4d2RWNnZVNTdrbXNZQUx4aUVDWTI5Uk04UWx3N3VFRThWNXJGa19oVmdOZVhEXzVWaGxXUFJFQ3c4S3V5dGtOWFVUa1pLT2JBZGE1M1l4Y05KQnpfRlVwV1pkYlBCYXFUN1NTdEhodktfUXdoY3c5STJUTzVFcUtNWHFxZmdmT2JJbVRrWnVrNFdTSHJZS25LNFgxd3d5eDZrWFZpTC1jOVR2Q2gzNElmRVFvaHdvWQ?oc=5",
+      "assunto": "Corinthians acerta venda de Andre ao futebol italiano",
+      "editoria": "mercado da bola",
+      "nota": 8,
+      "violencia": false,
+      "checagem": {
+        "afirmacoes": [
+          {
+            "texto": "O Corinthians acertou a venda do volante André (também citado como André Luiz) para o futebol italiano, com negociação avançada ou venda acertada com o Napoli.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              3,
+              5,
+              6,
+              7
+            ],
+            "independentes": 5,
+            "oficial": false,
+            "veiculos": [
+              "revistaoeste.com",
+              "clicrbs.com.br",
+              "Terra",
+              "dongqiudi.com",
+              "jadwallive.com"
+            ],
+            "reconhecidos": 2
+          }
+        ],
+        "fato_central": "O Corinthians acertou a venda do volante André ao futebol italiano, com negociação avançada ou destino definido no Napoli.",
+        "ressalvas": "Detalhes específicos de valores milionários extras e exatidão da quantia aparecem apenas em manchetes secundárias e fontes específicas.",
+        "lados": "",
+        "data_do_fato": "28/12/2026",
+        "veredito": "PASSA",
+        "motivo": "O fato central sobre a venda do volante André para o futebol italiano/Napoli está devidamente confirmado pelas matérias principais e manchetes válidas.",
+        "ajustes": []
+      },
+      "fontes": [
+        {
+          "n": 1,
+          "titulo": "Corinthians pode perder 8 jogadores em 2027; veja a lista com Yuri Alberto e Carrillo",
+          "url": "https://revistaoeste.com/esporte/quem-vai-sair-do-corinthians-2027-saidas-encaminhadas",
+          "dominio": "revistaoeste.com",
+          "data": "Sun, 27 Dec 2026 07:00:00 GMT",
+          "trecho": "Quem vai sair do Corinthians em 2027? Jogador Posição Situação para 2027 --- --- --- Allan Volante Retorna ao Flamengo Matheus Pereira Meio-campista Retorna ao Fortaleza Hugo Farias Lateral-esquerdo Não deve renovar André Volante Negociação avançada com o Napoli [...] André pode deixar o Corinthians para jogar no Napoli Uma das principais revelações das categorias de base do Corinthians nos últimos anos, o volante André está próximo de se transferir para o futebol italiano. A negociação com o Napoli envolve aproximadamente 10 milhões de euros, mas o valor que ficará com o clube paulista ainda depende da conclusão de um acordo com os representantes do atleta. [...] O Corinthians tenta assegurar pelo menos 50% do montante da transferência depois de enfrentar uma disputa judicial com o jogador por atrasos nos pagamentos. Neste sábado, 26 de dezembro, o jornalista italiano Fabrizio Romano in",
+          "completo": "O Corinthians pode começar a temporada de 2027 com pelo menos oito baixas em relação ao elenco que terminou o Campeonato Brasileiro. Entre os jogadores com saídas definidas ou encaminhadas estão Yuri Alberto, André Carrillo, Jesse Lingard e Pedro Raul . A reformulação envolve atletas em fim de contrato, devoluções de jogadores emprestados e negociações que poderão gerar receitas para o clube. Uma das principais novidades é o acordo verbal de Carrillo para retornar ao futebol peruano. Já Yuri Alberto acertou o encerramento antecipado de seu contrato com o Timão e poderá ficar livre no mercado em 4 de janeiro. Leia também: Mercado da bola do Corinthians 2027: contratações, quem chega e quem sai Quem vai sair do Corinthians em 2027? O Corinthians possui jogadores em diferentes estágios de negociação. Enquanto alguns já têm a saída definida, outros dependem da conclusão de acordos envolvendo transferências e empréstimos. Jogador Posição Situação para 2027 --- --- --- Yuri Alberto Centroavante Saída definida para 4 de janeiro André Carrillo Meio-campista Acordo verbal com o Alianza Lima Jesse Lingard Meia-atacante Não deve renovar Pedro Raul Centroavante Empréstimo encaminhado ao Internacional Allan Volante Retorna ao Flamengo Matheus Pereira Meio-campista Retorna ao Fortaleza Hugo Farias Lateral-esquerdo Não deve renovar André Volante Negociação avançada com o Napoli Além dos oito jogadores, o Corinthians deverá concluir a venda do zagueiro Cacá, que já estava emprestado ao Vitória durante a temporada de 2026. Leia também Por que times brasileiros estão contratando pouco para 2027? Entenda Yuri Alberto deixa o Corinthians depois de abrir mão de R$ 164 milhões A saída de maior repercussão envolve Yuri Alberto. O centroavante e a diretoria corintiana chegaram a um acordo em 20 de dezembro para encerrar a disputa judicial iniciada pelo jogador. O contrato, que originalmente terminaria em julho de 2030, passou a ter validade somente até 4 de janeiro de 2027 . O acordo estabelece as seguintes condições: - O Corinthians terá direito a 50% do valor de uma eventual transferência concluída até 4 de janeiro. - Depois dessa data, Yuri Alberto poderá assinar gratuitamente com outra equipe. - O atacante abriu mão de mais de R$ 19 milhões referentes a pagamentos atrasados. - O jogador também deixou de ter direito a aproximadamente R$ 145 milhões previstos no restante do contrato anterior. Com isso, o Corinthians evitou compromissos financeiros que somavam cerca de R$ 164 milhões. Carrillo encaminha retorno ao futebol peruano depois de 15 anos André Carrillo está próximo de encerrar sua passagem pelo Corinthians. O meio-campista possui contrato até 31 de dezembro de 2026 e chegou a um acordo verbal para retornar ao Alianza Lima, clube que o revelou. Segundo a rádio peruana RPP , o jogador deverá assinar um contrato válido por duas temporadas. A transferência ainda depende da assinatura dos documentos. Caso a negociação seja concretizada, Carrillo voltará a disputar o Campeonato Peruano depois de 15 anos atuando no exterior. Por que Jesse Lingard vai sair do Corinthians? Uma das contratações de maior repercussão do Corinthians em 2026, o inglês Jesse Lingard não conseguiu atingir as metas necessárias para a renovação automática de seu contrato. O meia-atacante também não está entre as prioridades da nova diretoria, comandada pelo presidente eleito Sergio Janikian. Números de Lingard pelo Corinthians em 2026 - Partidas: 34 - Gols: 2 - Assistências: 1 - Participações diretas em gols: 3 A avaliação da comissão técnica é que o inglês não apresentou a intensidade e a força física necessárias para se consolidar entre os titulares. Com o encerramento do contrato em dezembro, Lingard deverá ficar livre para procurar outra equipe. Pedro Raul está próximo de trocar o Corinthians pelo Internacional O Corinthians encaminhou o empréstimo de Pedro Raul ao Internacional até dezembro de 2027. O centroavante perdeu espaço durante a temporada e poderá ser uma das principais saídas do setor ofensivo, ao lado de Yuri Alberto. Em 2026, Pedro Raul disputou 39 partidas pelo Timão, marcou dois gols e distribuiu duas assistências. Seu contrato com o clube paulista é válido até dezembro de 2028. A transferência ainda depende da conclusão dos procedimentos contratuais e da regularização dos impedimentos que afetam o registro de reforços pelo clube gaúcho. Leia também: Pedro Raul: por que o empréstimo é um bom negócio para Corinthians e Internacional? Allan e Matheus Pereira deixam o Corinthians no fim de dezembro Dois jogadores que chegaram ao Parque São Jorge por empréstimo em 2026 deverão retornar aos clubes de origem. Allan O Corinthians decidiu não exercer a opção de compra de Allan, estabelecida em 2 milhões de euros, aproximadamente R$ 12,9 milhões na época da negociação. O volante retornará ao Flamengo e será avaliado pelo técnico Joaquín Papa antes de uma definição sobre seu futuro. Matheus Pereira O meio-campista Matheus Pereira retornará ao Fo",
+          "manchete": false
+        },
+        {
+          "n": 2,
+          "titulo": "Quem se salvou no Corinthians em 2026? Veja os destaques da temporada",
+          "url": "https://www.infotimao.com.br/post/corinthians-cinco-destaques-temporada-2026",
+          "dominio": "infotimao.com.br",
+          "data": "Sat, 26 Dec 2026 02:06:26 GMT",
+          "trecho": "Quem se salvou no Corinthians em 2026? Veja cinco destaques da temporada André Luiz vai da consolidação no Corinthians à Seleção Brasileira Em seu segundo ano como profissional, André Luiz chegou aos 20 anos como uma das principais revelações recentes das categorias de base do Corinthians e um dos jogadores mais valorizados do elenco alvinegro. O volante conquistou a titularidade, ganhou liberdade para participar da construção das jogadas e passou a aparecer com frequência no campo ofensivo. Ao longo de 44 partidas, marcou seis gols e distribuiu duas assistências. [...] A evolução no Parque São Jorge também chamou a atenção de Carlo Ancelotti. Convocado pela primeira vez para a Seleção Brasileira principal, o Filho do Terrão estreou como titular diante do Japão e voltou a entrar em campo na goleada por 7 a 0 sobre Singapura, na última Data Fifa do ano. O desempenho despertou ainda o inte",
+          "completo": "Quem se salvou no Corinthians em 2026? Veja cinco destaques da temporada Gustavo Henrique, Matheus Bidu, André Luiz, Rodrigo Garro e Kaio César marcaram 34 dos 74 gols do Timão em jogos oficiais na temporada. Kaio César beija o escudo do Corinthians durante comemoração de gol na temporada de 2026. Kaio César foi um dos protagonistas da reação do Corinthians na reta final do Campeonato Brasileiro de 2026. Foto: Rodrigo Gazzanel / Agência Corinthians Na estreia pelo Corinthians, Kaio César deu o passe de calcanhar para Yuri Alberto encobrir o goleiro Rossi e fechar a vitória por 2 a 0 sobre o Flamengo, na decisão da Supercopa do Brasil . Dez meses depois, em Belém, coube ao próprio atacante marcar o último gol do Timão em 2026. Dessa vez, o que estava em jogo era a permanência na Série A do Campeonato Brasileiro. Entre um momento e outro, o torcedor corinthiano viu a expectativa criada pela conquista do primeiro título nacional da temporada dar lugar à frustração. Campeão da Copa do Brasil em 2025, o Corinthians caiu diante do Novorizontino na semifinal do Campeonato Paulista, foi eliminado pelo Internacional nas oitavas de final da Copa do Brasil e se despediu da Libertadores nas quartas de final, diante do Estudiantes . No Brasileirão, a equipe chegou à última rodada ainda ameaçada pelo rebaixamento e precisou de uma reação sob o comando de Clarence Seedorf para assegurar a permanência na elite e conquistar uma vaga na Copa Sul-Americana de 2027. Em meio às dificuldades dentro e fora de campo, cinco jogadores ganharam destaque pela regularidade, pela evolução ao longo da temporada ou pelo peso de suas atuações em momentos decisivos. Gustavo Henrique, Matheus Bidu, André Luiz, Rodrigo Garro e Kaio César foram os escolhidos pelo InfoTimão para esta retrospectiva. Juntos, os cinco marcaram 34 dos 74 gols do Corinthians em 63 partidas oficiais, o equivalente a 45,9% da produção ofensiva da equipe em 2026. Gustavo Henrique, o capitão que virou artilheiro Gustavo Henrique conduz a bola com a braçadeira de capitão do Corinthians. Gustavo Henrique assumiu a braçadeira de capitão em diversas oportunidades e terminou 2026 como terceiro maior artilheiro do Corinthians. Foto: Rodrigo Coca / Agência Corinthians Poucos jogadores tiveram tanta influência nas duas áreas quanto Gustavo Henrique na temporada de 2026. Uma das principais lideranças do elenco, o zagueiro ganhou espaço também entre os protagonistas do ataque corinthiano. Com nove gols em 54 partidas, o camisa 13 terminou o ano atrás apenas de Yuri Alberto, com 11, e Kaio César, com dez, na artilharia do Timão. O defensor ainda contribuiu com três assistências e foi o jogador de linha com mais minutos em campo, somando 4.842. A força no jogo aéreo ganhou especial importância durante a fase de grupos da Libertadores. Gustavo Henrique marcou nas vitórias sobre Independiente Santa Fe e Peñarol, em Itaquera, e voltou a balançar as redes no reencontro com os colombianos, em Bogotá. Naquela ocasião, aos 48 minutos do segundo tempo, o zagueiro aproveitou um cruzamento de Matheuzinho para garantir o empate por 1 a 1 na altitude colombiana . Segundo a Conmebol, Gustavo Henrique se tornou o primeiro defensor a marcar em três partidas consecutivas da Libertadores desde o argentino Alejandro Donatti, em 2016. A marca coroou uma das melhores temporadas individuais do zagueiro pelo Corinthians, que também assumiu a braçadeira de capitão em diferentes momentos do ano. Matheus Bidu se reinventa com Seedorf e vive ano mais goleador da carreira Matheus Bidu sorri em campo com a camisa 21 do Corinthians. Matheus Bidu ganhou uma nova função com Clarence Seedorf e encerrou a temporada com seis gols pelo Corinthians. Foto: Rodrigo Gazzanel / Agência Corinthians Titular da lateral esquerda durante boa parte da temporada, Matheus Bidu encontrou uma nova maneira de contribuir com o Corinthians justamente no momento mais delicado da campanha no Brasileirão. Com a chegada de Clarence Seedorf, em outubro, o camisa 21 passou a atuar mais adiantado pelo lado esquerdo, com Fabrizio Angileri ocupando a lateral. A mudança aproximou Bidu da área adversária e permitiu ao treinador explorar uma das principais características do jogador, a capacidade de aparecer em condições de finalizar. Os resultados vieram rapidamente. Bidu marcou diante de Vasco, Mirassol e Remo, sendo responsável pela abertura do placar em duas das quatro vitórias conquistadas pelo Timão sob o comando do holandês. Como mostrou o InfoTimão na análise tática da vitória sobre o Mirassol , o primeiro gol daquela partida exemplificou a mudança. Enquanto o Corinthians construía a jogada pela direita, Bidu apareceu nas costas da marcação, na segunda trave, para completar o cruzamento rasteiro de Matheuzinho. O desempenho ganha ainda mais relevância diante das condições físicas do lateral. Desde julho, o jogador convivia com dores provocadas por uma hérnia inguinal e optou por adiar a cirurgia para ajudar o Corinthians na luta contra o",
+          "manchete": false
+        },
+        {
+          "n": 3,
+          "titulo": "Um mês para o Brasileirão 2027; veja como estão os adversários de Grêmio e Juventude | GZH",
+          "url": "https://gauchazh.clicrbs.com.br/esportes/brasileirao/noticia/2026/12/um-mes-para-o-brasileirao-2027-veja-como-estao-os-adversarios-de-gremio-e-juventude-cmy4q337o01mc012v0uekcsfn.html",
+          "dominio": "gauchazh.clicrbs.com.br",
+          "data": "Sun, 27 Dec 2026 08:00:01 GMT",
+          "trecho": "Corinthians O clube perderá dois de seus principais jogadores. Após quase perder o volante André Luiz e o atacante Yuri Alberto de graça, o Timão conseguiu reverter a situação para negociá-los. O primeiro está a caminho do Napoli. O segundo não tem destino definido. Clarence Seedorf segue como técnico. [...] Novorizontino O campeão da Série B quer chegar na elite do futebol brasileiro de maneira positiva. Além do trio do Mirassol que já foi oficializado, o Novorizontivo busca o jovem atacante Gui Negão, do Corinthians. Ele tem termos acertados com o clube paulista, mas está esperando uma oferta do futebol turco para definir o futuro.",
+          "completo": "Reprodução / Flamengo, X Daqui exatamente um mês, no dia 27 de janeiro, a bola vai rolar para o início do Brasileirão 2027 . Grêmio e Juventude são os representantes do Rio Grande do Sul e já visam a principal competição do futebol brasileiro. O Tricolor quer um ano mais tranquilo e sem brigar contra o rebaixamento . O mesmo serve para o clube da Serra Gaúcha, que conseguiu o acesso em 2026 com o segundo lugar na Série B . Os 18 adversários dos gaúchos já estão se preparando para o Brasileirão e Zero Hora te mostra como está cada uma das equipes. Athletico-PR O clube seguirá com Odair Hellmann no comando. Será a sua terceira temporada à frente da equipe. Até o momento, o Furacão não anunciou nenhuma contratação para 2027. Odair pode perder o zagueiro Arthur Dias. O defensor interessa ao Tottenham. Atlético-MG Apesar da queda abrupta de rendimento nas últimas semanas do ano, o Galo seguirá com Eduardo “Barba” Domínguez como treinador. Até o momento, nenhuma contratação foi anunciada. Um dos alvos é o volante Paulo Vitor do Criciúma. Bahia Ricardo Duarte / Inter Rogério Ceni terá algumas modificações no elenco. O zagueiro Kanu está a caminho do São Paulo. Dois jogadores da dupla Gre-Nal devem atuar em Salvador no ano que vem. O clube tem negócios encaminhados com Bruno Gomes, do Inter, e Wagner Leonardo, do Grêmio. Bragantino Antes de contratar, o clube deve perder jogadores. Entre os jogadores que estão de saída do elenco de Vagner Mancini, estão o lateral Hurtado, que treina em separado do time principal, e o atacante Lucas Barbosa, perto de acerto com o Palmeiras. Corinthians Rodrigo Coca / Agência Corinthians/Divulgação O clube perderá dois de seus principais jogadores. Após quase perder o volante André Luiz e o atacante Yuri Alberto de graça, o Timão conseguiu reverter a situação para negociá-los. O primeiro está a caminho do Napoli. O segundo não tem destino definido. Clarence Seedorf segue como técnico. Coritiba O mercado do clube paranaense está bem parado. O zagueiro Jacy deve deixar o Coxa após uma boa temporada. Contratações ainda não foram encaminhadas para o técnico Guila Bossle, que foi efetivado para 2027. Cruzeiro O clube mineiro tem Amuzu como um dos alvos para a próxima temporada. Sem definição sobre renovação com o Grêmio, o atacante ganês pode defender a Raposa em 2027. Outro alvo é o lateral-direito Pedro Lima, que estava no São Paulo. Não há indicativo de saídas, pois não chegaram propostas pelos principais jogadores. Flamengo O atual bicampeão do Brasileirão terá um novo treinador para 2027. O uruguaio Joaquín Papa terá o grande desafio na carreira e assumirá um time que deve se desfazer de alguns nomes, como Luiz Araújo, o qual negocia com o Grêmio — Pedro Gabriel pode ir para o clube carioca —, e Nicolás De la Cruz, que pode voltar ao futebol uruguaio. Fluminense O Tricolor das Laranjeiras será comandado por Marcão em 2027 após efetivação do profissional. A próxima temporada não terá Ganso, que não aceitou proposta de renovação, e de Samuel Xavier, o qual está próximo de acertar com o Vitória. Uma das metas do Fluminense é não perder o volante Martinelli, que é alvo de diversos clubes. Fortaleza Promovido à Série A, o Tricolor do Pici renovou com o técnico Juan Pablo Vojvoda até o final de 2027. O clube cearense negocia com o volante Ronald, do Grêmio, mas deve perder o lateral-direito Maílton para o Vila-Nova. Mirassol O clube do interior paulista perderá três jogadores para o Novorizontino: Neto Moura, Eduardo e Carlos Eduardo estão de saída sem custo algum. Outra saída certa é do lateral-esquerdo Victor Luis, que não renovou. O atacante Spinelli é um reforço que deve chegar ao Mirassol, uma vez que o argentino perdeu espaço no Vasco. Novorizontino Juan Rodrigues / Novorizontino O campeão da Série B quer chegar na elite do futebol brasileiro de maneira positiva. Além do trio do Mirassol que já foi oficializado, o Novorizontivo busca o jovem atacante Gui Negão, do Corinthians. Ele tem termos acertados com o clube paulista, mas está esperando uma oferta do futebol turco para definir o futuro. Palmeiras O atual vice-campeão deve fazer contratações pontuais, como a do atacante Lucas Barbosa, do Bragantino, que só falta ser anunciado oficialmente. O volante Danilo segue como sonho do Verdão. Nenhuma saída foi confirmada, mas o clube paulista deve negociar Felipe Anderson e Emiliano Martínez. Santos Reinaldo Campos / Santos/Divulgação O clube do litoral paulista vem tendo dificuldades no mercado, mas conseguiu renovar com alguns jogadores importantes, como Cebolinha e Arthur, que eram alvos do Grêmio para 2027, além de Neymar e Philippe Coutinho — este que deve ser confirmado em breve. O Peixe ainda busca o zagueiro Jacy e o lateral-esquerdo Emerson Palmieri para a próxima temporada. São Paulo O Tricolor Paulista busca a contratação de um zagueiro para ser titular em 2027. Patrick, do Novorizontino, está negociando com o São Paulo. Há também o interesse em Jemmes, do Fluminense. O clube, ",
+          "manchete": false
+        },
+        {
+          "n": 4,
+          "titulo": "Corinthians discute valores por Dodi, volante do Grêmio",
+          "url": "https://br.bolavip.com/corinthians/dodi-gremio-corinthians",
+          "dominio": "br.bolavip.com",
+          "data": "Sat, 26 Dec 2026 11:49:30 GMT",
+          "trecho": "Da mesma forma que confirmou inúmeras saídas para 2027, conseguindo uma economia mensal de R$ 6 milhões, o Corinthians sabe que precisa de reforços e teria discutido valores para avançar pela contratação de Dodi, do Grêmio. Bastidores e concorrência Ainda sem realizar uma proposta oficial, o Timão manifestou interesse ao saber que o meio-campista poderia chegar ao clube sem custos, já que seu contrato junto aos gaúchos encerra ao final de dezembro, segundo Jorge Nicola. [...] Números, carreira e necessidade Depois das saídas de Allan, Matheus Pereira, André e André Carrillo, o Corinthians sabe da necessidade de trazer mais peças ao setor, ainda mais levando em consideração de que ainda pode vender Breno Bidon.",
+          "completo": "",
+          "manchete": false
+        },
+        {
+          "n": 5,
+          "titulo": "Corinthians acerta venda de André ao futebol italiano; veja valores",
+          "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNWWJxb2dEZVM3ekxOOHhFZ05sRUVXY1BQSzBvQ2EzQVQyckJYU1Zia0VWVExVQjhkTk1LaXd6OWs4d2RWNnZVNTdrbXNZQUx4aUVDWTI5Uk04UWx3N3VFRThWNXJGa19oVmdOZVhEXzVWaGxXUFJFQ3c4S3V5dGtOWFVUa1pLT2JBZGE1M1l4Y05KQnpfRlVwV1pkYlBCYXFUN1NTdEhodktfUXdoY3c5STJUTzVFcUtNWHFxZmdmT2JJbVRrWnVrNFdTSHJZS25LNFgxd3d5eDZrWFZpTC1jOVR2Q2gzNElmRVFvaHdvWQ?oc=5",
+          "dominio": "terra.com.br",
+          "data": "2026-12-28",
+          "trecho": "Corinthians acerta venda de André ao futebol italiano; veja valores",
+          "completo": "",
+          "manchete": true
+        },
+        {
+          "n": 6,
+          "titulo": "Corinthians acerta venda do volante André ao Napoli por 11 milhões de euros",
+          "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBqRVUwSnRiLTJZLUFNaEZ3RThuc2hYVWNSVHoxaWszbnBQUmJ2M1p1cGlXclJaNmh6NkdsRFpsZURpYmpJZG1pVWxmTTJxNk9mQ0ZKdUtjUQ?oc=5",
+          "dominio": "m.dongqiudi.com",
+          "data": "2026-12-28",
+          "trecho": "Corinthians acerta venda do volante André ao Napoli por 11 milhões de euros",
+          "completo": "",
+          "manchete": true
+        },
+        {
+          "n": 7,
+          "titulo": "André perto do Nápoles com venda de 11 milhões acertada",
+          "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5JQVhYZDN1c3VPVXJlNFhwME5aRk1YNXVCODBpaV8tS1JmYXUtVTJuOFctRVVvemh2MHdIQU96VXdGc1BtQVZKNHFwMEM?oc=5",
+          "dominio": "jadwallive.com",
+          "data": "2026-12-28",
+          "trecho": "André perto do Nápoles com venda de 11 milhões acertada",
+          "completo": "",
+          "manchete": true
+        }
+      ],
+      "n": 2
+    },
+    {
+      "manchete": "Palmeiras conquista quatro títulos em 2026, enquanto a seleção cai nas oitavas da Copa do Mundo",
+      "veiculo": "A Crítica de Campo Grande",
+      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPbC13R19SWlVqLTdlUXNETjlXZVY3NTVneGRUVWJoZTAtb1VDRGZwX1RYWG8yaGJPZ2x5Zy1YaUU5ZUdVbGloOGVadlVvekZOdFhwalF0eGVJZ0Fic2MxcEp4MFZCVGItSElUU1N3MWVzVnVZN3VVYUxEYTJsZFhoMWdtZzl0NEZxQTQ3cTlFVS12QXQxN1VRM1g0d212dnNNQXFnd1ZDTFRfQkUySEN1d19oVEZUeDQxME5FaFl6Qzk?oc=5",
+      "assunto": "Retrospectiva aponta títulos do Palmeiras e queda da seleção",
+      "editoria": "seleção",
+      "nota": 5,
+      "violencia": false,
+      "checagem": {
+        "afirmacoes": [
+          {
+            "texto": "O Palmeiras conquistou títulos em 2026, incluindo o Campeonato Paulista, a Copa do Brasil e a Copa Libertadores da América.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2,
+              3
+            ],
+            "independentes": 3,
+            "oficial": false,
+            "veiculos": [
+              "coisasdavida.net.br",
+              "Estadão",
+              "lance.com.br"
+            ],
+            "reconhecidos": 2
+          },
+          {
+            "texto": "A Seleção Brasileira foi eliminada pela Noruega nas oitavas de final da Copa do Mundo.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2
+            ],
+            "independentes": 2,
+            "oficial": false,
+            "veiculos": [
+              "coisasdavida.net.br",
+              "Estadão"
+            ],
+            "reconhecidos": 1
+          }
+        ],
+        "fato_central": "O Palmeiras encerrou a temporada de 2026 com títulos importantes como o Campeonato Paulista, a Copa do Brasil e a Libertadores, enquanto a Seleção Brasileira foi eliminada pela Noruega nas oitavas de final da Copa do Mundo.",
+        "ressalvas": "Matéria [4] trata de um contexto antigo de 2013.",
+        "lados": "",
+        "data_do_fato": "",
+        "veredito": "PASSA",
+        "motivo": "O fato central está amplamente confirmado pelas matérias recentes sem contradições.",
+        "ajustes": []
+      },
+      "fontes": [
+        {
+          "n": 1,
+          "titulo": "SBT apresenta “Retrospectiva 2026: O Ano do Esporte”, com Copa do Mundo, títulos do Palmeiras e ouros históricos do Brasil em várias modalidades",
+          "url": "https://www.coisasdavida.net.br/2026/12/sbt-apresenta-retrospectiva-2026-o-ano.html",
+          "dominio": "coisasdavida.net.br",
+          "data": "Sat, 26 Dec 2026 20:15:00 GMT",
+          "trecho": "Um dos grandes destaques é a Copa do Mundo, transmitida pelo SBT com narrações de Galvão Bueno e Tiago Leifert, além de um time de comentaristas, repórteres e apresentadores. A competição marcou a despedida de Galvão das narrações em Mundiais e foi palco de grandes histórias. Dentro de campo, a Seleção Brasileira não conseguiu corresponder às expectativas e acabou eliminada pela Noruega nas oitavas de final. A Espanha, por sua vez, ficou com a taça após superar a Argentina na decisão. [...] A retrospectiva também revisita os principais momentos da UEFA Champions League. Na temporada 2025/26, o Paris Saint-Germain conquistou o título ao derrotar o Arsenal na final. Já a edição 2026/27 movimentou o segundo semestre e tem sua fase decisiva no primeiro semestre de 2027. No dia 19 de janeiro, o SBT transmite Inter de Milão x Liverpool, pela penúltima rodada da fase de liga. [...] O programa t",
+          "completo": "--- Tiago Leifert comanda a “Retrospectiva 2026: O Ano do Esporte”, ao lado de Carlinhos Vidente — Foto: Lourival Ribeiro/SBT Especial comandado por Tiago Leifert reúne os principais acontecimentos do esporte brasileiro e mundial, depoimentos dos profissionais do SBT e previsões de Carlinhos Vidente para 2027 Para o leitor de Limoeiro e do Agreste pernambucano, é uma chance de rever, numa só noite, os momentos que marcaram o esporte em 2026 — da Copa do Mundo aos ouros históricos do Brasil em outras modalidades. O especial vai ao ar nesta segunda-feira (28), às 23h15, horário de Brasília, o mesmo de Pernambuco, no SBT. Que ano para o esporte brasileiro e para o SBT! A emissora esteve presente nos principais acontecimentos da temporada, com grandes transmissões, momentos históricos e um time de primeira. Para relembrar tudo isso, nesta segunda-feira (28), às 23h15 (de Brasília), o canal exibe a “Retrospectiva 2026: O Ano do Esporte” , especial apresentado por Tiago Leifert que reúne os principais acontecimentos dos últimos meses. Um dos grandes destaques é a Copa do Mundo , transmitida pelo SBT com narrações de Galvão Bueno e Tiago Leifert, além de um time de comentaristas, repórteres e apresentadores. A competição marcou a despedida de Galvão das narrações em Mundiais e foi palco de grandes histórias. Dentro de campo, a Seleção Brasileira não conseguiu corresponder às expectativas e acabou eliminada pela Noruega nas oitavas de final. A Espanha, por sua vez, ficou com a taça após superar a Argentina na decisão. A retrospectiva também revisita os principais momentos da UEFA Champions League. Na temporada 2025/26, o Paris Saint-Germain conquistou o título ao derrotar o Arsenal na final. Já a edição 2026/27 movimentou o segundo semestre e tem sua fase decisiva no primeiro semestre de 2027. No dia 19 de janeiro, o SBT transmite Inter de Milão x Liverpool, pela penúltima rodada da fase de liga. A Conmebol Sul-Americana também ganha espaço. O Atlético-MG chegou à decisão pelo segundo ano consecutivo, mas voltou a ficar com o vice-campeonato, desta vez após ser superado pelo Boca Juniors. No futebol nacional, o Flamengo terminou o ano como campeão brasileiro, com uma campanha de 24 vitórias e apenas quatro derrotas em 38 partidas. O clube também teve o melhor ataque da competição, com 76 gols marcados, e a segunda melhor defesa, com 33 sofridos. O Palmeiras, vice-campeão, foi quem menos sofreu gols, com 30. O Verdão, aliás, teve uma temporada de grandes conquistas. Além do Paulista e da Copa do Brasil, levantou a taça da Copa Libertadores da América. No Intercontinental, acabou eliminado pelo Mamelodi Sundowns na semifinal, resultado que não apaga a temporada de destaque no cenário nacional e internacional. O programa também aborda os momentos difíceis de algumas equipes. Chapecoense, Remo, Internacional e Botafogo terminaram a temporada entre os rebaixados e disputarão a Série B em 2027. O Corinthians, apesar de escapar da queda e conquistar a Supercopa do Brasil, viveu um ano turbulento, marcado pela crise financeira. Em outras modalidades, atletas do país também protagonizaram conquistas históricas. No atletismo, Alison dos Santos, o Piu, teve uma temporada excepcional, estabelecendo um novo recorde mundial dos 400 metros com barreiras, conquistando pela terceira vez a Diamond League e vencendo o World Athletics Ultimate Championship. Em dezembro, recebeu o prêmio de Melhor Atleta Masculino do Ano da World Athletics. Caio Bonfim também representou o país com destaque ao conquistar o bronze na meia-maratona do Mundial de Marcha Atlética por Equipes, disputado em Brasília. No surfe, Gabriel Medina voltou a brilhar e conquistou seu quarto título mundial, alcançando a marca de segundo maior campeão da história da modalidade, ao lado do australiano Mark Richards e atrás apenas de Kelly Slater. Na ginástica artística, Rebeca Andrade retornou às competições e conquistou o ouro no salto no Mundial de Roterdã, enquanto Flávia Saraiva garantiu a medalha de bronze na trave. Na ginástica rítmica, o conjunto brasileiro, formado por Maria Eduarda Arakaki, Maria Paula Caminha, Mariana Gonçalves, Julia Kurunczki, Nicole Pírcio e Sofia Madeira, conquistou o bicampeonato mundial em Frankfurt. Outro feito histórico veio nos Jogos Olímpicos de Inverno de Milão-Cortina. Lucas Pinheiro Braathen conquistou o ouro no slalom gigante do esqui alpino e se tornou o primeiro brasileiro a subir ao pódio em uma edição dos Jogos de Inverno. A temporada também marcou o retorno do Brasil ao grid da Fórmula 1 com dois representantes após dez anos: Gabriel Bortoleto e Rafael Câmara. No vôlei feminino, a Seleção Brasileira chegou à decisão da Liga das Nações e garantiu presença nos Jogos Olímpicos de 2028 com a conquista do Campeonato Sul-Americano. No taekwondo, Maria Clara Pacheco teve uma temporada de destaque, com sete títulos internacionais e vitórias em todas as lutas que disputou. No skate, Rayssa Leal conquistou três títulos internacionais.",
+          "manchete": false
+        },
+        {
+          "n": 2,
+          "titulo": "Palmeiras domina Pesquisa Estadão com temporada multicampeã em 2026; veja escolhidos - Estadão",
+          "url": "https://www.estadao.com.br/esportes/palmeiras-domina-pesquisa-estadao-com-temporada-multicampea-em-2026-veja-escolhidos",
+          "dominio": "estadao.com.br",
+          "data": "Sun, 27 Dec 2026 08:30:00 GMT",
+          "trecho": "Gerando resumo Os títulos do Campeonato Paulista, Copa do Brasil e Libertadores da América credenciaram o Palmeiras a ser o grande destaque da Pesquisa Estadão 2026. A equipe alviverde teve seis jogadores indicados, além do treinador, para a seleção ideal da temporada do futebol brasileiro e foi escolhido como o time do ano no País. [...] O craque do futebol brasileiro no ano foi Samuel Lino. Já o título de revelação da temporada contou com uma disputa parelha e indicou Arthur, do Palmeiras. O Novorizontino, campeão da Série B e vice-campeão paulista em 2026, foi apontado como a grande surpresa de 2026. [...] A seleção brasileira masculina de futebol foi pauta na Pesquisa. Após o fracasso na Copa do Mundo, com a queda precoce, ainda nas oitavas de final diante da Noruega, a equipe nacional não conseguiu recuperar prestígio. Na avaliação dos jornalistas, Carlo Ancelotti ganhou nota 4 (o c",
+          "completo": "Coordenadora da CBF analisa pressão sobre seleção e possibilidade de Marta na Copa de 2027 Ao Bate-Bola, Cris Gambaré detalha a preparação para o Mundial no Brasil, fala sobre os amistosos para 2027 e torcida pela presença da camisa 10. Crédito: Marcel Rizzo TV Estadão Gerando resumo Os títulos do Campeonato Paulista, Copa do Brasil e Libertadores da América credenciaram o Palmeiras a ser o grande destaque da Pesquisa Estadão 2026 . A equipe alviverde teve seis jogadores indicados, além do treinador, para a seleção ideal da temporada do futebol brasileiro e foi escolhido como o time do ano no País. Desde 1978, o Estadão realiza uma pesquisa com a participação de jornalistas de diferentes veículos de comunicação com o objetivo de apontar os principais nomes do Esporte no ano. Em 2026, foram ouvidos 163 profissionais da imprensa que indicaram a composição do 11 ideal do futebol brasileiro, votaram nos craques do futebol masculino e feminino e elegeram os melhores de outras modalidades. O time ideal do futebol masculino foi montado com a seguinte escalação: Carlos Miguel (Palmeiras); Giay (Palmeiras), Gustavo Gómez (Palmeiras), Léo Pereira (Flamengo) e Luciano Juba (Bahia); Marlon Freitas (Palmeiras), De Arrascaeta (Flamengo) e Matheus Pereira (Cruzeiro); Samuel Lino (Flamengo), Flaco López (Palmeiras) e Jhon Arias (Palmeiras). O técnico português Abel Ferreira, que chegou a 14 títulos no Palmeiras, foi eleito o melhor da temporada. O craque do futebol brasileiro no ano foi Samuel Lino. Já o título de revelação da temporada contou com uma disputa parelha e indicou Arthur, do Palmeiras. O Novorizontino, campeão da Série B e vice-campeão paulista em 2026, foi apontado como a grande surpresa de 2026. Em âmbito mundial, Harry Kane , craque inglês do Bayern de Munique e vencedor da Bola de Ouro, também foi condecorado na Pesquisa como o melhor jogador do mundo. O Paris Saint-Germain , bicampeão mundial e europeu, ganhou como o melhor time do planeta, assim como seu técnico, o espanhol Luis Enrique , venceu como melhor treinador. A seleção brasileira masculina de futebol foi pauta na Pesquisa. Após o fracasso na Copa do Mundo, com a queda precoce, ainda nas oitavas de final diante da Noruega, a equipe nacional não conseguiu recuperar prestígio. Na avaliação dos jornalistas, Carlo Ancelotti ganhou nota 4 (o critério utilizado foi a moda, a nota mais repetida entre os eleitores). Futebol feminino em 2026 e projeção para 2027, ano de Copa no Brasil O título do Campeonato Brasileiro Feminino com o São Paulo alçou a lateral-esquerda Bia Menezes ao posto de melhor jogadora do Brasil neste ano. Ela teve como concorrentes na Pesquisa Yanne Lopes, goleira do Bahia, e Marília, atacante do Cruzeiro. Quanto à Copa do Mundo de 2027 , o Estadão perguntou se os jornalistas convocariam a craque Marta para o torneio, 71% responderam que sim . Sobre a favorita a levar o título no Brasil, a Espanha foi a eleita, com 64,2% dos votos . A seleção brasileira e a norte-americana ficaram logo atrás, com 12,3% dos votos cada. Inglaterra, França e Alemanha também foram citadas. A nível mundial, a espanhola Alexia Putellas , hoje no London City Lionesses, foi apontada como a melhor jogadora do mundo em 2026. Já o técnico do Barcelona, Pere Romeu , ganhou como o melhor na função. Maria Clara Pacheco e Piu são escolhidos os melhores esportistas brasileiros em 2026 Maria Clara Pacheco , do tae kwon do, faturou oito títulos no ano, e novamente se destacou entre as mulheres brasileiras no esporte. Ela superou por uma margem estreita a ginasta Rebeca Andrade. Também concorreram a tenista Luisa Stefani, a skatista Rayssa Leal e a seleção brasileira de ginástica rítmica. No lado masculino, o recordista mundial dos 400 metros com barreiras, Alison dos Santos , o Piu, ganhou a indicação de melhor esportista brasileiro em 2026. Lucas Pinheiro Braathen, medalhista de ouro nos Jogos de Inverno, ficou logo atrás na disputa. Em âmbito mundial, Elena Rybakina , tenista do Cazaquistão, líder do ranking da WTA e campeã do Australian Open e US Open em 2026, foi coroada a melhor atleta do ano. O jovem piloto de Fórmula 1, Andrea Kimi Antonelli , tirou a Itália de uma fila de 73 anos sem ganhar um título mundial na categoria máxima do automobilismo. Com 20 anos, ele dominou a temporada e foi escolhido o grande destaque de 2026 no esporte masculino. Foto do autor Mauro BetingMauro BetingFoto do autor Marcel RizzoMarcel RizzoFoto do autor Rodrigo CapeloRodrigo Capelo",
+          "manchete": false
+        },
+        {
+          "n": 3,
+          "titulo": "Libertadores, Mamelodi e rivais: os momentos marcantes do Palmeiras em 2026",
+          "url": "https://www.lance.com.br/palmeiras/libertadores-mamelodi-e-rivais-os-momentos-marcantes-do-palmeiras-em-2026.html",
+          "dominio": "lance.com.br",
+          "data": "Sun, 27 Dec 2026 15:00:00 GMT",
+          "trecho": "Libertadores, Mamelodi e rivais: os momentos marcantes do Palmeiras em 2026 Alviverde encerra temporada com quatro títulos e mais de 70 jogos realizados O Palmeiras encerrou a temporada de 2026 com quatro títulos e 74 partidas disputadas. No primeiro semestre, a equipe conquistou o Campeonato Paulista, com vitória sobre o Novorizontino na decisão. Na segunda metade do ano, levantou outras três taças: a Libertadores, a Copa do Brasil e, por último, o Dérbi das Américas, pela Copa Intercontinental. O Lance! selecionou sete dos momentos mais marcantes da temporada alviverde. Confira. [...] Título do Paulistão e fim do jejum O Palmeiras iniciou a temporada com a missão de encerrar o jejum de títulos, após terminar 2025 com três vice-campeonatos. A equipe conquistou o Campeonato Paulista ao vencer o Novorizontino nos dois jogos da decisão. Na partida de ida, disputada na Arena Barueri, o time",
+          "completo": "Libertadores, Mamelodi e rivais: os momentos marcantes do Palmeiras em 2026 Alviverde encerra temporada com quatro títulos e mais de 70 jogos realizados Favorite o Lance! no Google Dois jogadores do Palmeiras celebram a vitória sobre Toluca, trocando cumprimentos em campo O Palmeiras encerrou a temporada de 2026 com quatro títulos e 74 partidas disputadas. No primeiro semestre, a equipe conquistou o Campeonato Paulista, com vitória sobre o Novorizontino na decisão. Na segunda metade do ano, levantou outras três taças: a Libertadores, a Copa do Brasil e, por último, o Dérbi das Américas, pela Copa Intercontinental. O Lance! selecionou sete dos momentos mais marcantes da temporada alviverde. Confira. Título do Paulistão e fim do jejum O Palmeiras iniciou a temporada com a missão de encerrar o jejum de títulos, após terminar 2025 com três vice-campeonatos. A equipe conquistou o Campeonato Paulista ao vencer o Novorizontino nos dois jogos da decisão. Na partida de ida, disputada na Arena Barueri, o time alviverde venceu por 1 a 0, com gol de Flaco López, eleito o craque da competição. No confronto de volta, novo triunfo, desta vez por 2 a 1, com gols de Murilo e Vitor Roque. Classificação sobre a LDU O Palmeiras controlou boa parte da eliminatória contra a LDU, pelas quartas de final da Libertadores. Nos minutos finais da partida de volta, porém, a equipe sofreu dois gols em um intervalo de três minutos e viu a classificação ser decidida nos pênaltis. Nas cobranças, Carlos Miguel foi o destaque e teve papel decisivo para garantir a classificação alviverde. A equipe avançou na competição, em campanha que terminaria com a conquista do tetracampeonato continental. Novo milagre nos pênaltis Assim como nas quartas de final, o Palmeiras precisou das cobranças de pênaltis para superar o Fluminense, desta vez pela semifinal da Libertadores. Novamente, o goleiro Carlos Miguel foi decisivo e ajudou a garantir a classificação alviverde para a final, em Montevidéu. Título da Copa do Brasil A trajetória do Palmeiras na Copa do Brasil começou diante do Jacuipense, na quinta fase, e terminou com a conquista do título. Na decisão, a equipe comandada por Abel Ferreira venceu o Grêmio por 2 a 1, em Brasília, e garantiu o pentacampeonato do torneio. Empate com o Flamengo Em confronto direto pela liderança do Campeonato Brasileiro, o Palmeiras recebeu o Flamengo no Allianz Parque e empatou por 1 a 1. O resultado afastou a equipe alviverde da disputa pelo título nacional, único entre os principais troféus da temporada que não foi conquistado pelo clube. Invicto em clássicos O Palmeiras enfrentou os rivais paulistas em 12 partidas ao longo da temporada. O retrospecto foi de oito vitórias e quatro empates, em confrontos válidos pelo Campeonato Paulista, pela Copa do Brasil e pelo Brasileirão. - Palmeiras 1 x 0 Santos - Arena Barueri - Campeonato Paulista - Palmeiras 3 x 1 São Paulo - Arena Barueri - Campeonato Paulista - Corinthians 0 x 1 Palmeiras - Neo Química Arena - Campeonato Paulista - Palmeiras 2 x 1 São Paulo - Arena Barueri - Campeonato Paulista - São Paulo 0 x 1 Palmeiras - Estádio do Morumbis - Campeonato Brasileiro - Corinthians 0 x 0 Palmeiras - Neo Química Arena - Campeonato Brasileiro - Palmeiras 1 x 1 Santos - Allianz Parque - Campeonato Brasileiro - Palmeiras 3 x 0 Santos - Nubank Parque - Copa do Brasil - Santos 0 x 0 Palmeiras - Vila Belmiro - Copa do Brasil - Palmeiras 2 x 0 São Paulo - Nubank Parque - Campeonato Brasileiro - Palmeiras 4 x 1 Corinthians - Nubank Parque - Campeonato Brasileiro - Santos 0 x 0 Palmeiras - Vila Belmiro - Campeonato Brasileiro Eliminação para o Mamelodi O Palmeiras encerrou a temporada de 2026 com a eliminação na semifinal da Copa Intercontinental. Diante do Mamelodi Sundowns, em partida disputada no Catar, a equipe empatou sem gols no tempo regulamentar, mas foi derrotada nas cobranças de pênaltis e deu adeus à competição. Jogador da Marrocos (Número 25) Disputa a Posse da Bola com Jogador da Rússia (Número 15) Durante a Partida. Mais LANCE! Athletico-PR anuncia lateral ex-Palmeiras e Seleção Brasileira de base para 2027 Defensor estava no Vitória e assinou contrato de dois anos com o Furacão Camisa rubro-negra do Athletico Paranaense, com listras diagonais, pendurada em um armário. Palmeiras disputa contratação de joia senegalesa com o Barcelona Atacante chamou atenção de clubes europeus após disputar o Mundial Sub-17 Ibrahima Dione, com a camisa 9 do Senegal, faz gesto de silêncio e aponta para o lado. Da lesão à renovação: o balanço do ano de Lucas Evangelista no Palmeiras Em comparativo entre 2025 e os dois semestres de 2026, meia salta para 1.937 minutos na reta final do ano, supera marca anterior e encaminha novo contrato até 2028 Lucas Evangelista com a taça da Libertadores - (Foto: Crizam França/Photo Premium/Folhapress) Abel Ferreira e Joaquín Papa disputam prêmio de melhor técnico da América Adversários na primeira decisão de 2027, português e uruguaio conquistaram três títu",
+          "manchete": false
+        },
+        {
+          "n": 4,
+          "titulo": "Henrique aponta fim das polmicas como grande transformao do Palmeiras - 26/10/2013 - Esporte - Folha de S.Paulo",
+          "url": "https://www1.folha.uol.com.br/esporte/2013/10/1362502-henrique-aponta-fim-das-polemicas-como-grande-transformacao-do-palmeiras.shtml",
+          "dominio": "folha.uol.com.br",
+          "data": "Sat, 26 Dec 2026 18:55:00 GMT",
+          "trecho": "Henrique aponta fim das polmicas como grande transformao do Palmeiras Um dos lderes do time do Palmeiras, o zagueiro e capito Henrique creditou, em entrevista exclusiva Folha, o sucesso do Palmeiras na Srie B a transformao pela qual o clube passou nesta temporada. De acordo com o jogador, aps a eleio do empresrio Paulo Nobre os jogadores foram blindados, as polmicas fora de campo diminuram e o foco ficou centrado apenas na busca pelo retorno primeira diviso. [...] Abordou tambm o movimento do Bom Senso F.C., que integra mais de 800 jogadores e batalha por melhorias no futebol, a possibilidade de jogar a Copa do Mundo de 2014, no Brasil, e batalhar para que uma tradio seja mantido. O Palmeiras teve representantes em todos os ttulos da seleo brasileira nos Mundiais. \\ [...] O Palmeiras tem tradio de mandar jogadores para a Copa do Mundo nos anos que a seleo campeo. Voc o nico no elenco em ",
+          "completo": "",
+          "manchete": false
+        },
+        {
+          "n": 5,
+          "titulo": "Palmeiras faz dos pênaltis um trunfo em 2026 até a última decisão da temporada",
+          "url": "https://www.brasileirao.com.br/palmeiras-retrospectiva-2026-penaltis",
+          "dominio": "brasileirao.com.br",
+          "data": "Sun, 27 Dec 2026 16:39:11 GMT",
+          "trecho": "Como o Palmeiras conquistou a Copa do Brasil? Na semifinal, o Palmeiras venceu o Vasco por 1 a 0 na ida e perdeu por 2 a 1 na volta. Em São Januário, Carlos Miguel defendeu a cobrança de Lescano, e o time paulista avançou por 5 a 4 nos pênaltis. A final de 6 de dezembro foi a primeira em jogo único na história da competição, segundo a CBF. Flaco López, de pênalti, e Jhon Arias marcaram no 2 a 1 sobre o Grêmio, em Brasília, que rendeu ao clube sua quinta Copa do Brasil. [...] Como o Palmeiras se saiu contra os rivais? - Contra o Corinthians, o Palmeiras venceu por 1 a 0 na Neo Química Arena pelo Paulistão e por 4 a 1 em casa pelo Brasileirão. Pelo campeonato nacional, os dois ainda empataram sem gols no campo do rival. Contra o Flamengo, Jhon Arias abriu o placar, e Samuel Lino empatou no segundo tempo. O 1 a 1 em São Paulo confirmou o título rubro-negro na 36ª rodada. O Palmeiras termino",
+          "completo": "",
+          "manchete": false
+        }
+      ],
+      "n": 3
+    }
+  ],
+  "noticias_fora": [],
+  "roteiro": {
+    "gancho_fala": "Bahia anuncia zagueiro para a próxima temporada.",
+    "gancho_tela": "Novo reforço",
+    "cenas": [
+      {
+        "noticia": 1,
+        "fala": "O Bahia anunciou a contratação do zagueiro Wagner Leonardo.",
+        "tela": "Bahia anuncia Wagner Leonardo",
+        "editoria": "mercado da bola",
+        "destaque": "Wagner Leonardo",
+        "imagens": [
+          "soccer player signing contract",
+          "football stadium turf night"
+        ],
+        "imagem_ia": "a football player signing a contract at a modern desk with a stadium view in the background",
+        "contexto": "",
+        "modelo": "contratacao",
+        "nome": "Wagner Leonardo",
+        "para": "Bahia",
+        "imagem_prompt": "soccer player signing contract",
+        "carimbo": "ACERTADO",
+        "de": "",
+        "liga": "",
+        "itens": [],
+        "detalhes": []
+      },
+      {
+        "noticia": 2,
+        "fala": "No mercado da bola, o Corinthians acertou a venda do volante André para o futebol italiano, com destino definido no Napoli.",
+        "tela": "Corinthians vende André para a Itália",
+        "editoria": "mercado da bola",
+        "destaque": "Venda acertada",
+        "imagens": [
+          "soccer player holding jersey",
+          "italian stadium floodlights night"
+        ],
+        "imagem_ia": "a soccer player standing on a green field holding a generic football jersey facing away from the camera",
+        "contexto": "",
+        "imagem_prompt": "soccer player holding jersey",
+        "modelo": ""
+      },
+      {
+        "noticia": 3,
+        "fala": "E na temporada passada, o Palmeiras levantou as taças do Campeonato Paulista, da Copa do Brasil e da Copa Libertadores da América. Já a Seleção Brasileira acabou eliminada pela Noruega nas oitavas de final da Copa do Mundo.",
+        "tela": "Palmeiras campeão e Brasil eliminado",
+        "editoria": "seleção",
+        "destaque": "Três títulos",
+        "imagens": [
+          "soccer trophy on grass",
+          "stadium celebration confetti"
+        ],
+        "imagem_ia": "a shiny football trophy resting on green grass in a brightly lit stadium",
+        "contexto": "",
+        "modelo": "titulo",
+        "nome": "Palmeiras",
+        "para": "",
+        "imagem_prompt": "soccer trophy on grass",
+        "carimbo": "CAMPEÃO",
+        "de": "",
+        "liga": "",
+        "itens": [],
+        "detalhes": []
+      }
+    ],
+    "titulo": "Mercado da bola: Bahia anuncia zagueiro e Corinthians vende volante | VARzeiro",
+    "descricao": "Confira as últimas novidades do mercado da bola com a contratação do Bahia e a venda do Corinthians para o futebol italiano.",
+    "pergunta": "Qual foi a melhor contratação do ano? 👇",
+    "hashtags": [
+      "mercadodabola",
+      "bahia",
+      "corinthians",
+      "futebol"
+    ],
+    "cartao_avisos": [],
+    "fechamento_fala": "Esse foi o giro da bola do VARzeiro. Amanhã tem mais: segue o canal.",
+    "fechamento_tela": "Amanhã tem *mais*",
+    "serie": "Giro da bola"
+  },
+  "duracao_estimada": 37,
+  "alertas": [
+    "detalhe sem fonte: abertura: \"para a próxima temporada\""
+  ],
+  "historico": [
+    {
+      "ts": "2026-12-28T13:37:17.905Z",
+      "acao": "criada"
+    },
+    {
+      "ts": "2026-12-28T13:39:36.311Z",
+      "acao": "ajuste: O revisor do canal achou estes problemas. Corrija TODOS, mudando só o texto (os fatos e as fontes não mudam):\n- revisor:"
+    },
+    {
+      "ts": "2026-12-28T13:39:58.805Z",
+      "acao": "ajuste: O revisor do canal achou estes problemas. Corrija TODOS, mudando só o texto (os fatos e as fontes não mudam):\n- notícia "
+    },
+    {
+      "ts": "2026-12-28T13:40:05.597Z",
+      "acao": "revisor: cortou Bahia anuncia Wagner Leonardo e provoca rival nas redes"
+    },
+    {
+      "ts": "2026-12-28T13:40:05.598Z",
+      "acao": "revisor: descartar depois de 2 correção(ões)"
+    },
+    {
+      "ts": "2026-12-28T13:40:05.598Z",
+      "acao": "descartada pelo editor"
+    }
+  ],
+  "descartes_edicao": 0,
+  "revisor": {
+    "modo": "sozinho",
+    "problemas": [
+      "revisor: abertura: Troque por 'Bahia provoca o Vitória após anunciar reforço.' para incluir o fato mais forte da notícia 1."
+    ],
+    "decisao": "descartar",
+    "motivos": [
+      "detalhe sem fonte: abertura: \"para a próxima temporada\"",
+      "depois do corte sobraram só 2 notícia(s)"
+    ],
+    "avisos": [],
+    "tentativas": 2,
+    "passos": [
+      "ajustar (1 problema)",
+      "ajustar (2 problemas)",
+      "cortar (1 problema)",
+      "descartar"
+    ],
+    "em": "2026-12-28T13:40:05.598Z"
+  },
+  "versao": 3,
+  "cortadas": [
+    {
+      "n": 1,
+      "assunto": "Bahia anuncia Wagner Leonardo e provoca rival nas redes",
+      "manchete": "Bahia anuncia Wagner Leonardo e provoca o Vitória nas redes sociais",
+      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQeUZpMWJqM1dybElDeEFKeWNMeEVVYml1VE5zSFcxdlBtenkyMTFoX09YcjJ4OWM5Rm1aT2E1SnJZQzg0U0piTExnS0o5SzNaUnM1d0J3bURGczFPb1MtbTBWZVZOVTZmN2FfbWRBTzBDSDFFR3pPTUJmd1ZzNG9wRkJsczZNUTJYRXNjU2I2MGVmMFVra1lHTVRiLW4wcWpLQXdfMXd3?oc=5",
+      "veiculo": "LANCE!",
+      "editoria": "mercado da bola",
+      "motivos": [
+        "detalhe sem fonte: abertura: \"para a próxima temporada\""
+      ]
+    }
+  ],
+  "cortes": 1
+}

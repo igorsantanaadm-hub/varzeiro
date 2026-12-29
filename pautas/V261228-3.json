@@ -1,0 +1,388 @@
+{
+  "id": "V261228-3",
+  "criada_em": "2026-12-28T13:40:39.531Z",
+  "status": "descartada",
+  "categoria": "giro",
+  "edicao": {
+    "nome": "dia",
+    "tipo": "giro",
+    "texto": "12:30",
+    "publicar_em": "2026-12-28T15:30:00.000Z"
+  },
+  "vence_em": "2026-12-28T23:40:39.531Z",
+  "tema": "Atleta brasileira retorna ao pais apos mais de um ano presa · Santos busca novo acordo com Cruzeiro pela contratação de Gabigol",
+  "noticias": [
+    {
+      "manchete": "Santos não desiste de Gabigol e busca novo acordo com o Cruzeiro para 2027",
+      "veiculo": "Goal.com",
+      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPRFhQRHpkcHFtRDNjbjFJQ3ppQkxGS3ZTaExYNkl6UHp2UFFQeTVVVnEwZzlLMWJyaEctZTkwZXhlNUp5ZHlsc2RiWHRYZmxhYXRzdnV2RFA1SXlWRnRNaTd2bFJHa1hSMmFjTmtEaDltanE5U3lfdjdTLVhTOVBmRHNQbHRmVFZ2dUdFNWNZbDIyMGlpUkJKWTVIWmxHR0lyOG94c3FVazBwbENTcVdLLWEtZ0NYOFk?oc=5",
+      "assunto": "Santos busca novo acordo com Cruzeiro pela contratação de Gabigol",
+      "editoria": "mercado da bola",
+      "nota": 8,
+      "violencia": false,
+      "checagem": {
+        "afirmacoes": [
+          {
+            "texto": "O Santos busca novo acordo com o Cruzeiro para a permanência de Gabigol na temporada de 2027.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              2,
+              3,
+              4,
+              5
+            ],
+            "independentes": 4,
+            "oficial": false,
+            "veiculos": [
+              "CNN Brasil",
+              "otempo.com.br",
+              "ge",
+              "lance.com.br"
+            ],
+            "reconhecidos": 4
+          },
+          {
+            "texto": "O contrato de empréstimo de Gabigol com o Santos vai até 31 de dezembro de 2026.",
+            "status": "FONTE ÚNICA",
+            "fontes": [
+              2
+            ],
+            "independentes": 1,
+            "oficial": false,
+            "veiculos": [
+              "CNN Brasil"
+            ],
+            "reconhecidos": 1
+          },
+          {
+            "texto": "O Cruzeiro exige compensação financeira e descarta liberar o jogador gratuitamente, enquanto o Santos tenta um novo empréstimo.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              2,
+              3,
+              4
+            ],
+            "independentes": 3,
+            "oficial": false,
+            "veiculos": [
+              "CNN Brasil",
+              "otempo.com.br",
+              "ge"
+            ],
+            "reconhecidos": 3
+          },
+          {
+            "texto": "Gabigol é esperado na Toca da Raposa II para se reapresentar ao Cruzeiro no dia 2 de janeiro de 2027.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              2,
+              3,
+              4
+            ],
+            "independentes": 3,
+            "oficial": false,
+            "veiculos": [
+              "CNN Brasil",
+              "otempo.com.br",
+              "ge"
+            ],
+            "reconhecidos": 3
+          }
+        ],
+        "fato_central": "O Santos não desiste da contratação de Gabigol e busca um novo acordo com o Cruzeiro para a temporada de 2027, enquanto as diretorias divergem sobre os valores e o modelo de negócio.",
+        "ressalvas": "A permanência do jogador no Santos ainda não está definida e depende de um acordo financeiro entre os clubes.",
+        "lados": "O Santos busca a renovação do empréstimo para manter o atleta; o Cruzeiro exige compensação financeira pelo investimento realizado e descarta liberar o jogador sem contrapartida.",
+        "data_do_fato": "27/12/2026",
+        "veredito": "PASSA",
+        "motivo": "A notícia é recente, o fato central está plenamente confirmado pelas matérias que relatam o impasse nas negociações entre Santos e Cruzeiro por Gabigol.",
+        "ajustes": [
+          "rebaixei \"O contrato de empréstimo de Gabigol com o Santos v…\" (só 1 veículo independente, sem fonte oficial)"
+        ]
+      },
+      "fontes": [
+        {
+          "n": 1,
+          "titulo": "Santos fecha 2026 com 'Neymanager', 'Vingadores' e vaga na Libertadores",
+          "url": "https://www.uol.com.br/esporte/futebol/ultimas-noticias/2026/12/27/santos-fecha-2026-com-neymanager-vingadores-e-vaga-na-libertadores.ghtm",
+          "dominio": "uol.com.br",
+          "data": "Sun, 27 Dec 2026 08:30:00 GMT",
+          "trecho": "Santos fecha 2026 com 'Neymanager', 'Vingadores' e vaga na Libertadores O Santos começou a temporada 2026 alimentando as esperanças da sua torcida com reforços de peso. Logo no terceiro dia do ano, o Peixe anunciou o retorno de Gabigol, contratado por empréstimo junto ao Cruzeiro para atuar ao lado de Neymar. Dois meses mais tarde, o zagueiro Lucas Veríssimo também voltava à Vila Belmiro após ser comprado ao Al-Duhail, do Catar. E isso era só o começo. [...] Paulistão frustrante e demissão de Vojvoda Apesar das chegadas de Veríssimo e Gabigol, o Santos precisou de apenas 16 partidas em 2026 para mudar o seu planejamento. Eliminado nas quartas de final do Campeonato Paulista para o Novorizontino e com apenas quatro vitórias nesse recorte de jogos, a diretoria resolveu trocar a comissão técnica. Juan Pablo Vojvoda, há sete meses no cargo, foi demitido, e Cuca acabou contratado. [...] Renov",
+          "completo": "Santos fecha 2026 com 'Neymanager', 'Vingadores' e vaga na Libertadores Os 'Vingadores' da Vila após o Santos confirmar classificação para a Libertadores O Santos começou a temporada 2026 alimentando as esperanças da sua torcida com reforços de peso. Logo no terceiro dia do ano, o Peixe anunciou o retorno de Gabigol, contratado por empréstimo junto ao Cruzeiro para atuar ao lado de Neymar. Dois meses mais tarde, o zagueiro Lucas Veríssimo também voltava à Vila Belmiro após ser comprado ao Al-Duhail, do Catar. E isso era só o começo. Mas, junto com essas contratações relevantes, não demorou para os problemas financeiros aparecerem. Ao longo de boa parte da temporada, o Santos conviveu com atrasos salariais, condenações em diferentes esferas esportivas e transfer bans. Ainda assim, o resultado final da temporada foi satisfatório. Com participação direta de Neymar, dentro e fora de campo, o Peixe encerrou o Campeonato Brasileiro na 7ª colocação, com a terceira melhor campanha do returno, e garantiu uma vaga na fase preliminar da próxima Libertadores. Os problemas financeiros citados acima afetaram consideravelmente os cofres do Santos. De acordo com o balancete do 3º trimestre de 2026 feito pelo Conselho Fiscal do clube, a dívida total do Peixe está na casa de R$ 1,3 bilhão. Isso, porém, não abalou a confiança do associado no presidente Marcelo Teixeira. Apoiado por Neymar Pai, contratado em novembro para exercer o cargo de CEO, o mandatário foi reeleito com 59% dos votos e dará início ao seu 8º mandato. Presidente Marcelo Teixeira após resultado da eleição do Santos, em 2026 Paulistão frustrante e demissão de Vojvoda Apesar das chegadas de Veríssimo e Gabigol, o Santos precisou de apenas 16 partidas em 2026 para mudar o seu planejamento. Eliminado nas quartas de final do Campeonato Paulista para o Novorizontino e com apenas quatro vitórias nesse recorte de jogos, a diretoria resolveu trocar a comissão técnica. Juan Pablo Vojvoda, há sete meses no cargo, foi demitido, e Cuca acabou contratado. O início do novo trabalho também não foi fácil. Mesmo com Neymar atuando regularmente com o objetivo de ser convocado por Carlo Ancelotti para defender a seleção brasileira na Copa do Mundo, o Santos oscilou bastante. A equipe, inclusive, se viu em situações delicadas no Campeonato Brasileiro e, principalmente, na Copa Sul-Americana, em um grupo com times tecnicamente humildes como Deportivo Cuenca, do Equador, e Deportivo Recoleta, do Paraguai, além do tradicional San Lorenzo, da Argentina. Em meio aos tropeços, o Peixe se manteve vivo na competição continental. Já sem Neymar, convocado por Ancelotti e se recuperando de uma lesão na panturrilha, o Santos, liderado por Gabigol, assegurou a segunda colocação da chave e foi para a pausa no calendário por conta da Copa do Mundo classificado à repescagem da Sul-Americana. Transfer ban e 'Era Neymanager' Na reta final dessa pausa, enquanto Cuca, no início de julho, comandava a equipe em uma intertemporada no CT Rei Pelé, o Santos foi punido pela Fifa com um transfer ban em razão do não pagamento integral pela compra do volante Jean Lucas, em 2023, que pertencia ao Monaco. A dívida era de 2 milhões de euros (R$ 12 milhões na cotação da época). Foi então que teve início a 'Era Neymanager' na Vila Belmiro. Entre os dois confrontos contra a Universidad Central da Venezuela (UCV), pela repescagem da Sul-Americana, nos quais o Santos avançou com um placar agregado de 8 a 3, a diretoria, com aporte financeiro da NR Sports (empresa de Neymar), quitou o transfer ban na Fifa e acertou a contratação do meio-campista Arthur, convencido pelo camisa 10. Na sequência, o lateral-direito Rodinei e o atacante Everton Cebolinha também chegaram. Para fechar o pacote de reforços, Neymar convenceu Philippe Coutinho a desistir da aposentadoria e voltar a jogar depois de sete meses. Estavam formados os 'Vingadores da Vila'. Philippe Coutinho e Rodinei apresentados como jogadores do Santos Duras eliminações, mas volta à Libertadores Com Neymar mais leve após a frustrante Copa do Mundo e rodeado dos amigos pessoais que elevaram a qualidade técnica da equipe, o Santos engatou uma sequência de vitórias no Brasileirão, principalmente como visitante, deixou a parte de baixo da tabela e confirmou presença na próxima fase preliminar da Libertadores, em que terá o Everton, do Chile, como adversário. O desempenho do Santos em 2026, principalmente a partir do segundo semestre, só não foi mais positivo para a torcida porque os resultados nas copas foram amargos. O Peixe acabou eliminado nas quartas de final da Copa do Brasil e da Sul-Americana para Palmeiras e Atlético-MG, respectivamente. A desclassificação para o Galo, nos pênaltis, foi a mais difícil de digerir. Renovações de dirigentes e atletas Mantido na presidência 10 dias depois do fim do Brasileirão, Teixeira tratou de iniciar as renovações contratuais para 2027. Em seu primeiro discurso após ser reeleito, o dirigente confirmou a continuidade de Neymar",
+          "manchete": false
+        },
+        {
+          "n": 2,
+          "titulo": "Saiba o motivo da ausência de Gabigol na apresentação do Cruzeiro na Toca da Raposa II | CNN Brasil",
+          "url": "https://www.cnnbrasil.com.br/esportes/futebol/cruzeiro/saiba-o-motivo-da-ausencia-de-gabigol-na-apresentacao-do-cruzeiro-na-toca-da-raposa-ii",
+          "dominio": "cnnbrasil.com.br",
+          "data": "Sun, 27 Dec 2026 11:28:19 GMT",
+          "trecho": "Atacante tem contrato de empréstimo com o Santos até 31 de dezembro e é esperado no CT celeste apenas em 2 de janeiro Com contrato com o Cruzeiro até dezembro de 2028, o atacante não se apresenta porque seu vínculo de empréstimo com o Santos vai até 31 de dezembro, com chegada ao CT celeste prevista para 2 de janeiro. A negociação entre Cruzeiro e Santos pelo atacante está travada. O Santos considera a compra improvável neste momento, devido à situação financeira delicada do clube, e prioriza a renovação do empréstimo, mesmo assumindo integralmente os salários do jogador. [...] Já o Cruzeiro não aceita liberar o atleta gratuitamente e exige uma compensação financeira pelo investimento feito e pelo desempenho de Gabigol em 2026. Ambos os clubes planejam uma nova reunião, mas seguem distantes de um acordo para definir a situação do atacante. [...] Para avançar nas tratativas, o Santos prec",
+          "completo": "Saiba o motivo da ausência de Gabigol na apresentação do Cruzeiro na Toca da Raposa II Atacante tem contrato de empréstimo com o Santos até 31 de dezembro e é esperado no CT celeste apenas em 2 de janeiro Rômulo Giacomin, da Itatiaia, parceiro da CNN Brasil Gabigol, atacante do Cruzeiro Os jogadores do elenco principal do Cruzeiro se reapresentam neste domingo (27) na Toca da Raposa II, mas Gabigol será ausência no início das atividades de preparação para a próxima temporada. Com contrato com o Cruzeiro até dezembro de 2028, o atacante não se apresenta porque seu vínculo de empréstimo com o Santos vai até 31 de dezembro, com chegada ao CT celeste prevista para 2 de janeiro. A negociação entre Cruzeiro e Santos pelo atacante está travada. O Santos considera a compra improvável neste momento, devido à situação financeira delicada do clube, e prioriza a renovação do empréstimo, mesmo assumindo integralmente os salários do jogador. Já o Cruzeiro não aceita liberar o atleta gratuitamente e exige uma compensação financeira pelo investimento feito e pelo desempenho de Gabigol em 2026. Ambos os clubes planejam uma nova reunião, mas seguem distantes de um acordo para definir a situação do atacante. Para avançar nas tratativas, o Santos precisaria encontrar uma alternativa financeira que viabilizasse a compra definitiva de Gabigol ou uma nova composição do contrato de empréstimo. O jogador, de 30 anos, foi o artilheiro da equipe santista na temporada 2026, com 26 gols em 53 jogos. No primeiro dia de trabalho do elenco principal, os atletas terão avaliações físicas e exames junto ao núcleo de performance do clube. O plantel cruzeirense teve folga de 3 a 26 de dezembro. Nos próximos quatro dias haverá atividades consecutivas, antes de um recesso em 31 de dezembro e 1º de janeiro. O trabalho será retomado em 2 de janeiro (sábado). O Cruzeiro utilizará garotos das categorias sub-17 e sub-20 no início do Campeonato Mineiro. A estreia da equipe celeste no Estadual será em 6 de janeiro (quarta-feira), às 21h30 (de Brasília), contra o Villa Nova, no Estádio Castor Cifuentes, em Nova Lima (MG). O primeiro compromisso do clube pelo Campeonato Brasileiro está previsto para 27 ou 28 de janeiro, contra o Vitória, no Barradão, em Salvador (BA). Esse texto foi gerado por inteligência artificial com base no conteúdo produzido pela Itatiaia. Todas as informações são apuradas e checadas por jornalistas. O texto final também passa pela revisão da equipe de jornalismo da CNN Brasil.",
+          "manchete": false
+        },
+        {
+          "n": 3,
+          "titulo": "Gabigol vai voltar para o Cruzeiro? Atacante posta story",
+          "url": "https://www.otempo.com.br/sports/cruzeiro/2026/12/27/gabigol-vai-voltar-para-o-cruzeiro-atacante-posta-stories-em-ultimos-dias-de-ferias",
+          "dominio": "otempo.com.br",
+          "data": "Sun, 27 Dec 2026 17:13:48 GMT",
+          "trecho": "Dono dos direitos econômicos de Gabigol, o Cruzeiro iniciou a pré-temporada neste domingo (27/12). Já o Santos, clube que revelou o atacante e onde ele atuou em 2026, tem o retorno aos trabalhos previsto para esta segunda-feira (28/12). Reprodução / @gabigol / Instagram [...] Entrave financeiro As diretorias de Cruzeiro e Santos divergem sobre o modelo de negócio e os valores para definir o futuro de Gabigol em 2027. O clube paulista deseja manter o atacante após o fim do empréstimo em dezembro, mas busca reduzir despesas e preferia renovar a cessão com divisão de salários. + Gabigol entre Cruzeiro e Santos: dinheiro é entrave para definir futuro do atacante [...] O atacante de 30 anos recuperou o protagonismo no Santos em 2026 e terminou a temporada como artilheiro da equipe, com 26 gols e 12 assistências em 53 partidas. Caso os clubes não cheguem a um acordo ou outra proposta não apare",
+          "completo": "Com futuro ainda indefinido entre retornar ao Cruzeiro ou permanecer no Santos na próxima temporada, o atacante Gabriel Barbosa, o Gabigol , aproveita os últimos dias de férias. Nas redes sociais, nesse sábado (26/12), o jogador compartilhou um story da parceira Rafaella Santos, influenciadora digital e irmã de Neymar Jr. + Vídeo: Cruzeiro se reapresenta com joia eleita uma das 60 maiores promessas do mundo no elenco Seguir no Google A publicação foi acompanhada pela música \"LA MuDANZA\", do cantor porto-riquenho Bad Bunny. A faixa aborda origens familiares, identidade cultural e pertencimento a Porto Rico. A letra começa com um relato autobiográfico sobre como os pais do artista se conheceram, antes de ampliar a narrativa em uma declaração à terra natal. + Cruzeiro: atacante sem gols pelo clube se reapresenta em meio à indefinição sobre o futuro Dono dos direitos econômicos de Gabigol, o Cruzeiro iniciou a pré-temporada neste domingo (27/12). Já o Santos, clube que revelou o atacante e onde ele atuou em 2026, tem o retorno aos trabalhos previsto para esta segunda-feira (28/12). Reprodução / @gabigol / Instagram Entrave financeiro As diretorias de Cruzeiro e Santos divergem sobre o modelo de negócio e os valores para definir o futuro de Gabigol em 2027. O clube paulista deseja manter o atacante após o fim do empréstimo em dezembro, mas busca reduzir despesas e preferia renovar a cessão com divisão de salários. + Gabigol entre Cruzeiro e Santos: dinheiro é entrave para definir futuro do atacante O Cruzeiro, porém, descarta um novo empréstimo e exige compensação financeira para liberar o atleta em definitivo. O presidente Pedro Lourenço já deixou claro que o clube mineiro não pretende ceder o jogador novamente pagando parte dos vencimentos. A diretoria celeste entende que investiu em luvas e comissões na contratação e valoriza o contrato vigente até dezembro de 2028. O atacante de 30 anos recuperou o protagonismo no Santos em 2026 e terminou a temporada como artilheiro da equipe, com 26 gols e 12 assistências em 53 partidas. Caso os clubes não cheguem a um acordo ou outra proposta não apareça, Gabigol precisará retornar a Belo Horizonte para se reapresentar à Toca da Raposa no dia 2 de janeiro. Assine a 7 às 7 Todos os dias, uma coleção das principais notícias de MG e do Brasil no seu e-mail. Política de Privacidadee os Termos de Usodo O TEMPO.",
+          "manchete": false
+        },
+        {
+          "n": 4,
+          "titulo": "Gabigol e outros de volta: Cruzeiro terá destinos a definir para 2027 | Ge",
+          "url": "https://ge.globo.com/futebol/times/cruzeiro/noticia/2026/12/27/com-gabigol-e-outros-emprestados-de-volta-cruzeiro-tera-futuros-a-definir-para-2027.ghtml",
+          "dominio": "ge.globo.com",
+          "data": "Sun, 27 Dec 2026 07:00:01 GMT",
+          "trecho": "Gabigol se reapresenta ao Cruzeiro no dia 2 de janeiro. Enquanto não retorna à Toca da Raposa, o jogador aguarda para saber se vai vestir a camisa celeste em 2027 ou se continuará no Santos. O clube paulista deseja um novo empréstimo, mas o Cruzeiro quer uma compensação financeira pelo atacante. [...] Com 26 gols e 12 assistências em 53 jogos neste ano, a Raposa acredita conseguir um negócio vantajoso. O clube mineiro arcou com parte do salário de Gabigol enquanto esteve no Santos, situação que não deve se repetir. Gabigol Sport Cruzeiro — Foto: Gilson Lobo/AGIF [...] Walace não deve ser reintegrado ao elenco. Com contrato até 2028, o Cruzeiro tenta um novo destino para o volante. Outro que não deve ser utilizado é Chico da Costa. O atacante estava emprestado ao Fortaleza, onde atuou em quatro partidas. Ele teve um estiramento no adutor da coxa direita e ficou fora de boa parte das parti",
+          "completo": "",
+          "manchete": false
+        },
+        {
+          "n": 5,
+          "titulo": "Jogadores com mais minutos no Santos em 2026: veja o ranking",
+          "url": "https://www.lance.com.br/santos/brazao-lidera-minutos-no-ano-pelo-santos-gabigol-domina-2o-semestre-e-rodinei-vira-titular.html",
+          "dominio": "lance.com.br",
+          "data": "Sun, 27 Dec 2026 09:00:00 GMT",
+          "trecho": "Brazão lidera minutos no ano pelo Santos, Gabigol domina 2º semestre e Rodinei se consolida Mais de R$ 35 milhões: veja o que o Santos precisa pagar para voltar a contratar em 2027 Marcelo Teixeira Agora é oficial! FPF confirma estreia do Santos no Paulistão em São José dos Campos Após veto da FPF ao estádio 1º de Maio por falta de documentação, Peixe enfenterá o Guarani no Martins Pereira e ajusta logística de pré-temporada Estádio Martins Pereira Garçom e goleador: confira o raio-x dos gols e assistências de Neymar pelo Santos em 2026 Camisa 10 balançou as redes 12 vezes na temporada e mais do que dobrou o número de assistências em relação a 2025 [...] Com trio renovado, Santos avança por Coutinho e negocia por Gabigol Cebolinha, Arthur e Neymar já estenderam vínculo com o Peixe; clube tenta manter base do elenco para 2027 mesmo em meio a transfer bans Gabigol e Coutinho atuando pelo S",
+          "completo": "",
+          "manchete": false
+        }
+      ],
+      "n": 3
+    }
+  ],
+  "noticias_fora": [
+    {
+      "manchete": "Ex-camisa 10 da seleção brasileira deixa prisão russa após 17 meses",
+      "veiculo": "Portal do Holanda",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPWS1VRUY5QkFMNV9VSHBtM3R6SU1jeVkxTExhT0prLVVhRVhPdUk2V3Z1Rkg2bnJmYmNTZDhwVmFrTGNnZnNOUjJWemVmbWZHdDN3bmFFcXQ1ZVQ3cG9vZ0xhTFRFdGh3NHJvSnJnN3RPR1JKLV9ZQW91T3RYZnFneWx2Wk5GazVqdWRHTjBpVG1vM054NlRjSUN1TWNaLUJXejlrVHFWUzdFa1lPaGc?oc=5",
+      "assunto": "Ex-jogadora da seleçao brasileira deixa prisao russa",
+      "editoria": "seleção",
+      "nota": 7,
+      "violencia": false,
+      "checagem": {
+        "afirmacoes": [
+          {
+            "texto": "A ex-jogadora de futebol de areia Letícia Villar Pais, a Lelê Villar, retornou ao Brasil neste domingo (27/12) após passar mais de um ano presa na Rússia.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2
+            ],
+            "independentes": 2,
+            "oficial": false,
+            "veiculos": [
+              "Metrópoles",
+              "Folha"
+            ],
+            "reconhecidos": 2
+          },
+          {
+            "texto": "A libertação ocorreu no mesmo contexto em que o governo brasileiro concluiu a extradição de um espião russo, Serguei Tcherkasov, que estava preso no Brasil.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2
+            ],
+            "independentes": 2,
+            "oficial": false,
+            "veiculos": [
+              "Metrópoles",
+              "Folha"
+            ],
+            "reconhecidos": 2
+          }
+        ],
+        "fato_central": "A ex-jogadora de futebol de areia Lelê Villar deixou prisão russa e retornou ao Brasil após mais de um ano detida, no mesmo contexto em que o governo brasileiro extraditou um espião russo, segundo matérias publicadas em 27/12/2026.",
+        "ressalvas": "O governo brasileiro não afirmou formalmente que a expulsão dos brasileiros foi contrapartida direta à extradição do russo, embora os casos tenham ocorrido simultaneamente no âmbito de negociações diplomáticas.",
+        "lados": "",
+        "data_do_fato": "27/12/2026",
+        "veredito": "PASSA",
+        "motivo": "Fato central verdadeiro e recente, devidamente amparado por múltiplas fontes confiáveis.",
+        "ajustes": []
+      },
+      "fontes": [
+        {
+          "n": 1,
+          "titulo": "Jogadora presa na Rússia volta ao Brasil após entrega de espião russo",
+          "url": "https://www.metropoles.com/brasil/jogadora-presa-na-russia-volta-ao-brasil-apos-troca-envolvendo-espiao-russo",
+          "dominio": "metropoles.com",
+          "data": "Sun, 27 Dec 2026 17:38:00 GMT",
+          "trecho": "Jogadora presa na Rússia volta ao Brasil após entrega de espião russo A jogadora brasileira de futebol de areia Letícia Villar Pais, a Lelê Villar, voltou ao Brasil neste domingo (27/12), depois de passar mais de um ano presa na Rússia. Ela desembarcou em Brasília no mesmo voo que outros cinco brasileiros que também estavam detidos no país. A libertação ocorreu no mesmo contexto em que o governo brasileiro concluiu a extradição de um espião russo que estava preso no país, em cumprimento a uma decisão do Supremo Tribunal Federal (STF). [...] Lelê chegou a capital federal na manhã deste domingo, acompanhada de outros cinco brasileiros que também estavam detidos na Rússia. A informação foi divulgada em nota conjunta dos ministérios da Justiça e Segurança Pública (MJSP) e das Relações Exteriores (MRE). A atleta cumpria pena de cinco anos de prisão na Rússia por uma acusação relacionada a dro",
+          "completo": "Brasil Jogadora presa na Rússia volta ao Brasil após entrega de espião russo Lelê Villar chegou a Brasília com outros cinco brasileiros que estavam presos na Rússia e foram expulsos após negociações diplomáticas Jogadora presa na Rússia volta ao Brasil após entrega de espião russo A jogadora brasileira de futebol de areia Letícia Villar Pais, a Lelê Villar, voltou ao Brasil neste domingo (27/12), depois de passar mais de um ano presa na Rússia. Ela desembarcou em Brasília no mesmo voo que outros cinco brasileiros que também estavam detidos no país. A libertação ocorreu no mesmo contexto em que o governo brasileiro concluiu a extradição de um espião russo que estava preso no país, em cumprimento a uma decisão do Supremo Tribunal Federal (STF). Lelê chegou a capital federal na manhã deste domingo, acompanhada de outros cinco brasileiros que também estavam detidos na Rússia. A informação foi divulgada em nota conjunta dos ministérios da Justiça e Segurança Pública (MJSP) e das Relações Exteriores (MRE). A atleta cumpria pena de cinco anos de prisão na Rússia por uma acusação relacionada a drogas. Enquanto esteve detida, recebeu assistência consular da Embaixada do Brasil em Moscou. Entre no canal de WhatsApp do Metrópoles Segundo os ministérios, os seis brasileiros voltaram depois que as autoridades russas decidiram expulsá-los, na sequência de negociações diplomáticas entre os dois países. Receba no seu email as notícias de Boletim Metrópoles Frequência de envio: Diário Ver todas Ver todas as newsletters Extradição de cidadão russo No mesmo comunicado, o governo informou que concluiu a extradição de um espião russo que cumpria pena no Brasil. A medida cumpriu uma decisão definitiva do STF e foi feita com base no tratado bilateral de extradição assinado por Brasil e Rússia em 2002. O homem foi entregue às autoridades russas e vai responder no país por suspeita de tráfico de drogas e formação de quadrilha. Apesar de as duas medidas terem sido anunciadas na mesma nota, o governo brasileiro não disse que a expulsão dos seis brasileiros foi uma contrapartida direta à extradição do russo.",
+          "manchete": false
+        },
+        {
+          "n": 2,
+          "titulo": "Atleta Lelê Villar é libertada de prisão na Rússia - 27/12/2026 - Mundo - Folha",
+          "url": "https://www1.folha.uol.com.br/mundo/2026/12/atleta-lele-villar-e-libertada-de-prisao-na-russia-e-esta-em-voo-para-vitoria.shtml",
+          "dominio": "folha.uol.com.br",
+          "data": "Sun, 27 Dec 2026 14:30:00 GMT",
+          "trecho": "A jogadora Letícia \"Lelê\" Villar, 33, encarcerada em uma das piores prisões da Rússia, chegou em Vitória (ES), onde vivia com a família, após ser expulsa com outros cinco brasileiros que estavam cumprindo pena ou detidos no país. Em troca, o Brasil extraditou o russo Serguei Tcherkasov, acusado de espionagem, que cumpria pena no Brasil desde 2023. Os seis brasileiros vieram em um avião do governo russo que pousou em Brasília na manhã de domingo (27) e levou Tcherkasov para Moscou. [...] Eleita uma das três melhores jogadoras de futebol de areia do mundo em 2017, a brasileira havia passado dois meses jogando pelo Barcelona na Espanha e estava cruzando da Estônia para a Rússia, onde iria jogar no Lokomotiv, de São Petersburgo. Ela foi a primeira camisa 10 da seleção brasileira de futebol de areia e conquistou uma medalha de bronze nos Jogos Mundiais de Praia. [...] Griner também foi alvo d",
+          "completo": "A jogadora Letícia \"Lelê\" Villar, 33, encarcerada em uma das piores prisões da Rússia, chegou em Vitória (ES), onde vivia com a família, após ser expulsa com outros cinco brasileiros que estavam cumprindo pena ou detidos no país. Em troca, o Brasil extraditou o russo Serguei Tcherkasov, acusado de espionagem, que cumpria pena no Brasil desde 2023. Os seis brasileiros vieram em um avião do governo russo que pousou em Brasília na manhã de domingo (27) e levou Tcherkasov para Moscou. À Folha Lelê disse, por mensagem de áudio enviada do aeroporto de Brasília, que queria agradecer a todos que a ajudaram a \"se livrar do pesadelo que eu estava vivendo\". \"O Brasil ajudou neste movimento, meu eterno obrigada.\" O voo de Villar pousou no aeroporto de Vitória às 17h06, e ela seguiu para a casa de sua mãe. Lá reencontrou a mãe, Joelma, sua irmã, Bruna, seus sobrinhos, amigos e seus cachorros, Nina, Luna e Afonso. Villar também conheceu a sobrinha Caetana, que nasceu enquanto estava presa. Segundo a Folha revelou, a atleta foi presa na Rússia em julho de 2025 com 6,13 gramas de haxixe para uso pessoal. Eleita uma das três melhores jogadoras de futebol de areia do mundo em 2017, a brasileira havia passado dois meses jogando pelo Barcelona na Espanha e estava cruzando da Estônia para a Rússia, onde iria jogar no Lokomotiv, de São Petersburgo. Ela foi a primeira camisa 10 da seleção brasileira de futebol de areia e conquistou uma medalha de bronze nos Jogos Mundiais de Praia. A brasileira foi condenada a cinco anos e dois meses, em janeiro deste ano, por porte de droga e contrabando (por ter cruzado a fronteira da Estônia com a Rússia) e cumpria pena em centros de detenção. Ela recorreu e teve a sentença confirmada em julho. Em agosto, foi transferida para a colônia penal IK-2 em Yavas, a 500 quilômetros de Moscou, onde cumpre pena de trabalhos forçados. Na prisão em Yavas, Villar trabalhava das 6h às 21h fazendo moldes para a costura de uniformes de soldados russos que lutam na Ucrânia. Ficava exposta a temperaturas de -15°C a -20°C na colônia penal. Segundo a Folha informou, Villar relatou estar sofrendo retaliações após enviar, no mês passado, uma carta pedindo ajuda ao presidente Lula. Na mensagem, obtida pela reportagem, ela solicita ser transferida para uma penitenciária no Brasil. Descrevendo as condições na colônia penal, diz: \"Somos escravas disfarçadas de presidiárias\". Entre os brasileiros libertados neste domingo, estão três pessoas condenadas por tráfico de drogas, uma por roubo de celular e outra por entrar na Rússia com medicamentos restritos. Em troca, o Brasil extraditou para a Rússia de Serguei Tcherkasov, russo acusado de espionagem que cumpre pena em uma penitenciária em Brasília. Em reuniões sigilosas nas últimas semanas, diplomatas e autoridades da Rússia e do Brasil discutiram essa possibilidade. Procurado, o embaixador da Rússia no Brasil, Alexey Labetskiy, disse que ainda não iria se pronunciar sobre a extradiçãp de Tcherkasov. A libertação de Villar foi revelada pelo Washington Post. Em maio, um alto diplomata da Rússia esteve no Ministério da Justiça e afirmou esperar que o governo brasileiro extraditasse Tcherkasov para dar andamento ao processo de transferência de Villar e de outros brasileiros presos na Rússia. Em mensagens ao advogado de Villar, outro diplomata russo indicou o mesmo objetivo. O imbróglio diplomático envolvia o Brasil, a Rússia e os Estados Unidos. O governo americano pediu ao Brasil, em 2023, a extradição de Tcherkasov para os EUA, onde o russo é acusado pelo FBI de atuar como agente de um país estrangeiro e cometer fraude imigratória e bancária. Desde 2023, Tcherkasov cumpre pena de cinco anos e dois meses de prisão (a mesma duração imposta a Villar) por falsidade ideológica, em regime fechado na Penitenciária Federal de Brasília. Segundo a Polícia Federal, ele é um agente de inteligência russo e usava identidade brasileira falsa, com o nome Victor Muller Ferreira. Villar estava na mesma prisão em que a estrela americana do basquete Brittney Griner ficou presa em 2022. Os casos são muito semelhantes. A americana foi presa no aeroporto de Moscou com óleo de haxixe em sua bagagem, para uso pessoal. Griner também foi alvo de pressões do governo russo, que demandava a extradição do espião russo Vadim Krasikov, em troca da libertação da atleta. Após intervenção direta do então presidente Joe Biden, Griner foi transferida para os EUA em troca da libertação do traficante de armas Viktor Bout, que cumpria pena em solo americano. Interlocutores do governo brasileiro afirmaram não temer retaliações do governo Trump à extradição de Tcherkasov, uma vez que Washington fez a mesma coisa no caso de Griner.",
+          "manchete": false
+        },
+        {
+          "n": 3,
+          "titulo": "Gabi, Darlan e mais: os brasileiros no Boxing Day do vôlei",
+          "url": "https://www.lance.com.br/volei/gabi-darlan-e-mais-como-se-sairam-os-brasileiros-no-boxing-day-do-volei.html",
+          "dominio": "lance.com.br",
+          "data": "Sun, 27 Dec 2026 00:15:39 GMT",
+          "trecho": "Gabi, Darlan e mais: como se saíram os brasileiros no Boxing Day do vôlei Jogadores das seleções brasileiras estiveram em ação mundo afora neste sábado (26) Se engana quem pensa que a tradição do Boxing Day fica restrita apenas ao futebol inglês. No vôlei, algumas das principais ligas do mundo colocaram seus atletas para trabalhar duro neste sábado, 26 de dezembro, e os craques brasileiros das seleções feminina e masculina mostraram não ter sentido o peso da ceia de Natal. ➡️ Tudo sobre os esportes Olímpicos agora no WhatsApp. Siga o nosso novo canal Lance! Olímpico [...] Gabi comanda 'mistão' na Itália, e dupla 'Rosaberta' brilha no Japão A começar pela capitã e camisa 10 da Seleção Brasileira, Gabriela Guimarães. A ponteira ajudou na manutenção da liderança e da invencibilidade do Conegliano, que chegou a 15 vitórias no Campeonato Italiano. A vítima da vez foi o Talmassons, nono coloca",
+          "completo": "Gabi, Darlan e mais: como se saíram os brasileiros no Boxing Day do vôlei Jogadores das seleções brasileiras estiveram em ação mundo afora neste sábado (26) Gabi Guimarães comemora ao lado de Darlan, ambos sorrindo com uniformes de vôlei. Se engana quem pensa que a tradição do Boxing Day fica restrita apenas ao futebol inglês. No vôlei, algumas das principais ligas do mundo colocaram seus atletas para trabalhar duro neste sábado, 26 de dezembro, e os craques brasileiros das seleções feminina e masculina mostraram não ter sentido o peso da ceia de Natal. ➡️ Tudo sobre os esportes Olímpicos agora no WhatsApp. Siga o nosso novo canal Lance! Olímpico Gabi comanda 'mistão' na Itália, e dupla 'Rosaberta' brilha no Japão A começar pela capitã e camisa 10 da Seleção Brasileira, Gabriela Guimarães. A ponteira ajudou na manutenção da liderança e da invencibilidade do Conegliano, que chegou a 15 vitórias no Campeonato Italiano. A vítima da vez foi o Talmassons, nono colocado, por 3 sets a 0 (25/17, 25/22 e 25/16). Gabi foi uma das três titulares mantidas na formação do técnico Daniele Santarelli, que aproveitou o confronto acessível para descansar a outra parte do time. Ela terminou como segunda maior pontuadora da partida, com 15 pontos (14 de ataque e um de bloqueio), e registrou 68% de positividade no passe. Do outro lado do mundo, Rosamaria e Roberta contribuíram com mais uma grande atuação para a campanha de recuperação do Denso Airybees. Com 26 acertos (22 de ataque, três de bloqueio e um de saque), a oposta liderou a pontuação geral na vitória por 3 sets a 1 (25/18, 19/25, 25/22 e 25/22) diante do PFU Blue Cats. Já a levantadora, que tocou em boa parte das 57 bolas recebidas pela parceira, deixou ainda dois pontos (um de ataque e um de bloqueio). Este foi o quarto triunfo consecutivo do Denso Airybees no Campeonato Japonês. O time da dupla \"Rosaberta\" aparece na quinta posição da Conferência Leste, com sete resultados positivos no total e 21 pontos. Rosamaria, do Denso Airybees, ataca a bola contra o bloqueio de duas adversárias. ➡️ VÍDEO: Gabi Guimarães choca fã brasileira com presente de Natal ➡️ Gabi Guimarães é a sexta melhor jogadora do vôlei mundial em 2026 \" class=\"font-bold break-normal hover:underline\" style=\"color: 00A021\"&gt; Gabi Guimarães é a sexta melhor jogadora do vôlei mundial em 2026 Brasileiros são destaque pela Europa No Campeonato Turco masculino, Darlan e Fernando Cachopa deram presentes atrasados para as torcidas de suas equipes. O oposto anotou 11 pontos (nove de ataque, um de bloqueio e um de saque) na vitória do vice-líder Halkbank sobre o Gebze Belediyesi em sets diretos (25/22, 25/20 e 27/25). O levantador, por sua vez, participou da virada do Fenerbahçe, terceiro, para cima do Altekma por 3 a 1 (23/25, 25/19, 25/23 e 25/17), marcando dois pontos de ataque. De volta à Itália, Lukas Bergmann desequilibrou um duelo direto contra o rebaixamento. O ponteiro do Prata di Pordenone foi o segundo maior pontuador no triunfo sobre o Padova por 3 sets a 0 (25/23, 25/23 e 25/20), com 13 pontos (10 de ataque, dois de bloqueio e um de saque). O resultado levou a equipe do brasileiro ao 11º lugar, com uma vitória e três pontos de vantagem para o lanterna. Lukas Bergmann, do Prata di Pordenone, comemora com os braços erguidos durante uma partida de vôlei. Reserva, Arthur Bento entrou e marcou dois pontos de ataque no jogo do quinto colocado Modena, que venceu o Cuneo por 3 sets a 1 (25/19, 22/25, 28/26 e 25/21). Já Adriano brilhou com seus 17 pontos (14 de ataque, dois de bloqueio e um de saque), ao lado de Flávio, que fez nove (oito de ataque e um de bloqueio. No entanto, a dupla brasileira não evitou o revés no tie-break (25/19, 20/25, 14/25, 25/21 e 16/14) para o Piacenza, que fez a equipe cair para o quarto lugar. No Japão, o JTEKT Stings, do central Judson, perdeu em cinco sets (22/25, 25/22, 25/27, 25/19 e 16/14) para o Sakai Blazers, na sexta colocação da temporada regular. O jogador terminou a partida com cinco pontos (quatro de ataque e um de bloqueio). Mais LANCE! Surpresas lideram estatísticas da Superliga feminina no primeiro turno Camila Mesquita, do Brusque, e Lia Rosa, do Mackenzie, roubaram a cena nas 11 primeiras rodadas Camila Mesquita, do Brusque, sorri segurando o troféu de melhor do jogo da Superliga. VÍDEO: Gabi Guimarães choca fã brasileira com presente de Natal Ponteira presenteou adolescente com camisa autografada do Conegliano Gabi Guimarães em ação pelo Conegliano na temporada 2026/27 (Foto: Luca Del Prete) Carolana celebra retorno ao vôlei após período de incertezas Após tratamento contra câncer de colo do útero, medalhista olímpica voltou a jogar pelo Nebraska e celebrou a retomada A central Carolana, do Nebraska, sorri e posa para foto Com nova pausa, Duda e Ana Patrícia terminam 2026 em baixa Campeãs olímpicas do vôlei de praia voltaram a se afastar das competições e caíram no ranking Duda e Ana Patrícia em ação na etapa de Brasília do Circuito Mundial de Vôlei de Prai",
+          "manchete": false
+        },
+        {
+          "n": 4,
+          "titulo": "Athletico-PR anuncia lateral ex-Palmeiras e Seleção Brasileira para 2027",
+          "url": "https://www.lance.com.br/atletico-paranaense/athletico-pr-anuncia-lateral-ex-palmeiras-e-selecao-brasileira-para-2027.html",
+          "dominio": "lance.com.br",
+          "data": "Sun, 27 Dec 2026 13:40:40 GMT",
+          "trecho": "Athletico-PR anuncia lateral ex-Palmeiras e Seleção Brasileira para 2027 Ex-Palmeiras, Luan Cândido chegou a ser destaque internacional Formado nas categorias de base do Palmeiras, o defensor chegou a integrar o banco de reservas da equipe profissional em 2018, mas não entrou em campo. Naquele mesmo ano, foi incluído pelo jornal britânico The Guardian em uma lista de jovens promessas do futebol mundial. [...] Em 2019, o jogador foi negociado com o RB Leipzig, da Alemanha, onde atuou pelas categorias de base. Retornou ao futebol brasileiro em 2020 para defender o Red Bull Bragantino, clube pelo qual acumulou 179 partidas, 21 gols e oito assistências. O defensor disputou duas edições da Libertadores pelo Massa Bruta, em 2022 e 2024. Sua temporada mais goleadora foi justamente a de 2022, quando balançou as redes 13 vezes em 50 compromissos. Posteriormente, passou por Grêmio, Sport e Vitória",
+          "completo": "",
+          "manchete": false
+        },
+        {
+          "n": 5,
+          "titulo": "Gabi Guimarães e a volta por cima no ano da vaga olímpica",
+          "url": "https://www.lance.com.br/volei/gabi-guimaraes-e-a-volta-por-cima-no-ano-da-vaga-olimpica.html",
+          "dominio": "lance.com.br",
+          "data": "Sun, 27 Dec 2026 11:00:00 GMT",
+          "trecho": "Gabi Guimarães e a volta por cima no ano da vaga olímpica Capitã e camisa 10 do Brasil superou temporada desgastante e ajudou na classificação para Los Angeles 2028 ➡️ Tudo sobre os esportes Olímpicos agora no WhatsApp. Siga o nosso novo canal Lance! Olímpico Antes de se juntar à Seleção, Gabi Guimarães finalizou sua segunda temporada no vôlei italiano. Considerado um dos times mais fortes do mundo, o Conegliano bateu na trave em competições como a Champions League (3º) e o Mundial de Clubes (2º), mas manteve o domínio a nível nacional e venceu o Campeonato Italiano e a Copa Itália. [...] Retorno triunfal e vaga em Los Angeles 2028 Aos poucos, a capitã reconquistou seu espaço e contribuiu na campanha invicta da Seleção feminina, que terminou com título sobre a Argentina, vaga garantida nas Olimpíadas e festa verde-amarela no Maracanãzinho. Eleita melhor jogadora do torneio, a 10 do Brasi",
+          "completo": "",
+          "manchete": false
+        }
+      ],
+      "n": 1
+    }
+  ],
+  "roteiro": {
+    "gancho_fala": "Lelê Villar está de volta ao Brasil.",
+    "gancho_tela": "De volta ao Brasil",
+    "cenas": [
+      {
+        "noticia": 2,
+        "fala": "A ex-jogadora de futebol de areia Lelê Villar retornou ao Brasil neste domingo após passar mais de um ano presa na Rússia. Ela desembarcou em Brasília no mesmo voo que outros cinco brasileiros que estavam detidos no país. A libertação ocorreu no mesmo contexto da extradição do espião russo Serguei Tcherkasov pelo governo brasileiro.",
+        "tela": "Lelê Villar retorna ao Brasil",
+        "editoria": "selecao",
+        "destaque": "Mais de um ano",
+        "imagens": [
+          "airplane landing airport runway",
+          "brazilian flag stadium crowd",
+          "smiling woman arrival"
+        ],
+        "imagem_ia": "a commercial airplane landing at an international airport at sunset, runway lights on, seen from a distance",
+        "modelo": "volta",
+        "nome": "Lelê Villar",
+        "para": "Brasil",
+        "imagem_prompt": "airplane landing airport runway",
+        "contexto": "",
+        "carimbo": "DE VOLTA",
+        "de": "",
+        "liga": "",
+        "itens": [],
+        "detalhes": []
+      },
+      {
+        "noticia": 3,
+        "fala": "No mercado da bola, o Santos segue na tentativa de contar com Gabigol para a temporada de dois mil e vinte e sete. O Cruzeiro exige compensação financeira pelo investimento e descarta a liberação gratuita, enquanto o atacante é esperado na Toca da Raposa em janeiro.",
+        "tela": "Santos busca acordo por Gabigol",
+        "editoria": "mercado da bola",
+        "destaque": "Temporada 2027",
+        "imagens": [
+          "soccer player running field",
+          "stadium floodlights night match",
+          "contract signing pen paper"
+        ],
+        "imagem_ia": "a soccer player in plain jersey running on a green grass field under stadium lights at night",
+        "modelo": "",
+        "imagem_prompt": "soccer player running field",
+        "contexto": ""
+      }
+    ],
+    "titulo": "Santos busca Gabigol e Lelê Villar volta ao Brasil | VARzeiro",
+    "descricao": "A ex-jogadora Lelê Villar retorna ao Brasil e o Santos tenta novo acordo com o Cruzeiro por Gabigol.",
+    "pergunta": "Gabigol continua no Cruzeiro ou vai pro Santos? 👇",
+    "hashtags": [
+      "futebol",
+      "gabigol",
+      "santos",
+      "cruzeiro"
+    ],
+    "cartao_avisos": [
+      "notícia 2: tirado do cartão (não está nas matérias da notícia): cartão de contratação: a fala não confirma o carimbo \"ACERTADO\", a cena volta a ser de foto"
+    ],
+    "fechamento_fala": "Esse foi o giro da bola do VARzeiro. Amanhã tem mais: segue o canal.",
+    "fechamento_tela": "Amanhã tem *mais*",
+    "serie": "Giro da bola"
+  },
+  "duracao_estimada": 50,
+  "alertas": [
+    "só 2 notícia(s) no roteiro (mínimo 3)",
+    "notícia 2: tirado do cartão (não está nas matérias da notícia): cartão de contratação: a fala não confirma o carimbo \"ACERTADO\", a cena volta a ser de foto",
+    "detalhe sem fonte: notícia 2: A ex-jogadora"
+  ],
+  "historico": [
+    {
+      "ts": "2026-12-28T13:40:39.531Z",
+      "acao": "criada"
+    },
+    {
+      "ts": "2026-12-28T13:45:11.028Z",
+      "acao": "ajuste: O revisor do canal achou estes problemas. Corrija TODOS, mudando só o texto (os fatos e as fontes não mudam):\n- só 2 not"
+    },
+    {
+      "ts": "2026-12-28T13:46:01.844Z",
+      "acao": "ajuste: O revisor do canal achou estes problemas. Corrija TODOS, mudando só o texto (os fatos e as fontes não mudam):\n- revisor:"
+    },
+    {
+      "ts": "2026-12-28T13:46:09.577Z",
+      "acao": "revisor: cortou Atleta brasileira retorna ao pais apos mais de um ano presa"
+    },
+    {
+      "ts": "2026-12-28T13:46:09.577Z",
+      "acao": "revisor: descartar depois de 2 correção(ões)"
+    },
+    {
+      "ts": "2026-12-28T13:46:09.578Z",
+      "acao": "descartada pelo editor"
+    }
+  ],
+  "descartes_edicao": 1,
+  "revisor": {
+    "modo": "sozinho",
+    "problemas": [],
+    "decisao": "descartar",
+    "motivos": [
+      "detalhe sem fonte: notícia 2: A ex-jogadora",
+      "depois do corte sobraram só 2 notícia(s)"
+    ],
+    "avisos": [],
+    "tentativas": 2,
+    "passos": [
+      "ajustar (3 problemas)",
+      "ajustar (1 problema)",
+      "cortar (1 problema)",
+      "descartar"
+    ],
+    "em": "2026-12-28T13:46:09.577Z"
+  },
+  "versao": 3,
+  "cortadas": [
+    {
+      "n": 2,
+      "assunto": "Atleta brasileira retorna ao pais apos mais de um ano presa",
+      "manchete": "Atleta brasileira volta ao Brasil após mais de um ano presa na Rússia",
+      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPblRmRmxoYkhYQnRVeDdIeklTVnBTdGRxR0pJeHl2Y0g3bmtFYzVFSzRGRWlwVGdXRDluTG1ONGpXZWpwUVpUdkFpX0dWQzNDZUVfNTl6UWFrRUpWSWs3VHc2MlJMOEpxUW1HMlZqcGtnWlRUTzZfaUs3NTFFVzNsQ1F1TmNaVzhOM1Q1NnlIR3F3TXJNSDFSR1lKZWR3NnZQTWh3Rm5ObmRlYzRJTER2NFZqQUdnM092UTJv0gHAAUFVX3lxTE1hXzk3emRDSTVfcFFUR0pIRjJPd0g5S1ZDQWNKRlQ2dzJNaEZZaUgwTmx3VFZEWFRQN0Z2eTRiRUdCaDNGSGEzbHFOOWU2VTNuX3NraW5KMUpVQmFzZjR5RE5RNGk2UldYV0hyOW9KX1hqaEgtSmFCZFF3dXl6THZrSFhYQ1pTZHdnbjE0aXQxTExaNzRmNkNMRDFBRU1GaGpZM3hZOHBsYTFCd0NaNkZ0VVYtcFdob1F4RTVic0gwMw?oc=5",
+      "veiculo": "Portal Piauí Hoje",
+      "editoria": "seleção",
+      "motivos": [
+        "detalhe sem fonte: notícia 2: A ex-jogadora"
+      ]
+    }
+  ],
+  "cortes": 1
+}
