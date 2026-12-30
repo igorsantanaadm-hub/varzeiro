@@ -32,7 +32,7 @@ Comentário bom fala do lance ou faz uma pergunta. Sem torcer, sem debochar, sem
 | Dia | TikTok feito? | Instagram feito? | O que notei |
 |---|---|---|---|
 | 0 (30/12) | não (Chrome logado em outra conta) | parcial, pelo Claude no Chrome | seguiu 3 (gitdados, gustavoemcampo, transfermarkt.com.br), curtiu 3, salvou 3; nenhum comentário; sem bloqueio |
-| 1 (31/12) | | | |
+| 1 (feito em 30/12) | não (Chrome logado em outra conta) | sim, pelo Claude no Chrome | seguiu 5 (tatica.explicada, tatica.simples, dados.da.bola, apitoecaneta, tiago.herani), curtiu 3, salvou 3; nenhum comentário; sem bloqueio |
 | 2 (01/01) | | | |
 | 3 (02/01) | | | |
 | 4 (03/01) | | | |

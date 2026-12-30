@@ -317,3 +317,7 @@
 ## 30/12/2026 — tática das 19h volta a ser agendada
 - Causa: o vídeo de tática é desenhado e não traz a lista `imagens`; `producao.js` quebrava ao contar as imagens, depois de o editor aprovar, e a pauta parava em `com_video` (29 e 30/12). Agora conta zero e segue (`registroDoVideo`).
 - +1 teste, que vai do vídeo pronto até o agendamento das 19h. Os dois vídeos parados (V261229-2 e V261230-2) não foram publicados nem mexidos: quem decide é o Igor. Falta ver a próxima tática no Actions.
+
+## 30/12/2026 — aquecimento: dia 1 adiantado no Instagram + ideias
+- Pedido do Igor: fazer hoje o dia 1 (31/12) e ir juntando informações e ideias. Mais 5 perfis seguidos (8 no total), 3 curtidas, 3 salvos, nenhum comentário, sem bloqueio. TikTok continua pendente.
+- Referências, números e 6 ideias em `docs/ideias-referencias.md`. Nada mudou no robô.
