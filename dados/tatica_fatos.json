@@ -1,0 +1,231 @@
+{
+  "brasil82": {
+    "em": "30/12/2026",
+    "afirmacoes": [
+      {
+        "texto": "Os laterais Leandro e Júnior jogavam por dentro como armadores na construção das jogadas.",
+        "movimento": "lateral_por_dentro",
+        "lado": "nenhum",
+        "jogadores": [
+          "Leandro",
+          "Júnior"
+        ],
+        "status": "CONFIRMADO",
+        "fontes": [
+          2,
+          3,
+          6
+        ],
+        "independentes": 3,
+        "oficial": false,
+        "veiculos": [
+          "band.com.br",
+          "ge",
+          "dx84tech.com"
+        ],
+        "reconhecidos": 2
+      },
+      {
+        "texto": "O centroavante Serginho saía da área para buscar a bola e abrir espaços para quem vinha de trás.",
+        "movimento": "centroavante_recua",
+        "lado": "nenhum",
+        "jogadores": [
+          "Serginho"
+        ],
+        "status": "CONFIRMADO",
+        "fontes": [
+          3,
+          9
+        ],
+        "independentes": 2,
+        "oficial": false,
+        "veiculos": [
+          "ge",
+          "esquemastaticos.com.br"
+        ],
+        "reconhecidos": 1
+      },
+      {
+        "texto": "Os meio-campistas Falcão, Toninho Cerezo, Sócrates e Zico chegavam de trás ao ataque para finalizar.",
+        "movimento": "meia_chega_na_area",
+        "lado": "nenhum",
+        "jogadores": [
+          "Falcão",
+          "Toninho Cerezo",
+          "Sócrates",
+          "Zico"
+        ],
+        "status": "CONFIRMADO",
+        "fontes": [
+          2,
+          9
+        ],
+        "independentes": 2,
+        "oficial": false,
+        "veiculos": [
+          "band.com.br",
+          "esquemastaticos.com.br"
+        ],
+        "reconhecidos": 1
+      },
+      {
+        "texto": "Éder atuava aberto pelo lado esquerdo do ataque.",
+        "movimento": "nenhum",
+        "lado": "esq",
+        "jogadores": [
+          "Éder"
+        ],
+        "status": "CONFIRMADO",
+        "fontes": [
+          1,
+          2,
+          7,
+          9
+        ],
+        "independentes": 4,
+        "oficial": false,
+        "veiculos": [
+          "espn.com",
+          "band.com.br",
+          "gazetabotafogo.com",
+          "esquemastaticos.com.br"
+        ],
+        "reconhecidos": 2
+      },
+      {
+        "texto": "Sócrates recuava para participar da saída de bola e ditar o ritmo no meio-campo.",
+        "movimento": "nenhum",
+        "lado": "nenhum",
+        "jogadores": [
+          "Sócrates"
+        ],
+        "status": "CONFIRMADO",
+        "fontes": [
+          3,
+          9
+        ],
+        "independentes": 2,
+        "oficial": false,
+        "veiculos": [
+          "ge",
+          "esquemastaticos.com.br"
+        ],
+        "reconhecidos": 1
+      },
+      {
+        "texto": "Zico, Sócrates e Éder tinham a instrução de recompor a marcação voltando junto com o lateral adversário.",
+        "movimento": "nenhum",
+        "lado": "nenhum",
+        "jogadores": [
+          "Zico",
+          "Sócrates",
+          "Éder"
+        ],
+        "status": "CONFIRMADO",
+        "fontes": [
+          3
+        ],
+        "independentes": 1,
+        "oficial": false,
+        "veiculos": [
+          "ge"
+        ],
+        "reconhecidos": 1,
+        "fonte_unica_confiavel": "ge"
+      },
+      {
+        "texto": "O zagueiro Luizinho saía do setor defensivo para disputar bolas no meio-campo.",
+        "movimento": "nenhum",
+        "lado": "nenhum",
+        "jogadores": [
+          "Luizinho"
+        ],
+        "status": "CONFIRMADO",
+        "fontes": [
+          3
+        ],
+        "independentes": 1,
+        "oficial": false,
+        "veiculos": [
+          "ge"
+        ],
+        "reconhecidos": 1,
+        "fonte_unica_confiavel": "ge"
+      }
+    ],
+    "fontes": [
+      {
+        "n": 1,
+        "titulo": "Brazil's 1982 'specialists in losing' now serving as an inspiration - ESPN",
+        "url": "https://africa.espn.com/football/story/_/id/37583011/brazil-1982-specialists-losing-now-serving-inspiration",
+        "dominio": "africa.espn.com",
+        "data": "",
+        "trecho": "Brazil's 1982 'specialists in losing' now serving as an inspiration The team was far from perfect. Valdir Peres was not a great goalkeeper, and while full-backs Leandro and Junior were fine players, they had defensive vulnerabilities which were well exploited by the Italians. Centre-forward Serginho"
+      },
+      {
+        "n": 2,
+        "titulo": "Seleção de 1982: o time que encantou a Copa sem ser campeão",
+        "url": "https://www.band.com.br/esportes/futebol/copa-do-mundo/noticias/noticias/selecao-de-1982-o-time-que-encantou-a-copa-sem-ser-campeao-202604231407",
+        "dominio": "band.com.br",
+        "data": "",
+        "trecho": "Seleção de 1982: o time que encantou a Copa sem ser campeão Elenco estrelado sob comando de Telê Santana Telê Santana montou um time baseado na posse de bola, troca constante de passes e liberdade criativa no meio-campo. A proposta priorizava o ataque, mesmo diante de adversários tradicionais. Conti"
+      },
+      {
+        "n": 3,
+        "titulo": "Como funcionava o toque de bola do Brasil que encantou o mundo na Copa de 1982 | Ge",
+        "url": "https://ge.globo.com/blogs/painel-tatico/post/2020/04/09/como-funcionava-o-toque-de-bola-do-brasil-que-encantou-o-mundo-na-copa-de-1982.ghtml",
+        "dominio": "ge.globo.com",
+        "data": "",
+        "trecho": "1) Quem está próximo da bola deve se movimentar nos espaços vazios O primeiro preceito do toque de bola que tanto encantou em 1982 é a movimentação constante. Telê Santana cobrava que o time não parasse de girar. O objetivo dessa movimentação é gerar linhas de passe para quem estava com a posse e fa"
+      },
+      {
+        "n": 4,
+        "titulo": "Espião de Telê na Copa de 1982 lembra a Tragédia do Sarriá",
+        "url": "https://blogs.correiobraziliense.com.br/dribledecorpo/espiao-de-tele-santana-na-copa-de-1982-jairo-dos-santos-lembra-os-35-anos-da-tragedia-de-sarria",
+        "dominio": "blogs.correiobraziliense.com.br",
+        "data": "",
+        "trecho": "Espião de Telê Santana na Copa de 1982, Jairo dos Santos lembra os 35 anos da Tragédia do Sarriá Era um time extremamente ofensivo. Na época, um computador definiu o sistema tático da Seleção Brasileira de acordo com a posição média dos jogadores calculada a partir do centro do raio de ação. Deu alg"
+      },
+      {
+        "n": 5,
+        "titulo": "Retrospective: Brazil 2-3 Italy 1982 – Holding Midfield",
+        "url": "https://www.holdingmidfield.com/retrospective-brazil-2-3-italy-1982",
+        "dominio": "holdingmidfield.com",
+        "data": "",
+        "trecho": "Zico would pull wide, join Serginho or interchange with Socrates; Falcao, or even Junior at times, would move into Socrate’s position, and Eder would move from centre forward to the wing and back again, while the full-backs bombed down the wing. It was the classic Brazilian box formation, a 4-2-2-2,"
+      },
+      {
+        "n": 6,
+        "titulo": "Telê SANTANA - Legends Database",
+        "url": "https://www.dx84tech.com/tele-santana",
+        "dominio": "dx84tech.com",
+        "data": "",
+        "trecho": "Playing Philosophy Width The Brazil of 1982, his masterpiece, was built around a core of technically supreme midfielders: Zico, Falcão, Cerezo, and the ever-graceful Sócrates. They did not run the game through power or pace, but through intelligence, touch, and mutual understanding. Possession was n"
+      },
+      {
+        "n": 7,
+        "titulo": "“Bota Ponta, Telê!” — 44 anos depois, Zé da Galera teria outro alvo: CONTRATA CENTROAVANTE GOLEADOR E PONTA, BOTAFOGO!",
+        "url": "https://www.gazetabotafogo.com/2026/08/bota-ponta-tele-44-anos-depois-ze-da.html",
+        "dominio": "gazetabotafogo.com",
+        "data": "",
+        "trecho": "A Seleção Brasileira que encantou o mundo antes e durante a Copa de 1982 não jogava com dois pontas tradicionais. Com as ferramentas de análise tática atuais, é possível identificar naquele time uma estrutura próxima de um 4-2-3-1. Éder atuava pelo lado esquerdo. Paulo Isidoro aparecia pela direita."
+      },
+      {
+        "n": 8,
+        "titulo": "Telê Santana - Legendary Coach Profile | Legends Database",
+        "url": "https://legendsdatabase.com/coach/tele-santana",
+        "dominio": "legendsdatabase.com",
+        "data": "",
+        "trecho": "Telê Santana How his football thinks His Brazil 1982 side used a nominal 4-2-2-2 that could become a 2-3-5 or 2-4-2-2 in possession, with full-backs pushing high and midfielders creating constant triangles. The press was positional rather than all-out: guide play, compress space, recover through ant"
+      },
+      {
+        "n": 9,
+        "titulo": "ESQUEMAS CLÁSSICOS. Brasil 4 x 1 Escócia. Copa do Mundo de 1982",
+        "url": "https://www.esquemastaticos.com.br/2009/07/esquemas-classicos-brasilxescocia-1982.html",
+        "dominio": "esquemastaticos.com.br",
+        "data": "",
+        "trecho": "ESQUEMAS CLÁSSICOS. Brasil 4 x 1 Escócia. Copa do Mundo de 1982 Brasil O Brasil apresentou-se no 4-2-3-1, com Valdir Peres no gol; Leandro (lateral-direito), Oscar (zagueiro pela direita), Luizinho (zagueiro pela esquerda) e Júnior (lateral-esquerdo) na defesa; Cerezo (volante pela direita), Falcão "
+      }
+    ]
+  }
+}
