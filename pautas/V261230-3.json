@@ -1,0 +1,790 @@
+{
+  "id": "V261230-3",
+  "criada_em": "2026-12-30T22:57:53.357Z",
+  "status": "aprovada",
+  "categoria": "atemporal",
+  "reserva": true,
+  "edicao": {
+    "nome": "reserva",
+    "texto": "reserva",
+    "publicar_em": null,
+    "formato": "atemporal"
+  },
+  "vence_em": "2027-02-13T22:57:53.357Z",
+  "tema": "De onde vem a palavra gandula?",
+  "noticias": [
+    {
+      "manchete": "De onde vem a palavra gandula?",
+      "veiculo": "sentinelavasco.com.br",
+      "link": "https://sentinelavasco.com.br/historia",
+      "assunto": "origem da palavra gandula Bernardo Gandulla",
+      "editoria": "Brasileirão",
+      "nota": 10,
+      "violencia": false,
+      "checagem": {
+        "afirmacoes": [
+          {
+            "texto": "A versão mais conhecida sobre a origem da palavra gandula envolve o jogador argentino Bernardo Gandulla, que atuou pelo Vasco da Gama a partir de 1939.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2,
+              3,
+              4,
+              5
+            ],
+            "independentes": 5,
+            "oficial": false,
+            "veiculos": [
+              "sentinelavasco.com.br",
+              "Globo",
+              "Folha",
+              "dicio.com.br",
+              "Terra"
+            ],
+            "reconhecidos": 3
+          },
+          {
+            "texto": "Segundo a lenda popular, o atleta tinha o hábito de buscar com rapidez e educação as bolas que saíam do campo, mesmo quando a reposição favorecia o adversário.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2,
+              3,
+              5
+            ],
+            "independentes": 4,
+            "oficial": false,
+            "veiculos": [
+              "sentinelavasco.com.br",
+              "Globo",
+              "Folha",
+              "Terra"
+            ],
+            "reconhecidos": 3
+          },
+          {
+            "texto": "O atacante argentino Bernardo Gandulla disputou 29 partidas e marcou 10 gols pelo Vasco da Gama.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              3
+            ],
+            "independentes": 2,
+            "oficial": false,
+            "veiculos": [
+              "sentinelavasco.com.br",
+              "Folha"
+            ],
+            "reconhecidos": 1
+          },
+          {
+            "texto": "Pesquisadores brasileiros apontam que o termo pode ter vindo de gandulo, que significa garoto vadio ou sem ocupação, e já era utilizado antes da passagem de Gandulla pelo Brasil.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              3
+            ],
+            "independentes": 1,
+            "oficial": false,
+            "veiculos": [
+              "Folha"
+            ],
+            "reconhecidos": 1,
+            "fonte_unica_confiavel": "Folha"
+          },
+          {
+            "texto": "O dicionário Houaiss e registros lexicográficos registram a derivação do nome próprio do jogador do Vasco da Gama.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              3,
+              4
+            ],
+            "independentes": 2,
+            "oficial": false,
+            "veiculos": [
+              "Folha",
+              "dicio.com.br"
+            ],
+            "reconhecidos": 1
+          }
+        ],
+        "fato_central": "A palavra gandula tem como principal versão de origem o nome do jogador argentino Bernardo Gandulla, atacante do Vasco da Gama na década de 1930, conhecido por buscar rapidamente as bolas que saíam do campo.",
+        "ressalvas": "Há divergência de pesquisadores que apontam que a palavra pode derivar de gandulo, termo que já existia antes do jogador atuar no Brasil.",
+        "lados": "",
+        "data_do_fato": "",
+        "veredito": "PASSA",
+        "motivo": "O tema trata de uma curiosidade histórica consolidada e verificada pelas fontes apresentadas, sem dados mutáveis por tempo.",
+        "ajustes": []
+      },
+      "fontes": [
+        {
+          "n": 1,
+          "titulo": "História — Sentinela Vasco",
+          "url": "https://sentinelavasco.com.br/historia",
+          "dominio": "sentinelavasco.com.br",
+          "data": "",
+          "trecho": "Club de Regatas Vasco da Gama Curiosidades e Recordes A palavra 'gandula' tem ligação com o Vasco. Em 1939, o clube contratou o atacante argentino Bernardo Gandulla, que fez 29 jogos e 10 gols. A lenda popular diz que, fora dos jogos, ele buscava as bolas que saíam de campo — e daí teria surgido o termo. Na verdade, a palavra já existia antes, vinda do português arcaico 'gandulo' (vadio), mas a passagem de Gandulla pelo Vasco ajudou a popularizar e fixar o termo no futebol brasileiro.",
+          "completo": "Club de Regatas Vasco da Gama Fundado em 1898, de clube de remo de imigrantes portugueses à potência do futebol brasileiro. Mais de 128 anos de história, pioneirismo, lutas e glórias dentro e fora dos campos. O Clube Linha do Tempo Histórico de Títulos Lendas do Clube Os maiores ídolos da história vascaína Ver todas → 1 Roberto Dinamite Atacante · 1971–1992 1110 Jogos 708 Gols O maior artilheiro da história do Vasco e do Campeonato Brasileiro. Marcou 708 gols em 1110 jogos defendendo as cores cr… 2 Barbosa Goleiro · 1945–1962 451 Jogos 0 Gols Considerado um dos maiores goleiros da história do futebol brasileiro. Jogador com mais títulos pelo Vasco (14). Injusta… 3 Ademir de Menezes Atacante · 1942–1956 404 Jogos 283 Gols Artilheiro da Copa do Mundo de 1950 com 8 gols. Integrante do lendário 'Expresso da Vitória' que conquistou o Sul-Americ… 4 Romário Atacante · 1985–1988, 2000–2008 402 Jogos 321 Gols Um dos maiores jogadores da história do futebol. Campeão do mundo em 1994 e Bola de Ouro da FIFA. Marcou seu milésimo go… 5 Bellini Zagueiro · 1952–1965 430 Jogos 10 Gols Capitão da Seleção Brasileira na Copa de 1958, foi o primeiro brasileiro a erguer a Taça Jules Rimet. Ídolo do Vasco com… 6 Vavá Atacante · 1950–1958 252 Jogos 148 Gols Bicampeão do mundo (1958 e 1962) pela Seleção. Revelado pelo Vasco, marcou gols em duas finais de Copa do Mundo — feito … 7 Edmundo Atacante · 1990–1993, 1996–1999, 2001–2003 250 Jogos 137 Gols Jogador técnico e polêmico, um dos maiores nomes do futebol carioca. Formou com Romário a maior dupla de ataque da histó… 8 Juninho Pernambucano Meia · 1993–2001 257 Jogos 52 Gols Considerado um dos maiores cobradores de falta da história do futebol mundial. Revelado pelo Vasco, brilhou no Lyon ante… 9 Carlos Germano Goleiro · 1990–2004 632 Jogos 0 Gols Goleiro lendário, segundo jogador com mais jogos na história do Vasco (632). Presente na era de ouro: Libertadores 1998,… 10 Pinga Meia-atacante · 1943–1961 461 Jogos 252 Gols Meia-atacante de enorme talento, integrante do 'Expresso da Vitória'. Quarto maior artilheiro da história do Vasco com 2… 11 Russinho Atacante · 1923–1937 253 Jogos 230 Gols Atacante lendário dos 'Camisas Negras' de 1923, o time que revolucionou o futebol brasileiro ao escalar jogadores negros… 12 Sabará Atacante · 1952–1964 576 Jogos 167 Gols Terceiro jogador com mais jogos na história do Vasco (576 partidas). Atacante veloz e habilidoso, artilheiro e assistent… 13 Mauro Galvão Zagueiro · 1987–1993, 1995–1996 100 Jogos 6 Gols Um dos maiores zagueiros da história do futebol brasileiro. Capitão e líder nato. Bicampeão brasileiro pelo Vasco (1989)… 14 Bebeto Atacante · 1984–1989 68 Jogos 31 Gols Craque baiano, campeão do mundo em 1994 com a Seleção. Revelado pelo Vasco, encantou a torcida com classe e oportunismo.… Pioneirismo e Legado 1923 — Pioneirismo Social O Vasco foi o primeiro clube a escalar jogadores negros e de origem humilde em competições oficiais, quebrando barreiras raciais no futebol brasileiro. 1998 — Glória Continental A Copa Libertadores foi conquistada com uma geração histórica: Romário, Edmundo, Carlos Germano e tantos outros ídolos numa campanha épica. 2000 — Mundial de Clubes O Vasco chegou às semifinais do primeiro Mundial de Clubes da FIFA, eliminando o Manchester United antes de cair para o Real Madrid. Curiosidades e Recordes O Vasco foi pioneiro no Brasil ao escalar jogadores negros e de origem humilde em 1923, quando outros clubes se recusavam. A atitude foi tão revolucionária que rivais tentaram impedir a participação do clube no Campeonato Carioca daquele ano. Roberto Dinamite marcou 708 gols pelo Vasco em 1110 jogos, sendo o maior artilheiro da história do clube e do Campeonato Brasileiro. O São Januário foi inaugurado em 21 de julho de 1927 pelo então presidente do Brasil, Washington Luís. Com capacidade original para mais de 30 mil pessoas, foi o maior estádio da América do Sul na época e é um dos mais antigos em atividade no país. Romário marcou seu milésimo gol oficial pelo Vasco em 2007, dentro de São Januário, tornando-se o único jogador a alcançar essa marca em campo. O escudo com a Cruz de Malta é um dos mais reconhecidos do futebol brasileiro — a cruz foi adotada em homenagem à Ordem de Malta, símbolo histórico de Portugal, nação de origem dos fundadores do clube. O termo 'gol olímpico' — marcado diretamente de escanteio — tem origem vascaína. O jogador Cesáreo Onzari marcou o primeiro gol dessa forma em 1924, mas foi o craque Friedenreich, adversário em campo, quem popularizou o nome ao dizer que só um time olímpico (a seleção argentina acabara de vencer os Jogos Olímpicos) seria capaz de tal feito. O Brasil adotou o termo, e ele ficou. A palavra 'gandula' tem ligação com o Vasco. Em 1939, o clube contratou o atacante argentino Bernardo Gandulla, que fez 29 jogos e 10 gols. A lenda popular diz que, fora dos jogos, ele buscava as bolas que saíam de campo — e daí teria surgido o termo. Na verdade, a palavra já existia antes, vind",
+          "manchete": false
+        },
+        {
+          "n": 2,
+          "titulo": "Blog do Gaciba",
+          "url": "https://sportv.globo.com/platb/blog-do-gaciba/tag/regra",
+          "dominio": "sportv.globo.com",
+          "data": "",
+          "trecho": "A POLÊMICA DOS GANDULAS “É o jovem que busca e devolve a bola ao campo ou à quadra durante a disputa de uma partida. A palavra tem origem no nome do jogador argentino Bernardo José Gandulla, que chegou ao Rio de Janeiro em 1939 para jogar no Vasco da Gama. Rapaz educado, tinha o hábito de buscar a bola fora do campo e devolvê-la, ainda que a reposição favorecesse o adversário. A nobreza do gesto comoveu a torcida e a imprensa, que passaram a homenagear o jogador batizando de gandulas os meninos boleiros.”",
+          "completo": "A POLÊMICA DOS GANDULAS Histórias e Estórias A excelente matéria de Alexandre Oliveira, repórter do Sportv, a respeito da “malandragem” dos gandulas no Morumbi deu o que falar. Vamos deixar claro que isso não é uma exclusividade do São Paulo, na verdade, as táticas envolvendo os gandulas acontecem em praticamente todos os estádios de futebol do Brasil. Muitas pessoas me escreveram para saber qual era o papel da equipe de arbitragem nessa história. Caso não tenha visto ainda, veja o vídeo abaixo para saber o que aconteceu. Vamos a lei do jogo. A regra II (A Bola), na parte de interpretações e diretrizes para árbitros diz que: - Poderão ser colocadas bolas adicionais ao redor do campo de jogo para uso durante a partida, desde que cumpram as especificações estipuladas na regra 2 e seu uso esteja sob controle do árbitro. Já no RGC (Regulamento Geral das Competições) da CBF, publicado em 10 de Dezembro de 2010, consta apenas uma citação: CAPÍTULO II – DAS DISPOSIÇÕES ADMINISTRATIVAS: ARTIGO 7º – Compete ao clube que tiver o mando de campo: 10. Administrar um quadro de gandulas, os quais deverão ser treinados para os serviços das partidas, com a exigência de rápida reposição de bola e absoluta neutralidade de comportamento em relação às equipes participantes. A pergunta que mais ouvi esta semana foi: Na prática, o que acontece? Então vamos matar esta curiosidade da galera. A equipe de arbitragem chega ao campo, no mínimo, 2 horas antes da partida para a verificação de todas as medidas administrativas para o desenvolvimento do jogo. Aí estão incluídos verificação do campo de jogo, uniformes que serão utilizados, aferição das bolas, assinaturas e entrega de relações e entre tantas outras, o recebimento de uma relação com o nome e o RG de todos os gandulas que trabalharão na partida e de um “responsável” por esta equipe. Normalmente, antes do jogo, dependendo da característica do árbitro (eu particularmente acho profundamente recomendável) os gandulas se apresentam e recebem as orientações a respeito da conduta dentro da partida. Orientações são passadas como não jogar a bola contra os atletas e sim colocá-las no chão próximo ao local da cobrança, manter a mesma velocidade independente da equipe que pertencer a reposição ou o placar do jogo e deixar bem claro que qualquer conduta incorreta ele poderá ser substituído, seu nome será citado na súmula e o clube poderá responder na justiça desportiva pela sua má conduta. O controle durante o jogo fica repartido com toda equipe de arbitragem, especialmente o 4º árbitro que permanece fora do campo de jogo. O número de gandulas varia de acordo com os espaços em volta do campo. Caso ocorra alguma conduta incorreta de algum gandula, este é dispensado e citado na súmula do jogo pelo árbitro. No caso específico do jogo de domingo o árbitro fez a seguinte citação: “Aos 25 minutos do segundo tempo, fui informado pelo quarto árbitro, Rodrigo G F do Amaral, que o gandula Lucas Bento Felix, estava retendo a bola e consequentemente retardando o reinício do jogo, por este motivo o expulsei”. A partir daí acaba o trabalho dos árbitros e assume o tribunal. Analisando a súmula o procurador pode denunciar o fato e o clube/gandula vai a julgamento. A respeito de “bolas extras”, não existe nada deliberado no regulamento da competição, mas um procedimento quase padrão é o oferecimento de 9 bolas para a realização das partidas da série “A” do Brasileirão. Estas bolas são distribuídas da seguinte forma: 2 em cada linha lateral (uma em cada metade), uma atrás de cada trave, uma em jogo e duas reservas junto a mesa do delegado da partida. É bom lembrarmos a origem da palavra GANDULA: “É o jovem que busca e devolve a bola ao campo ou à quadra durante a disputa de uma partida. A palavra tem origem no nome do jogador argentino Bernardo José Gandulla, que chegou ao Rio de Janeiro em 1939 para jogar no Vasco da Gama. Rapaz educado, tinha o hábito de buscar a bola fora do campo e devolvê-la, ainda que a reposição favorecesse o adversário. A nobreza do gesto comoveu a torcida e a imprensa, que passaram a homenagear o jogador batizando de gandulas os meninos boleiros.” Fonte: O pulo do gato – Márcio Cotrim (Texto e imagem retirados do Blog do Cristiano Goes) Resumidamente é isso, caso tenha mais alguma curiosidade, escreve aí. Estando ao meu alcance terei o maior prazer de bater um papo com você!",
+          "manchete": false
+        },
+        {
+          "n": 3,
+          "titulo": "Por que gandula se chama gandula? - 05/08/2022 - O Curioso - Folha",
+          "url": "https://www1.folha.uol.com.br/colunas/o-curioso/2022/08/por-que-gandula-chama-gandula.shtml",
+          "dominio": "folha.uol.com.br",
+          "data": "",
+          "trecho": "Por que gandula se chama gandula? Versão principal sobre nome envolve o argentino Bernardo Gandulla, ponta do Vasco da Gama Mesmo sem atuar, ele ficava na beirada do campo, repondo a bola rapidamente para os companheiros e adversários. Daí, quando a Liga Carioca de Futebol resolveu oficializar a função, em 1940, o nome de Gandulla foi lembrado. E assim ela foi batizada. Gandulla era um bom jogador? Era, sim, embora sua passagem pelo Vasco não tenha sido tão incrível. Ele disputou 29 partidas (dez vitórias, oito empates e onze derrotas). [...] Gandulla foi campeão argentino duas vezes pelo Boca Juniors, clube que também treinou no final da década de 1950. Falecido em 1999, aos 83 anos, ele foi sepultado no Mausoléu do Boca Juniors, que fica dentro do Cemitério de Chacarita. O cantor mais famoso da Argentina, Carlos Gardel, está enterrado lá também. Por que você diz que essa é uma versão? ",
+          "completo": "Acesse seus artigos salvos em Minha Folha , sua área personalizada Acesse os artigos do assunto seguido na Minha Folha , sua área personalizada Assine [Ir para o conteúdo [1]]( conteudo) [Ir para o menu [2]]( menu) [Ir para o rodapé [3]]( rodape) Entrar Sair Minha Folha Minha playlist Newsletters Minha assinatura Forma de Pagamento Editar senha e conta Atendimento Clube Folha Casa Folha Sair compartilhamento Especial Assinantes podem liberar 5 acessos por dia para conteúdos da Folha Assinantes podem liberar 5 acessos por dia para conteúdos da Folha Assinantes podem liberar 5 acessos por dia para conteúdos da Folha ASSINE ou FAÇA LOGIN Salvar artigos Recurso exclusivo para assinantes assine ou faça login + Copiar link Oferta Especial: R$1,90 no 1º mês Assine a Folha Oferta Especial: R$1,90 no 1º mês Assine a Folha OFERTA ESPECIAL FOLHA Conecte-se ao jornal mais influente do Brasil Apenas R$ 1,90 no 1º mês +6 meses de R$ 9,90/mês ASSINE A FOLHA OFERTA ESPECIAL FOLHA Conecte-se ao jornal mais influente do Brasil 6x de R$ 1,90/mês ÚLTIMOS DIAS! Oferta Mês do Consumidor. ASSINE A FOLHA Últimas notícias Gostaria de receber as principais notícias do Brasil e do mundo? Assine + Minha Folha + Artigos salvos + Newsletters + Assinatura + Editar perfil + Senha e conta + Atendimento + Sair O Curioso Marcelo Duarte é escritor, jornalista e, acima de tudo, curioso Salvar artigos Recurso exclusivo para assinantes assine ou faça login O Curioso Por que gandula se chama gandula? Versão principal sobre nome envolve o argentino Bernardo Gandulla, ponta do Vasco da Gama compartilhamento Especial Assinantes podem liberar 5 acessos por dia para conteúdos da Folha Assinantes podem liberar 5 acessos por dia para conteúdos da Folha Assinantes podem liberar 5 acessos por dia para conteúdos da Folha ASSINE ou FAÇA LOGIN Salvar artigos Recurso exclusivo para assinantes assine ou faça login + Copiar link Edição Impressa Ouvir o texto ​ Em viagem de férias pelo Ceará, eu e meu filho caçula fomos acompanhar uma partida do Campeonato Brasileiro na Arena Castelão. No intervalo, ficamos falando sobre o trabalho dos gandulas (ou das gandulas), que veem os jogos de um local privilegiadíssimo. Contei então a ele a história da origem do nome do \"pegador de bolas\". Gandula passa álcool na bola do jogo de abertura da Copa América 2021 entre Brasil e Venezuela, no Estádio Mané Garrincha, em Brasília - Pedro Ladeira/Folhapress, 13.jun.2021 Sim, no mundo inteiro, nas diferentes línguas, a função é tratada como um pegador de bolas: apanha-bolas (português de Portugal), recogepelotas (espanhol), ball boy ou ball girl (inglês), ramasseur de balles (francês) e raccattapalle (italiano), só para citar alguns exemplos. Colunas e Blogs Receba no seu email uma seleção de colunas e blogs da Folha; exclusiva para assinantes. Carregando... ​ Como é que eles foram ganhar o nome de \"gandula\" no Brasil? Aqui, há uma versão envolvendo o argentino Bernardo Gandulla, ponta do time do Vasco da Gama no ano de 1939. O jogador veio do Ferro Carril Oeste, de Buenos Aires, para disputar o Campeonato Carioca. Mas ficou um mês impossibilitado de jogar por causa de problemas com sua transferência. Mesmo sem atuar, ele ficava na beirada do campo, repondo a bola rapidamente para os companheiros e adversários. Daí, quando a Liga Carioca de Futebol resolveu oficializar a função, em 1940, o nome de Gandulla foi lembrado. E assim ela foi batizada. Gandulla era um bom jogador? Era, sim, embora sua passagem pelo Vasco não tenha sido tão incrível. Ele disputou 29 partidas (dez vitórias, oito empates e onze derrotas). Gandulla foi campeão argentino duas vezes pelo Boca Juniors, clube que também treinou no final da década de 1950. Falecido em 1999, aos 83 anos, ele foi sepultado no Mausoléu do Boca Juniors, que fica dentro do Cemitério de Chacarita. O cantor mais famoso da Argentina, Carlos Gardel, está enterrado lá também. Por que você diz que essa é uma versão? Em 2011, eu entrevistei um dos netos de Bernardo Gandulla em Buenos Aires. Ele confirmou a história, que disse ter ouvido do próprio avô. O dicionário Houaiss também traz essa versão. Cães gandulas ![Cães gandulas](https://fotografia.folha.uol.com.br/galerias/nova/42229-caes-gandulas) Leia Mais Voltar Voltar Voltar Compartilhe Facebook Whatsapp Twitter Messenger Linkedin E-mail Copiar link Loading Respeitados pesquisadores brasileiros, no entanto, garantem que o termo já era utilizado desde o início da década de 30 —antes de Gandulla defender o Vasco. A palavra teria vindo de \"gandulo\", que significa garoto vadio, sem ocupação. Ela se referia aos meninos que ficavam vendo jogos de futebol em volta dos campos. Ah, sim, o jogo que fomos ver no Castelão foi Fortaleza 0 x Santos 0. Foram muitos chutes errados o tempo todo. Os gandulas tiveram trabalho naquela noite! LINK PRESENTE: Gostou deste texto? Assinante pode liberar cinco acessos gratuitos de qualquer link por dia. Basta clicar no F azul abaixo. compartilhamento Especial Assi",
+          "manchete": false
+        },
+        {
+          "n": 4,
+          "titulo": "Gandula - Dicio, Dicionário Online de Português",
+          "url": "https://www.dicio.com.br/gandula",
+          "dominio": "dicio.com.br",
+          "data": "",
+          "trecho": "gandula Significado de Gandula substantivo masculino e feminino Pessoa que, em um jogo de futebol, de tênis etc., busca e devolve aos jogadores as bolas que saem do campo durante uma partida.Etimologia (origem da palavra gandula). A palavra gandula deriva do nome próprio de Bernardo Gandulla, jogador de futebol do Vasco da Gama que buscava sempre as bolas que saíam dos campo. [...] substantivo masculino e feminino Criança que não tem ocupação; criança vadia.Etimologia (origem da palavra gandula). A palavra gandula deriva do espanhol \"gandul\". Sinônimos de Gandula Gandula é sinônimo de: gandulo Definição de Gandula Classe gramatical: substantivo de dois gêneros Flexão do verbo gandular na: 3ª pessoa do singular do presente do indicativo, 2ª pessoa do singular do imperativo afirmativo Separação silábica: gan-du-la Plural: gandulas Masculino: gandulo",
+          "completo": "![Dicio, Dicionário Online de Português Dicionário Online de Português](/ \"Dicio, Dicionário Online de Português\") Use nossas ferramentas de Inteligência Artificial IA: gandula Lexicógrafa responsável: Débora Ribeiro Significado de Gandula substantivo masculino e feminino Pessoa que, em um jogo de futebol, de tênis etc., busca e devolve aos jogadores as bolas que saem do campo durante uma partida.Etimologia (origem da palavra gandula ). A palavra gandula deriva do nome próprio de Bernardo Gandulla, jogador de futebol do Vasco da Gama que buscava sempre as bolas que saíam dos campo. substantivo masculino e feminino Criança que não tem ocupação; criança vadia.Etimologia (origem da palavra gandula ). A palavra gandula deriva do espanhol \"gandul\". Sinônimos de Gandula Gandula é sinônimo de: gandulo Definição de Gandula Classe gramatical: substantivo de dois gêneros Flexão do verbo gandular na: 3ª pessoa do singular do presente do indicativo, 2ª pessoa do singular do imperativo afirmativo Separação silábica: gan-du-la Plural: gandulas Masculino: gandulo Exemplos com a palavra gandula Para o jogador, o lance deu certo por conta da rapidez do gandula na reposição da bola. Folha de S.Paulo, 17/01/2011 Aos 20min do segundo tempo, o juiz expulsou o goleiro do time alagoano por supostamente ter tentado agredir um gandula . Folha de S.Paulo, 20/09/2011 gandula Outras informações sobre a palavra Possui 7 letras Possui as vogais: a u Possui as consoantes: d g l n A palavra escrita ao contrário: aludnag Rimas com gandula especula lula gaiola gula hierodula matula ula fula-fula tabula caçula pula rabula medula bambula picula carula fula motula tacula ampula sula micula cogula jula Anagramas de gandula luganda Débora Ribeiro Revisão por Débora Ribeiro Lexicógrafa, professora de português e examinadora internacional de português como segunda língua. Licenciada em Língua Portuguesa, pela Universidade Federal de Ouro Preto, e mestre em Português Segunda Língua, pela Universidade do Porto, Portugal. Mais Curiosidades ![Elogios com a letra G Elogios com a letra G](/elogios-com-a-letra-g/ \"Elogios com a letra G\") ![A Palavra do Ano de 2024 no Dicio é Imersão A Palavra do Ano de 2024 no Dicio é Imersão](/a-palavra-do-ano-de-2024-no-dicio-e-imersao/ \"A Palavra do Ano de 2024 no Dicio é Imersão\") ![30 palavras formais em português para se expressar com sofisticação 30 palavras formais em português para se expressar com sofisticação](/palavras-formais-e-seus-significados/ \"30 palavras formais em português para se expressar com sofisticação\") Veja também: goleiroboleirogandulogandularpartidadezesseisbancadagíriagriasbambulaaltivezaforismático gandra gandrês gandula gandular gandulo",
+          "manchete": false
+        },
+        {
+          "n": 5,
+          "titulo": "Qual a origem do termo \"gandula\" no futebol?",
+          "url": "https://www.terra.com.br/noticias/educacao/voce-sabia/qual-a-origem-do-termo-gandula-no-futebol,0028d8aec67ea310VgnCLD200000bbcceb0aRCRD.html",
+          "dominio": "terra.com.br",
+          "data": "",
+          "trecho": "Qual a origem do termo \"gandula\" no futebol? Bernardo Gandulla jamais era escalado, ficava então assistindo a treinos e jogos, e não havia uma só bola que escapasse do campo, que Gandulla não corresse para buscá-la, devolvendo educadamente para os colegas titulares. Daí a origem do nome \"gandula\" para os garotos, e agora também meninas, que repõem a bola nos estádios. Você tem perguntas sobre algo curioso ou inusitado? Então participe do Você Sabia?. Clique aqui e envie já a sua pergunta.",
+          "completo": "Qual a origem do termo \"gandula\" no futebol? O futebol é considerado por muitos um grande espetáculo, os jogadores, os técnicos e a torcida fazem parte desta festa e podem ser consideras peças chaves para sua realização. No entanto, outra figura importante é o gandula: personagem coadjuvante, mas indispensável para o andamento da partida - quem mais iria ficar correndo atrás das bolas? Mas afinal, você sabe qual a origem do nome \"gandula\" no futebol? » Qual a origem da expressão \"agora é que a porca torce o rabo\" » Quem inventou o vestido de noiva? » Veja outras curiosidades de História De acordo com o livro 'Oh dúvida cruel', o termo \"gandula\", usado para denominar o pegador de bolas em um estádio de futebol, originou-se do nome de um jogador argentino de futebol que veio para o Brasil nos anos 40 contratado pelo Vasco da Gama. Bernardo Gandulla jamais era escalado, ficava então assistindo a treinos e jogos, e não havia uma só bola que escapasse do campo, que Gandulla não corresse para buscá-la, devolvendo educadamente para os colegas titulares. Daí a origem do nome \"gandula\" para os garotos, e agora também meninas, que repõem a bola nos estádios. Você tem perguntas sobre algo curioso ou inusitado? Então participe do Você Sabia?. Clique aqui e envie já a sua pergunta.",
+          "manchete": false
+        }
+      ],
+      "n": 1
+    },
+    {
+      "manchete": "De onde vem a palavra gandula?",
+      "veiculo": "sentinelavasco.com.br",
+      "link": "https://sentinelavasco.com.br/historia",
+      "assunto": "origem da palavra gandula Bernardo Gandulla",
+      "editoria": "Brasileirão",
+      "nota": 10,
+      "violencia": false,
+      "checagem": {
+        "afirmacoes": [
+          {
+            "texto": "A versão mais conhecida sobre a origem da palavra gandula envolve o jogador argentino Bernardo Gandulla, que atuou pelo Vasco da Gama a partir de 1939.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2,
+              3,
+              4,
+              5
+            ],
+            "independentes": 5,
+            "oficial": false,
+            "veiculos": [
+              "sentinelavasco.com.br",
+              "Globo",
+              "Folha",
+              "dicio.com.br",
+              "Terra"
+            ],
+            "reconhecidos": 3
+          },
+          {
+            "texto": "Segundo a lenda popular, o atleta tinha o hábito de buscar com rapidez e educação as bolas que saíam do campo, mesmo quando a reposição favorecia o adversário.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2,
+              3,
+              5
+            ],
+            "independentes": 4,
+            "oficial": false,
+            "veiculos": [
+              "sentinelavasco.com.br",
+              "Globo",
+              "Folha",
+              "Terra"
+            ],
+            "reconhecidos": 3
+          },
+          {
+            "texto": "O atacante argentino Bernardo Gandulla disputou 29 partidas e marcou 10 gols pelo Vasco da Gama.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              3
+            ],
+            "independentes": 2,
+            "oficial": false,
+            "veiculos": [
+              "sentinelavasco.com.br",
+              "Folha"
+            ],
+            "reconhecidos": 1
+          },
+          {
+            "texto": "Pesquisadores brasileiros apontam que o termo pode ter vindo de gandulo, que significa garoto vadio ou sem ocupação, e já era utilizado antes da passagem de Gandulla pelo Brasil.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              3
+            ],
+            "independentes": 1,
+            "oficial": false,
+            "veiculos": [
+              "Folha"
+            ],
+            "reconhecidos": 1,
+            "fonte_unica_confiavel": "Folha"
+          },
+          {
+            "texto": "O dicionário Houaiss e registros lexicográficos registram a derivação do nome próprio do jogador do Vasco da Gama.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              3,
+              4
+            ],
+            "independentes": 2,
+            "oficial": false,
+            "veiculos": [
+              "Folha",
+              "dicio.com.br"
+            ],
+            "reconhecidos": 1
+          }
+        ],
+        "fato_central": "A palavra gandula tem como principal versão de origem o nome do jogador argentino Bernardo Gandulla, atacante do Vasco da Gama na década de 1930, conhecido por buscar rapidamente as bolas que saíam do campo.",
+        "ressalvas": "Há divergência de pesquisadores que apontam que a palavra pode derivar de gandulo, termo que já existia antes do jogador atuar no Brasil.",
+        "lados": "",
+        "data_do_fato": "",
+        "veredito": "PASSA",
+        "motivo": "O tema trata de uma curiosidade histórica consolidada e verificada pelas fontes apresentadas, sem dados mutáveis por tempo.",
+        "ajustes": []
+      },
+      "fontes": [
+        {
+          "n": 1,
+          "titulo": "História — Sentinela Vasco",
+          "url": "https://sentinelavasco.com.br/historia",
+          "dominio": "sentinelavasco.com.br",
+          "data": "",
+          "trecho": "Club de Regatas Vasco da Gama Curiosidades e Recordes A palavra 'gandula' tem ligação com o Vasco. Em 1939, o clube contratou o atacante argentino Bernardo Gandulla, que fez 29 jogos e 10 gols. A lenda popular diz que, fora dos jogos, ele buscava as bolas que saíam de campo — e daí teria surgido o termo. Na verdade, a palavra já existia antes, vinda do português arcaico 'gandulo' (vadio), mas a passagem de Gandulla pelo Vasco ajudou a popularizar e fixar o termo no futebol brasileiro.",
+          "completo": "Club de Regatas Vasco da Gama Fundado em 1898, de clube de remo de imigrantes portugueses à potência do futebol brasileiro. Mais de 128 anos de história, pioneirismo, lutas e glórias dentro e fora dos campos. O Clube Linha do Tempo Histórico de Títulos Lendas do Clube Os maiores ídolos da história vascaína Ver todas → 1 Roberto Dinamite Atacante · 1971–1992 1110 Jogos 708 Gols O maior artilheiro da história do Vasco e do Campeonato Brasileiro. Marcou 708 gols em 1110 jogos defendendo as cores cr… 2 Barbosa Goleiro · 1945–1962 451 Jogos 0 Gols Considerado um dos maiores goleiros da história do futebol brasileiro. Jogador com mais títulos pelo Vasco (14). Injusta… 3 Ademir de Menezes Atacante · 1942–1956 404 Jogos 283 Gols Artilheiro da Copa do Mundo de 1950 com 8 gols. Integrante do lendário 'Expresso da Vitória' que conquistou o Sul-Americ… 4 Romário Atacante · 1985–1988, 2000–2008 402 Jogos 321 Gols Um dos maiores jogadores da história do futebol. Campeão do mundo em 1994 e Bola de Ouro da FIFA. Marcou seu milésimo go… 5 Bellini Zagueiro · 1952–1965 430 Jogos 10 Gols Capitão da Seleção Brasileira na Copa de 1958, foi o primeiro brasileiro a erguer a Taça Jules Rimet. Ídolo do Vasco com… 6 Vavá Atacante · 1950–1958 252 Jogos 148 Gols Bicampeão do mundo (1958 e 1962) pela Seleção. Revelado pelo Vasco, marcou gols em duas finais de Copa do Mundo — feito … 7 Edmundo Atacante · 1990–1993, 1996–1999, 2001–2003 250 Jogos 137 Gols Jogador técnico e polêmico, um dos maiores nomes do futebol carioca. Formou com Romário a maior dupla de ataque da histó… 8 Juninho Pernambucano Meia · 1993–2001 257 Jogos 52 Gols Considerado um dos maiores cobradores de falta da história do futebol mundial. Revelado pelo Vasco, brilhou no Lyon ante… 9 Carlos Germano Goleiro · 1990–2004 632 Jogos 0 Gols Goleiro lendário, segundo jogador com mais jogos na história do Vasco (632). Presente na era de ouro: Libertadores 1998,… 10 Pinga Meia-atacante · 1943–1961 461 Jogos 252 Gols Meia-atacante de enorme talento, integrante do 'Expresso da Vitória'. Quarto maior artilheiro da história do Vasco com 2… 11 Russinho Atacante · 1923–1937 253 Jogos 230 Gols Atacante lendário dos 'Camisas Negras' de 1923, o time que revolucionou o futebol brasileiro ao escalar jogadores negros… 12 Sabará Atacante · 1952–1964 576 Jogos 167 Gols Terceiro jogador com mais jogos na história do Vasco (576 partidas). Atacante veloz e habilidoso, artilheiro e assistent… 13 Mauro Galvão Zagueiro · 1987–1993, 1995–1996 100 Jogos 6 Gols Um dos maiores zagueiros da história do futebol brasileiro. Capitão e líder nato. Bicampeão brasileiro pelo Vasco (1989)… 14 Bebeto Atacante · 1984–1989 68 Jogos 31 Gols Craque baiano, campeão do mundo em 1994 com a Seleção. Revelado pelo Vasco, encantou a torcida com classe e oportunismo.… Pioneirismo e Legado 1923 — Pioneirismo Social O Vasco foi o primeiro clube a escalar jogadores negros e de origem humilde em competições oficiais, quebrando barreiras raciais no futebol brasileiro. 1998 — Glória Continental A Copa Libertadores foi conquistada com uma geração histórica: Romário, Edmundo, Carlos Germano e tantos outros ídolos numa campanha épica. 2000 — Mundial de Clubes O Vasco chegou às semifinais do primeiro Mundial de Clubes da FIFA, eliminando o Manchester United antes de cair para o Real Madrid. Curiosidades e Recordes O Vasco foi pioneiro no Brasil ao escalar jogadores negros e de origem humilde em 1923, quando outros clubes se recusavam. A atitude foi tão revolucionária que rivais tentaram impedir a participação do clube no Campeonato Carioca daquele ano. Roberto Dinamite marcou 708 gols pelo Vasco em 1110 jogos, sendo o maior artilheiro da história do clube e do Campeonato Brasileiro. O São Januário foi inaugurado em 21 de julho de 1927 pelo então presidente do Brasil, Washington Luís. Com capacidade original para mais de 30 mil pessoas, foi o maior estádio da América do Sul na época e é um dos mais antigos em atividade no país. Romário marcou seu milésimo gol oficial pelo Vasco em 2007, dentro de São Januário, tornando-se o único jogador a alcançar essa marca em campo. O escudo com a Cruz de Malta é um dos mais reconhecidos do futebol brasileiro — a cruz foi adotada em homenagem à Ordem de Malta, símbolo histórico de Portugal, nação de origem dos fundadores do clube. O termo 'gol olímpico' — marcado diretamente de escanteio — tem origem vascaína. O jogador Cesáreo Onzari marcou o primeiro gol dessa forma em 1924, mas foi o craque Friedenreich, adversário em campo, quem popularizou o nome ao dizer que só um time olímpico (a seleção argentina acabara de vencer os Jogos Olímpicos) seria capaz de tal feito. O Brasil adotou o termo, e ele ficou. A palavra 'gandula' tem ligação com o Vasco. Em 1939, o clube contratou o atacante argentino Bernardo Gandulla, que fez 29 jogos e 10 gols. A lenda popular diz que, fora dos jogos, ele buscava as bolas que saíam de campo — e daí teria surgido o termo. Na verdade, a palavra já existia antes, vind",
+          "manchete": false
+        },
+        {
+          "n": 2,
+          "titulo": "Blog do Gaciba",
+          "url": "https://sportv.globo.com/platb/blog-do-gaciba/tag/regra",
+          "dominio": "sportv.globo.com",
+          "data": "",
+          "trecho": "A POLÊMICA DOS GANDULAS “É o jovem que busca e devolve a bola ao campo ou à quadra durante a disputa de uma partida. A palavra tem origem no nome do jogador argentino Bernardo José Gandulla, que chegou ao Rio de Janeiro em 1939 para jogar no Vasco da Gama. Rapaz educado, tinha o hábito de buscar a bola fora do campo e devolvê-la, ainda que a reposição favorecesse o adversário. A nobreza do gesto comoveu a torcida e a imprensa, que passaram a homenagear o jogador batizando de gandulas os meninos boleiros.”",
+          "completo": "A POLÊMICA DOS GANDULAS Histórias e Estórias A excelente matéria de Alexandre Oliveira, repórter do Sportv, a respeito da “malandragem” dos gandulas no Morumbi deu o que falar. Vamos deixar claro que isso não é uma exclusividade do São Paulo, na verdade, as táticas envolvendo os gandulas acontecem em praticamente todos os estádios de futebol do Brasil. Muitas pessoas me escreveram para saber qual era o papel da equipe de arbitragem nessa história. Caso não tenha visto ainda, veja o vídeo abaixo para saber o que aconteceu. Vamos a lei do jogo. A regra II (A Bola), na parte de interpretações e diretrizes para árbitros diz que: - Poderão ser colocadas bolas adicionais ao redor do campo de jogo para uso durante a partida, desde que cumpram as especificações estipuladas na regra 2 e seu uso esteja sob controle do árbitro. Já no RGC (Regulamento Geral das Competições) da CBF, publicado em 10 de Dezembro de 2010, consta apenas uma citação: CAPÍTULO II – DAS DISPOSIÇÕES ADMINISTRATIVAS: ARTIGO 7º – Compete ao clube que tiver o mando de campo: 10. Administrar um quadro de gandulas, os quais deverão ser treinados para os serviços das partidas, com a exigência de rápida reposição de bola e absoluta neutralidade de comportamento em relação às equipes participantes. A pergunta que mais ouvi esta semana foi: Na prática, o que acontece? Então vamos matar esta curiosidade da galera. A equipe de arbitragem chega ao campo, no mínimo, 2 horas antes da partida para a verificação de todas as medidas administrativas para o desenvolvimento do jogo. Aí estão incluídos verificação do campo de jogo, uniformes que serão utilizados, aferição das bolas, assinaturas e entrega de relações e entre tantas outras, o recebimento de uma relação com o nome e o RG de todos os gandulas que trabalharão na partida e de um “responsável” por esta equipe. Normalmente, antes do jogo, dependendo da característica do árbitro (eu particularmente acho profundamente recomendável) os gandulas se apresentam e recebem as orientações a respeito da conduta dentro da partida. Orientações são passadas como não jogar a bola contra os atletas e sim colocá-las no chão próximo ao local da cobrança, manter a mesma velocidade independente da equipe que pertencer a reposição ou o placar do jogo e deixar bem claro que qualquer conduta incorreta ele poderá ser substituído, seu nome será citado na súmula e o clube poderá responder na justiça desportiva pela sua má conduta. O controle durante o jogo fica repartido com toda equipe de arbitragem, especialmente o 4º árbitro que permanece fora do campo de jogo. O número de gandulas varia de acordo com os espaços em volta do campo. Caso ocorra alguma conduta incorreta de algum gandula, este é dispensado e citado na súmula do jogo pelo árbitro. No caso específico do jogo de domingo o árbitro fez a seguinte citação: “Aos 25 minutos do segundo tempo, fui informado pelo quarto árbitro, Rodrigo G F do Amaral, que o gandula Lucas Bento Felix, estava retendo a bola e consequentemente retardando o reinício do jogo, por este motivo o expulsei”. A partir daí acaba o trabalho dos árbitros e assume o tribunal. Analisando a súmula o procurador pode denunciar o fato e o clube/gandula vai a julgamento. A respeito de “bolas extras”, não existe nada deliberado no regulamento da competição, mas um procedimento quase padrão é o oferecimento de 9 bolas para a realização das partidas da série “A” do Brasileirão. Estas bolas são distribuídas da seguinte forma: 2 em cada linha lateral (uma em cada metade), uma atrás de cada trave, uma em jogo e duas reservas junto a mesa do delegado da partida. É bom lembrarmos a origem da palavra GANDULA: “É o jovem que busca e devolve a bola ao campo ou à quadra durante a disputa de uma partida. A palavra tem origem no nome do jogador argentino Bernardo José Gandulla, que chegou ao Rio de Janeiro em 1939 para jogar no Vasco da Gama. Rapaz educado, tinha o hábito de buscar a bola fora do campo e devolvê-la, ainda que a reposição favorecesse o adversário. A nobreza do gesto comoveu a torcida e a imprensa, que passaram a homenagear o jogador batizando de gandulas os meninos boleiros.” Fonte: O pulo do gato – Márcio Cotrim (Texto e imagem retirados do Blog do Cristiano Goes) Resumidamente é isso, caso tenha mais alguma curiosidade, escreve aí. Estando ao meu alcance terei o maior prazer de bater um papo com você!",
+          "manchete": false
+        },
+        {
+          "n": 3,
+          "titulo": "Por que gandula se chama gandula? - 05/08/2022 - O Curioso - Folha",
+          "url": "https://www1.folha.uol.com.br/colunas/o-curioso/2022/08/por-que-gandula-chama-gandula.shtml",
+          "dominio": "folha.uol.com.br",
+          "data": "",
+          "trecho": "Por que gandula se chama gandula? Versão principal sobre nome envolve o argentino Bernardo Gandulla, ponta do Vasco da Gama Mesmo sem atuar, ele ficava na beirada do campo, repondo a bola rapidamente para os companheiros e adversários. Daí, quando a Liga Carioca de Futebol resolveu oficializar a função, em 1940, o nome de Gandulla foi lembrado. E assim ela foi batizada. Gandulla era um bom jogador? Era, sim, embora sua passagem pelo Vasco não tenha sido tão incrível. Ele disputou 29 partidas (dez vitórias, oito empates e onze derrotas). [...] Gandulla foi campeão argentino duas vezes pelo Boca Juniors, clube que também treinou no final da década de 1950. Falecido em 1999, aos 83 anos, ele foi sepultado no Mausoléu do Boca Juniors, que fica dentro do Cemitério de Chacarita. O cantor mais famoso da Argentina, Carlos Gardel, está enterrado lá também. Por que você diz que essa é uma versão? ",
+          "completo": "Acesse seus artigos salvos em Minha Folha , sua área personalizada Acesse os artigos do assunto seguido na Minha Folha , sua área personalizada Assine [Ir para o conteúdo [1]]( conteudo) [Ir para o menu [2]]( menu) [Ir para o rodapé [3]]( rodape) Entrar Sair Minha Folha Minha playlist Newsletters Minha assinatura Forma de Pagamento Editar senha e conta Atendimento Clube Folha Casa Folha Sair compartilhamento Especial Assinantes podem liberar 5 acessos por dia para conteúdos da Folha Assinantes podem liberar 5 acessos por dia para conteúdos da Folha Assinantes podem liberar 5 acessos por dia para conteúdos da Folha ASSINE ou FAÇA LOGIN Salvar artigos Recurso exclusivo para assinantes assine ou faça login + Copiar link Oferta Especial: R$1,90 no 1º mês Assine a Folha Oferta Especial: R$1,90 no 1º mês Assine a Folha OFERTA ESPECIAL FOLHA Conecte-se ao jornal mais influente do Brasil Apenas R$ 1,90 no 1º mês +6 meses de R$ 9,90/mês ASSINE A FOLHA OFERTA ESPECIAL FOLHA Conecte-se ao jornal mais influente do Brasil 6x de R$ 1,90/mês ÚLTIMOS DIAS! Oferta Mês do Consumidor. ASSINE A FOLHA Últimas notícias Gostaria de receber as principais notícias do Brasil e do mundo? Assine + Minha Folha + Artigos salvos + Newsletters + Assinatura + Editar perfil + Senha e conta + Atendimento + Sair O Curioso Marcelo Duarte é escritor, jornalista e, acima de tudo, curioso Salvar artigos Recurso exclusivo para assinantes assine ou faça login O Curioso Por que gandula se chama gandula? Versão principal sobre nome envolve o argentino Bernardo Gandulla, ponta do Vasco da Gama compartilhamento Especial Assinantes podem liberar 5 acessos por dia para conteúdos da Folha Assinantes podem liberar 5 acessos por dia para conteúdos da Folha Assinantes podem liberar 5 acessos por dia para conteúdos da Folha ASSINE ou FAÇA LOGIN Salvar artigos Recurso exclusivo para assinantes assine ou faça login + Copiar link Edição Impressa Ouvir o texto ​ Em viagem de férias pelo Ceará, eu e meu filho caçula fomos acompanhar uma partida do Campeonato Brasileiro na Arena Castelão. No intervalo, ficamos falando sobre o trabalho dos gandulas (ou das gandulas), que veem os jogos de um local privilegiadíssimo. Contei então a ele a história da origem do nome do \"pegador de bolas\". Gandula passa álcool na bola do jogo de abertura da Copa América 2021 entre Brasil e Venezuela, no Estádio Mané Garrincha, em Brasília - Pedro Ladeira/Folhapress, 13.jun.2021 Sim, no mundo inteiro, nas diferentes línguas, a função é tratada como um pegador de bolas: apanha-bolas (português de Portugal), recogepelotas (espanhol), ball boy ou ball girl (inglês), ramasseur de balles (francês) e raccattapalle (italiano), só para citar alguns exemplos. Colunas e Blogs Receba no seu email uma seleção de colunas e blogs da Folha; exclusiva para assinantes. Carregando... ​ Como é que eles foram ganhar o nome de \"gandula\" no Brasil? Aqui, há uma versão envolvendo o argentino Bernardo Gandulla, ponta do time do Vasco da Gama no ano de 1939. O jogador veio do Ferro Carril Oeste, de Buenos Aires, para disputar o Campeonato Carioca. Mas ficou um mês impossibilitado de jogar por causa de problemas com sua transferência. Mesmo sem atuar, ele ficava na beirada do campo, repondo a bola rapidamente para os companheiros e adversários. Daí, quando a Liga Carioca de Futebol resolveu oficializar a função, em 1940, o nome de Gandulla foi lembrado. E assim ela foi batizada. Gandulla era um bom jogador? Era, sim, embora sua passagem pelo Vasco não tenha sido tão incrível. Ele disputou 29 partidas (dez vitórias, oito empates e onze derrotas). Gandulla foi campeão argentino duas vezes pelo Boca Juniors, clube que também treinou no final da década de 1950. Falecido em 1999, aos 83 anos, ele foi sepultado no Mausoléu do Boca Juniors, que fica dentro do Cemitério de Chacarita. O cantor mais famoso da Argentina, Carlos Gardel, está enterrado lá também. Por que você diz que essa é uma versão? Em 2011, eu entrevistei um dos netos de Bernardo Gandulla em Buenos Aires. Ele confirmou a história, que disse ter ouvido do próprio avô. O dicionário Houaiss também traz essa versão. Cães gandulas ![Cães gandulas](https://fotografia.folha.uol.com.br/galerias/nova/42229-caes-gandulas) Leia Mais Voltar Voltar Voltar Compartilhe Facebook Whatsapp Twitter Messenger Linkedin E-mail Copiar link Loading Respeitados pesquisadores brasileiros, no entanto, garantem que o termo já era utilizado desde o início da década de 30 —antes de Gandulla defender o Vasco. A palavra teria vindo de \"gandulo\", que significa garoto vadio, sem ocupação. Ela se referia aos meninos que ficavam vendo jogos de futebol em volta dos campos. Ah, sim, o jogo que fomos ver no Castelão foi Fortaleza 0 x Santos 0. Foram muitos chutes errados o tempo todo. Os gandulas tiveram trabalho naquela noite! LINK PRESENTE: Gostou deste texto? Assinante pode liberar cinco acessos gratuitos de qualquer link por dia. Basta clicar no F azul abaixo. compartilhamento Especial Assi",
+          "manchete": false
+        },
+        {
+          "n": 4,
+          "titulo": "Gandula - Dicio, Dicionário Online de Português",
+          "url": "https://www.dicio.com.br/gandula",
+          "dominio": "dicio.com.br",
+          "data": "",
+          "trecho": "gandula Significado de Gandula substantivo masculino e feminino Pessoa que, em um jogo de futebol, de tênis etc., busca e devolve aos jogadores as bolas que saem do campo durante uma partida.Etimologia (origem da palavra gandula). A palavra gandula deriva do nome próprio de Bernardo Gandulla, jogador de futebol do Vasco da Gama que buscava sempre as bolas que saíam dos campo. [...] substantivo masculino e feminino Criança que não tem ocupação; criança vadia.Etimologia (origem da palavra gandula). A palavra gandula deriva do espanhol \"gandul\". Sinônimos de Gandula Gandula é sinônimo de: gandulo Definição de Gandula Classe gramatical: substantivo de dois gêneros Flexão do verbo gandular na: 3ª pessoa do singular do presente do indicativo, 2ª pessoa do singular do imperativo afirmativo Separação silábica: gan-du-la Plural: gandulas Masculino: gandulo",
+          "completo": "![Dicio, Dicionário Online de Português Dicionário Online de Português](/ \"Dicio, Dicionário Online de Português\") Use nossas ferramentas de Inteligência Artificial IA: gandula Lexicógrafa responsável: Débora Ribeiro Significado de Gandula substantivo masculino e feminino Pessoa que, em um jogo de futebol, de tênis etc., busca e devolve aos jogadores as bolas que saem do campo durante uma partida.Etimologia (origem da palavra gandula ). A palavra gandula deriva do nome próprio de Bernardo Gandulla, jogador de futebol do Vasco da Gama que buscava sempre as bolas que saíam dos campo. substantivo masculino e feminino Criança que não tem ocupação; criança vadia.Etimologia (origem da palavra gandula ). A palavra gandula deriva do espanhol \"gandul\". Sinônimos de Gandula Gandula é sinônimo de: gandulo Definição de Gandula Classe gramatical: substantivo de dois gêneros Flexão do verbo gandular na: 3ª pessoa do singular do presente do indicativo, 2ª pessoa do singular do imperativo afirmativo Separação silábica: gan-du-la Plural: gandulas Masculino: gandulo Exemplos com a palavra gandula Para o jogador, o lance deu certo por conta da rapidez do gandula na reposição da bola. Folha de S.Paulo, 17/01/2011 Aos 20min do segundo tempo, o juiz expulsou o goleiro do time alagoano por supostamente ter tentado agredir um gandula . Folha de S.Paulo, 20/09/2011 gandula Outras informações sobre a palavra Possui 7 letras Possui as vogais: a u Possui as consoantes: d g l n A palavra escrita ao contrário: aludnag Rimas com gandula especula lula gaiola gula hierodula matula ula fula-fula tabula caçula pula rabula medula bambula picula carula fula motula tacula ampula sula micula cogula jula Anagramas de gandula luganda Débora Ribeiro Revisão por Débora Ribeiro Lexicógrafa, professora de português e examinadora internacional de português como segunda língua. Licenciada em Língua Portuguesa, pela Universidade Federal de Ouro Preto, e mestre em Português Segunda Língua, pela Universidade do Porto, Portugal. Mais Curiosidades ![Elogios com a letra G Elogios com a letra G](/elogios-com-a-letra-g/ \"Elogios com a letra G\") ![A Palavra do Ano de 2024 no Dicio é Imersão A Palavra do Ano de 2024 no Dicio é Imersão](/a-palavra-do-ano-de-2024-no-dicio-e-imersao/ \"A Palavra do Ano de 2024 no Dicio é Imersão\") ![30 palavras formais em português para se expressar com sofisticação 30 palavras formais em português para se expressar com sofisticação](/palavras-formais-e-seus-significados/ \"30 palavras formais em português para se expressar com sofisticação\") Veja também: goleiroboleirogandulogandularpartidadezesseisbancadagíriagriasbambulaaltivezaforismático gandra gandrês gandula gandular gandulo",
+          "manchete": false
+        },
+        {
+          "n": 5,
+          "titulo": "Qual a origem do termo \"gandula\" no futebol?",
+          "url": "https://www.terra.com.br/noticias/educacao/voce-sabia/qual-a-origem-do-termo-gandula-no-futebol,0028d8aec67ea310VgnCLD200000bbcceb0aRCRD.html",
+          "dominio": "terra.com.br",
+          "data": "",
+          "trecho": "Qual a origem do termo \"gandula\" no futebol? Bernardo Gandulla jamais era escalado, ficava então assistindo a treinos e jogos, e não havia uma só bola que escapasse do campo, que Gandulla não corresse para buscá-la, devolvendo educadamente para os colegas titulares. Daí a origem do nome \"gandula\" para os garotos, e agora também meninas, que repõem a bola nos estádios. Você tem perguntas sobre algo curioso ou inusitado? Então participe do Você Sabia?. Clique aqui e envie já a sua pergunta.",
+          "completo": "Qual a origem do termo \"gandula\" no futebol? O futebol é considerado por muitos um grande espetáculo, os jogadores, os técnicos e a torcida fazem parte desta festa e podem ser consideras peças chaves para sua realização. No entanto, outra figura importante é o gandula: personagem coadjuvante, mas indispensável para o andamento da partida - quem mais iria ficar correndo atrás das bolas? Mas afinal, você sabe qual a origem do nome \"gandula\" no futebol? » Qual a origem da expressão \"agora é que a porca torce o rabo\" » Quem inventou o vestido de noiva? » Veja outras curiosidades de História De acordo com o livro 'Oh dúvida cruel', o termo \"gandula\", usado para denominar o pegador de bolas em um estádio de futebol, originou-se do nome de um jogador argentino de futebol que veio para o Brasil nos anos 40 contratado pelo Vasco da Gama. Bernardo Gandulla jamais era escalado, ficava então assistindo a treinos e jogos, e não havia uma só bola que escapasse do campo, que Gandulla não corresse para buscá-la, devolvendo educadamente para os colegas titulares. Daí a origem do nome \"gandula\" para os garotos, e agora também meninas, que repõem a bola nos estádios. Você tem perguntas sobre algo curioso ou inusitado? Então participe do Você Sabia?. Clique aqui e envie já a sua pergunta.",
+          "manchete": false
+        }
+      ],
+      "n": 1
+    },
+    {
+      "manchete": "De onde vem a palavra gandula?",
+      "veiculo": "sentinelavasco.com.br",
+      "link": "https://sentinelavasco.com.br/historia",
+      "assunto": "origem da palavra gandula Bernardo Gandulla",
+      "editoria": "Brasileirão",
+      "nota": 10,
+      "violencia": false,
+      "checagem": {
+        "afirmacoes": [
+          {
+            "texto": "A versão mais conhecida sobre a origem da palavra gandula envolve o jogador argentino Bernardo Gandulla, que atuou pelo Vasco da Gama a partir de 1939.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2,
+              3,
+              4,
+              5
+            ],
+            "independentes": 5,
+            "oficial": false,
+            "veiculos": [
+              "sentinelavasco.com.br",
+              "Globo",
+              "Folha",
+              "dicio.com.br",
+              "Terra"
+            ],
+            "reconhecidos": 3
+          },
+          {
+            "texto": "Segundo a lenda popular, o atleta tinha o hábito de buscar com rapidez e educação as bolas que saíam do campo, mesmo quando a reposição favorecia o adversário.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2,
+              3,
+              5
+            ],
+            "independentes": 4,
+            "oficial": false,
+            "veiculos": [
+              "sentinelavasco.com.br",
+              "Globo",
+              "Folha",
+              "Terra"
+            ],
+            "reconhecidos": 3
+          },
+          {
+            "texto": "O atacante argentino Bernardo Gandulla disputou 29 partidas e marcou 10 gols pelo Vasco da Gama.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              3
+            ],
+            "independentes": 2,
+            "oficial": false,
+            "veiculos": [
+              "sentinelavasco.com.br",
+              "Folha"
+            ],
+            "reconhecidos": 1
+          },
+          {
+            "texto": "Pesquisadores brasileiros apontam que o termo pode ter vindo de gandulo, que significa garoto vadio ou sem ocupação, e já era utilizado antes da passagem de Gandulla pelo Brasil.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              3
+            ],
+            "independentes": 1,
+            "oficial": false,
+            "veiculos": [
+              "Folha"
+            ],
+            "reconhecidos": 1,
+            "fonte_unica_confiavel": "Folha"
+          },
+          {
+            "texto": "O dicionário Houaiss e registros lexicográficos registram a derivação do nome próprio do jogador do Vasco da Gama.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              3,
+              4
+            ],
+            "independentes": 2,
+            "oficial": false,
+            "veiculos": [
+              "Folha",
+              "dicio.com.br"
+            ],
+            "reconhecidos": 1
+          }
+        ],
+        "fato_central": "A palavra gandula tem como principal versão de origem o nome do jogador argentino Bernardo Gandulla, atacante do Vasco da Gama na década de 1930, conhecido por buscar rapidamente as bolas que saíam do campo.",
+        "ressalvas": "Há divergência de pesquisadores que apontam que a palavra pode derivar de gandulo, termo que já existia antes do jogador atuar no Brasil.",
+        "lados": "",
+        "data_do_fato": "",
+        "veredito": "PASSA",
+        "motivo": "O tema trata de uma curiosidade histórica consolidada e verificada pelas fontes apresentadas, sem dados mutáveis por tempo.",
+        "ajustes": []
+      },
+      "fontes": [
+        {
+          "n": 1,
+          "titulo": "História — Sentinela Vasco",
+          "url": "https://sentinelavasco.com.br/historia",
+          "dominio": "sentinelavasco.com.br",
+          "data": "",
+          "trecho": "Club de Regatas Vasco da Gama Curiosidades e Recordes A palavra 'gandula' tem ligação com o Vasco. Em 1939, o clube contratou o atacante argentino Bernardo Gandulla, que fez 29 jogos e 10 gols. A lenda popular diz que, fora dos jogos, ele buscava as bolas que saíam de campo — e daí teria surgido o termo. Na verdade, a palavra já existia antes, vinda do português arcaico 'gandulo' (vadio), mas a passagem de Gandulla pelo Vasco ajudou a popularizar e fixar o termo no futebol brasileiro.",
+          "completo": "Club de Regatas Vasco da Gama Fundado em 1898, de clube de remo de imigrantes portugueses à potência do futebol brasileiro. Mais de 128 anos de história, pioneirismo, lutas e glórias dentro e fora dos campos. O Clube Linha do Tempo Histórico de Títulos Lendas do Clube Os maiores ídolos da história vascaína Ver todas → 1 Roberto Dinamite Atacante · 1971–1992 1110 Jogos 708 Gols O maior artilheiro da história do Vasco e do Campeonato Brasileiro. Marcou 708 gols em 1110 jogos defendendo as cores cr… 2 Barbosa Goleiro · 1945–1962 451 Jogos 0 Gols Considerado um dos maiores goleiros da história do futebol brasileiro. Jogador com mais títulos pelo Vasco (14). Injusta… 3 Ademir de Menezes Atacante · 1942–1956 404 Jogos 283 Gols Artilheiro da Copa do Mundo de 1950 com 8 gols. Integrante do lendário 'Expresso da Vitória' que conquistou o Sul-Americ… 4 Romário Atacante · 1985–1988, 2000–2008 402 Jogos 321 Gols Um dos maiores jogadores da história do futebol. Campeão do mundo em 1994 e Bola de Ouro da FIFA. Marcou seu milésimo go… 5 Bellini Zagueiro · 1952–1965 430 Jogos 10 Gols Capitão da Seleção Brasileira na Copa de 1958, foi o primeiro brasileiro a erguer a Taça Jules Rimet. Ídolo do Vasco com… 6 Vavá Atacante · 1950–1958 252 Jogos 148 Gols Bicampeão do mundo (1958 e 1962) pela Seleção. Revelado pelo Vasco, marcou gols em duas finais de Copa do Mundo — feito … 7 Edmundo Atacante · 1990–1993, 1996–1999, 2001–2003 250 Jogos 137 Gols Jogador técnico e polêmico, um dos maiores nomes do futebol carioca. Formou com Romário a maior dupla de ataque da histó… 8 Juninho Pernambucano Meia · 1993–2001 257 Jogos 52 Gols Considerado um dos maiores cobradores de falta da história do futebol mundial. Revelado pelo Vasco, brilhou no Lyon ante… 9 Carlos Germano Goleiro · 1990–2004 632 Jogos 0 Gols Goleiro lendário, segundo jogador com mais jogos na história do Vasco (632). Presente na era de ouro: Libertadores 1998,… 10 Pinga Meia-atacante · 1943–1961 461 Jogos 252 Gols Meia-atacante de enorme talento, integrante do 'Expresso da Vitória'. Quarto maior artilheiro da história do Vasco com 2… 11 Russinho Atacante · 1923–1937 253 Jogos 230 Gols Atacante lendário dos 'Camisas Negras' de 1923, o time que revolucionou o futebol brasileiro ao escalar jogadores negros… 12 Sabará Atacante · 1952–1964 576 Jogos 167 Gols Terceiro jogador com mais jogos na história do Vasco (576 partidas). Atacante veloz e habilidoso, artilheiro e assistent… 13 Mauro Galvão Zagueiro · 1987–1993, 1995–1996 100 Jogos 6 Gols Um dos maiores zagueiros da história do futebol brasileiro. Capitão e líder nato. Bicampeão brasileiro pelo Vasco (1989)… 14 Bebeto Atacante · 1984–1989 68 Jogos 31 Gols Craque baiano, campeão do mundo em 1994 com a Seleção. Revelado pelo Vasco, encantou a torcida com classe e oportunismo.… Pioneirismo e Legado 1923 — Pioneirismo Social O Vasco foi o primeiro clube a escalar jogadores negros e de origem humilde em competições oficiais, quebrando barreiras raciais no futebol brasileiro. 1998 — Glória Continental A Copa Libertadores foi conquistada com uma geração histórica: Romário, Edmundo, Carlos Germano e tantos outros ídolos numa campanha épica. 2000 — Mundial de Clubes O Vasco chegou às semifinais do primeiro Mundial de Clubes da FIFA, eliminando o Manchester United antes de cair para o Real Madrid. Curiosidades e Recordes O Vasco foi pioneiro no Brasil ao escalar jogadores negros e de origem humilde em 1923, quando outros clubes se recusavam. A atitude foi tão revolucionária que rivais tentaram impedir a participação do clube no Campeonato Carioca daquele ano. Roberto Dinamite marcou 708 gols pelo Vasco em 1110 jogos, sendo o maior artilheiro da história do clube e do Campeonato Brasileiro. O São Januário foi inaugurado em 21 de julho de 1927 pelo então presidente do Brasil, Washington Luís. Com capacidade original para mais de 30 mil pessoas, foi o maior estádio da América do Sul na época e é um dos mais antigos em atividade no país. Romário marcou seu milésimo gol oficial pelo Vasco em 2007, dentro de São Januário, tornando-se o único jogador a alcançar essa marca em campo. O escudo com a Cruz de Malta é um dos mais reconhecidos do futebol brasileiro — a cruz foi adotada em homenagem à Ordem de Malta, símbolo histórico de Portugal, nação de origem dos fundadores do clube. O termo 'gol olímpico' — marcado diretamente de escanteio — tem origem vascaína. O jogador Cesáreo Onzari marcou o primeiro gol dessa forma em 1924, mas foi o craque Friedenreich, adversário em campo, quem popularizou o nome ao dizer que só um time olímpico (a seleção argentina acabara de vencer os Jogos Olímpicos) seria capaz de tal feito. O Brasil adotou o termo, e ele ficou. A palavra 'gandula' tem ligação com o Vasco. Em 1939, o clube contratou o atacante argentino Bernardo Gandulla, que fez 29 jogos e 10 gols. A lenda popular diz que, fora dos jogos, ele buscava as bolas que saíam de campo — e daí teria surgido o termo. Na verdade, a palavra já existia antes, vind",
+          "manchete": false
+        },
+        {
+          "n": 2,
+          "titulo": "Blog do Gaciba",
+          "url": "https://sportv.globo.com/platb/blog-do-gaciba/tag/regra",
+          "dominio": "sportv.globo.com",
+          "data": "",
+          "trecho": "A POLÊMICA DOS GANDULAS “É o jovem que busca e devolve a bola ao campo ou à quadra durante a disputa de uma partida. A palavra tem origem no nome do jogador argentino Bernardo José Gandulla, que chegou ao Rio de Janeiro em 1939 para jogar no Vasco da Gama. Rapaz educado, tinha o hábito de buscar a bola fora do campo e devolvê-la, ainda que a reposição favorecesse o adversário. A nobreza do gesto comoveu a torcida e a imprensa, que passaram a homenagear o jogador batizando de gandulas os meninos boleiros.”",
+          "completo": "A POLÊMICA DOS GANDULAS Histórias e Estórias A excelente matéria de Alexandre Oliveira, repórter do Sportv, a respeito da “malandragem” dos gandulas no Morumbi deu o que falar. Vamos deixar claro que isso não é uma exclusividade do São Paulo, na verdade, as táticas envolvendo os gandulas acontecem em praticamente todos os estádios de futebol do Brasil. Muitas pessoas me escreveram para saber qual era o papel da equipe de arbitragem nessa história. Caso não tenha visto ainda, veja o vídeo abaixo para saber o que aconteceu. Vamos a lei do jogo. A regra II (A Bola), na parte de interpretações e diretrizes para árbitros diz que: - Poderão ser colocadas bolas adicionais ao redor do campo de jogo para uso durante a partida, desde que cumpram as especificações estipuladas na regra 2 e seu uso esteja sob controle do árbitro. Já no RGC (Regulamento Geral das Competições) da CBF, publicado em 10 de Dezembro de 2010, consta apenas uma citação: CAPÍTULO II – DAS DISPOSIÇÕES ADMINISTRATIVAS: ARTIGO 7º – Compete ao clube que tiver o mando de campo: 10. Administrar um quadro de gandulas, os quais deverão ser treinados para os serviços das partidas, com a exigência de rápida reposição de bola e absoluta neutralidade de comportamento em relação às equipes participantes. A pergunta que mais ouvi esta semana foi: Na prática, o que acontece? Então vamos matar esta curiosidade da galera. A equipe de arbitragem chega ao campo, no mínimo, 2 horas antes da partida para a verificação de todas as medidas administrativas para o desenvolvimento do jogo. Aí estão incluídos verificação do campo de jogo, uniformes que serão utilizados, aferição das bolas, assinaturas e entrega de relações e entre tantas outras, o recebimento de uma relação com o nome e o RG de todos os gandulas que trabalharão na partida e de um “responsável” por esta equipe. Normalmente, antes do jogo, dependendo da característica do árbitro (eu particularmente acho profundamente recomendável) os gandulas se apresentam e recebem as orientações a respeito da conduta dentro da partida. Orientações são passadas como não jogar a bola contra os atletas e sim colocá-las no chão próximo ao local da cobrança, manter a mesma velocidade independente da equipe que pertencer a reposição ou o placar do jogo e deixar bem claro que qualquer conduta incorreta ele poderá ser substituído, seu nome será citado na súmula e o clube poderá responder na justiça desportiva pela sua má conduta. O controle durante o jogo fica repartido com toda equipe de arbitragem, especialmente o 4º árbitro que permanece fora do campo de jogo. O número de gandulas varia de acordo com os espaços em volta do campo. Caso ocorra alguma conduta incorreta de algum gandula, este é dispensado e citado na súmula do jogo pelo árbitro. No caso específico do jogo de domingo o árbitro fez a seguinte citação: “Aos 25 minutos do segundo tempo, fui informado pelo quarto árbitro, Rodrigo G F do Amaral, que o gandula Lucas Bento Felix, estava retendo a bola e consequentemente retardando o reinício do jogo, por este motivo o expulsei”. A partir daí acaba o trabalho dos árbitros e assume o tribunal. Analisando a súmula o procurador pode denunciar o fato e o clube/gandula vai a julgamento. A respeito de “bolas extras”, não existe nada deliberado no regulamento da competição, mas um procedimento quase padrão é o oferecimento de 9 bolas para a realização das partidas da série “A” do Brasileirão. Estas bolas são distribuídas da seguinte forma: 2 em cada linha lateral (uma em cada metade), uma atrás de cada trave, uma em jogo e duas reservas junto a mesa do delegado da partida. É bom lembrarmos a origem da palavra GANDULA: “É o jovem que busca e devolve a bola ao campo ou à quadra durante a disputa de uma partida. A palavra tem origem no nome do jogador argentino Bernardo José Gandulla, que chegou ao Rio de Janeiro em 1939 para jogar no Vasco da Gama. Rapaz educado, tinha o hábito de buscar a bola fora do campo e devolvê-la, ainda que a reposição favorecesse o adversário. A nobreza do gesto comoveu a torcida e a imprensa, que passaram a homenagear o jogador batizando de gandulas os meninos boleiros.” Fonte: O pulo do gato – Márcio Cotrim (Texto e imagem retirados do Blog do Cristiano Goes) Resumidamente é isso, caso tenha mais alguma curiosidade, escreve aí. Estando ao meu alcance terei o maior prazer de bater um papo com você!",
+          "manchete": false
+        },
+        {
+          "n": 3,
+          "titulo": "Por que gandula se chama gandula? - 05/08/2022 - O Curioso - Folha",
+          "url": "https://www1.folha.uol.com.br/colunas/o-curioso/2022/08/por-que-gandula-chama-gandula.shtml",
+          "dominio": "folha.uol.com.br",
+          "data": "",
+          "trecho": "Por que gandula se chama gandula? Versão principal sobre nome envolve o argentino Bernardo Gandulla, ponta do Vasco da Gama Mesmo sem atuar, ele ficava na beirada do campo, repondo a bola rapidamente para os companheiros e adversários. Daí, quando a Liga Carioca de Futebol resolveu oficializar a função, em 1940, o nome de Gandulla foi lembrado. E assim ela foi batizada. Gandulla era um bom jogador? Era, sim, embora sua passagem pelo Vasco não tenha sido tão incrível. Ele disputou 29 partidas (dez vitórias, oito empates e onze derrotas). [...] Gandulla foi campeão argentino duas vezes pelo Boca Juniors, clube que também treinou no final da década de 1950. Falecido em 1999, aos 83 anos, ele foi sepultado no Mausoléu do Boca Juniors, que fica dentro do Cemitério de Chacarita. O cantor mais famoso da Argentina, Carlos Gardel, está enterrado lá também. Por que você diz que essa é uma versão? ",
+          "completo": "Acesse seus artigos salvos em Minha Folha , sua área personalizada Acesse os artigos do assunto seguido na Minha Folha , sua área personalizada Assine [Ir para o conteúdo [1]]( conteudo) [Ir para o menu [2]]( menu) [Ir para o rodapé [3]]( rodape) Entrar Sair Minha Folha Minha playlist Newsletters Minha assinatura Forma de Pagamento Editar senha e conta Atendimento Clube Folha Casa Folha Sair compartilhamento Especial Assinantes podem liberar 5 acessos por dia para conteúdos da Folha Assinantes podem liberar 5 acessos por dia para conteúdos da Folha Assinantes podem liberar 5 acessos por dia para conteúdos da Folha ASSINE ou FAÇA LOGIN Salvar artigos Recurso exclusivo para assinantes assine ou faça login + Copiar link Oferta Especial: R$1,90 no 1º mês Assine a Folha Oferta Especial: R$1,90 no 1º mês Assine a Folha OFERTA ESPECIAL FOLHA Conecte-se ao jornal mais influente do Brasil Apenas R$ 1,90 no 1º mês +6 meses de R$ 9,90/mês ASSINE A FOLHA OFERTA ESPECIAL FOLHA Conecte-se ao jornal mais influente do Brasil 6x de R$ 1,90/mês ÚLTIMOS DIAS! Oferta Mês do Consumidor. ASSINE A FOLHA Últimas notícias Gostaria de receber as principais notícias do Brasil e do mundo? Assine + Minha Folha + Artigos salvos + Newsletters + Assinatura + Editar perfil + Senha e conta + Atendimento + Sair O Curioso Marcelo Duarte é escritor, jornalista e, acima de tudo, curioso Salvar artigos Recurso exclusivo para assinantes assine ou faça login O Curioso Por que gandula se chama gandula? Versão principal sobre nome envolve o argentino Bernardo Gandulla, ponta do Vasco da Gama compartilhamento Especial Assinantes podem liberar 5 acessos por dia para conteúdos da Folha Assinantes podem liberar 5 acessos por dia para conteúdos da Folha Assinantes podem liberar 5 acessos por dia para conteúdos da Folha ASSINE ou FAÇA LOGIN Salvar artigos Recurso exclusivo para assinantes assine ou faça login + Copiar link Edição Impressa Ouvir o texto ​ Em viagem de férias pelo Ceará, eu e meu filho caçula fomos acompanhar uma partida do Campeonato Brasileiro na Arena Castelão. No intervalo, ficamos falando sobre o trabalho dos gandulas (ou das gandulas), que veem os jogos de um local privilegiadíssimo. Contei então a ele a história da origem do nome do \"pegador de bolas\". Gandula passa álcool na bola do jogo de abertura da Copa América 2021 entre Brasil e Venezuela, no Estádio Mané Garrincha, em Brasília - Pedro Ladeira/Folhapress, 13.jun.2021 Sim, no mundo inteiro, nas diferentes línguas, a função é tratada como um pegador de bolas: apanha-bolas (português de Portugal), recogepelotas (espanhol), ball boy ou ball girl (inglês), ramasseur de balles (francês) e raccattapalle (italiano), só para citar alguns exemplos. Colunas e Blogs Receba no seu email uma seleção de colunas e blogs da Folha; exclusiva para assinantes. Carregando... ​ Como é que eles foram ganhar o nome de \"gandula\" no Brasil? Aqui, há uma versão envolvendo o argentino Bernardo Gandulla, ponta do time do Vasco da Gama no ano de 1939. O jogador veio do Ferro Carril Oeste, de Buenos Aires, para disputar o Campeonato Carioca. Mas ficou um mês impossibilitado de jogar por causa de problemas com sua transferência. Mesmo sem atuar, ele ficava na beirada do campo, repondo a bola rapidamente para os companheiros e adversários. Daí, quando a Liga Carioca de Futebol resolveu oficializar a função, em 1940, o nome de Gandulla foi lembrado. E assim ela foi batizada. Gandulla era um bom jogador? Era, sim, embora sua passagem pelo Vasco não tenha sido tão incrível. Ele disputou 29 partidas (dez vitórias, oito empates e onze derrotas). Gandulla foi campeão argentino duas vezes pelo Boca Juniors, clube que também treinou no final da década de 1950. Falecido em 1999, aos 83 anos, ele foi sepultado no Mausoléu do Boca Juniors, que fica dentro do Cemitério de Chacarita. O cantor mais famoso da Argentina, Carlos Gardel, está enterrado lá também. Por que você diz que essa é uma versão? Em 2011, eu entrevistei um dos netos de Bernardo Gandulla em Buenos Aires. Ele confirmou a história, que disse ter ouvido do próprio avô. O dicionário Houaiss também traz essa versão. Cães gandulas ![Cães gandulas](https://fotografia.folha.uol.com.br/galerias/nova/42229-caes-gandulas) Leia Mais Voltar Voltar Voltar Compartilhe Facebook Whatsapp Twitter Messenger Linkedin E-mail Copiar link Loading Respeitados pesquisadores brasileiros, no entanto, garantem que o termo já era utilizado desde o início da década de 30 —antes de Gandulla defender o Vasco. A palavra teria vindo de \"gandulo\", que significa garoto vadio, sem ocupação. Ela se referia aos meninos que ficavam vendo jogos de futebol em volta dos campos. Ah, sim, o jogo que fomos ver no Castelão foi Fortaleza 0 x Santos 0. Foram muitos chutes errados o tempo todo. Os gandulas tiveram trabalho naquela noite! LINK PRESENTE: Gostou deste texto? Assinante pode liberar cinco acessos gratuitos de qualquer link por dia. Basta clicar no F azul abaixo. compartilhamento Especial Assi",
+          "manchete": false
+        },
+        {
+          "n": 4,
+          "titulo": "Gandula - Dicio, Dicionário Online de Português",
+          "url": "https://www.dicio.com.br/gandula",
+          "dominio": "dicio.com.br",
+          "data": "",
+          "trecho": "gandula Significado de Gandula substantivo masculino e feminino Pessoa que, em um jogo de futebol, de tênis etc., busca e devolve aos jogadores as bolas que saem do campo durante uma partida.Etimologia (origem da palavra gandula). A palavra gandula deriva do nome próprio de Bernardo Gandulla, jogador de futebol do Vasco da Gama que buscava sempre as bolas que saíam dos campo. [...] substantivo masculino e feminino Criança que não tem ocupação; criança vadia.Etimologia (origem da palavra gandula). A palavra gandula deriva do espanhol \"gandul\". Sinônimos de Gandula Gandula é sinônimo de: gandulo Definição de Gandula Classe gramatical: substantivo de dois gêneros Flexão do verbo gandular na: 3ª pessoa do singular do presente do indicativo, 2ª pessoa do singular do imperativo afirmativo Separação silábica: gan-du-la Plural: gandulas Masculino: gandulo",
+          "completo": "![Dicio, Dicionário Online de Português Dicionário Online de Português](/ \"Dicio, Dicionário Online de Português\") Use nossas ferramentas de Inteligência Artificial IA: gandula Lexicógrafa responsável: Débora Ribeiro Significado de Gandula substantivo masculino e feminino Pessoa que, em um jogo de futebol, de tênis etc., busca e devolve aos jogadores as bolas que saem do campo durante uma partida.Etimologia (origem da palavra gandula ). A palavra gandula deriva do nome próprio de Bernardo Gandulla, jogador de futebol do Vasco da Gama que buscava sempre as bolas que saíam dos campo. substantivo masculino e feminino Criança que não tem ocupação; criança vadia.Etimologia (origem da palavra gandula ). A palavra gandula deriva do espanhol \"gandul\". Sinônimos de Gandula Gandula é sinônimo de: gandulo Definição de Gandula Classe gramatical: substantivo de dois gêneros Flexão do verbo gandular na: 3ª pessoa do singular do presente do indicativo, 2ª pessoa do singular do imperativo afirmativo Separação silábica: gan-du-la Plural: gandulas Masculino: gandulo Exemplos com a palavra gandula Para o jogador, o lance deu certo por conta da rapidez do gandula na reposição da bola. Folha de S.Paulo, 17/01/2011 Aos 20min do segundo tempo, o juiz expulsou o goleiro do time alagoano por supostamente ter tentado agredir um gandula . Folha de S.Paulo, 20/09/2011 gandula Outras informações sobre a palavra Possui 7 letras Possui as vogais: a u Possui as consoantes: d g l n A palavra escrita ao contrário: aludnag Rimas com gandula especula lula gaiola gula hierodula matula ula fula-fula tabula caçula pula rabula medula bambula picula carula fula motula tacula ampula sula micula cogula jula Anagramas de gandula luganda Débora Ribeiro Revisão por Débora Ribeiro Lexicógrafa, professora de português e examinadora internacional de português como segunda língua. Licenciada em Língua Portuguesa, pela Universidade Federal de Ouro Preto, e mestre em Português Segunda Língua, pela Universidade do Porto, Portugal. Mais Curiosidades ![Elogios com a letra G Elogios com a letra G](/elogios-com-a-letra-g/ \"Elogios com a letra G\") ![A Palavra do Ano de 2024 no Dicio é Imersão A Palavra do Ano de 2024 no Dicio é Imersão](/a-palavra-do-ano-de-2024-no-dicio-e-imersao/ \"A Palavra do Ano de 2024 no Dicio é Imersão\") ![30 palavras formais em português para se expressar com sofisticação 30 palavras formais em português para se expressar com sofisticação](/palavras-formais-e-seus-significados/ \"30 palavras formais em português para se expressar com sofisticação\") Veja também: goleiroboleirogandulogandularpartidadezesseisbancadagíriagriasbambulaaltivezaforismático gandra gandrês gandula gandular gandulo",
+          "manchete": false
+        },
+        {
+          "n": 5,
+          "titulo": "Qual a origem do termo \"gandula\" no futebol?",
+          "url": "https://www.terra.com.br/noticias/educacao/voce-sabia/qual-a-origem-do-termo-gandula-no-futebol,0028d8aec67ea310VgnCLD200000bbcceb0aRCRD.html",
+          "dominio": "terra.com.br",
+          "data": "",
+          "trecho": "Qual a origem do termo \"gandula\" no futebol? Bernardo Gandulla jamais era escalado, ficava então assistindo a treinos e jogos, e não havia uma só bola que escapasse do campo, que Gandulla não corresse para buscá-la, devolvendo educadamente para os colegas titulares. Daí a origem do nome \"gandula\" para os garotos, e agora também meninas, que repõem a bola nos estádios. Você tem perguntas sobre algo curioso ou inusitado? Então participe do Você Sabia?. Clique aqui e envie já a sua pergunta.",
+          "completo": "Qual a origem do termo \"gandula\" no futebol? O futebol é considerado por muitos um grande espetáculo, os jogadores, os técnicos e a torcida fazem parte desta festa e podem ser consideras peças chaves para sua realização. No entanto, outra figura importante é o gandula: personagem coadjuvante, mas indispensável para o andamento da partida - quem mais iria ficar correndo atrás das bolas? Mas afinal, você sabe qual a origem do nome \"gandula\" no futebol? » Qual a origem da expressão \"agora é que a porca torce o rabo\" » Quem inventou o vestido de noiva? » Veja outras curiosidades de História De acordo com o livro 'Oh dúvida cruel', o termo \"gandula\", usado para denominar o pegador de bolas em um estádio de futebol, originou-se do nome de um jogador argentino de futebol que veio para o Brasil nos anos 40 contratado pelo Vasco da Gama. Bernardo Gandulla jamais era escalado, ficava então assistindo a treinos e jogos, e não havia uma só bola que escapasse do campo, que Gandulla não corresse para buscá-la, devolvendo educadamente para os colegas titulares. Daí a origem do nome \"gandula\" para os garotos, e agora também meninas, que repõem a bola nos estádios. Você tem perguntas sobre algo curioso ou inusitado? Então participe do Você Sabia?. Clique aqui e envie já a sua pergunta.",
+          "manchete": false
+        }
+      ],
+      "n": 1
+    },
+    {
+      "manchete": "De onde vem a palavra gandula?",
+      "veiculo": "sentinelavasco.com.br",
+      "link": "https://sentinelavasco.com.br/historia",
+      "assunto": "origem da palavra gandula Bernardo Gandulla",
+      "editoria": "Brasileirão",
+      "nota": 10,
+      "violencia": false,
+      "checagem": {
+        "afirmacoes": [
+          {
+            "texto": "A versão mais conhecida sobre a origem da palavra gandula envolve o jogador argentino Bernardo Gandulla, que atuou pelo Vasco da Gama a partir de 1939.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2,
+              3,
+              4,
+              5
+            ],
+            "independentes": 5,
+            "oficial": false,
+            "veiculos": [
+              "sentinelavasco.com.br",
+              "Globo",
+              "Folha",
+              "dicio.com.br",
+              "Terra"
+            ],
+            "reconhecidos": 3
+          },
+          {
+            "texto": "Segundo a lenda popular, o atleta tinha o hábito de buscar com rapidez e educação as bolas que saíam do campo, mesmo quando a reposição favorecia o adversário.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2,
+              3,
+              5
+            ],
+            "independentes": 4,
+            "oficial": false,
+            "veiculos": [
+              "sentinelavasco.com.br",
+              "Globo",
+              "Folha",
+              "Terra"
+            ],
+            "reconhecidos": 3
+          },
+          {
+            "texto": "O atacante argentino Bernardo Gandulla disputou 29 partidas e marcou 10 gols pelo Vasco da Gama.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              3
+            ],
+            "independentes": 2,
+            "oficial": false,
+            "veiculos": [
+              "sentinelavasco.com.br",
+              "Folha"
+            ],
+            "reconhecidos": 1
+          },
+          {
+            "texto": "Pesquisadores brasileiros apontam que o termo pode ter vindo de gandulo, que significa garoto vadio ou sem ocupação, e já era utilizado antes da passagem de Gandulla pelo Brasil.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              3
+            ],
+            "independentes": 1,
+            "oficial": false,
+            "veiculos": [
+              "Folha"
+            ],
+            "reconhecidos": 1,
+            "fonte_unica_confiavel": "Folha"
+          },
+          {
+            "texto": "O dicionário Houaiss e registros lexicográficos registram a derivação do nome próprio do jogador do Vasco da Gama.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              3,
+              4
+            ],
+            "independentes": 2,
+            "oficial": false,
+            "veiculos": [
+              "Folha",
+              "dicio.com.br"
+            ],
+            "reconhecidos": 1
+          }
+        ],
+        "fato_central": "A palavra gandula tem como principal versão de origem o nome do jogador argentino Bernardo Gandulla, atacante do Vasco da Gama na década de 1930, conhecido por buscar rapidamente as bolas que saíam do campo.",
+        "ressalvas": "Há divergência de pesquisadores que apontam que a palavra pode derivar de gandulo, termo que já existia antes do jogador atuar no Brasil.",
+        "lados": "",
+        "data_do_fato": "",
+        "veredito": "PASSA",
+        "motivo": "O tema trata de uma curiosidade histórica consolidada e verificada pelas fontes apresentadas, sem dados mutáveis por tempo.",
+        "ajustes": []
+      },
+      "fontes": [
+        {
+          "n": 1,
+          "titulo": "História — Sentinela Vasco",
+          "url": "https://sentinelavasco.com.br/historia",
+          "dominio": "sentinelavasco.com.br",
+          "data": "",
+          "trecho": "Club de Regatas Vasco da Gama Curiosidades e Recordes A palavra 'gandula' tem ligação com o Vasco. Em 1939, o clube contratou o atacante argentino Bernardo Gandulla, que fez 29 jogos e 10 gols. A lenda popular diz que, fora dos jogos, ele buscava as bolas que saíam de campo — e daí teria surgido o termo. Na verdade, a palavra já existia antes, vinda do português arcaico 'gandulo' (vadio), mas a passagem de Gandulla pelo Vasco ajudou a popularizar e fixar o termo no futebol brasileiro.",
+          "completo": "Club de Regatas Vasco da Gama Fundado em 1898, de clube de remo de imigrantes portugueses à potência do futebol brasileiro. Mais de 128 anos de história, pioneirismo, lutas e glórias dentro e fora dos campos. O Clube Linha do Tempo Histórico de Títulos Lendas do Clube Os maiores ídolos da história vascaína Ver todas → 1 Roberto Dinamite Atacante · 1971–1992 1110 Jogos 708 Gols O maior artilheiro da história do Vasco e do Campeonato Brasileiro. Marcou 708 gols em 1110 jogos defendendo as cores cr… 2 Barbosa Goleiro · 1945–1962 451 Jogos 0 Gols Considerado um dos maiores goleiros da história do futebol brasileiro. Jogador com mais títulos pelo Vasco (14). Injusta… 3 Ademir de Menezes Atacante · 1942–1956 404 Jogos 283 Gols Artilheiro da Copa do Mundo de 1950 com 8 gols. Integrante do lendário 'Expresso da Vitória' que conquistou o Sul-Americ… 4 Romário Atacante · 1985–1988, 2000–2008 402 Jogos 321 Gols Um dos maiores jogadores da história do futebol. Campeão do mundo em 1994 e Bola de Ouro da FIFA. Marcou seu milésimo go… 5 Bellini Zagueiro · 1952–1965 430 Jogos 10 Gols Capitão da Seleção Brasileira na Copa de 1958, foi o primeiro brasileiro a erguer a Taça Jules Rimet. Ídolo do Vasco com… 6 Vavá Atacante · 1950–1958 252 Jogos 148 Gols Bicampeão do mundo (1958 e 1962) pela Seleção. Revelado pelo Vasco, marcou gols em duas finais de Copa do Mundo — feito … 7 Edmundo Atacante · 1990–1993, 1996–1999, 2001–2003 250 Jogos 137 Gols Jogador técnico e polêmico, um dos maiores nomes do futebol carioca. Formou com Romário a maior dupla de ataque da histó… 8 Juninho Pernambucano Meia · 1993–2001 257 Jogos 52 Gols Considerado um dos maiores cobradores de falta da história do futebol mundial. Revelado pelo Vasco, brilhou no Lyon ante… 9 Carlos Germano Goleiro · 1990–2004 632 Jogos 0 Gols Goleiro lendário, segundo jogador com mais jogos na história do Vasco (632). Presente na era de ouro: Libertadores 1998,… 10 Pinga Meia-atacante · 1943–1961 461 Jogos 252 Gols Meia-atacante de enorme talento, integrante do 'Expresso da Vitória'. Quarto maior artilheiro da história do Vasco com 2… 11 Russinho Atacante · 1923–1937 253 Jogos 230 Gols Atacante lendário dos 'Camisas Negras' de 1923, o time que revolucionou o futebol brasileiro ao escalar jogadores negros… 12 Sabará Atacante · 1952–1964 576 Jogos 167 Gols Terceiro jogador com mais jogos na história do Vasco (576 partidas). Atacante veloz e habilidoso, artilheiro e assistent… 13 Mauro Galvão Zagueiro · 1987–1993, 1995–1996 100 Jogos 6 Gols Um dos maiores zagueiros da história do futebol brasileiro. Capitão e líder nato. Bicampeão brasileiro pelo Vasco (1989)… 14 Bebeto Atacante · 1984–1989 68 Jogos 31 Gols Craque baiano, campeão do mundo em 1994 com a Seleção. Revelado pelo Vasco, encantou a torcida com classe e oportunismo.… Pioneirismo e Legado 1923 — Pioneirismo Social O Vasco foi o primeiro clube a escalar jogadores negros e de origem humilde em competições oficiais, quebrando barreiras raciais no futebol brasileiro. 1998 — Glória Continental A Copa Libertadores foi conquistada com uma geração histórica: Romário, Edmundo, Carlos Germano e tantos outros ídolos numa campanha épica. 2000 — Mundial de Clubes O Vasco chegou às semifinais do primeiro Mundial de Clubes da FIFA, eliminando o Manchester United antes de cair para o Real Madrid. Curiosidades e Recordes O Vasco foi pioneiro no Brasil ao escalar jogadores negros e de origem humilde em 1923, quando outros clubes se recusavam. A atitude foi tão revolucionária que rivais tentaram impedir a participação do clube no Campeonato Carioca daquele ano. Roberto Dinamite marcou 708 gols pelo Vasco em 1110 jogos, sendo o maior artilheiro da história do clube e do Campeonato Brasileiro. O São Januário foi inaugurado em 21 de julho de 1927 pelo então presidente do Brasil, Washington Luís. Com capacidade original para mais de 30 mil pessoas, foi o maior estádio da América do Sul na época e é um dos mais antigos em atividade no país. Romário marcou seu milésimo gol oficial pelo Vasco em 2007, dentro de São Januário, tornando-se o único jogador a alcançar essa marca em campo. O escudo com a Cruz de Malta é um dos mais reconhecidos do futebol brasileiro — a cruz foi adotada em homenagem à Ordem de Malta, símbolo histórico de Portugal, nação de origem dos fundadores do clube. O termo 'gol olímpico' — marcado diretamente de escanteio — tem origem vascaína. O jogador Cesáreo Onzari marcou o primeiro gol dessa forma em 1924, mas foi o craque Friedenreich, adversário em campo, quem popularizou o nome ao dizer que só um time olímpico (a seleção argentina acabara de vencer os Jogos Olímpicos) seria capaz de tal feito. O Brasil adotou o termo, e ele ficou. A palavra 'gandula' tem ligação com o Vasco. Em 1939, o clube contratou o atacante argentino Bernardo Gandulla, que fez 29 jogos e 10 gols. A lenda popular diz que, fora dos jogos, ele buscava as bolas que saíam de campo — e daí teria surgido o termo. Na verdade, a palavra já existia antes, vind",
+          "manchete": false
+        },
+        {
+          "n": 2,
+          "titulo": "Blog do Gaciba",
+          "url": "https://sportv.globo.com/platb/blog-do-gaciba/tag/regra",
+          "dominio": "sportv.globo.com",
+          "data": "",
+          "trecho": "A POLÊMICA DOS GANDULAS “É o jovem que busca e devolve a bola ao campo ou à quadra durante a disputa de uma partida. A palavra tem origem no nome do jogador argentino Bernardo José Gandulla, que chegou ao Rio de Janeiro em 1939 para jogar no Vasco da Gama. Rapaz educado, tinha o hábito de buscar a bola fora do campo e devolvê-la, ainda que a reposição favorecesse o adversário. A nobreza do gesto comoveu a torcida e a imprensa, que passaram a homenagear o jogador batizando de gandulas os meninos boleiros.”",
+          "completo": "A POLÊMICA DOS GANDULAS Histórias e Estórias A excelente matéria de Alexandre Oliveira, repórter do Sportv, a respeito da “malandragem” dos gandulas no Morumbi deu o que falar. Vamos deixar claro que isso não é uma exclusividade do São Paulo, na verdade, as táticas envolvendo os gandulas acontecem em praticamente todos os estádios de futebol do Brasil. Muitas pessoas me escreveram para saber qual era o papel da equipe de arbitragem nessa história. Caso não tenha visto ainda, veja o vídeo abaixo para saber o que aconteceu. Vamos a lei do jogo. A regra II (A Bola), na parte de interpretações e diretrizes para árbitros diz que: - Poderão ser colocadas bolas adicionais ao redor do campo de jogo para uso durante a partida, desde que cumpram as especificações estipuladas na regra 2 e seu uso esteja sob controle do árbitro. Já no RGC (Regulamento Geral das Competições) da CBF, publicado em 10 de Dezembro de 2010, consta apenas uma citação: CAPÍTULO II – DAS DISPOSIÇÕES ADMINISTRATIVAS: ARTIGO 7º – Compete ao clube que tiver o mando de campo: 10. Administrar um quadro de gandulas, os quais deverão ser treinados para os serviços das partidas, com a exigência de rápida reposição de bola e absoluta neutralidade de comportamento em relação às equipes participantes. A pergunta que mais ouvi esta semana foi: Na prática, o que acontece? Então vamos matar esta curiosidade da galera. A equipe de arbitragem chega ao campo, no mínimo, 2 horas antes da partida para a verificação de todas as medidas administrativas para o desenvolvimento do jogo. Aí estão incluídos verificação do campo de jogo, uniformes que serão utilizados, aferição das bolas, assinaturas e entrega de relações e entre tantas outras, o recebimento de uma relação com o nome e o RG de todos os gandulas que trabalharão na partida e de um “responsável” por esta equipe. Normalmente, antes do jogo, dependendo da característica do árbitro (eu particularmente acho profundamente recomendável) os gandulas se apresentam e recebem as orientações a respeito da conduta dentro da partida. Orientações são passadas como não jogar a bola contra os atletas e sim colocá-las no chão próximo ao local da cobrança, manter a mesma velocidade independente da equipe que pertencer a reposição ou o placar do jogo e deixar bem claro que qualquer conduta incorreta ele poderá ser substituído, seu nome será citado na súmula e o clube poderá responder na justiça desportiva pela sua má conduta. O controle durante o jogo fica repartido com toda equipe de arbitragem, especialmente o 4º árbitro que permanece fora do campo de jogo. O número de gandulas varia de acordo com os espaços em volta do campo. Caso ocorra alguma conduta incorreta de algum gandula, este é dispensado e citado na súmula do jogo pelo árbitro. No caso específico do jogo de domingo o árbitro fez a seguinte citação: “Aos 25 minutos do segundo tempo, fui informado pelo quarto árbitro, Rodrigo G F do Amaral, que o gandula Lucas Bento Felix, estava retendo a bola e consequentemente retardando o reinício do jogo, por este motivo o expulsei”. A partir daí acaba o trabalho dos árbitros e assume o tribunal. Analisando a súmula o procurador pode denunciar o fato e o clube/gandula vai a julgamento. A respeito de “bolas extras”, não existe nada deliberado no regulamento da competição, mas um procedimento quase padrão é o oferecimento de 9 bolas para a realização das partidas da série “A” do Brasileirão. Estas bolas são distribuídas da seguinte forma: 2 em cada linha lateral (uma em cada metade), uma atrás de cada trave, uma em jogo e duas reservas junto a mesa do delegado da partida. É bom lembrarmos a origem da palavra GANDULA: “É o jovem que busca e devolve a bola ao campo ou à quadra durante a disputa de uma partida. A palavra tem origem no nome do jogador argentino Bernardo José Gandulla, que chegou ao Rio de Janeiro em 1939 para jogar no Vasco da Gama. Rapaz educado, tinha o hábito de buscar a bola fora do campo e devolvê-la, ainda que a reposição favorecesse o adversário. A nobreza do gesto comoveu a torcida e a imprensa, que passaram a homenagear o jogador batizando de gandulas os meninos boleiros.” Fonte: O pulo do gato – Márcio Cotrim (Texto e imagem retirados do Blog do Cristiano Goes) Resumidamente é isso, caso tenha mais alguma curiosidade, escreve aí. Estando ao meu alcance terei o maior prazer de bater um papo com você!",
+          "manchete": false
+        },
+        {
+          "n": 3,
+          "titulo": "Por que gandula se chama gandula? - 05/08/2022 - O Curioso - Folha",
+          "url": "https://www1.folha.uol.com.br/colunas/o-curioso/2022/08/por-que-gandula-chama-gandula.shtml",
+          "dominio": "folha.uol.com.br",
+          "data": "",
+          "trecho": "Por que gandula se chama gandula? Versão principal sobre nome envolve o argentino Bernardo Gandulla, ponta do Vasco da Gama Mesmo sem atuar, ele ficava na beirada do campo, repondo a bola rapidamente para os companheiros e adversários. Daí, quando a Liga Carioca de Futebol resolveu oficializar a função, em 1940, o nome de Gandulla foi lembrado. E assim ela foi batizada. Gandulla era um bom jogador? Era, sim, embora sua passagem pelo Vasco não tenha sido tão incrível. Ele disputou 29 partidas (dez vitórias, oito empates e onze derrotas). [...] Gandulla foi campeão argentino duas vezes pelo Boca Juniors, clube que também treinou no final da década de 1950. Falecido em 1999, aos 83 anos, ele foi sepultado no Mausoléu do Boca Juniors, que fica dentro do Cemitério de Chacarita. O cantor mais famoso da Argentina, Carlos Gardel, está enterrado lá também. Por que você diz que essa é uma versão? ",
+          "completo": "Acesse seus artigos salvos em Minha Folha , sua área personalizada Acesse os artigos do assunto seguido na Minha Folha , sua área personalizada Assine [Ir para o conteúdo [1]]( conteudo) [Ir para o menu [2]]( menu) [Ir para o rodapé [3]]( rodape) Entrar Sair Minha Folha Minha playlist Newsletters Minha assinatura Forma de Pagamento Editar senha e conta Atendimento Clube Folha Casa Folha Sair compartilhamento Especial Assinantes podem liberar 5 acessos por dia para conteúdos da Folha Assinantes podem liberar 5 acessos por dia para conteúdos da Folha Assinantes podem liberar 5 acessos por dia para conteúdos da Folha ASSINE ou FAÇA LOGIN Salvar artigos Recurso exclusivo para assinantes assine ou faça login + Copiar link Oferta Especial: R$1,90 no 1º mês Assine a Folha Oferta Especial: R$1,90 no 1º mês Assine a Folha OFERTA ESPECIAL FOLHA Conecte-se ao jornal mais influente do Brasil Apenas R$ 1,90 no 1º mês +6 meses de R$ 9,90/mês ASSINE A FOLHA OFERTA ESPECIAL FOLHA Conecte-se ao jornal mais influente do Brasil 6x de R$ 1,90/mês ÚLTIMOS DIAS! Oferta Mês do Consumidor. ASSINE A FOLHA Últimas notícias Gostaria de receber as principais notícias do Brasil e do mundo? Assine + Minha Folha + Artigos salvos + Newsletters + Assinatura + Editar perfil + Senha e conta + Atendimento + Sair O Curioso Marcelo Duarte é escritor, jornalista e, acima de tudo, curioso Salvar artigos Recurso exclusivo para assinantes assine ou faça login O Curioso Por que gandula se chama gandula? Versão principal sobre nome envolve o argentino Bernardo Gandulla, ponta do Vasco da Gama compartilhamento Especial Assinantes podem liberar 5 acessos por dia para conteúdos da Folha Assinantes podem liberar 5 acessos por dia para conteúdos da Folha Assinantes podem liberar 5 acessos por dia para conteúdos da Folha ASSINE ou FAÇA LOGIN Salvar artigos Recurso exclusivo para assinantes assine ou faça login + Copiar link Edição Impressa Ouvir o texto ​ Em viagem de férias pelo Ceará, eu e meu filho caçula fomos acompanhar uma partida do Campeonato Brasileiro na Arena Castelão. No intervalo, ficamos falando sobre o trabalho dos gandulas (ou das gandulas), que veem os jogos de um local privilegiadíssimo. Contei então a ele a história da origem do nome do \"pegador de bolas\". Gandula passa álcool na bola do jogo de abertura da Copa América 2021 entre Brasil e Venezuela, no Estádio Mané Garrincha, em Brasília - Pedro Ladeira/Folhapress, 13.jun.2021 Sim, no mundo inteiro, nas diferentes línguas, a função é tratada como um pegador de bolas: apanha-bolas (português de Portugal), recogepelotas (espanhol), ball boy ou ball girl (inglês), ramasseur de balles (francês) e raccattapalle (italiano), só para citar alguns exemplos. Colunas e Blogs Receba no seu email uma seleção de colunas e blogs da Folha; exclusiva para assinantes. Carregando... ​ Como é que eles foram ganhar o nome de \"gandula\" no Brasil? Aqui, há uma versão envolvendo o argentino Bernardo Gandulla, ponta do time do Vasco da Gama no ano de 1939. O jogador veio do Ferro Carril Oeste, de Buenos Aires, para disputar o Campeonato Carioca. Mas ficou um mês impossibilitado de jogar por causa de problemas com sua transferência. Mesmo sem atuar, ele ficava na beirada do campo, repondo a bola rapidamente para os companheiros e adversários. Daí, quando a Liga Carioca de Futebol resolveu oficializar a função, em 1940, o nome de Gandulla foi lembrado. E assim ela foi batizada. Gandulla era um bom jogador? Era, sim, embora sua passagem pelo Vasco não tenha sido tão incrível. Ele disputou 29 partidas (dez vitórias, oito empates e onze derrotas). Gandulla foi campeão argentino duas vezes pelo Boca Juniors, clube que também treinou no final da década de 1950. Falecido em 1999, aos 83 anos, ele foi sepultado no Mausoléu do Boca Juniors, que fica dentro do Cemitério de Chacarita. O cantor mais famoso da Argentina, Carlos Gardel, está enterrado lá também. Por que você diz que essa é uma versão? Em 2011, eu entrevistei um dos netos de Bernardo Gandulla em Buenos Aires. Ele confirmou a história, que disse ter ouvido do próprio avô. O dicionário Houaiss também traz essa versão. Cães gandulas ![Cães gandulas](https://fotografia.folha.uol.com.br/galerias/nova/42229-caes-gandulas) Leia Mais Voltar Voltar Voltar Compartilhe Facebook Whatsapp Twitter Messenger Linkedin E-mail Copiar link Loading Respeitados pesquisadores brasileiros, no entanto, garantem que o termo já era utilizado desde o início da década de 30 —antes de Gandulla defender o Vasco. A palavra teria vindo de \"gandulo\", que significa garoto vadio, sem ocupação. Ela se referia aos meninos que ficavam vendo jogos de futebol em volta dos campos. Ah, sim, o jogo que fomos ver no Castelão foi Fortaleza 0 x Santos 0. Foram muitos chutes errados o tempo todo. Os gandulas tiveram trabalho naquela noite! LINK PRESENTE: Gostou deste texto? Assinante pode liberar cinco acessos gratuitos de qualquer link por dia. Basta clicar no F azul abaixo. compartilhamento Especial Assi",
+          "manchete": false
+        },
+        {
+          "n": 4,
+          "titulo": "Gandula - Dicio, Dicionário Online de Português",
+          "url": "https://www.dicio.com.br/gandula",
+          "dominio": "dicio.com.br",
+          "data": "",
+          "trecho": "gandula Significado de Gandula substantivo masculino e feminino Pessoa que, em um jogo de futebol, de tênis etc., busca e devolve aos jogadores as bolas que saem do campo durante uma partida.Etimologia (origem da palavra gandula). A palavra gandula deriva do nome próprio de Bernardo Gandulla, jogador de futebol do Vasco da Gama que buscava sempre as bolas que saíam dos campo. [...] substantivo masculino e feminino Criança que não tem ocupação; criança vadia.Etimologia (origem da palavra gandula). A palavra gandula deriva do espanhol \"gandul\". Sinônimos de Gandula Gandula é sinônimo de: gandulo Definição de Gandula Classe gramatical: substantivo de dois gêneros Flexão do verbo gandular na: 3ª pessoa do singular do presente do indicativo, 2ª pessoa do singular do imperativo afirmativo Separação silábica: gan-du-la Plural: gandulas Masculino: gandulo",
+          "completo": "![Dicio, Dicionário Online de Português Dicionário Online de Português](/ \"Dicio, Dicionário Online de Português\") Use nossas ferramentas de Inteligência Artificial IA: gandula Lexicógrafa responsável: Débora Ribeiro Significado de Gandula substantivo masculino e feminino Pessoa que, em um jogo de futebol, de tênis etc., busca e devolve aos jogadores as bolas que saem do campo durante uma partida.Etimologia (origem da palavra gandula ). A palavra gandula deriva do nome próprio de Bernardo Gandulla, jogador de futebol do Vasco da Gama que buscava sempre as bolas que saíam dos campo. substantivo masculino e feminino Criança que não tem ocupação; criança vadia.Etimologia (origem da palavra gandula ). A palavra gandula deriva do espanhol \"gandul\". Sinônimos de Gandula Gandula é sinônimo de: gandulo Definição de Gandula Classe gramatical: substantivo de dois gêneros Flexão do verbo gandular na: 3ª pessoa do singular do presente do indicativo, 2ª pessoa do singular do imperativo afirmativo Separação silábica: gan-du-la Plural: gandulas Masculino: gandulo Exemplos com a palavra gandula Para o jogador, o lance deu certo por conta da rapidez do gandula na reposição da bola. Folha de S.Paulo, 17/01/2011 Aos 20min do segundo tempo, o juiz expulsou o goleiro do time alagoano por supostamente ter tentado agredir um gandula . Folha de S.Paulo, 20/09/2011 gandula Outras informações sobre a palavra Possui 7 letras Possui as vogais: a u Possui as consoantes: d g l n A palavra escrita ao contrário: aludnag Rimas com gandula especula lula gaiola gula hierodula matula ula fula-fula tabula caçula pula rabula medula bambula picula carula fula motula tacula ampula sula micula cogula jula Anagramas de gandula luganda Débora Ribeiro Revisão por Débora Ribeiro Lexicógrafa, professora de português e examinadora internacional de português como segunda língua. Licenciada em Língua Portuguesa, pela Universidade Federal de Ouro Preto, e mestre em Português Segunda Língua, pela Universidade do Porto, Portugal. Mais Curiosidades ![Elogios com a letra G Elogios com a letra G](/elogios-com-a-letra-g/ \"Elogios com a letra G\") ![A Palavra do Ano de 2024 no Dicio é Imersão A Palavra do Ano de 2024 no Dicio é Imersão](/a-palavra-do-ano-de-2024-no-dicio-e-imersao/ \"A Palavra do Ano de 2024 no Dicio é Imersão\") ![30 palavras formais em português para se expressar com sofisticação 30 palavras formais em português para se expressar com sofisticação](/palavras-formais-e-seus-significados/ \"30 palavras formais em português para se expressar com sofisticação\") Veja também: goleiroboleirogandulogandularpartidadezesseisbancadagíriagriasbambulaaltivezaforismático gandra gandrês gandula gandular gandulo",
+          "manchete": false
+        },
+        {
+          "n": 5,
+          "titulo": "Qual a origem do termo \"gandula\" no futebol?",
+          "url": "https://www.terra.com.br/noticias/educacao/voce-sabia/qual-a-origem-do-termo-gandula-no-futebol,0028d8aec67ea310VgnCLD200000bbcceb0aRCRD.html",
+          "dominio": "terra.com.br",
+          "data": "",
+          "trecho": "Qual a origem do termo \"gandula\" no futebol? Bernardo Gandulla jamais era escalado, ficava então assistindo a treinos e jogos, e não havia uma só bola que escapasse do campo, que Gandulla não corresse para buscá-la, devolvendo educadamente para os colegas titulares. Daí a origem do nome \"gandula\" para os garotos, e agora também meninas, que repõem a bola nos estádios. Você tem perguntas sobre algo curioso ou inusitado? Então participe do Você Sabia?. Clique aqui e envie já a sua pergunta.",
+          "completo": "Qual a origem do termo \"gandula\" no futebol? O futebol é considerado por muitos um grande espetáculo, os jogadores, os técnicos e a torcida fazem parte desta festa e podem ser consideras peças chaves para sua realização. No entanto, outra figura importante é o gandula: personagem coadjuvante, mas indispensável para o andamento da partida - quem mais iria ficar correndo atrás das bolas? Mas afinal, você sabe qual a origem do nome \"gandula\" no futebol? » Qual a origem da expressão \"agora é que a porca torce o rabo\" » Quem inventou o vestido de noiva? » Veja outras curiosidades de História De acordo com o livro 'Oh dúvida cruel', o termo \"gandula\", usado para denominar o pegador de bolas em um estádio de futebol, originou-se do nome de um jogador argentino de futebol que veio para o Brasil nos anos 40 contratado pelo Vasco da Gama. Bernardo Gandulla jamais era escalado, ficava então assistindo a treinos e jogos, e não havia uma só bola que escapasse do campo, que Gandulla não corresse para buscá-la, devolvendo educadamente para os colegas titulares. Daí a origem do nome \"gandula\" para os garotos, e agora também meninas, que repõem a bola nos estádios. Você tem perguntas sobre algo curioso ou inusitado? Então participe do Você Sabia?. Clique aqui e envie já a sua pergunta.",
+          "manchete": false
+        }
+      ],
+      "n": 1
+    }
+  ],
+  "noticias_fora": [],
+  "roteiro": {
+    "gancho_fala": "A palavra gandula pode ter vindo de um argentino.",
+    "gancho_tela": "A origem da palavra *gandula*",
+    "titulo": "De onde vem a palavra gandula? | VARzeiro",
+    "descricao": "Descubra a curiosa história por trás da origem da palavra gandula no futebol brasileiro.",
+    "pergunta": "Você já conhecia essa história? 👇",
+    "hashtags": [
+      "gandula",
+      "futebol",
+      "curiosidades"
+    ],
+    "cenas": [
+      {
+        "fala": "O termo ganhou força com um atacante argentino que atuou no Brasil a partir de mil novecentos e trinta e nove e defendia o Vasco da Gama.",
+        "tela": "O atacante do *Vasco* em 1939",
+        "destaque": "1939",
+        "contexto": "Ano em que o jogador atuou pelo Vasco da Gama.",
+        "imagens": [
+          "vintage leather soccer ball",
+          "old football stadium grass"
+        ],
+        "imagem_ia": "A vintage leather soccer ball resting on old green grass of a historical football pitch.",
+        "imagem_mostra": "Bola de couro antiga no gramado de um estádio de futebol na época de 1939.",
+        "imagem_evita": "Estádio moderno, torcida com camisas atuais, escudos de clubes reais e imagens coloridas digitalmente com alta definição atual.",
+        "noticia": 1,
+        "editoria": "Brasileirão",
+        "imagem_prompt": "vintage leather soccer ball",
+        "modelo": ""
+      },
+      {
+        "fala": "Segundo a lenda popular, Bernardo Gandulla tinha o hábito de buscar com rapidez e educação as bolas que saíam do campo, devolvendo tudo para o jogo continuar.",
+        "tela": "O argentino que buscava a *bola* rápida",
+        "destaque": "muita rapidez",
+        "contexto": "Velocidade do jogador ao buscar as bolas.",
+        "imagens": [
+          "classic leather soccer ball on grass",
+          "empty stadium old wooden bench"
+        ],
+        "imagem_ia": "A classic leather soccer ball sitting on the lush green grass next to an old wooden bench.",
+        "imagem_mostra": "Uma bola de couro clássica no gramado verde ao lado de um banco de madeira antigo.",
+        "imagem_evita": "Estádio ultramoderno, placas eletrônicas de publicidade, torcedores com celulares e uniformes atuais.",
+        "noticia": 1,
+        "editoria": "Brasileirão",
+        "imagem_prompt": "classic leather soccer ball on grass",
+        "modelo": ""
+      },
+      {
+        "fala": "O atacante disputou vinte e nove partidas e marcou dez gols pelo clube carioca, criando uma forte ligação com o seu apelido.",
+        "tela": "As 29 partidas pelo *Vasco*",
+        "destaque": "29",
+        "contexto": "Número de partidas disputadas pelo jogador no clube.",
+        "imagens": [
+          "empty old stadium stands",
+          "vintage soccer ball on turf"
+        ],
+        "imagem_ia": "Empty old concrete stadium stands with a vintage soccer ball resting on the turf below.",
+        "imagem_mostra": "Arquibancada de cimento antiga e vazia com uma bola de futebol clássica no gramado inferior.",
+        "imagem_evita": "Torcedores com camisas atuais, estádios cobertos modernos e telões de LED gigantes.",
+        "noticia": 1,
+        "editoria": "Brasileirão",
+        "imagem_prompt": "empty old stadium stands",
+        "modelo": ""
+      },
+      {
+        "fala": "Porém, pesquisadores apontam que a palavra pode derivar de gandulo, termo que já existia antes do atleta. Curtiu a história? Segue o VARzeiro.",
+        "tela": "A origem que divide *pesquisadores* do tema",
+        "destaque": "pesquisadores",
+        "contexto": "Quem estuda a origem divergente do termo.",
+        "imagens": [
+          "old football whistle on grass",
+          "vintage leather soccer ball"
+        ],
+        "imagem_ia": "An old metallic football whistle resting on the green grass next to a vintage leather soccer ball.",
+        "imagem_mostra": "Apito de metal antigo sobre o gramado verde ao lado de uma bola de futebol de couro.",
+        "imagem_evita": "Árbitros modernos usando fones de ouvido, apitos plásticos coloridos atuais e gramado sintético.",
+        "noticia": 1,
+        "editoria": "Brasileirão",
+        "imagem_prompt": "old football whistle on grass",
+        "modelo": ""
+      }
+    ],
+    "cartao_avisos": [],
+    "fechamento_fala": "Curtiu a história? Segue o VARzeiro.",
+    "fechamento_tela": "Segue o *VARzeiro*",
+    "serie": "Curiosidade da bola",
+    "formato": "atemporal"
+  },
+  "duracao_estimada": 47,
+  "alertas": [],
+  "historico": [
+    {
+      "ts": "2026-12-30T22:57:53.357Z",
+      "acao": "criada para o estoque de reserva"
+    },
+    {
+      "ts": "2026-12-30T23:01:54.526Z",
+      "acao": "ajuste: O revisor do canal achou estes problemas. Corrija TODOS, mudando só o texto (os fatos e as fontes não mudam):\n- cena 1: "
+    },
+    {
+      "ts": "2026-12-30T23:02:49.696Z",
+      "acao": "ajuste: O revisor do canal achou estes problemas. Corrija TODOS, mudando só o texto (os fatos e as fontes não mudam):\n- cena 3: "
+    },
+    {
+      "ts": "2026-12-30T23:03:02.283Z",
+      "acao": "revisor: aprovar depois de 2 correção(ões)"
+    },
+    {
+      "ts": "2026-12-30T22:57:53.357Z",
+      "acao": "aprovada"
+    },
+    {
+      "ts": "2026-12-30T23:03:02.286Z",
+      "acao": "aprovada pelo agente revisor"
+    }
+  ],
+  "revisor": {
+    "modo": "sozinho",
+    "problemas": [
+      "revisor: CENA 2 (notícia 1): repete a informação sobre buscar bolas rapidamente que já foi introduzida na abertura e na cena 1, conforme regra de Curiosidade da bola."
+    ],
+    "decisao": "aprovar",
+    "motivos": [],
+    "avisos": [
+      "ficou assim (forma, não conteúdo): revisor: CENA 2 (notícia 1): repete a informação sobre buscar bolas rapidamente que já foi introduzida na abertura e na cena 1, conforme regra de Curiosidade da bola."
+    ],
+    "tentativas": 2,
+    "passos": [
+      "ajustar (3 problemas)",
+      "ajustar (3 problemas)",
+      "aprovar"
+    ],
+    "em": "2026-12-30T23:03:02.283Z"
+  },
+  "versao": 3,
+  "redator": {
+    "corrigiu": [],
+    "recusou": [],
+    "barrou": [],
+    "avisos": [],
+    "em": "2026-12-30T23:03:02.283Z",
+    "vez": 1
+  },
+  "aprovada_em": "2026-12-30T22:57:53.357Z",
+  "producao_pedida": "2026-12-30T22:57:53.357Z"
+}
