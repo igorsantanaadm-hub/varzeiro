@@ -1,7 +1,7 @@
 {
   "id": "V261230-2",
   "criada_em": "2026-12-30T19:43:23.582Z",
-  "status": "aprovada",
+  "status": "com_video",
   "categoria": "tatica",
   "edicao": {
     "nome": "tatica",
@@ -699,7 +699,7 @@
     "fechamento_tela": "A Flamengo 2019 · B Milan 89 · C Santos 62",
     "titulo": "Como jogava o Brasil 82",
     "descricao": "Análise tática da movimentação ofensiva da seleção brasileira de 82. Veja como os laterais e meias ocupavam os espaços no ataque.",
-    "pergunta": "Qual você quer ver agora? A) Flamengo 2019  B) Milan 89  C) Santos 62",
+    "pergunta": "Qual você quer ver agora? A) Flamengo 2019 B) Milan 89 C) Santos 62",
     "hashtags": [
       "futebol",
       "tatica",
@@ -723,6 +723,10 @@
     {
       "ts": "2026-12-30T19:46:16.177Z",
       "acao": "aprovada pelo agente revisor"
+    },
+    {
+      "ts": "2026-12-30T19:48:10.150Z",
+      "acao": "vídeo produzido"
     }
   ],
   "revisor": {
@@ -732,8 +736,30 @@
   },
   "telegram_msg": 346,
   "mensagens": [
-    346
+    346,
+    348
   ],
   "aprovada_em": "2026-12-30T19:46:16.176Z",
-  "producao_pedida": "2026-12-30T19:46:16.176Z"
+  "producao_pedida": "2026-12-30T19:46:16.176Z",
+  "video": {
+    "produzido_em": "2026-12-30T19:48:10.150Z",
+    "duracao": 29.466667,
+    "tamanho_mb": 3.5,
+    "file_id": "BAACAgEAAxkDAAIBXGs1X_lcGKXkDHwex7iq2HUpC2fcAAILDQACh7-xRaoyUl2S0fhOPQQ",
+    "telegram_msg": 348,
+    "prompts": [],
+    "minutos_producao": 0.7,
+    "voz": "Gemini (Puck)",
+    "trilha": {
+      "titulo": "trilha própria"
+    },
+    "problemas": [],
+    "avisos_fabrica": [],
+    "consertos_fabrica": [
+      "volume em -15,1 LUFS (o certo é -14)"
+    ],
+    "versao": 1,
+    "imagens": [],
+    "creditos": []
+  }
 }
