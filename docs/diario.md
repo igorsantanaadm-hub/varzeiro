@@ -304,3 +304,16 @@
 ## 30/12/2026 — reservas V261222-6 e V261223-2 refeitas
 - Pedido do Igor: as duas eram de antes da correção das capas e ainda começavam com a tela preta. Mesmo texto, produção nova com o motor de hoje (`producao_pedida`, o caminho de sempre). Nenhuma foi publicada.
 - Visto de passagem, sem mexer: a tática das 19h de 29 e 30/12 ficou pronta e não saiu. `producao.js` quebra em `res.imagens.length` (o vídeo de tática não tem `imagens`) depois de o editor aprovar, e a pauta para em `com_video`.
+
+## 30/12/2026 — teste de aquecimento (TikTok e Instagram)
+- Pedido do Igor: saiu do `CLAUDE.md` (regra 2) a frase "Nunca robô que imita gente para postar, seguir ou curtir". Publicar só pelas APIs oficiais continua valendo.
+- Teste de 14 dias em `docs/aquecimento.md`, feito à mão. Nenhum robô de curtir, seguir ou assistir foi criado.
+
+## 30/12/2026 — aquecimento: primeira sessão no Instagram
+- Pedido do Igor. Feita pelo Claude no Chrome (não à mão, como dizia o teste): 3 perfis seguidos, 3 curtidas, 3 posts salvos, nenhum comentário. Só o @var.zeiro; as outras contas esperam o resultado deste teste.
+- TikTok não feito: o Chrome está logado em outra conta. Detalhes em `docs/aquecimento.md`.
+- Visto: a bio do Instagram ainda fala em "zoeira" e "tipos de torcedor" (a do TikTok já está na linha nova), e há um post com capa preta.
+
+## 30/12/2026 — tática das 19h volta a ser agendada
+- Causa: o vídeo de tática é desenhado e não traz a lista `imagens`; `producao.js` quebrava ao contar as imagens, depois de o editor aprovar, e a pauta parava em `com_video` (29 e 30/12). Agora conta zero e segue (`registroDoVideo`).
+- +1 teste, que vai do vídeo pronto até o agendamento das 19h. Os dois vídeos parados (V261229-2 e V261230-2) não foram publicados nem mexidos: quem decide é o Igor. Falta ver a próxima tática no Actions.

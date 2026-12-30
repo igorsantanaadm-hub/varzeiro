@@ -28,7 +28,7 @@ Igor: pouca experiência com programação, constrói com IA. Portanto:
 ## Regras que não se quebram
 1. **Custo zero.** Nada que exija cartão de crédito. Cotas em `docs/custos.md` (várias são somadas com os outros robôs).
 2. **Sem risco para as contas e grátis** (revisto em 28/11/2026). Publicar só pelas APIs oficiais (Meta, Buffer). Ler dado público
-   (RSS, Google News, página de matéria) pode, mesmo sem API. Nunca robô que imita gente para postar, seguir ou curtir.
+   (RSS, Google News, página de matéria) pode, mesmo sem API.
 3. **IA da operação: qualquer uma, desde que grátis** (revisto em 28/11/2026). Hoje: Gemini (texto e voz), Cloudflare (imagem)
    e **Groq de reserva** (01/12/2026): se o Gemini falhar de vez, a mesma pergunta vai para o Groq (`servicos.js → groq`).
 4. **Segredos só no GitHub Secrets.** Nunca em arquivo, log ou commit. Nunca imprima variáveis de ambiente.

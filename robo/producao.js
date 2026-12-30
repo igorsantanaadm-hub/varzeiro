@@ -418,6 +418,15 @@ function escolherPauta() {
   return fila[0];
 }
 
+// Linha do vídeo pronto em dados/videos.jsonl. Puro, testável.
+// 30/12/2026: a tática é desenhada e não traz lista de imagens; o ".length" quebrava aqui, depois de o editor aprovar, e o vídeo não era agendado.
+function registroDoVideo(pauta, res, minutos, agora = new Date()) {
+  const k = pauta.roteiro || {};
+  return { video_id: pauta.id, data: agora.toISOString(), status: 'aguardando_aprovacao', categoria: pauta.categoria,
+    duracao: res.checagem.duracao, gancho: k.gancho_fala, titulo: k.titulo, cenas: (k.cenas || []).length,
+    imagens: (res.imagens || []).length, minutos_producao: Number(minutos), trilha: res.trilha ? res.trilha.arquivo || null : null };
+}
+
 async function principal() {
   // Modo "só olhar a fila": o workflow usa para não instalar FFmpeg/Python à toa quando não há nada a fazer.
   if (process.argv.includes('--tem-fila')) {
@@ -506,12 +515,7 @@ async function principal() {
     if (msg.message_id) (pauta.mensagens = pauta.mensagens || []).push(msg.message_id);
     (pauta.historico = pauta.historico || []).push({ ts: new Date().toISOString(), acao: 'vídeo produzido' });
     c.salvarJson(path.join(c.ARQ.pautas, pauta.id + '.json'), pauta);
-    c.acrescentarJsonl(c.ARQ.videos, {
-      video_id: pauta.id, data: new Date().toISOString(), status: 'aguardando_aprovacao', categoria: pauta.categoria,
-      duracao: res.checagem.duracao, gancho: pauta.roteiro.gancho_fala, titulo: pauta.roteiro.titulo,
-      cenas: (pauta.roteiro.cenas || []).length, imagens: res.imagens.length, minutos_producao: Number(minutos),
-      trilha: res.trilha ? res.trilha.arquivo : null,
-    });
+    c.acrescentarJsonl(c.ARQ.videos, registroDoVideo(pauta, res, minutos));
     // conta ao workflow onde está o arquivo, para ele guardar como artefato
     if (process.env.GITHUB_ENV) fs.appendFileSync(process.env.GITHUB_ENV, 'VIDEO_ID=' + pauta.id + '\nVIDEO_MP4=' + res.mp4 + '\nVIDEO_DIAS=' + (pauta.reserva ? 50 : 7) + '\n');
     // aprovado pelo revisor: o mesmo caminho do ✅ Aprovar vídeo; o agendamento fica com os cliques (lá estão as chaves da Meta e do Buffer)
@@ -544,7 +548,7 @@ async function principal() {
   }
 }
 
-module.exports = { planoDeFotos, SEGUNDOS_POR_FOTO, gruposDeBlocos, narrarEmPartes, montarFrases, montarBlocos, montarSegmentos, calcularZoom, produzir, precisaVideo, filaDeProducao, BOTOES_VIDEO,
+module.exports = { registroDoVideo, planoDeFotos, SEGUNDOS_POR_FOTO, gruposDeBlocos, narrarEmPartes, montarFrases, montarBlocos, montarSegmentos, calcularZoom, produzir, precisaVideo, filaDeProducao, BOTOES_VIDEO,
   ordemImagens, contextoDaCena, imagemDaCena, creditosDasImagens, imagensReclamadas, ORDEM_PADRAO };
 
 // roda só depois de exportar: assim um módulo que pede este de volta (require circular) já acha as funções

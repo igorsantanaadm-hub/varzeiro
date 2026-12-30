@@ -2522,6 +2522,18 @@ function testeMelhorias() {
   n++; console.log('✅ melhorias: defeito que sobra refaz uma vez, e a IA recebe o que rendeu no canal');
 }
 
+t('tática: vídeo sem lista de imagens é registrado, aprovado e agendado (o erro de 29 e 30/12 travava aqui)', () => {
+  const p = { id: 'V261230-2', categoria: 'tatica', status: 'com_video', criada_em: '2026-12-30T19:43:00Z', vence_em: '2026-12-31T05:43:00Z', video: { file_id: 'x', duracao: 29 }, noticias: [], fontes: [],
+    edicao: { nome: 'tatica', tipo: 'tatica', publicar_em: '2026-12-30T22:00:00.000Z' }, roteiro: { titulo: 'Como jogava', gancho_fala: 'g', cenas: [1, 2] } };
+  const res = { checagem: { duracao: 29.4 }, trilha: { titulo: 'trilha própria' }, imagensPorCena: [] };   // o que o tatica.js devolve
+  const reg = pr.registroDoVideo(p, res, '0.7');
+  assert.strictEqual(reg.imagens, 0); assert.strictEqual(reg.trilha, null); assert.strictEqual(reg.cenas, 2);
+  assert.strictEqual(pr.registroDoVideo(p, { ...res, imagens: ['a', 'b'] }, '1').imagens, 2, 'giro continua contando');
+  const quando = '2026-12-30T19:48:10.000Z';
+  assert.ok(k.aplicarAcao(p, 'va', '16h48', quando).salvar); assert.strictEqual(p.status, 'video_aprovado');
+  p.revisor_agendar = quando;
+  assert.ok(JSON.stringify(k.planoDoRevisor(p, cfgReal, [p], new Date(quando))).includes('2026-12-30T22:00:00.000Z'), 'agenda para as 19h');
+});
 // 27/12/2026: pilotos de tática (pasta confronto/)
 t('confronto: 11 de cada lado sem ninguém tapado, destaques existem, falas nos dois idiomas sem placar e votação no fim', () => {
   const { VIDEOS } = require('../confronto/duelo'), T = require('../confronto/times.json');
