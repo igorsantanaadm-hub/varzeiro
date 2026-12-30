@@ -300,3 +300,7 @@
 - A hora de cada palavra era calculada pelo tamanho dela (erro típico de 0,2 s, até 1 s). Agora o faster-whisper (grátis, no próprio servidor) escuta cada trecho: `robo/palavras.js` + `ferramentas/palavras.py`. O texto na tela segue sendo o do roteiro.
 - Falhou o faster-whisper: usa as pausas do áudio (`sincronia.js`), e o vídeo sai igual. +2 testes. Falta ver o primeiro vídeo no Actions.
 - O vídeo longo em tela cheia (`robo/longo`, desligado) continua com as pausas.
+
+## 30/12/2026 — reservas V261222-6 e V261223-2 refeitas
+- Pedido do Igor: as duas eram de antes da correção das capas e ainda começavam com a tela preta. Mesmo texto, produção nova com o motor de hoje (`producao_pedida`, o caminho de sempre). Nenhuma foi publicada.
+- Visto de passagem, sem mexer: a tática das 19h de 29 e 30/12 ficou pronta e não saiu. `producao.js` quebra em `res.imagens.length` (o vídeo de tática não tem `imagens`) depois de o editor aprovar, e a pauta para em `com_video`.

@@ -1,7 +1,7 @@
 {
   "id": "V261223-2",
   "criada_em": "2026-12-23T22:13:06.265Z",
-  "status": "video_aprovado",
+  "status": "com_video",
   "categoria": "atemporal",
   "reserva": true,
   "edicao": {
@@ -952,6 +952,10 @@
     {
       "ts": "2026-12-23T22:22:47.217Z",
       "acao": "vídeo aprovado pelo agente revisor"
+    },
+    {
+      "ts": "2026-12-30T20:41:08.550Z",
+      "acao": "refazer vídeo a pedido do Igor (vídeo antigo começava com a tela preta)"
     }
   ],
   "revisor": {
@@ -978,7 +982,7 @@
   },
   "versao": 3,
   "aprovada_em": "2026-12-23T22:13:06.265Z",
-  "producao_pedida": "2026-12-23T22:13:06.265Z",
+  "producao_pedida": "2026-12-30T20:41:08.550Z",
   "video": {
     "produzido_em": "2026-12-23T22:22:47.209Z",
     "duracao": 41.583333,
@@ -1071,6 +1075,5 @@
   },
   "mensagens": [
     244
-  ],
-  "revisor_agendar": "2026-12-23T22:22:47.217Z"
+  ]
 }
