@@ -1,7 +1,7 @@
 {
   "id": "V261230-3",
   "criada_em": "2026-12-30T22:57:53.357Z",
-  "status": "aprovada",
+  "status": "video_aprovado",
   "categoria": "atemporal",
   "reserva": true,
   "edicao": {
@@ -759,6 +759,18 @@
     {
       "ts": "2026-12-30T23:12:39.416Z",
       "acao": "revisor: refazer vídeo (no vídeo: No segundo 23, a tela mostra o número 26 enquanto a fala diz 29 partidas.)"
+    },
+    {
+      "ts": "2026-12-30T23:18:21.336Z",
+      "acao": "vídeo produzido"
+    },
+    {
+      "ts": "2026-12-30T23:18:21.340Z",
+      "acao": "vídeo aprovado"
+    },
+    {
+      "ts": "2026-12-30T23:18:21.342Z",
+      "acao": "vídeo aprovado pelo agente revisor"
     }
   ],
   "revisor": {
@@ -790,7 +802,7 @@
   },
   "aprovada_em": "2026-12-30T22:57:53.357Z",
   "producao_pedida": "2026-12-30T23:12:39.416Z",
-  "estilo": "palco",
+  "estilo": "natural",
   "revisor_video": {
     "refeitos": 1,
     "motivos": [
@@ -804,6 +816,45 @@
     ],
     "sem_imagem": []
   },
-  "imagens_refazer": [],
-  "imagens_recusadas": []
+  "imagens_recusadas": [],
+  "video": {
+    "produzido_em": "2026-12-30T23:18:21.336Z",
+    "duracao": 41.041667,
+    "tamanho_mb": 6.3,
+    "file_id": "BAACAgEAAxkDAAIBYWs1kTyA5nlNTwdv5BtLKy0DY6QZAALYDQACh7-xRbRc6WNtRcWNPQQ",
+    "telegram_msg": 353,
+    "prompts": [
+      "vintage leather soccer ball",
+      "classic leather soccer ball on grass",
+      "soccer player counting on abacus numbers",
+      "old football whistle on grass"
+    ],
+    "minutos_producao": 4.5,
+    "voz": "Gemini (Puck)",
+    "trilha": {
+      "arquivo": "propria-documentario.mp3",
+      "id": "propria-documentario",
+      "titulo": "Documentário — piano de feltro e cordas, sem bateria forte (80 bpm)",
+      "autor": "Robô Jararaca (ferramentas/compor.py)",
+      "licenca": "própria",
+      "fonte": "composta por código, sem amostras de terceiros; copiada do Jararaca (mesmo dono)",
+      "adicionada_em": "2026-11-24T00:00:00.000Z"
+    },
+    "problemas": [],
+    "avisos_fabrica": [],
+    "consertos_fabrica": [],
+    "versao": 1,
+    "imagens": [
+      [],
+      [],
+      [],
+      []
+    ],
+    "creditos": [],
+    "aprovado_em": "2026-12-30T23:18:21.340Z"
+  },
+  "mensagens": [
+    353
+  ],
+  "revisor_agendar": "2026-12-30T23:18:21.342Z"
 }
