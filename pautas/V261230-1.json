@@ -1,0 +1,786 @@
+{
+  "id": "V261230-1",
+  "criada_em": "2026-12-30T13:37:26.835Z",
+  "status": "aprovada",
+  "categoria": "giro",
+  "edicao": {
+    "nome": "dia",
+    "tipo": "giro",
+    "texto": "12:30",
+    "publicar_em": "2026-12-30T15:30:00.000Z"
+  },
+  "vence_em": "2026-12-30T23:37:26.835Z",
+  "tema": "Seleção Brasileira abre calendário de 2027 com amistosos em março · Corinthians anuncia acordo de patrocínio com empresa de consórcio · Lukaku fica próximo de clube espanhol que luta contra o rebaixamento · Neymar se manifesta sobre desaparecimento de goleiro do Santos",
+  "noticias": [
+    {
+      "manchete": "Seleção Brasileira abre calendário de 2027 com amistosos contra Polônia e Suécia em março",
+      "veiculo": "Hoje Cidades",
+      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPTUE2c2NTTVFBNzAybUVLVk1pbWJRSm9xRnVJMkZZVzhjZy14Yk52T3JYSm9nYnVlbUh6N2hGZ2hvOG5sT1p5M0hVZ3ZpczB6YjVGOEZ5d0s2YjRaV2JKNmpzUW51TDR3ZjQ0Q1pvYllTSnh6ZXJfTHlrNjI2LVJyQlUzQWVKZVZpS3c?oc=5",
+      "assunto": "Seleção Brasileira abre calendário de 2027 com amistosos em março",
+      "editoria": "seleção",
+      "nota": 8,
+      "violencia": false,
+      "checagem": {
+        "afirmacoes": [
+          {
+            "texto": "A Seleção Brasileira abrirá o calendário de 2027 com amistosos contra Polônia e Suécia em março.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2,
+              3,
+              4,
+              5
+            ],
+            "independentes": 4,
+            "oficial": false,
+            "veiculos": [
+              "clicrbs.com.br",
+              "agazeta.com.br",
+              "lance.com.br",
+              "portalcurucambaonline.com.br"
+            ],
+            "reconhecidos": 2
+          },
+          {
+            "texto": "O primeiro amistoso será contra a Polônia no dia 26 de março de 2027, às 16h45 (de Brasília), na Inglaterra.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2,
+              3,
+              4,
+              5
+            ],
+            "independentes": 4,
+            "oficial": false,
+            "veiculos": [
+              "clicrbs.com.br",
+              "agazeta.com.br",
+              "lance.com.br",
+              "portalcurucambaonline.com.br"
+            ],
+            "reconhecidos": 2
+          },
+          {
+            "texto": "O segundo amistoso será contra a Suécia no dia 30 de março de 2027, às 15h45 (de Brasília), em território sueco.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2,
+              3,
+              4,
+              5
+            ],
+            "independentes": 4,
+            "oficial": false,
+            "veiculos": [
+              "clicrbs.com.br",
+              "agazeta.com.br",
+              "lance.com.br",
+              "portalcurucambaonline.com.br"
+            ],
+            "reconhecidos": 2
+          }
+        ],
+        "fato_central": "A Seleção Brasileira abrirá o calendário de 2027 com dois amistosos na Europa contra Polônia e Suécia em março, conforme anunciado pela CBF.",
+        "ressalvas": "",
+        "lados": "",
+        "data_do_fato": "29/12/2026",
+        "veredito": "PASSA",
+        "motivo": "A notícia é recente, oficializada pela CBF e amplamente confirmada por múltiplas fontes confiáveis.",
+        "ajustes": []
+      },
+      "fontes": [
+        {
+          "n": 1,
+          "titulo": "Seleção brasileira abre 2027 com amistosos contra Polônia e Suécia: 'Adversários importantes' | GZH",
+          "url": "https://gauchazh.clicrbs.com.br/esportes/noticia/2026/12/selecao-brasileira-abre-2027-com-amistosos-contra-polonia-e-suecia-adversarios-importantes-cmy8x7j7m00lj015r46bi3x1w.html",
+          "dominio": "gauchazh.clicrbs.com.br",
+          "data": "Tue, 29 Dec 2026 16:28:38 GMT",
+          "trecho": "A cobrança por adversários mais fortes na seleção brasileira vai ser atendida já na abertura de amistosos em 2027. A Confederação Brasileira de Futebol (CBF) anunciou neste terça-feira que os adversários da Data Fifa de março serão europeus: Polônia e Suécia. [...] \"A seleção brasileira já tem seus primeiros compromissos de 2027. A equipe enfrentará Polônia e Suécia em dois amistosos na Europa, dando início à programação de jogos do ano. O primeiro duelo será contra os poloneses, no dia 26 de março, uma sexta-feira, às 16h45 (de Brasília), na Inglaterra. Na sequência, o Brasil encara a Suécia, no dia 30 de março, uma terça-feira, às 15h45 (de Brasília), em território sueco\", revelou a CBF. [...] De acordo com a CBF, a escolha de adversários europeus faz parte do planejamento do Departamento de Seleções Masculinas da CBF, \"que busca proporcionar diferentes experiências à equipe, fortalece",
+          "completo": "A cobrança por adversários mais fortes na seleção brasileira vai ser atendida já na abertura de amistosos em 2027. A Confederação Brasileira de Futebol (CBF) anunciou neste terça-feira que os adversários da Data Fifa de março serão europeus: Polônia e Suécia. Depois de duelos sem graça com as frágeis Cingapura, Índia e Austrália, duas vezes, a entidade foi bastante questionado sobre qual serventia tinha as observações. Ciente de que precisa enfrentar os mais fortes, Ancelotti vai à Europa encarar os rivais do continente. \"A seleção brasileira já tem seus primeiros compromissos de 2027. A equipe enfrentará Polônia e Suécia em dois amistosos na Europa, dando início à programação de jogos do ano. O primeiro duelo será contra os poloneses, no dia 26 de março, uma sexta-feira, às 16h45 (de Brasília), na Inglaterra. Na sequência, o Brasil encara a Suécia, no dia 30 de março, uma terça-feira, às 15h45 (de Brasília), em território sueco\", revelou a CBF. De acordo com a CBF, a escolha de adversários europeus faz parte do planejamento do Departamento de Seleções Masculinas da CBF, \"que busca proporcionar diferentes experiências à equipe, fortalecer o processo de preparação e contribuir para a afirmação da Seleção Brasileira visando às próximas competições.\" Ancelotti aprovou a escolha dos oponentes. \"Nosso planejamento era enfrentar seleções europeias nesta janela, e estamos cumprindo esse objetivo. Queremos manter a filosofia de jogar contra equipes de diferentes escolas do futebol, conhecer outras características e continuar evoluindo como equipe. Polônia e Suécia serão dois adversários importantes nesse processo\", comemorou Ancelotti. A satisfação pela escolha também atingiu os treinadores das seleções oponentes nesta Data Fifa, já que poloneses e suecos são admiradores confessos Dio futebol verde e amarelo. \"É muito inspirador enfrentar o Brasil, uma nação do futebol com uma história rica e muitos jogadores talentosos. Para nós, é uma oportunidade fantástica de testar nossas forças contra um adversário de alto nível já nesta primavera, avaliar em que estágio estamos e continuar evoluindo como equipe antes das eliminatórias para a Eurocopa\", disse Graham Potter, treinador da Suécia. \"Estou muito feliz por termos conseguido organizar uma partida tão especial! Enfrentar o Brasil é algo verdadeiramente extraordinário. Vamos jogar contra uma das seleções mais vitoriosas do mundo, uma equipe com uma história maravilhosa e uma qualidade técnica impressionante. Para nós, será um excelente teste, mas também uma grande celebração do futebol. Já estamos ansiosos por esse momento\", completou Jan Urban, o comandante polonês.",
+          "manchete": false
+        },
+        {
+          "n": 2,
+          "titulo": "Seleção Brasileira abre temporada de 2027 com amistosos contra Polônia e Suécia",
+          "url": "https://www.agazeta.com.br/futebol/selecao-brasileira-abre-temporada-de-2027-com-amistosos-contra-polonia-e-suecia-1226",
+          "dominio": "agazeta.com.br",
+          "data": "Tue, 29 Dec 2026 16:20:40 GMT",
+          "trecho": "Vini JR, atacante da seleção brasileira A Seleção Brasileira já tem os primeiros compromissos definidos para 2027. A equipe comandada por Carlo Ancelotti vai enfrentar Polônia e Suécia em dois amistosos na Europa, durante a Data Fifa de março. O primeiro duelo será contra os poloneses, no dia 26, às 16h45 (de Brasília), na Inglaterra. [...] Quatro dias depois, em 30 de março, o Brasil encara a Suécia, às 15h45 (de Brasília), em território sueco. Os confrontos fazem parte do planejamento da comissão técnica para ampliar o contato da equipe com diferentes escolas do futebol europeu. Ancelotti destacou a importância de enfrentar adversários com características distintas para dar sequência ao trabalho à frente da Seleção. [...] Os técnicos das seleções adversárias também demonstraram entusiasmo com os amistosos. Graham Potter, comandante da Suécia, destacou a oportunidade de medir forças con",
+          "completo": "Vini JR, atacante da seleção brasileira A Seleção Brasileira já tem os primeiros compromissos definidos para 2027. A equipe comandada por Carlo Ancelotti vai enfrentar Polônia e Suécia em dois amistosos na Europa, durante a Data Fifa de março. O primeiro duelo será contra os poloneses, no dia 26, às 16h45 (de Brasília), na Inglaterra. Quatro dias depois, em 30 de março, o Brasil encara a Suécia, às 15h45 (de Brasília), em território sueco. Os confrontos fazem parte do planejamento da comissão técnica para ampliar o contato da equipe com diferentes escolas do futebol europeu. Ancelotti destacou a importância de enfrentar adversários com características distintas para dar sequência ao trabalho à frente da Seleção. “Nosso planejamento era enfrentar seleções europeias nesta janela, e estamos cumprindo esse objetivo. Queremos manter a filosofia de jogar contra equipes de diferentes escolas do futebol, conhecer outras características e continuar evoluindo como equipe. Polônia e Suécia serão dois adversários importantes nesse processo”, afirmou o treinador. Os técnicos das seleções adversárias também demonstraram entusiasmo com os amistosos. Graham Potter, comandante da Suécia, destacou a oportunidade de medir forças contra o Brasil e avaliar o estágio de desenvolvimento de sua equipe antes das eliminatórias para a Eurocopa. Já Jan Urban, treinador da Polônia, classificou o confronto como especial e ressaltou a tradição da Seleção Brasileira no futebol mundial.",
+          "manchete": false
+        },
+        {
+          "n": 3,
+          "titulo": "Seleção abre calendário de 2027 com dois amistosos contra europeus",
+          "url": "https://www.lance.com.br/selecao-brasileira/selecao-abre-calendario-de-2027-com-dois-amistosos-contra-europeus.html",
+          "dominio": "lance.com.br",
+          "data": "Tue, 29 Dec 2026 16:34:13 GMT",
+          "trecho": "Seleção abre calendário de 2027 com dois amistosos contra europeus A Amarelinha enfrenta a Polônia em 26 de março e a Suécia no dia 30, em amistosos válidos na Data Fifa de março Favorite o Lance! no Google Carlo Ancelotti em coletiva de imprensa com a Seleção em Singapura A Seleção Brasileira terá Polônia e Suécia como primeiros adversários em 2027. Os confrontos serão disputados na Europa, em março, e fazem parte da abertura do calendário da equipe na próxima temporada. [...] Diferentemente das últimas datas Fifa, quando enfrentou seleções da Oceania e da Ásia após a disputa da Copa do Mundo, o Brasil terá adversários europeus nos primeiros compromissos de 2027. A escolha faz parte de um planejamento da comissão técnica de Carlo Ancelotti em conjunto com a diretoria da CBF, com o objetivo de elevar o nível de exigência dos amistosos. [...] \\- Nosso planejamento era enfrentar seleções e",
+          "completo": "Seleção abre calendário de 2027 com dois amistosos contra europeus A Amarelinha enfrenta a Polônia em 26 de março e a Suécia no dia 30, em amistosos válidos na Data Fifa de março Favorite o Lance! no Google Carlo Ancelotti em coletiva de imprensa com a Seleção em Singapura A Seleção Brasileira terá Polônia e Suécia como primeiros adversários em 2027. Os confrontos serão disputados na Europa, em março, e fazem parte da abertura do calendário da equipe na próxima temporada. O compromisso inicial será diante dos poloneses, em 26 de março, às 16h45 (de Brasília), em solo inglês. Quatro dias depois, em 30 de março, o Brasil enfrentará os suecos, às 15h45 (de Brasília), em território sueco. Diferentemente das últimas datas Fifa, quando enfrentou seleções da Oceania e da Ásia após a disputa da Copa do Mundo, o Brasil terá adversários europeus nos primeiros compromissos de 2027. A escolha faz parte de um planejamento da comissão técnica de Carlo Ancelotti em conjunto com a diretoria da CBF, com o objetivo de elevar o nível de exigência dos amistosos. \\- Nosso planejamento era enfrentar seleções europeias nesta janela, e estamos cumprindo esse objetivo. Queremos manter a filosofia de jogar contra equipes de diferentes escolas do futebol, conhecer outras características e continuar evoluindo como equipe. Polônia e Suécia serão dois adversários importantes nesse processo - destacou Carlo Ancelotti, técnico da Seleção Brasileira. Adversários elogiam a Seleção Tanto Graham Potter, técnico da Suécia, quanto Juan Orban, treinador da Polônia, comentaram os próximos confrontos de suas respectivas seleções com o Brasil. Ambos classificaram como um privilégio enfrentar a equipe brasileira e demonstraram entusiasmo com o desafio, que também servirá para avaliar o atual estágio de suas equipes. \\- É muito inspirador enfrentar o Brasil, uma nação do futebol com uma história rica e muitos jogadores talentosos. Para nós, é uma oportunidade fantástica de testar nossas forças contra um adversário de alto nível já nesta primavera, avaliar em que estágio estamos e continuar evoluindo como equipe antes das eliminatórias para a Eurocopa - apontou Graham Potter, técnico da Suécia. \\- Estou muito feliz por termos conseguido organizar uma partida tão especial! Enfrentar o Brasil é algo verdadeiramente extraordinário. Vamos jogar contra uma das seleções mais vitoriosas do mundo, uma equipe com uma história maravilhosa e uma qualidade técnica impressionante. Para nós, será um excelente teste, mas também uma grande celebração do futebol. Já estamos ansiosos por esse momento - disse Jan Urban. Mais LANCE! Da terceira maior venda à Seleção: a ascensão de Allan no Palmeiras Meia-atacante foi negociado ao City por 40 milhões de euros e deixou o Alviverde com dois títulos e nove gols marcados Allan, então jogador do Palmeiras, encara marcação do Internacional em jogo do Brasileirão Athletico-PR anuncia lateral ex-Palmeiras e Seleção Brasileira de base para 2027 Defensor estava no Vitória e assinou contrato de dois anos com o Furacão Camisa rubro-negra do Athletico Paranaense, com listras diagonais, pendurada em um armário. Lula crava Neymar como último craque nacional e manda recado a Vini Jr Presidente critica escolinhas, lembra Botafogo e Santos e lamenta nível atual Lula Copa do Mundo de 2026: Brasil fracassa e agora encara a maior fila da história Seleção cai nas oitavas-de-final e vai a 28 anos sem um título Mundial Bruno Guimarães lamenta pênalti perdido em Brasil x Noruega pelas oitavas de final da Copa do Mundo A Copa é Delas encerra temporada com novidades do Vasco e expectativa pela Copa do Mundo de 2027 Último episódio de 2026 destaca movimentações do futebol feminino, marca histórica na venda de ingressos para o Mundial e bastidores em São Januário Quatro pessoas posam; duas vestem camisas do Flamengo e do Vasco. Texto: “Venda milionária: Angelina em São Januário”. Vini Jr. coloca volta ao Flamengo acima de conquista da Copa do Mundo: 'Maior sonho' Astro do Real Madrid destacou a gratidão pela torcida rubro-negra em entrevista internacional Vini Jr comemora gol marcado pela Seleção Brasileira contra Singapura Camisas pesadas, quedas precoces: as decepções da Copa do Mundo de 2026 Brasil, Alemanha, Uruguai e Holanda estão entre as seleções tradicionais que frustraram as expectativas e protagonizaram eliminações precoces no Mundial Seleção Brasileira após a derrota para a Noruega Copa do Mundo Feminina de 2027 abre venda de ingressos ao público geral Nova etapa da Fifa terá ingressos individuais para os 64 jogos do torneio, incluindo abertura e final Troféu da Copa do Mundo Feminina FIFA 2027 Retrô 2026: do Brasil à Alemanha, as maiores zebras da Copa do Mundo Eliminações de Alemanha, Holanda e Brasil, além de campanhas históricas de seleções como Paraguai e Egito, marcaram a competição Jogadores do Brasil lamentam eliminação para a Noruega nas oitavas de final da Copa do Mundo Ancelotti não pensa em deixar a Seleção Brasileira, afirma j",
+          "manchete": false
+        },
+        {
+          "n": 4,
+          "titulo": "Seleção Brasileira abre temporada com amistosos na Europa; veja adversários e datas | GZH",
+          "url": "https://gauchazh.clicrbs.com.br/esportes/noticia/2026/12/selecao-brasileira-abre-temporada-com-amistosos-na-europa-veja-adversarios-e-datas-cmy8xvh3f00g601k82qzsejk4.html",
+          "dominio": "gauchazh.clicrbs.com.br",
+          "data": "Tue, 29 Dec 2026 16:47:15 GMT",
+          "trecho": "Rafael Ribeiro / CBF Os dois primeiros compromisso da Seleção Brasileira em 2027 já estão definidos. Nesta terça-feira (29), a CBF anunciou amistosos no continente europeu contra Polônia e Suécia. O duelo inaugural da data Fifa está marcado para o dia 26 de março contra os poloneses, na Inglaterra, às 16h45min. Na sequência, o Brasil encara a Suécia, no dia 30 de março, às 15h45min, em território sueco. [...] De acordo com a CBF, a escolha dos adversários europeus tem como objetivo a busca por \"proporcionar diferentes experiências à equipe, fortalecer o processo de preparação e contribuir para a afirmação da Seleção Brasileira visando às próximas competições\". [...] Amistoso da Seleção Brasileira em março de 2027: - Sexta-feira, 26 de março Polônia x Brasil — Inglaterra, às 16h45min - Terça-feira, 30 de março Suécia x Brasil — Suécia, às 15h45min 📩 Receba as principais notícias do Grêmi",
+          "completo": "",
+          "manchete": false
+        },
+        {
+          "n": 5,
+          "titulo": "Quem o Brasil enfrentará nos primeiros amistosos de 2027",
+          "url": "https://www.portalcurucambaonline.com.br/noticia/quem-o-brasil-enfrentara-nos-primeiros-amistosos-de-2027",
+          "dominio": "portalcurucambaonline.com.br",
+          "data": "Tue, 29 Dec 2026 16:41:00 GMT",
+          "trecho": "Espaço para comunicar erros nesta postagem A cobrança por adversários mais fortes na seleção brasileira vai ser atendida já na abertura de amistosos em 2027. A Confederação Brasileira de Futebol (CBF) anunciou neste terça-feira que os adversários da Data Fifa de março serão europeus: Polônia e Suécia. [...] “A seleção brasileira já tem seus primeiros compromissos de 2027 A equipe enfrentará Polônia e Suécia em dois amistosos na Europa, dando início à programação de jogos do ano. O primeiro duelo será contra os poloneses, no dia 26 de março, uma sexta-feira, às 16h45 (de Brasília), na Inglaterra. Na sequência, o Brasil encara a Suécia, no dia 30 de março, uma terça-feira, às 15h45 (de Brasília), em território sueco”, revelou a CBF. Publicidade [...] De acordo com a CBF, a escolha de adversários europeus faz parte do planejamento do Departamento de Seleções Masculinas da CBF, “que busca pr",
+          "completo": "",
+          "manchete": false
+        }
+      ],
+      "n": 1
+    },
+    {
+      "manchete": "Corinthians anuncia acordo de patrocínio com empresa de consórcio",
+      "veiculo": "Meu Timão",
+      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPbVR6OHZkclFzc0FWbjdLcHIzakNfbFFsVzAwRmg1UzctX2FEUkZsLS1ubVlVMUJlTUp6ZDIweEJUQ2ZkSFpfVGtYNjBpTEhVQ19sREk0eHNNM2Fadmk5WDhvamRQdDZJNmJ0UjlxSGtSS1l5Nk8tbm96VzE4ckxHaEo5ZkZCYUkwZ1haUTRJRVN1bGZMMlRTMk9wQkZlYjZxRkJTUDdLSElzTjkzbEU3VFZzRllCeDA2LUZpSXp4VDVqdw?oc=5",
+      "assunto": "Corinthians anuncia acordo de patrocínio com empresa de consórcio",
+      "editoria": "mercado da bola",
+      "nota": 7,
+      "violencia": false,
+      "checagem": {
+        "afirmacoes": [
+          {
+            "texto": "O Corinthians anunciou um acordo de patrocínio com a empresa de consórcio Ademicon até o final de 2029.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              6,
+              7,
+              8,
+              9
+            ],
+            "independentes": 4,
+            "oficial": false,
+            "veiculos": [
+              "gazetaesportiva.com",
+              "meutimao.com.br",
+              "maquinadoesporte.com.br",
+              "mktesportivo.com"
+            ],
+            "reconhecidos": 1
+          }
+        ],
+        "fato_central": "O Corinthians anunciou um acordo de patrocínio com a empresa de consórcio Ademicon válido até o final de 2029, segundo veículos esportivos e o próprio clube.",
+        "ressalvas": "",
+        "lados": "",
+        "data_do_fato": "30/12/2026",
+        "veredito": "PASSA",
+        "motivo": "O fato central está amplamente confirmado pelas manchetes e matérias especializadas recentes do dia 30/12/2026.",
+        "ajustes": []
+      },
+      "fontes": [
+        {
+          "n": 1,
+          "titulo": "Futebol, tênis e Gusttavo Lima: como a OnilX lavou a imagem",
+          "url": "https://amadomundo.com/onilx-criptomoedas-futebol-tenis-gusttavo-lima",
+          "dominio": "amadomundo.com",
+          "data": "Mon, 28 Dec 2026 08:00:00 GMT",
+          "trecho": "Futebol, tênis e Gusttavo Lima: como a OnilX usou o esporte para lavar sua imagem A SAF que agitou o interior do Paraná Com toda notoriedade, Gusttavo Lima trouxe dois patrocinadores cuja imagem pouco se associara a campeonatos regionais de segunda divisão do futebol: a marca de sucos Prat’s, da qual é embaixador oficial, e a Vai de Bet, a mesma que, na época, tinha o maior contrato esportivo do Brasil nas mãos, como patrocinadora master do Corinthians. [...] O caso Vai de Bet A Vai de Bet se complicou na Justiça por suas associações esportivas. A bet suspendeu o contrato com o Corinthians de forma unilateral, mas depois passou a ser investigada pelo Ministério Público de São Paulo (MP-SP) e pela Polícia Federal. Enquanto o contrato estava em vigor, parte do dinheiro do patrocínio esportivo pago ao Corinthians foi destinado a uma empresa ligada ao PCC, facção criminosa prevalente no esta",
+          "completo": "Futebol, tênis e Gusttavo Lima: como a OnilX usou o esporte para lavar sua imagem SAF do interior do Paraná, cantor sertanejo e educação financeira: a OnilX apitou as regras do jogo até a PF descobrir indícios de uma pirâmide financeira milionária Pedro Knoth Foto da camisa do time de futebol Atlético Clube Paranavaí, o ACP; a matéria explica como a SAF do ACP formada por Gusttavo Lima e OnilX foi usada para lavar a imagem do Grupo Onil, investigado pela PF A aventura do cantor Gusttavo Lima pelo futebol começa nos gramados de um pequeno clube no interior do Paraná. O cantor ligou sua imagem à Sociedade Anônima de Futebol (SAF) do Atlético Clube Paranavaí ao divulgar um aporte de R$ 3 milhões no famoso vermelhinho paranaense, e emprestou ao máximo sua reputação para ajudar a SAF no plano de resgatar o time de futebol da falência e levá-lo à Série A do Campeonato Paranaense. A SAF já tinha um dono: o Grupo Onil, ou OnilX, por meio da holding Full Sport, que patrocinava campeonatos de tênis em Maringá. A Full Sports era a representante da Onil na SAF: em sua origem, teve como sócio-administrador o empresário Fabio Lino de Almeida, CEO da OnilX que foi preso e depois solto pela Polícia Federal no âmbito do inquérito da Operação Iznop – que investiga a OnilX e seus sócios por lavagem de dinheiro e evasão de divisas por meio de um esquema de pirâmide com criptomoedas. A empresa, dona de escritórios de assessoria de investimento, gestão de recursos, fundos e de uma exchange de criptomoedas — todos sem autorização para operar, conforme a regulamentação da Comissão de Valores Mobiliários —, estampava sua marca oficial na camisa do Atlético Clube Paranavaí como patrocinadora, além dos banners de eventos esportivos, enquanto deixava milhares de clientes sem receber e tinha esquema para lavar dinheiro com criptomoedas. É a empresa que tinha o ex-ministro da Economia de Jair Bolsonaro, Paulo Guedes, como um consultor, sob contratos milionários para captação de investidores na empresa. Guedes e mais 14 pessoas foram indiciadas pela Polícia Federal na quarta-feira passada, 23/12, por crimes contra o sistema financeiro pela atuação junto à OnilX. O cantor Gusttavo Lima fez um caminho menos direto no envolvimento com o grupo Onil. Além da relação com o clube do interior do Paraná, emprestou sua imagem também à Onil, por meio de eventos, e realizou a venda de um jatinho executivo à empresa. Em novembro, a 5ª Vara de Curitiba do Tribunal Regional Federal (TRF) da 4ª Região determinou o bloqueio da participação da Full Sports na SAF do ACP, de 1.188.000 ações ordinárias, o correspondente a 39,6% do capital social do clube de futebol. Todos os seis sócios do clube indicados na formação da SAF deixaram os cargos, segundo documento da Junta Comercial do Paraná (Jucepar). A SAF que agitou o interior do Paraná A SAF do ACP foi formada em outubro de 2023, quando a Santolino Capital, uma das empresas pertencentes à OnilX que atuava em Paranavaí como um escritório de assessores de investimento, comprou 99% do novo CNPJ. Foi então elaborado um plano de reestruturação do clube, afogado em dívidas e processos trabalhistas de gestões anteriores. A Santolino tinha como controlador o empresário Flávio Antônio Lino de Almeida, conhecido como Fábio Lino, CEO da OnilX, preso pela Polícia Federal durante a deflagração da Operação Iznop, em 1º/12. A OnilX se tornou patrocinadora do ACP e, logo de entrada, foi garantida uma promoção: clientes da OnilX ganhariam um kit com camiseta do clube, assim como lugares para acompanhar as partidas do vermelhinho no camarote do Estádio Municipal Waldemiro Wagner, casa do clube em Paranavaí. Leia mais : Entenda o acordo homologado por Fux que tenta salvar o BRB do rombo bilionário do Master O dia a dia da SAF ficaria longe de Lino, no entanto. Quem ficou encarregado de administrar a gestão do clube foi a Full Sports, holding que já viabilizava patrocínios esportivos da OnilX no tênis paranaense. Sócio da Full Sports, André Luis de Campos Silva era técnico da equipe de tenistas formada pela Onil. Para a administração da SAF, faltava, no entanto, um investidor majoritário que entrasse no negócio com capital de giro. Um nome forte, que poderia motivar jovens jogadores a testarem o talento na base do Paranavaí, e impulsionar a receita com vendas de ingressos, camisas e direitos de imagem via patrocínio. O ACP era apagado até mesmo dentro do Paraná, com dificuldade em formar bons atletas de base que o levassem a disputar competições mais graúdas em fama e em prêmio. A nova SAF então contratou o consultor esportivo e ídolo do clube interiorano: o empresário Adriano Spadoto, lateral que tinha sido campeão estadual com o ACP em 2007, último título de relevância do time. Brasília e mercado, antes do café esfriar. Receba grátis a newsletter Antes da Reunião, do Amado Mundo, com informações exclusivas de política e economia, de 2ª a 6ª, às 6h30. Assine já! Quem trouxe Lima para a empreitada futebolística que agitou o i",
+          "manchete": false
+        },
+        {
+          "n": 2,
+          "titulo": "Yuri Alberto deixa o Corinthians em 4 de janeiro após acordo – PIRANOT",
+          "url": "https://www.piranot.com.br/2026/12/28/noticias/esporte/yuri-alberto-deixa-corinthians-4-janeiro",
+          "dominio": "piranot.com.br",
+          "data": "Mon, 28 Dec 2026 23:00:11 GMT",
+          "trecho": "Yuri Alberto fecha acordo e deixa o Corinthians em 4 de janeiro Yuri Alberto e o Corinthians fecharam um acordo extrajudicial que antecipa a saída do atacante: o contrato, que valia até 22 de julho de 2030, termina em 4 de janeiro de 2027. Se o clube fechar uma venda até essa data, ficará com metade do valor total. O Zenit, da Rússia, levará a outra metade e já ameaça recorrer à Fifa e à Corte Arbitral do Esporte (CAS). [...] Pedido de saída vinha desde maio O PIRANOT noticiou em maio que Yuri Alberto admitiu o desejo de sair do Corinthians e que o clube pedia no mínimo €20 milhões (R$ 115 milhões) pelos 50% dos direitos econômicos. Na ocasião, ele também pediu para deixar o Corinthians após o gol da vitória na Copa do Brasil, e o clube já tinha recusado duas ofertas da Itália, uma da Roma de R$ 190 milhões e outra de R$ 150 milhões. Agora a saída vem por acordo, com prazo para uma venda",
+          "completo": "PIRANOT PIRANOT Yuri Alberto fecha acordo e deixa o Corinthians em 4 de janeiro Sem venda até a data, o atacante vira agente livre; o Zenit, dono dos outros 50% dos direitos, cogita acionar a Fifa e a Corte Arbitral do Esporte. Vista externa da Neo Química Arena, estádio do Corinthians em São Paulo. Yuri Alberto e o Corinthians fecharam um acordo extrajudicial que antecipa a saída do atacante: o contrato, que valia até 22 de julho de 2030, termina em 4 de janeiro de 2027. Se o clube fechar uma venda até essa data, ficará com metade do valor total. O Zenit, da Rússia, levará a outra metade e já ameaça recorrer à Fifa e à Corte Arbitral do Esporte (CAS). Sem negócio fechado até 4 de janeiro, o jogador se torna agente livre e poderá negociar direto com qualquer clube. Nesse cenário, o Zenit perderia sua fatia nos direitos de Yuri Alberto e ficaria sem milhões de dólares que receberia. Yuri Alberto havia processado o Corinthians na Justiça do Trabalho e pedido a rescisão por atrasos de salário e de direitos de imagem, além de FGTS não recolhido. Em troca da liberação imediata, abriu mão de R$ 19 milhões da ação e de outros R$ 145 milhões que receberia até o fim do vínculo anterior. Para o Corinthians, o acerto evita uma possível dívida trabalhista e reduz a folha salarial, o que abre espaço para promover um jovem da base. Pedido de saída vinha desde maio O PIRANOT noticiou em maio que Yuri Alberto admitiu o desejo de sair do Corinthians e que o clube pedia no mínimo €20 milhões (R$ 115 milhões) pelos 50% dos direitos econômicos. Na ocasião, ele também pediu para deixar o Corinthians após o gol da vitória na Copa do Brasil, e o clube já tinha recusado duas ofertas da Itália, uma da Roma de R$ 190 milhões e outra de R$ 150 milhões. Agora a saída vem por acordo, com prazo para uma venda render dinheiro ao clube. Yuri Alberto marcou 87 gols em 246 jogos pelo Corinthians. É o maior artilheiro do clube no século 21 e quem mais balançou as redes na Neo Química Arena, com 55 gols. Zenit ameaça recorrer à Fifa e ao CAS O Zenit, dono de metade dos direitos econômicos do atacante, avalia processar o Corinthians. A posição foi divulgada em 23 de dezembro. A irritação dos russos vem do acordo firmado pelo presidente em exercício corintiano, Armando Mendonça, com a equipe do jogador. “Sabemos que o Corinthians recebeu, no passado, ofertas lucrativas pelo jogador e teve oportunidades de vendê-lo. Contudo, decidiu alterar os termos de seu vínculo, de modo que o atleta deverá deixar o clube em um futuro próximo. Trata-se de uma situação, no mínimo, peculiar. Quanto a nós, estamos acompanhando de perto o desenrolar desse caso e nos reservamos o direito de recorrer à Fifa e ao CAS, caso se comprove que houve violação dos termos contratuais ou dos princípios que regem a economia do futebol”, diz Maxim Pogorelov, CEO do Zenit. Por ora, o Zenit só cogita a ação. Continue lendo Mogi vence o União Corinthians por 103 a 78 e chega à quinta vitória seguida no NBBKit da São Silvestre: sem entrega na quinta, retirada acaba às 18h de quarta (30/12)São Silvestre antecipa largadas em 1h35, menos que as duas horas pedidas pela CBAtMusetti substitui De Minaur de última hora e pega Alcaraz em RiadJogos de futebol hoje (28/12): agenda e horáriosMaracanã começa a instalar gramado inédito na América do Sul para 2027IAPE e Olímpia/Araioses decidem a primeira Supercopa MaranhenseJogos de futebol hoje (27/12): agenda e horários Todos os episódios Frank Ocean estreia canção de Natal e Duda Santos assume namoro Pira na Casa · 2 min Briga de trânsito em Piracicaba termina com faca apreendida e dois feridos PIRANOT em Minutos · 9 min Piracicaba tem orçamento de R$ 4,13 bilhões para 2027 PIRANOT em Minutos · 7 min Maiara aceita pedido de casamento e Ademir vira suspeito em novela Pira na Casa · 2 min Morre Clovis Vaz, consultor político e colunista do PIRANOT, aos 61 anos PIRANOT em Minutos · 9 min Avenida Brasil 2 traz Carminha em ONG e Harry Potter divide fãs Pira na Casa · 2 min Temporal derruba árvore e fecha a Avenida Presidente Kennedy, em Piracicaba PIRANOT em Minutos · 8 min Sabrina Sato e Nicolas Prattes mostram primeira foto com o filho Rio Pira na Casa · 2 min Pausa pra jogarUma rodada rápida, grátis e sem cadastro. Ver todos os jogos → Forca Campo Minado PNTermo Ladrilha Você também pode se interessar Reforma do Mirandão chega a 80,99%; a do Resendão segue nos 60%Etapa de 11 a 15 de agosto do Brasileiro de surf vale 5 mil pontos e está sem sedeAnresf condiciona venda da SAF do Vasco a plano sobre conflito com o PalmeirasFonseca já treina no Rio com proteção no joelho, mas segue fora de BrisbaneSérie A3: Rio Claro estreia contra a Penapolense em 23/1, às 19h30; veja a tabelaChance dos Rams nos playoffs cai de 22% para 1% e a dos Seahawks vai a 93%Jogos de futebol hoje (26/12): agenda e horários Em alta no PIRANOT Justiça vê indícios de atos concretos de golpe em publicações de advogado presoMonte Alegre (PA) suspende expediente até 30/12 e mand",
+          "manchete": false
+        },
+        {
+          "n": 3,
+          "titulo": "Corinthians anuncia as sadas de Luciano, Andr e Bruno Henrique - 23/08/2016 - Esporte - Folha de S.Paulo",
+          "url": "https://www1.folha.uol.com.br/esporte/2016/08/1806223-corinthians-anuncia-as-saidas-de-luciano-andre-e-bruno-henrique.shtml",
+          "dominio": "folha.uol.com.br",
+          "data": "Mon, 28 Dec 2026 23:01:00 GMT",
+          "trecho": "Corinthians anuncia as sadas de Luciano, Andr e Bruno Henrique \"O Luciano foi emprestado at o fim de 2017, at dezembro do ano que vem, para um clube espanhol. J est tudo certo, ele est acertando l e no joga mais aqui. O Andr est em Portugal acertando bases salariais. No tem nada assinado, mas tambm deve dar certo e ele deva ficar por l. O Corinthians tinha 80% dos direitos e est negociando 50% com o Sporting\", disse o cartola.",
+          "completo": "Corinthians anuncia as sadas de Luciano, Andr e Bruno Henrique --- --- --- Daniel Vorley/Agif/Folhapress Bruno Henrique comemora um de seus dois gols na vitria do Corinthians por 3 a 1 sobre o Botafogo, no Itaquero, pelo Brasileiro Bruno Henrique comemora gol com a camisa do Corinthians O presidente do Corinthians, Roberto de Andrade, confirmou nesta tera-feira (23) que Luciano, Bruno Henrique e Andr esto de sada do clube. \"O Luciano foi emprestado at o fim de 2017, at dezembro do ano que vem, para um clube espanhol. J est tudo certo, ele est acertando l e no joga mais aqui. O Andr est em Portugal acertando bases salariais. No tem nada assinado, mas tambm deve dar certo e ele deva ficar por l. O Corinthians tinha 80% dos direitos e est negociando 50% com o Sporting\", disse o cartola. De acordo com o presidente a deciso partiu dos prprios jogadores, que no estavam sendo aproveitados pelo novo treinador Cristvo Borges. Andr quase se transferiu no comeo do ano, mas aps uma conversa com Tite, ex-tcnico corintiano, decidiu ficar. A baixa popularidade com a torcida, somada sada de Tite resultou em sua despedida pouco gloriosa da equipe paulista. --- --- --- Rubens Cavallari - 23.abr.2016/Folhapress SAO PAULO, SP, BRASIL. 23-04-2016. 19h46min48s. Corinthians e Audax pela semifinal da serie A do Campeonato Paulista 2016 na Arena Corinthians. Andre empata para o Corinthians. (foto: Rubens Cavallari/Folhapress, VENCER, EDICAO NORMAL ). EXCLUSIVO AGORA EMBARGADA PARA VEICULOS ON LINE UOL E FOLHA.COM E FOLHAPRESS CONSULTAR FOTOGRAFIA DO AGORA SO PAULO f: 3224-2169, 3224-3342. filename: AV 0239.JPG ORG XMIT: AV 0239.JPG Andr comemora gol pelo Corinthians Em contrapartida, Bruno Henrique era nome certo nas escalaes de Cristvo. Mesmo assim optou em deixar a equipe onde fez 123 jogos e marcou sete gols. \"Para que haja acordo os dois precisam querer a mesma coisa, e o atleta \\[Bruno Henrique] nunca quis fazer a renovao. Ele sempre teve a ideia de ir para o futebol europeu, tem passaporte italiano, famlia que mora l\", afirmou. O meia defender o Palermo. J Luciano ser emprestado para o Legans, recm promovido primeira diviso do Campeonato Espanhol. --- --- --- Miguel Schincariol/Folhapress SO PAULO, SP, 24.01.2015: Gol de Luciano - Partida entre Corinthians e Corinthian Casuals em amistoso histrico realizado na Arena Corinthians (Itaquero) Luciano comemora gol pelo Corinthians REFOROS Alm dos dois homens de ataque que tiveram a sada confirmada nesta tera, o Corinthians j tinha realizado a venda de Alexandre Pato. A falta de homens no ataque se tornou um problema na equipe, e a diretoria foi ao mercado. Gustavo, do Cricima, est muito perto de se juntar a Romero, Lucca, Bruno Paulo e Rildo no ataque corintiano. \"Hoje o foco nas prximas horas finalizar o Gustavo. As janelas esto fechadas para fora e do Brasil fecha em 15 de setembro\", confirmou Eduardo Ferreira, diretor de futebol do clube. Para suprir a ausncia de Bruno Henrique, o time est atrs de Jean, meia do Paran. Livraria da Folha De Volta Para o Futuro - 30 Aniversrio Trilogia (DVD) Box 100 Shows Para Assistir Antes de Morrer (DVD) Confira os principais eventos esportivos de 2018 Veja quais são os países que disputarão a Copa de 2018 e números de todos os Mundiais Especial conta as histórias por trás de camisas que marcaram as Copas do Mundo Folha vai aos estádios da Série A e verifica onipresença de xingamentos; confira especial Envie sua notcia Siga a folha Festival Blu-ray + Livraria Livraria da Folha O Poder da Autorresponsabilidade Just Dance 2014 (Wii) Giallo - Vol. 4 (DVD) Capito Amrica: Guerra Civil (Blu-Ray) FEAR 3 (PC)",
+          "manchete": false
+        },
+        {
+          "n": 4,
+          "titulo": "Brasileirão 2027: 16 Clubes Sem Patrocínio Máster",
+          "url": "https://www.igaming.news/news/2026-12-29/brasileirao-2027-clubes-sem-patrocinio-master",
+          "dominio": "igaming.news",
+          "data": "Tue, 29 Dec 2026 16:16:00 GMT",
+          "trecho": "Brasileirão 2027: 16 Clubes Seguem Sem Patrocínio Máster Suspensões e saídas temporárias marcam o mercado Os clubes responderam de formas diferentes, de acordo com seus contratos e o calendário da temporada. O Corinthians fechou com a Shopee até o fim de 2026. Santos e Fortaleza também utilizaram contratos de curto prazo na reta final da temporada.",
+          "completo": "",
+          "manchete": false
+        },
+        {
+          "n": 5,
+          "titulo": "Venda de André ao Napoli deve trazer prejuízo ao Corinthians; entenda o motivo - Times Brasil | CNBC",
+          "url": "https://timesbrasil.com.br/esportes/venda-de-andre-deve-gerar-prejuizo-ao-corinthians",
+          "dominio": "timesbrasil.com.br",
+          "data": "Tue, 29 Dec 2026 02:30:00 GMT",
+          "trecho": "A negociação entre Corinthians e Napoli pela transferência do volante André gira em torno de 11 milhões de euros, aproximadamente R$ 62,4 milhões. Apesar do alto valor, o acordo deve render ao clube paulista apenas metade desse montante, reduzindo o retorno financeiro com a saída do jogador. [...] De acordo com o GE, o Corinthians receberá 50% do valor negociado com o Napoli, equivalente a R$ 33,27 milhões. André ficará com outros 40%, enquanto o empresário do volante terá direito aos 10% restantes. Além disso, o pagamento deve acontecer ao longo de três anos. A divisão chama atenção porque o clube paulista detém 70% dos direitos econômicos do atleta. Mesmo com essa participação, o Corinthians ficará com metade do montante total da transferência. [...] Na época, as conversas avançaram, mas a diretoria do Corinthians optou por interromper a negociação. Dessa forma, a pressão interna, rela",
+          "completo": "",
+          "manchete": false
+        },
+        {
+          "n": 6,
+          "titulo": "Corinthians anuncia novo patrocinador para a camisa até 2029",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQMFRHRFJxY0V2VWVpNXBMd19UQVJFNnhOblBNZU83cjBqWkNLYXg0UFJxejVMX0wwaXBtbUY5SUxFdjdTZVlQaGFYSU80aFl6MElJekRpeHlVSkczNVIxeW9KSUI3cWpiUnV3RFNBTHFDTHVHY1dndlpNdVk1djlnN3gzclotM2VzSExySVctcmJjbVl0TUh2R1FrWTYyRzB0bHfSAacBQVVfeXFMTmFzNEhQbWE1VFd0RzgzeVZBXzRzekU3WXJiT0ZpcFQ0U2t5X2g3TXVaLVptYUdWdGlLM2JWUktZbkFxTG1xNXFtY1U3NmU0bmhOaWx4RFh1eHpac3dqRDNXVl9iYVU0ck9VQ1NGZXVEQXU0a3VEZk5zZlgwUmlZUG9vZ1J6X05GVEo3Z0hiVnVvNWlSWW9nV1h1blZqdzVsVkdaVm9KQ1k?oc=5",
+          "dominio": "gazetaesportiva.com",
+          "data": "2026-12-30",
+          "trecho": "Corinthians anuncia novo patrocinador para a camisa até 2029",
+          "completo": "",
+          "manchete": true
+        },
+        {
+          "n": 7,
+          "titulo": "Corinthians anuncia acordo de patrocínio com empresa de consórcio",
+          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPbVR6OHZkclFzc0FWbjdLcHIzakNfbFFsVzAwRmg1UzctX2FEUkZsLS1ubVlVMUJlTUp6ZDIweEJUQ2ZkSFpfVGtYNjBpTEhVQ19sREk0eHNNM2Fadmk5WDhvamRQdDZJNmJ0UjlxSGtSS1l5Nk8tbm96VzE4ckxHaEo5ZkZCYUkwZ1haUTRJRVN1bGZMMlRTMk9wQkZlYjZxRkJTUDdLSElzTjkzbEU3VFZzRllCeDA2LUZpSXp4VDVqdw?oc=5",
+          "dominio": "meutimao.com.br",
+          "data": "2026-12-30",
+          "trecho": "Corinthians anuncia acordo de patrocínio com empresa de consórcio",
+          "completo": "",
+          "manchete": true
+        },
+        {
+          "n": 8,
+          "titulo": "Corinthians fecha patrocínio com Ademicon até o fim de 2029",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOQVdLM1VDYlNXVkV4Nk84SGZlTDlzM1NjQldXbl9EbUJSWm5NNVZlVGt4YjluSkQ0T0d2YVc1S1ZzRnc4UlNNYUdlQVhuTVRkaXhwNXRQOGpybTAxT1FuamlhZmEzZFVSY1h5LTBZRzh4UEVLYks3NFR2d3FaQWdXMWc2cWZrOUJxbV9rVmZKeEdBSGhhSWh5SFpmQ19kYTRtVUE?oc=5",
+          "dominio": "maquinadoesporte.com.br",
+          "data": "2026-12-30",
+          "trecho": "Corinthians fecha patrocínio com Ademicon até o fim de 2029",
+          "completo": "",
+          "manchete": true
+        },
+        {
+          "n": 9,
+          "titulo": "Corinthians anuncia Ademicon como nova patrocinadora para 2027",
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOcDBIVE5SdlM3bHlieXRiWHIwazZLYVpRcmtKY0N3X1pqM1VQbFkyQkZWVEh4V1l6bGMyeEtKMlIxUnpKZUp4eVhITWJ1Nnl0YTBSZWVDRzRQMGdtQmF2RkY1UVJHUm9wU1l4LU92RzhWMGE0elBvR2lra0pWYnRpN2FKUVRXZTR0cTdDdw?oc=5",
+          "dominio": "mktesportivo.com",
+          "data": "2026-12-30",
+          "trecho": "Corinthians anuncia Ademicon como nova patrocinadora para 2027",
+          "completo": "",
+          "manchete": true
+        }
+      ],
+      "n": 2
+    },
+    {
+      "manchete": "Lukaku fica próximo de clube espanhol que luta contra o rebaixamento",
+      "veiculo": "ge",
+      "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOdVBLS292TGVNN1VyUnFLN3ZJMTlXMER0WjBjYmJYWEZBWXc0WEduLWpSelhIQU5WamhNY0tVenc5VXFTUUFkcDBaT3hoX29uRXVEenFfYkxWbGVSTUNUdFFFLXpQU3RKOXZLNUZJYXROSDExbUtzUFBGUDJMSHlJOHRpa1JNT2RjUjZadnNEcjItSHhpRzVvVHljRkdvVHpKdVZRTEczcThnYVQwWFJsVU1HdmFXcV9rT2dWdmJrZElHUUIxVUVmdnlxNDdRX01Ubk0xTlFaSkJXNUhm0gHrAUFVX3lxTE1wcFB0RlFrYXkwVXhvMkpFZjJ2MWlmMUVJVjIyRDVrVWdoeU53eThTVmt2ZXJQTDNaMmNVMXRuc1FXWjNFZ281RlE4S1VkRkJyNzFybXRzUFJVeWdSVzIyVGcwa0psYVQxRFNGc2RldzhoUEp3QWRXbG41SmJpTV9WczczOV9la3hOMnN3SlRBcU1UT04yejJFeVVEd1lvVW9kUTVaTFpqTG02RzlWQnhVcUR2WXJ0RzAzUG9aR0FNSm9xc3o0SUlaTjk0QWtUcXNhOWhiYjZ2UW1PMTg3QWFmbXpJelZDb1NBeWc?oc=5",
+      "assunto": "Lukaku fica próximo de clube espanhol que luta contra o rebaixamento",
+      "editoria": "mercado da bola",
+      "nota": 7,
+      "violencia": false,
+      "checagem": {
+        "afirmacoes": [
+          {
+            "texto": "Romelu Lukaku pode retomar a carreira na Espanha, havendo negociação em andamento entre seus representantes e o Celta de Vigo, embora o salário seja um obstáculo.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2,
+              3
+            ],
+            "independentes": 3,
+            "oficial": false,
+            "veiculos": [
+              "goal.com",
+              "tufutbolero.com",
+              "ge"
+            ],
+            "reconhecidos": 2
+          },
+          {
+            "texto": "O Celta de Vigo apresentou uma primeira proposta ao Fenerbahçe e aos empresários do atacante belga.",
+            "status": "FONTE ÚNICA",
+            "fontes": [
+              2
+            ],
+            "independentes": 1,
+            "oficial": false,
+            "veiculos": [
+              "tufutbolero.com"
+            ],
+            "reconhecidos": 0
+          }
+        ],
+        "fato_central": "Romelu Lukaku está em negociações com o Celta de Vigo, clube espanhol, havendo uma proposta inicial apresentada, mas com o salário de 9 milhões de euros travando o avanço do acordo segundo as matérias.",
+        "ressalvas": "Ainda não há acordo sobre o salário e as conversas estão travadas.",
+        "lados": "",
+        "data_do_fato": "28/12/2026",
+        "veredito": "PASSA",
+        "motivo": "O fato central sobre as negociações e a proposta do Celta de Vigo por Lukaku está confirmado pelas fontes apresentadas e é recente.",
+        "ajustes": [
+          "rebaixei \"O Celta de Vigo apresentou uma primeira proposta a…\" (só 1 veículo independente, sem fonte oficial)"
+        ]
+      },
+      "fontes": [
+        {
+          "n": 1,
+          "titulo": "Mercado da bola AO VIVO: todas as notícias de 28 de dezembro a 3 de janeiro | Goal.com Brasil",
+          "url": "https://www.goal.com/br/not%C3%ADcias/mercado-de-transferencias-ao-vivo-todas-as-noticias-de-28-de-dezembro-a-3-de-janeiro/blt6e9da7c5f456ee27",
+          "dominio": "goal.com",
+          "data": "Mon, 28 Dec 2026 11:52:57 GMT",
+          "trecho": "Tópicos relacionados 11h37 LUKAKU A CAMINHO DA ESPANHA - Romelu Lukaku pode retomar a carreira na Espanha. O Fenerbahce está disposto a liberar o ex-atacante de Inter, Napoli e Roma, e há uma negociação em andamento entre os representantes do belga e o Celta de Vigo. Ainda não há acordo sobre o salário. [...] 8h35 PARA ONDE VAI VARELA? - Há uma disputa pelo atacante português do Monza, autor de 13 gols em 15 jogos da Serie A. Só na Itália, Inter, Juventus e Napoli o querem. O Monza preferiria vendê-lo no meio do ano para contar com ele na luta contra o rebaixamento e poderia conceder um desconto sobre a avaliação de 35 a 40 milhões de euros (o Benfica tem direito a 20% do valor de uma revenda).",
+          "completo": "Calciomercato.com acompanhará você todos os dias, com atualizações em tempo real sobre as principais negociações em andamento na Itália e no exterior. 12h50 - O Pisa definiu quem quer como novo técnico: segundo a Sky Sport , o ex-meio-campista Dejan Stankovic está no topo da lista de desejos. 12h40 - O Valencia insiste em Artem Dovbyk : o atacante ucraniano, que pertence à Roma , pode deixar o Bologna em janeiro e, segundo Matteo Moretto , o clube espanhol intensifica a pressão. 12h01 LAZIO PENSA EM PIROLA - Segundo a imprensa grega, a Lazio está de olho no zagueiro italiano Lorenzo Pirola, do Olympiacos, e prepara uma proposta de empréstimo com opção de compra. O clube grego acompanha o lateral-esquerdo Luca Pellegrini, cujo contrato termina em junho. 11h55 ARSENAL DE OLHO EM NUSA - O Arsenal quer contratar um atacante de lado já em janeiro. Segundo o Team Talk, a primeira opção é Antonio Nusa, atacante de lado do RB Leipzig, avaliado em 100 milhões de euros. O clube alemão já estuda alternativas: Jamie Gittens, do Chelsea, e Oscar Gloukh, do Ajax. Tópicos relacionados 11h37 LUKAKU A CAMINHO DA ESPANHA - Romelu Lukaku pode retomar a carreira na Espanha. O Fenerbahce está disposto a liberar o ex-atacante de Inter, Napoli e Roma, e há uma negociação em andamento entre os representantes do belga e o Celta de Vigo. Ainda não há acordo sobre o salário. 11h25 PARMA QUER DOVBYK OU BONAZZOLI E PENSA EM COLPANI - Segundo a Sky Sport, o Parma pretende contratar dois jogadores de ataque em janeiro. Com a possível saída de El Bilal Touré para o clube alvirrubro, o Parma acompanha o atacante do Bologna (emprestado pela Roma) e o da Cremonese (que também interessa a Udinese e Venezia). Uma troca para contratar o ex-meia-atacante da Fiorentina também não está descartada. 11h15 STANKOVIC TAMBÉM É OPÇÃO PARA COMANDAR O PISA - Após a dura derrota em Cesena, o clube da Toscana está pronto para acelerar a busca por um novo técnico que assuma definitivamente o lugar do demitido Paolo Bianco. Segundo as informações mais recentes, Dejan Stankovic e Davide Ballardini são os nomes mais fortes, mas opções surpreendentes não estão descartadas. 10h55 FIORENTINA PENSA EM DI LOLLO - Segundo o Il Corriere dello Sport, a Fiorentina trabalha para reforçar a defesa em janeiro. O clube se interessa pelo zagueiro Lorenzo Di Lollo, do Boca Juniors, nascido em 2004 e com multa rescisória de 20 milhões de euros. 10h45 JUVE, SORLOTH DEPENDE DE EKHATOR - Segundo o Tuttosport, a Juventus voltou a conversar nas últimas horas com os agentes do atacante norueguês do Atlético de Madrid. O jogador interessa ao clube, mas apenas se puder sair por empréstimo com opção de compra. A negociação pode avançar na segunda metade de janeiro se for encontrada, nos mesmos moldes, uma solução para Jeff Ekhator, que interessa a Bologna, Parma e Genoa. 10h25 MILAN VOLTA A PENSAR EM DIALLO - Pouco utilizado nas últimas semanas pelo novo técnico Mauricio Pochettino, o jogador de lado marfinense (que também tem passaporte italiano) pode voltar a ser uma opção para o Milan, graças ao forte interesse de Ruben Amorim, que já o comandou na Inglaterra. 10h15 PARATICI ESCLARECE SITUAÇÃO DE MASTANTUONO - O diretor esportivo da Fiorentina falou ao programa Radio Anch'io lo Sport sobre a situação delicada do atacante argentino, emprestado pelo Real Madrid. 10h10 JUVE OUVE PROPOSTAS POR DOUGLAS LUIZ - Segundo o Tuttosport, uma saída do meio-campista brasileiro já em janeiro não está descartada. Depois de perder a posição de titular nas últimas semanas, o jogador nascido em 1998 teria autorizado seus agentes a ouvir propostas de outros clubes. Times da Premier League e da Ligue 1 teriam demonstrado interesse. 9h50 PARA ONDE VAI GARNACHO? - O Chelsea procura um novo destino para o atacante Alejandro Garnacho, nascido em 2004, que não deu certo nos cinco meses de empréstimo ao Aston Villa e mudará de clube. Seus agentes o ofereceram ao Bayern de Munique, ao Paris Saint-Germain e também à Roma. 9h42 JUVE MAIS CONFIANTE EM AIT NOURI DO QUE EM DORGU Para reforçar o lado esquerdo do time de Spalletti, a Juventus está mais confiante na contratação do jogador do Manchester City, enquanto espera que o clube inglês aceite um empréstimo. Já o United não dá sinais positivos quanto a essa possibilidade para o ex-jogador do Lecce. 9h40 INTER QUER LE NORMAND SÓ POR EMPRÉSTIMO A Inter pretende contratar um zagueiro para Chivu em janeiro. O jogador do Atlético de Madrid pode sair e interessa ao clube, mas, por enquanto, apenas por empréstimo com opção de compra. Uma eventual venda de Stones também terá grande influência. 9h35 COMO INTENSIFICA BUSCA POR ZIRKZEE O time de Cesc Fabregas procura um centroavante para substituir Kean, que está lesionado, e tem como alvo o jogador holandês do Manchester United, que também interessa ao Napoli. 9h30 MILAN AINDA QUER MODRIC Segundo a La Gazzetta dello Sport, o Milan tem grande esperança de convencer o craque croata a seguir jogando por mais uma temporada. O",
+          "manchete": false
+        },
+        {
+          "n": 2,
+          "titulo": "Romelu Lukaku: Celta faz primeira oferta ao atacante",
+          "url": "https://www.tufutbolero.com/pt/noticias/romelu-lukaku-celta-faz-primeira-oferta-ao-atacante-fe7924",
+          "dominio": "tufutbolero.com",
+          "data": "Mon, 28 Dec 2026 21:59:52 GMT",
+          "trecho": "Romelu Lukaku: Celta faz primeira oferta ao atacante Quanto fica? O que diz a galera O diretor esportivo Marco Garcés quer repetir a operação de Borja Iglesias, contratado no verão de 2024 em meio à desconfiança após uma temporada ruim e que se tornou o artilheiro do time por duas temporadas seguidas. Agora, as lesões musculares frequentes do espanhol levaram o clube a buscar um nome de peso internacional para o técnico Claudio Giráldez. [...] Celta Vigo: avisamos você antes de cada jogo Uma hora antes de cada jogo avisamos o horário e onde assistir e, no fim, o resultado. Grátis. O obstáculo é o salário: Lukaku ganha 9 milhões de euros, valor que, segundo o MARCA, é inviável para o Celta, que precisaria reduzi-lo bastante. No Napoli, ele jogou apenas 64 minutos em sete partidas por lesões, e no Fenerbahçe soma dois gols em 812 minutos. Pela Bélgica, na última Copa do Mundo, marcou três ",
+          "completo": "Voltar ao mural Romelu Lukaku: Celta faz primeira oferta ao atacante Por Redação TuFutbolero1 min de leitura Romelu Lukaku: Celta faz primeira oferta ao atacante O Celta Vigo apresentou uma primeira proposta ao Fenerbahçe e aos empresários do belga, mas o salário de 9 milhões de euros trava a negociação. Quanto fica? Coloque o seu placar e veja o que diz a galera. O que diz a galera 7 palpites O placar mais repetido: 1-1 O Celta Vigo quer contratar Romelu Lukaku e já apresentou uma primeira proposta ao Fenerbahçe e aos empresários do atacante belga, segundo a AS. Por enquanto, as conversas estão travadas. O diretor esportivo Marco Garcés quer repetir a operação de Borja Iglesias, contratado no verão de 2024 em meio à desconfiança após uma temporada ruim e que se tornou o artilheiro do time por duas temporadas seguidas. Agora, as lesões musculares frequentes do espanhol levaram o clube a buscar um nome de peso internacional para o técnico Claudio Giráldez. Celta Vigo: avisamos você antes de cada jogo Uma hora antes de cada jogo avisamos o horário e onde assistir e, no fim, o resultado. Grátis. O obstáculo é o salário: Lukaku ganha 9 milhões de euros , valor que, segundo o MARCA, é inviável para o Celta, que precisaria reduzi-lo bastante. No Napoli, ele jogou apenas 64 minutos em sete partidas por lesões, e no Fenerbahçe soma dois gols em 812 minutos. Pela Bélgica, na última Copa do Mundo, marcou três gols em seis jogos. O Celta busca até quatro reforços no mercado de inverno: um atacante, um meia de segunda linha com passe final, um goleiro e um zagueiro, já que as saídas de Bayindir e Faye estão previstas. Como chega o Celta Vigo LaLigaJogos, horários e resultados FonteTuttoMercatoWebLer o artigo original Elaborada a partir das informações publicadas por TuttoMercatoWeb; os resultados dos jogos são conferidos no nosso banco de dados. Como trabalhamos Faça os seus palpites da LaLiga, da Champions e muito mais, e dispute com os seus amigos no TuFutbolero. Criar conta Mais notícias Transferênciashá 17 min.Fonte: Bola na Rede Renato Veiga, alvo do Manchester United para janeiro O Villarreal pede 65 milhões de euros pelo zagueiro português, que se recupera de lesão no joelho direito e ainda não voltou a jogar. LaLigaRenato Veiga Transferênciashá 1 hFonte: BBC Sport Álvaro Carreras, na mira do Liverpool e do Chelsea Lateral esquerdo do Real Madrid, de 23 anos, também interessa à Roma, segundo a BBC Sport. Por enquanto é só interesse, sem propostas nem valores. LaLigaReal Madrid Transferênciashá 2 hFonte: TuttoMercatoWeb Jorge Mendes blinda Lamine Yamal: “Vai encerrar a carreira no Barça” O empresário de Yamal, com contrato até 2031, afirma na Globe Soccer Awards que o ponta terminará a carreira no Barça e não será vendido. LaLigaLamine Yamal Notíciashá 3 hFonte: TuttoMercatoWeb Arda Güler leva o Prêmio Maradona de melhor gol de 2026 O meia turco do Real Madrid recebeu o troféu em Dubai pelo chute de seu próprio campo contra o Elche, de mais de 70 metros. LaLigaArda Güler Notíciashá 3 hFonte: Mundo Deportivo Llorente conta como De la Fuente reagiu à sua saída da seleção O jogador do Atlético de Madrid revela no El Camino de Mario que De la Fuente ficou em choque e que ele mesmo duvidou da decisão depois de desligar. LaLiga Lesõeshá 3 hFonte: MARCA Ramón Enríquez será operado do joelho e fica de fora 3 ou 4 semanas Artroscopia no joelho direito no Hospital Quirón na terça-feira, 29 de dezembro, para retirar um pequeno nódulo; clube não fixa data de volta. LaLigaRamón Enríquez Notíciashá 4 hFonte: Mundo Deportivo Mbappé, Güler e Espí são premiados pela LaLiga na temporada 2025-26 Mbappé perdeu a cerimônia por um engarrafamento em Dubai, e Güler levou o prêmio de melhor gol por um chute de 68 metros contra o Elche. LaLigaKylian MbappéArda Güler Notíciashá 4 hFonte: Mundo Deportivo Mbappé revela o que Cristiano lhe disse sobre o Real Madrid Mbappé conta que o português lhe explicou o peso do clube, da cidade e da pressão ao chegar, e diz que ele será o primeiro a chegar aos 1.000 gols. LaLigaKylian MbappéCristiano Ronaldo",
+          "manchete": false
+        },
+        {
+          "n": 3,
+          "titulo": "Lukaku fica próximo de clube espanhol que luta contra o rebaixamento",
+          "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOdVBLS292TGVNN1VyUnFLN3ZJMTlXMER0WjBjYmJYWEZBWXc0WEduLWpSelhIQU5WamhNY0tVenc5VXFTUUFkcDBaT3hoX29uRXVEenFfYkxWbGVSTUNUdFFFLXpQU3RKOXZLNUZJYXROSDExbUtzUFBGUDJMSHlJOHRpa1JNT2RjUjZadnNEcjItSHhpRzVvVHljRkdvVHpKdVZRTEczcThnYVQwWFJsVU1HdmFXcV9rT2dWdmJrZElHUUIxVUVmdnlxNDdRX01Ubk0xTlFaSkJXNUhm0gHrAUFVX3lxTE1wcFB0RlFrYXkwVXhvMkpFZjJ2MWlmMUVJVjIyRDVrVWdoeU53eThTVmt2ZXJQTDNaMmNVMXRuc1FXWjNFZ281RlE4S1VkRkJyNzFybXRzUFJVeWdSVzIyVGcwa0psYVQxRFNGc2RldzhoUEp3QWRXbG41SmJpTV9WczczOV9la3hOMnN3SlRBcU1UT04yejJFeVVEd1lvVW9kUTVaTFpqTG02RzlWQnhVcUR2WXJ0RzAzUG9aR0FNSm9xc3o0SUlaTjk0QWtUcXNhOWhiYjZ2UW1PMTg3QWFmbXpJelZDb1NBeWc?oc=5",
+          "dominio": "ge.globo.com",
+          "data": "2026-12-30",
+          "trecho": "Lukaku fica próximo de clube espanhol que luta contra o rebaixamento",
+          "completo": "",
+          "manchete": true
+        }
+      ],
+      "n": 3
+    }
+  ],
+  "noticias_fora": [
+    {
+      "manchete": "Neymar se manifesta sobre desaparecimento de goleiro do Santos em Búzios: 'Tu é forte'",
+      "veiculo": "UOL Esporte",
+      "link": "https://www.uol.com.br/esporte/ultimas-noticias/agencia/2026/12/30/neymar-se-manifesta-sobre-desaparecimento-de-goleiro-do-santos-em-buzios-tu-e-forte.htm",
+      "assunto": "Neymar se manifesta sobre desaparecimento de goleiro do Santos",
+      "editoria": "resultados",
+      "nota": 7,
+      "violencia": false,
+      "checagem": {
+        "afirmacoes": [
+          {
+            "texto": "Neymar se manifestou publicamente sobre o desaparecimento do goleiro Diógenes, do Santos, ocorrido em Búzios.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              4,
+              5,
+              6,
+              7
+            ],
+            "independentes": 3,
+            "oficial": false,
+            "veiculos": [
+              "g1",
+              "Estadão",
+              "CNN Brasil",
+              "lance.com.br"
+            ],
+            "reconhecidos": 4
+          },
+          {
+            "texto": "Neymar disponibilizou um helicóptero para ajudar nas buscas pelo goleiro.",
+            "status": "FONTE ÚNICA",
+            "fontes": [
+              7
+            ],
+            "independentes": 1,
+            "oficial": false,
+            "veiculos": [
+              "lance.com.br"
+            ],
+            "reconhecidos": 1
+          }
+        ],
+        "fato_central": "O jogador Neymar se manifestou sobre o desaparecimento do goleiro Diógenes, do Santos, em Búzios, com declarações como 'Tu é forte' e 'Aparece, meu parceiro'.",
+        "ressalvas": "A informação de que Neymar disponibilizou um helicóptero para as buscas consta apenas em uma fonte.",
+        "lados": "",
+        "data_do_fato": "30/12/2026",
+        "veredito": "PASSA",
+        "motivo": "O fato central sobre a manifestação de Neymar a respeito do desaparecimento do goleiro do Santos está confirmado por múltiplas manchetes e fontes.",
+        "ajustes": []
+      },
+      "fontes": [
+        {
+          "n": 1,
+          "titulo": "Gastos do Santos com Neymar são comparados aos Bulls de Jordan",
+          "url": "https://br.bolavip.com/santos/gastos-do-santos-com-neymar",
+          "dominio": "br.bolavip.com",
+          "data": "Tue, 29 Dec 2026 13:52:03 GMT",
+          "trecho": "Neymar renovou com o Santos até o fim de 2027, mas não detalhou o que pretende fazer depois. A possibilidade de uma despedida naquele ano segue como hipótese. Em coluna na ESPN Brasil nesta terça-feira (29), Paulo Cobos critica o custo de montar uma equipe em torno do atacante: “A irresponsabilidade financeira para potencializar uma lenda que se aproxima do final da carreira não é exclusividade santista”.",
+          "completo": "Neymar renovou com o Santos até o fim de 2027, mas não detalhou o que pretende fazer depois. A possibilidade de uma despedida naquele ano segue como hipótese. Em coluna na ESPN Brasil nesta terça-feira (29), Paulo Cobos critica o custo de montar uma equipe em torno do atacante: “A irresponsabilidade financeira para potencializar uma lenda que se aproxima do final da carreira não é exclusividade santista”. O paralelo é com o Chicago Bulls de Michael Jordan. Para 1997–98, Cobos apontou um teto salarial da NBA de US$ 26,9 milhões e uma folha de US$ 61,1 milhões em Chicago, incluindo US$ 33 milhões para Jordan. Santos assume compromissos em cenário de déficit O Santos acumulou déficit contábil de R$ 355,7 milhões entre janeiro e setembro de 2026. Desse total, R$ 185,5 milhões correspondem apenas ao terceiro trimestre, de julho a setembro. Em setembro, o Conselho Fiscal calculou um passivo de R$ 1,311 bilhão, enquanto a administração registrou R$ 1,289 bilhão. A diferença envolve principalmente a classificação contábil de obrigações de direitos de imagem formalizadas por confissão de dívida. O Conselho Fiscal recomendou um plano com metas, prazos e acompanhamento para adequar custos às receitas, regularizar obrigações vencidas, controlar o endividamento e reduzir antecipações de receitas futuras. Gabigol exemplifica os compromissos projetados. Na segunda-feira (28), a ESPN noticiou que o novo empréstimo junto ao Cruzeiro estava acertado, ainda pendente de assinatura e anúncio, com 100% dos vencimentos pagos pelo Santos. A compra por 5 milhões de euros, cerca de R$ 30 milhões, seria obrigatória se o atacante participasse de 60% dos jogos, com pagamento parcelado e primeira parcela em 2028. Bulls mudaram elenco e comando após a era Jordan Uma retrospectiva da ESPN Brasil publicada em 2020 recupera as saídas de Jordan, Scottie Pippen, Dennis Rodman e Phil Jackson. O treinador se demitiu em 23 de junho de 1998; antes de 1997–98, Jerry Krause já havia declarado que ele não continuaria no comando. Em janeiro de 1999, Rodman foi dispensado e Steve Kerr foi negociado com o San Antonio Spurs. Pippen seguiu para o Houston Rockets, enquanto Luc Longley rumou para o Phoenix Suns.",
+          "manchete": false
+        },
+        {
+          "n": 2,
+          "titulo": "Com gols, polêmicas e contratações, Neymar dita os rumos do Santos em 2026",
+          "url": "https://www.uol.com.br/esporte/futebol/ultimas-noticias/2026/12/28/gols-cartoes-e-contratacoes-neymar-dita-os-rumos-do-santos-em-2026.ghtm",
+          "dominio": "uol.com.br",
+          "data": "Mon, 28 Dec 2026 08:30:00 GMT",
+          "trecho": "Com gols, polêmicas e contratações, Neymar dita os rumos do Santos em 2026 Polêmicas e atritos com arquibancadas A relação de Neymar com os torcedores do Santos também rendeu episódios polêmicos ao longo da temporada. Em 19 de abril, quando o Peixe perdeu para o Fluminense dentro da Vila Belmiro, o camisa 10 protagonizou uma das cenas mais comentadas do ano ao deixar o gramado colocando as mãos no ouvido em resposta às críticas e vaias vindas das arquibancadas. Neymar celebra classificação do Santos sobre o Remo na frente de adversários; confusão marcou pós-jogo [...] O nascimento da 'Era Neymanager' A grande virada de chave de 2026 aconteceu em julho, quando o Santos sofreu um transfer ban na Fifa por dívida referente à compra de Jean Lucas, em 2023. Foi aí que Neymar ampliou sua atuação para além do campo e deu início à \"Era Neymanager\". Com aporte financeiro da NR Sports, empresa liga",
+          "completo": "Com gols, polêmicas e contratações, Neymar dita os rumos do Santos em 2026 Neymar comemora classificação do Santos à Libertadores na Vila Belmiro Se o 2026 do Santos foi uma montanha-russa, Neymar foi o principal responsável por guiar cada subida e descida da temporada. Muito além de atuar como camisa 10 dentro das quatro linhas, o astro acumulou papéis. Ele dividiu atenções com a seleção brasileira, conviveu com problemas físicos, bateu boca com torcidas e ainda virou figura central nos bastidores do clube, ajudando a montar o elenco e a conduzir, por meio da figura de seu pai, Marcelo Teixeira à reeleição. O resultado final terminou positivo na tabela, com o Peixe encerrando o Brasileirão na 7ª colocação e garantindo vaga na fase preliminar da Libertadores de 2027. Mas, até chegar lá, Neymar protagonizou capítulos que marcaram o noticiário e movimentaram o dia a dia alvinegro no ano. Gols, assistências e lesões Em 2026, Neymar disputou 31 partidas pelo Santos (27 como titular e quatro saindo do banco de reservas), sendo substituído em oito oportunidades. No período, marcou 12 gols e distribuiu nove assistências. A estreia na temporada aconteceu na goleada por 6 a 0 sobre o Velo Clube, em 15 de fevereiro, quando entrou no decorrer da partida válida pela 8ª rodada do Campeonato Paulista. Até então, Neymar se recuperava de um procedimento cirúrgico no menisco feito no fim de 2025. O principal objetivo do jogador no primeiro semestre era convencer o técnico da seleção brasileira, Carlo Ancelotti, a levá-lo para a Copa do Mundo. Mesmo em meio à oscilação do time sob o comando de Juan Pablo Vojvoda e, depois, de Cuca, o camisa 10 conseguiu atingir a sua meta de disputar o quarto Mundial da carreira. O físico, no entanto, voltou a cobrar seu preço. Uma lesão na panturrilha no segundo tempo da derrota por 3 a 0 para o Coritiba, na Neo Química Arena, no último compromisso antes da convocação final de Ancelotti, atrapalhou sua sequência justamente no período decisivo da fase de grupos da Sul-Americana e o afastou dos dois primeiros jogos do Brasil na Copa Mundo. Apesar do gol de pênalti, Neymar não evitou a eliminação do Brasil para a Noruega Polêmicas e atritos com arquibancadas A relação de Neymar com os torcedores do Santos também rendeu episódios polêmicos ao longo da temporada. Em 19 de abril, quando o Peixe perdeu para o Fluminense dentro da Vila Belmiro, o camisa 10 protagonizou uma das cenas mais comentadas do ano ao deixar o gramado colocando as mãos no ouvido em resposta às críticas e vaias vindas das arquibancadas. Neymar celebra classificação do Santos sobre o Remo na frente de adversários; confusão marcou pós-jogo O clima também esquentou com torcedores adversários. Neymar se envolveu em confusões e provocações em jogos contra o Remo, no Mangueirão, quando o Santos confirmou classificação às quartas de final da Copa do Brasil, e contra o Atlético-MG, na Vila Belmiro, quando, com uma lesão na coxa, assistiu ao jogo do seu camarote e respondeu aos torcedores do Galo. Isso serviu como combustível para o duelo de volta das quartas de final da Sul-Americana, na Arena MRV, em que o Peixe acabou eliminado nos pênaltis. O temperamento forte também apareceu nos cartões. O atacante recebeu 12 amarelos ao longo do ano e um vermelho no empate por 1 a 1 com o Bahia, em 24 de outubro, pelo Brasileirão, por tampar a boca com uma das mãos durante uma discussão com Rodrigo Nestor e descumprir a Lei Vini Jr. O nascimento da 'Era Neymanager' A grande virada de chave de 2026 aconteceu em julho, quando o Santos sofreu um transfer ban na Fifa por dívida referente à compra de Jean Lucas, em 2023. Foi aí que Neymar ampliou sua atuação para além do campo e deu início à \"Era Neymanager\". Com aporte financeiro da NR Sports, empresa ligada ao jogador, que comprou propriedades publicitárias no uniforme da equipe, o clube quitou a punição na Fifa e abriu espaço para uma reformulação de peso. O próprio camisa 10 entrou em ação como articulador nos bastidores e convenceu Arthur e Philippe Coutinho a reforçarem o meio-campo. A presença do craque também abriu portas para as chegadas de Rodinei e Everton Cebolinha, que, apelidados pelo próprio astro, formaram os \"Vingadores da Vila\". Mais leve após a disputa da Copa do Mundo e rodeado por amigos que elevaram o patamar técnico da equipe, Neymar liderou a reação santista no returno do Campeonato Brasileiro, com direito à quarta melhor campanha como visitante de toda a competição. Com sinalizador no gramado, Neymar comemora a classificação do Santos à Libertadores Influência política e contrato renovado O peso de Neymar no Santos extrapolou até o departamento de futebol. Em novembro, Neymar Pai foi contratado como CEO do clube e tornou-se peça-chave na campanha que garantiu a reeleição do presidente Marcelo Teixeira com 59% dos votos. Para o torcedor, a principal notícia de encerramento de ano veio no papel, com a renovação de contrato de Neymar até dezembro de 2027. Agora, com o time mais",
+          "manchete": false
+        },
+        {
+          "n": 3,
+          "titulo": "Neymar mostra autorizao do Santos para negociar com clubes em 2011 - 29/01/2014 - Esporte - Folha de S.Paulo",
+          "url": "https://www1.folha.uol.com.br/esporte/2014/01/1404611-neymar-divulga-autorizacao-do-santos-para-se-transferir-em-2011.shtml",
+          "dominio": "folha.uol.com.br",
+          "data": "Tue, 29 Dec 2026 06:16:00 GMT",
+          "trecho": "Neymar mostra autorizao do Santos para negociar com clubes em 2011 O atacante Neymar divulgou nesta quarta-feira em seu Twitter uma carta, emitida em novembro de 2011, em que o Santos o autoriza a acertar a sua transferncia para qualquer outro clube. A carta diz que Neymar pode \"concretizar eventual transferncia, desde que isso somente ocorra a partir de 2014 e respeite os termos do contrato mantido com o Santos Futebol Clube\". [...] Outros 30 milhes de euros (R$ 99 milhes) foram repassados quando o negcio foi concretizado. \"O Neymar s sairia do Santos para o Barcelona. Se eu falo que fiz um pr-negcio em 2011, iriam falar que ele j estava negociado. Meu trabalho era blindar e potencializar o lucro. Naquele momento, vimos o cavalo selado passar dez vezes\", afirmou o empresrio, que citou Ganso, ex-companheiro do filho no Santos, como exemplo de um jogador que perdeu o tempo de ser negociad",
+          "completo": "Neymar mostra autorizao do Santos para negociar com clubes em 2011 O atacante Neymar divulgou nesta quarta-feira em seu Twitter uma carta, emitida em novembro de 2011, em que o Santos o autoriza a acertar a sua transferncia para qualquer outro clube. A carta diz que Neymar pode \"concretizar eventual transferncia, desde que isso somente ocorra a partir de 2014 e respeite os termos do contrato mantido com o Santos Futebol Clube\". O documento est assinado por Luis Alvaro de Oliveira Ribeiro, presidente do clube paulista em 2011. O pai do atacante, Neymar da Silva, admitiu na tera-feira ter recebido dinheiro antecipado do Barcelona. O empresrio confirmou que sua empresa, a N&N Sports, recebeu 10 milhes de euros (R$ 33 milhes) em 2011 do time catalo para assegurar que o jogador mudasse para o Barcelona a partir do meio de 2014, quando expiraria seu contrato com a equipe brasileira. Outros 30 milhes de euros (R$ 99 milhes) foram repassados quando o negcio foi concretizado. \"O Neymar s sairia do Santos para o Barcelona. Se eu falo que fiz um pr-negcio em 2011, iriam falar que ele j estava negociado. Meu trabalho era blindar e potencializar o lucro. Naquele momento, vimos o cavalo selado passar dez vezes\", afirmou o empresrio, que citou Ganso, ex-companheiro do filho no Santos, como exemplo de um jogador que perdeu o tempo de ser negociado. O empresrio disse tambm que a N&N tinha autorizao do Santos para fazer esse pr-acordo, o que livraria o Barcelona de uma possvel acusao de aliciamento. Os 40 milhes de euros (R$ 130 milhes) pagos N&N so a parte mais polmica do investimento feito pelo Barcelona para ter Neymar. Aps uma crise que derrubou o presidente Sandro Rosell, o clube anunciou na semana passada que gastou 86,2 milhes (R$ 280 milhes) na contratao do jogador, concretizada em maio de 2013 -o Santos ficou com 17 milhes de euros (R$ 56,1 milhes). \" N&N uma empresa que trabalhou para capitalizar com a sada do Neymar. Fiz esse investimento em 2011 para a sada dele em 2014. Ela foi paga por isso\", disse o agente, em entrevista ESPN Brasil. De acordo com Neymar da Silva, a sada prematura do atacante para o Barcelona foi motivada por medo de um fracasso brasileiro na Copa das Confederaes e fez com que ele perdesse dinheiro, j que o valor que receberia caso esperasse o fim do contrato com o Santos seria muito maior. \"Ele podia sair por zero dinheiro em 2014, e eu teria mais de 120 milhes (R$ 396 milhes) sozinho, porque havia propostas de outros clubes nesse valor\". --- --- --- Reproduo/Twitter/NeymarJrSite O documento divulgado pelo atacante Neymar em seu Twitter O documento divulgado pelo atacante Neymar em seu Twitter Livraria da Folha De Volta Para o Futuro - 30 Aniversrio Trilogia (DVD) Box 100 Shows Para Assistir Antes de Morrer (DVD) Confira os principais eventos esportivos de 2018 Veja quais são os países que disputarão a Copa de 2018 e números de todos os Mundiais Especial conta as histórias por trás de camisas que marcaram as Copas do Mundo Folha vai aos estádios da Série A e verifica onipresença de xingamentos; confira especial Envie sua notcia Siga a folha Festival Blu-ray + Livraria Livraria da Folha O Poder da Autorresponsabilidade Just Dance 2014 (Wii) Giallo - Vol. 4 (DVD) Capito Amrica: Guerra Civil (Blu-Ray) FEAR 3 (PC)",
+          "manchete": false
+        },
+        {
+          "n": 4,
+          "titulo": "Neymar se manifesta sobre desaparecimento de goleiro do Santos em Búzios: 'Aparece, meu parceiro'",
+          "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNdzFzXzI2eWxNRkdMTVk2dkw4RTBpc1QycnRXYXh2V3FEWWJqYkVvOFZYODNvOHRvaFZJMkQ0Q09KTDVvdWJVdjVEblJZUkh4SDNVTTR3VF92SnBwLUhNX3VObUdXbjVOM243MDV6VkhLZHJUQThCUDlkOFk4ck9NWVpWWnFjaUw3RXVIOVl5RW12V0tVbEJjdWgwLWVDZU1aMjNkLWZFZ0dUZEpvd2t4N0hkOEVnVFJBTmdwWnNrV0Z2OFJCdDRpOWNmcFp1NGJrSnB1NVV1b2pydTBKemU5SnFndldzLWs1Ti1EY9IB-wFBVV95cUxOWmFKRTVsV0hTZDlXdzhEb3ZiRHFZU185ejZmRjZsNXN1MXNnb01ENFpVSUJkWGtIM2RPQmZGaVJMYWQ5Nll0cFQ3czFVSExiMUVRS3ZXaVNqVi1DR0FYWDNtQlAtS0pyLXhnaXU3WHN0Q1ZpYTAyWEJFM3k3NHhYZTA0dWhxeU8zbE1rNV9oajZuR253VS1VZWZRWDJiU2NxeW5kb2dBbVZSeHFwQVgxTEdXN3UtYzhKd1c2RXZJRGtlTlJYS0tsTFNjM294VUpTb2l0VjBlQnBlS2o3OTF4MFV6cTM0clA2Ulo2dFJOblQyMzhpdXlTbjFMSQ?oc=5",
+          "dominio": "g1.globo.com",
+          "data": "2026-12-30",
+          "trecho": "Neymar se manifesta sobre desaparecimento de goleiro do Santos em Búzios: 'Aparece, meu parceiro'",
+          "completo": "",
+          "manchete": true
+        },
+        {
+          "n": 5,
+          "titulo": "Neymar se manifesta sobre desaparecimento de goleiro do Santos em Búzios: ‘Tu é forte’",
+          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNSjZzckxIV2l2OHFTNTRRdTFTMmFJbWlNd29pN0RFWEdGaTR6ZENhM19ybE11a3pKRVRhY2R4S2hYMy1rYjhjekcyM2RCamo3dEZhbFFYcXJndGZZT0FoaHhDd2VFbnpFOEp1b0Fnb1JCWHRDUlNWMG82bHBTbm9Ralo3aDY2NmY4SGNBZXVxTFpqM0htY3hCb1plalM1VFJHWUUzY2pWLUk2a0VTd09HWUNyNUZiZm5BanFVYkRWZUJId2xRd0tRVWxhdzbSAdIBQVVfeXFMT2FTaWtXWVloZnBSTHBNQ3hEM21PNlRJYjhMd0NpdVFmU3M0T3ZvUUYySy05cFBRUElMQTI0cDQwUUZ0SWZnTlNlQlFnS3NpdlNWT0xpbm9peVR4Wmo4Yjg3WjhkZ1NaZmJvREloWi1DUFBJSHVFOUFtbWIydTk4RlBSVGJRcGlMVjFFUVo0aEtFeHRHR3Z2M1hoaGlLeHBsRTVFRm8xTXdpcW9BZlN6SXVLQmNhZkhBV1hpTWJYbU11b09ZdTVqaUE3SVJkNFB5a2JR?oc=5",
+          "dominio": "estadao.com.br",
+          "data": "2026-12-30",
+          "trecho": "Neymar se manifesta sobre desaparecimento de goleiro do Santos em Búzios: ‘Tu é forte’",
+          "completo": "",
+          "manchete": true
+        },
+        {
+          "n": 6,
+          "titulo": "Neymar se pronuncia sobre desaparecimento de Diógenes: \"Aparece meu parceiro\"",
+          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQWE11aDRHMVNVVTNWMUxkaWFoUWE5T1hjbG5vcFNmcklHMkIybnItN1RzVFlkODRRUzdRUWp3cEdqLThDQjNpby03Ump4cDQwaV9EVFVzdjduZHNFUkdJZkU0bkpORHlvQ0VxeUlmdVRlZllBY0NLcjU0R2Iya3V4N0p4NWRSQTh5cjRtaXNvbHFaX2pLYTdXak4ySU1aN2ZnNTFKS3BGVG0tUjdBQXhrTjFFdWxVZ2VHdlNIQVFlam5lUElJbFBv?oc=5",
+          "dominio": "cnnbrasil.com.br",
+          "data": "2026-12-30",
+          "trecho": "Neymar se pronuncia sobre desaparecimento de Diógenes: \"Aparece meu parceiro\"",
+          "completo": "",
+          "manchete": true
+        },
+        {
+          "n": 7,
+          "titulo": "Neymar se manifesta sobre desaparecimento de Diógenes e disponibiliza helicóptero para ajudar nas buscas",
+          "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPSk5pX0k1akRNaHlKU1dYYXo2TzhNUm9Fek5HSDhJVHpuRE8zcTl1VTQ4REZKY2liQUhoemYxUG9IZEVQTFZMWHAxN1hrZlZYb2ZSOGJFSGl4bG9FcEpiTkNrcUozWERhdWtpNXoyVGs4ODkyM1RBSm9NaEptNmNmSFVwVUMtZ1BwQ0gtS2FxREdNeTJPczF3dkNWMlRLbV9PQk9BaTFYYjQ2LXY4VHgxSzY3MWstRkFsdTJqQk1sODFUUlZMNnYzdFZ1T1U0d2haZzFWLXd2cXI?oc=5",
+          "dominio": "lance.com.br",
+          "data": "2026-12-30",
+          "trecho": "Neymar se manifesta sobre desaparecimento de Diógenes e disponibiliza helicóptero para ajudar nas buscas",
+          "completo": "",
+          "manchete": true
+        }
+      ],
+      "n": 4
+    }
+  ],
+  "roteiro": {
+    "gancho_fala": "Seleção Brasileira confirma amistosos contra Polônia e Suécia!",
+    "gancho_tela": "Brasil: Polônia e Suécia em março",
+    "cenas": [
+      {
+        "noticia": 1,
+        "fala": "A Seleção Brasileira já tem compromisso marcado para o início de dois mil e vinte e sete. A CBF confirmou dois amistosos na Europa em março. O Brasil enfrenta a Polônia no dia vinte e seis de março, na Inglaterra, e pega a Suécia no dia trinta, em solo sueco.",
+        "tela": "Seleção enfrenta Polônia e Suécia",
+        "editoria": "seleção",
+        "destaque": "2 amistosos",
+        "imagens": [
+          "soccer ball net goal",
+          "stadium crowd night",
+          "referee whistle"
+        ],
+        "imagem_ia": "a football stadium at night seen from the stands, floodlights on, ball resting on the penalty spot",
+        "imagem_mostra": "gramado de estádio de futebol profissional, à noite, com público",
+        "imagem_evita": "futebol americano, crianças jogando, bola antiga de couro",
+        "carimbo": "CONVOCADOS",
+        "contexto": "calendário de amistosos da Seleção",
+        "de": "Brasil",
+        "detalhes": [
+          "março de 2027",
+          "2 jogos"
+        ],
+        "itens": [
+          "Polônia",
+          "Suécia"
+        ],
+        "liga": "Amistoso da Seleção",
+        "modelo": "convocacao",
+        "nome": "Brasil",
+        "para": "Europa",
+        "imagem_prompt": "soccer ball net goal"
+      },
+      {
+        "noticia": 2,
+        "fala": "No mercado da bola, o Corinthians anunciou um novo acordo de patrocínio com a empresa de consórcio Ademicon. A parceria vai até o final de dois mil e vinte e nove.",
+        "tela": "Corinthians anuncia novo patrocinador",
+        "editoria": "mercado da bola",
+        "destaque": "até 2029",
+        "imagens": [
+          "soccer team training pitch",
+          "stadium scoreboard lights",
+          "football manager clipboard"
+        ],
+        "imagem_ia": "a modern football training ground with lush green grass and floodlights",
+        "imagem_mostra": "centro de treinamento de futebol com gramado verde",
+        "imagem_evita": "basquete, quadra coberta, torcida com outra camisa",
+        "carimbo": "ACERTADO",
+        "contexto": "acordo de patrocínio com o clube",
+        "de": "Corinthians",
+        "detalhes": [
+          "até 2029"
+        ],
+        "itens": [
+          "Ademicon"
+        ],
+        "liga": "Brasileirão",
+        "modelo": "contratacao",
+        "nome": "Corinthians",
+        "para": "Ademicon",
+        "imagem_prompt": "soccer team training pitch"
+      },
+      {
+        "noticia": 3,
+        "fala": "E Romelu Lukaku negocia com o Celta de Vigo, da Espanha. Houve proposta inicial, mas o alto salário trava o avanço das conversas.",
+        "tela": "Lukaku negocia com Celta de Vigo",
+        "editoria": "mercado da bola",
+        "destaque": "Celta de Vigo",
+        "imagens": [
+          "football player signing contract",
+          "soccer stadium exterior day",
+          "football boot on grass"
+        ],
+        "imagem_ia": "a professional football player walking on a green pitch during sunset",
+        "imagem_mostra": "jogador de futebol em gramado verde durante o pôr do sol",
+        "imagem_evita": "tênis de corrida, quadra de tênis, pista de atletismo",
+        "carimbo": "EM NEGOCIAÇÃO",
+        "contexto": "salário trava avanço do acordo",
+        "de": "Representantes",
+        "detalhes": [],
+        "itens": [
+          "Romelu Lukaku",
+          "Celta de Vigo"
+        ],
+        "liga": "LaLiga",
+        "modelo": "negociacao",
+        "nome": "Romelu Lukaku",
+        "para": "Celta de Vigo",
+        "imagem_prompt": "football player signing contract"
+      },
+      {
+        "noticia": 4,
+        "editoria": "resultados",
+        "tela": "Placares de ontem",
+        "destaque": "",
+        "imagens": [],
+        "imagem_prompt": "scoreboard",
+        "imagem_ia": "",
+        "fala": "E ontem teve bola rolando. Na Premier League: Hull City zero, Leeds United cinco. Tottenham Hotspur um, Brighton & Hove Albion um. Everton zero, Manchester City zero.",
+        "placar": {
+          "competicao": "Premier League",
+          "liga": "eng.1",
+          "dia": "2026-12-29",
+          "jogos": [
+            {
+              "id": "401879190",
+              "liga": "eng.1",
+              "competicao": "Premier League",
+              "inicio": "2026-12-29T19:30:00.000Z",
+              "dia": "2026-12-29",
+              "estado": "post",
+              "situacao": "STATUS_FULL_TIME",
+              "detalhe": "Finalizado",
+              "adiado": false,
+              "final": true,
+              "mandante": "Hull City",
+              "visitante": "Leeds United",
+              "gols_mandante": 0,
+              "gols_visitante": 5,
+              "penaltis": null
+            },
+            {
+              "id": "401879186",
+              "liga": "eng.1",
+              "competicao": "Premier League",
+              "inicio": "2026-12-29T19:30:00.000Z",
+              "dia": "2026-12-29",
+              "estado": "post",
+              "situacao": "STATUS_FULL_TIME",
+              "detalhe": "Finalizado",
+              "adiado": false,
+              "final": true,
+              "mandante": "Tottenham Hotspur",
+              "visitante": "Brighton & Hove Albion",
+              "gols_mandante": 1,
+              "gols_visitante": 1,
+              "penaltis": null
+            },
+            {
+              "id": "401879192",
+              "liga": "eng.1",
+              "competicao": "Premier League",
+              "inicio": "2026-12-29T20:15:00.000Z",
+              "dia": "2026-12-29",
+              "estado": "post",
+              "situacao": "STATUS_FULL_TIME",
+              "detalhe": "Finalizado",
+              "adiado": false,
+              "final": true,
+              "mandante": "Everton",
+              "visitante": "Manchester City",
+              "gols_mandante": 0,
+              "gols_visitante": 0,
+              "penaltis": null
+            }
+          ]
+        }
+      }
+    ],
+    "titulo": "Seleção: amistosos confirmados para março | VARzeiro",
+    "descricao": "A Seleção Brasileira enfrenta Polônia e Suécia em março. Corinthians fecha patrocínio e Lukaku negocia na Espanha.",
+    "pergunta": "Qual seleção vai surpreender em dois mil e vinte e sete? 👇",
+    "hashtags": [
+      "selecaobrasileira",
+      "futebol",
+      "corinthians"
+    ],
+    "cartao_avisos": [],
+    "fechamento_fala": "Esse foi o giro da bola do VARzeiro. Amanhã tem mais: segue o canal.",
+    "fechamento_tela": "Amanhã tem *mais*",
+    "serie": "Giro da bola"
+  },
+  "duracao_estimada": 63,
+  "alertas": [],
+  "historico": [
+    {
+      "ts": "2026-12-30T13:37:26.835Z",
+      "acao": "criada"
+    },
+    {
+      "ts": "2026-12-30T13:41:58.418Z",
+      "acao": "ajuste: O revisor do canal achou estes problemas. Corrija TODOS, mudando só o texto (os fatos e as fontes não mudam):\n- detalhe "
+    },
+    {
+      "ts": "2026-12-30T13:42:20.103Z",
+      "acao": "ajuste: O revisor do canal achou estes problemas. Corrija TODOS, mudando só o texto (os fatos e as fontes não mudam):\n- revisor:"
+    },
+    {
+      "ts": "2026-12-30T13:42:38.968Z",
+      "acao": "revisor: aprovar depois de 2 correção(ões)"
+    },
+    {
+      "ts": "2026-12-30T13:42:59.128Z",
+      "acao": "aprovada"
+    },
+    {
+      "ts": "2026-12-30T13:42:59.128Z",
+      "acao": "aprovada pelo agente revisor"
+    }
+  ],
+  "descartes_edicao": 0,
+  "revisor": {
+    "modo": "sozinho",
+    "problemas": [],
+    "decisao": "aprovar",
+    "motivos": [],
+    "avisos": [],
+    "tentativas": 2,
+    "passos": [
+      "ajustar (2 problemas)",
+      "ajustar (1 problema)",
+      "aprovar"
+    ],
+    "em": "2026-12-30T13:42:38.968Z"
+  },
+  "versao": 3,
+  "redator": {
+    "corrigiu": [],
+    "recusou": [],
+    "barrou": [],
+    "avisos": [],
+    "em": "2026-12-30T13:42:38.968Z",
+    "vez": 1
+  },
+  "placar_ontem": {
+    "dia": "2026-12-29",
+    "fonte": "espn",
+    "jogos": [
+      {
+        "id": "401879190",
+        "liga": "eng.1",
+        "competicao": "Premier League",
+        "inicio": "2026-12-29T19:30:00.000Z",
+        "dia": "2026-12-29",
+        "estado": "post",
+        "situacao": "STATUS_FULL_TIME",
+        "detalhe": "Finalizado",
+        "adiado": false,
+        "final": true,
+        "mandante": "Hull City",
+        "visitante": "Leeds United",
+        "gols_mandante": 0,
+        "gols_visitante": 5,
+        "penaltis": null
+      },
+      {
+        "id": "401879186",
+        "liga": "eng.1",
+        "competicao": "Premier League",
+        "inicio": "2026-12-29T19:30:00.000Z",
+        "dia": "2026-12-29",
+        "estado": "post",
+        "situacao": "STATUS_FULL_TIME",
+        "detalhe": "Finalizado",
+        "adiado": false,
+        "final": true,
+        "mandante": "Tottenham Hotspur",
+        "visitante": "Brighton & Hove Albion",
+        "gols_mandante": 1,
+        "gols_visitante": 1,
+        "penaltis": null
+      },
+      {
+        "id": "401879192",
+        "liga": "eng.1",
+        "competicao": "Premier League",
+        "inicio": "2026-12-29T20:15:00.000Z",
+        "dia": "2026-12-29",
+        "estado": "post",
+        "situacao": "STATUS_FULL_TIME",
+        "detalhe": "Finalizado",
+        "adiado": false,
+        "final": true,
+        "mandante": "Everton",
+        "visitante": "Manchester City",
+        "gols_mandante": 0,
+        "gols_visitante": 0,
+        "penaltis": null
+      }
+    ]
+  },
+  "limites": {
+    "duracao_max_seg": 95
+  },
+  "telegram_msg": 341,
+  "mensagens": [
+    340,
+    341
+  ],
+  "aprovada_em": "2026-12-30T13:42:59.128Z",
+  "producao_pedida": "2026-12-30T13:42:59.128Z"
+}
