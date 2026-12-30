@@ -213,3 +213,4 @@
 {"video_id":"V261222-5","data":"2026-12-29T23:31:30.511Z","status":"publicado","rede":"youtube","url":"https://youtu.be/fydeE7OFm6A","via":"youtube_api","titulo":"Por que o futebol feminino já foi proibido? | VARzeiro"}
 {"video_id":"V261230-1","data":"2026-12-30T13:46:47.934Z","status":"aguardando_aprovacao","categoria":"giro","duracao":60.508005,"gancho":"Seleção Brasileira confirma amistosos contra Polônia e Suécia!","titulo":"Seleção: amistosos confirmados para março | VARzeiro","cenas":4,"imagens":0,"minutos_producao":2.7,"trilha":"propria-pulso.mp3"}
 {"video_id":"V261230-1","data":"2026-12-30T13:46:47.936Z","status":"aprovado","titulo":"Seleção: amistosos confirmados para março | VARzeiro","duracao":60.508005,"edicao":"dia"}
+{"video_id":"V261230-1","data":"2026-12-30T13:47:20.113Z","status":"agendado","via":"buffer_api","rede":"tiktok","publica_em":"2026-12-30T15:30:00.000Z","titulo":"Seleção: amistosos confirmados para março | VARzeiro"}
