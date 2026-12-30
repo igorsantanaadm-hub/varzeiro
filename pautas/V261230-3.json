@@ -695,15 +695,14 @@
         "destaque": "29",
         "contexto": "Número de partidas disputadas pelo jogador no clube.",
         "imagens": [
-          "empty old stadium stands",
-          "vintage soccer ball on turf"
+          "soccer player counting on abacus numbers"
         ],
-        "imagem_ia": "Empty old concrete stadium stands with a vintage soccer ball resting on the turf below.",
+        "imagem_ia": "soccer player counting on abacus numbers",
         "imagem_mostra": "Arquibancada de cimento antiga e vazia com uma bola de futebol clássica no gramado inferior.",
         "imagem_evita": "Torcedores com camisas atuais, estádios cobertos modernos e telões de LED gigantes.",
         "noticia": 1,
         "editoria": "Brasileirão",
-        "imagem_prompt": "empty old stadium stands",
+        "imagem_prompt": "soccer player counting on abacus numbers",
         "modelo": ""
       },
       {
@@ -756,6 +755,10 @@
     {
       "ts": "2026-12-30T23:03:02.286Z",
       "acao": "aprovada pelo agente revisor"
+    },
+    {
+      "ts": "2026-12-30T23:12:39.416Z",
+      "acao": "revisor: refazer vídeo (no vídeo: No segundo 23, a tela mostra o número 26 enquanto a fala diz 29 partidas.)"
     }
   ],
   "revisor": {
@@ -786,5 +789,21 @@
     "vez": 1
   },
   "aprovada_em": "2026-12-30T22:57:53.357Z",
-  "producao_pedida": "2026-12-30T22:57:53.357Z"
+  "producao_pedida": "2026-12-30T23:12:39.416Z",
+  "estilo": "palco",
+  "revisor_video": {
+    "refeitos": 1,
+    "motivos": [
+      "no vídeo: No segundo 23, a tela mostra o número 26 enquanto a fala diz 29 partidas."
+    ],
+    "trocas": [
+      {
+        "cena": 3,
+        "termos": "soccer player counting on abacus numbers"
+      }
+    ],
+    "sem_imagem": []
+  },
+  "imagens_refazer": [],
+  "imagens_recusadas": []
 }
