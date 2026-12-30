@@ -1,7 +1,7 @@
 {
   "id": "V261222-6",
   "criada_em": "2026-12-22T22:27:42.586Z",
-  "status": "com_video",
+  "status": "video_aprovado",
   "categoria": "atemporal",
   "reserva": true,
   "edicao": {
@@ -923,6 +923,18 @@
     {
       "ts": "2026-12-30T20:41:08.550Z",
       "acao": "refazer vídeo a pedido do Igor (vídeo antigo começava com a tela preta)"
+    },
+    {
+      "ts": "2026-12-30T20:55:06.782Z",
+      "acao": "vídeo produzido"
+    },
+    {
+      "ts": "2026-12-30T20:55:06.786Z",
+      "acao": "vídeo aprovado"
+    },
+    {
+      "ts": "2026-12-30T20:55:06.788Z",
+      "acao": "vídeo aprovado pelo agente revisor"
     }
   ],
   "revisor": {
@@ -955,11 +967,11 @@
     "wikimedia:File:Vintage Sport Billy FIFA Soccer Character Watch By Bradley, Swiss-Made, Analog (Mechanical - Hand Wind), Measures 30mm x 36mm, Original Red Plastic Band (14411167854).jpg"
   ],
   "video": {
-    "produzido_em": "2026-12-23T21:28:33.024Z",
-    "duracao": 44,
-    "tamanho_mb": 8.2,
-    "file_id": "BAACAgEAAxkDAAPzayw9AAHIGAsCaV8i6dcYHyX2YlKtAAIsCQAC0HphRaDCSDiNclm4PQQ",
-    "telegram_msg": 243,
+    "produzido_em": "2026-12-30T20:55:06.782Z",
+    "duracao": 46.4,
+    "tamanho_mb": 6.8,
+    "file_id": "BAACAgEAAxkDAAIBXms1b6o0q2nf8hBxyZZu7UqGwoe8AAKXDQACh7-xRSV-z2aiLl8oPQQ",
+    "telegram_msg": 350,
     "prompts": [
       "soccer ball on grass",
       "soccer stadium aerial",
@@ -969,12 +981,12 @@
       "empty stadium seats",
       "stadium lights night"
     ],
-    "minutos_producao": 10,
+    "minutos_producao": 11.8,
     "voz": "Gemini (Puck)",
     "trilha": {
-      "arquivo": "propria-pulso.mp3",
-      "id": "propria-pulso",
-      "titulo": "Pulso — eletrônico, baixo pulsando, bumbo reto (110 bpm)",
+      "arquivo": "propria-documentario.mp3",
+      "id": "propria-documentario",
+      "titulo": "Documentário — piano de feltro e cordas, sem bateria forte (80 bpm)",
       "autor": "Robô Jararaca (ferramentas/compor.py)",
       "licenca": "própria",
       "fonte": "composta por código, sem amostras de terceiros; copiada do Jararaca (mesmo dono)",
@@ -982,25 +994,24 @@
     },
     "problemas": [],
     "avisos_fabrica": [
-      "começa com a tela preta",
-      "termina com a tela preta",
-      "imagem parada por 8,0 s (a partir de 23,8 s)"
+      "som estourando: pico em -0,9 dB (máximo -1)"
     ],
-    "versao": 2,
+    "consertos_fabrica": [],
+    "versao": 3,
     "imagens": [
       [
         {
-          "id": "pixabayv:202759",
-          "banco": "video",
-          "credito": "Pixabay / Matthias_Groeneveld",
+          "id": "tema:openverse:fa428b57-dc05-4604-8efd-e60d8d73c927",
+          "banco": "temas",
+          "credito": "",
           "ia": false,
-          "video": true,
+          "video": false,
           "do_acervo": false
         },
         {
-          "id": "openverse:d30c1dd6-39be-4d59-84e1-1ba7c72422c4",
-          "banco": "openverse",
-          "credito": "martha_chapa95 / CC BY 2.0",
+          "id": "tema:openverse:39d6428b-914f-4481-b80b-69ef63505b2f",
+          "banco": "temas",
+          "credito": "",
           "ia": false,
           "video": false,
           "do_acervo": false
@@ -1008,54 +1019,59 @@
       ],
       [
         {
-          "id": "pixabayv:239973",
-          "banco": "video",
-          "credito": "Pixabay / Valentin_Aleksandrov",
+          "id": "tema:wikimedia:File:Olympic stadium munich - Flickr - markus spiske.jpg",
+          "banco": "temas",
+          "credito": "",
           "ia": false,
-          "video": true,
+          "video": false,
           "do_acervo": false
         },
         {
           "id": "pixabay:488714",
           "banco": "pixabay",
-          "credito": "Pixabay / jarmoluk",
+          "credito": "",
           "ia": false,
           "video": false,
           "do_acervo": false
         }
       ],
-      [],
+      [
+        {
+          "id": "",
+          "banco": "",
+          "credito": "",
+          "ia": false,
+          "video": false,
+          "do_acervo": false
+        },
+        {
+          "id": "",
+          "banco": "",
+          "credito": "",
+          "ia": false,
+          "video": false,
+          "do_acervo": false
+        }
+      ],
       [
         {
           "id": "pixabayv:190007",
           "banco": "video",
-          "credito": "Pixabay / ninosouza",
-          "ia": false,
-          "video": true,
-          "do_acervo": false
-        },
-        {
-          "id": "openverse:9ff83ea8-4886-4595-ad0a-af25d008d6f8",
-          "banco": "openverse",
-          "credito": "Gareth1953 All Right Now / CC BY 2.0",
+          "credito": "",
           "ia": false,
           "video": false,
           "do_acervo": false
         }
       ]
     ],
-    "creditos": [
-      "Pixabay / Matthias_Groeneveld",
-      "martha_chapa95 / CC BY 2.0",
-      "Pixabay / Valentin_Aleksandrov",
-      "Pixabay / jarmoluk",
-      "Pixabay / ninosouza",
-      "Gareth1953 All Right Now / CC BY 2.0"
-    ],
-    "aprovado_em": "2026-12-23T21:28:33.028Z"
+    "creditos": [],
+    "aprovado_em": "2026-12-30T20:55:06.786Z"
   },
   "mensagens": [
     232,
-    243
-  ]
+    243,
+    350
+  ],
+  "estilo": "pecas3d",
+  "revisor_agendar": "2026-12-30T20:55:06.788Z"
 }
