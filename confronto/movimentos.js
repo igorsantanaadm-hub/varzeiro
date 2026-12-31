@@ -11,6 +11,8 @@ const BASES = {
   '3-4-2-1': { ...LINHA3, 9: [50, 81], 10: [67, 65], 11: [33, 65] },
   '3-4-3': { ...LINHA3, 9: [50, 81], 10: [80, 70], 11: [20, 70] },
   '3-5-2': { ...LINHA3, 9: [40, 78], 10: [60, 78], 11: [50, 57] },
+  '3-4-1-2': { ...LINHA3, 9: [50, 62], 10: [67, 80], 11: [33, 80] },
+  '3-1-4-2': { ...LINHA3, 2: [87, 52], 3: [13, 52], 4: [50, 17], 5: [72, 20], 6: [28, 20], 8: [50, 36], 7: [63, 55], 11: [37, 55], 9: [68, 80], 10: [32, 80] },
 };
 // papel → lugar, em cada família de formação
 const COMUM = { goleiro: 1, lateral_dir: 2, lateral_esq: 3, centroavante: 9 };
@@ -23,6 +25,8 @@ const PAPEIS = {
   '3-4-2-1': { ...COMUM, zagueiro_dir: 6, zagueiro_esq: 4, volante: 8, meia_dir: 7, meia_esq: 8, ponta_dir: 10, ponta_esq: 11 },
   '3-4-3': { ...COMUM, zagueiro_dir: 6, zagueiro_esq: 4, volante: 8, meia_dir: 7, meia_esq: 8, ponta_dir: 10, ponta_esq: 11 },
   '3-5-2': { ...COMUM, zagueiro_dir: 6, zagueiro_esq: 4, volante: 8, meia_dir: 7, meia_esq: 8, ponta_dir: 10, ponta_esq: 9 },
+  '3-4-1-2': { ...COMUM, centroavante: 10, zagueiro_dir: 6, zagueiro_esq: 4, volante: 8, meia_dir: 7, meia_esq: 9, ponta_dir: 10, ponta_esq: 11 },
+  '3-1-4-2': { ...COMUM, zagueiro_dir: 5, zagueiro_esq: 6, volante: 8, meia_dir: 7, meia_esq: 11, ponta_dir: 9, ponta_esq: 10 },
 };
 const TUDO = [50, 50, 1], outro = l => (l === 'dir' ? 'esq' : 'dir');
 

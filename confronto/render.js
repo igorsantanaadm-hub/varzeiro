@@ -15,7 +15,7 @@ const naLegenda = f => f.replace(/quatro três três|four three three/, '4-3-3')
 const semSobra = l => (l.length > 1 && l[l.length - 1].split(' ').length < 3 ? l.slice(0, -2).concat(l.slice(-2).join(' ')) : l);   // legenda não termina com 1 ou 2 palavras soltas
 const hora = s => { const m = Math.round(s * 1000), d = (n, k = 2) => String(n).padStart(k, '0'); return `${d(Math.floor(m / 3600000))}:${d(Math.floor(m / 60000) % 60)}:${d(Math.floor(m / 1000) % 60)},${d(m % 1000, 3)}`; };
 
-// o = { nome, blocos, times: [timeA, timeB], idiomas: ['pt'], pasta, soQuadros, audios } — audios prontos = { pt: [{ destino, duracao }] } (o robô grava com a voz do canal)
+// o = { nome, blocos, times: [timeA, timeB, ... até 7], idiomas: ['pt'], pasta, soQuadros, audios } — audios prontos = { pt: [{ destino, duracao }] } (o robô grava com a voz do canal)
 async function renderizar(o) {
   const { nome, idiomas, pasta } = o, dois = idiomas.length > 1; fs.mkdirSync(pasta, { recursive: true });
   let ultimo = null, camAntes = [50, 50, 1];
@@ -45,7 +45,7 @@ async function renderizar(o) {
   });
   for (const id of idiomas) fs.writeFileSync(path.join(pasta, `${nome}-${id}.srt`), srt[id].join('\n'));
   const pronto = (T, l) => T && Object.assign({}, T, T.lugares ? { linhas: linhasDe(T, l) } : {});
-  const dados = { times: { A: pronto(o.times[0], 'A'), B: pronto(o.times[1], 'B') }, blocos, legendas, idioma: idiomas[0] };
+  const dados = { times: Object.fromEntries(o.times.map((T, i) => ['ABCDEFG'[i], pronto(T, 'ABCDEFG'[i])])), blocos, legendas, idioma: idiomas[0] };
 
   // 3. a imagem, uma vez só
   const { chromium } = require('playwright-core');

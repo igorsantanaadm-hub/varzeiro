@@ -1526,6 +1526,39 @@ t('placar: config — ligas com código e nome, edições com tipo e largada', (
     assert.ok(!/undefined/.test(pa.formatarPauta(p)));
     assert.strictEqual(require('./revisor').decidirVideo(p, { checagem: { problemas: [] } }, cfgReal, new Date('2026-12-28T20:00:00Z')).acao, 'aprovar');
   });
+  t('tática: mesmo técnico, um desenho por ano: ordem no rodízio, cenas, corte de ano ruim e pauta sem votação', () => {
+    const LT = require('../confronto/linha-do-tempo'), { BASES } = require('../confronto/movimentos');
+    assert.deepStrictEqual(Object.keys(LT.DESTAQUES).sort(), Object.keys(BASES).sort(), 'toda formação que sabemos desenhar tem o que dizer');
+    assert.strictEqual(tt.proximoTipo([pauta('V1', 'duelo', 'a', '2026-12-28T20:00:00Z')]), 'tecnico');
+    assert.strictEqual(tt.proximoTipo([pauta('V1', 'tecnico', 'a', '2026-12-28T20:00:00Z')]), 'em_alta');
+    for (const x of temas.tecnicos) {
+      assert.ok(x.chave && x.nome && x.tecnico && x.clube && (x.uniforme || temas.uniformes[x.clube]) && x.jogos.length >= 4 && x.jogos.length <= 7, x.chave);
+      for (const j of x.jogos) assert.ok(j.ano && j.liga && j.time && j.partida && /^\d{8}$/.test(j.data), x.chave + ' ' + j.ano);
+      assert.strictEqual(new Set(x.jogos.map(j => j.ano)).size, x.jogos.length, x.chave + ': um jogo por ano, senão o "comenta o ano" confunde');
+    }
+    const tema = { chave: 'tec', nome: 'Fulano no Clube', tecnico: 'Fulano', clube: 'Clube' };
+    const times = ['4-1-4-1', '4-2-3-1', '3-4-1-2', '3-1-4-2', '3-4-2-1'].map((formacao, i) => Object.assign(tt.timeDaLista({ nome: 'Clube ' + (2020 + i), formacao, uniforme: h('santos62').uniforme, lugares: Array.from({ length: 11 }, (_, k) => 'Jogador' + 'ABCDEFGHIJK'[k]) }), { ano: 2020 + i, partida: 'final', formacao_da_espn: true }));
+    const cenas = tt.cenasDoTecnico(tema, times);
+    assert.strictEqual(cenas.length, 6);
+    assert.ok(/3-1-4-2, três zagueiros, JogadorH sozinho/.test(cenas[4].fato) && !/[{}]/.test(cenas.map(x => x.fato).join()), cenas[4].fato);
+    cenas.slice(1).forEach((x, i) => { const l = LT.letra(i); assert.strictEqual(x.bloco.dono, l); assert.strictEqual(Object.keys(x.bloco.estado[l]).length, 11); if (i) assert.strictEqual(Object.values(x.bloco.antes[l]).filter(Boolean).length, 11); assert.ok(x.bloco.olha.every(o => x.bloco.estado[l][o.slice(1)])); });
+    const k = { cenas: cenas.map((_, i) => ({ n: i + 1, pt: 'Quem lembra dos cinco desenhos?', en: 'Who remembers?', tela: 'Desenho ' + i })), titulo: 'Fulano no Clube', descricao: 'Um desenho por ano.' };
+    const diz = pt => tt.conferirTexto({ cenas: k.cenas.map((x, i) => (i === 1 ? { ...x, pt } : x)) }, cenas, cfgReal).map(x => x.problema).join();
+    for (const x of ['Veiga armava atrás de Rony.', 'O Andreas apoiava a dupla.', 'Arias e Flaco serviam Vitor Roque.']) assert.match(diz(x), /onde o jogador ficava/, x);
+    for (const x of ['O Danilo ficava sozinho na frente da zaga.', 'O Andreas ficou atrás da dupla de ataque.', 'Três zagueiros, e o Endrick formava dupla com o Breno.']) assert.strictEqual(diz(x), '', x);
+    const m = tt.fechar('tecnico', times, cenas, k, [], []), menos = tt.fechar('tecnico', times, cenas, k, [2], []);
+    assert.deepStrictEqual([m.blocos.length, m.blocos[6].tipo, m.blocos[6].itens.length], [7, 'anos', 5]);
+    assert.deepStrictEqual(menos.blocos[5].itens.map(x => x.ano), ['2021', '2022', '2023', '2024']);
+    assert.ok(/quatro desenhos/.test(menos.blocos[0].pt) && menos.blocos[0].rotulo.pt === '4 TIMES, 4 DESENHOS' && menos.blocos[0].capa[0][0] === 'B', 'ano cortado: a capa acompanha');
+    assert.strictEqual(tt.fechar('tecnico', times, cenas, k, [2, 3], []), null);
+    const p = tt.montarPauta({ tipo: 'tecnico', chave: 'tec', nome: tema.nome, times, fatos: times.map(() => ({ afirmacoes: [], fontes: [] })), k, opcoes: [], ...m }, 'V261231-2', { nome: 'tatica', tipo: 'tatica', publicar_em: '2026-12-31T22:00:00.000Z' }, new Date('2026-12-31T19:43:00Z'), 10);
+    const leg = r.legendaRede(p, 'instagram');
+    assert.ok(/2020, 2021, 2022, 2023, 2024\. Comenta o ano!/.test(leg) && /Fontes: ESPN/.test(leg) && !/undefined|A\)/.test(leg), leg);
+    assert.deepStrictEqual(p.roteiro.cenas.map(x => x.noticia), [1, 2, 3, 4, 5]);
+    assert.ok(!/undefined/.test(pa.formatarPauta(p)));
+    assert.ok(!tt.registrarVoto('b', [Object.assign(p, { redes: { instagram: { id: 1 } } })]).registro, 'sem votação A, B, C');
+    assert.strictEqual(tt.trocasDaLegenda([{ nome: 'Clube 2023', formacao: '3-4-1-2' }]).reduce((v, [de, para]) => v.replaceAll(de, para), 'Dois mil e vinte e três: três quatro um dois.'), '2023: 3-4-1-2.');
+  });
   t('tática: quem recua no desenho é quem a matéria cita; apelido e uniforme dos clubes de hoje', () => {
     const nomes = ['Goleiro', 'Rafinha', 'Filipe Luís', 'Gerson', 'Caio', 'Marí', 'Arrascaeta', 'Willian Arão', 'Gabigol', 'Everton Ribeiro', 'Bruno Henrique'];
     const fla = tt.timeDaLista({ nome: 'Flamengo 2019', formacao: '4-2-3-1', lugares: nomes, uniforme: { camisa: '#C8102E', detalhe: '#17120F' } });

@@ -1,5 +1,5 @@
 # 🧠 Temas do post de tática (19h). Pode acrescentar, trocar a ordem ou apagar pelo site do GitHub.
-# Os três tipos se revezam: time em alta → time histórico → duelo. O robô pega o mais votado (/voto no Telegram) ou o primeiro ainda não usado.
+# Os quatro tipos se revezam: time em alta → time histórico → duelo → mesmo técnico. O robô pega o mais votado (/voto no Telegram) ou o primeiro ainda não usado.
 
 # Time em alta: o robô olha a tabela destas ligas (ESPN) e pega um dos líderes
 em_alta:
@@ -88,6 +88,62 @@ duelos:
   - [alemanha14, espanha12]
   - [bayern20, barcelona11]
 
+# Mesmo técnico, um desenho por ano. De 5 a 7 jogos, cada um com uma formação diferente (repetida ou sem escalação completa na ESPN fica de fora; com menos de 4, troca o tema).
+#   jogos: liga, data e time como nos históricos · ano = o que aparece na tela · partida = que jogo foi (a voz pode dizer)
+#   Sem votação A, B, C: o público comenta o ano.
+tecnicos:
+  - chave: abel_palmeiras
+    nome: Abel no Palmeiras
+    tecnico: Abel Ferreira
+    clube: Palmeiras
+    jogos:
+      - { ano: 2020, liga: conmebol.libertadores, data: '20210130', time: PAL, partida: 'final da Libertadores de 2020' }
+      - { ano: 2021, liga: conmebol.libertadores, data: '20211127', time: PAL, partida: 'final da Libertadores de 2021' }
+      - { ano: 2023, liga: bra.1, data: '20231206', time: PAL, partida: 'última rodada do Brasileirão, contra o Cruzeiro' }
+      - { ano: 2025, liga: conmebol.libertadores, data: '20251129', time: PAL, partida: 'final da Libertadores de 2025' }
+      - { ano: 2026, liga: bra.1, data: '20261121', time: PAL, partida: 'jogo do Brasileirão, em novembro' }
+  - chave: guardiola_city
+    nome: Guardiola no City
+    tecnico: Pep Guardiola
+    clube: Manchester City
+    jogos:
+      - { ano: 2018, liga: eng.1, data: '20180819', time: MCI, partida: 'Campeonato Inglês, contra o Huddersfield' }
+      - { ano: 2019, liga: eng.1, data: '20190817', time: MCI, partida: 'Campeonato Inglês, contra o Tottenham' }
+      - { ano: 2021, liga: uefa.champions, data: '20210529', time: MCI, partida: 'final da Champions, contra o Chelsea' }
+      - { ano: 2023, liga: eng.1, data: '20231104', time: MCI, partida: 'Campeonato Inglês, contra o Bournemouth' }
+      - { ano: 2024, liga: eng.1, data: '20241109', time: MCI, partida: 'Campeonato Inglês, contra o Brighton' }
+  - chave: simeone_atletico
+    nome: Simeone no Atlético
+    tecnico: Diego Simeone
+    clube: Atlético Madrid
+    uniforme: { camisa: '#D0202E', listra: '#FFFFFF', detalhe: '#1B2A4A', calcao: '#1B2A4A', meia: '#D0202E', numero: '#1B2A4A' }
+    jogos:
+      - { ano: 2014, liga: uefa.champions, data: '20140524', time: ATL, partida: 'final da Champions, contra o Real Madrid' }
+      - { ano: 2019, liga: esp.1, data: '20190825', time: ATL, partida: 'Campeonato Espanhol, contra o Leganés' }
+      - { ano: 2021, liga: esp.1, data: '20210522', time: ATL, partida: 'última rodada do Campeonato Espanhol, contra o Valladolid' }
+      - { ano: 2022, liga: esp.1, data: '20220319', time: ATL, partida: 'Campeonato Espanhol, contra o Rayo Vallecano' }
+      - { ano: 2024, liga: esp.1, data: '20240525', time: ATL, partida: 'última rodada do Campeonato Espanhol, contra a Real Sociedad' }
+  - chave: arteta_arsenal
+    nome: Arteta no Arsenal
+    tecnico: Mikel Arteta
+    clube: Arsenal
+    jogos:
+      - { ano: 2020, liga: eng.1, data: '20201108', time: ARS, partida: 'Campeonato Inglês, contra o Aston Villa' }
+      - { ano: 2021, liga: eng.1, data: '20211018', time: ARS, partida: 'Campeonato Inglês, contra o Crystal Palace' }
+      - { ano: 2022, liga: eng.1, data: '20220101', time: ARS, partida: 'Campeonato Inglês, contra o Manchester City' }
+      - { ano: 2023, liga: eng.1, data: '20230917', time: ARS, partida: 'Campeonato Inglês, contra o Everton' }
+      - { ano: 2024, liga: eng.1, data: '20240922', time: ARS, partida: 'Campeonato Inglês, contra o Manchester City' }
+  - chave: deschamps_franca
+    nome: Deschamps na França
+    tecnico: Didier Deschamps
+    clube: França
+    uniforme: { camisa: '#1F3A8A', detalhe: '#FFFFFF', calcao: '#FFFFFF', meia: '#D5202E', numero: '#FFFFFF' }
+    jogos:
+      - { ano: 2018, liga: fifa.world, data: '20180715', time: FRA, partida: 'final da Copa do Mundo, contra a Croácia' }
+      - { ano: 2021, liga: uefa.euro, data: '20210628', time: FRA, partida: 'oitavas da Eurocopa, contra a Suíça' }
+      - { ano: 2022, liga: fifa.world, data: '20221218', time: FRA, partida: 'final da Copa do Mundo, contra a Argentina' }
+      - { ano: 2024, liga: uefa.euro, data: '20240709', time: FRA, partida: 'semifinal da Eurocopa, contra a Espanha' }
+
 # Veículos de futebol que contam como "reconhecidos" só na tática (além dos do config.yml). Cada fato segue precisando de 2 sites diferentes.
 veiculos:
   - trivela.com.br
@@ -110,6 +166,14 @@ veiculos:
 # Como a torcida chama: nome na ESPN → nome no vídeo
 apelidos:
   Gabriel Barbosa: Gabigol
+  José Manuel López: Flaco López
+  Danilo Santos: Danilo
+  Allan Elias: Allan
+  Randal Kolo Muani: Kolo Muani
+  Bernardo Silva: Bernardo Silva
+  João Félix: João Félix
+  Diego Costa: Diego Costa
+  Gabriel Jesus: Gabriel Jesus
   Giorgian de Arrascaeta: Arrascaeta
   Éverton Ribeiro: Everton Ribeiro
   Fermín López: Fermín

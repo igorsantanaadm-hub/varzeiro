@@ -345,3 +345,9 @@
 ## 31/12/2026 — tática do PSG (V261229-2) sai em 01/01 às 15h
 - Pedido do Igor, a partir do aviso "falta a conferência" do Escritório. O vídeo tinha parado no erro da contagem de imagens; prazo renovado e produção refeita.
 - O conserto de 30/12 funcionou no Actions: o editor aprovou e o robô agendou sozinho. Placar da campanha conferido (14 jogos, 11 vitórias, 31 gols).
+
+## 31/12/2026 — tática "mesmo técnico, vários desenhos" entra no rodízio
+- Ideia do Igor (reel do @meetrenato), aprovada depois do piloto: 4º tipo das 19h, um jogo por ano e uma formação por jogo; fecha com "Comenta o ano".
+- Só escalação e formação da ESPN (sem pesquisa). Temas: Abel, Guardiola, Simeone, Arteta e Deschamps, conferidos um a um; menos de 4 desenhos, troca o tema.
+- Formações novas: 3-4-1-2 e 3-1-4-2 (valem para todos os tipos). A legenda agora troca por algarismo também no começo da frase ("Dois mil e...").
+- Problema: a sigla do time muda na ESPN em português (MNC virou MCI). Klopp, Ancelotti e Inzaghi ficaram fora: só 3 desenhos completos.
