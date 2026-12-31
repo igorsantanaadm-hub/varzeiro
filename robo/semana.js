@@ -208,8 +208,7 @@ function descricaoYoutube(roteiro, capitulosTexto, fontes, temPlacar) {
   if (capitulosTexto) partes.push('Capítulos:\n' + capitulosTexto);
   if ((fontes || []).length) partes.push('Fontes (cada notícia foi checada em 2 veículos ou fonte oficial):\n' +
     fontes.slice(0, 20).map(f => '• ' + r.nomeVeiculo(f.dominio) + ': ' + f.url).join('\n'));
-  partes.push((temPlacar ? 'Placares: ESPN (dados públicos), cartões só com texto, sem escudos. ' : '') +
-    'Vídeo narrado por IA. Imagens ilustrativas, sem ligação com os clubes.');
+  partes.push((temPlacar ? 'Placares: ESPN (dados públicos). ' : '') + 'Imagens ilustrativas.');
   if (roteiro.pergunta) partes.push(roteiro.pergunta);
   partes.push(r.hashtagsFinais(roteiro.hashtags).join(' '));
   return partes.join('\n\n').slice(0, 5000);

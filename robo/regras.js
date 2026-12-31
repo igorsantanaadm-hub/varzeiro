@@ -447,11 +447,9 @@ function travas(roteiro, noticias, cfg) {
 // ------------------------------------------------------------------ legenda de cada rede
 // Instagram, Facebook e TikTok: link na legenda NÃO abre, então as fontes vão só com o nome do veículo.
 // YouTube: o título vai em campo próprio (não repete) e os links abrem, então as fontes vão com o link.
-// 02/12/2026 (Igor): o aviso de IA sai da legenda onde a própria rede marca o vídeo como IA (TikTok e YouTube,
-// marcados pelo Buffer). A API da Meta não tem essa marcação, então Instagram e Facebook continuam com AVISO_IA_META.
-const AVISO_IA = 'Cada notícia foi checada em 2 veículos (ou fonte oficial) antes da publicação. Imagens ilustrativas, sem ligação com os clubes.';
-const AVISO_IA_META = 'Vídeo narrado por IA.';
-const REDES_SEM_MARCA_IA = ['instagram', 'facebook'];
+// 31/12/2026 (pedido do Igor): nenhuma legenda traz mais "narrado por IA" nem "sem ligação com os clubes". A marcação oficial de IA
+// do TikTok e do YouTube continua SEMPRE ligada; a Meta não recebe marcação do robô (no Instagram e no Facebook a frase era o único aviso).
+const AVISO_IA = 'Cada notícia foi checada em 2 veículos (ou fonte oficial) antes da publicação. Imagens ilustrativas.';
 const TAG_MARCA = 'varzeiro';
 const LIMITE_LEGENDA = { youtube: 5000, instagram: 2200, facebook: 2200, tiktok: 2200 };
 
@@ -489,8 +487,7 @@ function fontesDoGiro(pauta) {
 
 const semAsterisco = s => String(s || '').replace(/\*/g, '');
 // Edições de placar (07/12/2026): a lista traz cada resultado, e o aviso diz de onde vêm os dados (não há imagem ilustrativa)
-const AVISO_TATICA = 'Quadro tático em pixel art, com voz e texto feitos com IA. As respostas de cada time são análise. Sem ligação com clubes, seleções ou jogadores.';
-const AVISO_PLACAR = 'Resultados da ESPN (dados públicos). Cartões de placar só com texto, sem escudos: sem ligação com os clubes.';
+const AVISO_PLACAR = 'Resultados da ESPN (dados públicos).';
 function legendaRede(pauta, rede) {
   const k = pauta.roteiro || {};
   const linhas = [];
@@ -514,8 +511,9 @@ function legendaRede(pauta, rede) {
   if (creditos.length) linhas.push('Imagens: ' + creditos.join(' · '));
   const aviso = placar ? (pauta.placar && pauta.placar.fonte === 'noticias' ? AVISO_PLACAR.replace('Resultados da ESPN (dados públicos)', 'Resultados confirmados em 2 veículos')
     : AVISO_PLACAR) + (pauta.placar && pauta.placar.incompleto ? ' A lista pode estar incompleta.' : '')
-    : tatica ? AVISO_TATICA : pauta.categoria === 'atemporal' ? AVISO_IA.replace('Cada notícia foi checada', 'As informações foram checadas') : AVISO_IA;
-  linhas.push('', (REDES_SEM_MARCA_IA.includes(rede) ? AVISO_IA_META + ' ' : '') + aviso, '', hashtagsFinais(k.hashtags).join(' '));
+    : tatica ? '' : pauta.categoria === 'atemporal' ? AVISO_IA.replace('Cada notícia foi checada', 'As informações foram checadas') : AVISO_IA;
+  if (aviso) linhas.push('', aviso);
+  linhas.push('', hashtagsFinais(k.hashtags).join(' '));
   let texto = linhas.join('\n');
   if (rede === 'youtube') texto = texto.replace(/[<>]/g, '');   // o YouTube recusa descrição com < ou >
   return texto.slice(0, LIMITE_LEGENDA[rede] || 2200);
@@ -525,5 +523,5 @@ module.exports = { ehConfiavel, FONTES_UNICAS_CONFIAVEIS, termosAmbiguos, promes
   norm, palavras, host, limpa, naoConta, ehOficial, ehReconhecido, RECONHECIDOS, grupoSite, nomeVeiculo, emPortugues, chaves, mesmoAssunto, relevantes,
   dec, lerRss, naoENoticia, ehLance, ehSondagem, intercalar, STATUS, aplicarRegras, fontesUsadas, escolherNoticias,
   PALAVRAS_POR_SEG, FECHAMENTO_FALA, FECHAMENTO_TELA, SERIES, serieDaEdicao, PARTES_ATEMPORAL, oQueEnvelhece, cfgDoFormato, nomeDoCanal, estimarDuracao, numeros, travas,
-  legendaRede, hashtagsFinais, linhaPlacar, AVISO_PLACAR, fontesDoGiro, fontesParaMostrar, AVISO_IA, AVISO_IA_META,
+  legendaRede, hashtagsFinais, linhaPlacar, AVISO_PLACAR, fontesDoGiro, fontesParaMostrar, AVISO_IA,
 };
