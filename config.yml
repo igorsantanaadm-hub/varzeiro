@@ -91,6 +91,12 @@ dias_busca: 2                     # a Tavily procura matérias dos últimos X di
 materias_texto_completo: 3        # quantas matérias a IA lê inteiras na checagem (as outras, só o trecho)
 memoria_horas: 30                 # não repete assunto já usado num giro nas últimas X horas (a não ser que haja fato novo)
 
+# 🔥 Piloto dos assuntos em alta (30/12/2026): um dia sim, um dia não, o giro das 12h30 olha primeiro as notícias dos assuntos
+# que a central achou em alta (robo/assuntos.js). A checagem não muda; se nada servir, o giro sai como sempre.
+assuntos_em_alta:
+  ligado: true                    # false = desliga o piloto
+  maximo: 2                       # quantas notícias em alta passam na frente, no máximo
+
 # Editorias: o giro tenta misturar assuntos (no máximo 2 notícias da mesma editoria)
 editorias:
   - Brasileirão

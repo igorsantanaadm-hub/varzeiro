@@ -1163,6 +1163,48 @@ t('editor: acha onde está o problema e corta a notícia', () => {
   assert.ok(!p.noticias.some(n => n.n === 2) && p.cortadas[0].n === 2 && p.cortes === 1);
 });
 
+// ================================================================== piloto dos assuntos em alta (30/12/2026)
+const al = require('./assuntos');
+const LISTA_ALTA = { atualizado_em: '2026-12-31T10:00:00Z', itens: [
+  { termo: 'goleiro', situacao: 'ideia', validade: 'dias', ultima: '2026-12-31T09:00:00Z', volume: 200, canais: [{ perfil: 'varzeiro' }], noticias: [{ titulo: 'Palmeiras anuncia contratação do goleiro Marcos Silva', link: 'https://x.com.br/1', veiculo: 'X' }, { titulo: 'link ruim', link: 'javascript:1' }] },
+  { termo: 'venceu', situacao: 'ideia', validade: 'horas', ultima: '2026-12-29T09:00:00Z', canais: [{ perfil: 'varzeiro' }], noticias: [{ titulo: 'Velha', link: 'https://x.com.br/2' }] },
+  { termo: 'outro canal', situacao: 'ideia', validade: 'dias', ultima: '2026-12-31T09:00:00Z', canais: [{ perfil: 'giro-60' }], noticias: [{ titulo: 'Imposto', link: 'https://x.com.br/3' }] }] };
+const AGORA_ALTA = Date.parse('2026-12-31T13:37:00Z');
+t('piloto dos assuntos: um dia sim, um dia não; só assunto do canal, dentro do prazo e de lista recente', () => {
+  assert.notStrictEqual(al.grupoDoDia('2026-12-31T15:30:00Z'), al.grupoDoDia('2027-01-01T15:30:00Z'));
+  assert.strictEqual(al.grupoDoDia('2026-12-31T04:00:00Z'), al.grupoDoDia('2027-01-01T02:00:00Z'), 'mesmo dia em Brasília');
+  assert.deepStrictEqual(al.doCanal(LISTA_ALTA, AGORA_ALTA).map(q => [q.termo, q.manchetes.length]), [['goleiro', 1]]);
+  assert.deepStrictEqual(al.doCanal(LISTA_ALTA, AGORA_ALTA + 30 * 3600000), []);
+  assert.deepStrictEqual(al.doCanal(null), []);
+});
+t('piloto dos assuntos: no dia "alta" passa na frente e o roteiro é avisado; no dia "normal" só marca; desligado não muda nada', () => {
+  const quentes = al.doCanal(LISTA_ALTA, AGORA_ALTA);
+  const ordem = () => [{ titulo: 'Flamengo vence o Vasco por 2 a 0', nota: 9 }, { titulo: 'Goleiro Marcos Silva é anunciado pelo Palmeiras', nota: 7 }];
+  const a = al.priorizar(ordem(), { grupo: 'alta', quentes }), b = al.priorizar(ordem(), { grupo: 'normal', quentes }), o = ordem();
+  assert.deepStrictEqual([a[0].nota, a[0].em_alta, a.length], [7, 'goleiro', 2]);
+  assert.deepStrictEqual([b[0].nota, b[1].em_alta], [9, 'goleiro']);
+  assert.strictEqual(al.priorizar(o, null), o);
+  assert.strictEqual(al.comoFeed({ grupo: 'alta', quentes }).length, 1);
+  assert.deepStrictEqual([al.comoFeed({ grupo: 'normal', quentes }), al.comoFeed(null)], [[], []]);
+  const ns = [{ n: 1 }, { n: 2, em_alta: 'goleiro' }];
+  assert.ok(/NOTÍCIA 2\./.test(al.recado(ns, { grupo: 'alta' })) && !al.recado(ns, { grupo: 'alta' }).includes('goleiro'));
+  assert.deepStrictEqual([al.recado(ns, { grupo: 'normal' }), al.recado(ns, null), al.registro(null)], ['', '', {}]);
+  assert.strictEqual(pa.noticiaAprovada(a[0], {}, []).em_alta, 'goleiro', 'a marca fica guardada na pauta');
+  assert.ok(!('em_alta' in pa.noticiaAprovada(o[0], {}, [])));
+});
+(async () => {
+  const ed = { publicar_em: '2026-12-31T15:30:00Z' }, ligado = { assuntos_em_alta: { ligado: true } };
+  assert.strictEqual(await al.preparar({}, ed, AGORA_ALTA, () => { throw new Error('não era para ler'); }), null);
+  assert.deepStrictEqual((await al.preparar(ligado, ed, AGORA_ALTA, async () => ({ ok: false, status: 500 }))).quentes, []);
+  assert.strictEqual((await al.preparar(ligado, ed, AGORA_ALTA, async () => ({ ok: true, json: async () => LISTA_ALTA }))).quentes.length, 1);
+  // a manchete sugerida passa pelos mesmos filtros: sondagem e notícia com mais de 24 h ficam de fora
+  const h = x => AGORA_ALTA - x * 3600000;
+  const { candidatos } = await pa.coletar({ fontes: [], janela_horas: 14 }, [], AGORA_ALTA, [
+    { titulo: 'Palmeiras anuncia contratação do goleiro Marcos Silva', data: h(2) }, { titulo: 'Clube sonda atacante argentino', data: h(2) }, { titulo: 'Santos vence clássico na Vila', data: h(25) }]);
+  assert.deepStrictEqual(candidatos.map(x => x.titulo), ['Palmeiras anuncia contratação do goleiro Marcos Silva']);
+  console.log('✅ piloto dos assuntos: desligado nem lê; lista fora do ar = giro normal; mesmos filtros para a sugestão');
+})().catch(e => { console.error('❌ piloto dos assuntos: ' + e.message); process.exitCode = 1; });
+
 // ================================================================== pauta sob encomenda (03/12/2026)
 const en = require('./encomenda');
 t('encomenda: pedido limpo, ID E<AAMMDD>-<n> sem repetir, validade da notícia', () => {

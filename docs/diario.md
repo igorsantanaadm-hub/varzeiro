@@ -321,3 +321,6 @@
 ## 30/12/2026 — aquecimento: dia 1 adiantado no Instagram + ideias
 - Pedido do Igor: fazer hoje o dia 1 (31/12) e ir juntando informações e ideias. Mais 5 perfis seguidos (8 no total), 3 curtidas, 3 salvos, nenhum comentário, sem bloqueio. TikTok continua pendente.
 - Referências, números e 6 ideias em `docs/ideias-referencias.md`. Nada mudou no robô.
+- 30/12/2026 (noite): **piloto dos assuntos em alta, LIGADO** (pedido do Igor; 1º dia "alta": 31/12). `robo/assuntos.js` lê a lista pública da central (`assuntos/base.json`):
+  dia sim, dia não, as manchetes desses assuntos entram na triagem e são checadas primeiro (até 2); no outro dia só marca, para comparar. Checagem, editor e filtros iguais.
+  Simulação de 25 a 30/12: a lista tem pouco futebol forte; por isso as sugestões valem até 24 h (com 14 h, metade dos dias ficava sem nada). +3 testes.

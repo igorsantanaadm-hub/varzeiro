@@ -11,6 +11,7 @@ const s = require('./servicos');
 const P = require('./prompts');
 const ag = require('./agenda');
 const M = require('./modelos');
+const alta = require('./assuntos');   // piloto dos assuntos em alta (30/12/2026)
 
 const ICONE = { 'CONFIRMADO': '✅', 'FONTE ÚNICA': '🟡', 'DIVERGENTE': '⚠️', 'NÃO ENCONTRADO': '❔' };
 const NUM = ['0️⃣', '1️⃣', '2️⃣', '3️⃣', '4️⃣', '5️⃣', '6️⃣', '7️⃣', '8️⃣', '9️⃣'];
@@ -72,7 +73,7 @@ async function fecharEncomendas(encomendas, pauta) {
 
 // Uma notícia aprovada na checagem, no formato do giro (usada pela rodada normal e pela encomenda)
 function noticiaAprovada(x, checagem, fontes) {
-  return { manchete: x.titulo, veiculo: x.veiculo, link: x.link, assunto: x.assunto, editoria: x.editoria, nota: x.nota, violencia: !!x.violencia, checagem,
+  return { manchete: x.titulo, veiculo: x.veiculo, link: x.link, assunto: x.assunto, editoria: x.editoria, nota: x.nota, violencia: !!x.violencia, checagem, ...(x.em_alta ? { em_alta: x.em_alta } : {}),
     fontes: fontes.map(({ n, titulo, url, dominio, data, trecho, completo, manchete }) => ({ n, titulo, url, dominio, data, trecho, completo, manchete: !!manchete })) };
 }
 
@@ -93,8 +94,11 @@ function proximoNumero(agora = new Date()) {
 }
 
 // ------------------------------------------------------------------ 1. coleta
-async function coletar(cfg, usados, agora = Date.now()) {
+// sugeridas: manchetes dos assuntos em alta (assuntos.js); vão na frente do rodízio, com os mesmos filtros e até janela_horas_extra de idade
+async function coletar(cfg, usados, agora = Date.now(), sugeridas = []) {
   const limite = agora - (cfg.janela_horas || 14) * 3600000;
+  // assunto em alta: vale a janela da última rodada extra (com 14 h, metade dos dias ficava sem nenhum)
+  const limiteAlta = agora - (cfg.janela_horas_extra || 24) * 3600000;
   const falhas = [];
   // um feed a cada 1,5 s (todos ao mesmo tempo, o Google News recusa com 429)
   const porFonte = await Promise.all((cfg.fontes || []).map(async (f, i) => {
@@ -102,7 +106,7 @@ async function coletar(cfg, usados, agora = Date.now()) {
     try { return (await s.lerFeed(f)).sort((a, b) => b.data - a.data); } catch (e) { falhas.push(f.nome + ' (' + e.message + ')'); return []; }
   }));
   // rodízio entre os feeds: um feed com 100 notícias regionais não pode tomar todas as vagas da triagem
-  const todas = r.intercalar(porFonte);
+  const todas = sugeridas.concat(r.intercalar(porFonte));
   const kUsados = usados.map(u => r.chaves(u));
   const vistos = new Set(), candidatos = [];
   let repetidas = 0, foraDoTempo = 0, naoNoticia = 0;
@@ -110,7 +114,7 @@ async function coletar(cfg, usados, agora = Date.now()) {
     const chave = r.norm(n.titulo).slice(0, 70);
     if (vistos.has(chave)) continue;
     vistos.add(chave);
-    if (n.data < limite) { foraDoTempo++; continue; }
+    if (n.data < (sugeridas.includes(n) ? limiteAlta : limite)) { foraDoTempo++; continue; }
     if (r.naoENoticia(n.titulo) || r.ehLance(n.titulo)) { naoNoticia++; continue; }   // lance/golaço: sem imagem do lance, não serve (10/12/2026)
     if (r.ehSondagem(n.titulo)) { naoNoticia++; continue; }   // sondagem não é notícia (27/12/2026, pedido do Igor)
     if (kUsados.some(u => r.mesmoAssunto(r.chaves(n.titulo), u))) { repetidas++; continue; }
@@ -468,7 +472,8 @@ async function principal() {
     // 1 e 2. coleta e triagem (o assunto encomendado conta como "já usado": o RSS não traz a mesma notícia de novo)
     passo = 'coleta';
     const usados = assuntosUsados(cfg).concat(encomendas.map(e => e.noticia.assunto + ' ' + e.noticia.manchete));
-    const { candidatos, falhas, lidas } = await coletar(cfg, usados);
+    const piloto = await alta.preparar(cfg, edicao);   // null = desligado
+    const { candidatos, falhas, lidas } = await coletar(cfg, usados, Date.now(), alta.comoFeed(piloto));
     if (!candidatos.length) throw new Error('nenhuma manchete nova (' + lidas + ' lidas; feeds com falha: ' + (falhas.join(', ') || 'nenhum') + ')');
     passo = 'triagem';
     const escolhidas = await triagem(cfg, candidatos, usados);
@@ -507,7 +512,7 @@ async function principal() {
       }
       aprovadas.push(noticiaAprovada(x, checagem, fontes));
     } };
-    const ordem = ordemDeChecagem(escolhidas, escolhidas.length);
+    const ordem = alta.priorizar(ordemDeChecagem(escolhidas, escolhidas.length), piloto, (cfg.assuntos_em_alta || {}).maximo);
     const limite = cfg.candidatas_checadas || 8, extras = cfg.candidatas_extras || 8;
     await checarLista(ordem.slice(0, limite));
     // O giro tem que sair (decisão do Igor, 01/12/2026): faltando notícia, volta a procurar. A checagem NUNCA afrouxa.
@@ -536,11 +541,12 @@ async function principal() {
     // 4 e 5. roteiro e revisão
     passo = 'roteiro';
     const candidatas = r.escolherNoticias(aprovadas, meta);
-    let roteiro = await escrever(cfg, candidatas, edicao);
+    const recado = alta.recado(candidatas, piloto);
+    let roteiro = await escrever(cfg, candidatas, edicao, recado);
     // pedido do Igor fora do roteiro? o código manda escrever de novo uma vez (se ainda faltar, continua na fila)
     if (faltandoNoGiro(candidatas, roteiro).length) {
       c.log('a IA deixou de fora o pedido do Igor: escrevendo o roteiro de novo');
-      roteiro = await escrever(cfg, candidatas, edicao, 'ATENÇÃO: a versão anterior deixou de fora a notícia obrigatória. Inclua uma cena para ela.');
+      roteiro = await escrever(cfg, candidatas, edicao, 'ATENÇÃO: a versão anterior deixou de fora a notícia obrigatória. Inclua uma cena para ela.' + (recado ? '\n' + recado : ''));
     }
     // a IA escolhe de 3 a 5 e a ordem de impacto: o giro guarda as usadas (na ordem dela) e as que ficaram de fora
     const { usadas: noticias, fora: noticiasFora } = separarNoticias(candidatas, roteiro);
@@ -553,7 +559,7 @@ async function principal() {
       tema: noticias.map(n => n.assunto).join(' · '),
       noticias, noticias_fora: noticiasFora, roteiro, duracao_estimada: r.estimarDuracao(roteiro),
       alertas: r.travas(roteiro, noticias, cfg).concat(await revisar(cfg, roteiro, noticias)),
-      historico: [{ ts: hoje, acao: 'criada' }],
+      historico: [{ ts: hoje, acao: 'criada' }], ...alta.registro(piloto),
     };
     c.salvarJson(path.join(c.ARQ.pautas, id + '.json'), pauta);
     for (const n of noticias) c.acrescentarJsonl(c.ARQ.temas, { data: hoje, id, manchete: n.manchete, veiculo: n.veiculo, link: n.link,

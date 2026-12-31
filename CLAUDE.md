@@ -95,6 +95,9 @@ editoria) → checagem uma a uma (Tavily + Gemini + `aplicarRegras`) até juntar
 editoria) → roteiro (1 cena por notícia) → travas + revisão → agente revisor (corrige até 2×, aprova sozinho) → produção → revisor assiste o vídeo → agenda 12h30.
 Com `revisor: desligado`, os botões do Telegram (`cliques.js`) voltam a esperar o Igor.
 
+**Piloto dos assuntos em alta** (30/12/2026, `robo/assuntos.js`, `config.yml → assuntos_em_alta`): dia sim, dia não, até 2 notícias de assuntos da lista da central
+passam na frente na checagem; no outro dia só marca. A pauta guarda `piloto_assuntos.grupo` e a notícia, `em_alta`. Comparar só com 8+ giros maduros de cada lado.
+
 ## Estoque de reserva (22/12/2026: `robo/reserva.js`, `robo/atemporal.js`, `reserva_temas.yml`, `reserva.yml`)
 Uma vez por dia, se há menos de 3 guardados, faz um vídeo que não envelhece ("Curiosidade da bola", 1 tema em 4 partes), com a mesma checagem,
 editor e produção do giro. Fica guardado (`reserva: true`) e só sai se, 90 min depois do horário (12h30 e 19h), nada saiu nem está agendado.
