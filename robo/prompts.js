@@ -345,8 +345,11 @@ REGRAS:
 - Inglês de comentarista: "playing out from the back", "The answer?" (nunca "ball exit" nem "the way out would be").
 - Sem jargão solto ("amplitude", "terço final", "volume ofensivo", "choque de estilos"): diga o que o jogador faz. Sem adjetivo vazio, sem deboche, sem torcer. Não use travessão.
 - TIPO "Mesmo técnico": cada cena é um jogo de um ano. Diga o ano e o jogo, e o que o desenho tem de próprio, com os nomes em destaque; verbos no
-  passado. Cada fala se entende sozinha: não compare com a cena anterior nem diga por que o técnico mudou. A capa fala do técnico, sem citar jogador.
-  O título leva o nome do técnico e o do time, sem ano.
+  passado. Cada fala se entende sozinha: não compare com a cena anterior nem diga por que o técnico mudou. O fato só diz ONDE cada um ficou:
+  use "ficava", "na frente da zaga", "ao lado de", "atrás de", "dupla com"; nunca o que ele fazia (armar, servir, apoiar, marcar, cobrir, criar).
+  A capa fala do técnico e da quantidade de desenhos, sem citar jogador. O título leva o nome do técnico e o do time, sem ano. Varie o começo das falas.
+  Exemplos aprovados: "Mesmo técnico, cinco desenhos. Você lembra de todos?" · "Final da Libertadores de dois mil e vinte: quatro um quatro um, com o
+  Danilo sozinho na frente da zaga." · "Dois mil e vinte e três, última rodada: três zagueiros, e o Endrick em dupla com o Breno."
 - Cada cena puxa a próxima; não comece duas falas do mesmo jeito. Não peça para seguir nem fale da votação: o sistema põe.
 PARA CADA CENA: n (número dela), pt (a fala), en (a mesma fala em inglês natural, com números por extenso), tela (até 5 palavras, resumo da jogada).
 - titulo: até 70 caracteres, com o nome do time (no duelo, os dois) como está em TIMES, com ALGARISMOS. descricao: 1 ou 2 frases sobre o que o vídeo

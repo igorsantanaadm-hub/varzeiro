@@ -1543,6 +1543,9 @@ t('placar: config — ligas com código e nome, edições com tipo e largada', (
     assert.ok(/3-1-4-2, três zagueiros, JogadorH sozinho/.test(cenas[4].fato) && !/[{}]/.test(cenas.map(x => x.fato).join()), cenas[4].fato);
     cenas.slice(1).forEach((x, i) => { const l = LT.letra(i); assert.strictEqual(x.bloco.dono, l); assert.strictEqual(Object.keys(x.bloco.estado[l]).length, 11); if (i) assert.strictEqual(Object.values(x.bloco.antes[l]).filter(Boolean).length, 11); assert.ok(x.bloco.olha.every(o => x.bloco.estado[l][o.slice(1)])); });
     const k = { cenas: cenas.map((_, i) => ({ n: i + 1, pt: 'Quem lembra dos cinco desenhos?', en: 'Who remembers?', tela: 'Desenho ' + i })), titulo: 'Fulano no Clube', descricao: 'Um desenho por ano.' };
+    const diz = pt => tt.conferirTexto({ cenas: k.cenas.map((x, i) => (i === 1 ? { ...x, pt } : x)) }, cenas, cfgReal).map(x => x.problema).join();
+    for (const x of ['Veiga armava atrás de Rony.', 'O Andreas apoiava a dupla.', 'Arias e Flaco serviam Vitor Roque.']) assert.match(diz(x), /onde o jogador ficava/, x);
+    for (const x of ['O Danilo ficava sozinho na frente da zaga.', 'O Andreas ficou atrás da dupla de ataque.', 'Três zagueiros, e o Endrick formava dupla com o Breno.']) assert.strictEqual(diz(x), '', x);
     const m = tt.fechar('tecnico', times, cenas, k, [], []), menos = tt.fechar('tecnico', times, cenas, k, [2], []);
     assert.deepStrictEqual([m.blocos.length, m.blocos[6].tipo, m.blocos[6].itens.length], [7, 'anos', 5]);
     assert.deepStrictEqual(menos.blocos[5].itens.map(x => x.ano), ['2021', '2022', '2023', '2024']);

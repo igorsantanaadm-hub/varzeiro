@@ -281,6 +281,8 @@ async function carregarTecnico(tema) {
 }
 const RUINS = /\b(venceria|ganharia|perderia|golearia|empataria|favorito|quem (?:ganha|vence|leva)|melhor time)\b/;
 const SEM_ACENTO = /(?<![\p{L}])(ate|saida|nao|voce|tatica|adversario|entao|tambem|area|so|proprio|espaco|direcao|posicao|marcacao|pressao|atras|tres|analise|rapido|proximo|historico|\p{L}+(?:cao|coes))(?![\p{L}])/iu;
+// Mesmo técnico: a escalação diz onde o jogador ficava, não o que ele fazia (31/12: a IA escreveu "apoiava" e "serviam" sem fonte)
+const ACAO = /\b(arm|serv|apoi|marc|cobr|cri|recu|sub|desc|flutu|circul|press|ataca|corr|distribu|lanc|finaliz|proteg|infiltr|invert|troc)(ava|avam|ia|iam|ou|aram|iu|iram|va|vam|ando|endo|indo)\b/;
 // Conferência do texto pelo código (puro, testável): devolve [{ cena, problema }]
 function conferirTexto(k, cenas, cfg = {}) {
   const probs = [], porN = new Map((k.cenas || []).map(x => [Number(x.n), x]));
@@ -292,6 +294,7 @@ function conferirTexto(k, cenas, cfg = {}) {
     if (SEM_ACENTO.test(x.pt)) diz('falta acento: "' + x.pt.match(SEM_ACENTO)[0] + '"');
     if (/\d/.test(x.pt)) diz('número em algarismo na fala: escreva por extenso');
     const t = r.norm(x.pt);
+    if (c0.papel === 'ano' && ACAO.test(t)) diz('diga só onde o jogador ficava, não o que ele fazia: "' + t.match(ACAO)[0] + '"');
     if (RUINS.test(t)) diz('não diga quem venceria nem quem é melhor');
     for (const p of cfg.palavras_proibidas || []) if ((' ' + t + ' ').includes(' ' + r.norm(p) + ' ')) diz('palavra proibida: ' + p);
   });
