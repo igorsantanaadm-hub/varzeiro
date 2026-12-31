@@ -23,7 +23,7 @@ const limpo = s => String(s || '').replace(/\*/g, '').trim();
 function ficha(tipo, cena, reg, cfg) {
   const caps = new Set(reg.roteiro.cenas.map(x => x.noticia)).size;
   if (tipo === 'gancho') return { etiqueta: 'Resumo da semana', numero: String(caps), texto: 'assuntos do futebol', fonte: 'Semana de ' + (reg.semana || '') };
-  if (tipo === 'fechamento') return { etiqueta: 'Todo domingo', texto: 'O futebol da semana em um vídeo só', fonte: 'Narração por IA · desenhos ilustrativos' };
+  if (tipo === 'fechamento') return { etiqueta: 'Todo domingo', texto: 'O futebol da semana em um vídeo só', fonte: 'Desenhos ilustrativos' };
   if (cena.placar) return { etiqueta: 'Resultados', cor: corEditoria('resultados'), texto: cena.placar.competicao || limpo(cena.tela), fonte: 'Fonte: ' + (cena.placar.fonte || 'ESPN') };
   const n = (reg.noticias || []).find(x => x.n === cena.noticia), v = fonte(n, cfg);
   return { etiqueta: cena.editoria || 'Notícia', cor: corEditoria(cena.editoria), numero: limpo(cena.destaque), texto: limpo(cena.contexto), fonte: v ? 'Fontes: ' + v : '' };
