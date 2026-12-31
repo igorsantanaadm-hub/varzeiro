@@ -181,7 +181,7 @@ animacao: true
 #   openverse = banco Openverse (grátis, sem chave), só as licenças de licencas_imagem (abaixo)
 #   wikimedia = Wikimedia Commons (grátis, sem chave), mesmas licenças
 #   pixabay   = Pixabay (segredo PIXABAY_API_KEY)
-#   ia        = imagem gerada por IA (Cloudflare; marcada "Imagem gerada por IA")
+#   ia        = imagem gerada por IA (Cloudflare; na tela: "Imagem ilustrativa")
 # Nada passou: foto genérica da editoria. O crédito (autor e licença) aparece na tela e na legenda das redes.
 # Escudos, logotipos e uniformes de clube: a conferência da IA reprova (direito de marca); o roteiro pede cena genérica.
 ordem_imagens: [agencias, temas, video, openverse, wikimedia, pixabay, ia]

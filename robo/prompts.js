@@ -158,7 +158,7 @@ Liste em "problemas" só o que um editor cuidadoso barraria, cada um em uma fras
 - notícia de GOL ou lance com imagem que não mostra nada do lance (só estádio, gramado, torcida, gente jogando bola no parque);
 - a MESMA imagem ou o mesmo trecho de vídeo aparecendo de novo em outra parte (repetição);
 - escudo, uniforme ou cores de clube real reconhecíveis, logotipo de patrocinador, troféu oficial, ROSTO de jogador ou de qualquer pessoa reconhecível;
-- ROSTO de pessoa que parece real em imagem marcada "Imagem gerada por IA" (proibido: parece deepfake); imagem de IA sem a marcação "Imagem gerada por IA";
+- ROSTO de pessoa que parece real em imagem marcada só "Imagem ilustrativa", sem nome de autor ao lado (é feita por IA; proibido: parece deepfake);
 - imagem chocante (sangue, corpo, ferido), constrangedora, com símbolo de partido ou marca em destaque, ou com letras deformadas/texto sem sentido;
 - texto na tela cortado, ilegível, coberto, com erro de português, ou número da tela diferente dos fatos checados;
 - legenda que não acompanha a fala, narração cortada, muda, robótica a ponto de não entender, nome ou número pronunciado errado;
@@ -180,7 +180,7 @@ sem revisão humana. Você recebe os FATOS CHECADOS da notícia, a narração e 
 - "imagem_combina": false se a imagem de fundo não tem relação com a notícia ou sugere algo falso (outro país, outro esporte,
   outro assunto); true se combina ou se é genérica mas coerente (ex.: estádio à noite numa notícia de resultado).
 - "termos": se não combina, termos de busca EM INGLÊS, concretos, para uma imagem melhor (ex.: "empty stadium night"); senão, "".
-- "problemas": só o que um editor barraria, em frases curtas: rosto que parece real em imagem marcada "Imagem gerada por IA";
+- "problemas": só o que um editor barraria, em frases curtas: rosto que parece real em imagem marcada só "Imagem ilustrativa", sem nome de autor ao lado (é feita por IA);
   imagem chocante (sangue, corpo, ferido); escudo ou uniforme de clube real, logotipo ou rosto de jogador reconhecível; letras deformadas; texto na tela cortado, ilegível,
   com erro de português ou número diferente dos fatos. Se estiver bom, lista vazia. Não invente problema nem aponte gosto.
 Responda em JSON.`;
