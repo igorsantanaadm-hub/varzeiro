@@ -7,7 +7,7 @@ on:
       tatica:
         description: 'Fazer um vídeo de tática de TESTE (manda no Telegram, não publica nada)'
         type: choice
-        options: ['não', em_alta, historico, duelo]
+        options: ['não', em_alta, historico, duelo, tecnico]
         default: 'não'
 
 permissions:

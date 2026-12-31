@@ -3,7 +3,7 @@
 ## O que é este repositório
 Robô que produz **2 posts por dia** para o canal **VARzeiro** (27/12/2026): **12h30 "Giro da bola"** (vídeo vertical de 30 a 75 s
 com 3 a 5 notícias, na ordem de impacto, narrado por IA, e no fim os placares de ontem, rapidinho) e **19h tática** em pixel art
-(`robo/tatica.js`: time em alta, time histórico e duelo, um por dia). As edições "Placar de ontem" (8h) e "Fechamento da noite" (23h50)
+(`robo/tatica.js`: time em alta, time histórico, duelo e mesmo técnico, um por dia). As edições "Placar de ontem" (8h) e "Fechamento da noite" (23h50)
 saíram da grade; o código delas continua (`robo/placar.js`). Placares e escalações: **API pública da ESPN** (grátis, sem chave, não oficial).
 Criado em 02/12/2026 a partir do motor do **Giro 60** (mesmo código, outra linha editorial).
 **Resumo da semana** (fase 2, 15/12/2026): todo domingo às 9h07, um vídeo LONGO e DEITADO (16:9, 4 a 9 min) para o YouTube
@@ -87,6 +87,8 @@ Tipos em rodízio → tema (o mais votado: `/voto B` no Telegram; senão, o 1º 
 escrita no arquivo) → Tavily + Gemini listam afirmações táticas → `aplicarRegras` (a mesma regra das notícias) → só fato CONFIRMADO vira cena, ligado a um
 movimento pronto (`confronto/movimentos.js`; duelos em `respostas.js`) → a IA escreve as falas (pt e en) → código e 2ª leitura conferem; cena ruim sai →
 menos de 2 jogadas: troca o tema (até 3 por tipo) → `confronto/render.js` → revisor assiste → 19h. Fato de time histórico fica em `dados/tatica_fatos.json`.
+**Mesmo técnico** (31/12/2026): 4 ou 5 jogos do mesmo técnico, um por ano, cada um com uma formação (`tecnicos` no `tatica_temas.yml`, `confronto/linha-do-tempo.js`).
+Só dados da ESPN, sem pesquisa e sem dizer como o time se movia; fecha com "Comenta o ano", sem votação A, B, C. As siglas dos times são as da ESPN em português (City = MCI).
 Teste sem publicar: Actions → "Teste do Telegram" → escolher o tipo.
 
 ## Fluxo de um giro

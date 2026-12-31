@@ -106,7 +106,7 @@ const CENAS = {
     g.strokeStyle = '#fff'; g.lineWidth = 7; g.beginPath(); g.moveTo(-5, 332); g.lineTo(L + 5, 148); g.stroke();
     g.globalAlpha = .28; q(0, 0, L, A, '#06101E'); g.globalAlpha = 1;
     const v = Math.abs(Math.sin(t * 5)) * 3, z = 1 + p(0, d, t) * .05; boneco(l1, n1, 78, 218 - v, 6.8 * z); boneco(l2, n2, 194, 384 - 3 + v, 6.8 * z, { vira: true });
-    texto(D.times[l1].nome.toUpperCase(), 135, 38, 35, '#fff', { max: 240 }); texto(b.rotulo ? b.rotulo[D.idioma || 'pt'] : D.times[l2].nome.toUpperCase(), 135, comLeg() ? 428 : 410, 35, b.rotulo ? '#FFE27A' : '#fff', { max: 240 });
+    texto(b.titulo || D.times[l1].nome.toUpperCase(), 135, 38, 35, '#fff', { max: 240 }); texto(b.rotulo ? b.rotulo[D.idioma || 'pt'] : D.times[l2].nome.toUpperCase(), 135, comLeg() ? 428 : 410, 35, b.rotulo ? '#FFE27A' : '#fff', { max: 240 });
     if (b.pergunta) { texto('?', 205, 142, 105 + Math.sin(t * 6) * 5, '#FFE27A', { giro: .1 }); etiqueta(D.times[l1].jogadores[n1].nome.toUpperCase(), 78, 232, 19, '#fff'); }
     else if (!b.rotulo) texto(b.versus ? '×' : '+', 135, 240, 60 + Math.sin(t * 6) * 4, '#FFE27A');
   },
@@ -116,6 +116,15 @@ const CENAS = {
       if (b.quadros.some(x => x.alerta)) visto(!!c.bom, 240, y + 18, Math.max(.01, mola(p(i * d * .4 + .3, i * d * .4 + .8, t)))); else etiqueta(D.times[c.dono].nome.toUpperCase(), 64, y + 13, 13, corDe(c.dono)); g.restore(); }); },
   numeros(t, d, b) { fundo(t); const T = D.times[b.dono], U = T.uniforme; for (let i = 0; i < 9; i++) q(i * 30, 0, 30, 58, i % 2 ? (U.listra || U.detalhe) : U.camisa); q(0, 58, L, 3, TINTA); texto(T.nome.toUpperCase(), 135, 31, 32, '#fff', { max: 240 });   // os números da campanha
     b.itens.forEach(([n, rot], i) => { const y = 74 + i * 92, k = suave(p(.1 + i * .45, .5 + i * .45, t)); if (k <= 0) return; g.save(); g.translate((1 - k) * (i % 2 ? L : -L), 0); q(14, y, 242, 82, TINTA); q(14, y, 6, 82, corDe(b.dono)); texto(String(Math.round(n * suave(p(.3 + i * .45, 1 + i * .45, t)))), 72, y + 43, 58, '#FFE27A', { max: 96 }); texto(rot[D.idioma || 'pt'].toUpperCase(), 186, y + 43, 23, CLARO, { contorno: 0, max: 118 }); g.restore(); }); },
+  // vários anos do mesmo técnico: um campinho por ano, para o público comentar o ano (linha-do-tempo.js)
+  anos(t, d, b) { fundo(t); const w = 80, h = 156;
+    b.itens.forEach(({ dono, ano, estado }, i) => { const cima = i < 3, n = cima ? Math.min(3, b.itens.length) : b.itens.length - 3, x = 135 - (n * w + (n - 1) * 6) / 2 + (cima ? i : i - 3) * (w + 6), y = cima ? 24 : 188, k = mola(p(.1 + i * .22, .6 + i * .22, t)); if (k <= 0) return;
+      const T = D.times[dono], foco = t > 1.8 && Math.floor(t * 2.2) % b.itens.length === i;
+      g.save(); g.translate(x + w / 2, y + h / 2); g.scale(k, k); g.translate(-x - w / 2, -y - h / 2);
+      q(x - 2, y - 2, w + 4, h + 4, foco ? '#FFE27A' : TINTA); q(x, y, w, h, LOUSA2); q(x, y, w, 24, foco ? '#FFE27A' : CLARO); texto(ano, x + w / 2, y + 12.5, 23, TINTA, { contorno: 0 });
+      g.globalAlpha = .4; q(x + 3, y + 81, w - 6, 1, GIZ); q(x + 24, y + 27, 32, 1, GIZ); q(x + 24, y + 134, 32, 1, GIZ); g.globalAlpha = 1;
+      for (const j in estado) { const px = x + 6 + estado[j][0] / 100 * (w - 12), py = y + 136 - estado[j][1] / 100 * 112, gol = +j === T.goleiro; q(px - 4, py - 4, 8, 8, TINTA); q(px - 3, py - 3, 6, 6, gol ? '#3FBF9B' : T.uniforme.camisa); q(px - 1, py - 3, 2, 6, gol ? '#3FBF9B' : T.uniforme.detalhe); }
+      texto(T.formacao, x + w / 2, y + h - 8.5, 15, '#FFE27A', { contorno: 0, max: w - 6 }); g.restore(); }); },
   voto(t, d, b) { fundo(t);
     b.opcoes.forEach((o, i) => { const y = 34 + i * 108, k = mola(p(.15 + i * .35, .65 + i * .35, t)); if (k <= 0) return; const foco = t > 1.8 && Math.floor(t * 2.2) % 3 === i;
       g.save(); g.translate(135, y + 48); const z = k * (foco ? 1.03 : 1); g.scale(z, z); g.translate(-135, -y - 48); q(12, y - 3, 246, 102, foco ? '#FFE27A' : TINTA); q(15, y, 240, 96, '#17483F'); q(15, y, 44, 96, foco ? '#FFE27A' : CLARO); texto(o.letra, 37.5, y + 49, 52, TINTA, { contorno: 0 });
