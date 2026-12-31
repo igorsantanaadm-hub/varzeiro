@@ -345,3 +345,8 @@
 ## 31/12/2026 — tática do PSG (V261229-2) sai em 01/01 às 15h
 - Pedido do Igor, a partir do aviso "falta a conferência" do Escritório. O vídeo tinha parado no erro da contagem de imagens; prazo renovado e produção refeita.
 - O conserto de 30/12 funcionou no Actions: o editor aprovou e o robô agendou sozinho. Placar da campanha conferido (14 jogos, 11 vitórias, 31 gols).
+
+## 31/12/2026 — voz, montagem e publicação vêm da fábrica
+- `voz.js`, `video.js`, `meta.js`, `buffer.js` e `youtube_envio.js` viraram ligações: o código mora na fábrica (pasta `robos/`). Aqui fica só o que é do VARzeiro.
+- Conferido sem publicar nada: 172 testes e 35 situações com internet simulada, código antigo contra novo (o MP4 montado saiu idêntico).
+- Só entra depois do teste de 3 dias do Giro 60 (até 02/01/2027). **Se der problema:** botão "Revert" do PR.
