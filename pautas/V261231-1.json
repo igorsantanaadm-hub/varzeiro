@@ -1,7 +1,7 @@
 {
   "id": "V261231-1",
   "criada_em": "2026-12-31T13:37:16.441Z",
-  "status": "aprovada",
+  "status": "video_aprovado",
   "categoria": "giro",
   "edicao": {
     "nome": "dia",
@@ -606,6 +606,18 @@
     {
       "ts": "2026-12-31T13:44:18.823Z",
       "acao": "aprovada pelo agente revisor"
+    },
+    {
+      "ts": "2026-12-31T13:52:48.712Z",
+      "acao": "vídeo produzido"
+    },
+    {
+      "ts": "2026-12-31T13:52:48.716Z",
+      "acao": "vídeo aprovado"
+    },
+    {
+      "ts": "2026-12-31T13:52:48.718Z",
+      "acao": "vídeo aprovado pelo agente revisor"
     }
   ],
   "piloto_assuntos": {
@@ -777,8 +789,79 @@
   "telegram_msg": 362,
   "mensagens": [
     361,
-    362
+    362,
+    364
   ],
   "aprovada_em": "2026-12-31T13:44:18.823Z",
-  "producao_pedida": "2026-12-31T13:44:18.823Z"
+  "producao_pedida": "2026-12-31T13:44:18.823Z",
+  "estilo": "bonecos",
+  "video": {
+    "produzido_em": "2026-12-31T13:52:48.712Z",
+    "duracao": 56.958008,
+    "tamanho_mb": 9.8,
+    "file_id": "BAACAgEAAxkDAAIBbGs2XjCFLBXNAAHeq_qTuB55i9JmuwACqggAApLgsEVOUfdW_4Fa-T0E",
+    "telegram_msg": 364,
+    "prompts": [
+      "contract document",
+      "stadium scoreboard lights"
+    ],
+    "minutos_producao": 7.3,
+    "voz": "Gemini (Puck)",
+    "trilha": {
+      "arquivo": "propria-pulso.mp3",
+      "id": "propria-pulso",
+      "titulo": "Pulso — eletrônico, baixo pulsando, bumbo reto (110 bpm)",
+      "autor": "Robô Jararaca (ferramentas/compor.py)",
+      "licenca": "própria",
+      "fonte": "composta por código, sem amostras de terceiros; copiada do Jararaca (mesmo dono)",
+      "adicionada_em": "2026-11-24T00:00:00.000Z"
+    },
+    "problemas": [],
+    "avisos_fabrica": [],
+    "consertos_fabrica": [],
+    "versao": 1,
+    "imagens": [
+      [
+        {
+          "id": "",
+          "banco": "",
+          "credito": "",
+          "ia": false,
+          "video": false,
+          "do_acervo": false
+        },
+        {
+          "id": "",
+          "banco": "",
+          "credito": "",
+          "ia": false,
+          "video": false,
+          "do_acervo": false
+        }
+      ],
+      [],
+      [
+        {
+          "id": "",
+          "banco": "",
+          "credito": "",
+          "ia": false,
+          "video": false,
+          "do_acervo": false
+        },
+        {
+          "id": "",
+          "banco": "",
+          "credito": "",
+          "ia": false,
+          "video": false,
+          "do_acervo": false
+        }
+      ],
+      []
+    ],
+    "creditos": [],
+    "aprovado_em": "2026-12-31T13:52:48.716Z"
+  },
+  "revisor_agendar": "2026-12-31T13:52:48.718Z"
 }
