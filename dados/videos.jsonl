@@ -230,3 +230,4 @@
 {"video_id":"V261230-2","data":"2026-12-30T23:20:03.366Z","status":"publicado","rede":"youtube","url":"https://youtu.be/qSYhDs-CgRo","via":"youtube_api","titulo":"Como jogava o Brasil 82"}
 {"video_id":"V261229-2","data":"2026-12-31T11:54:01.279Z","status":"aguardando_aprovacao","categoria":"tatica","duracao":46.528005,"gancho":"Como joga o PSG nesta temporada?","titulo":"Como joga o PSG de Luis Enrique","cenas":6,"imagens":0,"minutos_producao":1.1,"trilha":null}
 {"video_id":"V261229-2","data":"2026-12-31T11:54:01.281Z","status":"aprovado","titulo":"Como joga o PSG de Luis Enrique","duracao":46.528005,"edicao":"tatica"}
+{"video_id":"V261229-2","data":"2026-12-31T11:54:44.961Z","status":"agendado","via":"buffer_api","rede":"tiktok","publica_em":"2027-01-01T18:00:00.000Z","titulo":"Como joga o PSG de Luis Enrique"}
