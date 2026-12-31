@@ -227,5 +227,187 @@
         "trecho": "ESQUEMAS CLÁSSICOS. Brasil 4 x 1 Escócia. Copa do Mundo de 1982 Brasil O Brasil apresentou-se no 4-2-3-1, com Valdir Peres no gol; Leandro (lateral-direito), Oscar (zagueiro pela direita), Luizinho (zagueiro pela esquerda) e Júnior (lateral-esquerdo) na defesa; Cerezo (volante pela direita), Falcão "
       }
     ]
+  },
+  "holanda74": {
+    "em": "31/12/2026",
+    "afirmacoes": [
+      {
+        "texto": "A Holanda pressionava o adversário no campo de ataque para recuperar a bola.",
+        "movimento": "pressao_alta",
+        "lado": "nenhum",
+        "jogadores": [],
+        "status": "CONFIRMADO",
+        "fontes": [
+          1,
+          2,
+          4,
+          5,
+          6,
+          7
+        ],
+        "independentes": 6,
+        "oficial": false,
+        "veiculos": [
+          "mundodeportivo.com",
+          "statsbomb.com",
+          "historiadofutebol.com",
+          "netshoes.com.br",
+          "mundiales.es",
+          "tycsports.com"
+        ],
+        "reconhecidos": 1
+      },
+      {
+        "texto": "A Holanda trocava posições constantemente entre os seus jogadores durante a partida.",
+        "movimento": "nenhum",
+        "lado": "nenhum",
+        "jogadores": [],
+        "status": "CONFIRMADO",
+        "fontes": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          7
+        ],
+        "independentes": 6,
+        "oficial": false,
+        "veiculos": [
+          "mundodeportivo.com",
+          "statsbomb.com",
+          "bills.com.au",
+          "historiadofutebol.com",
+          "netshoes.com.br",
+          "tycsports.com"
+        ],
+        "reconhecidos": 1
+      },
+      {
+        "texto": "Cruyff recuava para o meio-campo e buscava a bola longe da área.",
+        "movimento": "centroavante_recua",
+        "lado": "nenhum",
+        "jogadores": [
+          "Cruyff"
+        ],
+        "status": "CONFIRMADO",
+        "fontes": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "independentes": 5,
+        "oficial": false,
+        "veiculos": [
+          "mundodeportivo.com",
+          "statsbomb.com",
+          "bills.com.au",
+          "historiadofutebol.com",
+          "netshoes.com.br"
+        ],
+        "reconhecidos": 1
+      },
+      {
+        "texto": "A construção de jogo da equipe era feita com passes curtos e triangulações.",
+        "movimento": "nenhum",
+        "lado": "nenhum",
+        "jogadores": [],
+        "status": "CONFIRMADO",
+        "fontes": [
+          1,
+          3,
+          5
+        ],
+        "independentes": 3,
+        "oficial": false,
+        "veiculos": [
+          "mundodeportivo.com",
+          "bills.com.au",
+          "netshoes.com.br"
+        ],
+        "reconhecidos": 1
+      },
+      {
+        "texto": "Os dois laterais Krol e Suurbier subiam constantemente ao ataque.",
+        "movimento": "laterais_sobem",
+        "lado": "nenhum",
+        "jogadores": [
+          "Krol",
+          "Suurbier"
+        ],
+        "status": "CONFIRMADO",
+        "fontes": [
+          1,
+          7
+        ],
+        "independentes": 2,
+        "oficial": false,
+        "veiculos": [
+          "mundodeportivo.com",
+          "tycsports.com"
+        ],
+        "reconhecidos": 1
+      }
+    ],
+    "fontes": [
+      {
+        "n": 1,
+        "titulo": "Selección de Holanda, la ‘Naranja mecánica’ (1974)",
+        "url": "https://www.mundodeportivo.com/momentos-del-deporte/20160409/401001510154/seleccion-de-holanda-la-naranja-mecanica-1974.html",
+        "dominio": "mundodeportivo.com",
+        "data": "",
+        "trecho": "Selección de Holanda, la ‘Naranja mecánica’ (1974) Diseñada por Michels y liderada por Cruyff, enamoró con su ‘fútbol total’ Aquella Holanda inventó la presión adelantada, porque jugaba con extremos, porque todo el equipo atacaba y defendía al mismo tiempo, porque revolucionó el patrón de juego exis"
+      },
+      {
+        "n": 2,
+        "titulo": "StatsBomb Icons: Johan Cruyff • Statsbomb Blog Archive",
+        "url": "https://blogarchive.statsbomb.com/articles/soccer/statsbomb-icons-johan-cruyff",
+        "dominio": "blogarchive.statsbomb.com",
+        "data": "",
+        "trecho": "StatsBomb Icons: Johan Cruyff Analysing Johan Cruyff Cruyff's desire to hunt for space, and his ability to spin his defender and carry the ball into dangerous areas, was particularly evident in this game. The pressure maps are perhaps the best illustration of the contrast between Total Football and "
+      },
+      {
+        "n": 3,
+        "titulo": "Netherlands' 1974 World Cup Runner-Up Story",
+        "url": "https://ftp.bills.com.au/lunar-tips/netherlands-1974-world-cup-runner-up-story-1764824567",
+        "dominio": "ftp.bills.com.au",
+        "data": "",
+        "trecho": "Netherlands' 1974 World Cup Runner-Up Story The Genesis of Total Football and the 1974 Dutch Dream This wasn't just any tournament for the Dutch; it was a statement. They arrived in West Germany with a brand of football that was unlike anything seen before – Total Football. This tactical system, mas"
+      },
+      {
+        "n": 4,
+        "titulo": "História do Futebol | A Enciclopédia do Futebol na Internet!!!! | Página: 2352",
+        "url": "https://historiadofutebol.com/blog?p8157u0026pagedu003d262=&paged=2352",
+        "dominio": "historiadofutebol.com",
+        "data": "",
+        "trecho": "Muitos consideram o esquema tático adotado pela Holanda em 1974 como a única verdadeira revolução no futebol. \\[img:holanda\\ de\\ 1974.jpg,resized,vazio] Os jogadores holandeses não tinham posições definidas, todos atacavam e defendiam. Costuma-se, porém, definir a Holande de 74 como um 4-3-3, compos"
+      },
+      {
+        "n": 5,
+        "titulo": "Laranja Mecânica e o Futebol Total da Holanda",
+        "url": "https://www.netshoes.com.br/especiais/futebol/competicoes-fut/copa-do-mundo-fut-com/a-laranja-mecanica-a-holanda-que-revolucionou-o-futebol",
+        "dominio": "netshoes.com.br",
+        "data": "",
+        "trecho": "A Laranja Mecnica: a Holanda que revolucionou o futebol Continuidade e ajustes em 1978 Ainda assim, o conceito resistiu. Rob Rensenbrink assumiu protagonismo ofensivo, Johnny Rep continuou importante nas diagonais e Arie Haan acrescentou potência de remate de média distncia, como se viu nos golaços "
+      },
+      {
+        "n": 6,
+        "titulo": "La maldición de Países Bajos en las finales de los Mundiales.",
+        "url": "https://mundiales.es/maldicion-paises-bajos-finales-mundiales",
+        "dominio": "mundiales.es",
+        "data": "",
+        "trecho": "La maldición de Países Bajos en las finales de los Mundiales Alemania 1974: La Naranja Mecánica La Naranja Mecánica sorprendió al mundo con un juego de toque, vistoso y de ataque conocido como ‘futbol total’. Dirigidos por Rinus Michels desde el banquillo y liderados por Johan Cruyff en el terreno d"
+      },
+      {
+        "n": 7,
+        "titulo": "Evolución de los sistemas tácticos: del pressing holandés al achique de Menotti - TyC Sports",
+        "url": "https://www.tycsports.com/al-angulo/especial-sistemas-tacticos-parte-iii-la-revolucion-total-y-la-dictadura-del-espacio--id708665.html",
+        "dominio": "tycsports.com",
+        "data": "",
+        "trecho": "Historia táctica, parte III: La revolución total y la dictadura del espacio La Revolución de los Atolones: la OFC Pro League y el plan maestro de la FIFA para potenciar el Pacífico 1974: El laboratorio de Rinus Michels y el concepto de \"Espacio\" Cuando la Selección de Holanda llegó al Mundial de Ale"
+      }
+    ]
   }
 }

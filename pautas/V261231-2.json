@@ -1,0 +1,1364 @@
+{
+  "id": "V261231-2",
+  "criada_em": "2026-12-31T19:43:51.585Z",
+  "status": "aprovada",
+  "categoria": "tatica",
+  "edicao": {
+    "nome": "tatica",
+    "tipo": "tatica",
+    "texto": "19:00",
+    "publicar_em": "2026-12-31T22:00:00.000Z"
+  },
+  "vence_em": "2027-01-01T05:43:51.585Z",
+  "tema": "Duelo tático: Brasil 82 x Holanda 74",
+  "tatica": {
+    "tipo": "duelo",
+    "chave": "brasil82+holanda74",
+    "opcoes": [
+      {
+        "letra": "A",
+        "chave": "santos62+milan89",
+        "nome": "Santos 62 x Milan 89"
+      },
+      {
+        "letra": "B",
+        "chave": "flamengo19+liverpool19",
+        "nome": "Flamengo 2019 x Liverpool 2019"
+      },
+      {
+        "letra": "C",
+        "chave": "brasil70+barcelona11",
+        "nome": "Brasil 70 x Barcelona 2011"
+      }
+    ],
+    "times": [
+      {
+        "nome": "Brasil 82",
+        "cor": "#FFD21F",
+        "uniforme": {
+          "camisa": "#FFD21F",
+          "detalhe": "#0B8F47",
+          "calcao": "#1F5FD0",
+          "meia": "#FFFFFF",
+          "numero": "#0B7A3D"
+        },
+        "formacao": "4-2-3-1",
+        "semNumero": true,
+        "goleiro": 1,
+        "lugares": {
+          "1": 1,
+          "2": 2,
+          "3": 3,
+          "4": 4,
+          "5": 5,
+          "6": 6,
+          "7": 7,
+          "8": 8,
+          "9": 9,
+          "10": 10,
+          "11": 11
+        },
+        "jogadores": {
+          "1": {
+            "nome": "Waldir Peres",
+            "visual": [
+              2,
+              "curto",
+              "#2A1B16"
+            ]
+          },
+          "2": {
+            "nome": "Leandro",
+            "visual": [
+              2,
+              "curto",
+              "#2A1B16"
+            ]
+          },
+          "3": {
+            "nome": "Júnior",
+            "visual": [
+              2,
+              "curto",
+              "#2A1B16"
+            ]
+          },
+          "4": {
+            "nome": "Falcão",
+            "visual": [
+              2,
+              "curto",
+              "#2A1B16"
+            ]
+          },
+          "5": {
+            "nome": "Oscar",
+            "visual": [
+              2,
+              "curto",
+              "#2A1B16"
+            ]
+          },
+          "6": {
+            "nome": "Luizinho",
+            "visual": [
+              2,
+              "curto",
+              "#2A1B16"
+            ]
+          },
+          "7": {
+            "nome": "Sócrates",
+            "visual": [
+              2,
+              "curto",
+              "#2A1B16"
+            ]
+          },
+          "8": {
+            "nome": "Toninho Cerezo",
+            "visual": [
+              2,
+              "curto",
+              "#2A1B16"
+            ]
+          },
+          "9": {
+            "nome": "Serginho",
+            "visual": [
+              2,
+              "curto",
+              "#2A1B16"
+            ]
+          },
+          "10": {
+            "nome": "Zico",
+            "visual": [
+              2,
+              "curto",
+              "#2A1B16"
+            ]
+          },
+          "11": {
+            "nome": "Éder",
+            "visual": [
+              2,
+              "curto",
+              "#2A1B16"
+            ]
+          }
+        }
+      },
+      {
+        "nome": "Holanda 74",
+        "cor": "#FF8A2B",
+        "formacao": "4-3-3",
+        "como_jogava": [
+          "Time preferido de Michels: Jongbloed; Suurbier, Haan, Rijsbergen, Krol; Jansen, Neeskens, Van Hanegem; Rep, Cruyff, Rensenbrink (the42.ie/5927936; a ESPN lista os mesmos 11 na final)",
+          "Camisas: lista oficial da Copa (en.wikipedia.org/wiki/1974_FIFA_World_Cup_squads)",
+          "Ninguém guardava posição fixa; o 14 flutuava por todos os setores do ataque (lance.com.br e jovempan.com.br, achados na busca)",
+          "O 15 cortava para dentro e soltava o 12 na esquerda (skysports.com, west-germany-1974)",
+          "O 13 perseguia o armador rival até o campo dele (irishtimes.com, 08/10/2024)",
+          "Jogava em bloco, com a linha de impedimento quase no círculo central (efdeportes.com, futebol-obrigado-carrossel-holandes)"
+        ],
+        "lugares": {
+          "1": 8,
+          "2": 20,
+          "3": 12,
+          "4": 6,
+          "5": 2,
+          "6": 17,
+          "7": 13,
+          "8": 3,
+          "9": 14,
+          "10": 16,
+          "11": 15
+        },
+        "goleiro": 8,
+        "jogadores": {
+          "2": {
+            "nome": "Haan",
+            "visual": [
+              0,
+              "longo",
+              "#6B4A32"
+            ]
+          },
+          "3": {
+            "nome": "Van Hanegem",
+            "visual": [
+              0,
+              "longo",
+              "#3B2A20"
+            ]
+          },
+          "6": {
+            "nome": "Jansen",
+            "visual": [
+              0,
+              "longo",
+              "#A8743A"
+            ]
+          },
+          "8": {
+            "nome": "Jongbloed",
+            "visual": [
+              0,
+              "entradas",
+              "#5A3620"
+            ]
+          },
+          "12": {
+            "nome": "Krol",
+            "visual": [
+              0,
+              "longo",
+              "#5A3620"
+            ]
+          },
+          "13": {
+            "nome": "Neeskens",
+            "visual": [
+              0,
+              "longo",
+              "#8A5A30"
+            ]
+          },
+          "14": {
+            "nome": "Cruyff",
+            "visual": [
+              0,
+              "longo",
+              "#6B4A32"
+            ]
+          },
+          "15": {
+            "nome": "Rensenbrink",
+            "visual": [
+              0,
+              "longo",
+              "#3B2A20"
+            ]
+          },
+          "16": {
+            "nome": "Rep",
+            "visual": [
+              0,
+              "longo",
+              "#D9B25F"
+            ]
+          },
+          "17": {
+            "nome": "Rijsbergen",
+            "visual": [
+              0,
+              "longo",
+              "#C79A52",
+              "barba"
+            ]
+          },
+          "20": {
+            "nome": "Suurbier",
+            "visual": [
+              0,
+              "longo",
+              "#C79A52"
+            ]
+          }
+        },
+        "uniforme": {
+          "camisa": "#FF7A1A",
+          "detalhe": "#17120F",
+          "calcao": "#FFFFFF",
+          "meia": "#FF7A1A",
+          "numero": "#17120F"
+        }
+      }
+    ],
+    "blocos": [
+      {
+        "tipo": "capa",
+        "versus": 1,
+        "capa": [
+          [
+            "A",
+            9
+          ],
+          [
+            "B",
+            14
+          ]
+        ],
+        "pt": "Quem marca Júnior quando o Brasil de oitenta e dois encara a Holanda?",
+        "en": "Who marks Júnior when eighty-two Brazil faces the Netherlands?"
+      },
+      {
+        "tipo": "quadro",
+        "estado": {
+          "A": {
+            "1": [
+              50,
+              6
+            ],
+            "2": [
+              86,
+              30
+            ],
+            "3": [
+              30,
+              57
+            ],
+            "4": [
+              38,
+              41
+            ],
+            "5": [
+              62,
+              20
+            ],
+            "6": [
+              38,
+              20
+            ],
+            "7": [
+              84,
+              64
+            ],
+            "8": [
+              62,
+              41
+            ],
+            "9": [
+              52,
+              80
+            ],
+            "10": [
+              50,
+              60
+            ],
+            "11": [
+              16,
+              64
+            ]
+          },
+          "B": {
+            "2": [
+              38,
+              85.6
+            ],
+            "3": [
+              66,
+              64
+            ],
+            "6": [
+              42,
+              72.64
+            ],
+            "8": [
+              50,
+              96
+            ],
+            "12": [
+              86,
+              78.4
+            ],
+            "13": [
+              40,
+              64
+            ],
+            "14": [
+              50,
+              43.120000000000005
+            ],
+            "15": [
+              84,
+              48.160000000000004
+            ],
+            "16": [
+              16,
+              48.160000000000004
+            ],
+            "17": [
+              62,
+              85.6
+            ],
+            "20": [
+              14,
+              78.4
+            ]
+          }
+        },
+        "dono": "A",
+        "cam": [
+          38,
+          50,
+          1.25
+        ],
+        "zona": [
+          16,
+          50,
+          28,
+          15
+        ],
+        "olha": [
+          "A3"
+        ],
+        "corre": [
+          "A3"
+        ],
+        "bola": "A3",
+        "pt": "Quando atacava, Júnior saía da lateral e virava armador no meio. A Holanda ficava sem saber quem devia marcar.",
+        "en": "When attacking, Júnior left the fullback position to play central. The Netherlands didn't know who should mark him."
+      },
+      {
+        "tipo": "quadro",
+        "estado": {
+          "A": {
+            "1": [
+              50,
+              6
+            ],
+            "2": [
+              86,
+              30
+            ],
+            "3": [
+              30,
+              57
+            ],
+            "4": [
+              38,
+              41
+            ],
+            "5": [
+              62,
+              20
+            ],
+            "6": [
+              38,
+              20
+            ],
+            "7": [
+              84,
+              64
+            ],
+            "8": [
+              62,
+              41
+            ],
+            "9": [
+              52,
+              80
+            ],
+            "10": [
+              50,
+              60
+            ],
+            "11": [
+              16,
+              64
+            ]
+          },
+          "B": {
+            "2": [
+              38,
+              85.6
+            ],
+            "3": [
+              66,
+              64
+            ],
+            "6": [
+              42,
+              72.64
+            ],
+            "8": [
+              50,
+              96
+            ],
+            "12": [
+              86,
+              78.4
+            ],
+            "13": [
+              40,
+              64
+            ],
+            "14": [
+              50,
+              43.120000000000005
+            ],
+            "15": [
+              84,
+              48.160000000000004
+            ],
+            "16": [
+              30,
+              66
+            ],
+            "17": [
+              62,
+              85.6
+            ],
+            "20": [
+              14,
+              78.4
+            ]
+          }
+        },
+        "dono": "B",
+        "cam": [
+          38,
+          50,
+          1.25
+        ],
+        "zona": [
+          16,
+          50,
+          28,
+          15
+        ],
+        "bom": 1,
+        "olha": [
+          "B16"
+        ],
+        "corre": [
+          "B16"
+        ],
+        "pt": "A saída para a Holanda seria baixar o ponta Rep. Ele acompanharia o movimento de Júnior pelo meio do campo.",
+        "en": "The answer for the Netherlands would be dropping winger Rep. He could track Júnior moving inside the pitch."
+      },
+      {
+        "tipo": "quadro",
+        "estado": {
+          "B": {
+            "2": [
+              38,
+              80
+            ],
+            "3": [
+              64,
+              32
+            ],
+            "6": [
+              50,
+              44
+            ],
+            "8": [
+              50,
+              94
+            ],
+            "12": [
+              86,
+              70
+            ],
+            "13": [
+              36,
+              32
+            ],
+            "14": [
+              50,
+              14
+            ],
+            "15": [
+              76,
+              17
+            ],
+            "16": [
+              24,
+              17
+            ],
+            "17": [
+              62,
+              80
+            ],
+            "20": [
+              14,
+              70
+            ]
+          },
+          "A": {
+            "1": [
+              50,
+              4
+            ],
+            "2": [
+              86,
+              21.599999999999994
+            ],
+            "3": [
+              14,
+              21.599999999999994
+            ],
+            "4": [
+              46,
+              29.519999999999996
+            ],
+            "5": [
+              62,
+              14.400000000000006
+            ],
+            "6": [
+              38,
+              14.400000000000006
+            ],
+            "7": [
+              84,
+              46.08
+            ],
+            "8": [
+              56,
+              29.519999999999996
+            ],
+            "9": [
+              50,
+              57.599999999999994
+            ],
+            "10": [
+              40,
+              43.199999999999996
+            ],
+            "11": [
+              16,
+              46.08
+            ]
+          }
+        },
+        "dono": "B",
+        "cam": [
+          50,
+          30,
+          1.15
+        ],
+        "zona": [
+          14,
+          10,
+          72,
+          24
+        ],
+        "olha": [
+          "B14",
+          "B16",
+          "B15"
+        ],
+        "corre": [],
+        "pt": "Sem a bola, Cruyff, Rep e Rensenbrink pressionavam no ataque. O Brasil sofria para dar passes curtos perto do gol.",
+        "en": "Without the ball, Cruyff, Rep, and Rensenbrink pressed high up. Brazil struggled playing out from the back with short passes."
+      },
+      {
+        "tipo": "quadro",
+        "estado": {
+          "B": {
+            "2": [
+              38,
+              80
+            ],
+            "3": [
+              64,
+              32
+            ],
+            "6": [
+              50,
+              44
+            ],
+            "8": [
+              50,
+              94
+            ],
+            "12": [
+              86,
+              70
+            ],
+            "13": [
+              36,
+              32
+            ],
+            "14": [
+              50,
+              14
+            ],
+            "15": [
+              76,
+              17
+            ],
+            "16": [
+              24,
+              17
+            ],
+            "17": [
+              62,
+              80
+            ],
+            "20": [
+              14,
+              70
+            ]
+          },
+          "A": {
+            "1": [
+              50,
+              4
+            ],
+            "2": [
+              86,
+              21.599999999999994
+            ],
+            "3": [
+              14,
+              21.599999999999994
+            ],
+            "4": [
+              46,
+              29.519999999999996
+            ],
+            "5": [
+              62,
+              14.400000000000006
+            ],
+            "6": [
+              38,
+              14.400000000000006
+            ],
+            "7": [
+              92,
+              56
+            ],
+            "8": [
+              56,
+              29.519999999999996
+            ],
+            "9": [
+              50,
+              60
+            ],
+            "10": [
+              40,
+              43.199999999999996
+            ],
+            "11": [
+              8,
+              56
+            ]
+          }
+        },
+        "dono": "A",
+        "cam": [
+          50,
+          30,
+          1.15
+        ],
+        "zona": [
+          14,
+          10,
+          72,
+          24
+        ],
+        "bom": 1,
+        "olha": [
+          "A9",
+          "A7",
+          "A11"
+        ],
+        "corre": [
+          "A9",
+          "A7",
+          "A11"
+        ],
+        "pt": "A saída brasileira seria lançar a bola por cima da pressão. Serginho prenderia os zagueiros com Éder e Sócrates abertos.",
+        "en": "The answer for Brazil would be launching long balls over the press. Serginho holds defenders with Éder and Sócrates wide."
+      },
+      {
+        "tipo": "voto",
+        "opcoes": [
+          {
+            "letra": "A",
+            "times": [
+              [
+                "SANTOS 62",
+                {
+                  "camisa": "#FFFFFF",
+                  "detalhe": "#D8DCE2",
+                  "calcao": "#FFFFFF",
+                  "meia": "#FFFFFF",
+                  "numero": "#17120F"
+                }
+              ],
+              [
+                "MILAN 89",
+                {
+                  "camisa": "#C8102E",
+                  "listra": "#17120F",
+                  "detalhe": "#17120F",
+                  "calcao": "#FFFFFF",
+                  "meia": "#FFFFFF",
+                  "numero": "#FFFFFF"
+                }
+              ]
+            ]
+          },
+          {
+            "letra": "B",
+            "times": [
+              [
+                "FLAMENGO 2019",
+                {
+                  "camisa": "#C8102E",
+                  "faixa": "#17120F",
+                  "detalhe": "#17120F",
+                  "calcao": "#FFFFFF",
+                  "meia": "#C8102E",
+                  "numero": "#FFFFFF"
+                }
+              ],
+              [
+                "LIVERPOOL 2019",
+                {
+                  "camisa": "#C8102E",
+                  "detalhe": "#FFFFFF",
+                  "calcao": "#C8102E",
+                  "meia": "#C8102E",
+                  "numero": "#FFFFFF"
+                }
+              ]
+            ]
+          },
+          {
+            "letra": "C",
+            "times": [
+              [
+                {
+                  "pt": "BRASIL 70",
+                  "en": "BRAZIL 70"
+                },
+                {
+                  "camisa": "#FFD21F",
+                  "detalhe": "#0B8F47",
+                  "calcao": "#1F5FD0",
+                  "meia": "#FFFFFF",
+                  "numero": "#0B7A3D"
+                }
+              ],
+              [
+                "BARCELONA 2011",
+                {
+                  "camisa": "#1E4FA8",
+                  "listra": "#A3123F",
+                  "detalhe": "#FFD21F",
+                  "calcao": "#17408F",
+                  "meia": "#1E4FA8",
+                  "numero": "#FFE04A"
+                }
+              ]
+            ]
+          }
+        ],
+        "pt": "Qual duelo você quer ver agora: A, B ou C? Comenta a letra! O mais votado ganha vídeo.",
+        "en": "Which duel is next: A, B or C? Comment the letter! The top pick gets a video."
+      }
+    ]
+  },
+  "noticias": [
+    {
+      "n": 1,
+      "manchete": "Tática: Brasil 82",
+      "assunto": "tática Brasil 82",
+      "editoria": "tática",
+      "nota": 0,
+      "checagem": {
+        "fato_central": "Como jogava o Brasil 82",
+        "afirmacoes": [
+          {
+            "texto": "Os laterais Leandro e Júnior jogavam por dentro como armadores na construção das jogadas.",
+            "movimento": "lateral_por_dentro",
+            "lado": "nenhum",
+            "jogadores": [
+              "Leandro",
+              "Júnior"
+            ],
+            "status": "CONFIRMADO",
+            "fontes": [
+              2,
+              3,
+              6
+            ],
+            "independentes": 3,
+            "oficial": false,
+            "veiculos": [
+              "band.com.br",
+              "ge",
+              "dx84tech.com"
+            ],
+            "reconhecidos": 2
+          },
+          {
+            "texto": "O centroavante Serginho saía da área para buscar a bola e abrir espaços para quem vinha de trás.",
+            "movimento": "centroavante_recua",
+            "lado": "nenhum",
+            "jogadores": [
+              "Serginho"
+            ],
+            "status": "CONFIRMADO",
+            "fontes": [
+              3,
+              9
+            ],
+            "independentes": 2,
+            "oficial": false,
+            "veiculos": [
+              "ge",
+              "esquemastaticos.com.br"
+            ],
+            "reconhecidos": 1
+          },
+          {
+            "texto": "Os meio-campistas Falcão, Toninho Cerezo, Sócrates e Zico chegavam de trás ao ataque para finalizar.",
+            "movimento": "meia_chega_na_area",
+            "lado": "nenhum",
+            "jogadores": [
+              "Falcão",
+              "Toninho Cerezo",
+              "Sócrates",
+              "Zico"
+            ],
+            "status": "CONFIRMADO",
+            "fontes": [
+              2,
+              9
+            ],
+            "independentes": 2,
+            "oficial": false,
+            "veiculos": [
+              "band.com.br",
+              "esquemastaticos.com.br"
+            ],
+            "reconhecidos": 1
+          },
+          {
+            "texto": "Éder atuava aberto pelo lado esquerdo do ataque.",
+            "movimento": "nenhum",
+            "lado": "esq",
+            "jogadores": [
+              "Éder"
+            ],
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2,
+              7,
+              9
+            ],
+            "independentes": 4,
+            "oficial": false,
+            "veiculos": [
+              "espn.com",
+              "band.com.br",
+              "gazetabotafogo.com",
+              "esquemastaticos.com.br"
+            ],
+            "reconhecidos": 2
+          },
+          {
+            "texto": "Sócrates recuava para participar da saída de bola e ditar o ritmo no meio-campo.",
+            "movimento": "nenhum",
+            "lado": "nenhum",
+            "jogadores": [
+              "Sócrates"
+            ],
+            "status": "CONFIRMADO",
+            "fontes": [
+              3,
+              9
+            ],
+            "independentes": 2,
+            "oficial": false,
+            "veiculos": [
+              "ge",
+              "esquemastaticos.com.br"
+            ],
+            "reconhecidos": 1
+          },
+          {
+            "texto": "Zico, Sócrates e Éder tinham a instrução de recompor a marcação voltando junto com o lateral adversário.",
+            "movimento": "nenhum",
+            "lado": "nenhum",
+            "jogadores": [
+              "Zico",
+              "Sócrates",
+              "Éder"
+            ],
+            "status": "CONFIRMADO",
+            "fontes": [
+              3
+            ],
+            "independentes": 1,
+            "oficial": false,
+            "veiculos": [
+              "ge"
+            ],
+            "reconhecidos": 1,
+            "fonte_unica_confiavel": "ge"
+          },
+          {
+            "texto": "O zagueiro Luizinho saía do setor defensivo para disputar bolas no meio-campo.",
+            "movimento": "nenhum",
+            "lado": "nenhum",
+            "jogadores": [
+              "Luizinho"
+            ],
+            "status": "CONFIRMADO",
+            "fontes": [
+              3
+            ],
+            "independentes": 1,
+            "oficial": false,
+            "veiculos": [
+              "ge"
+            ],
+            "reconhecidos": 1,
+            "fonte_unica_confiavel": "ge"
+          }
+        ],
+        "ressalvas": "",
+        "lados": "",
+        "veredito": "PASSA"
+      },
+      "fontes": [
+        {
+          "n": 1,
+          "titulo": "Brazil's 1982 'specialists in losing' now serving as an inspiration - ESPN",
+          "url": "https://africa.espn.com/football/story/_/id/37583011/brazil-1982-specialists-losing-now-serving-inspiration",
+          "dominio": "africa.espn.com",
+          "data": "",
+          "trecho": "Brazil's 1982 'specialists in losing' now serving as an inspiration The team was far from perfect. Valdir Peres was not a great goalkeeper, and while full-backs Leandro and Junior were fine players, they had defensive vulnerabilities which were well exploited by the Italians. Centre-forward Serginho"
+        },
+        {
+          "n": 2,
+          "titulo": "Seleção de 1982: o time que encantou a Copa sem ser campeão",
+          "url": "https://www.band.com.br/esportes/futebol/copa-do-mundo/noticias/noticias/selecao-de-1982-o-time-que-encantou-a-copa-sem-ser-campeao-202604231407",
+          "dominio": "band.com.br",
+          "data": "",
+          "trecho": "Seleção de 1982: o time que encantou a Copa sem ser campeão Elenco estrelado sob comando de Telê Santana Telê Santana montou um time baseado na posse de bola, troca constante de passes e liberdade criativa no meio-campo. A proposta priorizava o ataque, mesmo diante de adversários tradicionais. Conti"
+        },
+        {
+          "n": 3,
+          "titulo": "Como funcionava o toque de bola do Brasil que encantou o mundo na Copa de 1982 | Ge",
+          "url": "https://ge.globo.com/blogs/painel-tatico/post/2020/04/09/como-funcionava-o-toque-de-bola-do-brasil-que-encantou-o-mundo-na-copa-de-1982.ghtml",
+          "dominio": "ge.globo.com",
+          "data": "",
+          "trecho": "1) Quem está próximo da bola deve se movimentar nos espaços vazios O primeiro preceito do toque de bola que tanto encantou em 1982 é a movimentação constante. Telê Santana cobrava que o time não parasse de girar. O objetivo dessa movimentação é gerar linhas de passe para quem estava com a posse e fa"
+        },
+        {
+          "n": 4,
+          "titulo": "Espião de Telê na Copa de 1982 lembra a Tragédia do Sarriá",
+          "url": "https://blogs.correiobraziliense.com.br/dribledecorpo/espiao-de-tele-santana-na-copa-de-1982-jairo-dos-santos-lembra-os-35-anos-da-tragedia-de-sarria",
+          "dominio": "blogs.correiobraziliense.com.br",
+          "data": "",
+          "trecho": "Espião de Telê Santana na Copa de 1982, Jairo dos Santos lembra os 35 anos da Tragédia do Sarriá Era um time extremamente ofensivo. Na época, um computador definiu o sistema tático da Seleção Brasileira de acordo com a posição média dos jogadores calculada a partir do centro do raio de ação. Deu alg"
+        },
+        {
+          "n": 5,
+          "titulo": "Retrospective: Brazil 2-3 Italy 1982 – Holding Midfield",
+          "url": "https://www.holdingmidfield.com/retrospective-brazil-2-3-italy-1982",
+          "dominio": "holdingmidfield.com",
+          "data": "",
+          "trecho": "Zico would pull wide, join Serginho or interchange with Socrates; Falcao, or even Junior at times, would move into Socrate’s position, and Eder would move from centre forward to the wing and back again, while the full-backs bombed down the wing. It was the classic Brazilian box formation, a 4-2-2-2,"
+        },
+        {
+          "n": 6,
+          "titulo": "Telê SANTANA - Legends Database",
+          "url": "https://www.dx84tech.com/tele-santana",
+          "dominio": "dx84tech.com",
+          "data": "",
+          "trecho": "Playing Philosophy Width The Brazil of 1982, his masterpiece, was built around a core of technically supreme midfielders: Zico, Falcão, Cerezo, and the ever-graceful Sócrates. They did not run the game through power or pace, but through intelligence, touch, and mutual understanding. Possession was n"
+        },
+        {
+          "n": 7,
+          "titulo": "“Bota Ponta, Telê!” — 44 anos depois, Zé da Galera teria outro alvo: CONTRATA CENTROAVANTE GOLEADOR E PONTA, BOTAFOGO!",
+          "url": "https://www.gazetabotafogo.com/2026/08/bota-ponta-tele-44-anos-depois-ze-da.html",
+          "dominio": "gazetabotafogo.com",
+          "data": "",
+          "trecho": "A Seleção Brasileira que encantou o mundo antes e durante a Copa de 1982 não jogava com dois pontas tradicionais. Com as ferramentas de análise tática atuais, é possível identificar naquele time uma estrutura próxima de um 4-2-3-1. Éder atuava pelo lado esquerdo. Paulo Isidoro aparecia pela direita."
+        },
+        {
+          "n": 8,
+          "titulo": "Telê Santana - Legendary Coach Profile | Legends Database",
+          "url": "https://legendsdatabase.com/coach/tele-santana",
+          "dominio": "legendsdatabase.com",
+          "data": "",
+          "trecho": "Telê Santana How his football thinks His Brazil 1982 side used a nominal 4-2-2-2 that could become a 2-3-5 or 2-4-2-2 in possession, with full-backs pushing high and midfielders creating constant triangles. The press was positional rather than all-out: guide play, compress space, recover through ant"
+        },
+        {
+          "n": 9,
+          "titulo": "ESQUEMAS CLÁSSICOS. Brasil 4 x 1 Escócia. Copa do Mundo de 1982",
+          "url": "https://www.esquemastaticos.com.br/2009/07/esquemas-classicos-brasilxescocia-1982.html",
+          "dominio": "esquemastaticos.com.br",
+          "data": "",
+          "trecho": "ESQUEMAS CLÁSSICOS. Brasil 4 x 1 Escócia. Copa do Mundo de 1982 Brasil O Brasil apresentou-se no 4-2-3-1, com Valdir Peres no gol; Leandro (lateral-direito), Oscar (zagueiro pela direita), Luizinho (zagueiro pela esquerda) e Júnior (lateral-esquerdo) na defesa; Cerezo (volante pela direita), Falcão "
+        }
+      ]
+    },
+    {
+      "n": 2,
+      "manchete": "Tática: Holanda 74",
+      "assunto": "tática Holanda 74",
+      "editoria": "tática",
+      "nota": 0,
+      "checagem": {
+        "fato_central": "Como jogava o Holanda 74",
+        "afirmacoes": [
+          {
+            "texto": "A Holanda pressionava o adversário no campo de ataque para recuperar a bola.",
+            "movimento": "pressao_alta",
+            "lado": "nenhum",
+            "jogadores": [],
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2,
+              4,
+              5,
+              6,
+              7
+            ],
+            "independentes": 6,
+            "oficial": false,
+            "veiculos": [
+              "mundodeportivo.com",
+              "statsbomb.com",
+              "historiadofutebol.com",
+              "netshoes.com.br",
+              "mundiales.es",
+              "tycsports.com"
+            ],
+            "reconhecidos": 1
+          },
+          {
+            "texto": "A Holanda trocava posições constantemente entre os seus jogadores durante a partida.",
+            "movimento": "nenhum",
+            "lado": "nenhum",
+            "jogadores": [],
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2,
+              3,
+              4,
+              5,
+              7
+            ],
+            "independentes": 6,
+            "oficial": false,
+            "veiculos": [
+              "mundodeportivo.com",
+              "statsbomb.com",
+              "bills.com.au",
+              "historiadofutebol.com",
+              "netshoes.com.br",
+              "tycsports.com"
+            ],
+            "reconhecidos": 1
+          },
+          {
+            "texto": "Cruyff recuava para o meio-campo e buscava a bola longe da área.",
+            "movimento": "centroavante_recua",
+            "lado": "nenhum",
+            "jogadores": [
+              "Cruyff"
+            ],
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2,
+              3,
+              4,
+              5
+            ],
+            "independentes": 5,
+            "oficial": false,
+            "veiculos": [
+              "mundodeportivo.com",
+              "statsbomb.com",
+              "bills.com.au",
+              "historiadofutebol.com",
+              "netshoes.com.br"
+            ],
+            "reconhecidos": 1
+          },
+          {
+            "texto": "A construção de jogo da equipe era feita com passes curtos e triangulações.",
+            "movimento": "nenhum",
+            "lado": "nenhum",
+            "jogadores": [],
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              3,
+              5
+            ],
+            "independentes": 3,
+            "oficial": false,
+            "veiculos": [
+              "mundodeportivo.com",
+              "bills.com.au",
+              "netshoes.com.br"
+            ],
+            "reconhecidos": 1
+          },
+          {
+            "texto": "Os dois laterais Krol e Suurbier subiam constantemente ao ataque.",
+            "movimento": "laterais_sobem",
+            "lado": "nenhum",
+            "jogadores": [
+              "Krol",
+              "Suurbier"
+            ],
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              7
+            ],
+            "independentes": 2,
+            "oficial": false,
+            "veiculos": [
+              "mundodeportivo.com",
+              "tycsports.com"
+            ],
+            "reconhecidos": 1
+          }
+        ],
+        "ressalvas": "",
+        "lados": "",
+        "veredito": "PASSA"
+      },
+      "fontes": [
+        {
+          "n": 1,
+          "titulo": "Selección de Holanda, la ‘Naranja mecánica’ (1974)",
+          "url": "https://www.mundodeportivo.com/momentos-del-deporte/20160409/401001510154/seleccion-de-holanda-la-naranja-mecanica-1974.html",
+          "dominio": "mundodeportivo.com",
+          "data": "",
+          "trecho": "Selección de Holanda, la ‘Naranja mecánica’ (1974) Diseñada por Michels y liderada por Cruyff, enamoró con su ‘fútbol total’ Aquella Holanda inventó la presión adelantada, porque jugaba con extremos, porque todo el equipo atacaba y defendía al mismo tiempo, porque revolucionó el patrón de juego exis"
+        },
+        {
+          "n": 2,
+          "titulo": "StatsBomb Icons: Johan Cruyff • Statsbomb Blog Archive",
+          "url": "https://blogarchive.statsbomb.com/articles/soccer/statsbomb-icons-johan-cruyff",
+          "dominio": "blogarchive.statsbomb.com",
+          "data": "",
+          "trecho": "StatsBomb Icons: Johan Cruyff Analysing Johan Cruyff Cruyff's desire to hunt for space, and his ability to spin his defender and carry the ball into dangerous areas, was particularly evident in this game. The pressure maps are perhaps the best illustration of the contrast between Total Football and "
+        },
+        {
+          "n": 3,
+          "titulo": "Netherlands' 1974 World Cup Runner-Up Story",
+          "url": "https://ftp.bills.com.au/lunar-tips/netherlands-1974-world-cup-runner-up-story-1764824567",
+          "dominio": "ftp.bills.com.au",
+          "data": "",
+          "trecho": "Netherlands' 1974 World Cup Runner-Up Story The Genesis of Total Football and the 1974 Dutch Dream This wasn't just any tournament for the Dutch; it was a statement. They arrived in West Germany with a brand of football that was unlike anything seen before – Total Football. This tactical system, mas"
+        },
+        {
+          "n": 4,
+          "titulo": "História do Futebol | A Enciclopédia do Futebol na Internet!!!! | Página: 2352",
+          "url": "https://historiadofutebol.com/blog?p8157u0026pagedu003d262=&paged=2352",
+          "dominio": "historiadofutebol.com",
+          "data": "",
+          "trecho": "Muitos consideram o esquema tático adotado pela Holanda em 1974 como a única verdadeira revolução no futebol. \\[img:holanda\\ de\\ 1974.jpg,resized,vazio] Os jogadores holandeses não tinham posições definidas, todos atacavam e defendiam. Costuma-se, porém, definir a Holande de 74 como um 4-3-3, compos"
+        },
+        {
+          "n": 5,
+          "titulo": "Laranja Mecânica e o Futebol Total da Holanda",
+          "url": "https://www.netshoes.com.br/especiais/futebol/competicoes-fut/copa-do-mundo-fut-com/a-laranja-mecanica-a-holanda-que-revolucionou-o-futebol",
+          "dominio": "netshoes.com.br",
+          "data": "",
+          "trecho": "A Laranja Mecnica: a Holanda que revolucionou o futebol Continuidade e ajustes em 1978 Ainda assim, o conceito resistiu. Rob Rensenbrink assumiu protagonismo ofensivo, Johnny Rep continuou importante nas diagonais e Arie Haan acrescentou potência de remate de média distncia, como se viu nos golaços "
+        },
+        {
+          "n": 6,
+          "titulo": "La maldición de Países Bajos en las finales de los Mundiales.",
+          "url": "https://mundiales.es/maldicion-paises-bajos-finales-mundiales",
+          "dominio": "mundiales.es",
+          "data": "",
+          "trecho": "La maldición de Países Bajos en las finales de los Mundiales Alemania 1974: La Naranja Mecánica La Naranja Mecánica sorprendió al mundo con un juego de toque, vistoso y de ataque conocido como ‘futbol total’. Dirigidos por Rinus Michels desde el banquillo y liderados por Johan Cruyff en el terreno d"
+        },
+        {
+          "n": 7,
+          "titulo": "Evolución de los sistemas tácticos: del pressing holandés al achique de Menotti - TyC Sports",
+          "url": "https://www.tycsports.com/al-angulo/especial-sistemas-tacticos-parte-iii-la-revolucion-total-y-la-dictadura-del-espacio--id708665.html",
+          "dominio": "tycsports.com",
+          "data": "",
+          "trecho": "Historia táctica, parte III: La revolución total y la dictadura del espacio La Revolución de los Atolones: la OFC Pro League y el plan maestro de la FIFA para potenciar el Pacífico 1974: El laboratorio de Rinus Michels y el concepto de \"Espacio\" Cuando la Selección de Holanda llegó al Mundial de Ale"
+        }
+      ]
+    }
+  ],
+  "noticias_fora": [],
+  "roteiro": {
+    "serie": "Duelo tático",
+    "gancho_fala": "Quem marca Júnior quando o Brasil de oitenta e dois encara a Holanda?",
+    "gancho_tela": "Brasil 82 x Holanda 74",
+    "cenas": [
+      {
+        "noticia": 1,
+        "fala": "Quando atacava, Júnior saía da lateral e virava armador no meio. A Holanda ficava sem saber quem devia marcar.",
+        "tela": "Júnior como armador",
+        "editoria": "tática"
+      },
+      {
+        "noticia": 2,
+        "fala": "A saída para a Holanda seria baixar o ponta Rep. Ele acompanharia o movimento de Júnior pelo meio do campo.",
+        "tela": "Rep acompanha Júnior",
+        "editoria": "tática"
+      },
+      {
+        "noticia": 2,
+        "fala": "Sem a bola, Cruyff, Rep e Rensenbrink pressionavam no ataque. O Brasil sofria para dar passes curtos perto do gol.",
+        "tela": "Holanda pressiona no ataque",
+        "editoria": "tática"
+      },
+      {
+        "noticia": 1,
+        "fala": "A saída brasileira seria lançar a bola por cima da pressão. Serginho prenderia os zagueiros com Éder e Sócrates abertos.",
+        "tela": "Lançamento longo no ataque",
+        "editoria": "tática"
+      }
+    ],
+    "fechamento_fala": "Qual duelo você quer ver agora: A, B ou C? Comenta a letra! O mais votado ganha vídeo.",
+    "fechamento_tela": "A Santos 62 x Milan 89 · B Flamengo 2019 x Liverpool 2019 · C Brasil 70 x Barcelona 2011",
+    "titulo": "Análise Tática: Brasil 82 vs Holanda 74",
+    "descricao": "O vídeo analisa o duelo tático entre Brasil de 82 e Holanda de 74. Veja como Júnior armava pelo meio e como a Holanda pressionava no ataque.",
+    "pergunta": "Qual você quer ver agora? A) Santos 62 x Milan 89  B) Flamengo 2019 x Liverpool 2019  C) Brasil 70 x Barcelona 2011",
+    "hashtags": [
+      "futebol",
+      "tatica",
+      "brasil82",
+      "holanda74"
+    ]
+  },
+  "duracao_estimada": 46,
+  "alertas": [],
+  "historico": [
+    {
+      "ts": "2026-12-31T19:43:51.585Z",
+      "acao": "criada (tática, duelo)"
+    },
+    {
+      "ts": "2026-12-31T19:47:55.117Z",
+      "acao": "aprovada"
+    },
+    {
+      "ts": "2026-12-31T19:47:55.117Z",
+      "acao": "aprovada pelo agente revisor"
+    }
+  ],
+  "revisor": {
+    "modo": "sozinho",
+    "decisao": "aprovar",
+    "em": "2026-12-31T19:47:53.194Z"
+  },
+  "telegram_msg": 369,
+  "mensagens": [
+    368,
+    369
+  ],
+  "aprovada_em": "2026-12-31T19:47:55.117Z",
+  "producao_pedida": "2026-12-31T19:47:55.117Z"
+}
