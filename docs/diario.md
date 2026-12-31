@@ -341,3 +341,7 @@
 - Pedido do Igor: a imagem de IA agora mostra "Imagem ilustrativa", como as fotos de banco (que têm também o autor).
 - O revisor não cobra mais a frase, mas continua barrando rosto que parece real em imagem de IA (reconhece pela falta do autor).
 - A marcação oficial de IA continua ligada no TikTok e no YouTube. No Instagram e no Facebook não há mais aviso de IA nenhum vindo do robô.
+
+## 31/12/2026 — tática do PSG (V261229-2) sai em 01/01 às 15h
+- Pedido do Igor, a partir do aviso "falta a conferência" do Escritório. O vídeo tinha parado no erro da contagem de imagens; prazo renovado e produção refeita.
+- O conserto de 30/12 funcionou no Actions: o editor aprovou e o robô agendou sozinho. Placar da campanha conferido (14 jogos, 11 vitórias, 31 gols).
