@@ -59,7 +59,7 @@ Mudou aqui? Leve o mesmo arquivo para os outros canais (`[motor]`). Desliga em `
 - **Exceção: post de tática** (27/12/2026, decisão do Igor): nomes reais e cores de uniforme reais, em bonecos de pixel art. Nunca escudo, marca ou
   patrocinador, nem placar, nota ou quem venceria.
 - **Imagens sem escudo, uniforme ou cores de clube real, sem logotipo, troféu oficial nem rosto de jogador**; nada de trecho
-  de jogo (direitos de transmissão). Imagem de IA marcada "Imagem gerada por IA" e com rótulo de IA ligado nas redes.
+  de jogo (direitos de transmissão). Imagem de IA aparece como "Imagem ilustrativa" (31/12/2026, pedido do Igor), com o rótulo de IA ligado no TikTok e no YouTube.
   Fontes de imagem na ordem de `ordem_imagens` (fotos livres do Openverse/Wikimedia só com as licenças de `licencas_imagem`,
   Pixabay, IA), todas conferidas por IA contra a notícia; crédito (autor/licença) na tela e na legenda das redes.
   Arbitragem usa cartão de texto+número com apito (`cartoes` no config.yml), sem foto. Acervo: `robo/acervo.js`.
