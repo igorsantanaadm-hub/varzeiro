@@ -295,6 +295,10 @@
 - O que contradiz os fatos volta para o editor: 1 chance de corrigir; insistiu, vale a regra de sempre (corta ou descarta).
 - Fica gravado em `pauta.redator` o que ele mudou, recusou e barrou. IA fora do ar: vale a limpeza do código. Desliga em `config.yml → redator_final`. Testes em `robo/teste-redator.js`.
 
+## 29/12/2026 — estreia da tática travou depois do vídeo pronto
+- O vídeo do PSG foi feito e aprovado, mas a produção parou ao anotar o registro: `tatica.js → produzir` não devolvia a lista `imagens`. O "Teste do Telegram" não passa por essa etapa. Consertado, com teste que confere todos os campos (+1).
+- Blog do jogo Football Manager e site de fantasy (rotowire) não contam mais como fonte. Os fatos de hoje se sustentam sem eles.
+
 ## 29/12/2026 — [motor] legenda na hora da fala
 - O Igor viu no E Você? (E261229-1): legenda fora da voz. O corte entre os trechos caía na pausinha de uma vírgula, e a 1ª palavra de um trecho ia parar no anterior. `voz.escolherCortes`: a pausa comprida vale mais que a mais perto, sem saltar para uma longe.
 - A hora de cada palavra era calculada pelo tamanho dela (erro típico de 0,2 s, até 1 s). Agora o faster-whisper (grátis, no próprio servidor) escuta cada trecho: `robo/palavras.js` + `ferramentas/palavras.py`. O texto na tela segue sendo o do roteiro.
