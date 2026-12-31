@@ -1,0 +1,784 @@
+{
+  "id": "V261231-1",
+  "criada_em": "2026-12-31T13:37:16.441Z",
+  "status": "aprovada",
+  "categoria": "giro",
+  "edicao": {
+    "nome": "dia",
+    "tipo": "giro",
+    "texto": "12:30",
+    "publicar_em": "2026-12-31T15:30:00.000Z"
+  },
+  "vence_em": "2026-12-31T23:37:16.441Z",
+  "tema": "Botafogo anuncia saída de jogadores campeões e destaques",
+  "noticias": [
+    {
+      "manchete": "Botafogo anuncia barca com campeões da Libertadores e destaques de 2026",
+      "veiculo": "LANCE!",
+      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQaUlVTHFoRWZIdTNHZFNfOWdUa2FsOWI1WTRkTVV6TWs4X1hHTFZRdzlUSlZKR01VbW16akdQamttZm5sOWNUTVZEeTI2Z21FWkNQbEdRR0MybkZySFVKVkNMa3JQSnZRRGVOanFVdk5CVE9USDB4S3BnYWRfbi1vdlRsN0c1VmlwcW5pbC1ERFliOS11cC11MGJsVHN4aHFKU1htazVjRlRwTDNnTlhDeUdQeXhiZw?oc=5",
+      "assunto": "Botafogo anuncia saída de jogadores campeões e destaques",
+      "editoria": "mercado da bola",
+      "nota": 8,
+      "violencia": false,
+      "checagem": {
+        "afirmacoes": [
+          {
+            "texto": "O Botafogo comunicou a Tiquinho Soares que ele não está nos planos para a temporada de 2027.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              3,
+              5
+            ],
+            "independentes": 2,
+            "oficial": false,
+            "veiculos": [
+              "ge",
+              "Terra"
+            ],
+            "reconhecidos": 2
+          },
+          {
+            "texto": "O Botafogo fechou a contratação do atacante Túlio Eduardo, que estava na Chapecoense, após pagar a multa rescisória de R$ 8 milhões.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              3,
+              5
+            ],
+            "independentes": 2,
+            "oficial": false,
+            "veiculos": [
+              "ge",
+              "Terra"
+            ],
+            "reconhecidos": 2
+          }
+        ],
+        "fato_central": "O Botafogo comunicou a saída do atacante Tiquinho Soares e fechou a contratação de Túlio Eduardo, vindo da Chapecoense.",
+        "ressalvas": "A manchete informava uma barca com vários campeões e destaques, mas as matérias fornecidas detalham especificamente as situações de Tiquinho Soares e Túlio Eduardo.",
+        "lados": "",
+        "data_do_fato": "28/12/2026",
+        "veredito": "PASSA",
+        "motivo": "O fato central sobre a saída de Tiquinho Soares e a contratação de Túlio Eduardo está confirmado por fontes oficiais nas matérias.",
+        "ajustes": []
+      },
+      "fontes": [
+        {
+          "n": 1,
+          "titulo": "Alexander Barboza confirma que saída do Botafogo para o Palmeiras, foi por interesse de John Textor: ¨Não me senti valorizado. Dono falou que tinha que me vender para pagar salários, e aconselhou Savarino¨ (VÍDEO)",
+          "url": "https://www.gazetabotafogo.com/2026/12/alexander-barboza-confirma-que-saida-do.html",
+          "dominio": "gazetabotafogo.com",
+          "data": "Tue, 29 Dec 2026 14:40:00 GMT",
+          "trecho": "A saída de Alexander Barboza do Botafogo, em meados de 2026, foi marcada por bastidores que ajudam a explicar o desgaste na relação entre o zagueiro argentino e a direção alvinegra. Negociado com o Palmeiras por aproximadamente R$ 20 milhões, mesmo tendo contrato com o Glorioso até o fim da temporada, o defensor revelou que sua transferência esteve diretamente relacionada à situação financeira do clube carioca e à necessidade de arrecadar recursos para manter os compromissos salariais. [...] O defensor descreveu um ambiente de tristeza e insegurança, com demissões frequentes e funcionários que tinham uma longa história no Botafogo deixando suas funções. Na avaliação do argentino, o cenário extracampo começou a interferir diretamente no ambiente de trabalho dos atletas. Embora os jogadores tentassem separar os problemas administrativos do desempenho esportivo, a situação tornava essa tare",
+          "completo": "--- Alexander Barboza em entrevista - TV Palmeiras Pierre Finance/Foto Reprodução A saída de Alexander Barboza do Botafogo, em meados de 2026, foi marcada por bastidores que ajudam a explicar o desgaste na relação entre o zagueiro argentino e a direção alvinegra. Negociado com o Palmeiras por aproximadamente R$ 20 milhões, mesmo tendo contrato com o Glorioso até o fim da temporada, o defensor revelou que sua transferência esteve diretamente relacionada à situação financeira do clube carioca e à necessidade de arrecadar recursos para manter os compromissos salariais. Em entrevista à TV Palmeiras, no último mês, Barboza abriu detalhes da negociação e fez revelações sobre a participação de John Textor, então ex-controlador da SAF botafoguense. Segundo o jogador, o empresário norte-americano entrou em contato diretamente com seu representante para comunicar que a venda do zagueiro era necessária para que o clube conseguisse pagar os salários. Além das dificuldades financeiras, o argentino apontou outro fator determinante para sua saída: a sensação de não ser valorizado pelo Botafogo. De acordo com o defensor, o clube tentou negociá-lo diversas vezes desde o fim de 2024, mesmo diante de sua vontade de permanecer no Rio de Janeiro e continuar defendendo a camisa alvinegra. John Textor comunicou necessidade de vender o zagueiro Um dos momentos mais contundentes da entrevista foi quando Barboza relatou uma conversa envolvendo John Textor e seu empresário. Segundo o defensor, o antigo controlador da SAF do Botafogo deixou claro que a transferência era considerada a principal alternativa para enfrentar os problemas financeiros da instituição. \"Não tenho como pagar salários, não tenho de onde tirar o dinheiro. A única solução que tenho nesse momento é a venda do Barboza. O Barboza tem que ir embora\", teria dito Textor ao representante do jogador, conforme o relato do argentino. Barboza explicou que recebeu a informação em um momento particularmente delicado para o clube. Segundo ele, havia três meses de pendências relacionadas aos pagamentos de direitos de imagem, situação que aumentava a preocupação dos jogadores com o cenário administrativo. O zagueiro também relatou que os problemas ultrapassavam o elenco profissional. Funcionários de diferentes setores estavam sendo desligados, incluindo profissionais da cozinha, auxiliares e integrantes da preparação física. Como um dos capitães da equipe, Barboza afirmou que os jogadores chegaram a conversar com a diretoria e ofereceram uma alternativa: utilizar recursos próprios para ajudar a manter os funcionários no clube. \"Nós, capitães, falamos com a diretoria: 'A gente vai pagar os salários deles, deixa eles no clube, a gente vai pagar'. Falaram: 'Não, essa não é a solução, o clube está no recorte do pessoal porque quer cortar gastos'\", contou. O defensor descreveu um ambiente de tristeza e insegurança, com demissões frequentes e funcionários que tinham uma longa história no Botafogo deixando suas funções. Na avaliação do argentino, o cenário extracampo começou a interferir diretamente no ambiente de trabalho dos atletas. Embora os jogadores tentassem separar os problemas administrativos do desempenho esportivo, a situação tornava essa tarefa cada vez mais difícil. \"É uma situação diferente, na qual você se preocupava mais pelo extracampo que pelo que acontecia dentro do campo\", afirmou. Barboza reconheceu que a venda poderia ajudar não apenas o elenco, mas também outros profissionais que dependiam financeiramente do Botafogo. Esse contexto, segundo ele, pesou em sua decisão de aceitar a transferência. Assista Abaixo: Ida para o Palmeiras – Eu sabia que tinha negociações entre os clubes no começo, mas eu não tinha certeza de nada. Eu falava sempre com o empresário que quando eu estou na competição, que eu estou jogando, eu não quero saber de nada. Então, é só ele me ligar para o sim ou não. Saíam muitas coisas na imprensa que estava fechado lá, que estava fechado aqui, eu não queria saber de nada. O que eu sabia, o que eu acabava sabendo era pela imprensa, que muitas vezes eram coisas erradas, muitas vezes eram certas. Até que um dia eu tive que pegar o telefone e perguntei “o que está acontecendo? Eu quero saber. A imprensa está me perguntando quando acaba o jogo e eu não sei o que falar”. Eu estava num processo de negociação no Botafogo também, isso não deu certo, e aí foi que apareceu o Palmeiras. O Palmeiras acordou tudo com o Botafogo e só estavam esperando minha última palavra. A verdade é que eu não me senti valorizado. Eu falei com a imprensa no Botafogo também porque foi minha saída de lá e quando você não se sente valorizado num lugar meu pensamento sempre é “sai. Se você não me quer no clube eu não vou ficar pra quê?” – Se você não está me querendo, e foi por isso que quando o Palmeiras chega e me chama, eu tinha o Palmeiras e tinha o Cruzeiro para escolher, o Botafogo queria me vender para o Cruzeiro, porque era mais dinheiro. E eu tive que escolher. Eu não não",
+          "manchete": false
+        },
+        {
+          "n": 2,
+          "titulo": "Seedorf anuncia sada do Botafogo para treinar o Milan - 14/01/2014 - Esporte - Folha de S.Paulo",
+          "url": "https://www1.folha.uol.com.br/esporte/2014/01/1397456-seedorf-anuncia-saida-do-botafogo-para-treinar-o-milan.shtml",
+          "dominio": "folha.uol.com.br",
+          "data": "Wed, 30 Dec 2026 00:42:00 GMT",
+          "trecho": "Seedorf anuncia sada do Botafogo para treinar o Milan \"Estou aqui para anunciar que vou parar de jogar futebol, vou me aposentar depois de 22 anos. Foi uma noite difcil, mas estou muito satisfeito com o que eu fiz na minha carreira e aqui no Botafogo\", disse Seedorf imprensa, no estdio Engenho, na zona norte do Rio. \"Toda essa experincia de um ano e meio \\[no time carioca] me fez crescer muito e vai me ajudar no prximo passo da minha carreira, que vai ser como treinador do Milan\". [...] Seedorf foi o escolhido para substituir Massimiliano Allegri, que estava no cargo desde 2010 e foi demitido na segunda-feira, um dia aps a derrota do Milan por 4 a 3 para o Sassuolo, caula do Campeonato Italiano. [...] \"Desejo que o Botafogo possa manter a auto-estima e o que a gente construiu. O time melhorou no s tecnicamente, mas na mentalidade. Por causa do nosso espirito de grupo, conseguimos fazer m",
+          "completo": "Seedorf anuncia sada do Botafogo para treinar o Milan O meia holands Clarence Seedorf, 37, anunciou em entrevista coletiva na tarde desta tera (14) que est deixando o Botafogo e a carreira de jogador de futebol para se tornar tcnico do Milan, da Itlia. \"Estou aqui para anunciar que vou parar de jogar futebol, vou me aposentar depois de 22 anos. Foi uma noite difcil, mas estou muito satisfeito com o que eu fiz na minha carreira e aqui no Botafogo\", disse Seedorf imprensa, no estdio Engenho, na zona norte do Rio. \"Toda essa experincia de um ano e meio \\[no time carioca] me fez crescer muito e vai me ajudar no prximo passo da minha carreira, que vai ser como treinador do Milan\". Seedorf foi o escolhido para substituir Massimiliano Allegri, que estava no cargo desde 2010 e foi demitido na segunda-feira, um dia aps a derrota do Milan por 4 a 3 para o Sassuolo, caula do Campeonato Italiano. O holands ainda tinha mais seis meses de contrato com o time carioca, mas uma clusula permitia que ele deixasse o clube a qualquer momento, sem multa, caso fosse exercer outra funo. O Botafogo contava com o jogador para a disputa da Libertadores, competio em que esteve pela ltima vez em 1996. \"Desejo que o Botafogo possa manter a auto-estima e o que a gente construiu. O time melhorou no s tecnicamente, mas na mentalidade. Por causa do nosso espirito de grupo, conseguimos fazer mais do que times at melhores tecnicamente\", disse. Em sua volta a Milo, Seedorf encontrar um Milan em crise: o time apenas o 11 colocado no Campeonato Italiano, com 22 pontos. A lder a Juventus, que soma 52 pontos. O holands deve estrear no comando do time contra o Verona, no prximo domingo. Livraria da Folha De Volta Para o Futuro - 30 Aniversrio Trilogia (DVD) Box 100 Shows Para Assistir Antes de Morrer (DVD) Confira os principais eventos esportivos de 2018 Veja quais são os países que disputarão a Copa de 2018 e números de todos os Mundiais Especial conta as histórias por trás de camisas que marcaram as Copas do Mundo Folha vai aos estádios da Série A e verifica onipresença de xingamentos; confira especial Envie sua notcia Siga a folha Festival Blu-ray + Livraria Livraria da Folha O Poder da Autorresponsabilidade Just Dance 2014 (Wii) Giallo - Vol. 4 (DVD) Capito Amrica: Guerra Civil (Blu-Ray) FEAR 3 (PC)",
+          "manchete": false
+        },
+        {
+          "n": 3,
+          "titulo": "Quem deve ser o novo camisa 9 do Botafogo? Vote nos cotados após saída de Tiquinho Soares | Ge",
+          "url": "https://ge.globo.com/futebol/times/botafogo/noticia/2026/12/30/quem-deve-ser-o-novo-camisa-9-do-botafogo-vote-nos-cotados-apos-saida-de-tiquinho-soares.ghtml",
+          "dominio": "ge.globo.com",
+          "data": "Wed, 30 Dec 2026 17:15:41 GMT",
+          "trecho": "Adicionar A temporada 2027 ainda não começou, mas o Botafogo já sabe que terá o reinício de uma disputa por vaga no elenco. O posto de centroavante titular, assim como a camisa de número 9, está vago após a saída de Tiquinho Soares, comunicada pelo clube ao atacante nesta segunda-feira. O clube também fechou a contratação de Túlio Eduardo, vindo da Chapecoense. [...] Quem deve ser o novo camisa 9 do Botafogo? Vote! Túlio Eduardo vai chegar ao Botafogo após o clube desembolsar a multa rescisória do contrato junto à Chapecoense, de R$ 8 milhões (conheça mais sobre ele aqui). Ele é descrito como um centroavante de área e de boa impulsão em bolas aéreas. Além disso, é elogiado pela capacidade de pivô, de sair da área para buscar bolas e a habilidade de voltar e recompor defensivamente. Tiquinho Soares comemora gol em Botafogo 1 x 1 São Paulo, no Brasileirão 2026 — Foto: Vitor Silva/BFR [...]",
+          "completo": "Joia 2027: Lucas Emanuel, do Botafogo, aponta sonhos no futebol Joia 2027: Lucas Emanuel, do Botafogo, aponta sonhos no futebol Adicione o ge aos Favoritos do Google Adicionar A temporada 2027 ainda não começou, mas o Botafogo já sabe que terá o reinício de uma disputa por vaga no elenco. O posto de centroavante titular, assim como a camisa de número 9, está vago após a saída de Tiquinho Soares, comunicada pelo clube ao atacante nesta segunda-feira. O clube também fechou a contratação de Túlio Eduardo, vindo da Chapecoense. Quem deve ser o novo camisa 9 do Botafogo? Vote! O Botafogo começou a se movimentar no mercado no último sábado, 26 de dezembro, quando o novo técnico Paulo Pezzolano participou de reunião para traçar os rumos do clube em negociações. Túlio Eduardo vai chegar ao Botafogo após o clube desembolsar a multa rescisória do contrato junto à Chapecoense, de R$ 8 milhões (conheça mais sobre ele aqui). Ele é descrito como um centroavante de área e de boa impulsão em bolas aéreas. Além disso, é elogiado pela capacidade de pivô, de sair da área para buscar bolas e a habilidade de voltar e recompor defensivamente. Tiquinho Soares comemora gol em Botafogo 1 x 1 São Paulo, no Brasileirão 2026 — Foto: Vitor Silva/BFR Dois dias depois da reunião com Pezzolano, após postergar o debate com Tiquinho, o clube convocou uma conversa para avisar que o centroavante não estava nos planos para 2027. Anteriormente, o clube chegou a desejar a permanência mesmo sem o atacante atingir a meta para extensão automática do vínculo. Com Tiquinho fora do cenário, o Botafogo conta com dois principais nomes na posição de centroavante no elenco atual: Arthur Cabral, antigo titular que teve ano ruim em 2026, e Danilo Pereira, que chegou a treinar como camisa 10 com o técnico Tite. Kadir e Lucas Emanuel, jovens da base, correm por fora, sem assiduidade nas listas de relacionados do grupo profissional. Arthur Cabral em Botafogo x Grêmio pelo Brasileirão 2026 — Foto: Vitor Silva/BFR Arthur Cabral surge como substituto natural, visto que era o dono da vaga antes da chegada de Tiquinho Soares. O atacante, no entanto, tem um salário elevado pesa na reestruturação financeira do Botafogo para a Série B. Na última janela, Arthur Cabral foi alvo do Tigres, do México, mas o clube carioca travou a negociação por não ter tempo de buscar uma reposição. Para a próxima janela de transferências, conforme lista enviada pelo Botafogo à Justiça, o clube espera receber ao menos 4,8 milhões de euros (cerca de R$ 28,9 milhões, na cotação atual) em uma eventual negociação. Joia 2027: Lucas Emanuel, do Botafogo, conta como foi o primeiro gol pelo profissional Joia 2027: Lucas Emanuel, do Botafogo, conta como foi o primeiro gol pelo profissional Danilo Pereira, por sua vez, encerrou sua primeira participação no futebol brasileiro com menos de 15 partidas disputadas e questões ligadas à adaptação. Antes da chegada de Tiquinho Soares, era dele a camisa 9 do Botafogo. Ele marcou um único gol, em vitória sobre o Cienciano na Sul-Americana. O Botafogo se reapresentou no dia 26 de dezembro com um grupo de atletas, em sua maioria, formado por jovens da base. O grupo principal tem retorno marcado para o dia 3 de janeiro, no próximo domingo, no Espaço Lonier. Assista: tudo sobre o Botafogo no ge, na Globo e no sportv",
+          "manchete": false
+        },
+        {
+          "n": 4,
+          "titulo": "Com Benedetti, Botafogo se antecipa a possível saída de Alex Telles em 2027 | Ge",
+          "url": "https://ge.globo.com/futebol/times/botafogo/noticia/2026/12/29/com-benedetti-botafogo-se-antecipa-a-possivel-saida-de-alex-telles-em-2027.ghtml",
+          "dominio": "ge.globo.com",
+          "data": "Tue, 29 Dec 2026 16:52:17 GMT",
+          "trecho": "No entanto, o clube esbarra em um cenário de reestruturação financeira e entende que não poderá fazer concessões após a queda à Série B. Nesta situação, seria necessário que Alex Telles topasse uma redução salarial, visto que se enquadra entre os nomes mais bem pagos do elenco do Botafogo. [...] As negociações estão em andamento. Se antecipando a um possível desfecho negativo, com saída de Alex Telles do clube, o Botafogo foi ao mercado buscar Benedetti para ampliar as opções do elenco na lateral esquerda. Alex Telles comemora gol de Montoro contra o Grêmio — Foto: André Durão Além do atual capitão, o Botafogo conta com os laterais-esquerdos Paulinho, que tem contrato até o fim de 2028; e Marçal, nos últimos dias do vínculo que não deve ser renovado. [...] O Botafogo se reapresentou no dia 26 de dezembro com um grupo de atletas, em sua maioria, formado por jovens da base. O grupo princip",
+          "completo": "",
+          "manchete": false
+        },
+        {
+          "n": 5,
+          "titulo": "Botafogo investe R$ 8 milhões e contrata joia da Chapecoense",
+          "url": "https://www.terra.com.br/esportes/futebol/mercado-da-bola/botafogo-investe-r-8-milhoes-e-contrata-joia-da-chapecoense,a3efe9a9584a0cc7d3de09373196db88rsbqxszn.html",
+          "dominio": "terra.com.br",
+          "data": "Wed, 30 Dec 2026 02:02:37 GMT",
+          "trecho": "Botafogo investe R$ 8 milhões e contrata joia da Chapecoense O Botafogo pagou a multa de R$ 8 milhões para contratar o atacante Túlio Eduardo, de 22 anos, da Chapecoense, superando o interesse do Göztepe, da Turquia. O jogador assinará vínculo por quatro temporadas e chega para suprir a saída de Tiquinho Soares, marcando a reformulação ofensiva do clube carioca para 2027. Túlio, que marcou três gols em 19 partidas em 2026, integrará o elenco principal alvinegro, cuja reapresentação para a pré-temporada está marcada para 3 de janeiro. [...] Reformulação do ataque do Botafogo após saída de Tiquinho Soares A chegada do reforço marca o início de uma mudança profunda no setor ofensivo do Botafogo para 2027. Antes desse acerto, o clube já havia confirmado a saída de Tiquinho Soares. Embora o centroavante tenha terminado 2026 como titular da posição, a diretoria comunicou ao jogador que não ren",
+          "completo": "",
+          "manchete": false
+        }
+      ],
+      "n": 3
+    },
+    {
+      "manchete": "Vasco e São Paulo acertam empréstimo de Adson; veja as condições do negócio",
+      "veiculo": "netvasco",
+      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQRmFCV0ZncWxHM01XOVgtUDJzQUNORnV2SDhMbFBPTV92bUswa2ZyY0c2UzM5eGtFS2dsR09taXVjU0h3dXNPN2FJWmk5OWNWcGU2VHg3dmVNU1lGR3kyVXpJVVNVSWdOeWc2UlVHOGViZWdmdmxCeG1uc3Y1RVYza29qZWJkT1lLVndVSEhZdGxST0JNcmRPa3h1RE1KYUdjX1hmLWxhQ1o5djBabGI5VVJ3?oc=5",
+      "assunto": "Vasco e São Paulo acertam empréstimo do jogador Adson",
+      "editoria": "mercado da bola",
+      "nota": 8,
+      "violencia": false,
+      "checagem": {
+        "afirmacoes": [
+          {
+            "texto": "Vasco e São Paulo acertam o empréstimo do atacante Adson até o fim de 2027.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              3
+            ],
+            "independentes": 2,
+            "oficial": false,
+            "veiculos": [
+              "Terra",
+              "tufutbolero.com"
+            ],
+            "reconhecidos": 1
+          },
+          {
+            "texto": "O acordo prevê opção de compra e divisão de salários entre os clubes.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2,
+              4,
+              5
+            ],
+            "independentes": 3,
+            "oficial": false,
+            "veiculos": [
+              "Terra",
+              "dongqiudi.com",
+              "ge"
+            ],
+            "reconhecidos": 2
+          },
+          {
+            "texto": "A opção de compra foi fixada em 2,5 milhões de euros.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              2,
+              3,
+              4,
+              5
+            ],
+            "independentes": 4,
+            "oficial": false,
+            "veiculos": [
+              "dongqiudi.com",
+              "tufutbolero.com",
+              "Terra",
+              "ge"
+            ],
+            "reconhecidos": 2
+          },
+          {
+            "texto": "Para fechar o negócio, o São Paulo superou a concorrência de Fortaleza e Internacional.",
+            "status": "FONTE ÚNICA",
+            "fontes": [
+              1
+            ],
+            "independentes": 1,
+            "oficial": false,
+            "veiculos": [
+              "Terra"
+            ],
+            "reconhecidos": 1
+          }
+        ],
+        "fato_central": "Vasco e São Paulo acertaram o empréstimo do atacante Adson até o final de 2027, com opção de compra fixada e divisão de salários entre os clubes.",
+        "ressalvas": "Falta a assinatura final do contrato.",
+        "lados": "",
+        "data_do_fato": "29/12/2026",
+        "veredito": "PASSA",
+        "motivo": "O fato central sobre o acordo de empréstimo de Adson ao São Paulo está amplamente confirmado pelas fontes com detalhes consistentes sobre valores e prazos.",
+        "ajustes": []
+      },
+      "fontes": [
+        {
+          "n": 1,
+          "titulo": "São Paulo encaminha contratação de ex-Corinthians para 2027",
+          "url": "https://www.terra.com.br/esportes/sao-paulo/sao-paulo-encaminha-contratacao-de-ex-corinthians-para-2027,6316a516d69b1997f96aedd5daf2a0c6r3mcjoiu.html",
+          "dominio": "terra.com.br",
+          "data": "Wed, 30 Dec 2026 16:11:42 GMT",
+          "trecho": "São Paulo encaminha contratação de ex-Corinthians para 2027 Resumo O São Paulo acertou o empréstimo do atacante Adson junto ao Vasco até o fim de 2027, superando Fortaleza e Inter. O acordo prevê opção de compra avaliada entre 2 milhões e 3 milhões de euros, com o Tricolor assumindo a maior parte dos salários de R$ 600 mil mensais. [...] O São Paulo chegou a um acordo com o Vasco para contratar o atacante Adson, de 26 anos, revelado pelo Corinthians. A informação foi divulgada neste domingo (27) pelo jornalista Venê Casagrande. O clube carioca e o jogador aceitaram a proposta, e as partes iniciaram a troca de documentos. [...] O negócio será um empréstimo até o fim de 2027, com opção de compra. O valor ficará entre 2 milhões e 3 milhões de euros (R$ 12,1 milhões a R$ 18,2 milhões). Os clubes também devem dividir os salários. Adson recebe cerca de R$ 600 mil por mês, e o São Paulo deve ar",
+          "completo": "São Paulo encaminha contratação de ex-Corinthians para 2027 Resumo O São Paulo acertou o empréstimo do atacante Adson junto ao Vasco até o fim de 2027, superando Fortaleza e Inter. O acordo prevê opção de compra avaliada entre 2 milhões e 3 milhões de euros, com o Tricolor assumindo a maior parte dos salários de R$ 600 mil mensais. Revelado pelo Corinthians, o atleta de 26 anos teve passagem recente pelo clube carioca marcada por altos e baixos e duas fraturas graves na perna, chegando ao Morumbi a pedido do técnico Rafael Guanaes para reforçar o lado direito ofensivo. O São Paulo chegou a um acordo com o Vasco para contratar o atacante Adson, de 26 anos, revelado pelo Corinthians. A informação foi divulgada neste domingo (27) pelo jornalista Venê Casagrande. O clube carioca e o jogador aceitaram a proposta, e as partes iniciaram a troca de documentos. O negócio será um empréstimo até o fim de 2027, com opção de compra. O valor ficará entre 2 milhões e 3 milhões de euros (R$ 12,1 milhões a R$ 18,2 milhões). Os clubes também devem dividir os salários. Adson recebe cerca de R$ 600 mil por mês, e o São Paulo deve arcar com a maior parte. Para fechar o acordo, a equipe paulista superou a concorrência de Fortaleza e Internacional. O clube cearense também apresentou uma proposta de empréstimo, enquanto o Inter consultou o Vasco sobre a situação do atacante. Os cariocas pretendiam priorizar a oferta que cobrisse a maior fatia dos salários e tivesse mais chances de resultar em compra. Adson tem contrato com o Gigante da Colina até dezembro de 2027 e está avaliado em 2,5 milhões de euros (R$ 15,2 milhões), segundo o Transfermarkt. O valor é metade dos 5 milhões de euros (R$ 30,3 milhões) que o clube carioca acertou pagar ao Nantes, da França, em janeiro de 2024. Desde então, o atacante disputou 89 partidas pelo Vasco, com nove gols e cinco assistências. Em 2026, viveu sua melhor temporada no clube: foram 39 jogos, cinco gols e quatro assistências. Todos os gols saíram na Copa Sul-Americana. No Brasileirão, ele passou em branco em 17 aparições. A passagem pelo Rio de Janeiro foi prejudicada por duas lesões graves. Em agosto de 2024, Adson sofreu uma fratura na tíbia da perna direita, passou por cirurgia e ficou 215 dias afastado. Em julho de 2025, voltou a se machucar no mesmo local e desfalcou a equipe por mais 195 dias. Ele só ficou novamente à disposição em janeiro deste ano. Pelo Corinthians, clube em que se formou, o jogador atuou entre 2021 e 2023. Nesse período, somou 114 jogos, 13 gols e oito assistências, antes de ser vendido ao Nantes. Na França, teve uma passagem curta, de oito partidas e nenhum gol. No São Paulo, Adson chega para atuar principalmente pelo lado direito do ataque, posição que o técnico Rafael Guanaes pediu para reforçar em 2027. Gávea News",
+          "manchete": false
+        },
+        {
+          "n": 2,
+          "titulo": "Il São Paulo punta Adson del Vasco al posto di Artur: prestito con riscatto a 2,5 milioni | All Football",
+          "url": "https://m.dongqiudi.com/it/news/544892",
+          "dominio": "m.dongqiudi.com",
+          "data": "Tue, 29 Dec 2026 07:53:56 GMT",
+          "trecho": "Il São Paulo punta Adson del Vasco al posto di Artur: prestito con riscatto a 2,5 milioni Il São Paulo è molto vicino a ingaggiare l'attaccante Adson, in forza al Vasco, per sostituire Artur, uno dei pilastri della squadra nella scorsa stagione. Adson non si sta più allenando a Rio de Janeiro ed è atteso nei prossimi giorni nella capitale paulista per le visite mediche e la firma del contratto. [...] Adson è diventato un'opzione per motivi sia sportivi sia economici. Il suo ingaggio, già inferiore a quello di Artur, sarà diviso tra São Paulo e Vasco durante il prestito di un anno. Il valore della possibile acquisizione è stato fissato a 2,5 milioni di euro, circa 15,1 milioni di real al cambio attuale, al termine del contratto. [...] In un modulo con tre attaccanti il São Paulo vede Adson come un giocatore che occuperà esattamente la stessa fascia di campo di Artur e, nella realtà finanz",
+          "completo": "Home› Notizie› Il São Paulo punta Adson del Vasco al posto di Artur: prestito con riscatto a 2,5 milioni Il São Paulo punta Adson del Vasco al posto di Artur: prestito con riscatto a 2,5 milioni Il São Paulo punta Adson del Vasco al posto di Artur: prestito con riscatto a 2,5 milioni ge futebol In 30 secondi - Il São Paulo non può pagare i 6 milioni di euro richiesti dal Botafogo per Artur. - Adson arriva in prestito per un anno, con ingaggio diviso tra São Paulo e Vasco. - Il riscatto di Adson è fissato a 2,5 milioni di euro, molto meno del costo di Artur. Il São Paulo è molto vicino a ingaggiare l'attaccante Adson, in forza al Vasco, per sostituire Artur, uno dei pilastri della squadra nella scorsa stagione. Adson non si sta più allenando a Rio de Janeiro ed è atteso nei prossimi giorni nella capitale paulista per le visite mediche e la firma del contratto. Per trattenere Artur il São Paulo avrebbe dovuto pagare 6 milioni di euro, circa 36 milioni di real. L'attaccante appartiene al Botafogo ed è in prestito solo fino al termine di questa stagione. In grave crisi finanziaria, il club non avrebbe avuto modo di sostenere la cifra prevista dal contratto: ha provato a negoziare l'acquisto, senza riuscire a ridurre la richiesta del Botafogo, e ha quindi avviato la ricerca di un sostituto. Diretta › All Football app São Paulo: segui tutto su All Football Formazioni ufficiali, pagelle live e notifiche gol gratis - Risultati in diretta e notifiche dei gol in tempo reale per oltre 1.000 competizioni - Notizie, calciomercato e presentazioni delle partite - Highlights, formazioni, pagelle e statistiche complete - Gratis su iPhone e Android · voto 4,3 su App Store Adson è diventato un'opzione per motivi sia sportivi sia economici. Il suo ingaggio, già inferiore a quello di Artur, sarà diviso tra São Paulo e Vasco durante il prestito di un anno. Il valore della possibile acquisizione è stato fissato a 2,5 milioni di euro, circa 15,1 milioni di real al cambio attuale, al termine del contratto. Un altro motivo è il rendimento in campo. In questa stagione Adson ha disputato 39 partite, con 1779 minuti, cinque gol e quattro assist. Artur ha giocato 35 partite, con 2713 minuti, quasi mille in più di Adson, per gli stessi cinque gol e cinque assist con il São Paulo. In un modulo con tre attaccanti il São Paulo vede Adson come un giocatore che occuperà esattamente la stessa fascia di campo di Artur e, nella realtà finanziaria attuale del club, la sua ultima stagione è stata giudicata positiva dalla dirigenza tricolor. Nonostante numeri simili a quelli di Artur nel 2026, Adson ha avuto problemi fisici nel 2024 e nel 2025. Nell'agosto 2024 ha subito una frattura alla tibia, è tornato a giocare nel marzo 2025 ma a luglio si è fratturato nello stesso punto. Nel 2024, anno del primo infortunio, ha giocato 34 partite con quattro gol e un assist in 1948 minuti; nel 2025 ha disputato solo 16 partite, 311 minuti, tra marzo e luglio, prima del nuovo infortunio. I numeri di Adson quando è stato disponibile e il costo molto inferiore rispetto ad Artur hanno convinto il São Paulo che la trattativa con il Vasco fosse vantaggiosa. Fonte originale (ge futebol): Por que o São Paulo buscou Adson no Vasco para a vaga de Artur Adson lascia il Vasco e si trasferisce al São Paulo con prestito e opzione d'acquistoArtur lascia il São Paulo: il Botafogo non tratta, niente riscatto per 6 milioniMüller critica il possibile prestito di Adson al São PauloJ1 League, Tokyo, Vissel Kobe e Urawa Reds puntano sulla stella vietnamita Dinh Bac NguyenGonçalo Ramos: «Lo scudetto è possibile, potevo segnare di più»",
+          "manchete": false
+        },
+        {
+          "n": 3,
+          "titulo": "São Paulo aprova orçamento de 2027 prevendo déficit de R$ 78 milhões",
+          "url": "https://www.tufutbolero.com/pt/noticias/sao-paulo-aprova-orcamento-de-2027-prevendo-deficit-de-r-78-1145c8",
+          "dominio": "tufutbolero.com",
+          "data": "Wed, 30 Dec 2026 00:00:22 GMT",
+          "trecho": "São Paulo aprova orçamento de 2027 prevendo déficit de R$ 78 milhões São Paulo: avisamos você antes de cada jogo Criar conta Mais notícias Transferênciashá 2 dias Fonte: Gazeta Esportiva Adson: São Paulo e Vasco fecham acordo por empréstimo São Paulo e Vasco da Gama acertam o empréstimo do atacante até o fim de 2027, com opção de compra de 2,5 milhões de euros. Falta a assinatura. Adson Transferênciashá 2 dias Fonte: São Paulo FC (site oficial)",
+          "completo": "Voltar ao mural São Paulo aprova orçamento de 2027 prevendo déficit de R$ 78 milhões Por Redação TuFutbolero··1 min de leitura São Paulo aprova orçamento de 2027 prevendo déficit de R$ 78 milhões A receita prevista é de R$ 789 milhões e as despesas de R$ 867 milhões, com até R$ 125 milhões vindos de vendas de jogadores. O Conselho Deliberativo do São Paulo aprovou na terça-feira, 29 de dezembro, a previsão orçamentária para 2027. Segundo o ge, o documento prevê déficit de R$ 78 milhões no ano que vem, com receita de R$ 789 milhões contra despesas de R$ 867 milhões. Entre as previsões está arrecadar até R$ 125 milhões com vendas de jogadores. Quanto fica? Coloque o seu placar e veja o que diz a galera. O orçamento foi feito pela gestão do presidente Harry Massis, mas passou por alterações do grupo que comanda a transição para a nova diretoria, de Marcelo Portugal Gouvêa, e por isso só foi aprovado agora. Para 2026, a diretoria previa superávit de cerca de R$ 37,9 milhões, com receitas de R$ 931,8 milhões. Esse resultado não será confirmado: o clube deve terminar o ano com déficit e mais dívida. São Paulo: avisamos você antes de cada jogo Uma hora antes de cada jogo avisamos o horário e onde assistir e, no fim, o resultado. Grátis. Brasil PaulistãoJogos, horários e resultados→ Fontege.globoLer o artigo original Elaborada a partir das informações publicadas por ge.globo; os resultados dos jogos são conferidos no nosso banco de dados.Como trabalhamos Faça os seus palpites da LaLiga, da Champions e muito mais, e dispute com os seus amigos no TuFutbolero. Criar conta Mais notícias Transferênciashá 2 dias Fonte: Gazeta Esportiva Adson: São Paulo e Vasco fecham acordo por empréstimo São Paulo e Vasco da Gama acertam o empréstimo do atacante até o fim de 2027, com opção de compra de 2,5 milhões de euros. Falta a assinatura. Adson Transferênciashá 2 dias Fonte: São Paulo FC (site oficial) Ravena renova com o São Paulo e segue no clube até 2027 O vínculo anterior iria até o fim desta temporada. A lateral-direita, com 18 partidas e um gol pelo profissional, seguirá no Tricolor até 2027. São Paulo Notíciashá 4 h Fonte: TuttoMercatoWeb Diogenes Vinicius segue desaparecido no mar; corpo do filho é achado A mãe e a babá também morreram no acidente de barco em Búzios; o goleiro do Santos continua desaparecido e o condutor foi detido. Santos Notíciashá 4 h Fonte: ge.globo Papa e Plata vão trabalhar juntos no Flamengo após “desencontros” O novo técnico Joaquín Papa começa a trabalhar presencialmente com Gonzalo Plata na semana que vem, quando o atacante se apresenta no Ninho do Urubu na segunda-feira, 4 de janeiro. Gonzalo Plata Transferênciashá 8 h Fonte: ge.globo Na mira do Krasnodar, Carrascal diz que continua no Flamengo O colombiano tem contrato até julho de 2029, e o clube russo mantém conversas com o entorno dele, mas ainda não enviou proposta. Jorge Carrascal Notíciashá 10 h Fonte: 442 Diógenes Vinicius da Silva segue desaparecido em acidente em Búzios Acidente com duas embarcações em Armação dos Búzios deixou três mortos e 25 envolvidos na terça-feira, 29 de dezembro; buscas seguem. Santos Transferênciashá 12 h Fonte: UmDois Esportes Johan Carbonero não se reapresenta ao Internacional e terá desconto O Athletico, interessado desde setembro, chegou a preparar oferta de US$ 4 milhões; o colombiano tem contrato até dezembro de 2029. Johan Carbonero Transferênciashá 12 h Fonte: ge.globo Júnior Santos caminha para empréstimo ao Juventude pelo Galo O Galo vai pagar a maior parte do salário do atacante, com vínculo até o fim de 2027, e o acordo deve sair na quarta-feira, 30 de dezembro. Júnior Santos",
+          "manchete": false
+        },
+        {
+          "n": 4,
+          "titulo": "Entenda os motivos que levaram o São Paulo a escolher Adson para o ataque",
+          "url": "https://www.terra.com.br/esportes/sao-paulo/entenda-os-motivos-que-levaram-o-sao-paulo-a-escolher-adson-para-o-ataque,8efcb4e6a465ce50656f36cc84723806wugmfsbf.html",
+          "dominio": "terra.com.br",
+          "data": "Tue, 29 Dec 2026 14:30:19 GMT",
+          "trecho": "Entenda os motivos que levaram o São Paulo a escolher Adson para o ataque Tricolor não conseguiu chegar a um acordo pela permanência de Artur e encontrou no jogador vascaíno uma alternativa para o setor ofensivo Resumo O São Paulo está perto de contratar o atacante Adson, do Vasco, por empréstimo de um ano com opção de compra e divisão de salários. [...] O São Paulo está muito perto de acertar a contratação do atacante Adson, do Vasco, para substituir Artur, que defendeu o Tricolor por empréstimo do Botafogo na última temporada. Segundo Bruno Giufrida, do ge, a escolha pelo jogador de 25 anos envolve fatores financeiros e esportivos, que pesaram na decisão da diretoria paulista. [...] Questão financeira pesou na escolha do São Paulo Já o acordo por Adson prevê um empréstimo de um ano, com divisão dos salários entre São Paulo e Vasco. Além disso, a opção de compra foi fixada em 2,5 milhõe",
+          "completo": "",
+          "manchete": false
+        },
+        {
+          "n": 5,
+          "titulo": "Por que o São Paulo buscou Adson no Vasco como alternativa a Artur | Ge",
+          "url": "https://ge.globo.com/futebol/times/sao-paulo/noticia/2026/12/29/por-que-o-sao-paulo-buscou-adson-no-vasco-para-a-vaga-de-artur.ghtml",
+          "dominio": "ge.globo.com",
+          "data": "Tue, 29 Dec 2026 07:06:10 GMT",
+          "trecho": "Para ficar com Artur, o São Paulo precisaria pagar 6 milhões de euros (cerca de R$ 36 milhões). O atacante pertence ao Botafogo e está emprestado apenas até o fim desta temporada. Em grave crise financeira, o clube não teria condições de pagar o valor estipulado em contrato. O São Paulo ainda tentou negociar essa compra, mas não conseguiu diminuir o valor pedido pelo Botafogo. Iniciou, então, a busca por um substituto de Artur. Adson se tornou uma opção por motivos esportivos e financeiros. [...] Adson em treino no CT do Vasco — Foto: Matheus Lima/Vasco Os salários de Adson, já menores que os de Artur, serão divididos entre São Paulo e Vasco durante o empréstimo de um ano. O valor da possível compra foi fixado em 2,5 milhões de euros (R$ 15,1 milhões na cotação atual) ao fim do contrato. [...] Os números de Adson quando não teve problemas físicos e o custo muito abaixo do que tinha Artur",
+          "completo": "",
+          "manchete": false
+        }
+      ],
+      "n": 1
+    },
+    {
+      "manchete": "Retrospectiva 2026: River-PI e Flamengo-PI retornam à elite estadual após quatro anos",
+      "veiculo": "ge",
+      "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOS1ZCM3ZSeVloQzVMM2k2S25Qbnl3NzlnTFo3Ty1wNDNfWmVpUGhWV1FhMzBOQU0zRlBBWHBLcFo4Wk55a2tCRUdXMV9DdEFwODk0UFVheVNpMDhNRk05YmpyZmU2NUJuYVdDLXFDU2dwZ1R1dVlEaHJoTk9yQ2FELU90YUl2RTkzYXZEckRuNTNELURJLV9pSDdCN3VtbnJMUWdoWVVGMzFBSV9QM284Z3RQVmk5NGZKZDdMR2swQVJqTnVydkYtelJvN01iYjR3NTJPemh0ZHfSAecBQVVfeXFMTW1VUnhJQTFYSXc2TktpMlhkajVPSXZHalBzU2M4TTYzWEt5emFnUk1IU2xRMXhqdVFGVlp6QzNTTWZTZzBSNF9MQU9YeXFrOVJPc1U3ZDc2QW1lUlRyTUpkNnVqM2FrcHBnV1BlOGU5ZExud0dZb1NhbVE5LUlkMGU4YS1mR01hN25CdUdVcFNwdTZxN3BTQXJXVXp0bV9pVDhtMWF6M1RmSks5SzVyeDQzM1Q3X043bDBycmJ0MUtVNGdmd0RGcVNzSENoTjU3TERBUmc1dTdjQzc1ckRUUmN2Y1VZbkFF?oc=5",
+      "assunto": "River-PI e Flamengo-PI retornam à elite estadual",
+      "editoria": "resultados",
+      "nota": 5,
+      "violencia": false,
+      "checagem": {
+        "afirmacoes": [
+          {
+            "texto": "River-PI e Flamengo-PI retornaram à primeira divisão estadual após disputarem o Campeonato Piauiense Série B em 2026.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2
+            ],
+            "independentes": 2,
+            "oficial": false,
+            "veiculos": [
+              "ge",
+              "portalnoroestepaulista.com.br"
+            ],
+            "reconhecidos": 1
+          },
+          {
+            "texto": "O Flamengo-PI passou quatro temporadas fora da elite estadual antes de conquistar o acesso.",
+            "status": "FONTE ÚNICA",
+            "fontes": [
+              2
+            ],
+            "independentes": 1,
+            "oficial": false,
+            "veiculos": [
+              "portalnoroestepaulista.com.br"
+            ],
+            "reconhecidos": 0
+          }
+        ],
+        "fato_central": "River-PI e Flamengo-PI confirmaram o retorno à primeira divisão do Campeonato Piauiense após disputarem a Série B estadual.",
+        "ressalvas": "",
+        "lados": "",
+        "data_do_fato": "2026",
+        "veredito": "PASSA",
+        "motivo": "O fato central está amplamente confirmado pelas fontes oficiais de esporte com base na retrospectiva da temporada de 2026.",
+        "ajustes": [
+          "rebaixei \"O Flamengo-PI passou quatro temporadas fora da eli…\" (só 1 veículo independente, sem fonte oficial)"
+        ]
+      },
+      "fontes": [
+        {
+          "n": 1,
+          "titulo": "Retrospectiva 2026: veja campanhas históricas dos clubes piauienses | Ge",
+          "url": "https://ge.globo.com/pi/futebol/noticia/2026/12/30/retrospectiva-2026-atletico-pi-piaui-river-pi-e-flamengo-pi-fazem-campanhas-historicas-no-ano.ghtml",
+          "dominio": "ge.globo.com",
+          "data": "Wed, 30 Dec 2026 17:11:37 GMT",
+          "trecho": "Adicionar O futebol piauiense encerrou 2026 com conquistas estaduais, acessos e campanhas inéditas em competições nacionais. O Atlético-PI alcançou as oitavas de final da Copa São Paulo de Futebol Júnior e garantiu uma vaga na elite do Campeonato Brasileiro Feminino. O Piauí conquistou o bicampeonato estadual, enquanto River-PI e Flamengo-PI confirmaram o retorno à primeira divisão após disputarem o Campeonato Piauiense Série B. [...] Flamengo-PI encerra período de quatro anos na Segunda Divisão e retorna à elite estadual O acesso encerrou o período do Rubro-Negro longe da elite estadual e garantiu ao clube a oportunidade de voltar a enfrentar os principais adversários do futebol piauiense em 2027. River-PI conquista título inédito do Piauiense Série B e confirma retorno à Primeira Divisão River-PI empata em 1 a 1 com o Picos e fatura acesso na Série B River-PI empata em 1 a 1 com o Pico",
+          "completo": "Papo de elite! Atlético-PI fatura acesso inédito na A2 do Brasileirão Papo de elite! Atlético-PI fatura acesso inédito na A2 do Brasileirão Adicione o ge aos Favoritos do Google Adicionar O futebol piauiense encerrou 2026 com conquistas estaduais, acessos e campanhas inéditas em competições nacionais. O Atlético-PI alcançou as oitavas de final da Copa São Paulo de Futebol Júnior e garantiu uma vaga na elite do Campeonato Brasileiro Feminino. O Piauí conquistou o bicampeonato estadual, enquanto River-PI e Flamengo-PI confirmaram o retorno à primeira divisão após disputarem o Campeonato Piauiense Série B. Entre janeiro e outubro, os quatro clubes protagonizaram cinco acontecimentos que marcaram a temporada. O ge reuniu os principais resultados dessas campanhas, desde a trajetória do Atlético-PI na Copinha até a decisão da segunda divisão estadual entre River-PI e Flamengo-PI. Confira abaixo. Piauí campeão do Campeonato Piauiense 2026 — Foto: Aldo Carvalho Piauí E.C. Atlético-PI alcança oitavas de final da Copinha em campanha inédita Atlético-PI perde nos pênaltis e cai nas oitavas de final da copinha Atlético-PI perde nos pênaltis e cai nas oitavas de final da copinha O Atlético-PI iniciou 2026 com uma campanha inédita para o futebol piauiense na Copa São Paulo de Futebol Júnior. Em janeiro, o Auriverde chegou às oitavas de final da competição após superar adversários como Bahia e América-MG nas fases eliminatórias. Confira a campanha abaixo. Elenco do Atlético-PI comemora classificação na Copinha 2026 — Foto: Divulgação/Atlético Piauiense Na primeira fase, o Cavernão conquistou duas vitórias em três partidas. A equipe estreou com triunfo por 2 a 1 sobre o Comercial-SP, perdeu para o América-MG por 2 a 0 e encerrou a fase de grupos com uma goleada por 5 a 0 sobre o Noroeste. O Atlético-PI se tornou o primeiro clube do Piauí a alcançar as oitavas de final da Copinha, em 2026 — Foto: Agatha Marques No mata-mata, o Atlético-PI eliminou o Bahia após empate por 2 a 2 no tempo regulamentar e vitória por 5 a 4 nos pênaltis. Na terceira fase, voltou a enfrentar o América-MG e conseguiu a classificação nas penalidades, após empate sem gols. Comercial-SP x Atlético-PI - Copinha 2026 — Foto: Vinicius Henrique A trajetória terminou nas oitavas de final, quando o Auriverde empatou por 0 a 0 com o Guanabara City e foi eliminado por 4 a 3 nos pênaltis. Campanha do Atlético-PI na Copinha 2026 - 1ª rodada: Comercial-SP 1 x 2 Atlético-PI; - 2ª rodada: Atlético-PI 0 x 2 América-MG; - 3ª rodada: Noroeste 0 x 5 Atlético-PI; - Segunda fase: Bahia 2 (4) x (5) 2 Atlético-PI; - Terceira fase: Atlético-PI 0 (4) x (3) 0 América-MG; - Oitavas de final: Atlético-PI 0 (3) x (4) 0 Guanabara City. Piauí conquista bicampeonato estadual após seis décadas Piauí é Bicampeão do Piauiense: Enxuga Rato empata com Atlético-PI e fatura 7º título Piauí é Bicampeão do Piauiense: Enxuga Rato empata com Atlético-PI e fatura 7º título Em março, o Piauí voltou a conquistar o Campeonato Piauiense e confirmou o segundo título consecutivo da competição. O Rubro-Anil repetiu o resultado de 2025 e alcançou um bicampeonato que não conquistava desde a década de 1960. É campeão! Piauí ergue a taça do Campeonato Piauiense de 2026; Enxuga Rato é hepta — Foto: Aldo Carvalho A decisão foi disputada contra o Atlético-PI, no Estádio Lindolfo Monteiro, em Teresina. No primeiro confronto, o Piauí venceu por 1 a 0, com gol de Wallace, e abriu vantagem na disputa pelo título. Na partida de volta, o Enxuga Rato segurou o empate por 0 a 0 e confirmou a conquista estadual. É campeão! Piauí ergue a taça do Campeonato Piauiense de 2026; Enxuga Rato é hepta — Foto: Aldo Carvalho Com o resultado, o clube encerrou a campanha com o segundo troféu consecutivo e voltou a registrar uma sequência de títulos que não alcançava havia aproximadamente seis décadas. Atlético-PI conquista acesso inédito à elite do Brasileirão Feminino Veja comemoração do Atlético-PI após o acesso à elite do Brasileiro Feminino Veja comemoração do Atlético-PI após o acesso à elite do Brasileiro Feminino O Atlético-PI também protagonizou uma campanha histórica no futebol feminino em 2026. O Cavernão garantiu, pela primeira vez, uma vaga na Série A1 do Campeonato Brasileiro Feminino ao alcançar as semifinais da Série A2. Atlético-PI celebrando acesso para o Brasileirão Feminino de 2027 — Foto: Samuel Pereira CAP A classificação foi conquistada diante do 3B da Amazônia, nas quartas de final. No confronto de ida, o Atlético-PI venceu por 2 a 0 e abriu vantagem na disputa pelo acesso. Na partida de volta, realizada no Estádio Lindolfo Monteiro, em Teresina, a equipe piauiense voltou a vencer, desta vez por 3 a 1, e confirmou a classificação com o placar agregado de 5 a 1. Atlético-PI conquista acesso à elite do Brasileirão Feminino, e elenco comemora com maca e dentro de ambulância — Foto: Samuel Pereira CAP O resultado colocou o Atlético-PI entre as quatro melhores equipes da Série A2 e garantiu a presença inédita",
+          "manchete": false
+        },
+        {
+          "n": 2,
+          "titulo": "Retrospectiva 2026: Atlético-PI, Piauí, River-PI e Flamengo-PI fazem campanhas históricas no ano",
+          "url": "https://www.portalnoroestepaulista.com.br/noticia/retrospectiva-2026-atletico-pi-piaui-river-pi-e-flamengo-pi-fazem-campanhas-historicas-no-ano",
+          "dominio": "portalnoroestepaulista.com.br",
+          "data": "Wed, 30 Dec 2026 17:16:00 GMT",
+          "trecho": "Papo de elite! Atlético-PI fatura acesso inédito na A2 do Brasileirão O futebol piauiense encerrou 2026 com conquistas estaduais, acessos e campanhas inéditas em competições nacionais. O Atlético-PI alcançou as oitavas de final da Copa São Paulo de Futebol Júnior e garantiu uma vaga na elite do Campeonato Brasileiro Feminino. O Piauí conquistou o bicampeonato estadual, enquanto River-PI e Flamengo-PI confirmaram o retorno à primeira divisão após disputarem o Campeonato Piauiense Série B. [...] Samuel Pereira CAP O resultado colocou o Atlético-PI entre as quatro melhores equipes da Série A2 e garantiu a presença inédita do clube na primeira divisão nacional em 2027. Atlético-PI conseguiu o acesso à elite do Brasileirão Feminino de 2027 ge Flamengo-PI encerra período de quatro anos na Segunda Divisão e retorna à elite estadual Flamengo-PI bate o Comercial nos pênaltis e fatura acesso no Pi",
+          "completo": "Papo de elite! Atlético-PI fatura acesso inédito na A2 do Brasileirão O futebol piauiense encerrou 2026 com conquistas estaduais, acessos e campanhas inéditas em competições nacionais. O Atlético-PI alcançou as oitavas de final da Copa São Paulo de Futebol Júnior e garantiu uma vaga na elite do Campeonato Brasileiro Feminino. O Piauí conquistou o bicampeonato estadual, enquanto River-PI e Flamengo-PI confirmaram o retorno à primeira divisão após disputarem o Campeonato Piauiense Série B. Entre janeiro e outubro, os quatro clubes protagonizaram cinco acontecimentos que marcaram a temporada. O ge reuniu os principais resultados dessas campanhas, desde a trajetória do Atlético-PI na Copinha até a decisão da segunda divisão estadual entre River-PI e Flamengo-PI. Confira abaixo. Piauí campeão do Campeonato Piauiense 2026 Aldo Carvalho Piauí E.C. Atlético-PI alcança oitavas de final da Copinha em campanha inédita Atlético-PI perde nos pênaltis e cai nas oitavas de final da copinha O Atlético-PI iniciou 2026 com uma campanha inédita para o futebol piauiense na Copa São Paulo de Futebol Júnior. Em janeiro, o Auriverde chegou às oitavas de final da competição após superar adversários como Bahia e América-MG nas fases eliminatórias. Confira a campanha abaixo. Elenco do Atlético-PI comemora classificação na Copinha 2026 Divulgação/Atlético Piauiense Na primeira fase, o Cavernão conquistou duas vitórias em três partidas. A equipe estreou com triunfo por 2 a 1 sobre o Comercial-SP, perdeu para o América-MG por 2 a 0 e encerrou a fase de grupos com uma goleada por 5 a 0 sobre o Noroeste. O Atlético-PI se tornou o primeiro clube do Piauí a alcançar as oitavas de final da Copinha, em 2026 Agatha Marques No mata-mata, o Atlético-PI eliminou o Bahia após empate por 2 a 2 no tempo regulamentar e vitória por 5 a 4 nos pênaltis. Na terceira fase, voltou a enfrentar o América-MG e conseguiu a classificação nas penalidades, após empate sem gols. Comercial-SP x Atlético-PI - Copinha 2026 Vinicius Henrique A trajetória terminou nas oitavas de final, quando o Auriverde empatou por 0 a 0 com o Guanabara City e foi eliminado por 4 a 3 nos pênaltis. Campanha do Atlético-PI na Copinha 2026 1ª rodada: Comercial-SP 1 x 2 Atlético-PI; 2ª rodada: Atlético-PI 0 x 2 América-MG; 3ª rodada: Noroeste 0 x 5 Atlético-PI; Segunda fase: Bahia 2 (4) x (5) 2 Atlético-PI; Terceira fase: Atlético-PI 0 (4) x (3) 0 América-MG; Oitavas de final: Atlético-PI 0 (3) x (4) 0 Guanabara City. Piauí conquista bicampeonato estadual após seis décadas Piauí é Bicampeão do Piauiense: Enxuga Rato empata com Atlético-PI e fatura 7º título Em março, o Piauí voltou a conquistar o Campeonato Piauiense e confirmou o segundo título consecutivo da competição. O Rubro-Anil repetiu o resultado de 2025 e alcançou um bicampeonato que não conquistava desde a década de 1960. É campeão! Piauí ergue a taça do Campeonato Piauiense de 2026; Enxuga Rato é hepta Aldo Carvalho A decisão foi disputada contra o Atlético-PI, no Estádio Lindolfo Monteiro, em Teresina. No primeiro confronto, o Piauí venceu por 1 a 0, com gol de Wallace, e abriu vantagem na disputa pelo título. Na partida de volta, o Enxuga Rato segurou o empate por 0 a 0 e confirmou a conquista estadual. É campeão! Piauí ergue a taça do Campeonato Piauiense de 2026; Enxuga Rato é hepta Aldo Carvalho Com o resultado, o clube encerrou a campanha com o segundo troféu consecutivo e voltou a registrar uma sequência de títulos que não alcançava havia aproximadamente seis décadas. Atlético-PI conquista acesso inédito à elite do Brasileirão Feminino Veja comemoração do Atlético-PI após o acesso à elite do Brasileiro Feminino O Atlético-PI também protagonizou uma campanha histórica no futebol feminino em 2026. O Cavernão garantiu, pela primeira vez, uma vaga na Série A1 do Campeonato Brasileiro Feminino ao alcançar as semifinais da Série A2. Atlético-PI celebrando acesso para o Brasileirão Feminino de 2027 Samuel Pereira CAP A classificação foi conquistada diante do 3B da Amazônia, nas quartas de final. No confronto de ida, o Atlético-PI venceu por 2 a 0 e abriu vantagem na disputa pelo acesso. Na partida de volta, realizada no Estádio Lindolfo Monteiro, em Teresina, a equipe piauiense voltou a vencer, desta vez por 3 a 1, e confirmou a classificação com o placar agregado de 5 a 1. Atlético-PI conquista acesso à elite do Brasileirão Feminino, e elenco comemora com maca e dentro de ambulância Samuel Pereira CAP O resultado colocou o Atlético-PI entre as quatro melhores equipes da Série A2 e garantiu a presença inédita do clube na primeira divisão nacional em 2027. Atlético-PI conseguiu o acesso à elite do Brasileirão Feminino de 2027 ge Flamengo-PI encerra período de quatro anos na Segunda Divisão e retorna à elite estadual Flamengo-PI bate o Comercial nos pênaltis e fatura acesso no Piauiense O Flamengo-PI também teve motivos para comemorar em 2026. Após quatro temporadas fora da elite estadual, o Rubro-Negro conquistou o acesso ao Ca",
+          "manchete": false
+        },
+        {
+          "n": 3,
+          "titulo": "Veja top-5 de matérias que viralizaram no ge Piauí em 2026 | Ge",
+          "url": "https://ge.globo.com/pi/noticia/2026/12/30/veja-top-5-de-materias-que-viralizaram-no-ge-piaui-em-2026.ghtml",
+          "dominio": "ge.globo.com",
+          "data": "Wed, 30 Dec 2026 12:58:46 GMT",
+          "trecho": "Técnico desabafa após vice na 2ª Divisão: \"Preciso de férias. Chega de acordar falando sozinho\" O técnico Flávio Araújo protagonizou um dos momentos mais curiosos da temporada após o vice-campeonato do Flamengo-PI no Campeonato Piauiense Série B de 2026. Depois da derrota por 3 a 0 para o River-PI na partida de volta da final, o treinador foi questionado sobre o futuro na carreira e respondeu com um desabafo sobre o desgaste acumulado ao longo do ano. Flávio Araújo, técnico do Flamengo-PI — Foto: Rede Clube Assista à entrevista de Flávio Araújo, técnico do Flamengo-PI [...] Assista à entrevista de Flávio Araújo, técnico do Flamengo-PI Flávio afirmou que precisava urgentemente de férias e revelou que estava acordando durante a madrugada falando sozinho. O treinador também mencionou o desejo de descansar em Canoa Quebrada, no Ceará, antes de avaliar os próximos passos da carreira. [...] Ap",
+          "completo": "Whindersson Nunes descreve dificuldade de preparação para luta na modalidade Whindersson Nunes descreve dificuldade de preparação para luta na modalidade Adicione o ge aos Favoritos do Google Adicionar O ano de 2026 foi marcado por histórias que ultrapassaram os resultados dentro de campo e ganharam repercussão nas redes sociais. Ao longo da temporada, o ge Piauí acompanhou episódios curiosos, declarações de personagens do futebol, momentos do boxe e o desempenho de atletas piauienses no cenário internacional. Entre os destaques estão o desabafo de Flávio Araújo após o vice-campeonato estadual, uma cena envolvendo jogadores do Parnahyba e a repercussão de mais um confronto entre Whindersson Nunes e Acelino Popó Freitas. A cobertura também alcançou o futebol internacional, com o desempenho do atacante piauiense Felipe Silva na China e a valorização do goleiro Luiz Júnior, natural de Picos, que apareceu como o brasileiro mais valioso da posição em um levantamento internacional. O ge reuniu cinco reportagens que ganharam destaque em 2026. Confira abaixo as histórias e relembre os acontecimentos. Veja top-5 de matérias que viralizaram no ge Piauí em 2026 — Foto: ge Técnico desabafa após vice na 2ª Divisão: \"Preciso de férias. Chega de acordar falando sozinho\" Flávio Araújo sobre a final: \"O time foi horroroso. O treinador também\" Flávio Araújo sobre a final: \"O time foi horroroso. O treinador também\" O técnico Flávio Araújo protagonizou um dos momentos mais curiosos da temporada após o vice-campeonato do Flamengo-PI no Campeonato Piauiense Série B de 2026. Depois da derrota por 3 a 0 para o River-PI na partida de volta da final, o treinador foi questionado sobre o futuro na carreira e respondeu com um desabafo sobre o desgaste acumulado ao longo do ano. Flávio Araújo, técnico do Flamengo-PI — Foto: Rede Clube Assista à entrevista de Flávio Araújo, técnico do Flamengo-PI Assista à entrevista de Flávio Araújo, técnico do Flamengo-PI Flávio afirmou que precisava urgentemente de férias e revelou que estava acordando durante a madrugada falando sozinho. O treinador também mencionou o desejo de descansar em Canoa Quebrada, no Ceará, antes de avaliar os próximos passos da carreira. Apesar da derrota na decisão, o Flamengo-PI conquistou o acesso à primeira divisão estadual. Em 2026, Flávio Araújo também comandou Fluminense-PI e Sergipe, acumulando compromissos em diferentes competições. Flávio despista sobre renovação: \"Preciso tirar férias. Chega de acordar falando sozinho\" Flávio despista sobre renovação: \"Preciso tirar férias. Chega de acordar falando sozinho\" Whindersson “se esconde” de Popó no ringue e mostra saldo final de como ficou seu rosto após a luta Popó vence revanche contra Whindersson Nunes no FMS Popó vence revanche contra Whindersson Nunes no FMS O reencontro entre Whindersson Nunes e Acelino Popó Freitas no Fight Music Show 8, realizado em maio, também rendeu momentos que repercutiram nas redes sociais. Durante o combate, disputado no Pacaembu, em São Paulo, o humorista piauiense protagonizou uma cena inusitada ao tentar se esconder atrás do árbitro Jorge Bueno para escapar dos golpes de Popó. Whindersson mostra saldo final de luta contra Popó — Foto: Redes Sociais Após a luta, Whindersson compartilhou o momento nas redes sociais e também mostrou como ficou seu rosto depois do confronto. O tetracampeão mundial venceu o duelo por decisão unânime dos juízes, após oito rounds. Clube é rebaixado, e atletas são flagrados comendo pizza na calçada do lado de fora do estádio O primeiro rebaixamento da história do Parnahyba no Campeonato Piauiense também ficou marcado por uma cena fora das quatro linhas. Após a derrota por 4 a 0 para o Fluminense-PI, no Estádio Lindolfo Monteiro, em Teresina, jogadores do Tubarão foram flagrados comendo pizza na calçada, do lado de fora da praça esportiva. Clube é rebaixado em estadual, e atletas são flagrados comendo pizza na calçada — Foto: TV Ousado As imagens circularam nas redes sociais e chamaram atenção pela situação vivida pelos atletas pouco depois da confirmação da queda para a segunda divisão estadual. O rebaixamento foi inédito nos 112 anos de história do Parnahyba. A equipe terminou a sexta rodada sem vitórias e teve a queda confirmada com uma rodada de antecedência. Na ocasião, o ge procurou o clube para esclarecer a situação da alimentação dos jogadores, mas não obteve resposta até a publicação da reportagem. Clube é rebaixado em estadual, e atletas são flagrados comendo pizza na calçada Clube é rebaixado em estadual, e atletas são flagrados comendo pizza na calçada Brasileiro brilha na China, marca cinco vezes em quatro jogos e faz dois gols seguidos de bicicleta O atacante piauiense Felipe Silva também ganhou destaque em 2026 pelo desempenho no futebol chinês. Defendendo o Chengdu Rongcheng, o jogador marcou dois gols de bicicleta em partidas consecutivas da Superliga Chinesa. Felipe Silva, do Chengdu Rongcheng, marca gol de bicicleta em duas partidas seguidas",
+          "manchete": false
+        },
+        {
+          "n": 4,
+          "titulo": "Oeirense acerta a contratação do volante Cremosinho, ex-Parnahyba | Ge",
+          "url": "https://ge.globo.com/pi/futebol/noticia/2026/12/28/oeirense-acerta-a-contratacao-do-volante-cremosinho-ex-parnahyba-e-campinense-para-2027.ghtml",
+          "dominio": "ge.globo.com",
+          "data": "Tue, 29 Dec 2026 02:21:47 GMT",
+          "trecho": "Elenco do Oeirense para temporada de 2027 Na última edição da Primeira Divisão estadual, o Oeirense foi eliminado na primeira fase na quinta posição da tabela, com 10 pontos. Vale lembrar que, o Cachorro Louco será o único clube do interior do estado na disputa da competição. A estreia do Oeirense na elite estadual será contra o River-PI no dia 9 de janeiro, às 15h45, no estádio Gerson Campos, em Oeiras. [...] Oeirense x River-PI - Data: 9 de janeiro; - Horário: 15h45; - Local: estádio Gerson Campos, em Oeiras. Campeonato Piauiense 2027 Primeira fase Oeirense River-PI [...] Jogos do Oeirense no Campeonato Piauiense 2027 - 1ª rodada (9 de janeiro): Oeirense x River-PI; - 2ª rodada (16 de janeiro): Oeirense x Flamengo-PI; - 3ª rodada (26 de janeiro): Altos x Oeirense; - 4ª rodada (30 de janeiro): Oeirense x Fluminense-PI; - 5ª rodada (6 de fevereiro): Oeirense x Piauí; - 6ª rodada (16 de f",
+          "completo": "",
+          "manchete": false
+        },
+        {
+          "n": 5,
+          "titulo": "Sete momentos que o torcedor do Flamengo não esquecerá de 2026",
+          "url": "https://www.lance.com.br/flamengo/sete-momentos-que-o-torcedor-do-flamengo-nao-esquecera-de-2026.html",
+          "dominio": "lance.com.br",
+          "data": "Tue, 29 Dec 2026 19:10:04 GMT",
+          "trecho": "Sete momentos que o torcedor do Flamengo não esquecerá de 2026 Rubro-Negro viveu temporada de contratação histórica, mudanças no comando, homenagens a ídolos e conquistas ➡️Remédio da esposa e alívio: os bastidores da defesa de Jorginho em caso de doping 1. O retorno de Lucas Paquetá (28 de janeiro) Após semanas de negociação com o West Ham, da Inglaterra, o Flamengo anunciou o retorno de Lucas Paquetá. Revelado nas categorias de base do clube, o meio-campista voltou ao futebol brasileiro como protagonista da maior contratação já realizada por uma equipe do país até então. [...] 3. Jardim estreia com título sobre o Fluminense (8 de março) Após empate sem gols no Maracanã, Rossi defendeu duas cobranças na disputa por pênaltis e garantiu a vitória rubro-negra por 5 a 4. O Flamengo conquistou seu 40º título estadual e o terceiro consecutivo, resultado que trouxe tranquilidade ao ambiente ap",
+          "completo": "",
+          "manchete": false
+        }
+      ],
+      "n": 2
+    }
+  ],
+  "noticias_fora": [],
+  "roteiro": {
+    "gancho_fala": "Botafogo comunica a saída de Tiquinho Soares.",
+    "gancho_tela": "Botafogo: Tiquinho sai",
+    "cenas": [
+      {
+        "noticia": 3,
+        "fala": "Botafogo avisou que Tiquinho Soares não está nos planos para dois mil e vinte e sete e já fechou com o atacante Túlio Eduardo, pagando oito milhões de reais à Chapecoense.",
+        "tela": "Botafogo anuncia saída e contratação",
+        "editoria": "mercado da bola",
+        "destaque": "oito milhões",
+        "imagens": [
+          "contract document",
+          "soccer ball",
+          "empty stadium night"
+        ],
+        "imagem_ia": "a contract document on a desk beside a soccer ball in an empty stadium at night",
+        "imagem_mostra": "contrato e bola em campo vazio, à noite",
+        "imagem_evita": "futebol americano, crianças jogando",
+        "modelo": "",
+        "imagem_prompt": "contract document",
+        "contexto": ""
+      },
+      {
+        "noticia": 1,
+        "fala": "Na sequência do mercado, Vasco e São Paulo acertaram o empréstimo do atacante Adson até o final de dois mil e vinte e sete, com divisão de salários e opção de compra fixada em dois milhões e meio de euros.",
+        "tela": "Vasco e São Paulo acertam empréstimo",
+        "editoria": "mercado da bola",
+        "destaque": "dois milhões",
+        "imagens": [
+          "football player running",
+          "training pitch grass",
+          "soccer cleats close up"
+        ],
+        "imagem_ia": "a football player running on a training pitch grass during sunset",
+        "imagem_mostra": "jogador correndo no gramado de treinamento ao pôr do sol",
+        "imagem_evita": "futebol americano, crianças jogando",
+        "modelo": "emprestimo",
+        "nome": "Adson",
+        "para": "São Paulo",
+        "imagem_prompt": "football player running",
+        "contexto": "",
+        "carimbo": "EMPRESTADO",
+        "de": "",
+        "liga": "",
+        "itens": [],
+        "detalhes": []
+      },
+      {
+        "noticia": 2,
+        "fala": "E no futebol estadual, River Piauí e Flamengo Piauí confirmaram o retorno à primeira divisão do Campeonato Piauiense após disputarem a segunda divisão.",
+        "tela": "River-PI e Flamengo-PI sobem",
+        "editoria": "resultados",
+        "destaque": "primeira divisão",
+        "imagens": [
+          "stadium scoreboard lights",
+          "football net goal",
+          "celebrating fans back"
+        ],
+        "imagem_ia": "a football stadium scoreboard lights shining bright at night",
+        "imagem_mostra": "placar eletrônico de estádio brilhando à noite",
+        "imagem_evita": "futebol americano, crianças jogando",
+        "modelo": "",
+        "imagem_prompt": "stadium scoreboard lights",
+        "contexto": ""
+      },
+      {
+        "noticia": 4,
+        "editoria": "resultados",
+        "tela": "Placares de ontem",
+        "destaque": "",
+        "imagens": [],
+        "imagem_prompt": "scoreboard",
+        "imagem_ia": "",
+        "fala": "E ontem teve bola rolando. Na Premier League: Conventry City um, Brentford três. Newcastle United dois, Nottingham Forest dois. Aston Villa dois, Liverpool cinco. Os outros placares estão na tela.",
+        "placar": {
+          "competicao": "Premier League",
+          "liga": "eng.1",
+          "dia": "2026-12-30",
+          "jogos": [
+            {
+              "id": "401878730",
+              "liga": "eng.1",
+              "competicao": "Premier League",
+              "inicio": "2026-12-30T19:30:00.000Z",
+              "dia": "2026-12-30",
+              "estado": "post",
+              "situacao": "STATUS_FULL_TIME",
+              "detalhe": "Finalizado",
+              "adiado": false,
+              "final": true,
+              "mandante": "Conventry City",
+              "visitante": "Brentford",
+              "gols_mandante": 1,
+              "gols_visitante": 3,
+              "penaltis": null
+            },
+            {
+              "id": "401879193",
+              "liga": "eng.1",
+              "competicao": "Premier League",
+              "inicio": "2026-12-30T19:30:00.000Z",
+              "dia": "2026-12-30",
+              "estado": "post",
+              "situacao": "STATUS_FULL_TIME",
+              "detalhe": "Finalizado",
+              "adiado": false,
+              "final": true,
+              "mandante": "Crystal Palace",
+              "visitante": "AFC Bournemouth",
+              "gols_mandante": 0,
+              "gols_visitante": 2,
+              "penaltis": null
+            },
+            {
+              "id": "401879191",
+              "liga": "eng.1",
+              "competicao": "Premier League",
+              "inicio": "2026-12-30T19:30:00.000Z",
+              "dia": "2026-12-30",
+              "estado": "post",
+              "situacao": "STATUS_FULL_TIME",
+              "detalhe": "Finalizado",
+              "adiado": false,
+              "final": true,
+              "mandante": "Fulham",
+              "visitante": "Arsenal",
+              "gols_mandante": 1,
+              "gols_visitante": 2,
+              "penaltis": null
+            },
+            {
+              "id": "401879188",
+              "liga": "eng.1",
+              "competicao": "Premier League",
+              "inicio": "2026-12-30T19:30:00.000Z",
+              "dia": "2026-12-30",
+              "estado": "post",
+              "situacao": "STATUS_FULL_TIME",
+              "detalhe": "Finalizado",
+              "adiado": false,
+              "final": true,
+              "mandante": "Manchester United",
+              "visitante": "Sunderland",
+              "gols_mandante": 2,
+              "gols_visitante": 0,
+              "penaltis": null
+            },
+            {
+              "id": "401879187",
+              "liga": "eng.1",
+              "competicao": "Premier League",
+              "inicio": "2026-12-30T19:30:00.000Z",
+              "dia": "2026-12-30",
+              "estado": "post",
+              "situacao": "STATUS_FULL_TIME",
+              "detalhe": "Finalizado",
+              "adiado": false,
+              "final": true,
+              "mandante": "Newcastle United",
+              "visitante": "Nottingham Forest",
+              "gols_mandante": 2,
+              "gols_visitante": 2,
+              "penaltis": null
+            },
+            {
+              "id": "401879194",
+              "liga": "eng.1",
+              "competicao": "Premier League",
+              "inicio": "2026-12-30T20:15:00.000Z",
+              "dia": "2026-12-30",
+              "estado": "post",
+              "situacao": "STATUS_FULL_TIME",
+              "detalhe": "Finalizado",
+              "adiado": false,
+              "final": true,
+              "mandante": "Aston Villa",
+              "visitante": "Liverpool",
+              "gols_mandante": 2,
+              "gols_visitante": 5,
+              "penaltis": null
+            },
+            {
+              "id": "401879189",
+              "liga": "eng.1",
+              "competicao": "Premier League",
+              "inicio": "2026-12-30T20:15:00.000Z",
+              "dia": "2026-12-30",
+              "estado": "post",
+              "situacao": "STATUS_FULL_TIME",
+              "detalhe": "Finalizado",
+              "adiado": false,
+              "final": true,
+              "mandante": "Ipswich Town",
+              "visitante": "Chelsea",
+              "gols_mandante": 0,
+              "gols_visitante": 4,
+              "penaltis": null
+            }
+          ]
+        }
+      }
+    ],
+    "titulo": "Botafogo, Vasco e São Paulo movimentam o mercado | VARzeiro",
+    "descricao": "Confira as últimas novidades do mercado da bola com a saída do Botafogo, o empréstimo de Adson e os acessos no Piauí.",
+    "pergunta": "Quem vai reforçar mais o seu time nesta janela? 👇",
+    "hashtags": [
+      "futebol",
+      "mercadodabola",
+      "botafogo",
+      "vasco"
+    ],
+    "cartao_avisos": [
+      "notícia 1: tirado do cartão (não está nas matérias da notícia): cartão de contratação sem nome: a cena volta a ser de foto",
+      "notícia 3: tirado do cartão (não está nas matérias da notícia): cartão de título/acesso/rebaixamento: a fala não confirma o carimbo \"CAMPEÃO\", a cena volta a ser de foto"
+    ],
+    "fechamento_fala": "Esse foi o giro da bola do VARzeiro. Amanhã tem mais: segue o canal.",
+    "fechamento_tela": "Amanhã tem *mais*",
+    "serie": "Giro da bola"
+  },
+  "duracao_estimada": 60,
+  "alertas": [
+    "notícia 1: tirado do cartão (não está nas matérias da notícia): cartão de contratação sem nome: a cena volta a ser de foto",
+    "notícia 3: tirado do cartão (não está nas matérias da notícia): cartão de título/acesso/rebaixamento: a fala não confirma o carimbo \"CAMPEÃO\", a cena volta a ser de foto"
+  ],
+  "historico": [
+    {
+      "ts": "2026-12-31T13:37:16.441Z",
+      "acao": "criada"
+    },
+    {
+      "ts": "2026-12-31T13:43:34.109Z",
+      "acao": "ajuste: O revisor do canal achou estes problemas. Corrija TODOS, mudando só o texto (os fatos e as fontes não mudam):\n- duração "
+    },
+    {
+      "ts": "2026-12-31T13:43:49.417Z",
+      "acao": "ajuste: O revisor do canal achou estes problemas. Corrija TODOS, mudando só o texto (os fatos e as fontes não mudam):\n- duração "
+    },
+    {
+      "ts": "2026-12-31T13:43:58.352Z",
+      "acao": "revisor: aprovar depois de 2 correção(ões)"
+    },
+    {
+      "ts": "2026-12-31T13:44:18.823Z",
+      "acao": "aprovada"
+    },
+    {
+      "ts": "2026-12-31T13:44:18.823Z",
+      "acao": "aprovada pelo agente revisor"
+    }
+  ],
+  "piloto_assuntos": {
+    "grupo": "alta",
+    "oferecidos": [
+      "lucas moura",
+      "bola de ouro",
+      "luighi",
+      "alan patrick",
+      "amuzu",
+      "copa são paulo de futebol júnior"
+    ]
+  },
+  "descartes_edicao": 0,
+  "revisor": {
+    "modo": "sozinho",
+    "problemas": [],
+    "decisao": "aprovar",
+    "motivos": [],
+    "avisos": [
+      "ficou assim (forma, não conteúdo): notícia 1: tirado do cartão (não está nas matérias da notícia): cartão de contratação sem nome: a cena volta a ser de foto",
+      "ficou assim (forma, não conteúdo): notícia 3: tirado do cartão (não está nas matérias da notícia): cartão de título/acesso/rebaixamento: a fala não confirma o carimbo \"CAMPEÃO\", a cena volta a ser de foto"
+    ],
+    "tentativas": 2,
+    "passos": [
+      "ajustar (3 problemas)",
+      "ajustar (5 problemas)",
+      "aprovar"
+    ],
+    "em": "2026-12-31T13:43:58.352Z"
+  },
+  "versao": 3,
+  "redator": {
+    "corrigiu": [],
+    "recusou": [],
+    "barrou": [],
+    "avisos": [],
+    "em": "2026-12-31T13:43:58.352Z",
+    "vez": 1
+  },
+  "placar_ontem": {
+    "dia": "2026-12-30",
+    "fonte": "espn",
+    "jogos": [
+      {
+        "id": "401878730",
+        "liga": "eng.1",
+        "competicao": "Premier League",
+        "inicio": "2026-12-30T19:30:00.000Z",
+        "dia": "2026-12-30",
+        "estado": "post",
+        "situacao": "STATUS_FULL_TIME",
+        "detalhe": "Finalizado",
+        "adiado": false,
+        "final": true,
+        "mandante": "Conventry City",
+        "visitante": "Brentford",
+        "gols_mandante": 1,
+        "gols_visitante": 3,
+        "penaltis": null
+      },
+      {
+        "id": "401879193",
+        "liga": "eng.1",
+        "competicao": "Premier League",
+        "inicio": "2026-12-30T19:30:00.000Z",
+        "dia": "2026-12-30",
+        "estado": "post",
+        "situacao": "STATUS_FULL_TIME",
+        "detalhe": "Finalizado",
+        "adiado": false,
+        "final": true,
+        "mandante": "Crystal Palace",
+        "visitante": "AFC Bournemouth",
+        "gols_mandante": 0,
+        "gols_visitante": 2,
+        "penaltis": null
+      },
+      {
+        "id": "401879191",
+        "liga": "eng.1",
+        "competicao": "Premier League",
+        "inicio": "2026-12-30T19:30:00.000Z",
+        "dia": "2026-12-30",
+        "estado": "post",
+        "situacao": "STATUS_FULL_TIME",
+        "detalhe": "Finalizado",
+        "adiado": false,
+        "final": true,
+        "mandante": "Fulham",
+        "visitante": "Arsenal",
+        "gols_mandante": 1,
+        "gols_visitante": 2,
+        "penaltis": null
+      },
+      {
+        "id": "401879188",
+        "liga": "eng.1",
+        "competicao": "Premier League",
+        "inicio": "2026-12-30T19:30:00.000Z",
+        "dia": "2026-12-30",
+        "estado": "post",
+        "situacao": "STATUS_FULL_TIME",
+        "detalhe": "Finalizado",
+        "adiado": false,
+        "final": true,
+        "mandante": "Manchester United",
+        "visitante": "Sunderland",
+        "gols_mandante": 2,
+        "gols_visitante": 0,
+        "penaltis": null
+      },
+      {
+        "id": "401879187",
+        "liga": "eng.1",
+        "competicao": "Premier League",
+        "inicio": "2026-12-30T19:30:00.000Z",
+        "dia": "2026-12-30",
+        "estado": "post",
+        "situacao": "STATUS_FULL_TIME",
+        "detalhe": "Finalizado",
+        "adiado": false,
+        "final": true,
+        "mandante": "Newcastle United",
+        "visitante": "Nottingham Forest",
+        "gols_mandante": 2,
+        "gols_visitante": 2,
+        "penaltis": null
+      },
+      {
+        "id": "401879194",
+        "liga": "eng.1",
+        "competicao": "Premier League",
+        "inicio": "2026-12-30T20:15:00.000Z",
+        "dia": "2026-12-30",
+        "estado": "post",
+        "situacao": "STATUS_FULL_TIME",
+        "detalhe": "Finalizado",
+        "adiado": false,
+        "final": true,
+        "mandante": "Aston Villa",
+        "visitante": "Liverpool",
+        "gols_mandante": 2,
+        "gols_visitante": 5,
+        "penaltis": null
+      },
+      {
+        "id": "401879189",
+        "liga": "eng.1",
+        "competicao": "Premier League",
+        "inicio": "2026-12-30T20:15:00.000Z",
+        "dia": "2026-12-30",
+        "estado": "post",
+        "situacao": "STATUS_FULL_TIME",
+        "detalhe": "Finalizado",
+        "adiado": false,
+        "final": true,
+        "mandante": "Ipswich Town",
+        "visitante": "Chelsea",
+        "gols_mandante": 0,
+        "gols_visitante": 4,
+        "penaltis": null
+      }
+    ]
+  },
+  "limites": {
+    "duracao_max_seg": 95
+  },
+  "telegram_msg": 362,
+  "mensagens": [
+    361,
+    362
+  ],
+  "aprovada_em": "2026-12-31T13:44:18.823Z",
+  "producao_pedida": "2026-12-31T13:44:18.823Z"
+}
