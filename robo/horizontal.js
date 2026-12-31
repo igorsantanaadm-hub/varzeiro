@@ -129,7 +129,7 @@ function htmlPainel(dados) {
   });
   h += '</div>';
   h += `<div style="position:absolute;left:${X}px;right:80px;bottom:30px;font-size:22px;font-weight:600;color:rgba(255,255,255,.55);white-space:nowrap;overflow:hidden">` +
-    'Notícias checadas em 2 veículos · resultados da ESPN · narração por IA · imagens ilustrativas</div>';
+    'Notícias checadas em 2 veículos · resultados da ESPN · imagens ilustrativas</div>';
   return h + AJUSTE;
 }
 

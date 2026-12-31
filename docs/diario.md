@@ -333,3 +333,6 @@
 - Pedido do Igor: saíram "Vídeo narrado por IA", o parágrafo do quadro tático e "sem ligação com os clubes" de todas as redes e do resumo da semana. Ficam a checagem, as fontes e os créditos.
 - A marcação oficial de IA continua ligada no TikTok e no YouTube. No Instagram e no Facebook o robô não manda marcação: a frase era o único aviso.
 - Vale para tudo o que for publicado daqui em diante; o que já está no ar ou agendado no Buffer não muda.
+
+## 31/12/2026 — tela dos vídeos longos sem "narração por IA"
+- Pedido do Igor: a frase saiu da tela dos vídeos longos, como já tinha saído das legendas. A marcação oficial de IA do YouTube continua ligada.
