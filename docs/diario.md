@@ -328,3 +328,8 @@
 - 30/12/2026 (noite): **piloto dos assuntos em alta, LIGADO** (pedido do Igor; 1º dia "alta": 31/12). `robo/assuntos.js` lê a lista pública da central (`assuntos/base.json`):
   dia sim, dia não, as manchetes desses assuntos entram na triagem e são checadas primeiro (até 2); no outro dia só marca, para comparar. Checagem, editor e filtros iguais.
   Simulação de 25 a 30/12: a lista tem pouco futebol forte; por isso as sugestões valem até 24 h (com 14 h, metade dos dias ficava sem nada). +3 testes.
+
+## 31/12/2026 — legendas sem aviso de IA
+- Pedido do Igor: saíram "Vídeo narrado por IA", o parágrafo do quadro tático e "sem ligação com os clubes" de todas as redes e do resumo da semana. Ficam a checagem, as fontes e os créditos.
+- A marcação oficial de IA continua ligada no TikTok e no YouTube. No Instagram e no Facebook o robô não manda marcação: a frase era o único aviso.
+- Vale para tudo o que for publicado daqui em diante; o que já está no ar ou agendado no Buffer não muda.

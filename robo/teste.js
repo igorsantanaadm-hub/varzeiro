@@ -476,7 +476,7 @@ t('números: formatos brasileiro e inglês são entendidos', () => {
 });
 
 // ================================================================== legenda
-t('legenda por rede: lista as manchetes, veículos sem link no Instagram, link no YouTube, aviso de IA e #varzeiro', () => {
+t('legenda por rede: lista as manchetes, veículos sem link no Instagram, link no YouTube, sem aviso de IA e com #varzeiro', () => {
   const p = pautaTeste();
   const ig = r.legendaRede(p, 'instagram'), yt = r.legendaRede(p, 'youtube');
   assert.ok(ig.startsWith(p.roteiro.titulo) && !yt.includes(p.roteiro.titulo));
@@ -485,7 +485,9 @@ t('legenda por rede: lista as manchetes, veículos sem link no Instagram, link n
   assert.ok(!ig.includes('https://') && yt.includes('https://g1.globo.com/materia-1'));
   // g1 e ge são do mesmo grupo (globo.com): aparece uma vez só
   assert.strictEqual((ig.match(/\bg1\b/g) || []).length, 1);
-  assert.ok(ig.includes(r.AVISO_IA_META) && !yt.includes(r.AVISO_IA_META), 'aviso de IA só onde a rede não marca (02/12)');
+  for (const l of [ig, yt, r.legendaRede(p, 'tiktok')]) assert.ok(!/(narrad|feit)[oa]s? (por|com) IA|sem ligação com/i.test(l), 'legenda sem aviso de IA (31/12)');
+  const tat = r.legendaRede(Object.assign({}, p, { categoria: 'tatica' }), 'instagram');
+  assert.ok(!/ IA\b|Quadro tático|são análise|Sem ligação/.test(tat) && tat.includes('Fontes: ') && !/\n{3}/.test(tat) && tat.includes('#varzeiro'), tat);
   for (const l of [ig, yt]) assert.ok(l.includes(r.AVISO_IA) && l.includes('#varzeiro') && l.length <= 2200);
   assert.deepStrictEqual(r.hashtagsFinais(['#Futebol', 'brasileirao', 'VARzeiro']), ['#Futebol', '#brasileirao', '#VARzeiro']);
 });
@@ -1520,7 +1522,7 @@ t('placar: config — ligas com código e nome, edições com tipo e largada', (
     const fatos = [{ afirmacoes: [{ texto: 'x', status: 'CONFIRMADO', fontes: [1, 2], veiculos: ['ge', 'Trivela'] }], fontes }];
     const p = tt.montarPauta({ tipo: 'historico', chave: 'holanda74', times: [holanda], fatos, k, opcoes, ...m }, 'V261228-2', { nome: 'tatica', tipo: 'tatica', publicar_em: '2026-12-28T22:00:00.000Z' }, new Date('2026-12-28T19:43:00Z'), 10);
     const leg = r.legendaRede(p, 'instagram');
-    assert.ok(/Fontes: ge/.test(leg) && /A\) Milan 89/.test(leg) && /pixel art/.test(leg) && !/undefined/.test(leg), leg);
+    assert.ok(/Fontes: ge/.test(leg) && /A\) Milan 89/.test(leg) && !/undefined/.test(leg) && !/quadro tático|feitos com IA|são análise|sem ligação/i.test(leg), leg);   // 31/12/2026: sem aviso de IA
     assert.ok(!/undefined/.test(pa.formatarPauta(p)));
     assert.strictEqual(require('./revisor').decidirVideo(p, { checagem: { problemas: [] } }, cfgReal, new Date('2026-12-28T20:00:00Z')).acao, 'aprovar');
   });
