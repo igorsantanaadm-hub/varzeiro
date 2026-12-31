@@ -6,10 +6,10 @@
   "edicao": {
     "nome": "tatica",
     "tipo": "tatica",
-    "texto": "19:00",
-    "publicar_em": "2026-12-29T22:00:00.000Z"
+    "texto": "15:00",
+    "publicar_em": "2027-01-01T18:00:00.000Z"
   },
-  "vence_em": "2026-12-30T05:43:22.052Z",
+  "vence_em": "2027-01-01T22:00:00.000Z",
   "tema": "Time em alta: PSG",
   "tatica": {
     "tipo": "em_alta",
@@ -935,6 +935,10 @@
     {
       "ts": "2026-12-29T19:55:43.699Z",
       "acao": "vídeo produzido"
+    },
+    {
+      "ts": "2026-12-31T11:50:44.137Z",
+      "acao": "prazo renovado a pedido do Igor: refazer e agendar para 01/01 às 15h"
     }
   ],
   "revisor": {
@@ -948,7 +952,7 @@
     336
   ],
   "aprovada_em": "2026-12-29T19:52:47.569Z",
-  "producao_pedida": "2026-12-29T19:52:47.569Z",
+  "producao_pedida": "2026-12-31T11:50:44.137Z",
   "video": {
     "produzido_em": "2026-12-29T19:55:43.699Z",
     "duracao": 45.93,
