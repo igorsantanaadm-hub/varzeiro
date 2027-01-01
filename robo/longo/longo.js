@@ -62,10 +62,11 @@ function passarPonte(base, minimo = 3) {
 // Abertura com os assuntos principais pulando na tela, um por um, cada um com a figura do seu capítulo (01/01/2027: antes ficava
 // uma taça parada por 4 segundos). Feita pelo código, com as figuras que a IA escolheu para os capítulos.
 const DESTAQUES = 4;
+const JULGA = /cross-mark|check-mark|prohibited|warning|exclamation|question/;   // X vermelho ao lado do nome de um clube parece opinião
 function itensDaAbertura(linha, receitas, titulos) {
   const itens = [], usadas = new Set();
   for (const cap of [...new Set(linha.map(x => x.cap))].filter(n => n >= 0)) {
-    const pecas = linha.flatMap((x, i) => (x.cap === cap && !x.quadro && receitas[i] ? receitas[i].elementos : [])).filter(e => e.peca && !e.especial).map(e => e.peca);
+    const pecas = linha.flatMap((x, i) => (x.cap === cap && !x.quadro && receitas[i] ? receitas[i].elementos : [])).filter(e => e.peca && !e.especial && !JULGA.test(e.peca)).map(e => e.peca);
     const peca = pecas.find(p => !usadas.has(p)) || pecas[0]; if (!peca || itens.length >= DESTAQUES) continue;
     usadas.add(peca); itens.push({ titulo: titulos[cap] || '', peca });
   }
@@ -87,11 +88,20 @@ function capitulosDaLinha(linha, titulos) {
 const LUGAR = { laboratorio: /cien|pesquis|vacin|rem[eé]d|sa[uú]de|v[ií]rus|doen|exame|hospital|m[eé]dic|estud/i, cozinha: /comida|aliment|carne|arroz|feij|caf[eé]|cozinh|restaurante|refei|supermercado/i, fundo_mar: /\bmar\b|oceano|submar|peixe/i,
   espaco: /espa[cç]|planeta|lua\b|sat[eé]lite|foguete|astr|nasa/i, neve: /neve|nevasca|frio|gelo|inverno/i, deserto: /deserto|seca\b|calor/i, floresta: /florest|amaz|mata\b|desmat|[aá]rvore/i };
 const NEUTROS = ['quadro', 'cidade', 'raios', 'sala', 'dia'], GENTE = /(^|-)(busts?|person|people|man|woman|worker|judge|scientist|teacher|farmer|family|child|boy|girl)(-|$)/;
+// "8.000.000 R$" no contador vira "8 milhões", como na fala; número quebrado fica inteiro, com "reais" no fim (puro, testável)
+function contadorLegivel(e) {
+  if (e.especial !== 'contador') return e;
+  const dinheiro = /^\s*(R\$|reais)\s*$/i.test(e.sufixo || ''), g = [[1e9, 'bilhão', 'bilhões'], [1e6, 'milhão', 'milhões']].find(x => Math.abs(e.ate) >= x[0] && e.ate % x[0] === 0);
+  if (g && (dinheiro || !String(e.sufixo || '').trim())) { e.ate /= g[0]; e.de = Math.round((e.de || 0) / g[0]); e.sufixo = ' ' + (e.ate === 1 ? g[1] : g[2]); }
+  else if (dinheiro) e.sufixo = ' reais';
+  return e;
+}
 function consertar(r, fala, i = 0, anterior = '') {
   const troca = n => { let k = i; while (NEUTROS[k % 5] === anterior) k++; return LUGAR[n] && !LUGAR[n].test(fala) ? NEUTROS[k % 5] : n; };
   r.cenario = troca(r.cenario); if (r.cenario_depois && troca(r.cenario_depois.qual) !== r.cenario_depois.qual) delete r.cenario_depois;
   r.elementos.forEach(e => { const meia = e.tam / 2 * (e.quantos > 1 && e.forma === 'fila' ? e.quantos * .92 : e.quantos > 1 ? 1.4 : 1), max = 50 + (46 - meia) / 1.25;
     e.x = Math.min(e.x, max); e.acoes.forEach(a => { if (a.para_x != null) a.para_x = Math.min(a.para_x, max); if ((GENTE.test(e.peca || '') || /airplane|helicopter/.test(e.peca || '')) && ['tomba', 'gira'].includes(a.faz)) a.faz = 'balanca'; }); });
+  r.elementos.forEach(contadorLegivel);
   // câmera que anda para a direita empurraria o objeto para trás do cartão
   if (r.camera && (r.camera.faz === 'segue' || (r.camera.faz === 'aproxima' && r.elementos.some(e => e.x > 58 || e.acoes.some(a => a.para_x > 58))))) delete r.camera;
   return r;
@@ -275,4 +285,4 @@ function conferir(mp4, esperado) {
   if (Math.abs(dur - esperado) > 1) problemas.push('duração ' + dur.toFixed(1) + ' s, esperado ' + esperado.toFixed(1) + ' s');
   return { problemas, duracao: dur };
 }
-module.exports = { produzir, conferir, linhaDoTempo, legendas, partirCenas, passarPonte, itensDaAbertura, lotes, consertar, preparar, capitulosDaLinha, cenaDaCapa, html, fotografar, folha, TELA, FPS };
+module.exports = { produzir, conferir, linhaDoTempo, legendas, partirCenas, passarPonte, itensDaAbertura, contadorLegivel, lotes, consertar, preparar, capitulosDaLinha, cenaDaCapa, html, fotografar, folha, TELA, FPS };
