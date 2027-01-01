@@ -231,7 +231,7 @@ semana:
   ligado: true                    # false = não faz o resumo (o botão "Run workflow" com "forçar" ainda faz)
   publicar: youtube               # youtube = sobe sozinho (com os segredos) · telegram = só manda o vídeo para você subir
   dias: 7                         # notícias dos giros dos últimos X dias
-  noticias_max: 10                # capítulos de notícia, no máximo (16/12: 8 → 10, o 1º teste saiu com 3 min)
+  noticias_max: 14                # capítulos de notícia, no máximo (01/01/2027: 10 → 14; com 10 saía com 3 min 20 s)
   noticias_min: 4                 # semana com menos notícias do que isso fica sem resumo (avisa no Telegram)
   montagem: animada               # animada = vídeo em pé + painel (o de sempre) · palco = tela deitada inteira, com cenas desenhadas pela IA (25/12, em teste)
   palco_modelo: gemini-3.6-flash  # modelo que inventa as cenas do palco (~3 pedidos a cada 10 cenas); acabou a cota, usa o modelo de sempre

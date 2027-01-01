@@ -43,6 +43,35 @@ function partirCenas(linha, maximo = 7, minimo = 3) {
     return partes.map(([ps, a, b]) => Object.assign({}, x, { ini: a, dur: b - a, palavras: ps, fala: ps.map(p => p.p).join(' ') }));
   });
 }
+// "E no futebol estadual..." no fim de um capítulo já chama o próximo: a tela troca junto com essa fala (01/01/2027). Antes o desenho do
+// assunto seguinte aparecia ainda debaixo do título antigo. Só a frase de ligação muda de lado; o áudio não muda. (puro, testável)
+function passarPonte(base, minimo = 3) {
+  const linha = base.map(x => Object.assign({}, x, { palavras: x.palavras.slice() }));
+  for (let i = 0; i + 1 < linha.length; i++) {
+    const x = linha[i], prox = linha[i + 1], ps = x.palavras;
+    if (x.cap < 0 || prox.cap === x.cap || prox.cap === -2) continue;
+    let k = ps.length - 1; while (k > 0 && !/[.!?…]["”]?$/.test(ps[k - 1].p)) k--;
+    const ponte = ps.slice(k), texto = ponte.map(p => p.p).join(' ');
+    if (!k || ponte.length > 9 || !(/(\.\.\.|…)$/.test(texto) || /^(Agora,|E (agora|no|na|nos|nas|em|para|por)\b)/.test(texto))) continue;
+    const corte = (ps[k - 1].fim + ps[k].ini) / 2; if (corte - x.ini < minimo) continue;
+    const tira = x.ini + x.dur - corte; x.palavras = ps.slice(0, k); x.dur -= tira; prox.ini -= tira; prox.dur += tira; prox.palavras = ponte.concat(prox.palavras);
+    for (const y of [x, prox]) y.fala = y.palavras.map(p => p.p).join(' ');
+  }
+  return linha;
+}
+// Abertura com os assuntos principais pulando na tela, um por um, cada um com a figura do seu capítulo (01/01/2027: antes ficava
+// uma taça parada por 4 segundos). Feita pelo código, com as figuras que a IA escolheu para os capítulos.
+const DESTAQUES = 4;
+const JULGA = /cross-mark|check-mark|prohibited|warning|exclamation|question/;   // X vermelho ao lado do nome de um clube parece opinião
+function itensDaAbertura(linha, receitas, titulos) {
+  const itens = [], usadas = new Set();
+  for (const cap of [...new Set(linha.map(x => x.cap))].filter(n => n >= 0)) {
+    const pecas = linha.flatMap((x, i) => (x.cap === cap && !x.quadro && receitas[i] ? receitas[i].elementos : [])).filter(e => e.peca && !e.especial && !JULGA.test(e.peca)).map(e => e.peca);
+    const peca = pecas.find(p => !usadas.has(p)) || pecas[0]; if (!peca || itens.length >= DESTAQUES) continue;
+    usadas.add(peca); itens.push({ titulo: titulos[cap] || '', peca });
+  }
+  return itens;
+}
 // lotes de até "max" cenas para a IA, sem separar as de um mesmo capítulo e sem as que são quadro
 function lotes(linha, max = LOTE) {
   const caps = []; linha.forEach((x, i) => { if (x.quadro) return; const u = caps[caps.length - 1]; if (u && linha[u[0]].cap === x.cap) u.push(i); else caps.push([i]); });
@@ -59,28 +88,38 @@ function capitulosDaLinha(linha, titulos) {
 const LUGAR = { laboratorio: /cien|pesquis|vacin|rem[eé]d|sa[uú]de|v[ií]rus|doen|exame|hospital|m[eé]dic|estud/i, cozinha: /comida|aliment|carne|arroz|feij|caf[eé]|cozinh|restaurante|refei|supermercado/i, fundo_mar: /\bmar\b|oceano|submar|peixe/i,
   espaco: /espa[cç]|planeta|lua\b|sat[eé]lite|foguete|astr|nasa/i, neve: /neve|nevasca|frio|gelo|inverno/i, deserto: /deserto|seca\b|calor/i, floresta: /florest|amaz|mata\b|desmat|[aá]rvore/i };
 const NEUTROS = ['quadro', 'cidade', 'raios', 'sala', 'dia'], GENTE = /(^|-)(busts?|person|people|man|woman|worker|judge|scientist|teacher|farmer|family|child|boy|girl)(-|$)/;
+// "8.000.000 R$" no contador vira "8 milhões", como na fala; número quebrado fica inteiro, com "reais" no fim (puro, testável)
+function contadorLegivel(e) {
+  if (e.especial !== 'contador') return e;
+  const dinheiro = /^\s*(R\$|reais)\s*$/i.test(e.sufixo || ''), g = [[1e9, 'bilhão', 'bilhões'], [1e6, 'milhão', 'milhões']].find(x => Math.abs(e.ate) >= x[0] && e.ate % x[0] === 0);
+  if (g && (dinheiro || !String(e.sufixo || '').trim())) { e.ate /= g[0]; e.de = Math.round((e.de || 0) / g[0]); e.sufixo = ' ' + (e.ate === 1 ? g[1] : g[2]); }
+  else if (dinheiro) e.sufixo = ' reais';
+  return e;
+}
 function consertar(r, fala, i = 0, anterior = '') {
   const troca = n => { let k = i; while (NEUTROS[k % 5] === anterior) k++; return LUGAR[n] && !LUGAR[n].test(fala) ? NEUTROS[k % 5] : n; };
   r.cenario = troca(r.cenario); if (r.cenario_depois && troca(r.cenario_depois.qual) !== r.cenario_depois.qual) delete r.cenario_depois;
   r.elementos.forEach(e => { const meia = e.tam / 2 * (e.quantos > 1 && e.forma === 'fila' ? e.quantos * .92 : e.quantos > 1 ? 1.4 : 1), max = 50 + (46 - meia) / 1.25;
     e.x = Math.min(e.x, max); e.acoes.forEach(a => { if (a.para_x != null) a.para_x = Math.min(a.para_x, max); if ((GENTE.test(e.peca || '') || /airplane|helicopter/.test(e.peca || '')) && ['tomba', 'gira'].includes(a.faz)) a.faz = 'balanca'; }); });
+  r.elementos.forEach(contadorLegivel);
   // câmera que anda para a direita empurraria o objeto para trás do cartão
   if (r.camera && (r.camera.faz === 'segue' || (r.camera.faz === 'aproxima' && r.elementos.some(e => e.x > 58 || e.acoes.some(a => a.para_x > 58))))) delete r.camera;
   return r;
 }
 const receitaDoQuadro = q => ({ ideia: 'quadro: ' + q.tipo, cenario: q.cenario || 'quadro', elementos: [], efeitos: [], fluxos: [], passagem: 'faixas' });
 // linha (já partida) + receitas → o que a página desenha
-function preparar(linha, receitas) {
+function preparar(linha, receitas, titulos = []) {
   let cenAnt = '';
   const prontas = linha.map((x, i) => {
     const r = x.quadro ? receitaDoQuadro(x.quadro) : R.conferirReceita(receitas[i], x.fala, { primeira: i === 0, tela: x.tela, humores: [], proibir: canal.PROIBIR }).receita, ant = linha[i - 1];
     if (!x.quadro) consertar(r, x.fala, i, cenAnt); cenAnt = x.quadro ? '' : r.cenario;
     if (r.passagem === 'tentaculos') r.passagem = 'faixas';   // tentáculo é do polvo do Sabia Não?
     const seg = (w, pad) => { const q = w && x.palavras.find(p => R.norm(p.p) === w); return q ? +(q.ini - x.ini - 0.08).toFixed(3) : pad; };
-    const figs = x.quadro ? [] : R.marcarTempos(r, x.dur, seg, i);
+    const abre = x.quadro && x.quadro.tipo === 'destaques' ? Object.assign({}, x.quadro, { itens: itensDaAbertura(linha, receitas, titulos) }) : null;
+    const figs = abre ? abre.itens.map(y => y.peca) : x.quadro ? [] : R.marcarTempos(r, x.dur, seg, i);
     Object.assign(r, { primeira: i === 0, ultima: i === linha.length - 1, passagem_antes: 'faixas' });
     const novoCap = x.cap >= 0 && (!ant || ant.cap !== x.cap), mesmo = !!ant && ant.cap === x.cap;
-    return { ini: x.ini, dur: x.dur, tela: x.tela, cap: x.cap, receita: r, figs, legendas: legendas(x.palavras), quadro: x.quadro || null, ficha: x.ficha || null, novoCap,
+    return { ini: x.ini, dur: x.dur, tela: x.tela, cap: x.cap, receita: r, figs, legendas: legendas(x.palavras), quadro: abre || x.quadro || null, ficha: x.ficha || null, novoCap,
       mesmoTitulo: mesmo && ant.tela === x.tela && !ant.quadro, mesmaFicha: mesmo && JSON.stringify(ant.ficha) === JSON.stringify(x.ficha) };
   });
   if (canal.ajustar) canal.ajustar(prontas.map(x => x.receita), linha);   // E Você?: os dois lados iguais
@@ -107,6 +146,8 @@ body>*{position:absolute}.ct{-webkit-text-stroke:14px ${E.escuro};paint-order:st
 #quadro.poucos{gap:26px}#quadro.poucos .jogo{font-size:58px;grid-template-columns:1fr 270px 1fr}#quadro.poucos .jogo>*{padding-top:34px;padding-bottom:34px}#quadro.dois{display:grid!important;grid-template-columns:1fr 1fr;align-content:center}#quadro.dois .jogo{width:100%;grid-template-columns:1fr 130px 1fr;font-size:29px}
 #quadro .jogo>*{padding:16px 24px}#quadro .jogo>:first-child{text-align:right}#quadro .jogo b{background:${E.lacre};color:#fff;text-align:center;align-self:stretch;display:flex;align-items:center;justify-content:center;font-size:1.25em;white-space:nowrap;padding:10px}#quadro .jogo small{display:block;font-size:.5em}
 #quadro .perg{font-size:96px;line-height:1.05}#quadro .bts{display:flex;gap:60px;margin-top:40px}#quadro .bt{width:420px;padding:26px 0;border-radius:80px;text-align:center;font-weight:900;font-size:96px;line-height:1;border:8px solid #fff;box-shadow:0 14px 0 rgba(0,0,0,.28)}#quadro .com{font-size:46px;margin-top:26px;-webkit-text-stroke-width:10px}
+#quadro.abre{display:grid!important;grid-template-columns:1fr 1fr;gap:22px;align-content:center}#quadro .dest{display:flex;align-items:center;gap:22px;height:300px;padding:20px 26px;background:${E.escuro};border:8px solid #fff;border-radius:34px;box-shadow:0 12px 0 rgba(0,0,0,.28)}
+#quadro .dest img{width:210px;height:210px;object-fit:contain;flex:none}#quadro .dest p{font-weight:900;font-size:44px;line-height:1.08;text-wrap:balance}#quadro .dest.on{border-color:${E.ouro}}#quadro .dest.on p{color:${E.ouro}}
 #leg{left:90px;width:1300px;top:850px;height:150px;display:flex;align-items:center;justify-content:center;font-size:58px;line-height:1.14}#leg b{display:inline-block;padding:0 9px 3px;margin:0 -4px;border-radius:14px;font-weight:900}#leg b.on{background:${E.lacre}}
 #barra{left:44px;right:44px;bottom:22px;height:12px;display:flex;gap:6px}#barra div{height:12px;border-radius:9px;background:rgba(0,0,0,.45);overflow:hidden}#barra span{display:block;height:12px;background:${E.ouro};border-radius:9px;width:0}
 #faixa{left:0;top:330px;width:1920px;height:330px;background:${E.lacre};border-top:14px solid ${E.ouro};border-bottom:14px solid ${E.ouro};display:flex;align-items:center;gap:60px;padding:0 130px}
@@ -125,17 +166,18 @@ function caber(el,z,altura,largura){el.style.fontSize=z+'px';while((el.scrollHei
 // balança dos dois lados (E Você?): pende para quem fala e volta ao meio
 const balanca=()=>'<svg width="370" height="190" viewBox="0 0 370 190"><path d="M185 30V170M125 172H245" stroke="#fff" stroke-width="12" stroke-linecap="round"/><g id="viga"><path d="M55 34H315" stroke="#fff" stroke-width="12" stroke-linecap="round"/></g><circle cx="185" cy="34" r="14" fill="'+EST.ouro+'"/>'+['a','b'].map(l=>'<g id="p'+l+'"><path d="M0 0L-42 62M0 0L42 62" stroke="#fff" stroke-width="5"/><path d="M-52 62H52Q44 98 0 98Q-44 98 -52 62Z" fill="'+EST[l]+'"/></g>').join('')+'</svg>';
 function fichaHtml(f){return '<div class="et" style="background:'+(f.cor||EST.lacre)+(f.cor===EST.ouro?';color:'+EST.escuro:'')+'">'+esc(f.etiqueta)+'</div>'+(f.lado||f.numero||f.texto?'<div class="co">'+(f.lado?balanca():'')+(f.numero?'<div class="nu">'+esc(f.numero)+'</div>':'')+(f.texto?'<div class="tx">'+esc(f.texto)+'</div>':'')+'</div>':'')+(f.fonte?'<div class="fo">'+esc(f.fonte)+'</div>':'')}
-function quadroHtml(q){if(q.tipo==='placar')return q.jogos.map(j=>'<div class="jogo"><span>'+esc(j.mandante)+'</span><b>'+esc(j.gm)+' x '+esc(j.gv)+'</b><span>'+esc(j.visitante)+(j.nota?'<small>'+esc(j.nota)+'</small>':'')+'</span></div>').join('');
+function quadroHtml(q){if(q.tipo==='destaques')return q.itens.map(d=>'<div class="dest"><img src="'+fig(d.peca).src+'"><p>'+esc(d.titulo)+'</p></div>').join('');if(q.tipo==='placar')return q.jogos.map(j=>'<div class="jogo"><span>'+esc(j.mandante)+'</span><b>'+esc(j.gm)+' x '+esc(j.gv)+'</b><span>'+esc(j.visitante)+(j.nota?'<small>'+esc(j.nota)+'</small>':'')+'</span></div>').join('');
  return '<div class="perg ct">'+titulo(q.pergunta)+'</div><div class="bts"><div class="bt" style="background:'+EST.a+'">SIM</div><div class="bt" style="background:'+EST.b+'">NÃO</div></div><div class="com ct">'+titulo(q.comenta||'')+'</div>'}
 $('#barra').innerHTML=CAPS.map(k=>'<div style="flex:'+(k.fim-k.ini)+'"><span></span></div>').join('');
 window.renderAt=t=>{let i=C.findIndex(x=>t<x.ini+x.dur);if(i<0)i=C.length-1;const x=C[i],q=t-x.ini,resta=x.dur-q,k=CAPS.find(z=>z.n===x.cap),seguinte=C[i+1],atraso=x.novoCap?FAIXA-.1:.28;cena(i)(q);
- if(ultT!==i){$('#tit').innerHTML=titulo(x.quadro&&x.quadro.tipo==='pergunta'?'':x.tela);caber($('#tit'),88,112,1300);const Q=$('#quadro');Q.style.display=x.quadro?'flex':'none';Q.className=x.quadro&&(x.quadro.jogos||[]).length>5?'dois':x.quadro&&(x.quadro.jogos||[]).length<4?'poucos':'';if(x.quadro){Q.innerHTML=quadroHtml(x.quadro);if(x.quadro.tipo==='pergunta')caber(Q.querySelector('.perg'),104,340,1300)}
+ if(ultT!==i){$('#tit').innerHTML=titulo(x.quadro&&x.quadro.tipo==='pergunta'?'':x.tela);caber($('#tit'),88,112,1300);const Q=$('#quadro');Q.style.display=x.quadro?'flex':'none';Q.className=x.quadro&&x.quadro.tipo==='destaques'?'abre':x.quadro&&(x.quadro.jogos||[]).length>5?'dois':x.quadro&&(x.quadro.jogos||[]).length<4?'poucos':'';if(x.quadro){Q.innerHTML=quadroHtml(x.quadro);if(x.quadro.tipo==='pergunta')caber(Q.querySelector('.perg'),104,340,1300)}
   $('#ficha').style.display=x.ficha?'block':'none';if(x.ficha){$('#ficha').innerHTML=fichaHtml(x.ficha);const n=$('#ficha .nu');if(n){let z=104;n.style.fontSize=z+'px';while(n.offsetWidth>345&&z>34){z-=3;n.style.fontSize=z+'px'}if(n.offsetWidth>345)n.style.whiteSpace='normal'}}ultT=i}
  $('#tit').style.opacity=seguinte&&seguinte.mesmoTitulo?1:lim(resta/.2);
  [...$('#tit').children].forEach((s,j)=>{if(x.mesmoTitulo||(!i&&!x.novoCap)){s.style.opacity=1;s.style.transform='';return}const u=q-atraso-j*.06,m=mola(lim(u/.5));s.style.opacity=lim(u/.12);s.style.transform='translateY('+46*(1-m)+'px) scale('+(.6+.4*m)+')'});
  if(x.ficha){const m=x.mesmaFicha||!i?1:sai(lim((q-atraso-.1)/.45)),fim=seguinte&&seguinte.mesmaFicha?1:lim(resta/.2);$('#ficha').style.opacity=Math.min(m,fim);$('#ficha').style.transform='translateX('+500*(1-m)+'px)';const n=$('#ficha .nu');if(n&&!x.mesmaFicha)n.style.transform='scale('+mola(lim((q-atraso-.3)/.6))+')';
   if(x.ficha.lado){const alvo={a:-1,b:1}[x.ficha.lado]||0,so=C.slice(i).find(z=>!z.ficha||z.ficha.lado!==x.ficha.lado||z.cap!==x.cap),fimLado=so?so.ini:x.ini+x.dur,prim=C.slice(0,i+1).reverse().findIndex(z=>!z.ficha||z.ficha.lado!==x.ficha.lado||z.cap!==x.cap),ini=prim<0?0:C[i-prim+1].ini,v=alvo*mola(lim((t-ini-.4)/1.1))*sai(lim((fimLado-t-.15)/.6)),g=v*11*Math.PI/180;$('#viga').setAttribute('transform','rotate('+v*11+' 185 34)');[['a',-1],['b',1]].forEach(([l,s])=>$('#p'+l).setAttribute('transform','translate('+(185+s*130*Math.cos(g))+' '+(34+s*130*Math.sin(g))+')'))}}
- if(x.quadro){[...$('#quadro').querySelectorAll('.jogo,.perg,.bt,.com')].forEach((s,j)=>{const m=mola(lim((q-atraso-j*.12)/.55));s.style.opacity=lim((q-atraso-j*.12)/.12);s.style.transform='scale('+(.7+.3*m)*(s.className==='bt'&&q>2?1+.03*Math.sin((q-2)*4+j*3.14):1)+')'})}
+ if(x.quadro&&x.quadro.tipo==='destaques'){const D=[...$('#quadro').querySelectorAll('.dest')],volta=Math.max(.7,(x.dur-D.length*.45-.6)/D.length),vez=q<D.length*.45+.3?-1:Math.floor((q-D.length*.45-.3)/volta);D.forEach((s,j)=>{const u=j?q-j*.45:1,m=mola(lim(u/.5)),on=j===vez,z=on?1+.05*Math.sin(Math.PI*lim((q-D.length*.45-.3-vez*volta)/.45)):1;s.className=on?'dest on':'dest';s.style.opacity=lim(u/.1);s.style.transform='scale('+(.6+.4*m)*z+') rotate('+(j%2?-1:1)*(1-m)*8+'deg)';s.querySelector('img').style.transform='translateY('+(-7*Math.abs(Math.sin(q*3+j)))+'px) scale('+(on?1.12:1)+')'})}
+ else if(x.quadro){[...$('#quadro').querySelectorAll('.jogo,.perg,.bt,.com')].forEach((s,j)=>{const m=mola(lim((q-atraso-j*.12)/.55));s.style.opacity=lim((q-atraso-j*.12)/.12);s.style.transform='scale('+(.7+.3*m)*(s.className==='bt'&&q>2?1+.03*Math.sin((q-2)*4+j*3.14):1)+')'})}
  if(ultC!==x.cap){$('#cap').style.display=k&&k.numero?'flex':'none';if(k&&k.numero){$('#cap i').textContent=k.numero;$('#cap u').textContent=k.titulo;$('#faixa i').textContent=k.numero;$('#faixa div').textContent=k.titulo;$('#faixa').style.display='flex';caber($('#faixa div'),96,300,1400)}ultC=x.cap}
  $('#cap').style.opacity=x.novoCap?lim((q-FAIXA)/.3):1;
  const f=x.novoCap&&q<FAIXA,en=sai(lim((q-.12)/.32)),so=Math.pow(lim((q-FAIXA+.3)/.3),2);$('#faixa').style.display=f?'flex':'none';if(f){$('#faixa').style.transform='translateX('+(-1960*(1-en)+1960*so)+'px)';const m=mola(lim((q-.35)/.6));$('#faixa i').style.transform='scale('+m+') rotate('+(-20*(1-m))+'deg)'}
@@ -194,7 +236,9 @@ async function produzir(reg, blocos, narr, pasta, cfg, opcoes = {}) {
   const k = reg.roteiro, ordem = [...new Set(k.cenas.map(x => x.noticia))], titulos = ordem.map(n => semAst(canal.tituloDoCapitulo(k.cenas.find(x => x.noticia === n))));
   const horas = blocos.map((b, i) => sinc.horarios(b.texto, narr.audios[i].destino)), base = linhaDoTempo(blocos, narr.audios.map(a => a.duracao), horas, k.cenas);
   base.forEach(x => { const cn = x.tipo === 'cena' ? k.cenas[x.cena] : null; x.quadro = cn && canal.quadro(cn, reg, cfg); x.ficha = canal.ficha(x.tipo, cn, reg, cfg); x.papel = cn && cn.papel; x.noticia = cn && cn.noticia; });
-  const linha = partirCenas(base), caps = capitulosDaLinha(linha, titulos), total = linha.reduce((a, x) => a + x.dur, 0), perguntar = opcoes.perguntar || perguntarAoGemini(cfg), rels = [];
+  // a abertura só vira painel se houver assunto de sobra para mostrar
+  if (base[0] && base[0].tipo === 'gancho' && ordem.length >= DESTAQUES) base[0].quadro = { tipo: 'destaques', cenario: 'raios' };
+  const pontes = passarPonte(base), linha = partirCenas(pontes), caps = capitulosDaLinha(linha, titulos), total = linha.reduce((a, x) => a + x.dur, 0), perguntar = opcoes.perguntar || perguntarAoGemini(cfg), rels = [];
   let receitas = opcoes.receitas;
   if (!receitas) {
     receitas = Array(linha.length).fill(null); const ls = lotes(linha); let recentes = [];
@@ -215,7 +259,7 @@ async function produzir(reg, blocos, narr, pasta, cfg, opcoes = {}) {
     }
   }
   if (opcoes.soDirigir) return { receitas, rels, linha, caps };
-  const cenas = preparar(linha, receitas), quadros = Math.ceil(total * FPS), partes = [];
+  const cenas = preparar(linha, receitas, titulos), quadros = Math.ceil(total * FPS), partes = [];
   c.log('quadros: ' + quadros + ' (' + total.toFixed(0) + ' s)');
   for (let q = 0; q < quadros; q += PEDACO) {
     const n = Math.min(PEDACO, quadros - q), dir = path.join(pasta, 'quadros'), arq = path.join(pasta, 'parte' + partes.length + '.mp4');
@@ -230,7 +274,7 @@ async function produzir(reg, blocos, narr, pasta, cfg, opcoes = {}) {
   const mp4 = video.misturarAudio(semSom, narr.audios.map(a => a.destino), pasta, path.join(pasta, reg.id + '-16x9.mp4'), trilha);
   const foto = path.join(pasta, 'capa'); await fotografar(html([cenaDaCapa(cenas)], caps, { limpo: true }), [2], foto, 'c');
   return { mp4, montagem: 'palco', voz: narr.motor, trilha: trilha && trilha.info, checagem: conferir(mp4, total), imagens: [path.join(foto, 'c00000.jpg')], creditos: [], receitas, caps,
-    segs: base.map(x => ({ tipo: x.tipo, cena: x.cena, duracao: x.dur })), palco: { cenas: linha.length, notas: rels.flatMap(r => r.notas), pedidos_ia: rels.reduce((a, r) => a + r.pedidos, 0) } };
+    segs: pontes.map(x => ({ tipo: x.tipo, cena: x.cena, duracao: x.dur })), palco: { cenas: linha.length, notas: rels.flatMap(r => r.notas), pedidos_ia: rels.reduce((a, r) => a + r.pedidos, 0) } };
 }
 // checagem técnica do vídeo deitado: tamanho da tela, som e duração
 function conferir(mp4, esperado) {
@@ -241,4 +285,4 @@ function conferir(mp4, esperado) {
   if (Math.abs(dur - esperado) > 1) problemas.push('duração ' + dur.toFixed(1) + ' s, esperado ' + esperado.toFixed(1) + ' s');
   return { problemas, duracao: dur };
 }
-module.exports = { produzir, conferir, linhaDoTempo, legendas, partirCenas, lotes, consertar, preparar, capitulosDaLinha, cenaDaCapa, html, fotografar, folha, TELA, FPS };
+module.exports = { produzir, conferir, linhaDoTempo, legendas, partirCenas, passarPonte, itensDaAbertura, contadorLegivel, lotes, consertar, preparar, capitulosDaLinha, cenaDaCapa, html, fotografar, folha, TELA, FPS };
