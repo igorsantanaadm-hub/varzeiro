@@ -214,7 +214,7 @@ modelos: true
 video_fps: 24                     # quadros por segundo do vídeo animado (24 = cinema; mais = mais minutos do GitHub)
 # Voz: "gemini" (mais natural; 1 pedido por vídeo na cota grátis) ou "kokoro" (roda no servidor).
 # Se o Gemini falhar, o vídeo sai com o Kokoro (avisa no Telegram). Rode "Amostras de voz" para ouvir as opções.
-voz_motor: gemini
+voz_motor: kokoro
 voz_gemini_modelo: gemini-3.1-flash-tts-preview
 voz_gemini: Puck                  # voz animada; outras: Charon, Kore, Aoede, Orus...
 voz_gemini_estilo: "Narre em português do Brasil como apresentador de programa esportivo de rádio: animado, bem-humorado e claro, ritmo ágil, sem gritar. Faça uma pausa curta entre as notícias."
