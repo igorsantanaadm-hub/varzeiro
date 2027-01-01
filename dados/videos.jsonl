@@ -243,3 +243,5 @@
 {"video_id":"V261231-2","data":"2026-12-31T22:02:16.158Z","status":"publicado","rede":"instagram","url":"https://www.instagram.com/reel/DhoQJW9qj3O/","agendada":true,"titulo":"Análise Tática: Brasil 82 vs Holanda 74"}
 {"video_id":"V261231-2","data":"2026-12-31T22:02:22.762Z","status":"publicado","rede":"facebook","url":"https://www.facebook.com/reel/1859727218695316/","agendada":true,"titulo":"Análise Tática: Brasil 82 vs Holanda 74"}
 {"video_id":"V261231-2","data":"2026-12-31T22:02:22.764Z","status":"publicado","rede":"youtube","url":"https://youtu.be/QRJNhKsn7Dk","via":"youtube_api","titulo":"Análise Tática: Brasil 82 vs Holanda 74"}
+{"video_id":"V270101-1","data":"2027-01-01T13:44:41.784Z","status":"aguardando_aprovacao","categoria":"giro","duracao":44.75,"gancho":"Palmeiras conquista o pentacampeonato da Copa do Brasil.","titulo":"Palmeiras campeão da Copa do Brasil e mais | VARzeiro","cenas":4,"imagens":0,"minutos_producao":2.1,"trilha":"propria-documentario.mp3"}
+{"video_id":"V270101-1","data":"2027-01-01T13:44:41.787Z","status":"aprovado","titulo":"Palmeiras campeão da Copa do Brasil e mais | VARzeiro","duracao":44.75,"edicao":"dia"}
