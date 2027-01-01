@@ -1984,6 +1984,8 @@ t('cotas: grava dados/cotas.json no fim da rodada (arquivo de teste) e não grav
     const curto = { gancho_fala: 'Abertura curta.', cenas: [{ fala: 'palavra '.repeat(100) }, { placar: {}, fala: 'palavra '.repeat(400) }] };
     assert.ok(sm.curtoDemais(curto, sm.PADRAO) > 0, 'placar não conta para a duração das notícias');
     curto.cenas[0].fala = 'palavra '.repeat(500);
+    assert.ok(sm.curtoDemais(curto, sm.PADRAO) > 0, '500 palavras dão 3 min na voz de verdade (prévia de 01/01/2027): curto');
+    curto.cenas[0].fala = 'palavra '.repeat(600);
     assert.strictEqual(sm.curtoDemais(curto, sm.PADRAO), 0);
     const c2 = sm.cortarCapitulos(rot(), ['notícia 1: x', 'notícia 2: x'], 4);
     assert.strictEqual(c2.roteiro.cenas.length, 6, 'sobrariam 3: não corta, segura o envio');
@@ -2568,6 +2570,15 @@ async function testeLongo() {
   // placar exato, escrito pelo código (a IA não toca nele); bicho no lugar de clube não entra
   const pl = prontas.find(x => x.quadro); assert.deepStrictEqual([pl.quadro.jogos[0].gm, pl.quadro.jogos[0].gv, pl.receita.elementos.length], [0, 3, 0]); assert.ok(pl.ficha.fonte.includes('ESPN'));
   for (const p of ['pig-face', 'rooster', 'eagle', 'lion']) assert.strictEqual(conf({ peca: p }).receita.elementos.length, 0, p);
+  // 01/01/2027: a frase que chama o próximo assunto vai para o capítulo dele; nenhum segundo nem palavra se perde
+  const PT = (a, b) => [{ cap: 0, ini: 0, dur: 8.2, fala: a, palavras: pal(a, 0) }, { cap: 1, ini: 8.2, dur: 4, fala: b, palavras: pal(b, 8.3) }];
+  const po = L.passarPonte(PT('O Goiás encaminhou a contratação do volante para a próxima temporada do clube. E no futebol estadual...', 'Dois clubes subiram.'));
+  assert.ok(/clube\.$/.test(po[0].fala) && /^E no futebol estadual\.\.\. Dois/.test(po[1].fala)); assert.ok(Math.abs(po[0].dur + po[1].dur - 12.2) < 0.001 && Math.abs(po[0].ini + po[0].dur - po[1].ini) < 0.001);
+  const sem = L.passarPonte(PT('O Goiás encaminhou a contratação do volante para a próxima temporada do clube. Ele tem contrato longo.', 'Dois clubes subiram.')); assert.strictEqual(sem[1].fala, 'Dois clubes subiram.');
+  // abertura: até 4 assuntos, cada um com a figura do seu capítulo, e a primeira já está na tela no instante zero
+  const la = [{ cap: -1, tela: 'x', fala: 'oi', ini: 0, dur: 5, palavras: pal('oi', 0), quadro: { tipo: 'destaques', cenario: 'raios' } }].concat([0, 1, 2, 3, 4].map(k => ({ cap: k, tela: 'T' + k, fala: 'oi', ini: 5 + k, dur: 1, palavras: pal('oi', 5 + k) })));
+  const ra = [null].concat([0, 1, 2, 3, 4].map(k => ({ cenario: 'dia', elementos: [{ id: 'a', peca: k % 2 ? 'stadium' : 'trophy', x: 40, tam: 40 }], passagem: 'faixas' }))), ab = L.preparar(la, ra, ['A', 'B', 'C', 'D', 'E'])[0];
+  assert.deepStrictEqual(ab.quadro.itens.map(x => x.titulo), ['A', 'B', 'C', 'D']); assert.ok(ab.figs.includes('trophy') && ab.figs.includes('stadium'));
   n++; console.log('✅ vídeo longo em tela cheia: capítulos, cenas, regras do canal e página');
 }
 

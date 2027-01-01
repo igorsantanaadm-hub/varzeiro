@@ -221,10 +221,12 @@ function descricaoYoutube(roteiro, capitulosTexto, fontes, temPlacar) {
 }
 
 // Duração estimada só das notícias (sem placares e fechamento) abaixo do que a IA deveria entregar? Devolve os segundos ou 0.
-const alvoNoticias = sc => Math.max(120, sc.duracao_min_seg - 60);
+// 01/01/2027: no resumo a voz fala ~2,8 palavras por segundo (medido), não as 2,5 dos vídeos curtos: por isso ele saía com 3 min 20 s.
+const RITMO = 2.8 / r.PALAVRAS_POR_SEG;
+const alvoNoticias = sc => Math.max(120, sc.duracao_min_seg - 40);
 function curtoDemais(roteiro, sc = PADRAO) {
-  const s = r.estimarDuracao({ gancho_fala: roteiro.gancho_fala, cenas: (roteiro.cenas || []).filter(cn => !cn.placar) });
-  return s < alvoNoticias(sc) ? s : 0;
+  const s = r.estimarDuracao({ gancho_fala: roteiro.gancho_fala, cenas: (roteiro.cenas || []).filter(cn => !cn.placar) }) / RITMO;
+  return s < alvoNoticias(sc) ? Math.round(s) : 0;
 }
 
 // ================================================================== IA (internet)
@@ -243,7 +245,7 @@ async function escrever(cfg, sc, noticias, extra) {
   const nmin = Math.min(nmax, Math.max(sc.noticias_min, nmax - 2));   // quase todas: o resumo é a semana inteira
   // os placares e o fechamento entram depois, pelo código: a IA conta só o tempo das notícias
   const sistema = P.SEMANA.replace('{NMIN}', nmin).replace('{NMAX}', nmax)
-    .replace('{MIN}', alvoNoticias(sc)).replace('{MAX}', Math.max(180, sc.duracao_max_seg - 75));
+    .replace('{MIN}', Math.round(alvoNoticias(sc) * RITMO)).replace('{MAX}', Math.round(Math.max(180, sc.duracao_max_seg - 75) * RITMO));
   const pedido = 'SEMANA: ' + rotuloSemana(new Date(), sc.dias) + '\n\n' + blocoParaIA(noticias) + (extra ? '\n\n' + extra : '');
   return s.gemini(cfg, sistema, pedido, schema, 0.6, 'Resumo da semana');
 }
@@ -294,8 +296,7 @@ async function principal() {
     c.log('2/5 roteiro');
     let roteiro = arrumarSemana(await escrever(cfg, sc, noticias), noticias, sc);
     // curto demais (1º teste, 16/12: 3 min com 6 de 11 notícias): pede de novo, com mais notícias e todos os fatos confirmados
-    const curto = curtoDemais(roteiro, sc);
-    if (curto) {
+    for (let vez = 1, curto = curtoDemais(roteiro, sc); curto && vez <= 2; vez++, curto = curtoDemais(roteiro, sc)) {
       c.log('roteiro curto (~' + curto + ' s de notícias); pedindo de novo');
       roteiro = arrumarSemana(await escrever(cfg, sc, noticias, 'ROTEIRO ANTERIOR (JSON):\n' + JSON.stringify(roteiro) +
         '\n\nFICOU CURTO: ~' + curto + ' s de notícias. Use MAIS notícias da lista (pelo menos ' + Math.min(noticias.length, sc.noticias_max) +
