@@ -7,6 +7,7 @@ const fs = require('fs');
 const path = require('path');
 const c = require('./comum');
 const r = require('./regras');
+const dt = require('./datas');   // notícia velha não entra (01/01/2027)
 const s = require('./servicos');
 const P = require('./prompts');
 const ag = require('./agenda');
@@ -115,6 +116,7 @@ async function coletar(cfg, usados, agora = Date.now(), sugeridas = []) {
     if (vistos.has(chave)) continue;
     vistos.add(chave);
     if (n.data < (sugeridas.includes(n) ? limiteAlta : limite)) { foraDoTempo++; continue; }
+    if (dt.velha(n, cfg.materia_maximo_dias || 15, agora)) { foraDoTempo++; continue; }   // data escrita no título ou no endereço (01/01/2027)
     if (r.naoENoticia(n.titulo) || r.ehLance(n.titulo)) { naoNoticia++; continue; }   // lance/golaço: sem imagem do lance, não serve (10/12/2026)
     if (r.ehSondagem(n.titulo)) { naoNoticia++; continue; }   // sondagem não é notícia (27/12/2026, pedido do Igor)
     if (kUsados.some(u => r.mesmoAssunto(r.chaves(n.titulo), u))) { repetidas++; continue; }
@@ -177,6 +179,8 @@ function ordemDeChecagem(escolhidas, limite) {
 
 // ------------------------------------------------------------------ 3. pesquisa e checagem de cada notícia
 async function pesquisarNoticia(cfg, x) {
+  // 01/01/2027 (robo/datas.js): matéria antiga que o buscador entrega com data de hoje não entra
+  const novas = l => cfg.atemporal ? l : dt.semVelhas(l, cfg.materia_maximo_dias || 15);
   let lista = r.relevantes(await s.pesquisar(x.assunto || x.titulo, cfg), x.titulo + ' ' + x.assunto);
   if (new Set(lista.map(f => r.grupoSite(f.dominio))).size < 2) {
     c.log('  busca fraca (' + lista.length + ' relevantes), tentando com a manchete');
@@ -185,12 +189,13 @@ async function pesquisarNoticia(cfg, x) {
   }
   // menos de 2 veículos reconhecidos? manchetes do mesmo fato no Google News (grátis): 1 por grupo de veículo,
   // reconhecidos primeiro, sem repetir grupo que já está na lista. Elas vêm DEPOIS das matérias com texto.
+  lista = novas(lista);
   const reconhecidos = l => new Set(l.filter(f => r.ehReconhecido(f.dominio, cfg.veiculos_extras)).map(f => r.grupoSite(f.dominio))).size;
   lista = lista.slice(0, 5);
   if (reconhecidos(lista) < 2) {
     const brutos = await s.buscarManchetes(x.titulo);
     const grupos = new Set(lista.map(f => r.grupoSite(f.dominio)));
-    const extra = r.relevantes(brutos, x.titulo + ' ' + x.assunto)
+    const extra = r.relevantes(novas(brutos), x.titulo + ' ' + x.assunto)
       .sort((a, b) => r.ehReconhecido(b.dominio, cfg.veiculos_extras) - r.ehReconhecido(a.dominio, cfg.veiculos_extras))
       .filter(f => { const g = r.grupoSite(f.dominio); if (grupos.has(g)) return false; grupos.add(g); return true; }).slice(0, 4);
     c.log('  Google News: ' + brutos.length + ' manchete(s), ' + extra.length + ' de outros veículos (' + extra.map(f => r.nomeVeiculo(f.dominio)).join(', ') + ')');
@@ -201,6 +206,7 @@ async function pesquisarNoticia(cfg, x) {
 }
 
 async function checar(cfg, x, fontes) {
+  const pautas = cfg.atemporal ? [] : lerPautas(), ja = dt.jaNoCanal(pautas, (x.assunto || '') + ' ' + x.titulo, dt.parecido(r));
   const texto = fontes.map(f => '[' + f.n + '] ' + (r.ehOficial(f.dominio) ? 'OFICIAL ' : '') + (f.manchete ? 'SÓ MANCHETE ' : '') + f.dominio +
     (f.data ? ' (' + f.data + ')' : '') + ' — ' + f.titulo + (f.manchete ? '' : '\n' + (f.completo || f.trecho))).join('\n\n');
   const schema = { type: 'OBJECT', properties: {
@@ -210,9 +216,16 @@ async function checar(cfg, x, fontes) {
     fato_central: { type: 'STRING' }, ressalvas: { type: 'STRING' }, lados: { type: 'STRING' }, data_do_fato: { type: 'STRING' },
     veredito: { type: 'STRING', enum: ['PASSA', 'NÃO PUBLICAR'] }, motivo: { type: 'STRING' },
   }, required: ['afirmacoes', 'fato_central', 'ressalvas', 'lados', 'data_do_fato', 'veredito', 'motivo'] };
-  const pedido = 'HOJE: ' + c.dataBR() + '\nMANCHETE: ' + x.titulo + ' (' + x.veiculo + ')\nAssunto: ' + x.assunto + '\n\nMATÉRIAS ENCONTRADAS:\n' + texto;
-  return r.aplicarRegras(await s.gemini(cfg, cfg.atemporal ? P.CHECAGEM_ATEMPORAL : P.CHECAGEM, pedido, schema, 0.1, 'Checagem'), fontes, cfg.veiculos_extras || [],
+  const pedido = 'HOJE: ' + c.dataBR() + '\nMANCHETE: ' + x.titulo + ' (' + x.veiculo + ')\nAssunto: ' + x.assunto + '\n\nMATÉRIAS ENCONTRADAS:\n' + texto + (cfg.atemporal ? '' : dt.pedidoDatas(ja));
+  const k = r.aplicarRegras(await s.gemini(cfg, cfg.atemporal ? P.CHECAGEM_ATEMPORAL : P.CHECAGEM, pedido, schema, 0.1, 'Checagem'), fontes, cfg.veiculos_extras || [],
     cfg.veiculos_reconhecidos_minimo != null ? cfg.veiculos_reconhecidos_minimo : 1, cfg.fontes_unicas_confiaveis || []);
+  // fato velho ou já contado não passa, mesmo que a IA aprove (01/01/2027: o penta do Palmeiras, de 06/12, saiu no giro de 01/01)
+  if (!cfg.atemporal && k.veredito === 'PASSA') {
+    const repetido = cfg.fato_repetido === 0 ? null : dt.jaContado(k.fato_central, dt.jaNoCanal(pautas, '', null, { maximo: 400, antesDe: Date.now() - 2 * 86400000 }), r.chaves, cfg.fato_repetido || 0.8);
+    const motivo = dt.fatoVelho(k.data_do_fato, cfg.fato_maximo_dias || 10) ? 'fato velho (' + k.data_do_fato + ')' : repetido ? 'o canal já contou este fato em ' + repetido.pauta : '';
+    if (motivo) { k.veredito = 'NÃO PUBLICAR'; k.motivo = motivo + '. ' + (k.motivo || ''); }
+  }
+  return k;
 }
 
 // ------------------------------------------------------------------ 4. roteiro do giro

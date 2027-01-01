@@ -82,6 +82,12 @@ function noticiasDaSemana(giros) {
   return ficam.reverse().map((it, i) => Object.assign(JSON.parse(JSON.stringify(it.n)), {
     n: i + 1, _cena: JSON.parse(JSON.stringify(it.cena)), _pauta: it.pauta, _dia: it.dia }));
 }
+// Fato velho que escapou num giro não volta no resumo (01/01/2027, robo/datas.js). Renumera o que fica.
+function semVelhas(noticias, pautas) {
+  const dt = require('./datas');
+  return (noticias || []).filter(n => { const m = dt.velhaNoResumo(n, pautas, r); if (m) c.log('resumo: fora "' + String(n.manchete).slice(0, 60) + '" (' + m + ')'); return !m; })
+    .map((n, i) => Object.assign(n, { n: i + 1 }));
+}
 
 // Placares da semana (das edições de placar e fechamento: dados da ESPN), sem repetir jogo, só os encerrados.
 // De cada competição ficam os "porLiga" jogos mais recentes; a ordem das competições é a do config (placar.ligas).
@@ -276,7 +282,7 @@ async function principal() {
 
     // 1. o material da semana (só o que já foi ao ar)
     const pautas = lerPautas();
-    const noticias = noticiasDaSemana(girosDaSemana(pautas, agora, sc.dias));
+    const noticias = semVelhas(noticiasDaSemana(girosDaSemana(pautas, agora, sc.dias)), pautas);
     c.log('1/5 semana ' + rotuloSemana(agora, sc.dias) + ': ' + noticias.length + ' notícias que foram ao ar');
     if (noticias.length < sc.noticias_min) {
       await c.telegram('📺 Resumo da semana: só ' + noticias.length + ' notícia(s) foram ao ar nos giros dos últimos ' + sc.dias +
@@ -421,7 +427,7 @@ async function principal() {
   }
 }
 
-module.exports = { PADRAO, cfgSemana, idSemana, rotuloSemana, girosDaSemana, noticiasDaSemana, jogosDaSemana, blocoParaIA, arrumarSemana,
+module.exports = { PADRAO, cfgSemana, idSemana, rotuloSemana, girosDaSemana, noticiasDaSemana, semVelhas, jogosDaSemana, blocoParaIA, arrumarSemana,
   capituloPlacares, separarAlertas, cortarCapitulos, semPromessaVazia, curtoDemais, descricaoYoutube, falaFim, escrever, conferir, principal };
 
 if (require.main === module) principal();
