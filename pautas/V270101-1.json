@@ -1,0 +1,929 @@
+{
+  "id": "V270101-1",
+  "criada_em": "2027-01-01T13:37:15.781Z",
+  "status": "aprovada",
+  "categoria": "giro",
+  "edicao": {
+    "nome": "dia",
+    "tipo": "giro",
+    "texto": "12:30",
+    "publicar_em": "2027-01-01T15:30:00.000Z"
+  },
+  "vence_em": "2027-01-01T23:37:15.781Z",
+  "tema": "Palmeiras conquista o penta e altera vagas na Copa do Brasil · Endrick fratura o pé e será operado no Real Madrid · Seleção brasileira confirma amistosos contra seleções europeias em março · Corinthians inicia 2027 com transfer ban e grave crise",
+  "noticias": [
+    {
+      "manchete": "Palmeiras conquista o penta e Mato Grosso do Sul amplia espaço na Copa do Brasil",
+      "veiculo": "Capital News",
+      "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNbnBvRkcwV3BPVkFpTlVTNWgtdGxQWTJxTndQbDJteGxiZWR5SVNhaF9ndFloVF9zcHNEVXQyQlN6NlBTQXNqcl9odm41VEtWc2tHZS1oSUJrdTV2LVhYcEtmck9KTzZ5dnhrQjAzeU5SaC1jX2h6TUtZYzhCVDA3NW9QVXBKUW5SYUdEOW45MDhRa2NfTmh2b3ZvQl9HTDZfZjF2NjRTRjVCRE5HTVVfc2dqRlJ1UllxcnB5YVNJOFhsaVVTVUlzYjAyUHZJSGphb2Jv?oc=5",
+      "assunto": "Palmeiras conquista o penta e altera vagas na Copa do Brasil",
+      "editoria": "copas",
+      "nota": 9,
+      "violencia": false,
+      "checagem": {
+        "afirmacoes": [
+          {
+            "texto": "O Palmeiras conquistou o título da Copa do Brasil ao vencer o Grêmio por 2 a 1 na final do torneio.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              5
+            ],
+            "independentes": 2,
+            "oficial": false,
+            "veiculos": [
+              "otempo.com.br",
+              "tvsimbrasil.com.br"
+            ],
+            "reconhecidos": 1
+          },
+          {
+            "texto": "O Palmeiras alcançou seu quinto título na história da Copa do Brasil.",
+            "status": "FONTE ÚNICA",
+            "fontes": [
+              1
+            ],
+            "independentes": 1,
+            "oficial": false,
+            "veiculos": [
+              "otempo.com.br"
+            ],
+            "reconhecidos": 1
+          }
+        ],
+        "fato_central": "O Palmeiras conquistou o pentacampeonato da Copa do Brasil ao vencer o Grêmio por 2 a 1.",
+        "ressalvas": "",
+        "lados": "",
+        "data_do_fato": "30/12/2026",
+        "veredito": "PASSA",
+        "motivo": "O fato central sobre a conquista da Copa do Brasil pelo Palmeiras está confirmado pelas matérias recentes de retrospectativa e cobertura esportiva.",
+        "ajustes": [
+          "rebaixei \"O Palmeiras alcançou seu quinto título na história…\" (só 1 veículo independente, sem fonte oficial)"
+        ]
+      },
+      "fontes": [
+        {
+          "n": 1,
+          "titulo": "Campeões de 2026: veja lista dos principais títulos do futebol",
+          "url": "https://www.otempo.com.br/sports/futebol-nacional/2026/12/29/copa-libertadores-brasileirao-confira-todos-campeoes-dos-principais-torneios-de-futebol-de-2026",
+          "dominio": "otempo.com.br",
+          "data": "Wed, 30 Dec 2026 10:58:30 GMT",
+          "trecho": "Já em nível nacional, Flamengo (campeão brasileiro) e Palmeiras (da Copa do Brasil) voltaram a dominar o cenário, mas, em outras divisões, também houve algumas boas 'surpresas'. Confira abaixo: [...] COPA DO MUNDO Seguir no Google TORNEIOS CONTINENTAIS Libertadores - Palmeiras (BRA) O Palmeiras conquistou o tetra da Libertadores em uma campanha que teve momentos 'dramáticos', mas foi coroada com a vitória de 1 a 0 sobre o Estudiantes, gol de Ramón Sosa, na final disputada no Centenário, em Montevidéu. Com a taça, o Verdão igualou o Flamengo entre os clubes brasileiros mais vencedores do torneio e o técnico Abel Ferreira alcançou seu terceiro título da Libertadores no comando da equipe. [...] COPAS NACIONAIS/REGIONAIS Copa do Brasil - Palmeiras (SP) O Palmeiras conquistou o penta da Copa do Brasil ao vencer o Grêmio por 2 a 1 na primeira final única da história do torneio, no Mané Garrinc",
+          "completo": "Tendo como ponto alto a disputa da Copa do Mundo, realizada de forma conjunta por Canadá, Estados Unidos e México, a temporada 2026 foi marcada por conquistas de peso de algumas das principais forças do futebol mundial. Na América do Sul, o Palmeiras foi o destaque ao conquistar a Libertadores, mas os clubes argentinos também tiveram motivos para celebrar, com os títulos do Boca Juniors (Sul-Americana) e do Lanús (Recopa). Já em nível nacional, Flamengo (campeão brasileiro) e Palmeiras (da Copa do Brasil) voltaram a dominar o cenário, mas, em outras divisões, também houve algumas boas 'surpresas'. Confira abaixo: COPA DO MUNDO Mundial 2026 (Canadá, EUA e México) - Espanha A Espanha conquistou seu bicampeonato com direito a campanha histórica sob comando do técnico Luís de la Fuente: sete vitórias e um empate, com 14 gols marcados e apenas 1 sofrido (diante da Bélgica, nas quartas), menor marca já registrada por um campeão mundial. Na final, bateu a Argentina por 1 a 0, com um gol de Ferran Torres na prorrogação. Seguir no Google TORNEIOS CONTINENTAIS Libertadores - Palmeiras (BRA) O Palmeiras conquistou o tetra da Libertadores em uma campanha que teve momentos 'dramáticos', mas foi coroada com a vitória de 1 a 0 sobre o Estudiantes, gol de Ramón Sosa, na final disputada no Centenário, em Montevidéu. Com a taça, o Verdão igualou o Flamengo entre os clubes brasileiros mais vencedores do torneio e o técnico Abel Ferreira alcançou seu terceiro título da Libertadores no comando da equipe. Sul-Americana - Boca Juniors (ARG) O Boca Juniors conquistou o tricampeonato da Copa Sul-Americana em 2026 ao vencer o Atlético por 2 a 0, na final única em Barranquilla, na Colômbia, após começar a campanha vindo da Libertadores e avançar nos playoffs. Em sua caminhada, também foi algoz de São Paulo e Vasco antes de encarar o Galo na decisão. Recopa Sul-Americana - Lanús (ARG) O Lanús conquistou o inédito título ao bater o Flamengo na decisão. Sob comando do técnico Mauricio Pellegrino, o time venceu por 1 a 0 na Argentina, foi batido por 2x1 no Maracanã, no tempo regulamentar, mas fez dois gols na prorrogação para levantar a taça. TORNEIOS NACIONAIS Série A - Flamengo (RJ) Dono de campanha impressionante, o Flamengo, sob comando do técnico Leonardo Jardim, conquistou seu nono título brasileiro (o 5º na era dos pontos corridos): foram 24 vitórias, oito empates e apenas quatro derrotas. O time ainda teve o melhor ataque (74 gols), maior número de vitórias, menos derrotas, 2ª melhor defesa (31 gols) e ainda teve em Pedro um dos artilheiros da competição, com 21 gols, ao lado de Viveros, do Athletico-PR. Série B - Novorizontino (SP) O Novorizontino garantiu seu primeiro acesso à elite ao conquistar o título da Série B com 73 pontos (21 vitórias, 10 empates e 7 derrotas), tendo o melhor ataque do torneio (67 gols). Sob comando de Enderson Moreira, o time virou a chave após um começo lento e carimbou a taça. Foi o 4º título de Série B do treinador (havia alcançado o feito por Goiás em 2012, América em 2017 e Botafogo em 2021). Série C - Maringá (PR) O Maringá conquistou o título inédito do Brasileirão Série C, vencendo a Ferroviária por 2 a 1 na final (após 1 a 1 na ida) e garantindo o primeiro troféu nacional de seus 16 anos de história. Série D - Uberlândia (MG) O Uberlândia foi campeão da Série D, garantindo o acesso à Série C (que não disputava desde 2003) e encerrando jejum de 42 anos sem títulos nacionais desde a Série B de 1984. Sob o comando do técnico Danilo, o Verdão somou 12 vitórias, sete empates e três derrotas (65,1% de aproveitamento). Na final contra o ASA, venceu por 2x0 fora e empatou por 1 a 1 no Parque do Sabiá com quase 37 mil torcedores. COPAS NACIONAIS/REGIONAIS Copa do Brasil - Palmeiras (SP) O Palmeiras conquistou o penta da Copa do Brasil ao vencer o Grêmio por 2 a 1 na primeira final única da história do torneio, no Mané Garrincha, em Brasília. Em sua caminhada, eliminou Jacuipense, Fortaleza, Santos e Vasco, este último na disputa de pênaltis. Com a taça, o time comandado por Abel Ferreira igualou Grêmio e Flamengo em conquistas, ficando agora atrás apenas do Cruzeiro (seis títulos). Copa do Nordeste - Vitória (BA) O Vitória conquistou o título da Copa do Nordeste de forma invicta no mata-mata, vencendo o Fortaleza por 2 a 1 na ida e na volta da final (4 a 2 no agregado) para levantar seu quinto troféu regional após 16 anos. Sob comando do técnico Jair Ventura, o Leão encerrou a participação com 83,3% de aproveitamento — a melhor marca do clube na história da competição: em dez jogos, foram oito vitórias, um empate e uma derrota. Copa Sul-Sudeste - Avaí (SC) O Avaí foi o campeão da primeira edição da Copa Sul-Sudeste vencendo a Chapecoense nos pênaltis por 5 a 4 após cada equipe vencer por 3 a 0 como mandante. Sob o comando de Cauan de Almeida, o Leão da Ilha somou seis vitórias, dois empates e três derrotas, marcando 18 gols e sofrendo 13. Copa Centro-Oeste - Anápolis (GO) O Anápolis conquistou o título",
+          "manchete": false
+        },
+        {
+          "n": 2,
+          "titulo": "Palmeiras cai diante do Atltico-PR e no disputar Libertadores no ano do centenrio - 29/08/2013 - Esporte - Folha de S.Paulo",
+          "url": "https://www1.folha.uol.com.br/esporte/2013/08/1333682-palmeiras-cai-diante-atletico-pr-e-nao-disputara-libertadores-no-ano-do-centenario.shtml",
+          "dominio": "folha.uol.com.br",
+          "data": "Wed, 30 Dec 2026 07:09:00 GMT",
+          "trecho": "Palmeiras cai diante do Atltico-PR e no disputar Libertadores no ano do centenrio O Palmeiras, atual campeo da Copa do Brasil, se despediu da competio nesta quarta-feira com uma derrota para o Atltico-PR por 3 a 0. Com a eliminao, o clube ficar fora da Libertadores de 2014, ano de seu centenrio A equipe alviverde no disputa nesta a temporada a Srie A e nem a Sul-Americana, dois torneios que distribuem vagas para a Libertadores. [...] A vitria dos paranaenses foi uma espcie de revanche. Em 2012, os dois times se enfrentaram nas quartas de final da Copa do Brasil e quem avanou foi o Palmeiras, que acabou levantando o trofu de campeo. O Atltico-PR vai s quartas de final do torneio e enfrentar o vencedor do duelo entre Internacional e Salgueiro, que ser nesta quinta. A equipe do tcnico Dunga venceu a partida de ida por 3 a 0. [...] Aos 22 min, Pedro Botelho achou um buraco na zaga palmeirens",
+          "completo": "Palmeiras cai diante do Atltico-PR e no disputar Libertadores no ano do centenrio O Palmeiras, atual campeo da Copa do Brasil, se despediu da competio nesta quarta-feira com uma derrota para o Atltico-PR por 3 a 0. Com a eliminao, o clube ficar fora da Libertadores de 2014, ano de seu centenrio A equipe alviverde no disputa nesta a temporada a Srie A e nem a Sul-Americana, dois torneios que distribuem vagas para a Libertadores. - Presidente do Palmeiras se diz envergonhado e no garante permanncia de Kleina - Wesley espera que eliminao sirva de lio para o Palmeiras na Srie B Sem Valdivia --que se recupera de uma leso na coxa direita--, o Palmeiras jogava por um empate na Vila Capanema, em Curitiba, j que venceu o jogo de ida por 1 a 0 no Pacaembu. Porm, o time da casa, que tem como caracterstica a velocidade, foi melhor e fez o resultado com dois gols de Ederson e um de Paulo Baier. Nos minutos finais do jogo, o tcnico palmeirense, Gilson Kleina, foi expulso pelo rbitro Ricardo Marques Ribeiro por reclamao. A vitria dos paranaenses foi uma espcie de revanche. Em 2012, os dois times se enfrentaram nas quartas de final da Copa do Brasil e quem avanou foi o Palmeiras, que acabou levantando o trofu de campeo. O Atltico-PR vai s quartas de final do torneio e enfrentar o vencedor do duelo entre Internacional e Salgueiro, que ser nesta quinta. A equipe do tcnico Dunga venceu a partida de ida por 3 a 0. Os jogos da prxima fase do torneio mata-mata nacional ocorrero apenas nos dias 23 e 30 de outubro. O JOGO Sem muita criatividade, o primeiro tempo no teve grandes emoes. As equipes produziram pouco e encontraram dificuldades para ultrapassar as defesas adversrias. Apesar de encontrar mais espaos para atacar, o Palmeiras quase no ameaou o gol de Weverton. Por outro lado, a defesa estava bem postada e impedia que o time paranaense encontrasse espaos. Aos 22 min, Pedro Botelho achou um buraco na zaga palmeirense. Ele lanou para Dellatorre dentro da rea e o atacante chutou para fora. Depois de muito tentar, o Atltico-PR, com mais posse de bola, fez o primeiro gol aos 34 min. Aps levantamento para a rea, Ederson, de costas para a meta de Fernando Prass, mandou para a rede. Na segunda etapa, o time da casa voltou com a mesma fora. Paulo Baier fez duas boas jogadas e mandava bolas perigosas para a rea palmeirense. Aos 18 min, Wesley lanou para Leandro e o impedimento foi marcado. O atacante sairia de frente para o goleiro Weverton. O tcnico Gilson Kleina reclamou muito. Pressionando, o Atltico-PR chegou ao segundo gol. Aos 21 min, Ederson puxou para a entrada da rea e chutou. Fernando Prass deu rebote e Paulo Baier apareceu livre para concluir o lance. Depois de aumentar a vantagem, a equipe paranaense dominou a partida. O tcnico palmeirense deixou o time mais ofensivo com as entradas de Ronny, Caio e Fernandinho nos lugares de Charles, Juninho e Mrcio Arajo. Mesmo assim, foi o Atltico-PR que marcou mais um. Aos 32 min, Marcelo partiu em contra-ataque pela direita e cruzou rasteiro para Ederson fazer o terceiro gol, seu segundo na partida. O Palmeiras teve uma oportunidade na bola parada com Mendieta aos 42 min e com Leandro aos 44 min e 46 min, mas nada de gols. Com o resultado na mo, o Atltico-PR apenas administrou os minutos finais de jogo. Livraria da Folha De Volta Para o Futuro - 30 Aniversrio Trilogia (DVD) Box 100 Shows Para Assistir Antes de Morrer (DVD) Confira os principais eventos esportivos de 2018 Veja quais são os países que disputarão a Copa de 2018 e números de todos os Mundiais Especial conta as histórias por trás de camisas que marcaram as Copas do Mundo Folha vai aos estádios da Série A e verifica onipresença de xingamentos; confira especial Envie sua notcia Siga a folha Festival Blu-ray + Livraria Livraria da Folha O Poder da Autorresponsabilidade Just Dance 2014 (Wii) Giallo - Vol. 4 (DVD) Capito Amrica: Guerra Civil (Blu-Ray) FEAR 3 (PC)",
+          "manchete": false
+        },
+        {
+          "n": 3,
+          "titulo": "Palmeiras tem elenco 'desfalcado' na Copinha após temporada de títulos",
+          "url": "https://www.lance.com.br/palmeiras/palmeiras-tem-elenco-desfalcado-na-copinha-apos-temporada-de-titulos-no-profissional.html",
+          "dominio": "lance.com.br",
+          "data": "Wed, 30 Dec 2026 08:00:00 GMT",
+          "trecho": "Palmeiras tem elenco desfalcado na Copinha após temporada de títulos no profissional Arthur encerra temporada em alta no Palmeiras e entra no radar europeu Lateral se consolidou na equipe liderada por Abel Ferreira e foi titular na conquista da Copa do Brasil Arthur Palmeiras sorrindo com medalha dourada; camisa com Palmeiras; painel com Libertadores e final de Montevideo 2026. Palmeiras renova com goleira Natascha, craque do Paulistão Laís Estevam também teve vínculo renovado; Verdão trabalha para manter outras peças do elenco em 2027 [...] Jogadoras do Palmeiras comemoram juntas ao lado do mascote no Paulistão Feminino. Flamengo x Palmeiras: preços e como comprar ingressos para a Supercopa Os preços variam de R$ 279, para o setor Superior Leste, com meia-entrada, a R$ 918, para o setor Inferior Leste, com ingresso inteiro Mané Garrincha recebeu Grêmio x Palmeiras na final da Copa do Br",
+          "completo": "Palmeiras tem elenco desfalcado na Copinha após temporada de títulos no profissional Clube tem até o dia 2 de janeiro para enviar a lista final com 30 nomes para a principal competição de base do país Favorite o Lance! no Google O Palmeiras terá desfalques importantes entre suas principais promessas na disputa da Copa São Paulo de Futebol Júnior (Copinha). Parte dos jogadores mais promissores das categorias de base será integrada ao elenco profissional para as primeiras rodadas do Campeonato Paulista, enquanto os principais atletas do grupo ainda estarão em processo de retomada das atividades após o período de férias. Devido ao curto período de preparação para a estreia no estadual, a comissão técnica irá utilizar um time alternativo nas primeiras rodadas, mesclandos nomes com menos minutagem no profissional com jogadores formados na base,. A decisão de não priorizar o Campeonato Paulista, anunciada publicamente pelo técnico Abel Ferreira após a eliminação na Copa Intercontinental diante do Mamelodi Sundowns, também terá reflexos na montagem do elenco para a Copinha. Com isso, diversos jogadores que poderiam disputar o torneio de base serão integrados, ao menos inicialmente, à rotina de treinamentos da equipe profissional. O técnico do sub-20, Allan Barcellos, considera a transição dos jovens para o elenco profissional um movimento natural, resultado de um processo adotado pelo clube há anos. O modelo tem proporcionado conquistas esportivas e retorno financeiro ao Palmeiras por meio da negociação de atletas formados nas categorias de base. \\- A gente não encara como uma perda, é sempre um ganho, uma alta, termos promoções de atletas do Sub-20 para o Profissional. A nossa clareza na missão é formar esses atletas para o departamento profissional e ajudar no rendimento esportivo. Quando a gente vê essas notícias e essa integração toda, a gente fica satisfeito. Cabe a nós, não só do Sub-20, mas também de todos do processo das categorias de base, preparar todos os atletas para que eles possam suprir as necessidades da equipe profissional, como o Palmeiras vem fazendo há muito tempo - explicou o treinador do sub-20. Edu Conceição será baixa na lista final Eduardo Conceição será desfalque do Palmeiras na disputa da Copa São Paulo de Futebol Júnior. O meia-atacante sofreu uma lesão no menisco nos últimos dias e precisou passar por uma artroscopia. O jogador estava entre os nomes cotados para integrar a lista de 30 atletas inscritos pelo clube, que deverá ser encaminhada à Federação Paulista de Futebol (FPF) até 2 de janeiro. Palmeiras na Copinha A Arena Crefisa Barueri será o palco da estreia do Palmeiras na Copa São Paulo de Futebol Júnior. O primeiro compromisso alviverde está marcado para 5 de janeiro, às 21h (de Brasília), diante do Pinheiro-MA. Em busca do terceiro título da competição, a equipe está no Grupo 25, ao lado de Cascavel-PR e Santa Cruz-PE. Mais LANCE! Irmão de goleiro do Santos, jovem da base do Palmeiras sobrevive a acidente de lancha em Búzios Isaac Soares, de 17 anos, estava com Diógenes e outros familiares nas embarcações atingidas por fortes ondas; buscas pelo jogador santista continuam Isaac, goleiro do Palmeiras, posa com uniforme vermelho e luvas. Ex-Palmeiras é afastado na Itália, e empresário critica clube: 'Mais respeito' Zagueiro está fora dos planos e deve ser negociado nesta janela de transferências Mina e Borja em campo pelo Palmeiras Palmeiras aguarda propostas por Luighi após retorno de empréstimo Atacante defendeu o New York City por empréstimo no segundo semestre da última temporada; clube norte-americano optou por não exercer a cláusula de compra Luighi Foto: Reprodução/ Instagram Flaco vive 'ano mágico' pelo Palmeiras e ganha destaque no mercado após Copa e Libertadores Atacante argentino fecha ano com 38 contribuições em gols com a camisa alviverde e quatro taças Flaco Lopez jogador do Palmeiras comemora seu gol - (Foto: Marco Miatelo/AGIF/Folhapress) Palmeiras terá desfalque de joia na Copinha e aguarda virada para definir lista Eduardo Conceição foi submetido a artroscopia no joelho e não estará entre os 30 selecionados pelo técnico Allan Barcellos Eduardo Conceição comemora gol que ajudou a garantir a vitória do Brasil Sub-17 na estreia da Copa do Mundo Arthur encerra temporada em alta no Palmeiras e entra no radar europeu Lateral se consolidou na equipe liderada por Abel Ferreira e foi titular na conquista da Copa do Brasil Arthur Palmeiras sorrindo com medalha dourada; camisa com Palmeiras; painel com Libertadores e final de Montevideo 2026. Palmeiras renova com goleira Natascha, craque do Paulistão Laís Estevam também teve vínculo renovado; Verdão trabalha para manter outras peças do elenco em 2027 Jogadoras do Palmeiras comemoram juntas ao lado do mascote no Paulistão Feminino. Flamengo x Palmeiras: preços e como comprar ingressos para a Supercopa Os preços variam de R$ 279, para o setor Superior Leste, com meia-entrada, a R$ 918, para o setor Inferior Leste, com ingre",
+          "manchete": false
+        },
+        {
+          "n": 4,
+          "titulo": "De olho na Copa do Brasil, Palmeiras treina com reservas - 20/11/2015 - Esporte - Folha de S.Paulo",
+          "url": "https://www1.folha.uol.com.br/esporte/2015/11/1709187-de-olho-na-copa-do-brasil-palmeiras-treina-com-reservas.shtml",
+          "dominio": "folha.uol.com.br",
+          "data": "Wed, 30 Dec 2026 14:21:00 GMT",
+          "trecho": "De olho na Copa do Brasil, Palmeiras treina com reservas O Palmeiras ter apenas dois de seus titulares no jogo deste sbado (21), contra o Cruzeiro, s 19h30, no Allianz Parque. No treino desta sexta, Marcelo Oliveira esboou a equipe que entrar no confronto. Entre os que devem comear jogando na final da Copa do Brasil, apenas o goleiro Fernando Prass e Arouca esto escalados. [...] O volante palmeirense comear uma partida pela primeira vez desde que sofreu uma leso na parte posterior do joelho direito, no incio de outubro. Ele voltou a atuar na quarta, contra o Atltico-PR, quando entrou na segunda etapa. Desta vez, ele atuar com Thiago Santos no meio. Todos os que comearam a partida contra o time paranaense fizeram atividades regenerativas e no sero titulares contra o Cruzeiro. [...] Marcelo Oliveira conversou com o time que entra em campo no fim de semana e depois comandou um treino ttico.",
+          "completo": "",
+          "manchete": false
+        },
+        {
+          "n": 5,
+          "titulo": "Ingressos da Supercopa esgotam rápido e torcedor reclama do preço | TV Sim Brasil",
+          "url": "https://tvsimbrasil.com.br/df/brasilia/esportes/noticia/2026/12/30/ingressos-supercopa-esgotam-rapido-torcedor-reclama-preco",
+          "dominio": "tvsimbrasil.com.br",
+          "data": "Wed, 30 Dec 2026 04:39:49 GMT",
+          "trecho": "Por que o preço disparou nesta edição A decisão coloca frente a frente o Flamengo, campeão brasileiro pela 10ª vez, e o Palmeiras, que venceu o Grêmio por 2 a 1 na decisão da Copa do Brasil, disputada no próprio Mané Garrincha e acompanhada por mais de 67 mil torcedores. Será o terceiro confronto entre os dois clubes numa final de Supercopa em Brasília. O Flamengo venceu em 2021, nos pênaltis por 6 a 5. Já o Palmeiras levou a edição de 2023, por 4 a 3.",
+          "completo": "",
+          "manchete": false
+        }
+      ],
+      "n": 1
+    },
+    {
+      "manchete": "Futebol: Endrick fratura pé e será operado no Real Madrid",
+      "veiculo": "Portal Terra da Luz",
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNbUhBWkJvUzdDb2dUSXpGQTRLY0plWnFnVjhvT1ZfVHZuSGJwMkFmU21rRHpwZTJFNzZLUzFFZkNfRXBLRzMzQ2NxRExHWEZLTHk1a3BtWUNOeVJrZ21aMWxWdVNwVzVRUWMyam1YOXhTT1M0MTdCd2dPNGVTbG1NYklkU3Vqc2twd09MOTJYTDJOVzhZeXYySFJQc1pfdVNnSm54MHFUdTNQanZFanFrSg?oc=5",
+      "assunto": "Endrick fratura o pé e será operado no Real Madrid",
+      "editoria": "futebol internacional",
+      "nota": 8,
+      "violencia": false,
+      "checagem": {
+        "afirmacoes": [
+          {
+            "texto": "O jogador Endrick sofreu uma fratura no pé e passará por cirurgia.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2,
+              3,
+              4
+            ],
+            "independentes": 4,
+            "oficial": false,
+            "veiculos": [
+              "jovempan.com.br",
+              "portalterradaluz.com.br",
+              "esbrasil.com.br",
+              "folhape.com.br"
+            ],
+            "reconhecidos": 1
+          },
+          {
+            "texto": "A cirurgia e a lesão foram anunciadas pelo Real Madrid.",
+            "status": "FONTE ÚNICA",
+            "fontes": [
+              3,
+              4
+            ],
+            "independentes": 2,
+            "oficial": false,
+            "veiculos": [
+              "esbrasil.com.br",
+              "folhape.com.br"
+            ],
+            "reconhecidos": 0
+          }
+        ],
+        "fato_central": "Endrick sofreu uma fratura no pé, vai passar por cirurgia e o caso foi anunciado pelo Real Madrid.",
+        "ressalvas": "As fontes são apenas títulos de manchete, não contendo o texto completo da notícia.",
+        "lados": "",
+        "data_do_fato": "31/12/2026",
+        "veredito": "PASSA",
+        "motivo": "O fato central está confirmado pelas manchetes de múltiplos veículos.",
+        "ajustes": [
+          "rebaixei \"A cirurgia e a lesão foram anunciadas pelo Real Ma…\" (só 0 veículo reconhecido entre esbrasil.com.br, folhape.com.br)"
+        ]
+      },
+      "fontes": [
+        {
+          "n": 1,
+          "titulo": "Endrick quebra dedo do pé, será operado e não irá ao Milan nesta janela",
+          "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPT1dhY3pMSExHUzhTSDlaWkZQUVRBakZyR3FuNXdhNUFERmJWSXdMb1RCNUlpdWxMOXpXZWRIV0VHOHBTNGJrWEF1MXg4VW8xVU42N3BIV0FhU2J4Z2ZxSENGMVNqSDJpWmM0T3c1ZmV2bDM4ZnAySnJDdEdIOTFMWW9FQk5IN3A4czZzSHFuTHdXY2k4SlEyanhlS2RkNVBqYzlfZXNNZmJCeXdXbTE0UGhRSlRFR0tzSzZzWVFVQlhmNE5ieG90aVZiTzdFY0E?oc=5",
+          "dominio": "jovempan.com.br",
+          "data": "2026-12-31",
+          "trecho": "Endrick quebra dedo do pé, será operado e não irá ao Milan nesta janela",
+          "completo": "",
+          "manchete": true
+        },
+        {
+          "n": 2,
+          "titulo": "Futebol: Endrick fratura pé e será operado no Real Madrid",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNbUhBWkJvUzdDb2dUSXpGQTRLY0plWnFnVjhvT1ZfVHZuSGJwMkFmU21rRHpwZTJFNzZLUzFFZkNfRXBLRzMzQ2NxRExHWEZLTHk1a3BtWUNOeVJrZ21aMWxWdVNwVzVRUWMyam1YOXhTT1M0MTdCd2dPNGVTbG1NYklkU3Vqc2twd09MOTJYTDJOVzhZeXYySFJQc1pfdVNnSm54MHFUdTNQanZFanFrSg?oc=5",
+          "dominio": "portalterradaluz.com.br",
+          "data": "2027-01-01",
+          "trecho": "Futebol: Endrick fratura pé e será operado no Real Madrid",
+          "completo": "",
+          "manchete": true
+        },
+        {
+          "n": 3,
+          "titulo": "Endrick fratura o pé e será operado, diz o Real Madrid",
+          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNYjNxaFY1QkFsTzFpUUdIOHlVZnY2cFlycnV6QmJhckdFMTlBd2djY2F0VmRMV2NNaWc2MW1FTy1sRGVjNG1XSXhwY1VDVUhXY19ELUdLLTlrVXNDV3YwWFlfaDYyckZDRnQxVHByX3EzaHRsUWZ4NE94bTA3T0pfLU1R?oc=5",
+          "dominio": "esbrasil.com.br",
+          "data": "2027-01-01",
+          "trecho": "Endrick fratura o pé e será operado, diz o Real Madrid",
+          "completo": "",
+          "manchete": true
+        },
+        {
+          "n": 4,
+          "titulo": "Endrick sofre fratura no pé e vai passar por cirurgia, anuncia Real Madrid",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNUndCNmtvT2NyUXpWUFN5YkljOU1VVFZPN1ZzdmdhZll3dHpGRV9WM0ExNmRKQ3dRZENndkx5dWUzckdKbktOQURpYkdXQU4yOF9MR1p6aDJPcWY4N3V1NHRkRnlkLXRfZmtfc1BzbmMxc2drbndpZWJQY0ZudDNMZm1xU1FMY0xUcmRjdnYybjZoZUlnUW9TbjN6andlM0tieGIyMFJNOG1TWXc1dFRV0gGzAUFVX3lxTE9uUVYwSElGNnpEb1otWlJPSmQwR2V2eVdLVDNvTGxCY0p3cGlZZFlOMFN3UHJlbVNuYW5ndkhwZkJVWjNCTDVKM09hUDVFb29uX0N6SHlzTG56SWduTkpCZXpOenU2WVQzd2xMZmhDb0VnSFg2TnltNUJvTXJNQm5BLS1IMkZpUU1xSF9sZURISXlLdHk1LV92eXFrVXJ4MDZEd0tuTTB3SGxEVGhuT0pvYU1N?oc=5",
+          "dominio": "folhape.com.br",
+          "data": "2026-12-31",
+          "trecho": "Endrick sofre fratura no pé e vai passar por cirurgia, anuncia Real Madrid",
+          "completo": "",
+          "manchete": true
+        }
+      ],
+      "n": 2
+    },
+    {
+      "manchete": "Quais seleções europeias o Brasil vai enfrentar em março? Veja os amistosos",
+      "veiculo": "Exame",
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQRnlXSlZ0RWFLakhHQ2k5b0cwMUMxQnpSMzc5TV8xTjJpS2pma3N2endYMmM0QVA5S0w0d1l2OTVXOHpEa1lQQ05kekljMDB3UC1KQzhpT2dVVzZrclNYOG5PUVBTaXRUUDNGZ1FHSTRFUjJ1YmVtLXFuWkdHb2pTR1hlVmNMSmM1XzRvQWhYSmlOb0FFbmN1V3N2SDRvS01oNjFF?oc=5",
+      "assunto": "Seleção brasileira confirma amistosos contra seleções europeias em março",
+      "editoria": "seleção",
+      "nota": 8,
+      "violencia": false,
+      "checagem": {
+        "afirmacoes": [
+          {
+            "texto": "A Confederação Brasileira de Futebol (CBF) anunciou dois amistosos da Seleção Brasileira contra Polônia e Suécia para a Data Fifa de março de 2027.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9
+            ],
+            "independentes": 9,
+            "oficial": false,
+            "veiculos": [
+              "dongqiudi.com",
+              "jornalcruzeiro.com.br",
+              "leandroxavier.blog.br",
+              "futebolgratuitobrasil.com",
+              "vitorianews.com.br",
+              "Exame",
+              "acritica.net",
+              "tvgruweb.com.br",
+              "obomdanoticia.com.br"
+            ],
+            "reconhecidos": 1
+          },
+          {
+            "texto": "O jogo contra a Polônia será no dia 26 de março de 2027 na Inglaterra.",
+            "status": "FONTE ÚNICA",
+            "fontes": [
+              1,
+              2,
+              3,
+              4,
+              5
+            ],
+            "independentes": 5,
+            "oficial": false,
+            "veiculos": [
+              "dongqiudi.com",
+              "jornalcruzeiro.com.br",
+              "leandroxavier.blog.br",
+              "futebolgratuitobrasil.com",
+              "vitorianews.com.br"
+            ],
+            "reconhecidos": 0
+          },
+          {
+            "texto": "O jogo contra a Suécia será no dia 30 de março de 2027 em território sueco.",
+            "status": "FONTE ÚNICA",
+            "fontes": [
+              1,
+              2,
+              3,
+              4,
+              5
+            ],
+            "independentes": 5,
+            "oficial": false,
+            "veiculos": [
+              "dongqiudi.com",
+              "jornalcruzeiro.com.br",
+              "leandroxavier.blog.br",
+              "futebolgratuitobrasil.com",
+              "vitorianews.com.br"
+            ],
+            "reconhecidos": 0
+          }
+        ],
+        "fato_central": "A Confederação Brasileira de Futebol (CBF) confirmou dois amistosos da Seleção Brasileira contra a Polônia, no dia 26 de março de 2027 na Inglaterra, e contra a Suécia, no dia 30 de março de 2027 na Suécia.",
+        "ressalvas": "Os locais exatos com os estádios específicos ainda não foram confirmados.",
+        "lados": "",
+        "data_do_fato": "29/12/2026",
+        "veredito": "PASSA",
+        "motivo": "O fato central está amplamente confirmado pelas fontes oficiais e matérias jornalísticas recentes.",
+        "ajustes": [
+          "rebaixei \"O jogo contra a Polônia será no dia 26 de março de…\" (só 0 veículo reconhecido entre dongqiudi.com, jornalcruzeiro.com.br, leandroxavier.blog.br, futebolgratuitobrasil.com, vitorianews.com.br)",
+          "rebaixei \"O jogo contra a Suécia será no dia 30 de março de …\" (só 0 veículo reconhecido entre dongqiudi.com, jornalcruzeiro.com.br, leandroxavier.blog.br, futebolgratuitobrasil.com, vitorianews.com.br)"
+        ]
+      },
+      "fontes": [
+        {
+          "n": 1,
+          "titulo": "Brasil fará amistosos na Europa em março; Ancelotti mira a Copa de 2030 | All Football",
+          "url": "https://m.dongqiudi.com/pt/article/100111341",
+          "dominio": "m.dongqiudi.com",
+          "data": "Wed, 30 Dec 2026 02:31:12 GMT",
+          "trecho": "Brasil fará amistosos na Europa em março; Ancelotti mira a Copa de 2030 Baixe o app A Confederação Brasileira de Futebol confirmou dois amistosos na Europa para a primeira Data FIFA de 2027: contra a Polônia, na Inglaterra, em 26 de março, e contra a Suécia, em 30 de março. Após um fim de ano marcado por críticas e especulações sobre seu futuro, Carlo Ancelotti levará o time de volta à Europa para recarregar as energias. Brasil fará amistosos na Europa em março; Ancelotti mira a Copa de 2030 [...] O Brasil está de volta à Europa para amistosos. A Confederação Brasileira de Futebol (CBF) anunciou que a Seleção enfrentará a Polônia em 26 de março (na Inglaterra) e a Suécia em 30 de março, na primeira Data FIFA de 2027. Para os pentacampeões mundiais, o fim de ano foi difícil, com críticas constantes vindas de fora. Agora, encarar adversários europeus novamente oferece uma mudança de ares. ",
+          "completo": "Início› Notícias e Repercussão› Brasil fará amistosos na Europa em março; Ancelotti mira a Copa de 2030 Brasil fará amistosos na Europa em março; Ancelotti mira a Copa de 2030 Participe da resenha no All Football Baixe o app Participe da resenha no All Football Baixe o app A Confederação Brasileira de Futebol confirmou dois amistosos na Europa para a primeira Data FIFA de 2027: contra a Polônia, na Inglaterra, em 26 de março, e contra a Suécia, em 30 de março. Após um fim de ano marcado por críticas e especulações sobre seu futuro, Carlo Ancelotti levará o time de volta à Europa para recarregar as energias. Brasil fará amistosos na Europa em março; Ancelotti mira a Copa de 2030 O Brasil está de volta à Europa para amistosos. A Confederação Brasileira de Futebol (CBF) anunciou que a Seleção enfrentará a Polônia em 26 de março (na Inglaterra) e a Suécia em 30 de março, na primeira Data FIFA de 2027. Para os pentacampeões mundiais, o fim de ano foi difícil, com críticas constantes vindas de fora. Agora, encarar adversários europeus novamente oferece uma mudança de ares. A notícia já era especulada há algum tempo e agora é oficial: Ancelotti levará o time de volta à Europa para recarregar as energias e levantar o moral. Encontrar esses dois adversários europeus não foi tarefa fácil para a CBF. No último trimestre do ano passado, a entidade conversou com as federações de futebol da Itália, Turquia, Croácia, Dinamarca e outras, mas todas tinham agendas lotadas com jogos da Liga das Nações da UEFA. Só quase na última hora os adversários foram definidos. \"Nosso plano era jogar contra times europeus nesta janela, e isso está acontecendo agora\", disse Ancelotti ao site da CBF. \"Queremos manter a ideia de enfrentar equipes de escolas de futebol diferentes, para aprender com suas características e seguir evoluindo com o time. Polônia e Suécia serão dois adversários importantes nesse processo.\" Os últimos amistosos do Brasil na Europa foram no fim de 2025, quando Ancelotti já estava no comando: empate em 1 a 1 com a Tunísia, em Lille, na França, e vitória por 2 a 0 sobre o Senegal, em Londres, na Inglaterra. Voltando ainda mais, a 2024, foi a última vez que a Seleção enfrentou times filiados à UEFA, então sob o comando de Dorival Júnior, perdendo por 0 a 1 para a Inglaterra e empatando em 3 a 3 com a Espanha no Santiago Bernabéu. Curiosamente, foi nessas partidas que Endrick fez sua estreia oficial pela Seleção e marcou gol. A passagem de Ancelotti neste ano foi acidentada e, em dezembro, parecia ter chegado ao fundo do poço. Houve relatos no Brasil de que ele poderia sair, citando resultados ruins após a Copa do Mundo e as saídas de duas figuras importantes, Rodrigo Caetano e Cícero Souza, cujas demissões não foram apoiadas pela comissão técnica. Tanto a CBF quanto pessoas próximas a Ancelotti negaram esses relatos. Mesmo com a sequência recente de jogos ruim, ainda há total confiança no projeto, com uma visão de longo prazo voltada para a Copa do Mundo de 2030. Essas duas partidas em março serão as primeiras do Brasil contra adversários de peso desde o fracasso na Copa do Mundo na América do Norte. A expectativa é de que a convocação tenha mais jogadores que atuam na Europa, enquanto o time seguirá dando oportunidades à nova geração.",
+          "manchete": false
+        },
+        {
+          "n": 2,
+          "titulo": "Seleção jogará com Suéciae Polônia em março",
+          "url": "https://www.jornalcruzeiro.com.br/esporte/noticias/2026/12/770472-selecao-jogara-com-sueciae-polonia-em-marco.html",
+          "dominio": "jornalcruzeiro.com.br",
+          "data": "Wed, 30 Dec 2026 00:34:15 GMT",
+          "trecho": "Carlo Ancelotti aprovou a escolha dos adversários A cobrança por adversários mais fortes na seleção brasileira vai ser atendida já na abertura de amistosos em 2027. A Confederação Brasileira de Futebol (CBF) anunciou ontem (29) que os adversários da Data Fifa de março serão europeus: Polônia e Suécia. [...] \"A seleção brasileira já tem seus primeiros compromissos de 2027. A equipe enfrentará Polônia e Suécia em dois amistosos na Europa, dando início à programação de jogos do ano. O primeiro duelo será contra os poloneses, no dia 26 de março, uma sexta-feira, às 16h45 (de Brasília), na Inglaterra. Na sequência, o Brasil encara a Suécia, no dia 30 de março, uma terça-feira, às 15h45 (de Brasília), em território sueco\", revelou a CBF. [...] Ancelotti aprovou a escolha dos oponentes. \"Nosso planejamento era enfrentar seleções europeias nesta janela, e estamos cumprindo esse objetivo. Queremo",
+          "completo": "Carlo Ancelotti aprovou a escolha dos adversários A cobrança por adversários mais fortes na seleção brasileira vai ser atendida já na abertura de amistosos em 2027. A Confederação Brasileira de Futebol (CBF) anunciou ontem (29) que os adversários da Data Fifa de março serão europeus: Polônia e Suécia. Depois de duelos sem graça com as frágeis Singapura, Índia e Austrália (esta duas vezes), a entidade foi bastante questionada sobre qual serventia tinham as observações. Ciente de que precisa enfrentar os mais fortes, Ancelotti vai à Europa encarar os rivais do continente. \"A seleção brasileira já tem seus primeiros compromissos de 2027. A equipe enfrentará Polônia e Suécia em dois amistosos na Europa, dando início à programação de jogos do ano. O primeiro duelo será contra os poloneses, no dia 26 de março, uma sexta-feira, às 16h45 (de Brasília), na Inglaterra. Na sequência, o Brasil encara a Suécia, no dia 30 de março, uma terça-feira, às 15h45 (de Brasília), em território sueco\", revelou a CBF. A escolha de adversários europeus faz parte do planejamento do Departamento de Seleções Masculinas da CBF, \"que busca proporcionar diferentes experiências à equipe, fortalecer o processo de preparação e contribuir para a afirmação da seleção brasileira visando às próximas competições\", diz a entidade. Ancelotti aprovou a escolha dos oponentes. \"Nosso planejamento era enfrentar seleções europeias nesta janela, e estamos cumprindo esse objetivo. Queremos manter a filosofia de jogar contra equipes de diferentes escolas do futebol, conhecer outras características e continuar evoluindo como equipe. Polônia e Suécia serão dois adversários importantes nesse processo\", comemorou Ancelotti. A satisfação pela escolha também atingiu os treinadores das seleções oponentes nesta Data Fifa, já que poloneses e suecos são admiradores confessos do futebol verde e amarelo. \"É uma oportunidade fantástica de testar nossas forças contra um adversário de alto nível já nesta primavera, avaliar em que estágio estamos e continuar evoluindo como equipe antes das eliminatórias para a Eurocopa\", disse Graham Potter, treinador da Suécia. \"Para nós, será um excelente teste, mas também uma grande celebração do futebol\", completou Jan Urban, o comandante polonês. (Estadão Conteúdo)",
+          "manchete": false
+        },
+        {
+          "n": 3,
+          "titulo": "Brasil enfrentará duas seleções europeias na primeira Data Fifa de 2027 - Leandro Xavier",
+          "url": "https://www.leandroxavier.blog.br/2026/12/30/brasil-enfrentara-duas-selecoes-europeias-na-primeira-data-fifa-de-2027",
+          "dominio": "leandroxavier.blog.br",
+          "data": "Wed, 30 Dec 2026 05:10:09 GMT",
+          "trecho": "Paulo Vitor Castro – Rios de Notícias MANAUS (AM) – A Seleção Brasileira já tem os primeiros adversários definidos para 2027. A Confederação Brasileira de Futebol (CBF) anunciou, nesta terça-feira, 29/12, dois amistosos contra Polônia e Suécia, durante a Data Fifa de março. Ambos os jogos acontecerão em território europeu. [...] O primeiro compromisso será contra a Seleção Polonesa, no dia 26 de março, sexta-feira, às 15h45 (horário de Manaus). A partida será realizada na Inglaterra, ainda não tem estádio definido. Quatro dias depois, no dia 30 de março, terça-feira, a Amarelinha enfrenta a Suécia, às 14h45 (horário de Manaus). O confronto será disputado em território sueco, também sem estádio confirmado. [...] Torcedores criticam ausência de jogos no Brasil Após a eliminação na Copa do Mundo, o Brasil voltou a campo para mais cinco amistosos, todos fora de casa. A equipe empatou em com ",
+          "completo": "Paulo Vitor Castro – Rios de Notícias MANAUS (AM) – A Seleção Brasileira já tem os primeiros adversários definidos para 2027. A Confederação Brasileira de Futebol (CBF) anunciou, nesta terça-feira, 29/12, dois amistosos contra Polônia e Suécia , durante a Data Fifa de março. Ambos os jogos acontecerão em território europeu. O primeiro compromisso será contra a Seleção Polonesa, no dia 26 de março, sexta-feira, às 15h45 (horário de Manaus). A partida será realizada na Inglaterra, ainda não tem estádio definido. Quatro dias depois, no dia 30 de março, terça-feira, a Amarelinha enfrenta a Suécia, às 14h45 (horário de Manaus). O confronto será disputado em território sueco, também sem estádio confirmado. A entidade justificou a escolha dos adversários com base no ranking da FIFA. Segundo a entidade, entre as seleções europeias disponíveis para os amistosos, Suécia e Polônia ocupam as melhores posições, em 34º e 38º lugares , respectivamente. Torcedores criticam ausência de jogos no Brasil O anúncio dos amistosos também provocou questionamentos entre torcedores nas redes sociais. Na publicação oficial da CBF no Instagram, internautas criticaram a sequência de compromissos no exterior e cobraram a realização de partidas da Seleção Brasileira no próprio país. Entre os comentários, alguns usuários ironizaram a situação. “O curioso caso da seleção que joga em todos os países menos no seu” , escreveu um internauta. Outro questionou: “E um jogo aqui no Brasil, quando?” . Leia Também: São Silvestre antecipa largada por causa do calor; veja novos horários A distância entre a equipe e os torcedores também apareceu nas manifestações. “Aí depois se perguntam por que o brasileiro se afastou da Seleção, os caras só jogam fora do Brasil” , comentou outro usuário. O último jogo da Seleção em território brasileiro aconteceu em maio de 2026 . Na ocasião, o Brasil venceu o Panamá por 6 a 2, em amistoso realizado no Maracanã, no Rio de Janeiro. Após a eliminação na Copa do Mundo, o Brasil voltou a campo para mais cinco amistosos, todos fora de casa. A equipe empatou em com a Austrália por 1 a 1 e venceu o segundo confronto contra os australianos por 4 a 2. Também superou a Índia por 4 a 0, mas perdeu para o Japão por 3 a 2 antes de encerrar a temporada com goleada de 7 a 0 sobre Singapura, em novembro.",
+          "manchete": false
+        },
+        {
+          "n": 4,
+          "titulo": "Seleção Brasileira define primeiros adversários de 2027",
+          "url": "https://www.futebolgratuitobrasil.com/2026/12/selecao-brasileira-define-primeiros.html",
+          "dominio": "futebolgratuitobrasil.com",
+          "data": "Wed, 30 Dec 2026 00:37:00 GMT",
+          "trecho": "A Seleção Brasileira já conhece seus primeiros adversários de 2027. Nesta terça-feira, 29, a Confederação Brasileira de Futebol (CBF) confirmou a realização de dois amistosos contra Polônia e Suécia, que serão disputados na Europa durante a Data Fifa de março. [...] O primeiro compromisso da equipe comandada por Carlo Ancelotti será diante dos poloneses, no dia 26 de março, às 16h45 (horário de Brasília), na Inglaterra. Quatro dias depois, o Brasil enfrentará a Suécia, às 15h45, em território sueco. [...] A escolha dos adversários faz parte do planejamento da comissão técnica para o novo ciclo da Seleção. Desde a eliminação para a Noruega nas oitavas de final da Copa do Mundo de 2026, o Brasil não enfrentou equipes europeias. “Nosso planejamento era enfrentar seleções europeias nesta janela, e estamos cumprindo esse objetivo”, afirmou Ancelotti, em declaração divulgada pela CBF. Ancelott",
+          "completo": "",
+          "manchete": false
+        },
+        {
+          "n": 5,
+          "titulo": "Brasil enfrenta Polônia e Suécia em março nos primeiros jogos de 2027 - Vitória News",
+          "url": "https://vitorianews.com.br/brasil-enfrenta-polonia-e-suecia-em-marco-nos-primeiros-jogos-de-2027",
+          "dominio": "vitorianews.com.br",
+          "data": "Wed, 30 Dec 2026 10:23:03 GMT",
+          "trecho": "Seleção de Carlo Ancelotti joga na Inglaterra no dia 26 e visita os suecos quatro dias depois A seleção brasileira masculina fará seus dois primeiros jogos de 2027 na Europa. A Confederação Brasileira de Futebol (CBF) anunciou nesta terça-feira (29) amistosos contra a Polônia e a Suécia, marcados para 26 e 30 de março. [...] O técnico Carlo Ancelotti afirmou que os amistosos fazem parte da estratégia de enfrentar seleções com estilos diferentes para desenvolver a equipe. O Brasil leva vantagem no retrospecto contra os dois adversários.",
+          "completo": "",
+          "manchete": false
+        },
+        {
+          "n": 6,
+          "titulo": "Quais seleções europeias o Brasil vai enfrentar em março? Veja os amistosos",
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQRnlXSlZ0RWFLakhHQ2k5b0cwMUMxQnpSMzc5TV8xTjJpS2pma3N2endYMmM0QVA5S0w0d1l2OTVXOHpEa1lQQ05kekljMDB3UC1KQzhpT2dVVzZrclNYOG5PUVBTaXRUUDNGZ1FHSTRFUjJ1YmVtLXFuWkdHb2pTR1hlVmNMSmM1XzRvQWhYSmlOb0FFbmN1V3N2SDRvS01oNjFF?oc=5",
+          "dominio": "exame.com",
+          "data": "2027-01-01",
+          "trecho": "Quais seleções europeias o Brasil vai enfrentar em março? Veja os amistosos",
+          "completo": "",
+          "manchete": true
+        },
+        {
+          "n": 7,
+          "titulo": "Seleção Brasileira enfrenta Polônia e Suécia em amistosos na Europa em março de 2027",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNTE9KX0lSZ3hKN3hTR196YXNrYkxXR1hPdnRxbnZzSFNPem5Wa045YTdZREFCdlN6MlJqNHBNeUkxbEdOZURnUDBuNVB2UDFCMDNyLVl6bUlDb1duQ05Ra0RSZkx0MEU1QTl4enN3ang5SG8wbnNZb3V1LXFEazljWGZTWWo2Sm5sZTRWQll2cFRPa3BiYl9MR1BIanRmQQ?oc=5",
+          "dominio": "acritica.net",
+          "data": "2026-12-30",
+          "trecho": "Seleção Brasileira enfrenta Polônia e Suécia em amistosos na Europa em março de 2027",
+          "completo": "",
+          "manchete": true
+        },
+        {
+          "n": 8,
+          "titulo": "Quem o Brasil enfrentará nos primeiros amistosos de 2027.",
+          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9md1JaeWh3eDA5Q2piRGN0d0I5N3R5VDBMUTBObWZYSDdOM0tELXVXTTk5aHRsYVpjMmlQZ0lMR3c5T2IwR1hORnhaNnpkdktJSXB6OFhNNVR5VG9uSFNWNG1n?oc=5",
+          "dominio": "tvgruweb.com.br",
+          "data": "2026-12-30",
+          "trecho": "Quem o Brasil enfrentará nos primeiros amistosos de 2027.",
+          "completo": "",
+          "manchete": true
+        },
+        {
+          "n": 9,
+          "titulo": "Seleção Brasileira vai enfrentar Polônia e Suécia em março de 2027",
+          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQbE1ON3c0akFJNTExanh1WEY0X0NDVkdKQlB0QjYyM1A2QUNZT2V6Ri1PSWt6d2pWdG9HLV9HQVEtZ1d1WXhUOUVoSFhCWS1wM0xYWkk4RnFJMGNPSUtVRUJLVlhNQmhDdUlOVk1pVHU4QWRJUUF2ai0yczNOWnBZcl82cjN6aGI5UGw3TGh1ZXlFUDdYbkNsVjBqWkIxS0JHU2J5cXVnSUJuNlVpa2JuSEphNWZjdw?oc=5",
+          "dominio": "obomdanoticia.com.br",
+          "data": "2026-12-30",
+          "trecho": "Seleção Brasileira vai enfrentar Polônia e Suécia em março de 2027",
+          "completo": "",
+          "manchete": true
+        }
+      ],
+      "n": 3
+    },
+    {
+      "manchete": "Corinthians inicia 2027 com transfer ban há 225 dias e grave crise financeira",
+      "veiculo": "ge",
+      "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNa1RkYkxITjFteFc0Rk13dWd1S09rTjhGbDFlWFdmUHMySVh4ZkNxSnBENjJwdkNRWFVseVRiRXBGb0lQQjlUMGxGcng5MkwzeU84cmdoRTZfYXFnWnpxeHQ5cGt0UUt3ZEU5WC1Ic0JRSFZuSmRsVlFQUkp1R1pMcHRIalFRdkY3eUEtMDRObWlTMnRVT1kzc1AyOHFVODE1SzV4Qjd5RE9YT1hkU2QtY1Nqbm9ReTNMY2cwTkw1T2JXMXhqRm0yaEZtanlsdEZKaXRMNlptS1hpcjNSY3dkb25nb9IB8gFBVV95cUxNc1RHVE9yczl5c1JRNDdhcnhQNl9WeUE1Z2tCVHlPMjB2R3lrV0VrMnhXcFlnWWJQUDQyTk8xVzRvS0dmT1l6akNPaVUyVUJTUFVHM2c4OEVfZ3hockNJZDV4ay1pd2V0V3NhZHRMckZGM3JBWThUNTdnZ3BUdmVubEVtUXVmODlhd3Z1a2xKODFOdVRzaEVIS3VFam1XT1doX2J6S2d5TWdXMVdEbGs1QTNLOTF1Yjk4Z3YxdGdJOEM4NTNqQzNqVlVMUFFYbzgxekVMampVVmRLdGVRTHZpNkdCZ2dydUtLcEQ3WnhTQ0pqdw?oc=5",
+      "assunto": "Corinthians inicia 2027 com transfer ban e grave crise",
+      "editoria": "Brasileirão",
+      "nota": 8,
+      "violencia": false,
+      "checagem": {
+        "afirmacoes": [
+          {
+            "texto": "O Corinthians inicia o ano de 2027 impedido de registrar reforços por causa de dois transfer bans impostos pela Fifa.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              3
+            ],
+            "independentes": 2,
+            "oficial": false,
+            "veiculos": [
+              "ge",
+              "otempo.com.br"
+            ],
+            "reconhecidos": 2
+          },
+          {
+            "texto": "A dívida relacionada aos dois transfer bans ativos do clube é estimada em aproximadamente R$ 16 milhões.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1
+            ],
+            "independentes": 1,
+            "oficial": false,
+            "veiculos": [
+              "ge"
+            ],
+            "reconhecidos": 1,
+            "fonte_unica_confiavel": "ge"
+          },
+          {
+            "texto": "Um dos transfer bans decorre de uma dívida de US$ 1,5 milhão com o Philadelphia Union pela contratação de José Martínez, e o outro envolve uma pendência com o Midtjylland pela compra do volante Charles.",
+            "status": "FONTE ÚNICA",
+            "fontes": [
+              3
+            ],
+            "independentes": 1,
+            "oficial": false,
+            "veiculos": [
+              "otempo.com.br"
+            ],
+            "reconhecidos": 1
+          },
+          {
+            "texto": "O clube concluiu as vendas do volante André ao Napoli e da meio-campista Duda Sampaio para o exterior, além de receber uma parcela pela compra em definitivo do zagueiro Cacá pelo Vitória.",
+            "status": "FONTE ÚNICA",
+            "fontes": [
+              3
+            ],
+            "independentes": 1,
+            "oficial": false,
+            "veiculos": [
+              "otempo.com.br"
+            ],
+            "reconhecidos": 1
+          }
+        ],
+        "fato_central": "O Corinthians inicia 2027 enfrentando dois transfer bans aplicados pela Fifa que o impedem de registrar novos jogadores, em meio a pendências financeiras e reestruturações no departamento de scout.",
+        "ressalvas": "A manchete menciona 'transfer ban há 225 dias e grave crise financeira', mas as matérias fornecidas não detalham a contagem exata de 225 dias.",
+        "lados": "",
+        "data_do_fato": "30/12/2026",
+        "veredito": "PASSA",
+        "motivo": "O fato central sobre os transfer bans do Corinthians na virada para 2027 está diretamente confirmado pelas fontes fornecidas.",
+        "ajustes": [
+          "aceitei \"A dívida relacionada aos dois transfer bans ativos…\" com fonte única confiável (ge)"
+        ]
+      },
+      "fontes": [
+        {
+          "n": 1,
+          "titulo": "Reforços do Corinthians: como o scout ajuda Ricardinho para 2027 | Ge",
+          "url": "https://ge.globo.com/futebol/times/corinthians/noticia/2026/12/30/como-o-scout-do-corinthians-ajuda-ricardinho-a-planejar-elenco-de-2027-em-meio-aos-transfer-bans.ghtml",
+          "dominio": "ge.globo.com",
+          "data": "Wed, 30 Dec 2026 07:00:00 GMT",
+          "trecho": "Ricardinho inicia trabalho no Corinthians; veja como foi! Ricardinho inicia trabalho no Corinthians; veja como foi! Adicione o ge aos Favoritos do Google Adicionar Mesmo impedido de registrar reforços por causa de dois transfer bans impostos pela Fifa, o departamento de análise de mercado do Corinthians, o scout, segue trabalhando diariamente com o executivo de futebol Ricardinho no planejamento do elenco para 2027. [...] Atualmente, Thiago Santos chefia o departamento de análise de mercado, que também tem Felipe Acosta e Lucas Pareto. Ricardinho em reunião no CT do Corinthians — Foto: Rodrigo Coca/Agência Corinthians Thiago chegou ao Corinthians na metade de 2024, por indicação do então executivo de futebol Fabinho Soldado, depois de uma passagem pelo Azuriz, do Paraná. [...] Até o momento, não há previsão para o Corinthians quitar os dois transfer bans ativos na Fifa. A dívida é estima",
+          "completo": "Ricardinho inicia trabalho no Corinthians; veja como foi! Ricardinho inicia trabalho no Corinthians; veja como foi! Adicione o ge aos Favoritos do Google Adicionar Mesmo impedido de registrar reforços por causa de dois transfer bans impostos pela Fifa, o departamento de análise de mercado do Corinthians, o scout, segue trabalhando diariamente com o executivo de futebol Ricardinho no planejamento do elenco para 2027. Criado em 2024, o setor será mantido pela gestão de Sergio Janikian, presidente eleito para o triênio 2027–2029. O departamento passou por mudanças nos últimos meses, com a saída de Gabriel Corrêa, contratado pelo ex-diretor Marcelo Paz em abril deste ano para assumir o comando do setor. Gabriel deixou o clube em outubro, sem conseguir viabilizar contratações em razão das punições impostas pela Fifa. Atualmente, Thiago Santos chefia o departamento de análise de mercado, que também tem Felipe Acosta e Lucas Pareto. Ricardinho em reunião no CT do Corinthians — Foto: Rodrigo Coca/Agência Corinthians Thiago chegou ao Corinthians na metade de 2024, por indicação do então executivo de futebol Fabinho Soldado, depois de uma passagem pelo Azuriz, do Paraná. Até o momento, não há previsão para o Corinthians quitar os dois transfer bans ativos na Fifa. A dívida é estimada em aproximadamente R$ 16 milhões. Enquanto o clube não resolve as pendências, o setor recebe indicações e também busca nomes que se encaixem na realidade financeira do Corinthians e possam contribuir com a equipe comandada por Clarence Seedorf. O trabalho de Thiago vai além de mapear atletas. Ele faz o contato inicial com os empresários antes de outros responsáveis pelo futebol do clube avançarem nas negociações. O profissional mantém contato frequente com agentes para identificar oportunidades e se antecipar à concorrência com outros clubes. O elenco do Corinthians se reapresenta no CT Joaquim Grava no próximo sábado para iniciar a pré-temporada. + Assista: tudo sobre o Corinthians na Globo, sportv e ge",
+          "manchete": false
+        },
+        {
+          "n": 2,
+          "titulo": "Por que o futebol brasileiro tem poucas contratações para 2027?",
+          "url": "https://www.mktesportivo.com/2026/12/por-que-o-futebol-brasileiro-tem-poucas-contratacoes-para-2027-entenda-o-cenario",
+          "dominio": "mktesportivo.com",
+          "data": "Wed, 30 Dec 2026 14:30:00 GMT",
+          "trecho": "Por que o futebol brasileiro tem poucas contratações para 2027? Entenda o cenário Endividamento e inadimplência comprometem novas contratações Quando uma receita prevista não ingressa no caixa, a instituição pode precisar adiar contratações, renegociar compromissos ou recorrer a outras fontes de financiamento para sustentar sua operação. Transfer bans limitam movimentações no mercado da bola As punições que impedem o registro de novos jogadores também estão entre os obstáculos enfrentados por clubes brasileiros nesta pré-temporada. [...] Corinthians, Santos e Fortaleza figuravam entre as equipes da Série A com restrições de registro relacionadas a pendências financeiras, conforme levantamentos publicados nos últimos dias de dezembro. O transfer ban impede que um clube registre novos atletas enquanto a sanção permanecer vigente. A medida não impossibilita necessariamente a negociação ou a",
+          "completo": "Por que o futebol brasileiro tem poucas contratações para 2027? Entenda o cenário Fim dos patrocínios das bets, implementação do Fair Play Financeiro, endividamento dos clubes e restrições para registrar jogadores influenciam o ritmo do mercado de transferências Publicado em Mercado de transferências do futebol brasileiro registra poucas contratações para a temporada de 2027 Publicado em Jogo rápido - Os clubes da Série A anunciaram apenas 19 contratações para 2027 até 27 de dezembro de 2026. - O fim das bets, o Fair Play Financeiro e o endividamento influenciam o mercado de transferências brasileiro. - A primeira janela de transferências do futebol brasileiro em 2027 abrirá em 4 de janeiro e terminará em 2 de março. O mercado de transferências do futebol brasileiro atravessa um período de baixa movimentação na preparação para a temporada de 2027. A queda na previsibilidade das receitas, a necessidade de redução dos custos com os elencos e o avanço de mecanismos de controle financeiro estão modificando a maneira como os clubes conduzem suas contratações. Segundo levantamento do Gato Mestre, do ge, publicado nesta segunda-feira (28), os 20 clubes que disputarão a Série A do Campeonato Brasileiro oficializaram somente 19 reforços até 27 de dezembro. Apenas sete equipes anunciaram novas contratações, enquanto 65% dos participantes da elite ainda não apresentaram reforços. Trata-se do segundo menor volume de contratações para o período desde a implementação das janelas de transferências pela Confederação Brasileira de Futebol (CBF), em 2022. Na preparação para 2026, foram registradas 18 contratações até a mesma data, enquanto, para 2023, foram 76. Recém-promovidos à Série A, Novorizontino e Vila Nova concentram 14 dos 19 reforços anunciados, o equivalente a 73,7% das movimentações contabilizadas. Embora outras 33 negociações estivessem encaminhadas na data do levantamento, o comportamento dos principais clubes do país revela uma preocupação com os compromissos financeiros assumidos para 2027. Fim das bets reduz capacidade de investimento dos clubes A mudança no mercado de patrocínios é um dos principais fatores econômicos que influenciam as contratações no futebol brasileiro. A Medida Provisória nº 1.394, publicada em 25 de setembro de 2026, proibiu a exploração e a publicidade das apostas de quota fixa no Brasil, provocando a interrupção de contratos comerciais que representavam uma parcela significativa das receitas de diversas equipes. Até aqui, 16 dos 20 clubes da Série A ainda não possuem patrocinador máster confirmado para 2027. As casas de apostas investiram R$ 1,14 bilhão em patrocínios aos 20 maiores clubes do país em 2025. A substituição desses acordos por empresas de outros segmentos envolve novas negociações de valores, formatos contratuais, prazos de pagamento e contrapartidas comerciais. Sem a garantia de receitas que anteriormente integravam seus planejamentos, os departamentos de futebol precisam dimensionar os investimentos considerando um cenário de maior incerteza financeira. Uma contratação envolve o pagamento dos direitos econômicos do atleta, salários, encargos, direitos de imagem, comissões, luvas e eventuais bonificações. Em contratos de três, quatro ou cinco temporadas, os compromissos ultrapassam o exercício financeiro de 2027. Fair Play Financeiro muda planejamento do futebol brasileiro Outro elemento que interfere diretamente nas decisões dos dirigentes é a implementação do Sistema de Sustentabilidade Financeira (SSF) da CBF, conhecido como Fair Play Financeiro. Fiscalizado pela Agência Nacional de Regulação e Sustentabilidade do Futebol (Anresf), o modelo estabelece parâmetros para quatro áreas da gestão financeira dos clubes: - Controle de dívidas vencidas; - Equilíbrio operacional; - Controle dos custos com elenco; - Endividamento de curto prazo. Em dezembro de 2026, as obrigações financeiras anteriores ao início daquele ano também passaram a estar sujeitas às sanções previstas no sistema. Para o exercício de 2027, o limite do indicador de custo com elenco dos clubes da Série A será de 80%, considerando a base de cálculo prevista no regulamento, que contempla receitas relevantes, resultados de transferências e aportes de capital. Para 2026, o percentual estabelecido foi de 90%. O custo com elenco considera despesas como salários, encargos, direitos de imagem e amortizações relacionadas à contratação de jogadores. O sistema também estabelece punições que podem incluir retenção de receitas, impedimento de registro de atletas, multas e perda de pontos, conforme a natureza da infração. O modelo brasileiro, entretanto, permite aportes de capital dos acionistas das Sociedades Anônimas do Futebol (SAFs), observadas as condições previstas no regulamento. Endividamento e inadimplência comprometem novas contratações O futebol brasileiro também inicia 2027 com um volume expressivo de obrigações financeiras acumuladas. Dados disponibilizados pela Anresf e publicados pelo MKTEsportivo em outub",
+          "manchete": false
+        },
+        {
+          "n": 3,
+          "titulo": "Negociações na janela rendem valor milionário ao Corinthians",
+          "url": "https://www.otempo.com.br/sports/futebol-nacional/corinthians/2026/12/30/negociacoes-na-janela-rendem-valor-milionario-ao-corinthians",
+          "dominio": "otempo.com.br",
+          "data": "Wed, 30 Dec 2026 10:45:08 GMT",
+          "trecho": "Em meio às dificuldades para equilibrar o fluxo de caixa visando à próxima temporada, o Corinthians vê nas negociações da janela de transferências uma oportunidade de reforçar os cofres. Em dezembro, o clube concluiu as vendas do volante André, ao Napoli, da Itália, e da meio-campista Duda Sampaio, para o futebol norte-americano. + Corinthians acerta venda de André ao Napoli; veja valores [...] Transfer bans em vigor O Corinthians ainda enfrenta dois transfer bans impostos pela Fifa e busca alternativas para regularizar sua situação financeira. Um deles é consequência de uma dívida de US$ 1,5 milhão (cerca de R$ 8 milhões) com o Philadelphia Union, dos Estados Unidos, pela contratação do volante José Martínez. A pendência levou à punição que impede o clube de registrar novos jogadores. [...] A outra sanção está relacionada à contratação do volante Charles, realizada em 2024, durante a ge",
+          "completo": "Em meio às dificuldades para equilibrar o fluxo de caixa visando à próxima temporada, o Corinthians vê nas negociações da janela de transferências uma oportunidade de reforçar os cofres. Em dezembro, o clube concluiu as vendas do volante André, ao Napoli, da Itália, e da meio-campista Duda Sampaio, para o futebol norte-americano. + Corinthians acerta venda de André ao Napoli; veja valores Seguir no Google Além das transferências, o Alvinegro também receberá uma parcela referente à compra em definitivo do zagueiro Cacá, que defendeu o Vitória por empréstimo na última temporada. A negociação de André com o Napoli, da Itália, rendeu cerca de R$ 36 milhões ao Corinthians. O clube também garantiu uma receita de aproximadamente R$ 17 milhões com a transferência definitiva do zagueiro Cacá, que defendeu o Vitória por empréstimo na última temporada. Já a saída de Duda Sampaio para o futebol norte-americano acrescentou outros R$ 6,4 milhões aos cofres alvinegros. Vale ressaltar, no entanto, que os valores das negociações não serão recebidos integralmente à vista pela diretoria corintiana. Os pagamentos serão realizados de forma parcelada ao longo dos próximos anos. \\- Nós concretizamos a maior venda de uma atleta do futebol feminino na história do Brasil. Vendemos a Duda, uma grande atleta, para um clube dos Estados Unidos, mais de 1 milhão de euros - explicou Armando Mendonça, presidente em exercício do Corinthians, em entrevista à ESPN . Transfer bans em vigor O Corinthians ainda enfrenta dois transfer bans impostos pela Fifa e busca alternativas para regularizar sua situação financeira. Um deles é consequência de uma dívida de US$ 1,5 milhão (cerca de R$ 8 milhões) com o Philadelphia Union, dos Estados Unidos, pela contratação do volante José Martínez. A pendência levou à punição que impede o clube de registrar novos jogadores. A outra sanção está relacionada à contratação do volante Charles, realizada em 2024, durante a gestão do ex-presidente Augusto Melo. O Corinthians foi notificado pela Fifa em 20 de julho em razão de uma dívida com o Midtjylland, da Dinamarca. O clube acertou a compra do jogador por 1,6 milhão de euros, com pagamento dividido em três parcelas, mas não quitou a última delas, de 800 mil euros, vencida em março de 2025. Diante do atraso, a equipe dinamarquesa acionou a entidade máxima do futebol.",
+          "manchete": false
+        },
+        {
+          "n": 4,
+          "titulo": "Corinthians monitora atacante do Cruzeiro para 2027",
+          "url": "https://www.terra.com.br/esportes/corinthians/corinthians-monitora-atacante-do-cruzeiro-para-2027,efaac6f223a748898bbf0a5405af7b09ubh2n9bz.html",
+          "dominio": "terra.com.br",
+          "data": "Wed, 30 Dec 2026 00:03:22 GMT",
+          "trecho": "Corinthians monitora atacante do Cruzeiro para 2027 Trata-se do atacante Wesley, que pertence ao Al-Nassr, da Arábia Saudita. Segundo o jornalista Samir Carvalho, o Cruzeiro avalia a possibilidade de liberar o jogador antes do término do empréstimo, previsto para a metade de 2027. O Corinthians acompanha a situação, mas ainda não apresentou uma proposta. [...] O atacante, inclusive, esteve perto de retornar ao Parque São Jorge durante a janela de transferências do meio de 2026. Na época, o Corinthians chegou a um entendimento com o jogador, mas estava impedido de registrar reforços por causa das punições conhecidas como transfer bans. [...] O nome do atacante agrada também à nova comissão técnica e ao departamento de futebol do Corinthians, agora comandado por Ricardinho. Wesley tem interesse em voltar ao clube, mas a vontade do jogador não é suficiente para definir a transferência, já q",
+          "completo": "",
+          "manchete": false
+        },
+        {
+          "n": 5,
+          "titulo": "Eliminao da Libertadores escancara crise financeira do Corinthians - 14/05/2015 - Esporte - Folha de S.Paulo",
+          "url": "https://www1.folha.uol.com.br/esporte/2015/05/1628843-eliminacao-da-libertadores-escancara-crise-financeira-do-corinthians.shtml",
+          "dominio": "folha.uol.com.br",
+          "data": "Wed, 30 Dec 2026 03:39:00 GMT",
+          "trecho": "Eliminao da Libertadores escancara crise financeira do Corinthians Alvo de uma ao do Ministrio Pblico Federal, que acusava o ex-presidente Andres Sanchez de ter praticado crimes fiscais, o clube teve de levantar em 2014 um dinheiro que no tinha para acertar as dvidas. Em agosto, o clube desembolsou R$ 15 milhes para quitar dvida fiscal e tentar livrar Andres Sanchez da ao criminal movida pelo MPF. A dvida, de impostos no pagos, era de R$ 31,8 milhes, mas o clube obteve desconto de R$ 16,8 milhes para a quitar o dbito. [...] Precisou recorrer a emprstimos, a adiantamentos e limpou seu caixa para aderir ao Refis (Programa de Refinanciamento das Dvidas Fiscais) e livrar Andres e mais quatro cartolas da ao do MPF. O pagamento feito inocentou os dirigentes, mas deixou o clube em situao delicada. No ano passado, por exemplo, o Corinthians renovou seu contrato com a Nike e usou o bnus pela assi",
+          "completo": "",
+          "manchete": false
+        }
+      ],
+      "n": 5
+    }
+  ],
+  "noticias_fora": [
+    {
+      "manchete": "Seleção brasileira abre 2027 com amistosos contra Polônia e Suécia",
+      "veiculo": "Enfoque MS",
+      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOYm82eC1kTWEzX0hUd1lpUnJiY0p4RnNKdE1qNGdYMGEtMVRMcDlkc29CRUc1SThUcjhhYVplNnVOSUNtUXNoSEpFeXBrcUNnRWJtOFRGVEtyWGIwMFNjakZCcmkxclJ6Z0ZTNWJ5ejhMeHUxekZwY0d4VFE0T05OTV81bHktcTFsdnF5YkNfRlJwX3R6Ukg4VGF2MU8?oc=5",
+      "assunto": "Seleção brasileira inicia 2027 com amistosos contra Polônia e Suécia",
+      "editoria": "seleção",
+      "nota": 8,
+      "violencia": false,
+      "checagem": {
+        "afirmacoes": [
+          {
+            "texto": "A Seleção Brasileira fará seus dois primeiros jogos de 2027 contra a Polônia e a Suécia, em amistosos anunciados pela CBF.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2,
+              3,
+              4,
+              5,
+              7,
+              8,
+              9
+            ],
+            "independentes": 8,
+            "oficial": false,
+            "veiculos": [
+              "jornalcruzeiro.com.br",
+              "vitorianews.com.br",
+              "clicrdc.com.br",
+              "leandroxavier.blog.br",
+              "futebolgratuitobrasil.com",
+              "goal.com",
+              "UOL",
+              "enfoquems.com.br"
+            ],
+            "reconhecidos": 2
+          },
+          {
+            "texto": "O jogo contra a Polônia será no dia 26 de março de 2027, às 16h45 (de Brasília), na Inglaterra.",
+            "status": "FONTE ÚNICA",
+            "fontes": [
+              1,
+              2,
+              3,
+              5
+            ],
+            "independentes": 4,
+            "oficial": false,
+            "veiculos": [
+              "jornalcruzeiro.com.br",
+              "vitorianews.com.br",
+              "clicrdc.com.br",
+              "futebolgratuitobrasil.com"
+            ],
+            "reconhecidos": 0
+          },
+          {
+            "texto": "O jogo contra a Suécia será no dia 30 de março de 2027, às 15h45 (de Brasília), em território sueco.",
+            "status": "FONTE ÚNICA",
+            "fontes": [
+              1,
+              2,
+              3,
+              5
+            ],
+            "independentes": 4,
+            "oficial": false,
+            "veiculos": [
+              "jornalcruzeiro.com.br",
+              "vitorianews.com.br",
+              "clicrdc.com.br",
+              "futebolgratuitobrasil.com"
+            ],
+            "reconhecidos": 0
+          }
+        ],
+        "fato_central": "Segundo a CBF, a Seleção Brasileira masculina abrirá o ano de 2027 com dois amistosos em março contra Polônia e Suécia, disputados na Europa.",
+        "ressalvas": "O estádio exato da partida contra a Polônia na Inglaterra ainda não foi definido.",
+        "lados": "",
+        "data_do_fato": "29/12/2026",
+        "veredito": "PASSA",
+        "motivo": "A notícia é recente, oficializada pela CBF e amplamente confirmada pelas matérias fornecidas sem divergências ou exageros.",
+        "ajustes": [
+          "rebaixei \"O jogo contra a Polônia será no dia 26 de março de…\" (só 0 veículo reconhecido entre jornalcruzeiro.com.br, vitorianews.com.br, clicrdc.com.br, futebolgratuitobrasil.com)",
+          "rebaixei \"O jogo contra a Suécia será no dia 30 de março de …\" (só 0 veículo reconhecido entre jornalcruzeiro.com.br, vitorianews.com.br, clicrdc.com.br, futebolgratuitobrasil.com)"
+        ]
+      },
+      "fontes": [
+        {
+          "n": 1,
+          "titulo": "Seleção jogará com Suéciae Polônia em março",
+          "url": "https://www.jornalcruzeiro.com.br/esporte/noticias/2026/12/770472-selecao-jogara-com-sueciae-polonia-em-marco.html",
+          "dominio": "jornalcruzeiro.com.br",
+          "data": "Wed, 30 Dec 2026 00:34:15 GMT",
+          "trecho": "Carlo Ancelotti aprovou a escolha dos adversários A cobrança por adversários mais fortes na seleção brasileira vai ser atendida já na abertura de amistosos em 2027. A Confederação Brasileira de Futebol (CBF) anunciou ontem (29) que os adversários da Data Fifa de março serão europeus: Polônia e Suécia. [...] \"A seleção brasileira já tem seus primeiros compromissos de 2027. A equipe enfrentará Polônia e Suécia em dois amistosos na Europa, dando início à programação de jogos do ano. O primeiro duelo será contra os poloneses, no dia 26 de março, uma sexta-feira, às 16h45 (de Brasília), na Inglaterra. Na sequência, o Brasil encara a Suécia, no dia 30 de março, uma terça-feira, às 15h45 (de Brasília), em território sueco\", revelou a CBF. [...] Ancelotti aprovou a escolha dos oponentes. \"Nosso planejamento era enfrentar seleções europeias nesta janela, e estamos cumprindo esse objetivo. Queremo",
+          "completo": "Carlo Ancelotti aprovou a escolha dos adversários A cobrança por adversários mais fortes na seleção brasileira vai ser atendida já na abertura de amistosos em 2027. A Confederação Brasileira de Futebol (CBF) anunciou ontem (29) que os adversários da Data Fifa de março serão europeus: Polônia e Suécia. Depois de duelos sem graça com as frágeis Singapura, Índia e Austrália (esta duas vezes), a entidade foi bastante questionada sobre qual serventia tinham as observações. Ciente de que precisa enfrentar os mais fortes, Ancelotti vai à Europa encarar os rivais do continente. \"A seleção brasileira já tem seus primeiros compromissos de 2027. A equipe enfrentará Polônia e Suécia em dois amistosos na Europa, dando início à programação de jogos do ano. O primeiro duelo será contra os poloneses, no dia 26 de março, uma sexta-feira, às 16h45 (de Brasília), na Inglaterra. Na sequência, o Brasil encara a Suécia, no dia 30 de março, uma terça-feira, às 15h45 (de Brasília), em território sueco\", revelou a CBF. A escolha de adversários europeus faz parte do planejamento do Departamento de Seleções Masculinas da CBF, \"que busca proporcionar diferentes experiências à equipe, fortalecer o processo de preparação e contribuir para a afirmação da seleção brasileira visando às próximas competições\", diz a entidade. Ancelotti aprovou a escolha dos oponentes. \"Nosso planejamento era enfrentar seleções europeias nesta janela, e estamos cumprindo esse objetivo. Queremos manter a filosofia de jogar contra equipes de diferentes escolas do futebol, conhecer outras características e continuar evoluindo como equipe. Polônia e Suécia serão dois adversários importantes nesse processo\", comemorou Ancelotti. A satisfação pela escolha também atingiu os treinadores das seleções oponentes nesta Data Fifa, já que poloneses e suecos são admiradores confessos do futebol verde e amarelo. \"É uma oportunidade fantástica de testar nossas forças contra um adversário de alto nível já nesta primavera, avaliar em que estágio estamos e continuar evoluindo como equipe antes das eliminatórias para a Eurocopa\", disse Graham Potter, treinador da Suécia. \"Para nós, será um excelente teste, mas também uma grande celebração do futebol\", completou Jan Urban, o comandante polonês. (Estadão Conteúdo)",
+          "manchete": false
+        },
+        {
+          "n": 2,
+          "titulo": "Brasil enfrenta Polônia e Suécia em março nos primeiros jogos de 2027 - Vitória News",
+          "url": "https://vitorianews.com.br/brasil-enfrenta-polonia-e-suecia-em-marco-nos-primeiros-jogos-de-2027",
+          "dominio": "vitorianews.com.br",
+          "data": "Wed, 30 Dec 2026 10:23:03 GMT",
+          "trecho": "Seleção de Carlo Ancelotti joga na Inglaterra no dia 26 e visita os suecos quatro dias depois A seleção brasileira masculina fará seus dois primeiros jogos de 2027 na Europa. A Confederação Brasileira de Futebol (CBF) anunciou nesta terça-feira (29) amistosos contra a Polônia e a Suécia, marcados para 26 e 30 de março. [...] O técnico Carlo Ancelotti afirmou que os amistosos fazem parte da estratégia de enfrentar seleções com estilos diferentes para desenvolver a equipe. O Brasil leva vantagem no retrospecto contra os dois adversários. [...] Contra a Suécia, o Brasil tem dez vitórias, três empates e duas derrotas em 15 jogos. O confronto mais recente foi em agosto de 2012, quando a seleção venceu por 3 a 0, com dois gols de Alexandre Pato e um de Leandro Damião. A partida de 2012 foi disputada no estádio Råsunda, o mesmo local onde o Brasil conquistou seu primeiro título mundial, em 1958",
+          "completo": "Seleção de Carlo Ancelotti joga na Inglaterra no dia 26 e visita os suecos quatro dias depois A seleção brasileira masculina fará seus dois primeiros jogos de 2027 na Europa. A Confederação Brasileira de Futebol (CBF) anunciou nesta terça-feira (29) amistosos contra a Polônia e a Suécia, marcados para 26 e 30 de março. O primeiro compromisso será contra os poloneses, na sexta-feira, 26 de março, às 16h45, pelo horário de Brasília. A partida será disputada na Inglaterra, em estádio ainda a definir. Na terça-feira seguinte, dia 30, o Brasil enfrenta a Suécia em território sueco, às 15h45, também pelo horário de Brasília. O técnico Carlo Ancelotti afirmou que os amistosos fazem parte da estratégia de enfrentar seleções com estilos diferentes para desenvolver a equipe. O Brasil leva vantagem no retrospecto contra os dois adversários. O duelo com a Polônia será o primeiro em 30 anos. No último encontro, em fevereiro de 1997, a equipe comandada por Zagallo venceu por 4 a 2 no Serra Dourada, em Goiânia, com dois gols de Ronaldo e dois de Giovanni. Em 12 partidas entre as seleções, o Brasil soma nove vitórias, dois empates e uma derrota. Contra a Suécia, o Brasil tem dez vitórias, três empates e duas derrotas em 15 jogos. O confronto mais recente foi em agosto de 2012, quando a seleção venceu por 3 a 0, com dois gols de Alexandre Pato e um de Leandro Damião. A partida de 2012 foi disputada no estádio Råsunda, o mesmo local onde o Brasil conquistou seu primeiro título mundial, em 1958, ao vencer a própria Suécia na final. O estádio foi demolido depois daquele amistoso.",
+          "manchete": false
+        },
+        {
+          "n": 3,
+          "titulo": "Seleção Brasileira enfrenta Polônia e Suécia em 2027",
+          "url": "https://clicrdc.com.br/esporte/selecao-brasileira-enfrenta-polonia-e-suecia-nos-primeiros-amistosos-de-2027",
+          "dominio": "clicrdc.com.br",
+          "data": "Wed, 30 Dec 2026 10:47:20 GMT",
+          "trecho": "A Seleção Brasileira masculina já tem os primeiros compromissos de 2027 definidos. A Confederação Brasileira de Futebol (CBF) anunciou nesta terça-feira (29) dois amistosos contra equipes europeias: Polônia e Suécia. As partidas serão disputadas nos dias 26 e 30 de março. [...] O primeiro confronto será contra a Polônia, na sexta-feira (26), às 16h45, pelo horário de Brasília. O jogo acontecerá na Inglaterra, mas o estádio ainda não foi definido. Na sequência, o Brasil enfrenta a Suécia no dia 30, a partir das 15h45. Quando serão os amistosos do Brasil contra Polônia e Suécia? A programação divulgada pela CBF prevê dois jogos em um intervalo de quatro dias: [...] O que Carlo Ancelotti espera dos amistosos? O treinador polonês, Jan Urban, também destacou a importância de enfrentar o Brasil. Já Graham Potter, comandante da Suécia, afirmou que a partida será uma oportunidade para avaliar o ",
+          "completo": "A Seleção Brasileira masculina já tem os primeiros compromissos de 2027 definidos. A Confederação Brasileira de Futebol (CBF) anunciou nesta terça-feira (29) dois amistosos contra equipes europeias: Polônia e Suécia. As partidas serão disputadas nos dias 26 e 30 de março. O primeiro confronto será contra a Polônia, na sexta-feira (26), às 16h45, pelo horário de Brasília. O jogo acontecerá na Inglaterra, mas o estádio ainda não foi definido. Na sequência, o Brasil enfrenta a Suécia no dia 30, a partir das 15h45. Quando serão os amistosos do Brasil contra Polônia e Suécia? A programação divulgada pela CBF prevê dois jogos em um intervalo de quatro dias: - 26 de março, às 16h45: Brasil x Polônia, na Inglaterra. - 30 de março, às 15h45: Suécia x Brasil, na Suécia. Os locais exatos das partidas ainda não foram divulgados. O técnico Carlo Ancelotti afirmou que a escolha dos adversários busca colocar a equipe diante de diferentes estilos de futebol. Como é o retrospecto da Seleção Brasileira contra a Polônia? O Brasil tem vantagem no histórico de confrontos com a Polônia. Em 12 partidas disputadas, foram nove vitórias brasileiras, dois empates e apenas uma derrota. A Seleção marcou 37 gols e sofreu 19. As equipes voltarão a se enfrentar após 30 anos. O último duelo aconteceu em 26 de fevereiro de 1997, quando o Brasil venceu por 4 a 2, em amistoso realizado no Serra Dourada, em Goiânia. Giovanni e Ronaldo, duas vezes cada, marcaram os gols brasileiros. Qual é o histórico de confrontos entre Brasil e Suécia? Contra a Suécia, o retrospecto brasileiro também é favorável. Em 15 partidas, a Seleção Brasileira conquistou dez vitórias, empatou três vezes e perdeu duas. Foram 35 gols marcados e 17 sofridos. O último encontro ocorreu em 15 de agosto de 2012. Na ocasião, o Brasil venceu por 3 a 0, com gols de Leandro Damião e Alexandre Pato, que balançou as redes duas vezes. A Suécia também faz parte da história do futebol brasileiro. Foi contra os europeus que a Seleção conquistou seu primeiro título mundial, em 1958. O que Carlo Ancelotti espera dos amistosos? Segundo Carlo Ancelotti, os confrontos serão importantes para observar diferentes características de jogo e dar sequência ao desenvolvimento da equipe. O treinador polonês, Jan Urban, também destacou a importância de enfrentar o Brasil. Já Graham Potter, comandante da Suécia, afirmou que a partida será uma oportunidade para avaliar o estágio da equipe diante de um adversário de alto nível. Os amistosos abrem a agenda da Seleção Brasileira em 2027, com dois testes internacionais diante de equipes europeias.",
+          "manchete": false
+        },
+        {
+          "n": 4,
+          "titulo": "Brasil enfrentará duas seleções europeias na primeira Data Fifa de 2027 - Leandro Xavier",
+          "url": "https://www.leandroxavier.blog.br/2026/12/30/brasil-enfrentara-duas-selecoes-europeias-na-primeira-data-fifa-de-2027",
+          "dominio": "leandroxavier.blog.br",
+          "data": "Wed, 30 Dec 2026 05:10:09 GMT",
+          "trecho": "Paulo Vitor Castro – Rios de Notícias MANAUS (AM) – A Seleção Brasileira já tem os primeiros adversários definidos para 2027. A Confederação Brasileira de Futebol (CBF) anunciou, nesta terça-feira, 29/12, dois amistosos contra Polônia e Suécia, durante a Data Fifa de março. Ambos os jogos acontecerão em território europeu. [...] O primeiro compromisso será contra a Seleção Polonesa, no dia 26 de março, sexta-feira, às 15h45 (horário de Manaus). A partida será realizada na Inglaterra, ainda não tem estádio definido. Quatro dias depois, no dia 30 de março, terça-feira, a Amarelinha enfrenta a Suécia, às 14h45 (horário de Manaus). O confronto será disputado em território sueco, também sem estádio confirmado. [...] A entidade justificou a escolha dos adversários com base no ranking da FIFA. Segundo a entidade, entre as seleções europeias disponíveis para os amistosos, Suécia e Polônia ocupam",
+          "completo": "",
+          "manchete": false
+        },
+        {
+          "n": 5,
+          "titulo": "Seleção Brasileira define primeiros adversários de 2027",
+          "url": "https://www.futebolgratuitobrasil.com/2026/12/selecao-brasileira-define-primeiros.html",
+          "dominio": "futebolgratuitobrasil.com",
+          "data": "Wed, 30 Dec 2026 00:37:00 GMT",
+          "trecho": "A Seleção Brasileira já conhece seus primeiros adversários de 2027. Nesta terça-feira, 29, a Confederação Brasileira de Futebol (CBF) confirmou a realização de dois amistosos contra Polônia e Suécia, que serão disputados na Europa durante a Data Fifa de março. [...] O primeiro compromisso da equipe comandada por Carlo Ancelotti será diante dos poloneses, no dia 26 de março, às 16h45 (horário de Brasília), na Inglaterra. Quatro dias depois, o Brasil enfrentará a Suécia, às 15h45, em território sueco. [...] Apesar das recentes mudanças na estrutura do departamento de futebol da CBF, com as saídas de Rodrigo Caetano e Cícero Souza, Ancelotti segue prestigiado no cargo e possui contrato até a Copa do Mundo de 2030. Confira os próximos jogos da Seleção Brasileira: - 26/03 – Brasil x Polônia: 16h45, na Inglaterra; - 30/03 – Suécia x Brasil: 15h45, na Suécia.",
+          "completo": "",
+          "manchete": false
+        },
+        {
+          "n": 6,
+          "titulo": "Quais seleções europeias o Brasil vai enfrentar em março? Veja os amistosos",
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQRnlXSlZ0RWFLakhHQ2k5b0cwMUMxQnpSMzc5TV8xTjJpS2pma3N2endYMmM0QVA5S0w0d1l2OTVXOHpEa1lQQ05kekljMDB3UC1KQzhpT2dVVzZrclNYOG5PUVBTaXRUUDNGZ1FHSTRFUjJ1YmVtLXFuWkdHb2pTR1hlVmNMSmM1XzRvQWhYSmlOb0FFbmN1V3N2SDRvS01oNjFF?oc=5",
+          "dominio": "exame.com",
+          "data": "2027-01-01",
+          "trecho": "Quais seleções europeias o Brasil vai enfrentar em março? Veja os amistosos",
+          "completo": "",
+          "manchete": true
+        },
+        {
+          "n": 7,
+          "titulo": "CBF confirma amistosos da seleção contra Polônia e Suécia para abrir calendário de 2027",
+          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPNkg2dFJlUmlVQ2gxRERwOHpjLUQ2UUdTX1ZnSmN0SldDbkhTSk9UMzd2YndrRDVhMWVDSEZ0azZYSnBrZDlBdXA0eWZIME5qLTg4MXJHakc1YjNaSW9ZdFI1XzdwVl81LUJjTWNmRjJCUEw0TDNrUndhRlFaVDVYMEF0bkRBMl9OMmR5cFEyb3ZTaXRER3JWN3JoWVhQSXQ1cmZfTmlJVDVESGRZa3dobFU5SEQ3QTJOa0Q3MGRuZUNHbFZNN2pHZzBsZEY?oc=5",
+          "dominio": "goal.com",
+          "data": "2026-12-30",
+          "trecho": "CBF confirma amistosos da seleção contra Polônia e Suécia para abrir calendário de 2027",
+          "completo": "",
+          "manchete": true
+        },
+        {
+          "n": 8,
+          "titulo": "SELEÇÃO BRASILEIRA DEFINE PRIMEIROS AMISTOSOS DE 2027 CONTRA POLÔNIA E SUÉCIA",
+          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNT1c4Q2E1QVF0WENuc3NNRlJiY2Jua2VUMG5xc1dleFM0NEZVbEZWU0tCT3oxR09NSWdrSUx0cEVad3VBcW8wR3VFMWZpay0zb0k4dzRKSUw4SF96a0tvbS1tLW1kT0MxcktWMVpZdFJqVlNhWGJlOV9YN2xUZHowR0FVZHhSU2d0Sm0tcXdaYkxoSlBoQWlUYUpxMm1HbG4zSzVVeUdvWWF0TzlabUhfRU5TR2ZEdw?oc=5",
+          "dominio": "redetv.uol.com.br",
+          "data": "2026-12-30",
+          "trecho": "SELEÇÃO BRASILEIRA DEFINE PRIMEIROS AMISTOSOS DE 2027 CONTRA POLÔNIA E SUÉCIA",
+          "completo": "",
+          "manchete": true
+        },
+        {
+          "n": 9,
+          "titulo": "Seleção brasileira abre 2027 com amistosos contra Polônia e Suécia",
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOYm82eC1kTWEzX0hUd1lpUnJiY0p4RnNKdE1qNGdYMGEtMVRMcDlkc29CRUc1SThUcjhhYVplNnVOSUNtUXNoSEpFeXBrcUNnRWJtOFRGVEtyWGIwMFNjakZCcmkxclJ6Z0ZTNWJ5ejhMeHUxekZwY0d4VFE0T05OTV81bHktcTFsdnF5YkNfRlJwX3R6Ukg4VGF2MU8?oc=5",
+          "dominio": "enfoquems.com.br",
+          "data": "2027-01-01",
+          "trecho": "Seleção brasileira abre 2027 com amistosos contra Polônia e Suécia",
+          "completo": "",
+          "manchete": true
+        }
+      ],
+      "n": 4
+    }
+  ],
+  "roteiro": {
+    "gancho_fala": "Palmeiras conquista o pentacampeonato da Copa do Brasil.",
+    "gancho_tela": "Palmeiras: pentacampeão da Copa do Brasil",
+    "cenas": [
+      {
+        "noticia": 1,
+        "fala": "O Palmeiras conquistou o pentacampeonato da Copa do Brasil ao vencer o Grêmio por dois a um na grande final do torneio.",
+        "tela": "Palmeiras é pentacampeão da Copa do Brasil",
+        "editoria": "copas",
+        "destaque": "2 x 1",
+        "imagens": [
+          "soccer stadium crowd celebration",
+          "football team lifting trophy",
+          "gold confetti falling stadium"
+        ],
+        "imagem_ia": "A football stadium at night with golden confetti falling, players celebrating on the pitch from behind.",
+        "imagem_mostra": "gramado de estádio de futebol com comemoração e confetes dourados",
+        "imagem_evita": "futebol americano, comemoração vazia, quadra coberta",
+        "carimbo": "CAMPEÃO",
+        "contexto": "placar da final do torneio",
+        "de": "Grêmio",
+        "detalhes": [
+          "2 x 1"
+        ],
+        "itens": [
+          "Palmeiras x Grêmio"
+        ],
+        "liga": "Copa do Brasil",
+        "modelo": "titulo",
+        "nome": "Palmeiras",
+        "para": "Palmeiras",
+        "imagem_prompt": "soccer stadium crowd celebration"
+      },
+      {
+        "noticia": 2,
+        "fala": "No futebol internacional, Endrick sofreu uma fratura no pé e vai passar por cirurgia, segundo anúncio do Real Madrid.",
+        "tela": "Endrick sofre fratura e passa por cirurgia",
+        "editoria": "futebol internacional",
+        "destaque": "Fratura no pé",
+        "imagens": [
+          "football player sitting on bench",
+          "stadium tunnel view dim light",
+          "medical cross symbol turf"
+        ],
+        "imagem_ia": "A football player sitting on the bench alone in a stadium, viewed from behind.",
+        "imagem_mostra": "jogador de futebol sentado no banco de reservas em estádio vazio",
+        "imagem_evita": "hospital, cirurgia real, outro esporte",
+        "carimbo": "LESÃO",
+        "contexto": "anúncio oficial do clube espanhol",
+        "de": "Real Madrid",
+        "detalhes": [
+          "Cirurgia"
+        ],
+        "itens": [
+          "Endrick"
+        ],
+        "liga": "",
+        "modelo": "lesao",
+        "nome": "Endrick",
+        "para": "Real Madrid",
+        "imagem_prompt": "football player sitting on bench"
+      },
+      {
+        "noticia": 3,
+        "fala": "E tem mais: a Confederação Brasileira de Futebol confirmou dois amistosos da Seleção Brasileira para março de dois mil e vinte e sete, contra a Polônia e contra a Suécia.",
+        "tela": "Seleção enfrenta Polônia e Suécia em março",
+        "editoria": "seleção",
+        "destaque": "Dois amistosos",
+        "imagens": [
+          "soccer players shaking hands pitch",
+          "stadium floodlights evening sky",
+          "football training cones grass"
+        ],
+        "imagem_ia": "A football stadium with bright floodlights shining on a green grass pitch at night.",
+        "imagem_mostra": "estádio de futebol iluminado à noite para partida internacional",
+        "imagem_evita": "futebol americano, basquete, torcida sem estádio",
+        "carimbo": "EM NEGOCIAÇÃO",
+        "contexto": "Data Fifa de março",
+        "de": "Brasil",
+        "detalhes": [
+          "março de 2027"
+        ],
+        "itens": [
+          "Polônia",
+          "Suécia"
+        ],
+        "liga": "Amistoso da Seleção",
+        "modelo": "negociacao",
+        "nome": "Seleção Brasileira",
+        "para": "Europa",
+        "imagem_prompt": "soccer players shaking hands pitch"
+      },
+      {
+        "noticia": 5,
+        "fala": "No Brasileirão, o Corinthians inicia dois mil e vinte e sete impedido de registrar reforços por causa de dois transfer bans da Fifa, com dívida estimada em cerca de dezesseis milhões de reais.",
+        "tela": "Corinthians sofre dois transfer bans da Fifa",
+        "editoria": "Brasileirão",
+        "destaque": "R$ 16 mi",
+        "imagens": [
+          "stadium gate locked rusty",
+          "football referee holding yellow card",
+          "empty soccer field morning"
+        ],
+        "imagem_ia": "A football referee holding a yellow card on a grass pitch, viewed from behind.",
+        "imagem_mostra": "árbitro de futebol em gramado segurando cartão em partida",
+        "imagem_evita": "futebol americano, tribunal real, cartório",
+        "carimbo": "DECISÃO",
+        "contexto": "dívida relacionada aos transfer bans",
+        "de": "Fifa",
+        "detalhes": [
+          "R$ 16 mi",
+          "2 transfer bans"
+        ],
+        "itens": [
+          "Corinthians"
+        ],
+        "liga": "Brasileirão",
+        "modelo": "tribunal",
+        "nome": "Corinthians",
+        "para": "Corinthians",
+        "imagem_prompt": "stadium gate locked rusty"
+      }
+    ],
+    "titulo": "Palmeiras campeão da Copa do Brasil e mais | VARzeiro",
+    "descricao": "Giro da bola traz o penta do Palmeiras na Copa do Brasil, a lesão de Endrick no Real Madrid, amistosos da Seleção e a situação do Corinthians.",
+    "pergunta": "Qual foi o melhor momento da temporada para o seu time? 👇",
+    "hashtags": [
+      "futebol",
+      "copadobrasil",
+      "palmeiras"
+    ],
+    "cartao_avisos": [],
+    "fechamento_fala": "Esse foi o giro da bola do VARzeiro. Amanhã tem mais: segue o canal.",
+    "fechamento_tela": "Amanhã tem *mais*",
+    "serie": "Giro da bola"
+  },
+  "duracao_estimada": 52,
+  "alertas": [],
+  "historico": [
+    {
+      "ts": "2027-01-01T13:37:15.781Z",
+      "acao": "criada"
+    },
+    {
+      "ts": "2027-01-01T13:40:03.603Z",
+      "acao": "ajuste: O revisor do canal achou estes problemas. Corrija TODOS, mudando só o texto (os fatos e as fontes não mudam):\n- notícia "
+    },
+    {
+      "ts": "2027-01-01T13:40:19.870Z",
+      "acao": "ajuste: O revisor do canal achou estes problemas. Corrija TODOS, mudando só o texto (os fatos e as fontes não mudam):\n- detalhe "
+    },
+    {
+      "ts": "2027-01-01T13:40:31.985Z",
+      "acao": "revisor: aprovar depois de 2 correção(ões)"
+    },
+    {
+      "ts": "2027-01-01T13:40:54.097Z",
+      "acao": "aprovada"
+    },
+    {
+      "ts": "2027-01-01T13:40:54.098Z",
+      "acao": "aprovada pelo agente revisor"
+    }
+  ],
+  "piloto_assuntos": {
+    "grupo": "normal",
+    "oferecidos": [
+      "luighi",
+      "alan patrick",
+      "copa são paulo de futebol júnior",
+      "spfc",
+      "courtois"
+    ]
+  },
+  "descartes_edicao": 0,
+  "revisor": {
+    "modo": "sozinho",
+    "problemas": [
+      "revisor: abertura: Troque a frase por uma saudação rápida ou chamada forte em vez de ler o primeiro assunto."
+    ],
+    "decisao": "aprovar",
+    "motivos": [],
+    "avisos": [
+      "ficou assim (forma, não conteúdo): revisor: abertura: Troque a frase por uma saudação rápida ou chamada forte em vez de ler o primeiro assunto."
+    ],
+    "tentativas": 2,
+    "passos": [
+      "ajustar (3 problemas)",
+      "ajustar (2 problemas)",
+      "aprovar"
+    ],
+    "em": "2027-01-01T13:40:31.985Z"
+  },
+  "versao": 3,
+  "redator": {
+    "corrigiu": [],
+    "recusou": [],
+    "barrou": [],
+    "avisos": [],
+    "em": "2027-01-01T13:40:31.985Z",
+    "vez": 1
+  },
+  "placar_ontem": null,
+  "telegram_msg": 378,
+  "mensagens": [
+    376,
+    377,
+    378
+  ],
+  "aprovada_em": "2027-01-01T13:40:54.097Z",
+  "producao_pedida": "2027-01-01T13:40:54.097Z"
+}
