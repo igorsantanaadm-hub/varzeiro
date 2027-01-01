@@ -56,7 +56,8 @@ Escreva quem fez o quê: "Atlético procura Rodrigo Caetano", não "Rodrigo Caet
 NÃO PROMETA na tela nem na abertura o que o vídeo não mostra: o canal não passa trecho de jogo, então nada de "golaço",
 "veja o gol", "assista", "olha esse lance". Diga o fato: "Mbappé marca e Real vence o Arsenal".
 FATOS: use SOMENTE os fatos checados e as afirmações confirmadas. NUNCA invente placar, autor do gol, minuto, valor de
-contratação, posição na tabela ou consequência. Respeite as ressalvas.
+contratação, posição na tabela ou consequência. Respeite as ressalvas: se uma diz que o negócio ainda depende de algo (assinatura,
+exame, acordo entre clubes), a FALA diz isso também ("falta só assinar"). Ressalva sobre qual matéria trouxe o detalhe não vai para a fala.
 
 ESTRUTURA (flexível — siga o que as notícias pedem, não uma fórmula):
 - Escolha de {NMIN} a {NMAX} notícias da lista (pode deixar de fora a que for fraca) e ponha em ORDEM DE IMPACTO.
@@ -338,7 +339,10 @@ O TOM É ESTE (exemplos aprovados; copie o ritmo, nunca os fatos):
 REGRAS:
 - A fala explica o que se vê naquela cena, com o nome de quem está em destaque. Só afirme o FATO CONFIRMADO da cena e o que o desenho mostra.
   Nada de memória: nenhum título, ano, gol, jogo ou característica que não esteja ali. A consequência que a cena descreve como "problema" pode.
-- Cena de "saída" é análise: "a saída seria", "poderia". Nunca diga placar, quem venceria, quem é melhor ou favorito.
+- Cena de "saída" é análise: "a saída seria", "poderia".
+- DUELO: o vídeo imagina o confronto, não conta um jogo que aconteceu. O jeito de jogar de cada um é fato ("Júnior saía da lateral"); o efeito no OUTRO time é suposição,
+  sempre com "-ria" ("a Holanda ficaria sem saber quem marca", nunca "ficava"). Em inglês, "would".
+- Nunca diga placar, quem venceria, quem é melhor ou favorito.
 - Cada fala: 1 a 3 frases curtas, de 10 a 24 palavras no total. A capa: até 14 palavras, com uma pergunta que cita jogador ou problema concreto.
 - Todo número POR EXTENSO na fala, inclusive formação ("quatro três três") e o ano do time ("oitenta e dois").
 - Português certo, com TODOS os acentos (até, saída, não, você, tática, adversário). Time histórico: verbos no passado. Time em alta: presente.
@@ -360,6 +364,7 @@ Compare cada fala com o FATO CONFIRMADO e com o que a cena mostra. Liste em "pro
 - contradiz o desenho ou cita o jogador errado;
 - número diferente dos fatos; formação errada;
 - diz ou sugere placar, vencedor, favorito ou quem é melhor; trata a "saída" como se tivesse acontecido;
+- no duelo, conta como acontecido o efeito de um time no outro ("o Brasil sofria"): o confronto é imaginado, o certo é "sofreria";
 - deboche de clube, jogador ou torcida; erro de português; frase confusa em voz alta; inglês que diz outra coisa.
 Explicar em outras palavras o que o desenho mostra NÃO é problema. Não aponte gosto. Tudo certo: lista vazia. Responda em JSON.`;
 const TATICA_VIDEO = `

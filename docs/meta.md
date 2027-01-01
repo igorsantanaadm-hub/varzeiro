@@ -83,5 +83,5 @@ Se der erro "não achei o endereço do Worker": abra **Workers & Pages** uma vez
 - Se a publicação falhar, ele tenta de novo em 20 min (até 3 vezes) e avisa.
 - Para ver o que está agendado: /fila no Telegram.
 - Se o robô estiver produzindo um vídeo na hora marcada, a publicação espera ele terminar (alguns minutos).
-- A legenda leva as manchetes, os veículos de cada notícia e o aviso de IA. Na primeira publicação, confira no app se a Meta mostrou o
-  rótulo "Informações de IA"; se não, dá para marcar à mão no post.
+- A legenda leva as manchetes, os veículos de cada notícia. A marcação oficial de IA vai junto (`is_ai_generated`, 31/12/2026). Na primeira publicação,
+  confira no app se o rótulo de IA apareceu nas duas redes; se não, dá para marcar à mão no post.

@@ -351,3 +351,9 @@
 - Só escalação e formação da ESPN (sem pesquisa). Temas: Abel, Guardiola, Simeone, Arteta e Deschamps, conferidos um a um; menos de 4 desenhos, troca o tema.
 - Formações novas: 3-4-1-2 e 3-1-4-2 (valem para todos os tipos). A legenda agora troca por algarismo também no começo da frase ("Dois mil e...").
 - Problema: a sigla do time muda na ESPN em português (MNC virou MCI). Klopp, Ancelotti e Inzaghi ficaram fora: só 3 desenhos completos.
+
+## 31/12/2026 — [motor] ressalva na fala, duelo como suposição, Coventry e marcação de IA na Meta
+- Conferência dos vídeos do dia (pedido do Igor): o giro disse "acertaram" com a assinatura pendente, e o duelo Brasil 82 x Holanda 74 contou como fato um confronto imaginado. Agora o código barra os dois (`regras.js → ressalvaPerdida`, `tatica.js → efeitoComoFato`).
+- "Conventry City" vem errado da ESPN: trocado no `config.yml → placar.nomes`, também nos jogos já gravados que o resumo de domingo reaproveita.
+- Instagram e Facebook passam a receber a marcação oficial de IA (`is_ai_generated`), como TikTok e YouTube. As frases de IA continuam fora da legenda e da tela.
+- Nas 53 pautas gravadas, a trava da ressalva só pegou o caso real (V261231-1). +1 teste. Falta ver no app se o rótulo aparece, sobretudo no Facebook (o robô usa a API v23.0).

@@ -258,7 +258,7 @@ function cenasDoDuelo(A, B, jogA, jogB) {
   for (const [dono, j] of [['A', a], ['B', b]]) {
     const d = montarDuelo(times, dono, j.movimento, j.lado), rival = dono === 'A' ? 'B' : 'A', R = RESPOSTAS[j.movimento];
     const nomes = (l, bl) => ' · em destaque: ' + bl.olha.filter(x => x[0] === l).map(x => times[l].jogadores[x.slice(1)].nome).join(', ');
-    lista.push({ papel: 'jogada', lado: dono, movimento: j.movimento, bloco: d.ataque, fato: times[dono].nome + ': ' + j.fato, mostra: times[dono].nome + ' ataca: ' + MOVIMENTOS[j.movimento].diz + '. Problema para o ' + times[rival].nome + ': ' + R.problema + nomes(dono, d.ataque) },
+    lista.push({ papel: 'jogada', lado: dono, movimento: j.movimento, bloco: d.ataque, rival: times[rival].nome, fato: times[dono].nome + ': ' + j.fato, mostra: times[dono].nome + ' ataca: ' + MOVIMENTOS[j.movimento].diz + '. Problema que isso criaria para o ' + times[rival].nome + ' (suposição: use "ficaria", "sofreria"): ' + R.problema + nomes(dono, d.ataque) },
       { papel: 'resposta', lado: dono, bloco: d.resposta, mostra: 'a saída do ' + times[rival].nome + ' (é análise: use "a saída", "poderia"): ' + R.diz + nomes(rival, d.resposta) });
   }
   return lista;
@@ -283,6 +283,15 @@ const RUINS = /\b(venceria|ganharia|perderia|golearia|empataria|favorito|quem (?
 const SEM_ACENTO = /(?<![\p{L}])(ate|saida|nao|voce|tatica|adversario|entao|tambem|area|so|proprio|espaco|direcao|posicao|marcacao|pressao|atras|tres|analise|rapido|proximo|historico|\p{L}+(?:cao|coes))(?![\p{L}])/iu;
 // Mesmo técnico: a escalação diz onde o jogador ficava, não o que ele fazia (31/12: a IA escreveu "apoiava" e "serviam" sem fonte)
 const ACAO = /\b(arm|serv|apoi|marc|cobr|cri|recu|sub|desc|flutu|circul|press|ataca|corr|distribu|lanc|finaliz|proteg|infiltr|invert|troc)(ava|avam|ia|iam|ou|aram|iu|iram|va|vam|ando|endo|indo)\b/;
+// Duelo: o vídeo imagina o confronto, não conta um jogo. Frase que fala do rival no passado ("o Brasil sofria") conta como fato o que é suposição (31/12/2026).
+const PASSADO = /\b\w{2,}(ava|avam|ia|iam|ou|aram|eu|eram|iu|iram)\b/, SUPOE = /\b\w*[aei]ria(m)?\b/;
+function efeitoComoFato(pt, rival) {
+  const nome = r.norm(rival).replace(/\b\d+\b/g, ' ').replace(/\s+/g, ' ').trim();
+  return !nome ? '' : String(pt).split(/(?<=[.!?])\s+/).find(f => {
+    const t = ' ' + r.norm(f) + ' ';
+    return t.includes(' ' + nome + ' ') && PASSADO.test(t.replaceAll(' ' + nome + ' ', ' ')) && !SUPOE.test(t);
+  }) || '';
+}
 // Conferência do texto pelo código (puro, testável): devolve [{ cena, problema }]
 function conferirTexto(k, cenas, cfg = {}) {
   const probs = [], porN = new Map((k.cenas || []).map(x => [Number(x.n), x]));
@@ -295,6 +304,8 @@ function conferirTexto(k, cenas, cfg = {}) {
     if (/\d/.test(x.pt)) diz('número em algarismo na fala: escreva por extenso');
     const t = r.norm(x.pt);
     if (c0.papel === 'ano' && ACAO.test(t)) diz('diga só onde o jogador ficava, não o que ele fazia: "' + t.match(ACAO)[0] + '"');
+    const inventou = c0.rival && efeitoComoFato(x.pt, c0.rival);
+    if (inventou) diz('o duelo é imaginário: o efeito no ' + c0.rival + ' é suposição, use "ficaria", "sofreria": "' + inventou + '"');
     if (RUINS.test(t)) diz('não diga quem venceria nem quem é melhor');
     for (const p of cfg.palavras_proibidas || []) if ((' ' + t + ' ').includes(' ' + r.norm(p) + ' ')) diz('palavra proibida: ' + p);
   });
@@ -479,5 +490,5 @@ async function teste() {
   await c.telegramArquivo('sendVideo', { caption: ('🧪 TESTE da tática — nada foi publicado\n📌 ' + pauta.tema + '\n🎙️ ' + res.voz + '\n\n' + r.legendaRede(pauta, 'instagram')).slice(0, 1000), supports_streaming: true }, { video: res.mp4 });
 }
 
-module.exports = { acertarVolante, uniformeDoClube, trocasDaLegenda, TIPOS, NOMES, ARQ, ehTatica, lerTemas, proximoTipo, votacao, ordenarTemas, registrarVoto, nomeCurto, uniformeEspn, lerTime, timeDaLista, lideres, jogadasDosFatos, cenasDeUmTime, cenasDoDuelo, cenasDoTecnico, carregarTecnico, conferirTexto, fechar, montarPauta, criar, principal, produzir };
+module.exports = { efeitoComoFato, acertarVolante, uniformeDoClube, trocasDaLegenda, TIPOS, NOMES, ARQ, ehTatica, lerTemas, proximoTipo, votacao, ordenarTemas, registrarVoto, nomeCurto, uniformeEspn, lerTime, timeDaLista, lideres, jogadasDosFatos, cenasDeUmTime, cenasDoDuelo, cenasDoTecnico, carregarTecnico, conferirTexto, fechar, montarPauta, criar, principal, produzir };
 if (require.main === module && process.argv[2] === '--teste') teste().catch(async e => { await c.avisarErro('teste da tática', e); process.exit(1); });

@@ -268,6 +268,18 @@ function tempoSemBase(roteiro, noticias) {
   return (roteiro.cenas || []).flatMap((x, i) => relacoesDeTempo(x.fala + ' . ' + x.tela).filter(m => !tem.has(m[1]))
     .map(m => 'cena ' + (i + 1) + ': "' + m[0] + '" não aparece nas matérias: tire, ou diga a data que está nos fatos'));
 }
+// Acordo que ainda falta fechar (31/12/2026): a checagem avisou "falta a assinatura final" e o V261231-1 disse só "acertaram o empréstimo".
+// Se a ressalva diz que o negócio está pendente, a fala daquela notícia tem que dizer também. Puro, testável. "sem fonte" = grave.
+const PENDENTE = /\bfalta\w* .{0,25}(assin|anunci|oficializ|exame)|\b(ainda nao|nenhum \w+) foi .{0,15}(concretizad|oficializad|assinad|fechad)|sujeit[oa] a (formaliza|assinatura|exame)|sem confirmacao de acordo|acordo verbal|ainda est(a|ao) em (fase de )?negociac|nao de contratacao fechada/;
+const AVISA = /\b(falta\w*|ainda|depende\w*|aguarda\w*|encaminh\w*|negoci\w*|propost\w*|propos|pode\w*|quer\w*|deseja\w*|pedi\w*|tenta\w*|busca\w*|conversa\w*|verbal|perto|proxim[oa]s? de|sonda\w*|procur\w*|avalia\w*|planeja\w*|preve|so depois)\b/;
+function ressalvaPerdida(roteiro, noticias) {
+  const porN = new Map((noticias || []).map(n => [n.n, n]));
+  return (roteiro.cenas || []).flatMap((x, i) => {
+    const aviso = String((((porN.get(Number(x.noticia)) || {}).checagem) || {}).ressalvas || '');
+    if (!PENDENTE.test(norm(aviso)) || AVISA.test(norm(x.fala))) return [];
+    return ['cena ' + (i + 1) + ': negócio dado como fechado sem fonte; a checagem avisa que "' + aviso.slice(0, 140) + '": diga na fala o que ainda falta'];
+  });
+}
 // 🧯 estoque de reserva: 1 tema em 4 partes, busca sem limite de data e trava contra palavra que envelhece o vídeo
 const cfgAtemporal = cfg => { const v = cfg.reserva || {};
   return Object.assign({}, cfg, { atemporal: true, noticias_por_giro: 1, noticias_minimo: 1, cenas_por_noticia: PARTES_ATEMPORAL, materias_texto_completo: 5,
@@ -432,6 +444,8 @@ function travas(roteiro, noticias, cfg) {
   if (cfg.atemporal) alertas.push(...tempoSemBase(roteiro, noticias));
   // estoque de reserva: nada que envelheça o vídeo
   if (cfg.atemporal) for (const p of oQueEnvelhece(falas(roteiro).concat(telas(roteiro), [roteiro.descricao, roteiro.pergunta]))) alertas.push('palavra proibida (envelhece o vídeo): "' + p + '"');
+  // ressalva da checagem que sumiu da fala (31/12/2026) → grave
+  alertas.push(...ressalvaPerdida(roteiro, noticias));
   // termos ambíguos (18/12/2026): palavra de caso de polícia fora de notícia policial → grave (o editor troca ou corta)
   alertas.push(...termosAmbiguos(roteiro, noticias, cfg));
   // promessa na tela do que o vídeo não mostra (18/12/2026): "Golaço de Mbappé" sem poder mostrar o gol → grave
@@ -448,7 +462,7 @@ function travas(roteiro, noticias, cfg) {
 // Instagram, Facebook e TikTok: link na legenda NÃO abre, então as fontes vão só com o nome do veículo.
 // YouTube: o título vai em campo próprio (não repete) e os links abrem, então as fontes vão com o link.
 // 31/12/2026 (pedido do Igor): nenhuma legenda traz mais "narrado por IA" nem "sem ligação com os clubes". A marcação oficial de IA
-// do TikTok e do YouTube continua SEMPRE ligada; a Meta não recebe marcação do robô (no Instagram e no Facebook a frase era o único aviso).
+// continua SEMPRE ligada nas 4 redes: TikTok, YouTube e, desde 31/12/2026, Instagram e Facebook (meta.js → ROTULO_IA).
 const AVISO_IA = 'Cada notícia foi checada em 2 veículos (ou fonte oficial) antes da publicação. Imagens ilustrativas.';
 const TAG_MARCA = 'varzeiro';
 const LIMITE_LEGENDA = { youtube: 5000, instagram: 2200, facebook: 2200, tiktok: 2200 };
@@ -519,7 +533,7 @@ function legendaRede(pauta, rede) {
   return texto.slice(0, LIMITE_LEGENDA[rede] || 2200);
 }
 
-module.exports = { ehConfiavel, FONTES_UNICAS_CONFIAVEIS, termosAmbiguos, promessasVisuais, noticiaPolicial, emTitleCase, nomesProprios, capitalizacaoNormal, maiusculasDasTelas,
+module.exports = { ressalvaPerdida, ehConfiavel, FONTES_UNICAS_CONFIAVEIS, termosAmbiguos, promessasVisuais, noticiaPolicial, emTitleCase, nomesProprios, capitalizacaoNormal, maiusculasDasTelas,
   norm, palavras, host, limpa, naoConta, ehOficial, ehReconhecido, RECONHECIDOS, grupoSite, nomeVeiculo, emPortugues, chaves, mesmoAssunto, relevantes,
   dec, lerRss, naoENoticia, ehLance, ehSondagem, intercalar, STATUS, aplicarRegras, fontesUsadas, escolherNoticias,
   PALAVRAS_POR_SEG, FECHAMENTO_FALA, FECHAMENTO_TELA, SERIES, serieDaEdicao, PARTES_ATEMPORAL, oQueEnvelhece, cfgDoFormato, nomeDoCanal, estimarDuracao, numeros, travas,

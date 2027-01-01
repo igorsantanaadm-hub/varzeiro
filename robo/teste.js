@@ -2048,6 +2048,7 @@ import('../cloudflare/largada.mjs').then(L => {
 }).then(async () => {
   await testeVideoSemTelegram();
   await testeYoutubeDireto();
+  await testeErrosDoAr();
   console.log('\n' + n + ' testes passaram.');
 }).catch(e => { console.error(e); process.exit(1); });
 
@@ -2727,5 +2728,36 @@ async function testeYoutubeDireto() {
     k.aplicarAcao(s, 'a0', '09h00', '2026-12-26T12:00:00Z'); assert.ok(!s.youtube_pendente);
   } finally { c.acrescentarJsonl = antesJ; }
   n++; console.log('✅ YouTube direto: API primeiro, uma vez só; API recusou → Buffer; Buffer recusou → pacote à mão');
+}
+async function testeErrosDoAr() { // 31/12/2026: erros achados na conferência dos vídeos do dia (V261231-1 e V261231-2) + marcação de IA na Meta
+  const r = require('./regras'), pl = require('./placar'), tt = require('./tatica'), meta = require('./meta');
+  const nomes = c.lerConfig().placar.nomes;
+  assert.strictEqual(pl.comNomes({ mandante: 'Conventry City', visitante: 'Brentford', gols_mandante: 1 }, nomes).mandante, 'Coventry City');
+  const perdida = (ressalvas, fala) => r.ressalvaPerdida({ cenas: [{ noticia: 1, fala }] }, [{ n: 1, checagem: { ressalvas } }]);
+  const falta = 'Falta a assinatura final do contrato.';
+  assert.ok(/cena 1.*sem fonte/.test(perdida(falta, 'Vasco e São Paulo acertaram o empréstimo do atacante Adson.')[0]));
+  assert.deepStrictEqual(perdida(falta, 'Vasco e São Paulo acertaram o empréstimo de Adson. Falta só assinar.'), []);
+  assert.deepStrictEqual(perdida('Trata-se de uma sondagem, não de contratação fechada.', 'Rodrigo Caetano foi procurado pelo Atlético.'), []);
+  assert.deepStrictEqual(perdida('A duração do contrato aparece em uma fonte só.', 'O Bahia contratou o zagueiro.'), [], 'ressalva sobre fonte não é negócio pendente');
+  const fato = tt.efeitoComoFato;
+  assert.ok(fato('Júnior virava armador. A Holanda ficava sem saber quem marcar.', 'Holanda 74'));
+  assert.ok(!fato('Júnior virava armador. A Holanda ficaria sem saber quem marcar.', 'Holanda 74'));
+  assert.ok(!fato('Quando atacava, Júnior saía da lateral.', 'Holanda 74'), 'o jeito de jogar do próprio time é fato');
+  // Instagram e Facebook recebem a marcação oficial de IA (sem internet: a Meta é de mentira)
+  const arq = require('path').join(require('os').tmpdir(), 'vz-rotulo-' + process.pid + '.mp4'), antes = c.buscar, env = {}, corpos = [];
+  for (const [k, v] of [['META_TOKEN', 'teste'], ['IG_USER_ID', ''], ['FB_PAGE_ID', '']]) { env[k] = process.env[k]; process.env[k] = v; }
+  require('fs').writeFileSync(arq, 'x');
+  c.buscar = async (url, o = {}) => {
+    if (o.method === 'POST' && o.body instanceof URLSearchParams) corpos.push([url, o.body]);
+    const j = /\/me\?/.test(url) ? { id: 'P', instagram_business_account: { id: 'I' } } : /(media|video_reels)\?/.test(url) ? { data: [] }
+      : { id: 'X', video_id: 'V', uri: 'https://envio', upload_url: 'https://envio', status_code: 'FINISHED' };
+    return { ok: true, status: 200, json: async () => j };
+  };
+  try { await meta.publicarInstagram(arq, 'legenda'); await meta.publicarFacebook(arq, 'legenda'); }
+  finally { c.buscar = antes; require('fs').rmSync(arq, { force: true }); for (const k of Object.keys(env)) if (env[k] === undefined) delete process.env[k]; else process.env[k] = env[k]; }
+  const ia = f => corpos.find(f)[1].get('is_ai_generated');
+  assert.strictEqual(ia(([u]) => /\/I\/media$/.test(u)), 'true');
+  assert.strictEqual(ia(([, b]) => b.get('upload_phase') === 'finish'), 'true');
+  n++; console.log('✅ Coventry certo, ressalva não some da fala, duelo é suposição e a Meta recebe a marcação de IA');
 }
 require('./teste-redator');   // redator final (29/12/2026)

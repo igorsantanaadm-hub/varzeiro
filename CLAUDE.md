@@ -53,13 +53,14 @@ Mudou aqui? Leve o mesmo arquivo para os outros canais (`[motor]`). Desliga em `
 - Abertura: 1 fato só, o mais forte, até 9 palavras (nunca lista). De 3 a 5 notícias na ordem de impacto, 30 a 75 s.
   Série única: "Giro da bola". No máximo 1 notícia de violência por giro.
 - Especulação ("sonda", "interesse", "pode ser") não é notícia: contratação só quando anunciada ou acertada.
+- Negócio que a checagem diz estar pendente ("falta assinar"): a fala tem que dizer (`regras.js → ressalvaPerdida`).
 - **Nunca imputar crime sem condenação**: "investigado", "suspeito", "acusado de".
 - Cada notícia: fato central (placar, autor do gol, contratação) confirmado por **2 veículos independentes** ou **1 fonte
   oficial** (cbf.com.br, conmebol.com, site do clube…). Agência republicada conta como 1 veículo (`regras.js → aplicarRegras`).
 - **Exceção: post de tática** (27/12/2026, decisão do Igor): nomes reais e cores de uniforme reais, em bonecos de pixel art. Nunca escudo, marca ou
   patrocinador, nem placar, nota ou quem venceria.
 - **Imagens sem escudo, uniforme ou cores de clube real, sem logotipo, troféu oficial nem rosto de jogador**; nada de trecho
-  de jogo (direitos de transmissão). Imagem de IA aparece como "Imagem ilustrativa" (31/12/2026, pedido do Igor), com o rótulo de IA ligado no TikTok e no YouTube.
+  de jogo (direitos de transmissão). Imagem de IA aparece como "Imagem ilustrativa" (31/12/2026, pedido do Igor), com o rótulo oficial de IA ligado nas 4 redes.
   Fontes de imagem na ordem de `ordem_imagens` (fotos livres do Openverse/Wikimedia só com as licenças de `licencas_imagem`,
   Pixabay, IA), todas conferidas por IA contra a notícia; crédito (autor/licença) na tela e na legenda das redes.
   Arbitragem usa cartão de texto+número com apito (`cartoes` no config.yml), sem foto. Acervo: `robo/acervo.js`.
