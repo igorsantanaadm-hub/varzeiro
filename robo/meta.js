@@ -9,6 +9,9 @@ const c = require('./comum');
 
 const VERSAO = 'v23.0';
 const HOST = 'https://graph.facebook.com/' + VERSAO;
+// Marcação oficial de IA (31/12/2026): a voz é de IA em todos os vídeos, e a Meta exige o rótulo em áudio que parece real. Sem ele, o post
+// pode ficar fora das recomendações. Vai junto na criação do post.
+const ROTULO_IA = { is_ai_generated: 'true' };
 const token = () => c.segredo('META_TOKEN').trim();
 
 // chamada à API Graph. Erro da Meta vira mensagem em português com o código (190 = token vencido/revogado).
@@ -65,7 +68,7 @@ async function publicarInstagram(arquivo, legenda) {
   const { ig } = await contas();
   const ja = await jaNoInstagram(legenda);
   if (ja) { c.log('Instagram: já estava no ar (' + ja.permalink + ')'); return Object.assign(ja, { repetido: true }); }
-  let cont = await api('/' + ig + '/media', { media_type: 'REELS', upload_type: 'resumable', caption: legenda, share_to_feed: 'true' }, 'POST');
+  let cont = await api('/' + ig + '/media', { media_type: 'REELS', upload_type: 'resumable', caption: legenda, share_to_feed: 'true', ...ROTULO_IA }, 'POST');
   try {
     await enviarArquivo(cont.uri || 'https://rupload.facebook.com/ig-api-upload/' + VERSAO + '/' + cont.id, arquivo, token());
   } catch (e) {
@@ -73,7 +76,7 @@ async function publicarInstagram(arquivo, legenda) {
     // o Instagram baixa o vídeo de um link público (o mesmo da Cloudflare que o Buffer usa)
     c.log('Instagram: upload direto falhou (' + e.message + '); tentando pelo link público');
     const url = await require('./buffer').linkPublico(arquivo, 'ig-' + Date.now() + '.mp4');
-    cont = await api('/' + ig + '/media', { media_type: 'REELS', video_url: url, caption: legenda, share_to_feed: 'true' }, 'POST');
+    cont = await api('/' + ig + '/media', { media_type: 'REELS', video_url: url, caption: legenda, share_to_feed: 'true', ...ROTULO_IA }, 'POST');
   }
   // a Meta processa o vídeo: pode levar 1 a 3 minutos
   for (let i = 1; ; i++) {
@@ -106,7 +109,7 @@ async function publicarFacebook(arquivo, legenda) {
   if (ja) { c.log('Facebook: já estava no ar'); return Object.assign(ja, { repetido: true }); }
   const inicio = await api('/' + pagina + '/video_reels', { upload_phase: 'start' }, 'POST');
   await enviarArquivo(inicio.upload_url || 'https://rupload.facebook.com/video-upload/' + VERSAO + '/' + inicio.video_id, arquivo, token());
-  await api('/' + pagina + '/video_reels', { upload_phase: 'finish', video_id: inicio.video_id, video_state: 'PUBLISHED', description: legenda }, 'POST');
+  await api('/' + pagina + '/video_reels', { upload_phase: 'finish', video_id: inicio.video_id, video_state: 'PUBLISHED', description: legenda, ...ROTULO_IA }, 'POST');
   let link = '';
   try { link = (await api('/' + inicio.video_id, { fields: 'permalink_url' })).permalink_url || ''; } catch (e) { /* o link é só conforto */ }
   if (link && !/^https?:/.test(link)) link = 'https://www.facebook.com' + link;

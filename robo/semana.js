@@ -314,7 +314,7 @@ async function principal() {
     if (trocas.length) avisos.push('Abertura, capa ou título citavam assunto que ficou de fora; o código trocou: ' + trocas.join(', '));
 
     // 3. placares da semana no fim (dados da ESPN que já saíram nas edições de placar)
-    const jogos = jogosDaSemana(pautas, agora, sc.dias, sc.placares_por_liga);
+    const jogos = jogosDaSemana(pautas, agora, sc.dias, sc.placares_por_liga).map(j => require('./placar').comNomes(j, (cfg.placar || {}).nomes));
     const dia = agora.toISOString().slice(0, 10);
     const cap = capituloPlacares(jogos, (cfg.placar || {}).ligas || [], noticias.length + 1, dia, sc.placares_max);
     roteiro.cenas = roteiro.cenas.concat(cap.cenas);

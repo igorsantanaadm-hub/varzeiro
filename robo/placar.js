@@ -44,6 +44,8 @@ function nomeTime(team, opcoes = {}) {
   const proibido = (opcoes.proibidas || []).some(p => (' ' + r.norm(nome) + ' ').includes(' ' + r.norm(p) + ' '));
   return proibido ? String(team.abbreviation || '?') : nome;
 }
+// Jogo já gravado numa pauta antiga: troca o nome pelo do config de hoje (o resumo da semana reaproveita esses jogos)
+const comNomes = (jogo, nomes = {}) => Object.assign({}, jogo, { mandante: nomes[jogo.mandante] || jogo.mandante, visitante: nomes[jogo.visitante] || jogo.visitante });
 // liga = { codigo, nome, times? } do config. Devolve os jogos da resposta, já no formato do robô.
 function lerJogos(json, liga, opcoes = {}) {
   const saida = [];
@@ -386,6 +388,6 @@ async function principal(cfg, edicao, agora = new Date()) {
 // config com os limites da edição (duração) e mínimo de 1 competição (dia de 1 jogo só é normal)
 const cfgDoPlacar = (cfg, pauta) => Object.assign({}, cfg, { noticias_minimo: 1 }, pauta.limites || {});
 
-module.exports = { ESPN, urlPlacar, isoDiaBR, diaAlvo, datasConsulta, nomeTime, lerJogos, jogosDoDia, montarBlocos, extenso, nomeFalado, artigo,
+module.exports = { comNomes, ESPN, urlPlacar, isoDiaBR, diaAlvo, datasConsulta, nomeTime, lerJogos, jogosDoDia, montarBlocos, extenso, nomeFalado, artigo,
   placarFalado, falaDoBloco, falaGancho, jogoDestaque, montarRoteiro, noticiasDoPlacar, conferirPlacares, confirmarPelasManchetes, cenaDeOntem, porPlacares, ontemParaOGiro,
   buscarJogos, placarDasNoticias, principal, cfgDoPlacar };
