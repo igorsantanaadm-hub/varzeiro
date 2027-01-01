@@ -1,0 +1,1729 @@
+{
+  "id": "V270101-2",
+  "criada_em": "2027-01-01T19:43:35.008Z",
+  "status": "aprovada",
+  "categoria": "tatica",
+  "edicao": {
+    "nome": "tatica",
+    "tipo": "tatica",
+    "texto": "19:00",
+    "publicar_em": "2027-01-01T22:00:00.000Z"
+  },
+  "vence_em": "2027-01-02T05:43:35.008Z",
+  "tema": "Mesmo técnico: Abel no Palmeiras",
+  "tatica": {
+    "tipo": "tecnico",
+    "chave": "abel_palmeiras",
+    "opcoes": [],
+    "times": [
+      {
+        "nome": "Palmeiras 2020",
+        "cor": "#FFFFFF",
+        "uniforme": {
+          "camisa": "#0B6B3A",
+          "detalhe": "#FFFFFF",
+          "calcao": "#FFFFFF",
+          "meia": "#0B6B3A",
+          "numero": "#FFFFFF"
+        },
+        "formacao": "4-1-4-1",
+        "formacao_da_espn": true,
+        "lugares": {
+          "1": 1,
+          "2": 2,
+          "3": 17,
+          "4": 28,
+          "5": 13,
+          "6": 15,
+          "7": 25,
+          "8": 23,
+          "9": 10,
+          "10": 8,
+          "11": 11
+        },
+        "goleiro": 1,
+        "jogadores": {
+          "1": {
+            "nome": "Weverton",
+            "inteiro": "Weverton",
+            "visual": [
+              2,
+              "curto",
+              "#2A1B16"
+            ]
+          },
+          "2": {
+            "nome": "Marcos Rocha",
+            "inteiro": "Marcos Rocha",
+            "visual": [
+              2,
+              "curto",
+              "#2A1B16"
+            ]
+          },
+          "8": {
+            "nome": "Zé Rafael",
+            "inteiro": "Zé Rafael",
+            "visual": [
+              2,
+              "curto",
+              "#2A1B16"
+            ]
+          },
+          "10": {
+            "nome": "Luiz Adriano",
+            "inteiro": "Luiz Adriano",
+            "visual": [
+              2,
+              "curto",
+              "#2A1B16"
+            ]
+          },
+          "11": {
+            "nome": "Rony",
+            "inteiro": "Rony",
+            "visual": [
+              2,
+              "curto",
+              "#2A1B16"
+            ]
+          },
+          "13": {
+            "nome": "Luan",
+            "inteiro": "Luan",
+            "visual": [
+              2,
+              "curto",
+              "#2A1B16"
+            ]
+          },
+          "15": {
+            "nome": "Gustavo Gómez",
+            "inteiro": "Gustavo Gómez",
+            "visual": [
+              2,
+              "curto",
+              "#2A1B16"
+            ]
+          },
+          "17": {
+            "nome": "Matías Viña",
+            "inteiro": "Matías Viña",
+            "visual": [
+              2,
+              "curto",
+              "#2A1B16"
+            ]
+          },
+          "23": {
+            "nome": "Raphael Veiga",
+            "inteiro": "Raphael Veiga",
+            "visual": [
+              2,
+              "curto",
+              "#2A1B16"
+            ]
+          },
+          "25": {
+            "nome": "Gabriel Menino",
+            "inteiro": "Gabriel Menino",
+            "visual": [
+              2,
+              "curto",
+              "#2A1B16"
+            ]
+          },
+          "28": {
+            "nome": "Danilo",
+            "inteiro": "Danilo Santos",
+            "visual": [
+              2,
+              "curto",
+              "#2A1B16"
+            ]
+          }
+        },
+        "ano": 2020,
+        "partida": "final da Libertadores de 2020"
+      },
+      {
+        "nome": "Palmeiras 2021",
+        "cor": "#FFFFFF",
+        "uniforme": {
+          "camisa": "#0B6B3A",
+          "detalhe": "#FFFFFF",
+          "calcao": "#FFFFFF",
+          "meia": "#0B6B3A",
+          "numero": "#FFFFFF"
+        },
+        "formacao": "4-2-3-1",
+        "formacao_da_espn": true,
+        "lugares": {
+          "1": 21,
+          "2": 12,
+          "3": 22,
+          "4": 8,
+          "5": 15,
+          "6": 13,
+          "7": 43,
+          "8": 28,
+          "9": 7,
+          "10": 23,
+          "11": 14
+        },
+        "goleiro": 21,
+        "jogadores": {
+          "7": {
+            "nome": "Rony",
+            "inteiro": "Rony",
+            "visual": [
+              2,
+              "curto",
+              "#2A1B16"
+            ]
+          },
+          "8": {
+            "nome": "Zé Rafael",
+            "inteiro": "Zé Rafael",
+            "visual": [
+              2,
+              "curto",
+              "#2A1B16"
+            ]
+          },
+          "12": {
+            "nome": "Mayke",
+            "inteiro": "Mayke",
+            "visual": [
+              2,
+              "curto",
+              "#2A1B16"
+            ]
+          },
+          "13": {
+            "nome": "Luan",
+            "inteiro": "Luan",
+            "visual": [
+              2,
+              "curto",
+              "#2A1B16"
+            ]
+          },
+          "14": {
+            "nome": "Gustavo Scarpa",
+            "inteiro": "Gustavo Scarpa",
+            "visual": [
+              2,
+              "curto",
+              "#2A1B16"
+            ]
+          },
+          "15": {
+            "nome": "Gustavo Gómez",
+            "inteiro": "Gustavo Gómez",
+            "visual": [
+              2,
+              "curto",
+              "#2A1B16"
+            ]
+          },
+          "21": {
+            "nome": "Weverton",
+            "inteiro": "Weverton",
+            "visual": [
+              2,
+              "curto",
+              "#2A1B16"
+            ]
+          },
+          "22": {
+            "nome": "Piquerez",
+            "inteiro": "Joaquín Piquerez",
+            "visual": [
+              2,
+              "curto",
+              "#2A1B16"
+            ]
+          },
+          "23": {
+            "nome": "Raphael Veiga",
+            "inteiro": "Raphael Veiga",
+            "visual": [
+              2,
+              "curto",
+              "#2A1B16"
+            ]
+          },
+          "28": {
+            "nome": "Danilo",
+            "inteiro": "Danilo Santos",
+            "visual": [
+              2,
+              "curto",
+              "#2A1B16"
+            ]
+          },
+          "43": {
+            "nome": "Dudu",
+            "inteiro": "Dudu",
+            "visual": [
+              2,
+              "curto",
+              "#2A1B16"
+            ]
+          }
+        },
+        "ano": 2021,
+        "partida": "final da Libertadores de 2021"
+      },
+      {
+        "nome": "Palmeiras 2023",
+        "cor": "#FFFFFF",
+        "uniforme": {
+          "camisa": "#0B6B3A",
+          "detalhe": "#FFFFFF",
+          "calcao": "#FFFFFF",
+          "meia": "#0B6B3A",
+          "numero": "#FFFFFF"
+        },
+        "formacao": "3-4-1-2",
+        "formacao_da_espn": true,
+        "lugares": {
+          "1": 21,
+          "2": 12,
+          "3": 6,
+          "4": 26,
+          "5": 15,
+          "6": 2,
+          "7": 27,
+          "8": 8,
+          "9": 23,
+          "10": 9,
+          "11": 19
+        },
+        "goleiro": 21,
+        "jogadores": {
+          "2": {
+            "nome": "Marcos Rocha",
+            "inteiro": "Marcos Rocha",
+            "visual": [
+              2,
+              "curto",
+              "#2A1B16"
+            ]
+          },
+          "6": {
+            "nome": "Vanderlan",
+            "inteiro": "Vanderlan",
+            "visual": [
+              2,
+              "curto",
+              "#2A1B16"
+            ]
+          },
+          "8": {
+            "nome": "Zé Rafael",
+            "inteiro": "Zé Rafael",
+            "visual": [
+              2,
+              "curto",
+              "#2A1B16"
+            ]
+          },
+          "9": {
+            "nome": "Endrick",
+            "inteiro": "Endrick",
+            "visual": [
+              2,
+              "curto",
+              "#2A1B16"
+            ]
+          },
+          "12": {
+            "nome": "Mayke",
+            "inteiro": "Mayke",
+            "visual": [
+              2,
+              "curto",
+              "#2A1B16"
+            ]
+          },
+          "15": {
+            "nome": "Gustavo Gómez",
+            "inteiro": "Gustavo Gómez",
+            "visual": [
+              2,
+              "curto",
+              "#2A1B16"
+            ]
+          },
+          "19": {
+            "nome": "Breno",
+            "inteiro": "Breno",
+            "visual": [
+              2,
+              "curto",
+              "#2A1B16"
+            ]
+          },
+          "21": {
+            "nome": "Weverton",
+            "inteiro": "Weverton",
+            "visual": [
+              2,
+              "curto",
+              "#2A1B16"
+            ]
+          },
+          "23": {
+            "nome": "Raphael Veiga",
+            "inteiro": "Raphael Veiga",
+            "visual": [
+              2,
+              "curto",
+              "#2A1B16"
+            ]
+          },
+          "26": {
+            "nome": "Murilo",
+            "inteiro": "Murilo",
+            "visual": [
+              2,
+              "curto",
+              "#2A1B16"
+            ]
+          },
+          "27": {
+            "nome": "Richard Ríos",
+            "inteiro": "Richard Ríos",
+            "visual": [
+              2,
+              "curto",
+              "#2A1B16"
+            ]
+          }
+        },
+        "ano": 2023,
+        "partida": "última rodada do Brasileirão, contra o Cruzeiro"
+      },
+      {
+        "nome": "Palmeiras 2025",
+        "cor": "#FFFFFF",
+        "uniforme": {
+          "camisa": "#0B6B3A",
+          "detalhe": "#FFFFFF",
+          "calcao": "#FFFFFF",
+          "meia": "#0B6B3A",
+          "numero": "#FFFFFF"
+        },
+        "formacao": "3-1-4-2",
+        "formacao_da_espn": true,
+        "lugares": {
+          "1": 1,
+          "2": 12,
+          "3": 22,
+          "4": 15,
+          "5": 3,
+          "6": 26,
+          "7": 40,
+          "8": 8,
+          "9": 42,
+          "10": 9,
+          "11": 23
+        },
+        "goleiro": 1,
+        "jogadores": {
+          "1": {
+            "nome": "Carlos Miguel",
+            "inteiro": "Carlos Miguel",
+            "visual": [
+              2,
+              "curto",
+              "#2A1B16"
+            ]
+          },
+          "3": {
+            "nome": "Bruno Fuchs",
+            "inteiro": "Bruno Fuchs",
+            "visual": [
+              2,
+              "curto",
+              "#2A1B16"
+            ]
+          },
+          "8": {
+            "nome": "Andreas Pereira",
+            "inteiro": "Andreas Pereira",
+            "visual": [
+              2,
+              "curto",
+              "#2A1B16"
+            ]
+          },
+          "9": {
+            "nome": "Vitor Roque",
+            "inteiro": "Vitor Roque",
+            "visual": [
+              2,
+              "curto",
+              "#2A1B16"
+            ]
+          },
+          "12": {
+            "nome": "Khellven",
+            "inteiro": "Khellven",
+            "visual": [
+              2,
+              "curto",
+              "#2A1B16"
+            ]
+          },
+          "15": {
+            "nome": "Gustavo Gómez",
+            "inteiro": "Gustavo Gómez",
+            "visual": [
+              2,
+              "curto",
+              "#2A1B16"
+            ]
+          },
+          "22": {
+            "nome": "Piquerez",
+            "inteiro": "Joaquín Piquerez",
+            "visual": [
+              2,
+              "curto",
+              "#2A1B16"
+            ]
+          },
+          "23": {
+            "nome": "Raphael Veiga",
+            "inteiro": "Raphael Veiga",
+            "visual": [
+              2,
+              "curto",
+              "#2A1B16"
+            ]
+          },
+          "26": {
+            "nome": "Murilo",
+            "inteiro": "Murilo",
+            "visual": [
+              2,
+              "curto",
+              "#2A1B16"
+            ]
+          },
+          "40": {
+            "nome": "Allan",
+            "inteiro": "Allan Elias",
+            "visual": [
+              2,
+              "curto",
+              "#2A1B16"
+            ]
+          },
+          "42": {
+            "nome": "Flaco López",
+            "inteiro": "José Manuel López",
+            "visual": [
+              2,
+              "curto",
+              "#2A1B16"
+            ]
+          }
+        },
+        "ano": 2025,
+        "partida": "final da Libertadores de 2025"
+      },
+      {
+        "nome": "Palmeiras 2026",
+        "cor": "#FFFFFF",
+        "uniforme": {
+          "camisa": "#0B6B3A",
+          "detalhe": "#FFFFFF",
+          "calcao": "#FFFFFF",
+          "meia": "#0B6B3A",
+          "numero": "#FFFFFF"
+        },
+        "formacao": "3-4-2-1",
+        "formacao_da_espn": true,
+        "lugares": {
+          "1": 1,
+          "2": 4,
+          "3": 56,
+          "4": 43,
+          "5": 15,
+          "6": 3,
+          "7": 8,
+          "8": 17,
+          "9": 9,
+          "10": 42,
+          "11": 11
+        },
+        "goleiro": 1,
+        "jogadores": {
+          "1": {
+            "nome": "Carlos Miguel",
+            "inteiro": "Carlos Miguel",
+            "visual": [
+              2,
+              "curto",
+              "#2A1B16"
+            ]
+          },
+          "3": {
+            "nome": "Bruno Fuchs",
+            "inteiro": "Bruno Fuchs",
+            "visual": [
+              2,
+              "curto",
+              "#2A1B16"
+            ]
+          },
+          "4": {
+            "nome": "Agustín Giay",
+            "inteiro": "Agustín Giay",
+            "visual": [
+              2,
+              "curto",
+              "#2A1B16"
+            ]
+          },
+          "8": {
+            "nome": "Andreas Pereira",
+            "inteiro": "Andreas Pereira",
+            "visual": [
+              2,
+              "curto",
+              "#2A1B16"
+            ]
+          },
+          "9": {
+            "nome": "Vitor Roque",
+            "inteiro": "Vitor Roque",
+            "visual": [
+              2,
+              "curto",
+              "#2A1B16"
+            ]
+          },
+          "11": {
+            "nome": "Jhon Arias",
+            "inteiro": "Jhon Arias",
+            "visual": [
+              2,
+              "curto",
+              "#2A1B16"
+            ]
+          },
+          "15": {
+            "nome": "Gustavo Gómez",
+            "inteiro": "Gustavo Gómez",
+            "visual": [
+              2,
+              "curto",
+              "#2A1B16"
+            ]
+          },
+          "17": {
+            "nome": "Marlon Freitas",
+            "inteiro": "Marlon Freitas",
+            "visual": [
+              2,
+              "curto",
+              "#2A1B16"
+            ]
+          },
+          "42": {
+            "nome": "Flaco López",
+            "inteiro": "José Manuel López",
+            "visual": [
+              2,
+              "curto",
+              "#2A1B16"
+            ]
+          },
+          "43": {
+            "nome": "Luiz Benedetti",
+            "inteiro": "Luiz Benedetti",
+            "visual": [
+              2,
+              "curto",
+              "#2A1B16"
+            ]
+          },
+          "56": {
+            "nome": "Arthur Gabriel",
+            "inteiro": "Arthur Gabriel",
+            "visual": [
+              2,
+              "curto",
+              "#2A1B16"
+            ]
+          }
+        },
+        "ano": 2026,
+        "partida": "jogo do Brasileirão, em novembro"
+      }
+    ],
+    "blocos": [
+      {
+        "tipo": "capa",
+        "titulo": "ABEL NO PALMEIRAS",
+        "capa": [
+          [
+            "A",
+            10
+          ],
+          [
+            "E",
+            9
+          ]
+        ],
+        "rotulo": {
+          "pt": "5 TIMES, 5 DESENHOS",
+          "en": "5 TEAMS, 5 SHAPES"
+        },
+        "pt": "Mesmo técnico, cinco desenhos no Palmeiras. Você lembra de todos?",
+        "en": "Same manager, five Palmeiras setups. Do you remember them all?"
+      },
+      {
+        "tipo": "quadro",
+        "estado": {
+          "A": {
+            "1": [
+              50,
+              6
+            ],
+            "2": [
+              86,
+              30
+            ],
+            "8": [
+              38,
+              52
+            ],
+            "10": [
+              50,
+              80
+            ],
+            "11": [
+              15,
+              58
+            ],
+            "13": [
+              62,
+              20
+            ],
+            "15": [
+              38,
+              20
+            ],
+            "17": [
+              14,
+              30
+            ],
+            "23": [
+              62,
+              52
+            ],
+            "25": [
+              85,
+              58
+            ],
+            "28": [
+              50,
+              36
+            ]
+          }
+        },
+        "dono": "A",
+        "cam": [
+          50,
+          50,
+          1
+        ],
+        "linhas": 1,
+        "nota": "4-1-4-1",
+        "olha": [
+          "A28",
+          "A10"
+        ],
+        "corre": [],
+        "pt": "Final da Libertadores de dois mil e vinte: quatro um quatro um, com Danilo na frente da zaga e Luiz Adriano sozinho.",
+        "en": "Two thousand twenty Libertadores final: four-one-four-one, with Danilo in front of the defense and Luiz Adriano alone up front."
+      },
+      {
+        "tipo": "quadro",
+        "estado": {
+          "B": {
+            "7": [
+              50,
+              80
+            ],
+            "8": [
+              38,
+              41
+            ],
+            "12": [
+              86,
+              30
+            ],
+            "13": [
+              38,
+              20
+            ],
+            "14": [
+              16,
+              64
+            ],
+            "15": [
+              62,
+              20
+            ],
+            "21": [
+              50,
+              6
+            ],
+            "22": [
+              14,
+              30
+            ],
+            "23": [
+              50,
+              60
+            ],
+            "28": [
+              62,
+              41
+            ],
+            "43": [
+              84,
+              64
+            ]
+          }
+        },
+        "dono": "B",
+        "cam": [
+          50,
+          50,
+          1
+        ],
+        "linhas": 1,
+        "nota": "4-2-3-1",
+        "olha": [
+          "B8",
+          "B28",
+          "B23"
+        ],
+        "corre": [],
+        "pt": "Dois mil e vinte e um: quatro dois três um, com Zé Rafael e Danilo lado a lado e Raphael Veiga atrás de Rony.",
+        "en": "Two thousand twenty-one: four-two-three-one, with Zé Rafael and Danilo side by side and Raphael Veiga behind Rony.",
+        "antes": {
+          "B": {
+            "7": [
+              50,
+              80
+            ],
+            "8": [
+              50,
+              36
+            ],
+            "12": [
+              86,
+              30
+            ],
+            "13": [
+              38,
+              20
+            ],
+            "14": [
+              15,
+              58
+            ],
+            "15": [
+              62,
+              20
+            ],
+            "21": [
+              50,
+              6
+            ],
+            "22": [
+              14,
+              30
+            ],
+            "23": [
+              38,
+              52
+            ],
+            "28": [
+              62,
+              52
+            ],
+            "43": [
+              85,
+              58
+            ]
+          }
+        }
+      },
+      {
+        "tipo": "quadro",
+        "estado": {
+          "C": {
+            "2": [
+              72,
+              20
+            ],
+            "6": [
+              13,
+              48
+            ],
+            "8": [
+              38,
+              42
+            ],
+            "9": [
+              67,
+              80
+            ],
+            "12": [
+              87,
+              48
+            ],
+            "15": [
+              50,
+              17
+            ],
+            "19": [
+              33,
+              80
+            ],
+            "21": [
+              50,
+              6
+            ],
+            "23": [
+              50,
+              62
+            ],
+            "26": [
+              28,
+              20
+            ],
+            "27": [
+              62,
+              42
+            ]
+          }
+        },
+        "dono": "C",
+        "cam": [
+          50,
+          50,
+          1
+        ],
+        "linhas": 1,
+        "nota": "3-4-1-2",
+        "olha": [
+          "C23",
+          "C9",
+          "C19"
+        ],
+        "corre": [],
+        "pt": "Em dois mil e vinte e três: três quatro um dois, com três zagueiros, Raphael Veiga de meia e Endrick em dupla com Breno.",
+        "en": "In two thousand twenty-three: three-four-one-two, with three center-backs, Raphael Veiga as midfielder, and Endrick paired with Breno.",
+        "antes": {
+          "C": {
+            "2": [
+              38,
+              20
+            ],
+            "6": [
+              14,
+              30
+            ],
+            "8": [
+              62,
+              41
+            ],
+            "9": [
+              50,
+              60
+            ],
+            "12": [
+              86,
+              30
+            ],
+            "15": [
+              62,
+              20
+            ],
+            "19": [
+              16,
+              64
+            ],
+            "21": [
+              50,
+              6
+            ],
+            "23": [
+              50,
+              80
+            ],
+            "26": [
+              38,
+              41
+            ],
+            "27": [
+              84,
+              64
+            ]
+          }
+        }
+      },
+      {
+        "tipo": "quadro",
+        "estado": {
+          "D": {
+            "1": [
+              50,
+              6
+            ],
+            "3": [
+              72,
+              20
+            ],
+            "8": [
+              50,
+              36
+            ],
+            "9": [
+              32,
+              80
+            ],
+            "12": [
+              87,
+              52
+            ],
+            "15": [
+              50,
+              17
+            ],
+            "22": [
+              13,
+              52
+            ],
+            "23": [
+              37,
+              55
+            ],
+            "26": [
+              28,
+              20
+            ],
+            "40": [
+              63,
+              55
+            ],
+            "42": [
+              68,
+              80
+            ]
+          }
+        },
+        "dono": "D",
+        "cam": [
+          50,
+          50,
+          1
+        ],
+        "linhas": 1,
+        "nota": "3-1-4-2",
+        "olha": [
+          "D8",
+          "D42",
+          "D9"
+        ],
+        "corre": [],
+        "pt": "Já em dois mil e vinte e cinco: três um quatro dois, Andreas Pereira na frente da zaga e Flaco López com Vitor Roque.",
+        "en": "In two thousand twenty-five: three-one-four-two, Andreas Pereira in front of the defense and Flaco López with Vitor Roque.",
+        "antes": {
+          "D": {
+            "1": [
+              50,
+              6
+            ],
+            "3": [
+              50,
+              17
+            ],
+            "8": [
+              38,
+              42
+            ],
+            "9": [
+              67,
+              80
+            ],
+            "12": [
+              87,
+              48
+            ],
+            "15": [
+              28,
+              20
+            ],
+            "22": [
+              13,
+              48
+            ],
+            "23": [
+              33,
+              80
+            ],
+            "26": [
+              72,
+              20
+            ],
+            "40": [
+              62,
+              42
+            ],
+            "42": [
+              50,
+              62
+            ]
+          }
+        }
+      },
+      {
+        "tipo": "quadro",
+        "estado": {
+          "E": {
+            "1": [
+              50,
+              6
+            ],
+            "3": [
+              72,
+              20
+            ],
+            "4": [
+              87,
+              48
+            ],
+            "8": [
+              62,
+              42
+            ],
+            "9": [
+              50,
+              81
+            ],
+            "11": [
+              33,
+              65
+            ],
+            "15": [
+              50,
+              17
+            ],
+            "17": [
+              38,
+              42
+            ],
+            "42": [
+              67,
+              65
+            ],
+            "43": [
+              28,
+              20
+            ],
+            "56": [
+              13,
+              48
+            ]
+          }
+        },
+        "dono": "E",
+        "cam": [
+          50,
+          50,
+          1
+        ],
+        "linhas": 1,
+        "nota": "3-4-2-1",
+        "olha": [
+          "E9",
+          "E42",
+          "E11"
+        ],
+        "corre": [],
+        "pt": "No Brasileirão de dois mil e vinte e seis: três quatro dois um, Vitor Roque na frente, com Flaco López e Jhon Arias atrás.",
+        "en": "In the two thousand twenty-six Brasileirão: three-four-two-one, Vitor Roque up front, with Flaco López and Jhon Arias behind.",
+        "antes": {
+          "E": {
+            "1": [
+              50,
+              6
+            ],
+            "3": [
+              28,
+              20
+            ],
+            "4": [
+              87,
+              52
+            ],
+            "8": [
+              63,
+              55
+            ],
+            "9": [
+              68,
+              80
+            ],
+            "11": [
+              37,
+              55
+            ],
+            "15": [
+              72,
+              20
+            ],
+            "17": [
+              50,
+              36
+            ],
+            "42": [
+              32,
+              80
+            ],
+            "43": [
+              50,
+              17
+            ],
+            "56": [
+              13,
+              52
+            ]
+          }
+        }
+      },
+      {
+        "tipo": "anos",
+        "itens": [
+          {
+            "dono": "A",
+            "ano": "2020",
+            "estado": {
+              "1": [
+                50,
+                6
+              ],
+              "2": [
+                86,
+                30
+              ],
+              "8": [
+                38,
+                52
+              ],
+              "10": [
+                50,
+                80
+              ],
+              "11": [
+                15,
+                58
+              ],
+              "13": [
+                62,
+                20
+              ],
+              "15": [
+                38,
+                20
+              ],
+              "17": [
+                14,
+                30
+              ],
+              "23": [
+                62,
+                52
+              ],
+              "25": [
+                85,
+                58
+              ],
+              "28": [
+                50,
+                36
+              ]
+            }
+          },
+          {
+            "dono": "B",
+            "ano": "2021",
+            "estado": {
+              "7": [
+                50,
+                80
+              ],
+              "8": [
+                38,
+                41
+              ],
+              "12": [
+                86,
+                30
+              ],
+              "13": [
+                38,
+                20
+              ],
+              "14": [
+                16,
+                64
+              ],
+              "15": [
+                62,
+                20
+              ],
+              "21": [
+                50,
+                6
+              ],
+              "22": [
+                14,
+                30
+              ],
+              "23": [
+                50,
+                60
+              ],
+              "28": [
+                62,
+                41
+              ],
+              "43": [
+                84,
+                64
+              ]
+            }
+          },
+          {
+            "dono": "C",
+            "ano": "2023",
+            "estado": {
+              "2": [
+                72,
+                20
+              ],
+              "6": [
+                13,
+                48
+              ],
+              "8": [
+                38,
+                42
+              ],
+              "9": [
+                67,
+                80
+              ],
+              "12": [
+                87,
+                48
+              ],
+              "15": [
+                50,
+                17
+              ],
+              "19": [
+                33,
+                80
+              ],
+              "21": [
+                50,
+                6
+              ],
+              "23": [
+                50,
+                62
+              ],
+              "26": [
+                28,
+                20
+              ],
+              "27": [
+                62,
+                42
+              ]
+            }
+          },
+          {
+            "dono": "D",
+            "ano": "2025",
+            "estado": {
+              "1": [
+                50,
+                6
+              ],
+              "3": [
+                72,
+                20
+              ],
+              "8": [
+                50,
+                36
+              ],
+              "9": [
+                32,
+                80
+              ],
+              "12": [
+                87,
+                52
+              ],
+              "15": [
+                50,
+                17
+              ],
+              "22": [
+                13,
+                52
+              ],
+              "23": [
+                37,
+                55
+              ],
+              "26": [
+                28,
+                20
+              ],
+              "40": [
+                63,
+                55
+              ],
+              "42": [
+                68,
+                80
+              ]
+            }
+          },
+          {
+            "dono": "E",
+            "ano": "2026",
+            "estado": {
+              "1": [
+                50,
+                6
+              ],
+              "3": [
+                72,
+                20
+              ],
+              "4": [
+                87,
+                48
+              ],
+              "8": [
+                62,
+                42
+              ],
+              "9": [
+                50,
+                81
+              ],
+              "11": [
+                33,
+                65
+              ],
+              "15": [
+                50,
+                17
+              ],
+              "17": [
+                38,
+                42
+              ],
+              "42": [
+                67,
+                65
+              ],
+              "43": [
+                28,
+                20
+              ],
+              "56": [
+                13,
+                48
+              ]
+            }
+          }
+        ],
+        "pt": "Cinco times, cinco desenhos. De qual você mais gostava? Comenta o ano!",
+        "en": "Five teams, five shapes. Which one was your favourite? Comment the year!"
+      }
+    ]
+  },
+  "noticias": [
+    {
+      "n": 1,
+      "manchete": "Tática: Palmeiras 2020",
+      "assunto": "tática Palmeiras 2020",
+      "editoria": "tática",
+      "nota": 0,
+      "checagem": {
+        "fato_central": "Como jogava o Palmeiras 2020",
+        "afirmacoes": [
+          {
+            "texto": "Formação 4-1-4-1 e escalação (final da Libertadores de 2020)",
+            "status": "CONFIRMADO",
+            "fontes": [
+              99
+            ],
+            "veiculos": [
+              "ESPN"
+            ]
+          }
+        ],
+        "ressalvas": "",
+        "lados": "",
+        "veredito": "PASSA"
+      },
+      "fontes": [
+        {
+          "n": 99,
+          "dominio": "espn.com.br",
+          "url": "https://www.espn.com.br/futebol/",
+          "titulo": "Escalações, formações e tabela — ESPN",
+          "data": "",
+          "trecho": ""
+        }
+      ]
+    },
+    {
+      "n": 2,
+      "manchete": "Tática: Palmeiras 2021",
+      "assunto": "tática Palmeiras 2021",
+      "editoria": "tática",
+      "nota": 0,
+      "checagem": {
+        "fato_central": "Como jogava o Palmeiras 2021",
+        "afirmacoes": [
+          {
+            "texto": "Formação 4-2-3-1 e escalação (final da Libertadores de 2021)",
+            "status": "CONFIRMADO",
+            "fontes": [
+              99
+            ],
+            "veiculos": [
+              "ESPN"
+            ]
+          }
+        ],
+        "ressalvas": "",
+        "lados": "",
+        "veredito": "PASSA"
+      },
+      "fontes": [
+        {
+          "n": 99,
+          "dominio": "espn.com.br",
+          "url": "https://www.espn.com.br/futebol/",
+          "titulo": "Escalações, formações e tabela — ESPN",
+          "data": "",
+          "trecho": ""
+        }
+      ]
+    },
+    {
+      "n": 3,
+      "manchete": "Tática: Palmeiras 2023",
+      "assunto": "tática Palmeiras 2023",
+      "editoria": "tática",
+      "nota": 0,
+      "checagem": {
+        "fato_central": "Como jogava o Palmeiras 2023",
+        "afirmacoes": [
+          {
+            "texto": "Formação 3-4-1-2 e escalação (última rodada do Brasileirão, contra o Cruzeiro)",
+            "status": "CONFIRMADO",
+            "fontes": [
+              99
+            ],
+            "veiculos": [
+              "ESPN"
+            ]
+          }
+        ],
+        "ressalvas": "",
+        "lados": "",
+        "veredito": "PASSA"
+      },
+      "fontes": [
+        {
+          "n": 99,
+          "dominio": "espn.com.br",
+          "url": "https://www.espn.com.br/futebol/",
+          "titulo": "Escalações, formações e tabela — ESPN",
+          "data": "",
+          "trecho": ""
+        }
+      ]
+    },
+    {
+      "n": 4,
+      "manchete": "Tática: Palmeiras 2025",
+      "assunto": "tática Palmeiras 2025",
+      "editoria": "tática",
+      "nota": 0,
+      "checagem": {
+        "fato_central": "Como jogava o Palmeiras 2025",
+        "afirmacoes": [
+          {
+            "texto": "Formação 3-1-4-2 e escalação (final da Libertadores de 2025)",
+            "status": "CONFIRMADO",
+            "fontes": [
+              99
+            ],
+            "veiculos": [
+              "ESPN"
+            ]
+          }
+        ],
+        "ressalvas": "",
+        "lados": "",
+        "veredito": "PASSA"
+      },
+      "fontes": [
+        {
+          "n": 99,
+          "dominio": "espn.com.br",
+          "url": "https://www.espn.com.br/futebol/",
+          "titulo": "Escalações, formações e tabela — ESPN",
+          "data": "",
+          "trecho": ""
+        }
+      ]
+    },
+    {
+      "n": 5,
+      "manchete": "Tática: Palmeiras 2026",
+      "assunto": "tática Palmeiras 2026",
+      "editoria": "tática",
+      "nota": 0,
+      "checagem": {
+        "fato_central": "Como jogava o Palmeiras 2026",
+        "afirmacoes": [
+          {
+            "texto": "Formação 3-4-2-1 e escalação (jogo do Brasileirão, em novembro)",
+            "status": "CONFIRMADO",
+            "fontes": [
+              99
+            ],
+            "veiculos": [
+              "ESPN"
+            ]
+          }
+        ],
+        "ressalvas": "",
+        "lados": "",
+        "veredito": "PASSA"
+      },
+      "fontes": [
+        {
+          "n": 99,
+          "dominio": "espn.com.br",
+          "url": "https://www.espn.com.br/futebol/",
+          "titulo": "Escalações, formações e tabela — ESPN",
+          "data": "",
+          "trecho": ""
+        }
+      ]
+    }
+  ],
+  "noticias_fora": [],
+  "roteiro": {
+    "serie": "Mesmo técnico",
+    "gancho_fala": "Mesmo técnico, cinco desenhos no Palmeiras. Você lembra de todos?",
+    "gancho_tela": "Abel no Palmeiras",
+    "cenas": [
+      {
+        "noticia": 1,
+        "fala": "Final da Libertadores de dois mil e vinte: quatro um quatro um, com Danilo na frente da zaga e Luiz Adriano sozinho.",
+        "tela": "Palmeiras em dois mil vinte",
+        "editoria": "tática"
+      },
+      {
+        "noticia": 2,
+        "fala": "Dois mil e vinte e um: quatro dois três um, com Zé Rafael e Danilo lado a lado e Raphael Veiga atrás de Rony.",
+        "tela": "Palmeiras dois mil vinte um",
+        "editoria": "tática"
+      },
+      {
+        "noticia": 3,
+        "fala": "Em dois mil e vinte e três: três quatro um dois, com três zagueiros, Raphael Veiga de meia e Endrick em dupla com Breno.",
+        "tela": "Palmeiras dois mil vinte três",
+        "editoria": "tática"
+      },
+      {
+        "noticia": 4,
+        "fala": "Já em dois mil e vinte e cinco: três um quatro dois, Andreas Pereira na frente da zaga e Flaco López com Vitor Roque.",
+        "tela": "Palmeiras dois mil vinte cinco",
+        "editoria": "tática"
+      },
+      {
+        "noticia": 5,
+        "fala": "No Brasileirão de dois mil e vinte e seis: três quatro dois um, Vitor Roque na frente, com Flaco López e Jhon Arias atrás.",
+        "tela": "Palmeiras dois mil vinte seis",
+        "editoria": "tática"
+      }
+    ],
+    "fechamento_fala": "Cinco times, cinco desenhos. De qual você mais gostava? Comenta o ano!",
+    "fechamento_tela": "Comenta o ano!",
+    "titulo": "Abel Ferreira e as formações do Palmeiras",
+    "descricao": "O vídeo analisa cinco formações táticas diferentes do Palmeiras sob o comando do técnico Abel Ferreira entre 2020 e 2026.",
+    "pergunta": "De qual você mais gostava? 2020, 2021, 2023, 2025, 2026. Comenta o ano!",
+    "hashtags": [
+      "futebol",
+      "tatica",
+      "palmeiras",
+      "abelferreira"
+    ]
+  },
+  "duracao_estimada": 58,
+  "alertas": [],
+  "historico": [
+    {
+      "ts": "2027-01-01T19:43:35.008Z",
+      "acao": "criada (tática, tecnico)"
+    },
+    {
+      "ts": "2027-01-01T19:45:09.642Z",
+      "acao": "aprovada"
+    },
+    {
+      "ts": "2027-01-01T19:45:09.642Z",
+      "acao": "aprovada pelo agente revisor"
+    }
+  ],
+  "revisor": {
+    "modo": "sozinho",
+    "decisao": "aprovar",
+    "em": "2027-01-01T19:45:08.994Z"
+  },
+  "telegram_msg": 388,
+  "mensagens": [
+    388
+  ],
+  "aprovada_em": "2027-01-01T19:45:09.642Z",
+  "producao_pedida": "2027-01-01T19:45:09.642Z"
+}
