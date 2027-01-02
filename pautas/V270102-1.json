@@ -1,7 +1,7 @@
 {
   "id": "V270102-1",
   "criada_em": "2027-01-02T13:37:18.260Z",
-  "status": "aprovada",
+  "status": "video_aprovado",
   "categoria": "giro",
   "edicao": {
     "nome": "dia",
@@ -760,6 +760,18 @@
     {
       "ts": "2027-01-02T13:44:42.459Z",
       "acao": "aprovada pelo agente revisor"
+    },
+    {
+      "ts": "2027-01-02T13:54:03.694Z",
+      "acao": "vídeo produzido"
+    },
+    {
+      "ts": "2027-01-02T13:54:03.698Z",
+      "acao": "vídeo aprovado"
+    },
+    {
+      "ts": "2027-01-02T13:54:03.700Z",
+      "acao": "vídeo aprovado pelo agente revisor"
     }
   ],
   "piloto_assuntos": {
@@ -829,8 +841,98 @@
   "mensagens": [
     399,
     400,
-    401
+    401,
+    403
   ],
   "aprovada_em": "2027-01-02T13:44:42.459Z",
-  "producao_pedida": "2027-01-02T13:44:42.459Z"
+  "producao_pedida": "2027-01-02T13:44:42.459Z",
+  "estilo": "risografia",
+  "video": {
+    "produzido_em": "2027-01-02T13:54:03.694Z",
+    "duracao": 56.791667,
+    "tamanho_mb": 23.4,
+    "file_id": "BAACAgEAAxkDAAIBk2s5AXu2yBw4OQABs3nKLXKIcciOrwACbggAAktOyUWwsubVxXiNgD0E",
+    "telegram_msg": 403,
+    "prompts": [
+      "football stadium empty stands night",
+      "soccer stadium floodlights evening",
+      "green grass football pitch",
+      "soccer player running on grass",
+      "football training ground pitch",
+      "modern office desk with football"
+    ],
+    "minutos_producao": 7.8,
+    "voz": "Gemini (Puck)",
+    "trilha": {
+      "arquivo": "propria-pulso.mp3",
+      "id": "propria-pulso",
+      "titulo": "Pulso — eletrônico, baixo pulsando, bumbo reto (110 bpm)",
+      "autor": "Robô Jararaca (ferramentas/compor.py)",
+      "licenca": "própria",
+      "fonte": "composta por código, sem amostras de terceiros; copiada do Jararaca (mesmo dono)",
+      "adicionada_em": "2026-11-24T00:00:00.000Z"
+    },
+    "problemas": [],
+    "avisos_fabrica": [],
+    "consertos_fabrica": [],
+    "versao": 1,
+    "imagens": [
+      [
+        {
+          "id": "pixabayv:205193",
+          "banco": "video",
+          "credito": "Pixabay / fokus_media",
+          "ia": false,
+          "video": true,
+          "do_acervo": false
+        },
+        {
+          "id": "openverse:55be9102-c51c-4d81-a5d3-59d7f6e88126",
+          "banco": "openverse",
+          "credito": "It's No Game / CC BY 2.0",
+          "ia": false,
+          "video": false,
+          "do_acervo": false
+        },
+        {
+          "id": "openverse:288a33b5-17f2-483c-a6e9-53fe758e546f",
+          "banco": "openverse",
+          "credito": "rawpixel / CC0",
+          "ia": false,
+          "video": false,
+          "do_acervo": false
+        }
+      ],
+      [
+        {
+          "id": "pixabayv:202759",
+          "banco": "video",
+          "credito": "Pixabay / Matthias_Groeneveld",
+          "ia": false,
+          "video": true,
+          "do_acervo": false
+        },
+        {
+          "id": "openverse:43781be3-25ae-4b36-8567-da0c33210c24",
+          "banco": "openverse",
+          "credito": "See-ming Lee (SML) / CC BY 2.0",
+          "ia": false,
+          "video": false,
+          "do_acervo": false
+        }
+      ],
+      [],
+      [],
+      []
+    ],
+    "creditos": [
+      "Pixabay / fokus_media (imagem adaptada)",
+      "It's No Game / CC BY 2.0 (imagem adaptada)",
+      "rawpixel / CC0 (imagem adaptada)",
+      "Pixabay / Matthias_Groeneveld (imagem adaptada)",
+      "See-ming Lee (SML) / CC BY 2.0 (imagem adaptada)"
+    ],
+    "aprovado_em": "2027-01-02T13:54:03.698Z"
+  },
+  "revisor_agendar": "2027-01-02T13:54:03.700Z"
 }
