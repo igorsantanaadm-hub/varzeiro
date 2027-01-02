@@ -1,0 +1,836 @@
+{
+  "id": "V270102-1",
+  "criada_em": "2027-01-02T13:37:18.260Z",
+  "status": "aprovada",
+  "categoria": "giro",
+  "edicao": {
+    "nome": "dia",
+    "tipo": "giro",
+    "texto": "12:30",
+    "publicar_em": "2027-01-02T15:30:00.000Z"
+  },
+  "vence_em": "2027-01-02T23:37:18.260Z",
+  "tema": "Morte do brasileiro Arthur Sales no Mamelodi repercute no futebol · Palmeiras anuncia retorno do atacante Raphael Veiga · Ademir é contratado pelo Botafogo após deixar o Bahia · Rodrigo Caetano é anunciado como novo CEO do Botafogo",
+  "noticias": [
+    {
+      "manchete": "Brasileiro Arthur Sales é 2º jogador do Mamelodi a morrer em 6 meses",
+      "veiculo": "UOL Esporte",
+      "link": "https://www.uol.com.br/esporte/futebol/ultimas-noticias/2027/01/02/morte-de-brasileiro-e-a-2-de-jogador-do-mamelodi-em-6-meses.ghtm",
+      "assunto": "Morte do brasileiro Arthur Sales no Mamelodi repercute no futebol",
+      "editoria": "futebol internacional",
+      "nota": 8,
+      "violencia": true,
+      "checagem": {
+        "afirmacoes": [
+          {
+            "texto": "O atacante brasileiro Arthur Sales, de 24 anos, morreu nesta sexta-feira (1º de janeiro de 2027), segundo informou o Mamelodi Sundowns em nota oficial.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2,
+              3,
+              4,
+              8
+            ],
+            "independentes": 5,
+            "oficial": false,
+            "veiculos": [
+              "tvsimbrasil.com.br",
+              "brasileirao.com.br",
+              "Correio Braziliense",
+              "gazetasp.com.br",
+              "UOL"
+            ],
+            "reconhecidos": 2
+          },
+          {
+            "texto": "O jogador estava internado desde 19 de dezembro de 2026 após sofrer um choque de cabeça durante um treino do clube sul-africano na Cidade do Cabo.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              3,
+              4
+            ],
+            "independentes": 3,
+            "oficial": false,
+            "veiculos": [
+              "tvsimbrasil.com.br",
+              "Correio Braziliense",
+              "gazetasp.com.br"
+            ],
+            "reconhecidos": 1
+          },
+          {
+            "texto": "Arthur Sales passou por cirurgia de emergência após o acidente e permaneceu internado em estado crítico na UTI até o seu falecimento.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              3,
+              4
+            ],
+            "independentes": 3,
+            "oficial": false,
+            "veiculos": [
+              "tvsimbrasil.com.br",
+              "Correio Braziliense",
+              "gazetasp.com.br"
+            ],
+            "reconhecidos": 1
+          },
+          {
+            "texto": "O clube não informou a causa oficial da morte nem detalhou as circunstâncias do acidente ocorrido no treinamento.",
+            "status": "FONTE ÚNICA",
+            "fontes": [
+              1,
+              2
+            ],
+            "independentes": 2,
+            "oficial": false,
+            "veiculos": [
+              "tvsimbrasil.com.br",
+              "brasileirao.com.br"
+            ],
+            "reconhecidos": 0
+          },
+          {
+            "texto": "Arthur Sales foi revelado nas categorias de base do Vasco e teve passagens por clubes como Lommel, Paços de Ferreira, Bahia e Mamelodi Sundowns.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              3
+            ],
+            "independentes": 2,
+            "oficial": false,
+            "veiculos": [
+              "tvsimbrasil.com.br",
+              "Correio Braziliense"
+            ],
+            "reconhecidos": 1
+          }
+        ],
+        "fato_central": "O atacante brasileiro Arthur Sales, de 24 anos, morreu nesta sexta-feira (1º de janeiro de 2027) após passar quase duas semanas internado devido a um choque de cabeça sofrido em um treino do Mamelodi Sundowns, segundo informou o clube sul-africano.",
+        "ressalvas": "O clube não divulgou a causa exata da morte no comunicado oficial.",
+        "lados": "",
+        "data_do_fato": "01/01/2027",
+        "veredito": "PASSA",
+        "motivo": "O fato é recente, confirmado por múltiplas matérias com nota oficial do clube e detalhes consistentes sobre o acidente e falecimento do atleta.",
+        "ajustes": [
+          "rebaixei \"O clube não informou a causa oficial da morte nem …\" (só 0 veículo reconhecido entre tvsimbrasil.com.br, brasileirao.com.br)"
+        ]
+      },
+      "em_alta": "arthur sales",
+      "fontes": [
+        {
+          "n": 1,
+          "titulo": "Arthur Sales, ex-Vasco, morre aos 24 anos em treino",
+          "url": "https://tvsimbrasil.com.br/brasil/noticias/noticia/2027/01/01/arthur-sales-ex-vasco-morre-24-anos-acidente-treino",
+          "dominio": "tvsimbrasil.com.br",
+          "data": "Fri, 01 Jan 2027 17:10:09 GMT",
+          "trecho": "O atacante brasileiro Arthur Sales, de 24 anos, morreu na sexta-feira (1º de janeiro), informou o Mamelodi Sundowns em nota. Ele estava internado desde o sábado (19 de dezembro), quando sofreu um choque de cabeça durante um treino do clube sul-africano, na Cidade do Cabo. [...] O que acontece agora O Mamelodi Sundowns havia confirmado a internação de Sales ainda em dezembro e pediu privacidade para a família desde então. O clube prometeu novos comunicados, mas ainda não deu detalhes do velório nem da causa oficial da morte. A Liga Sul-Africana de Futebol (PSL) confirmou o adiamento da partida contra o Stellenbosch, sem nova data divulgada. O duelo seria o primeiro do Mamelodi após a decisão da Copa Intercontinental perdida para o PSG.",
+          "completo": "O atacante brasileiro Arthur Sales, de 24 anos, morreu na sexta-feira (1º de janeiro), informou o Mamelodi Sundowns em nota. Ele estava internado desde o sábado (19 de dezembro), quando sofreu um choque de cabeça durante um treino do clube sul-africano, na Cidade do Cabo. Sales passou por cirurgia de emergência logo após o acidente, mas seguiu internado em estado crítico na UTI. O clube não informou a causa da morte nem detalhou as circunstâncias do que houve no treino. Também não disse se houve investigação sobre o acidente. Passaram 13 dias entre o acidente em treino e a confirmação da morte, sem que o clube detalhasse o que causou o choque de cabeça. A equipe estava na Cidade do Cabo para enfrentar o Stellenbosch, da liga sul-africana, em jogo que seria no domingo (20 de dezembro). A liga adiou a partida por causa da comoção pelo caso, citando o bem-estar emocional dos atletas e da comissão técnica. Eduarda Pagnons, companheira do jogador, lamentou a perda nas redes sociais. \"Obrigada por todas as orações e pedidos por ele… mas o amor da minha vida me deixou\" Quem era Arthur Sales? Arthur Sales nasceu em São Gabriel da Palha, no Espírito Santo, e se formou nas categorias de base do Vasco. Fez 10 jogos no profissional antes de se transferir para o Lommel, da Bélgica, e depois passar pelo Paços de Ferreira, de Portugal. Publicidade Ele chegou por empréstimo ao Bahia em 2023 e, no ano seguinte, foi contratado pelo Mamelodi Sundowns, onde tinha contrato até 2028 . Sales havia avaliado a distância para o futebol europeu após a derrota na final da Copa Intercontinental, na quarta-feira (16 de dezembro), quando entrou no 1º tempo no lugar do lesionado Percy Tau. O PSG venceu a decisão por 2 a 0 e ficou com o bicampeonato. Na semifinal, dias antes, Sales havia entrado no 2º tempo contra o Palmeiras e desperdiçado uma cobrança nos pênaltis, na vitória do Mamelodi. O que acontece agora O Mamelodi Sundowns havia confirmado a internação de Sales ainda em dezembro e pediu privacidade para a família desde então. O clube prometeu novos comunicados, mas ainda não deu detalhes do velório nem da causa oficial da morte. A Liga Sul-Africana de Futebol (PSL) confirmou o adiamento da partida contra o Stellenbosch, sem nova data divulgada. O duelo seria o primeiro do Mamelodi após a decisão da Copa Intercontinental perdida para o PSG.",
+          "manchete": false
+        },
+        {
+          "n": 2,
+          "titulo": "Morte de Arthur Sales aos 24 anos: o luto que parou o futebol sul-africano",
+          "url": "https://www.brasileirao.com.br/morte-arthur-sales-mamelodi-sundowns",
+          "dominio": "brasileirao.com.br",
+          "data": "Fri, 01 Jan 2027 16:03:10 GMT",
+          "trecho": "A notícia que abalou os bastidores do futebol internacional chegou com peso difícil de digerir. O clube sul-africano Mamelodi Sundowns confirmou a morte do atacante brasileiro Arthur Sales, de apenas 24 anos, em um momento de profunda tristeza para torcedores e companheiros. [...] Leia também: Ainda não há detalhes públicos sobre a causa exata da morte divulgados pelo clube até o momento. O comunicado manteve tom sóbrio de respeito enquanto a comunidade esportiva processava a notícia. Perfil do Atacante Brasileiro de 24 anos que defendia as cores do Mamelodi Sundowns na África do Sul. Conquista Mundial Vice-campeão do último Mundial de Clubes, reforço recente do futebol sul-africano. [...] Como a imprensa internacional reagiu à confirmação? Veículos esportivos e redes sociais rapidamente divulgaram a confirmação vinda do clube sul-africano. A cobertura destacou a trajetória do brasileiro",
+          "completo": "A notícia que abalou os bastidores do futebol internacional chegou com peso difícil de digerir. O clube sul-africano Mamelodi Sundowns confirmou a morte do atacante brasileiro Arthur Sales , de apenas 24 anos , em um momento de profunda tristeza para torcedores e companheiros. O desfecho precoce de um talento que carregava a bandeira do Brasil em solo africano gerou onda de solidariedade imediata. A confirmação oficial do clube encerrou especulações e abriu espaço para homenagens silenciosas em torno do gramado. O que foi confirmado pelo Mamelodi Sundowns? O comunicado oficial emitido pelo clube sul-africano confirmou o falecimento do atacante brasileiro Arthur Sales aos 24 anos . A confirmação encerrou rumores e trouxe clareza sobre a perda definitiva do jogador. Leia também: Últimas NotíciasProvável escalação e desfalques: como o clube monta o time após a regra da distração Jogadores do Cruzeiro posam em duas filas no gramado diante de um arco do Campeonato Mineiro. Últimas NotíciasClube escolhe dirigente que mora no exterior e descobre quem ele precisa indicar no Brasil antes de assumir a SAF Torcedores em arquibancada de estádio brasileiro aguardando entrada em catraca eletrônica Últimas NotíciasCEO do Atlético, Pedro Daniel se declara ao clube: o desafio de 2027 após 2026 difícil Homem de camisa branca gesticula diante de dois microfones, com o escudo do Atlético-MG ao fundo. Ainda não há detalhes públicos sobre a causa exata da morte divulgados pelo clube até o momento. O comunicado manteve tom sóbrio de respeito enquanto a comunidade esportiva processava a notícia. Perfil do Atacante Brasileiro de 24 anos que defendia as cores do Mamelodi Sundowns na África do Sul. Conquista Mundial Vice-campeão do último Mundial de Clubes, reforço recente do futebol sul-africano. Repercussão Luto imediato entre torcedores brasileiros e imprensa internacional após a confirmação. Recomendados para você: Últimas NotíciasLateral cobra o arremesso enquanto um rival grita para distraí-lo e descobre por que o árbitro pode mandar o jogo voltar de outro jeito Jogador de futebol prepara arremesso lateral próximo à linha de marcação em estádio iluminado Últimas NotíciasCorpos do goleiro Diógenes e familiares liberados em Búzios: o que se sabe sobre o acidente Viatura de perícia policial isolando trecho de estrada litorânea em Búzios ao entardecer Últimas NotíciasGloboplay tem o futebol na frente em 2026: o que puxa a liderança entre os esportes Taça da Copa Sul-Americana em primeiro plano, com a torcida desfocada ao fundo. Campeonato SauditaCristiano Ronaldo a oito gols do milésimo: o clássico contra o Al-Hilal que agita o futebol mundial Cristiano Ronaldo ergue um troféu entre jogadores do Al-Nassr em meio a confetes. BotafogoBotafogo perde Gregore antes do primeiro minuto da final da Libertadores de 2024 e surpreende o Atlético-MG antes do intervalo Ilustração da final da Libertadores de 2024 com um árbitro erguendo o cartão vermelho no Monumental de Buenos Aires Qual é o peso de Arthur Sales no futebol sul-africano? O atacante brasileiro havia se tornado peça relevante no elenco do Mamelodi Sundowns , clube tradicional da África do Sul. Sua trajetória recente mostrava potencial de crescimento contínuo no futebol sul-africano. Além da atuação em campo, a presença de um brasileiro com experiência internacional elevava o patamar competitivo da equipe. A perda precoce deixa um vazio técnico e emocional difícil de preencher. Por que a notícia abalou tanto o público brasileiro? O impacto foi imediato porque Arthur Sales já carregava um currículo de peso para um jovem de 24 anos . Ser vice-campeão do último Mundial de Clubes colocou seu nome em evidência global. Para o torcedor brasileiro, acompanhar um atleta em ascensão no exterior amplia a conexão com o futebol sul-africano. A partida repentina de um talento em plena fase desperta forte comoção. Como a imprensa internacional reagiu à confirmação? Veículos esportivos e redes sociais rapidamente divulgaram a confirmação vinda do clube sul-africano. A cobertura destacou a trajetória do brasileiro e o luto compartilhado por companheiros e torcedores. A repercussão cruzou fronteiras e uniu comunidades do futebol sul-africano e brasileiro. O silêncio respeitoso dominou as primeiras horas após o anúncio oficial do Mamelodi Sundowns . O que ainda não foi revelado sobre o caso? Até o momento, o comunicado oficial não detalhou a causa exata da morte do atacante. Informações adicionais sobre o episódio ainda dependem de esclarecimentos oficiais do clube ou autoridades locais. A comunidade esportiva aguarda atualizações cautelosas enquanto mantém o respeito à família e aos companheiros de equipe. A ausência de detalhes técnicos reforça o clima de luto e reflexão. O que essa perda significa para o futebol sul-africano? A partida de Arthur Sales interrompe uma trajetória promissora de um brasileiro que já havia conquistado vitórias relevantes no exterior. O futebol sul-africano perde um tale",
+          "manchete": false
+        },
+        {
+          "n": 3,
+          "titulo": "Arthur Sales morre aos 24 anos após grave lesão em treino na África do Sul",
+          "url": "https://www.correiobraziliense.com.br/esportes/2027/01/7562064-arthur-sales-morre-aos-24-anos-apos-grave-lesao-em-treino-na-africa-do-sul.html",
+          "dominio": "correiobraziliense.com.br",
+          "data": "Fri, 01 Jan 2027 13:09:52 GMT",
+          "trecho": "O futebol brasileiro começa 2027 de luto pela morte de Arthur Sales, atacante do Mamelodi Sundowns, da África do Sul. O jogador morreu nesta sexta-feira (1º/1), aos 24 anos, após permanecer internado por quase duas semanas em decorrência de uma grave lesão na cabeça sofrida durante um treinamento da equipe sul-africana. A confirmação foi divulgada pelo clube, em nota oficial, na qual manifestou pesar e pediu respeito à privacidade dos familiares. [...] Em comunicado publicado nesta sexta-feira (1º/1), o Mamelodi Sundowns lamentou profundamente a morte do atacante brasileiro e direcionou condolências aos familiares, amigos, companheiros de equipe, comissão técnica, funcionários e torcedores. A instituição também pediu respeito à privacidade da família Sales e informou a possibilidade de novos comunicados posteriormente. [...] Leia a nota do clube \"O Mamelodi Sundowns está profundamente en",
+          "completo": "Arthur Sales, jogador Mamelodi Sundowns, da África do Sul - (crédito: Divulgação)\") O futebol brasileiro começa 2027 de luto pela morte de Arthur Sales, atacante do Mamelodi Sundowns, da África do Sul. O jogador morreu nesta sexta-feira (1º/1), aos 24 anos, após permanecer internado por quase duas semanas em decorrência de uma grave lesão na cabeça sofrida durante um treinamento da equipe sul-africana. A confirmação foi divulgada pelo clube, em nota oficial, na qual manifestou pesar e pediu respeito à privacidade dos familiares. Siga o canal do Correio Braziliense no WhatsApp e receba as principais notícias do dia no seu celular. WhatsApp Icon O acidente aconteceu em 19 de dezembro, durante uma atividade do Mamelodi Sundowns. O atacante brasileiro revelado pelo Vasco sofreu um trauma na cabeça e precisou ser encaminhado a um hospital na Cidade do Cabo, onde passou por uma cirurgia de emergência. O atacante permaneceu sob cuidados médicos intensivos e em estado grave desde então. Na ocasião, o clube informou sobre a hospitalização e solicitou orações e privacidade para o atleta e os familiares. Fique por dentro das notícias que importam para você! A gravidade do quadro também teve reflexos no calendário da equipe. O compromisso diante do Stellenbosch, pelo Campeonato Sul-Africano, previsto para o dia seguinte à divulgação da internação, foi adiado a pedido do Mamelodi. A decisão ocorreu em meio à preocupação do elenco e dos profissionais do clube com a situação do brasileiro. Em comunicado publicado nesta sexta-feira (1º/1), o Mamelodi Sundowns lamentou profundamente a morte do atacante brasileiro e direcionou condolências aos familiares, amigos, companheiros de equipe, comissão técnica, funcionários e torcedores. A instituição também pediu respeito à privacidade da família Sales e informou a possibilidade de novos comunicados posteriormente. Quem era Arthur Sales Revelado nas categorias de base do Vasco, Arthur de Oliveira Sales nasceu em São Gabriel da Palha, no Espírito Santo, e iniciou a trajetória profissional no clube carioca. Ainda jovem, foi contratado pelo Grupo City e transferido para o Lommel, da Bélgica. Na sequência, passou por empréstimos no Paços de Ferreira, de Portugal, e no Bahia, em 2023, antes de retornar ao futebol belga. Em 2024, o atacante chegou ao Mamelodi Sundowns, um dos principais clubes do futebol sul-africano. Na equipe, conquistou títulos nacionais e continentais e acumulou participações importantes em competições internacionais. Arthur disputou 88 partidas pelo clube, marcou 15 gols e distribuiu 18 assistências. No segundo ano no clube, enfrentou o Fluminense na primeira edição da Copa do Mundo de Clubes da Fifa. Pouco antes do acidente, o brasileiro esteve novamente em evidência no cenário internacional. Arthur integrou o elenco do Mamelodi na Copa Intercontinental, disputada no Catar, e participou dos confrontos diante de Palmeiras e Paris Saint-Germain. Contra o alviverde, perdeu um pênalti, mas contribuiu na classificação para a final. Na decisão contra o clube francês, entrou durante a partida. Leia a nota do clube \"O Mamelodi Sundowns está profundamente enlutado pela morte de Arthur Sales e expressa suas mais sinceras condolências à família e aos entes queridos dele, bem como aos jogadores, à comissão técnica, à diretoria, aos torcedores, aos funcionários e a todos os integrantes da família Mamelodi Sundowns. Que Deus conforte e console a família e os entes queridos de Arthur Sales, bem como os jogadores, a comissão técnica, a diretoria, os torcedores, os funcionários e todos os integrantes da família Mamelodi Sundowns durante este período doloroso e difícil. Pedimos humildemente respeito à privacidade da família Sales. O Mamelodi Sundowns fará outros comunicados oportunamente.\" Saiba Mais Danilo Queiroz",
+          "manchete": false
+        },
+        {
+          "n": 4,
+          "titulo": "Arthur Sales, jogador brasileiro que enfrentou o Palmeiras no Mundial, morre aos 24 anos após lesão na cabeça - Gazeta de São Paulo",
+          "url": "https://www.gazetasp.com.br/esportes/arthur-sales-jogador-brasileiro-que-enfrentou-o-palmeiras-no-mundial-morre-aos-24-anos-apos-lesao-na-cabeca",
+          "dominio": "gazetasp.com.br",
+          "data": "Fri, 01 Jan 2027 16:11:42 GMT",
+          "trecho": "O atacante brasileiro Arthur Sales, de 24 anos, morreu nesta sexta-feira (1º/1), conforme anunciou oficialmente o Mamelodi Sundowns, clube da África do Sul. O jogador estava internado desde que passou por uma cirurgia de emergência em razão de uma lesão na cabeça sofrida durante um treinamento, em 19 de dezembro de 2026. Em comunicado, o clube lamentou a morte do atleta e manifestou solidariedade aos familiares e amigos. [...] A equipe também prestou condolências aos jogadores, integrantes da comissão técnica, dirigentes, funcionários, torcedores e demais pessoas ligadas ao Mamelodi Sundowns. Leia o comunicado completo: “Que Deus conforte e console a família e os entes queridos de Arthur Sales, assim como os jogadores, comissão técnica, diretoria, torcedores, funcionários e todos os membros da família Mamelodi Sundowns neste momento de dor e dificuldade”.",
+          "completo": "",
+          "manchete": false
+        },
+        {
+          "n": 5,
+          "titulo": "Ex-Vasco e pai de menina de 3 anos: quem era Arthur Sales, jogador do ES que morreu após choque de cabeça em treino",
+          "url": "https://news.google.com/rss/articles/CBMioAJBVV95cUxONDRpNGh5eEMyMVYySVN5UXE4SjVQd2JHSW5uMXRlX2Z4emt1Y3NzTFpuYnFtQjMyM2g2YVczQ3NZMThyV2FaVWdGSmVWYTJqZW84UV93T3BvUU1HbU15UmRULVpJMkdGX1NFdzZhTXVuX3B0UkhDUzdhM1VwWUFGU0lQZHdEZGxzOTUwdEFsdzdOX0k3ZGdFcVNEVXhzaG9SeFRfMUFJTVMySE1wWmp1dFZGVEp3UXluM0Rzckp0MVN2VVVzb3F0NUIzaFZlcFpqM0JOMFJNVHU2S29ndFlsMWpWQUI3dV9NbDFOYmhJUUJBUkZVOGFpNHRRUkEtcjk4LVBxSlFaaS11TFhGc3VWcEl1ZFhMSS1UeVZSUEZkUDXSAa8CQVVfeXFMT2tvX21HOFYtS2dzUGJTV2NjUm9CX2JtcThrUGp2RnlBX2wtOE9CSm9tNmpVYkM4NTZTcjFUSFBFSnBVdmZnR1dDa2FrYk1lWjkwT19KNHZwamJCV0x1eXMyTlcxUWYyREFQVUx1RDA3Nk1DOExKclJDaEVOMDhRRjFGRmxfc3JYWWNVQllfd05UUVVDSHJoYTRMb0dVS3FLaW9LQUFCTnhlaFhkWHVIb2NZdUd2SVhHMjhGNmM0d1BOQ0tRQm4wSUx3aWlNWDlCTmVNMk5zWnFQZWNTZmVZUTktbWtHemhtSXhfYVpSQW5TbGZ2S3prQkVWYlF6SXQwVDhIQU1oSFhBZXpBMnNBUXNCZnNlUFNNOGpEb3gxelZtTWlqUlNaU29ka00tWDkw?oc=5",
+          "dominio": "g1.globo.com",
+          "data": "2027-01-02",
+          "trecho": "Ex-Vasco e pai de menina de 3 anos: quem era Arthur Sales, jogador do ES que morreu após choque de cabeça em treino",
+          "completo": "",
+          "manchete": true
+        },
+        {
+          "n": 6,
+          "titulo": "Antes de Arthur Sales, Mamelodi perdeu outro jogador há menos de 6 meses",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQUU5DN3dDd1I0bEdvLWtpek4ySzBkdy12dE5BZHRrU0FPLXczcU5qRk1GYmFaNUUzMmtUM0JIc0EwLW8xSmNZWnNkSUFCQ3dpeF9ydk9zSzI4TGw3WGVnck9iY1dwQmMxa2VEa0dqMHdvYTJWdFZfU1FuTlI5VlFINE9iTmdtdWpQczZob1hpWDdOWHBJSkx4Y1g0emNISnUzSHZ3SU54azFza0E?oc=5",
+          "dominio": "metropoles.com",
+          "data": "2027-01-01",
+          "trecho": "Antes de Arthur Sales, Mamelodi perdeu outro jogador há menos de 6 meses",
+          "completo": "",
+          "manchete": true
+        },
+        {
+          "n": 7,
+          "titulo": "Time de Arthur Sales, Mamelodi vive segunda tragédia com morte de jogador",
+          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQLUZoZW9PQ1haNGkxV09rTXgyN3hmR2JyenVUYzV6R1NfTWlJbXRTTGJoZVlZUmhManZ6dnRXSERYczBOTEdoVmk5UVNVNWlCLUNjVjVwMTNNdTZ1NFNfZDVkeTd0WldBc052TkJjVHRXX0l1TUZLQVBBcnA0bjBFMm1ua1FGRDdnZmZXT0Y4NVVvem5URk1QLWh3cTBQWlI2N0NoOFhaNFBJYkJXc3dSMURheE5yOTdrZ05sdzl4ZmhwaHhPNllv?oc=5",
+          "dominio": "lance.com.br",
+          "data": "2027-01-01",
+          "trecho": "Time de Arthur Sales, Mamelodi vive segunda tragédia com morte de jogador",
+          "completo": "",
+          "manchete": true
+        },
+        {
+          "n": 8,
+          "titulo": "Morre Arthur Sales, atacante brasileiro do Mamelodi Sundowns",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNMUZlWGhuU29Pa1dXTEFMNE5nUjJhRTJQclI4cTQzUEU1Q0h0S1lYUjhGYkd2NUg5T0VnaFJiNHdEdTg4VmNSaGFFeTZUbEtjVkxRTUktTXItenZGbk1SdDBRWFUtMjcxdlZJMzA3UTJLbXZuNUJtS185X3RBd3FCZ0RZbURVS21WWFRMVnA0Wi0yNUxXZVVJeGpRNXE1S3NacnlDR2RMWjVqSWZm?oc=5",
+          "dominio": "uol.com.br",
+          "data": "2027-01-01",
+          "trecho": "Morre Arthur Sales, atacante brasileiro do Mamelodi Sundowns",
+          "completo": "",
+          "manchete": true
+        }
+      ],
+      "n": 2
+    },
+    {
+      "manchete": "Palmeiras anuncia retorno de Raphael Veiga: \"O mesmo, mas melhor\"",
+      "veiculo": "ge",
+      "link": "https://ge.globo.com/futebol/times/palmeiras/noticia/2027/01/01/palmeiras-anuncia-retorno-de-raphael-veiga-o-mesmo-mas-melhor.ghtml",
+      "assunto": "Palmeiras anuncia retorno do atacante Raphael Veiga",
+      "editoria": "mercado da bola",
+      "nota": 9,
+      "violencia": false,
+      "checagem": {
+        "afirmacoes": [
+          {
+            "texto": "O Palmeiras anunciou o retorno do meia-atacante Raphael Veiga após uma temporada emprestado ao América do México.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2,
+              3,
+              4,
+              5
+            ],
+            "independentes": 5,
+            "oficial": false,
+            "veiculos": [
+              "lance.com.br",
+              "ge",
+              "band.com.br",
+              "itatiaia.com.br",
+              "365scores.com"
+            ],
+            "reconhecidos": 3
+          },
+          {
+            "texto": "O jogador se recupera de uma cirurgia em decorrência de uma luxação no ombro esquerdo realizada no Brasil e faz tratamento na Academia de Futebol.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2,
+              3,
+              5
+            ],
+            "independentes": 4,
+            "oficial": false,
+            "veiculos": [
+              "lance.com.br",
+              "ge",
+              "band.com.br",
+              "365scores.com"
+            ],
+            "reconhecidos": 3
+          },
+          {
+            "texto": "Raphael Veiga afirmou que retorna mais maduro e motivado, citando frase de Abel Ferreira de que ele é o mesmo Veiga, mas melhor.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2,
+              3
+            ],
+            "independentes": 3,
+            "oficial": false,
+            "veiculos": [
+              "lance.com.br",
+              "ge",
+              "band.com.br"
+            ],
+            "reconhecidos": 3
+          }
+        ],
+        "fato_central": "O Palmeiras anunciou nesta sexta-feira (1) o retorno de Raphael Veiga após o término de seu empréstimo ao América do México.",
+        "ressalvas": "O jogador se recupera de cirurgia no ombro e deve desfalcar a equipe nas primeiras rodadas do Campeonato Paulista.",
+        "lados": "",
+        "data_do_fato": "01/01/2027",
+        "veredito": "PASSA",
+        "motivo": "O fato central está amplamente confirmado pelas matérias recentes que cobrem o anúncio oficial feito pelo clube.",
+        "ajustes": []
+      },
+      "em_alta": "raphael veiga",
+      "fontes": [
+        {
+          "n": 1,
+          "titulo": "Palmeiras oficializa retorno de Veiga e chega a dois reforços para 2027",
+          "url": "https://www.lance.com.br/palmeiras/palmeiras-oficializa-retorno-de-veiga-e-chega-a-dois-reforcos-para-2027.html",
+          "dominio": "lance.com.br",
+          "data": "Fri, 01 Jan 2027 15:23:48 GMT",
+          "trecho": "Palmeiras oficializa retorno de Veiga e chega a dois reforços para 2027 Camisa 23 irá se reapresentar com o restante do elenco no dia 6 de janeiro após uma temporada no futebol mexicano Raphael Veiga está de volta ao Palmeiras. Após uma temporada emprestado ao América, o meia-atacante retorna à Academia de Futebol. A informação de que o clube mexicano não exerceria a opção de compra do jogador em definitivo já havia sido antecipada pela reportagem do Lance!. [...] + Reforço do Palmeiras 'fura apresentação' e canta hino do clube na virada Veiga é o maior artilheiro do Palmeiras neste século, com 109 gols marcados, e também lidera a lista de goleadores do Allianz Parque, com 57 gols anotados no estádio. Ao comentar o retorno ao Palmeiras, o camisa 23 afirmou que o clube é o lugar onde se sente em casa. O meia-atacante também disse estar mais motivado para defender o Alviverde do que em sua",
+          "completo": "Palmeiras oficializa retorno de Veiga e chega a dois reforços para 2027 Camisa 23 irá se reapresentar com o restante do elenco no dia 6 de janeiro após uma temporada no futebol mexicano Raphael Veiga está de volta ao Palmeiras . Após uma temporada emprestado ao América, o meia-atacante retorna à Academia de Futebol. A informação de que o clube mexicano não exerceria a opção de compra do jogador em definitivo já havia sido antecipada pela reportagem do Lance! . + Reforço do Palmeiras 'fura apresentação' e canta hino do clube na virada Veiga é o maior artilheiro do Palmeiras neste século, com 109 gols marcados, e também lidera a lista de goleadores do Allianz Parque, com 57 gols anotados no estádio. Ao comentar o retorno ao Palmeiras, o camisa 23 afirmou que o clube é o lugar onde se sente em casa. O meia-atacante também disse estar mais motivado para defender o Alviverde do que em sua primeira passagem, iniciada em 2017. \\- Aqui é o lugar onde me sinto extremamente em casa, onde me sinto muito bem e muito feliz. Estou com o brilho no olho, talvez até maior do que quando cheguei pela primeira vez, em 2017. Diferente da minha primeira chegada, hoje eu sei o gosto de ganhar com a camisa do Palmeiras. Estou com o brilho no olho muito grande e vou fazer de tudo para isso acontecer - apontou. O meia-atacante destacou que não poderia haver momento melhor para retornar ao Palmeiras, que terá duas decisões importantes nas primeiras semanas de 2027. Primeiro, o clube enfrenta o Flamengo na disputa da Supercopa Rei. Na sequência, encara o Boca Juniors em confrontos de ida e volta pela Recopa Sul-Americana. \\- Não tinha melhor hora para voltar. No começo da temporada já teremos jogos importantes contra equipes importantes e estou doido para vestir essa camisa novamente, para sentir a emoção de estar no estádio, de fazer gols e ganhar títulos. Eu sei o quanto muda a vida de cada um aqui no clube ser campeão e tudo o que eu puder e não puder fazer eu farei para seguirmos conquistando - destacou. Vale lembrar que Veiga se recupera de uma luxação no ombro esquerdo, que exigiu uma intervenção cirúrgica realizada no Brasil. Na sequência, o meia-atacante passou a utilizar as instalações da Academia de Futebol para dar continuidade ao tratamento. A expectativa é de que o jogador ainda precise de algumas semanas para voltar a treinar com bola ao lado dos demais companheiros. Com isso, deverá desfalcar o Palmeiras nas primeiras rodadas do Campeonato Paulista. A reapresentação do elenco profissional está marcada para a noite de 6 de janeiro. Antes de oficializar o retorno do camisa 23, o Palmeiras já havia acertado a contratação do atacante Lucas Barbosa, junto ao Red Bull Bragantino. Mais LANCE! Reforço do Palmeiras 'fura apresentação' e canta hino do clube na virada Lucas Barbosa será apresentado nos próximos dias e assinará contrato válido por cinco temporadas Lucas Barbosa, jogador do Bragantino que deve ser o primeiro reforço do Palmeiras na temporada - (Foto: Anderson Romao/AGIF/Folhapress) Palmeiras inicia 2027 com três missões no mercado de transferências Manutenção do elenco campeão da Libertadores e a chegada de Danilo aparecem como as principais prioridades A presidente Leila Pereira e o técnico Abel Ferreira, do Palmeiras, durante comemorações da conquista da Copa do Brasil após jogo contra a equipe do Grêmio, em partida válida pela final, da Copa do Brasil, no Estádio Mané Garrincha. (Foto: Cesar Greco/Palmeiras/by Canon) Leila comemora temporada histórica pelo Palmeiras e projeta 2027 Mandatária entra em seu último ano de gestão com 11 títulos conquistados no clube paulista Leila Pereira não aprovou saída de Filipe Luís no Flamengo (Foto: Fabio Giannelli/Agif/Gazeta Press) Carlos Miguel ironiza prêmio de Paredes como Rei da América: 'Sul-Americana conta mais' Goleiro do Verdão foi eleito o melhor da posição no continente, mas questionou a escolha do meio-campista argentino do Boca Juniors Goleiro do Palmeiras, camisa amarela, levanta o braço diante da rede do gol. Heroína de título renova com Palmeiras para 2027 Lorena Benítez marcou o gol que confirmou o pentacampeonato paulista feminino em 2026 Lorena assina um documento usando a camisa do Palmeiras, sob o escudo do clube e a frase “Avanti Palestrinas!”. Abel Ferreira fecha temporada histórica com prêmio de melhor treinador da América Treinador português fatura a premiação pela segunda vez pelo clube paulista Abel Ferreira celebra o tetra do Palmeiras diante da torcida no estádio. Palmeiras domina seleção ideal, mas termina sem Rei da América Alviverde emplaca seis nomes na premiação; Paredes, do Boca Juniors, é eleito o melhor jogador da temporada Goleiro utilizou as redes sociais para comemorar o título (Foto: Ettore Chiereguini/AGIF/Folhapress) Goleiro comemora oportunidade e mira estreia pelo Palmeiras: 'Viver o extraordinário' Bruno Bertinato será titular nas primeiras rodadas do Paulistão 2027 Bruno Bertinato, goleiro de uniforme azul, prepara-se para defende",
+          "manchete": false
+        },
+        {
+          "n": 2,
+          "titulo": "Palmeiras anuncia retorno de Raphael Veiga: \"O mesmo, mas melhor\" | Ge",
+          "url": "https://ge.globo.com/futebol/times/palmeiras/noticia/2027/01/01/palmeiras-anuncia-retorno-de-raphael-veiga-o-mesmo-mas-melhor.ghtml",
+          "dominio": "ge.globo.com",
+          "data": "Fri, 01 Jan 2027 15:25:55 GMT",
+          "trecho": "Palmeiras anuncia o retorno de Raphael Veiga: \"O mesmo, mas melhor\" Palmeiras anuncia o retorno de Raphael Veiga: \"O mesmo, mas melhor\" Adicione o ge aos Favoritos do Google Adicionar O Palmeiras anunciou nesta sexta-feira o retorno de Raphael Veiga. Emprestado ao América do México até o fim de 2026, o meia está nos planos de Abel Ferreira para 2027. O Palmeiras apenas aguardava a oficialização do fim do empréstimo para confirmar o reforço. [...] – Aqui é o lugar onde me sinto extremamente em casa, onde me sinto muito bem e muito feliz. Estou com o brilho no olho, talvez até maior do que quando cheguei pela primeira vez, em 2017. Diferente da minha primeira chegada, hoje eu sei o gosto de ganhar com a camisa do Palmeiras. Estou com o brilho no olho muito grande e vou fazer de tudo para isso acontecer – disse Veiga, ao site oficial do Palmeiras. [...] – Não tinha melhor hora para voltar. ",
+          "completo": "Palmeiras anuncia o retorno de Raphael Veiga: \"O mesmo, mas melhor\" Palmeiras anuncia o retorno de Raphael Veiga: \"O mesmo, mas melhor\" Adicione o ge aos Favoritos do Google Adicionar O Palmeiras anunciou nesta sexta-feira o retorno de Raphael Veiga. Emprestado ao América do México até o fim de 2026, o meia está nos planos de Abel Ferreira para 2027. O Palmeiras apenas aguardava a oficialização do fim do empréstimo para confirmar o reforço. – Aqui é o lugar onde me sinto extremamente em casa, onde me sinto muito bem e muito feliz. Estou com o brilho no olho, talvez até maior do que quando cheguei pela primeira vez, em 2017. Diferente da minha primeira chegada, hoje eu sei o gosto de ganhar com a camisa do Palmeiras. Estou com o brilho no olho muito grande e vou fazer de tudo para isso acontecer – disse Veiga, ao site oficial do Palmeiras. – Volto para cá muito mais maduro, muito mais feliz e valorizando ainda mais tudo o que tem aqui. Quando a gente sai, a gente começa a se lembrar do que tínhamos e agora a gente valoriza ainda mais. Estou muito motivado para fazer tudo de novo porque sei o quão bom é ganhar com o Palmeiras. Como o Abel fala, é o mesmo Veiga, mas melhor! (risos) – completou. O meia faz a recuperação de uma cirurgia no ombro na Academia de Futebol e mantém contato com o restante do elenco. – Não tinha melhor hora para voltar. No começo da temporada já teremos jogos importantes contra equipes importantes e estou doido para vestir essa camisa novamente, para sentir a emoção de estar no estádio, de fazer gols e ganhar títulos. Eu sei o quanto muda a vida de cada um aqui no clube ser campeão e tudo o que eu puder e não puder fazer eu farei para seguirmos conquistando – prometeu. Raphael Veiga volta ao Palmeiras — Foto: Divulgação/Palmeiras Com 384 jogos, Veiga é o maior artilheiro do Palmeiras no século com 109 gols, e também o maior goleador do Allianz/Nubank Parque, com 57 gols. Ele ainda está na segunda posição de maiores campeões da história: são 12 títulos, atrás apenas de Gustavo Gómez, com 13. Muito identificado com a torcida e uma figura influente no elenco, o jogador de 31 anos de idade foi emprestado no início do ano para o América, do México. Veja gols e lances de Raphael Veiga pelo Palmeiras no Brasileirão Veja gols e lances de Raphael Veiga pelo Palmeiras no Brasileirão Seu contrato era válido até 31 de dezembro, e a equipe tinha opção de compra de US$ 6,5 milhões (cerca de R$ 34 milhões na cotação da época). O investimento, porém, foi considerado alto pelos mexicanos. Antes de ser emprestado, o camisa 23 acertou uma renovação de contrato com o clube alviverde, até o fim de 2028. Raphael Veiga, do Palmeiras — Foto: Marcos Ribolli + Assista a tudo do Palmeiras na Globo, sportv e ge",
+          "manchete": false
+        },
+        {
+          "n": 3,
+          "titulo": "Palmeiras anuncia o retorno de Raphael Veiga após empréstimo",
+          "url": "https://www.band.com.br/esportes/futebol/times/palmeiras/palmeiras-anuncia-o-retorno-de-raphael-veiga-apos-emprestimo",
+          "dominio": "band.com.br",
+          "data": "Fri, 01 Jan 2027 15:32:28 GMT",
+          "trecho": "Palmeiras anuncia o retorno de Raphael Veiga após empréstimo Ídolo do Verdão passou a última temporada no América-MEX Luigui Almeida Luigui Almeida Palmeiras anuncia o retorno de Raphael Veiga após empréstimo Veiga retorna ao Palmeiras Divulgação/Palmeiras Raphael Veiga está de volta ao Palmeiras em 2027. O clube anunciou o retorno do camisa 23 nesta sexa-feira (1), após uma temporada vestindo a camisa do América-MEX. Continua depois da publicidade [...] \"Aqui é o lugar onde me sinto extremamente em casa, onde me sinto muito bem e muito feliz. Estou com o brilho no olho, talvez até maior do que quando cheguei pela primeira vez, em 2017. Diferente da minha primeira chegada, hoje eu sei o gosto de ganhar com a camisa do Palmeiras. Estou com o brilho no olho muito grande e vou fazer de tudo para isso acontecer\", disse Veiga em vídeo compartilhado pelo Palmeiras. [...] \"Eu sou muito grato ao",
+          "completo": "Palmeiras anuncia o retorno de Raphael Veiga após empréstimo Ídolo do Verdão passou a última temporada no América-MEX Luigui Almeida Luigui Almeida Palmeiras anuncia o retorno de Raphael Veiga após empréstimo Veiga retorna ao Palmeiras Divulgação/Palmeiras Raphael Veiga está de volta ao Palmeiras em 2027. O clube anunciou o retorno do camisa 23 nesta sexa-feira (1), após uma temporada vestindo a camisa do América-MEX. Continua depois da publicidade \"Aqui é o lugar onde me sinto extremamente em casa, onde me sinto muito bem e muito feliz. Estou com o brilho no olho, talvez até maior do que quando cheguei pela primeira vez, em 2017. Diferente da minha primeira chegada, hoje eu sei o gosto de ganhar com a camisa do Palmeiras. Estou com o brilho no olho muito grande e vou fazer de tudo para isso acontecer\", disse Veiga em vídeo compartilhado pelo Palmeiras. Com 384 jogos e 109 gols, Veiga é o maior artilheiro do século do Palmeiras , tendo conquistado a Libertadores duas vezes (2020 e 2021), o Campeonato Brasileiro também duas vezes (2022 e 2023), o Campeonato Paulista cinco vezes (2020, 2022, 2023, 2024 e 2026), a Copa do Brasil (2020), a Supercopa do Brasil (2023) e a CONMEBOL Recopa (2022). \"Volto para cá muito mais maduro, muito mais feliz e valorizando ainda mais tudo o que tem aqui. Quando a gente sai, a gente começa a se lembrar do que tínhamos e agora a gente valoriza ainda mais. Estou muito motivado para fazer tudo de novo porque sei o quão bom é ganhar com o Palmeiras. Como o Abel fala, é o mesmo Veiga, mas melhor\", adicionou. Continua depois da publicidade \"Eu sou muito grato ao Palmeiras e sou muito feliz aqui. Não sabia quanto tempo eu ficaria fora, mas sabia que voltaria. Acabou que machuquei o ombro no final da temporada e o Palmeiras me abriu as portas para a cirurgia e todo o tratamento\", completou.",
+          "manchete": false
+        },
+        {
+          "n": 4,
+          "titulo": "Ídolo do Palmeiras, Veiga retorna ao clube e relê carta emocionante | Rádio Itatiaia",
+          "url": "https://www.itatiaia.com.br/esportes/futebol/futebol-nacional/futebol-paulista/palmeiras/idolo-do-palmeiras-veiga-retorna-ao-clube-e-rele-carta-emocionante",
+          "dominio": "itatiaia.com.br",
+          "data": "Fri, 01 Jan 2027 15:45:03 GMT",
+          "trecho": "Ídolo do Palmeiras, Veiga retorna ao clube e relê carta emocionante Meio-campista de 31 anos está de volta ao Verdão após uma temporada emprestado ao América-MEX; jogador revelou ansiedade em atuar pela equipe Raphael Veiga, do Palmeiras, relê carta emocionante em retorno ao clube O Palmeiras confirmou, nesta sexta-feira (1º), o retorno do ídolo do clube, Raphael Veiga. O meio-campista de 31 anos volta ao Verdão após uma temporada emprestado ao América-MEX. [...] ‘Não tinha melhor hora para voltar’ ❝Muito motivado, com brilho no olho muito grande pra fazer tudo de novo❞ 🥹💚 Falamos com Raphael Veiga sobre o sentimento de voltar para o Verdão e a motivação para conquistar ainda mais pelo time de coração! 👊🐷 📰 📺 — SE Palmeiras (@Palmeiras) January 1, 2027",
+          "completo": "",
+          "manchete": false
+        },
+        {
+          "n": 5,
+          "titulo": "https://pt-wp.365scores.com/palmeiras-anuncia-retorno-raphael-veiga/",
+          "url": "https://pt-wp.365scores.com/palmeiras-anuncia-retorno-raphael-veiga",
+          "dominio": "pt-wp.365scores.com",
+          "data": "Fri, 01 Jan 2027 16:13:28 GMT",
+          "trecho": "Palmeiras Raphael Veiga Mercado da Bola Palmeiras anuncia o retorno de Raphael Veiga após empréstimo ao futebol mexicano raphael veiga palmeiras Raphael Veiga está de volta ao Palmeiras. Após uma temporada emprestado ao América-MEX, o meio-campista retornou ao clube paulista e já iniciou os trabalhos na Academia de Futebol. O jogador, que passou os últimos meses em recuperação de uma lesão no ombro, demonstrou entusiasmo com a retomada da trajetória pelo Verdão. [...] A experiência no exterior, segundo o próprio jogador, foi importante para seu desenvolvimento pessoal e profissional. Apesar da distância, Veiga afirmou que continuou acompanhando o Palmeiras e que já tinha a intenção de retornar ao clube. Durante o período fora, sofreu uma lesão no ombro e contou com o apoio da equipe paulista para realizar a cirurgia e dar sequência ao tratamento. [...] Números e títulos de Raphael Veiga ",
+          "completo": "",
+          "manchete": false
+        }
+      ],
+      "n": 1
+    },
+    {
+      "manchete": "Ademir é do Botafogo e abriu mão de um ano de contrato com o Bahia",
+      "veiculo": "懂球帝",
+      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9WVS1rODhzMk1WVUJuRGhVaFBpN2VwWkFRVVF6RXFDb25iWWl5MjdESHdVLW4zUVAtdVdWZ0RDa01ZSzhnTUpuZk9DRU1ndk0?oc=5",
+      "assunto": "Ademir é contratado pelo Botafogo após deixar o Bahia",
+      "editoria": "mercado da bola",
+      "nota": 9,
+      "violencia": false,
+      "checagem": {
+        "afirmacoes": [
+          {
+            "texto": "O Botafogo anunciou a contratação do atacante Ademir, de 31 anos, que estava no Bahia.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2,
+              3,
+              4,
+              5
+            ],
+            "independentes": 5,
+            "oficial": false,
+            "veiculos": [
+              "tvsimbrasil.com.br",
+              "oreporter.com",
+              "itatiaia.com.br",
+              "CNN Brasil",
+              "ge"
+            ],
+            "reconhecidos": 2
+          },
+          {
+            "texto": "O jogador assinou contrato definitivo com o Botafogo até 31 de dezembro de 2028.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2,
+              3,
+              4,
+              5
+            ],
+            "independentes": 5,
+            "oficial": false,
+            "veiculos": [
+              "tvsimbrasil.com.br",
+              "oreporter.com",
+              "itatiaia.com.br",
+              "CNN Brasil",
+              "ge"
+            ],
+            "reconhecidos": 2
+          },
+          {
+            "texto": "Ademir abriu mão de um ano de contrato com o Bahia após atingir metas de renovação automática, sendo liberado sem custos porque não estava nos planos do clube para 2027.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2,
+              5
+            ],
+            "independentes": 3,
+            "oficial": false,
+            "veiculos": [
+              "tvsimbrasil.com.br",
+              "oreporter.com",
+              "ge"
+            ],
+            "reconhecidos": 1
+          }
+        ],
+        "fato_central": "O Botafogo anunciou a contratação do atacante Ademir, de 31 anos, que deixou o Bahia e assinou contrato definitivo até dezembro de 2028.",
+        "ressalvas": "Nenhuma ressalva relevante.",
+        "lados": "",
+        "data_do_fato": "31/12/2026",
+        "veredito": "PASSA",
+        "motivo": "O fato central está amplamente confirmado por múltiplas matérias recentes que registram o anúncio oficial da contratação pelo clube.",
+        "ajustes": []
+      },
+      "fontes": [
+        {
+          "n": 1,
+          "titulo": "Botafogo anuncia Ademir, ex-Bahia, sem custo para a Série B | TV Sim Brasil",
+          "url": "https://tvsimbrasil.com.br/rj/rio-de-janeiro/esportes/noticia/2026/12/31/botafogo-anuncia-ademir-ex-bahia-serie-b",
+          "dominio": "tvsimbrasil.com.br",
+          "data": "Fri, 01 Jan 2027 01:36:06 GMT",
+          "trecho": "O Botafogo anunciou a contratação do atacante Ademir, de 31 anos, que deixa o Bahia após quatro temporadas. Ele chega sem custo de transferência, com contrato definitivo até 31 de dezembro de 2028, para reforçar o time na Série B de 2027. Arena Fonte Nova vazia, vista de dentro do gramado, em Salvador A contratação é o quarto reforço anunciado pelo Botafogo para 2027, depois do volante Jair, do meia Mateo Peralta e do centroavante Túlio Eduardo. [...] Ela tem o aval do técnico uruguaio Paulo Pezzolano e do novo executivo de futebol do clube, Rodrigo Caetano. É um reforço sem custo de transferência, no mesmo momento em que o Botafogo corta despesas e reduz a folha salarial após o rebaixamento. Ademir não ativou a cláusula de renovação automática que o Bahia havia destravado após ele bater metas esportivas. Segundo um dos veículos que acompanha o clube baiano, a comissão técnica de Rogério",
+          "completo": "O Botafogo anunciou a contratação do atacante Ademir, de 31 anos, que deixa o Bahia após quatro temporadas. Ele chega sem custo de transferência, com contrato definitivo até 31 de dezembro de 2028, para reforçar o time na Série B de 2027. Arena Fonte Nova vazia, vista de dentro do gramado, em Salvador A contratação é o quarto reforço anunciado pelo Botafogo para 2027, depois do volante Jair, do meia Mateo Peralta e do centroavante Túlio Eduardo. Ela tem o aval do técnico uruguaio Paulo Pezzolano e do novo executivo de futebol do clube, Rodrigo Caetano. É um reforço sem custo de transferência, no mesmo momento em que o Botafogo corta despesas e reduz a folha salarial após o rebaixamento. Ademir não ativou a cláusula de renovação automática que o Bahia havia destravado após ele bater metas esportivas. Segundo um dos veículos que acompanha o clube baiano, a comissão técnica de Rogério Ceni já não contava com o atacante para 2027. Quem é Ademir Revelado pelo América-MG, Ademir foi negociado com o Bahia em 2023 por cerca de R$ 13 milhões , quando ainda defendia o Atlético-MG. O Botafogo já havia sondado o atacante naquela época, no início da era SAF do clube carioca. Em quatro temporadas pelo Bahia, Ademir somou quase 200 jogos e mais de 40 participações em gols , com destaque para 2025, quando foi o principal garçom da equipe, com 14 assistências e cinco gols em 55 partidas. Publicidade Ele conquistou ao menos dois títulos do Campeonato Baiano e a Copa do Nordeste de 2025. O que acontece agora A apresentação oficial de Ademir no Botafogo ainda não tem data marcada. O clube carioca, que cortou a folha salarial pela metade com a saída de cinco jogadores nesta semana, segue reformulando o elenco sob o comando de Pezzolano, que já fechou a comissão técnica para a disputa da Série B.",
+          "manchete": false
+        },
+        {
+          "n": 2,
+          "titulo": "Botafogo anuncia Ademir e Gastón Benedetti para reforçar elenco de 2027 | OREPORTER.COM | Informação de verdade na Internet.",
+          "url": "https://oreporter.com/esportes/botafogo-anuncia-ademir-gaston-benedetti-2027",
+          "dominio": "oreporter.com",
+          "data": "Fri, 01 Jan 2027 02:36:24 GMT",
+          "trecho": "Vasco oficializa empréstimo de Claudio Spinelli ao Mirassol Divulgação RIO - O Botafogo confirmou as duas contratações nesta quinta-feira (31), último dia de 2026. Ademir chega em definitivo após deixar o Bahia, enquanto Gastón Benedetti foi contratado por empréstimo junto ao Estudiantes, da Argentina. As negociações fazem parte da reformulação do elenco alvinegro para a temporada de 2027. [...] O Botafogo anunciou nesta quinta-feira (31), último dia de 2026, a contratação de mais dois reforços para a próxima temporada. O atacante Ademir, ex-Bahia, assinou contrato em definitivo até 31 de dezembro de 2028. Já o lateral-esquerdo argentino Gastón Benedetti, que pertencia ao Estudiantes, chega ao clube carioca por empréstimo de uma temporada, com possibilidade de compra. [...] Aos 31 anos, Ademir chega ao Botafogo após quatro temporadas no Bahia. O atacante foi liberado sem custos pelo club",
+          "completo": "O Vasco emprestou o atacante Spinelli ao Mirassol Vasco oficializa empréstimo de Claudio Spinelli ao Mirassol Atacante argentino deixa São Januário após disputar 37 partidas, marcar sete gols e dar uma assistência em 2026 Atacante chega em definitivo, enquanto o lateral argentino será emprestado pelo Estudiantes com cláusulas de compra Por Redação Divulgação RIO - O Botafogo confirmou as duas contratações nesta quinta-feira (31), último dia de 2026. Ademir chega em definitivo após deixar o Bahia, enquanto Gastón Benedetti foi contratado por empréstimo junto ao Estudiantes, da Argentina. As negociações fazem parte da reformulação do elenco alvinegro para a temporada de 2027. O Botafogo anunciou nesta quinta-feira (31), último dia de 2026, a contratação de mais dois reforços para a próxima temporada. O atacante Ademir, ex-Bahia, assinou contrato em definitivo até 31 de dezembro de 2028. Já o lateral-esquerdo argentino Gastón Benedetti, que pertencia ao Estudiantes, chega ao clube carioca por empréstimo de uma temporada, com possibilidade de compra. As duas contratações integram o planejamento do Glorioso para 2027, quando a equipe disputará a Série B do Campeonato Brasileiro. Antes dos anúncios desta quinta-feira, o clube já havia confirmado as chegadas do volante Jair, do atacante Túlio Eduardo e do meia uruguaio Mateo Peralta. Aos 31 anos, Ademir chega ao Botafogo após quatro temporadas no Bahia. O atacante foi liberado sem custos pelo clube baiano, apesar de ter atingido metas que permitiriam a renovação automática de seu contrato. A decisão ocorreu depois de o jogador ser informado de que teria poucas oportunidades na equipe em 2027. Pelo Bahia, Ademir disputou 188 partidas, marcou 20 gols e deu 27 assistências. Contratado em 2023, o atacante participou das conquistas de três Campeonatos Baianos — em 2023, 2025 e 2026 — e da Copa do Nordeste de 2025. Antes de chegar ao futebol baiano, o jogador ganhou projeção nacional pelo América-MG e também defendeu o Atlético-MG, onde conquistou a Supercopa do Brasil e o Campeonato Mineiro, ambos em 2022. Conhecido pela velocidade e pela capacidade de atuar pelos lados do campo, Ademir chega para ampliar as opções ofensivas do Botafogo na disputa da Série B. O segundo reforço anunciado é Gastón Benedetti, lateral-esquerdo argentino de 25 anos. Revelado pelo Estudiantes, o defensor terá sua primeira experiência no futebol brasileiro. O acordo prevê empréstimo de uma temporada. Segundo informações do ge, o Botafogo pagará US$ 150 mil (cerca de R$ 851 mil) pela negociação. O contrato prevê duas possibilidades para a aquisição dos direitos do jogador: uma opção de compra por US$ 1,8 milhão até novembro de 2027 ou a obrigação de compra por US$ 1,5 milhão caso o Alvinegro consiga o acesso à Série A. Benedetti foi titular do Estudiantes em 2026. Na última temporada, disputou 38 partidas, distribuiu quatro assistências e participou da campanha que levou a equipe argentina ao vice-campeonato da Libertadores. Também conquistou a Supercopa Argentina. Ao longo da passagem pelo clube de La Plata, o lateral acumulou aproximadamente 150 partidas e participou de conquistas como a Copa Argentina de 2023, a Copa da Liga de 2024 e o Clausura do Campeonato Argentino de 2025. Lesão no metatarso dificulta os planos do atacante brasileiro de deixar o clube espanhol na janela de janeiro Técnico do Palmeiras conquista novamente a premiação do jornal uruguaio El País, após conduzir o clube aos títulos do Paulistão, da Copa do Brasil e da Libertad",
+          "manchete": false
+        },
+        {
+          "n": 3,
+          "titulo": "Botafogo anuncia Ademir, ex-Bahia e Atlético, como quarto reforço para a temporada 2027 | Rádio Itatiaia",
+          "url": "https://www.itatiaia.com.br/esportes/futebol/futebol-nacional/futebol-carioca/botafogo/botafogo-anuncia-ademir-ex-bahia-e-atletico-como-quarto-reforco-para-a-temporada-2027",
+          "dominio": "itatiaia.com.br",
+          "data": "Thu, 31 Dec 2026 23:42:01 GMT",
+          "trecho": "Botafogo anuncia Ademir, ex-Bahia e Atlético, como quarto reforço para a temporada 2027 Atacante de 31 anos assina em definitivo até dezembro de 2028 e chega ao Glorioso para a disputa da Série B após quatro temporadas com a camisa do Bahia Ademir reforça o Botafogo em 2027 [...] O Botafogo anunciou, nesta quinta-feira (31), a contratação do atacante Ademir, de 31 anos, que estava no Bahia. O jogador assinou contrato definitivo até 31 de dezembro de 2028, e a data da apresentação será divulgada em breve. Ademir é o quarto reforço anunciado pelo clube para 2027. Antes dele, o Alvinegro confirmou o volante Jair, o meia Mateo Peralta e o atacante Túlio Eduardo. [...] Fora das quatro linhas, o Glorioso acertou com o técnico Paulo Pezzolano e o diretor de futebol Rodrigo Caetano. Quem é Ademir Nascido em São Paulo, o atacante se profissionalizou no Patrocinense, de Minas Gerais, e passou por ",
+          "completo": "Botafogo anuncia Ademir, ex-Bahia e Atlético, como quarto reforço para a temporada 2027 Atacante de 31 anos assina em definitivo até dezembro de 2028 e chega ao Glorioso para a disputa da Série B após quatro temporadas com a camisa do Bahia Ademir reforça o Botafogo em 2027 O Botafogo anunciou, nesta quinta-feira (31), a contratação do atacante Ademir, de 31 anos, que estava no Bahia. O jogador assinou contrato definitivo até 31 de dezembro de 2028, e a data da apresentação será divulgada em breve. Ademir é o quarto reforço anunciado pelo clube para 2027. Antes dele, o Alvinegro confirmou o volante Jair, o meia Mateo Peralta e o atacante Túlio Eduardo. Fora das quatro linhas, o Glorioso acertou com o técnico Paulo Pezzolano e o diretor de futebol Rodrigo Caetano. Quem é Ademir Nascido em São Paulo, o atacante se profissionalizou no Patrocinense, de Minas Gerais, e passou por empréstimo por Andraus, Jaraguá e Nacional-SP. Em 2018, chegou ao América-MG, onde ganhou projeção nacional. Em 2020, foi o artilheiro da equipe na Série B, com 13 gols, e ajudou o Coelho a chegar à semifinal da Copa do Brasil. Na sequência, marcou 13 gols e deu três assistências no Brasileirão, na campanha que levou o clube à Libertadores pela primeira vez. No Atlético, conquistou a Supercopa do Brasil e o Campeonato Mineiro de 2022. Já no Bahia, entre 2023 e 2026, disputou quase 200 jogos, teve mais de 40 participações em gols e venceu três vezes o Campeonato Baiano (2023, 2025 e 2026), além da Copa do Nordeste de 2025. Reformulação no Botafogo O reforço chega em meio à reformulação do elenco após o rebaixamento para a Série B. Na quarta-feira (30), o Botafogo confirmou as saídas de Marçal, Allan, Edenilson, Júnior Santos e Tiquinho Soares. Matheus Dantas Chefe de reportagem e ex-correspondente da Itatiaia no Rio de Janeiro. Apaixonado por esportes, pela arquibancada e contra torcida única.",
+          "manchete": false
+        },
+        {
+          "n": 4,
+          "titulo": "Botafogo anuncia Ademir, ex-Bahia, como quarto reforço para a temporada 2027 | CNN Brasil",
+          "url": "https://www.cnnbrasil.com.br/esportes/futebol/botafogo/botafogo-anuncia-ademir-ex-bahia-como-quarto-reforco-para-a-temporada-2027",
+          "dominio": "cnnbrasil.com.br",
+          "data": "Fri, 01 Jan 2027 13:45:55 GMT",
+          "trecho": "Botafogo anuncia Ademir, ex-Bahia, como quarto reforço para a temporada 2027 Atacante de 31 anos assinou contrato até dezembro de 2028 e chega ao Glorioso para a disputa da Série B Matheus Dantas, da Itatiaia Ademir foi anunciado pelo Botafogo O Botafogo anunciou, nesta quinta-feira (31), a contratação do atacante Ademir, de 31 anos, que estava no Bahia. O jogador assinou contrato definitivo até 31 de dezembro de 2028, e a data da apresentação será divulgada em breve. [...] Ademir é o quarto reforço anunciado pelo clube para 2027. Antes dele, o Alvinegro confirmou o volante Jair, o meia Mateo Peralta e o atacante Túlio Eduardo. Fora das quatro linhas, o Glorioso acertou com o técnico Paulo Pezzolano e o diretor de futebol Rodrigo Caetano. ADEMIR É FOGO! ⭐🔥 O atacante assina até dezembro de 2028 e é mais um reforço do BOTAFOGO! Bem-vindo ao Mais Tradicional! ✍🏾🤩 VamosBOTAFOGO — Botafog",
+          "completo": "",
+          "manchete": false
+        },
+        {
+          "n": 5,
+          "titulo": "Botafogo anuncia contratação de Ademir, ex-atacante do Bahia | Ge",
+          "url": "https://ge.globo.com/futebol/times/botafogo/noticia/2026/12/31/botafogo-anuncia-contratacao-de-ademir-ex-atacante-do-bahia.ghtml",
+          "dominio": "ge.globo.com",
+          "data": "Thu, 31 Dec 2026 23:34:26 GMT",
+          "trecho": "Rizek: \"O Botafogo é a grande decepção do ano no futebol brasileiro\" Rizek: \"O Botafogo é a grande decepção do ano no futebol brasileiro\" Adicione o ge aos Favoritos do Google Adicionar O Botafogo anunciou a contratação do atacante Ademir, de 31 anos. O jogador havia atingido metas para renovar automaticamente com o Bahia, mas foi liberado sem custos por não estar nos planos do departamento de futebol tricolor. O contrato se estende até o fim de 2028. [...] A diretoria do Bahia explicou ao jogador que ele não teria muitos minutos na próxima temporada. A partir dessa posição, Ademir entendeu que seria melhor abrir mão do contrato mesmo com a renovação automática garantida. Botafogo anuncia Ademir — Foto: Divulgação [...] O atacante então passou a buscar um novo clube e entrou na mira do Botafogo, que reformula o elenco para disputar a Série B. Nos últimos dias, a SAF carioca anunciou tamb",
+          "completo": "",
+          "manchete": false
+        }
+      ],
+      "n": 3
+    },
+    {
+      "manchete": "Rodrigo Caetano é anunciado como novo CEO do Botafogo",
+      "veiculo": "Conexão 424",
+      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQQjliOE9PRnFaRFdXY3ZyWi1kbWdsUDkzejZUUlBqb2RUME00VHpUWDZNbGcxMjNhXzhJQ1JIWFRncEhQODFPcEJwTU1PNXNDdmVuLUFuM0xuWGhBOXlhZlhMUkdPOER2UzlhQ0xMUjhhM1R5cGpMTjVtTWk5N1V4LXJzemRhS2dQMjdtdjcxTXZjcHZsUGFTSGVSaFlWXy1DNk8tWFJSclVZRXktR1Y2anl3?oc=5",
+      "assunto": "Rodrigo Caetano é anunciado como novo CEO do Botafogo",
+      "editoria": "mercado da bola",
+      "nota": 9,
+      "violencia": false,
+      "checagem": {
+        "afirmacoes": [
+          {
+            "texto": "O Botafogo anunciou oficialmente Rodrigo Caetano como novo CEO do futebol nesta sexta-feira, 1 de janeiro de 2027.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2,
+              3,
+              4,
+              5
+            ],
+            "independentes": 3,
+            "oficial": false,
+            "veiculos": [
+              "Terra",
+              "ge",
+              "clicrbs.com.br",
+              "O Globo",
+              "lance.com.br"
+            ],
+            "reconhecidos": 4
+          },
+          {
+            "texto": "Rodrigo Caetano deixou a coordenação de seleções da CBF após o encerramento de seu contrato em 31 de dezembro de 2026.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2,
+              3,
+              4,
+              5
+            ],
+            "independentes": 3,
+            "oficial": false,
+            "veiculos": [
+              "Terra",
+              "ge",
+              "clicrbs.com.br",
+              "O Globo",
+              "lance.com.br"
+            ],
+            "reconhecidos": 4
+          },
+          {
+            "texto": "A apresentação oficial de Rodrigo Caetano no Botafogo está marcada para o dia 11 de janeiro.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2,
+              3,
+              5
+            ],
+            "independentes": 3,
+            "oficial": false,
+            "veiculos": [
+              "Terra",
+              "ge",
+              "clicrbs.com.br",
+              "lance.com.br"
+            ],
+            "reconhecidos": 4
+          }
+        ],
+        "fato_central": "O Botafogo anunciou oficialmente Rodrigo Caetano como o novo CEO do futebol na sexta-feira, 1 de janeiro de 2027, após o fim do vínculo do dirigente com a CBF.",
+        "ressalvas": "A apresentação oficial do dirigente ocorrerá somente em 11 de janeiro de 2027.",
+        "lados": "",
+        "data_do_fato": "01/01/2027",
+        "veredito": "PASSA",
+        "motivo": "O fato é o anúncio oficial feito pelo clube em 1 de janeiro de 2027, constituindo um desdobramento oficial e recente em relação às negociações prévias noticiadas em dezembro.",
+        "ajustes": []
+      },
+      "fontes": [
+        {
+          "n": 1,
+          "titulo": "Rodrigo Caetano é anunciado como novo CEO do Botafogo após ser dispensado pela CBF",
+          "url": "https://www.terra.com.br/esportes/botafogo/rodrigo-caetano-e-anunciado-como-novo-ceo-do-botafogo-apos-ser-dispensado-pela-cbf,68ee3a5b049ad13a8c918c7ddb202354ysupvvdu.html",
+          "dominio": "terra.com.br",
+          "data": "Fri, 01 Jan 2027 14:22:12 GMT",
+          "trecho": "Rodrigo Caetano é anunciado como novo CEO do Botafogo após ser dispensado pela CBF Dirigente não teve o contrato renovado pela entidade máxima do futebol nacional e aceitou proposta do clube carioca Após deixar a coordenação de seleções da CBF, Rodrigo Caetano foi anunciado como o novo CEO de futebol do Botafogo. O executivo, que acumula passagens de destaque por clubes como Grêmio, Vasco, Fluminense, Flamengo, Internacional e Atlético-MG, já participava do planejamento do elenco nos bastidores e assume oficialmente a reestruturação esportiva do clube carioca, com apresentação marcada para 11 de janeiro. [...] Após não ter o contrato renovado e deixar o cargo de coordenador executivo geral das seleções masculinas da CBF, Rodrigo Caetano foi anunciado como novo CEO do Botafogo, nesta sexta-feira, 1. Com trabalhos prestados à seleção na Copa do Mundo do ano passado, o profissional vai cuid",
+          "completo": "Rodrigo Caetano é anunciado como novo CEO do Botafogo após ser dispensado pela CBF Dirigente não teve o contrato renovado pela entidade máxima do futebol nacional e aceitou proposta do clube carioca Resumo Após deixar a coordenação de seleções da CBF, Rodrigo Caetano foi anunciado como o novo CEO de futebol do Botafogo. O executivo, que acumula passagens de destaque por clubes como Grêmio, Vasco, Fluminense, Flamengo, Internacional e Atlético-MG, já participava do planejamento do elenco nos bastidores e assume oficialmente a reestruturação esportiva do clube carioca, com apresentação marcada para 11 de janeiro. Após não ter o contrato renovado e deixar o cargo de coordenador executivo geral das seleções masculinas da CBF, Rodrigo Caetano foi anunciado como novo CEO do Botafogo, nesta sexta-feira, 1. Com trabalhos prestados à seleção na Copa do Mundo do ano passado, o profissional vai cuidar do processo de reestruturação e desenvolvimento do departamento de futebol do clube carioca. \"O novo CEO do Futebol já vinha trabalhando nos bastidores do Clube, participando do planejamento esportivo, da formação do elenco e da definição da comissão técnica para a próxima temporada durante as últimas semanas de dezembro. Após o encerramento de seu vínculo com a CBF, em 31 de dezembro de 2026, Caetano inicia oficialmente sua trajetória no Botafogo neste 1º de janeiro, dia seguinte ao término do contrato com a CBF. A apresentação oficial na SAF e à imprensa está marcada para o dia 11 de janeiro\", informou o Botafogo em suas redes sociais. Formado em Administração de Empresas e pós-graduado em Gestão Empresarial, o gaúcho, de 56 anos, teve o início de sua trajetória profissional em 2003, quando assumiu o departamento de futebol do Grêmio, onde trabalhou entre 2005 e 2008. Depois passou por Vasco (2009-2011 e 2014), Fluminense (2012-2013), Flamengo (2015-2018), Internacional (2018-2020) e Atlético-MG (2021-2024). \"Rodrigo Caetano inicia agora um novo capítulo de sua carreira no Botafogo, trazendo a experiência acumulada em diferentes projetos do futebol brasileiro e o desafio de liderar a estrutura alvinegra na construção de um projeto esportivo sólido, competitivo e sustentável\", completou o Botafogo. Estadão",
+          "manchete": false
+        },
+        {
+          "n": 2,
+          "titulo": "Rodrigo Caetano no Botafogo: dirigente será o novo CEO em 2027 | Ge",
+          "url": "https://ge.globo.com/futebol/times/botafogo/noticia/2027/01/01/botafogo-anuncia-a-contratacao-do-diretor-rodrigo-caetano.ghtml",
+          "dominio": "ge.globo.com",
+          "data": "Fri, 01 Jan 2027 12:40:35 GMT",
+          "trecho": "Adicionar O Botafogo anunciou nesta sexta-feira a contratação de Rodrigo Caetano para ser o CEO do futebol do clube a partir de 2027. O ex-coordenador executivo das seleções masculinas do Brasil, que não teve o contrato renovado pela CBF, vai ser o nome forte para chefiar a reestruturação do departamento alvinegro após a queda para a Série B. Sua apresentação oficial será no próximo dia 11. Pacotão de reforços: Botafogo anuncia três novidades para 2027 [...] Pacotão de reforços: Botafogo anuncia três novidades para 2027 Logo após o anúncio, Rodrigo Caetano e o Botafogo publicaram um vídeo nas redes sociais com a primeira mensagem do CEO para a torcida. O dirigente pregou união e manifestou o objetivo de buscar o acesso para a Série A do Campeonato Brasileiro em 2028 com o clube estruturado: — Olá, torcida alvinegra. Passando aqui para desejar um feliz ano novo a toda a família Botafogo. ",
+          "completo": "Rodrigo Caetano prega união no Botafogo e cita desejo de acesso com clube estruturado Rodrigo Caetano prega união no Botafogo e cita desejo de acesso com clube estruturado Adicione o ge aos Favoritos do Google Adicionar O Botafogo anunciou nesta sexta-feira a contratação de Rodrigo Caetano para ser o CEO do futebol do clube a partir de 2027. O ex-coordenador executivo das seleções masculinas do Brasil, que não teve o contrato renovado pela CBF, vai ser o nome forte para chefiar a reestruturação do departamento alvinegro após a queda para a Série B. Sua apresentação oficial será no próximo dia 11. Pacotão de reforços: Botafogo anuncia três novidades para 2027 Pacotão de reforços: Botafogo anuncia três novidades para 2027 Logo após o anúncio, Rodrigo Caetano e o Botafogo publicaram um vídeo nas redes sociais com a primeira mensagem do CEO para a torcida. O dirigente pregou união e manifestou o objetivo de buscar o acesso para a Série A do Campeonato Brasileiro em 2028 com o clube estruturado: — Olá, torcida alvinegra. Passando aqui para desejar um feliz ano novo a toda a família Botafogo. Acima de tudo agradecer as mensagens de carinho, de boas-vindas recebidas até o presente momento. E principalmente assumir um compromisso com todos vocês de muita dedicação, trabalho e empenho ao longo de toda essa jornada de 2027. Para que juntos, com união de todos, conquistemos o acesso para a Série A do ano de 2028. Eu tenho absoluta certeza que isso só será possível com a ajuda e o apoio de todos vocês. Mas que voltemos em 2028 para a Série A com o clube totalmente estruturado, de forma sólida e responsável. Vamos, vamos, Botafogo! Botafogo anuncia Rodrigo Caetano — Foto: Divulgação / Botafogo Rodrigo Caetano iniciou o trabalho nos bastidores do Botafogo antes mesmo de ser anunciado oficialmente. O dirigente já participava ativamente de reuniões sobre o planejamento para 2027, com envolvimento em movimentações no mercado. Nos últimos dois dias, o clube anunciou cinco reforços (o lateral-esquerdo Benedetti, o meia Peralta, o volante Jair e os atacantes Túlio Eduardo e Ademir), além do técnico uruguaio Paulo Pezzolano . Quem tocou as negociações foi Gabriel de Alba, empresário mexicano que é o novo investidor da SAF alvinegra. Nos últimos dias, Rodrigo Caetano pediu mais informações sobre o clube carioca. Na sexta, o dirigente e Gabriel de Alba se reuniram mais uma vez de forma virtual. Rodrigo Caetano, diretor de seleções masculinas da CBF, durante entrevista — Foto: Rafael Ribeiro / CBF Horas depois, Rodrigo Caetano fez nova reunião com o Atlético-MG, outro clube interessado, mas não chegou a um acordo e encerrou as conversas. O acerto com o Botafogo veio na sequência. O nome do dirigente sempre agradou internamente, mas o vínculo com a CBF afastou Rodrigo do Botafogo anteriormente. Com a saída da entidade, ele voltou à pauta alvinegra. Assista: tudo sobre o Botafogo no ge, na Globo e no sportv",
+          "manchete": false
+        },
+        {
+          "n": 3,
+          "titulo": "Rodrigo Caetano é anunciado como novo CEO do Botafogo | GZH",
+          "url": "https://gauchazh-hlg.clicrbs.com.br/esportes/noticia/2027/01/rodrigo-caetano-e-anunciado-como-novo-ceo-do-botafogo-cmyd2r045000t01d3ezaw0tqm.html",
+          "dominio": "gauchazh-hlg.clicrbs.com.br",
+          "data": "Fri, 01 Jan 2027 14:14:50 GMT",
+          "trecho": "Ex-coordenador executivo geral das seleções masculinas da CBF, Rodrigo Caetano é o novo CEO do Botafogo. Com trabalhos prestados à seleção na Copa do Mundo do ano passado 2026, o profissional vai cuidar do processo de reestruturação e desenvolvimento do departamento de futebol do clube carioca. [...] \"O novo CEO do Futebol já vinha trabalhando nos bastidores do Clube, participando do planejamento esportivo, da formação do elenco e da definição da comissão técnica para a próxima temporada durante as últimas semanas de dezembro. Após o encerramento de seu vínculo com a CBF, em 31 de dezembro de 2026, Caetano inicia oficialmente sua trajetória no Botafogo neste 1º de janeiro, dia seguinte ao término do contrato com a CBF. [...] Depois passou por Vasco (2009-2011 e 2014), Fluminense (2012-2013), Flamengo (2015-2018), Internacional (2018-2020) e Atlético-MG (2021-2024). \"Rodrigo Caetano inici",
+          "completo": "Ex-coordenador executivo geral das seleções masculinas da CBF, Rodrigo Caetano é o novo CEO do Botafogo. Com trabalhos prestados à seleção na Copa do Mundo do ano passado 2026, o profissional vai cuidar do processo de reestruturação e desenvolvimento do departamento de futebol do clube carioca. \"O novo CEO do Futebol já vinha trabalhando nos bastidores do Clube, participando do planejamento esportivo, da formação do elenco e da definição da comissão técnica para a próxima temporada durante as últimas semanas de dezembro. Após o encerramento de seu vínculo com a CBF, em 31 de dezembro de 2026, Caetano inicia oficialmente sua trajetória no Botafogo neste 1º de janeiro, dia seguinte ao término do contrato com a CBF. A apresentação oficial na SAF e à imprensa está marcada para o dia 11 de janeiro\", informou o Botafogo em suas redes sociais. Formado em Administração de Empresas e pós-graduado em Gestão Empresarial, o gaúcho, de 56 anos, teve o início de sua trajetória profissional em 2003, quando assumiu o departamento de futebol do Grêmio, onde trabalhou entre 2005 e 2008. Depois passou por Vasco (2009-2011 e 2014), Fluminense (2012-2013), Flamengo (2015-2018), Internacional (2018-2020) e Atlético-MG (2021-2024). \"Rodrigo Caetano inicia agora um novo capítulo de sua carreira no Botafogo, trazendo a experiência acumulada em diferentes projetos do futebol brasileiro e o desafio de liderar a estrutura alvinegra na construção de um projeto esportivo sólido, competitivo e sustentável\", completou o Botafogo.",
+          "manchete": false
+        },
+        {
+          "n": 4,
+          "titulo": "Botafogo anuncia Rodrigo Caetano como novo CEO do futebol",
+          "url": "https://oglobo.globo.com/esportes/futebol/botafogo/noticia/2027/01/01/botafogo-anuncia-rodrigo-caetano-como-novo-ceo-do-futebol.ghtml",
+          "dominio": "oglobo.globo.com",
+          "data": "Fri, 01 Jan 2027 13:53:10 GMT",
+          "trecho": "Botafogo anuncia Rodrigo Caetano como novo CEO do futebol Profissional será o responsável por liderar processo de reestruturação da SAF com a queda para a Série B Atualizado Rodrigo Caetano foi o nome escolhido pelo Botafogo para ser o novo homem forte do futebol da SAF [...] Logo nas primeiras horas de 2027, o Botafogo oficializou a contratação de Rodrigo Caetano como novo CEO do futebol. Ex-coordenador da seleção brasileira, o profissional já deu início nos trabalhos no alvinegro após o encerramento do vínculo com a CBF no último dia 31 de dezembro. [...] Com um contrato de três anos, Caetano será o responsável por liderar o processo de reestruturação da SAF após a queda para a Série B. Foi ele, por exemplo, o responsável por comandar as negociações para a chegada do técnico Paulo Pezzolano, além de negociar a contratação de alguns dos jogadores recém-chegados ao Botafogo. Rodrigo Caet",
+          "completo": "",
+          "manchete": false
+        },
+        {
+          "n": 5,
+          "titulo": "Botafogo oficializa Rodrigo Caetano como novo CEO do futebol",
+          "url": "https://www.lance.com.br/botafogo/botafogo-oficializa-rodrigo-caetano-como-novo-ceo-do-futebol.html",
+          "dominio": "lance.com.br",
+          "data": "Fri, 01 Jan 2027 12:38:45 GMT",
+          "trecho": "Botafogo oficializa Rodrigo Caetano como novo CEO do futebol O Botafogo oficializou, nesta sexta-feira (1º), Rodrigo Caetano como novo CEO do Futebol. Ex-Coordenador Executivo Geral das Seleções Masculinas da CBF, o dirigente chega ao Alvinegro com a missão de liderar a reestruturação e o desenvolvimento do departamento de futebol a partir de 2027. ➡️Tudo sobre o Fogão agora no WhatsApp. Siga o nosso novo canal Lance! Botafogo [...] Caetano já participava dos bastidores do clube nas últimas semanas de dezembro, com envolvimento no planejamento esportivo, na montagem do elenco e na definição da comissão técnica para a temporada. O início oficial do trabalho acontece após o encerramento de seu vínculo com a CBF, em 31 de dezembro de 2026. A apresentação de Rodrigo Caetano à SAF e à imprensa está prevista para o dia 11 de janeiro. O Botafogo informou que divulgará mais detalhes sobre a cole",
+          "completo": "",
+          "manchete": false
+        }
+      ],
+      "n": 4
+    }
+  ],
+  "noticias_fora": [],
+  "roteiro": {
+    "gancho_fala": "Luto no futebol: nota oficial confirma Arthur Sales.",
+    "gancho_tela": "Luto: Arthur Sales",
+    "cenas": [
+      {
+        "noticia": 2,
+        "fala": "O Mamelodi Sundowns informou o falecimento do atacante brasileiro Arthur Sales, de vinte e quatro anos. O jogador estava internado desde dezenove de dezembro após sofrer um choque de cabeça em treino.",
+        "tela": "Nota oficial: luto no futebol",
+        "editoria": "futebol internacional",
+        "destaque": "Vinte e quatro anos",
+        "imagens": [
+          "football stadium empty stands night",
+          "soccer stadium floodlights evening",
+          "green grass football pitch"
+        ],
+        "imagem_ia": "a football stadium at night seen from the stands, floodlights on, grass pitch",
+        "imagem_mostra": "gramado de estádio de futebol profissional, à noite, iluminado",
+        "imagem_evita": "futebol americano, crianças jogando, bola de basquete",
+        "contexto": "falecimento do atacante brasileiro",
+        "modelo": "",
+        "imagem_prompt": "football stadium empty stands night"
+      },
+      {
+        "noticia": 1,
+        "fala": "No mercado, o Palmeiras anunciou o retorno de Raphael Veiga após empréstimo ao América do México. Ele trata cirurgia no ombro no Brasil.",
+        "tela": "Palmeiras anuncia retorno de Raphael Veiga",
+        "editoria": "mercado da bola",
+        "destaque": "Retorno confirmado",
+        "imagens": [
+          "soccer player running on grass",
+          "football training ground pitch",
+          "soccer ball on penalty spot"
+        ],
+        "imagem_ia": "a football training ground at daytime, green grass pitch, goalposts",
+        "imagem_mostra": "centro de treinamento de futebol, gramado verde, dia",
+        "imagem_evita": "estádio lotado, comemoração de gol, torcida",
+        "contexto": "volta após empréstimo",
+        "modelo": "",
+        "imagem_prompt": "soccer player running on grass"
+      },
+      {
+        "noticia": 3,
+        "fala": "E o Botafogo anunciou a contratação do atacante Ademir, de trinta e um anos, que estava no Bahia. O vínculo vai até dezembro de dois mil e vinte e oito.",
+        "tela": "Botafogo anuncia a contratação de Ademir",
+        "editoria": "mercado da bola",
+        "destaque": "Contrato até 2028",
+        "imagens": [
+          "football player signing contract",
+          "soccer training ground",
+          "stadium floodlights on"
+        ],
+        "imagem_ia": "a football player signing a contract at a desk in a club office",
+        "imagem_mostra": "assinatura de contrato em mesa de diretoria de clube de futebol",
+        "imagem_evita": "futebol amador, torcida comemorando, jogo de basquete",
+        "contexto": "contrato definitivo assinado",
+        "modelo": "contratacao",
+        "nome": "Ademir",
+        "para": "Botafogo",
+        "imagem_prompt": "football player signing contract",
+        "carimbo": "ACERTADO",
+        "de": "",
+        "liga": "",
+        "itens": [],
+        "detalhes": []
+      },
+      {
+        "noticia": 4,
+        "fala": "Para fechar, o Botafogo oficializou Rodrigo Caetano como o novo CEO do futebol, após o fim do contrato com a CBF.",
+        "tela": "Botafogo oficializa Rodrigo Caetano",
+        "editoria": "mercado da bola",
+        "destaque": "Novo CEO",
+        "imagens": [
+          "modern office desk with football",
+          "football stadium boardroom meeting room",
+          "soccer stadium exterior day"
+        ],
+        "imagem_ia": "a modern football club boardroom meeting room with a conference table",
+        "imagem_mostra": "sala de reunião de diretoria de clube de futebol profissional",
+        "imagem_evita": "estádio lotado, partida de futebol, torcida",
+        "contexto": "chega após fim de vínculo com a CBF",
+        "modelo": "",
+        "imagem_prompt": "modern office desk with football"
+      },
+      {
+        "noticia": 5,
+        "editoria": "resultados",
+        "tela": "Placares de ontem",
+        "destaque": "",
+        "imagens": [],
+        "imagem_prompt": "scoreboard",
+        "imagem_ia": "",
+        "fala": "E ontem teve bola rolando. Na Premier League: Leeds United três, Everton um.",
+        "placar": {
+          "competicao": "Premier League",
+          "liga": "eng.1",
+          "dia": "2027-01-01",
+          "jogos": [
+            {
+              "id": "401879182",
+              "liga": "eng.1",
+              "competicao": "Premier League",
+              "inicio": "2027-01-01T20:00:00.000Z",
+              "dia": "2027-01-01",
+              "estado": "post",
+              "situacao": "STATUS_FULL_TIME",
+              "detalhe": "Finalizado",
+              "adiado": false,
+              "final": true,
+              "mandante": "Leeds United",
+              "visitante": "Everton",
+              "gols_mandante": 3,
+              "gols_visitante": 1,
+              "penaltis": null
+            }
+          ]
+        }
+      }
+    ],
+    "titulo": "Botafogo e Palmeiras agitam o mercado | VARzeiro",
+    "descricao": "Giro da bola com as últimas notícias do mercado da bola, reforços e o luto no futebol.",
+    "pergunta": "Qual contratação vai brilhar mais neste ano? 👇",
+    "hashtags": [
+      "futebol",
+      "mercadodabola",
+      "botafogo",
+      "palmeiras"
+    ],
+    "cartao_avisos": [],
+    "fechamento_fala": "Esse foi o giro da bola do VARzeiro. Amanhã tem mais: segue o canal.",
+    "fechamento_tela": "Amanhã tem *mais*",
+    "serie": "Giro da bola"
+  },
+  "duracao_estimada": 58,
+  "alertas": [],
+  "historico": [
+    {
+      "ts": "2027-01-02T13:37:18.260Z",
+      "acao": "criada"
+    },
+    {
+      "ts": "2027-01-02T13:43:44.086Z",
+      "acao": "ajuste: O revisor do canal achou estes problemas. Corrija TODOS, mudando só o texto (os fatos e as fontes não mudam):\n- duração "
+    },
+    {
+      "ts": "2027-01-02T13:44:06.752Z",
+      "acao": "ajuste: O revisor do canal achou estes problemas. Corrija TODOS, mudando só o texto (os fatos e as fontes não mudam):\n- revisor:"
+    },
+    {
+      "ts": "2027-01-02T13:44:20.292Z",
+      "acao": "revisor: aprovar depois de 2 correção(ões)"
+    },
+    {
+      "ts": "2027-01-02T13:44:42.459Z",
+      "acao": "aprovada"
+    },
+    {
+      "ts": "2027-01-02T13:44:42.459Z",
+      "acao": "aprovada pelo agente revisor"
+    }
+  ],
+  "piloto_assuntos": {
+    "grupo": "alta",
+    "oferecidos": [
+      "alan patrick",
+      "copa são paulo de futebol júnior",
+      "raphael veiga",
+      "arthur sales"
+    ]
+  },
+  "descartes_edicao": 0,
+  "revisor": {
+    "modo": "sozinho",
+    "problemas": [
+      "revisor: notícia 3: Trocar a ordem da noticia 3 com a noticia 4 para não juntar duas cenas seguidas sobre o Botafogo."
+    ],
+    "decisao": "aprovar",
+    "motivos": [],
+    "avisos": [
+      "ficou assim (forma, não conteúdo): revisor: notícia 3: Trocar a ordem da noticia 3 com a noticia 4 para não juntar duas cenas seguidas sobre o Botafogo."
+    ],
+    "tentativas": 2,
+    "passos": [
+      "ajustar (2 problemas)",
+      "ajustar (1 problema)",
+      "aprovar"
+    ],
+    "em": "2027-01-02T13:44:20.292Z"
+  },
+  "versao": 3,
+  "redator": {
+    "corrigiu": [],
+    "recusou": [],
+    "barrou": [],
+    "avisos": [],
+    "em": "2027-01-02T13:44:20.292Z",
+    "vez": 1
+  },
+  "placar_ontem": {
+    "dia": "2027-01-01",
+    "fonte": "espn",
+    "jogos": [
+      {
+        "id": "401879182",
+        "liga": "eng.1",
+        "competicao": "Premier League",
+        "inicio": "2027-01-01T20:00:00.000Z",
+        "dia": "2027-01-01",
+        "estado": "post",
+        "situacao": "STATUS_FULL_TIME",
+        "detalhe": "Finalizado",
+        "adiado": false,
+        "final": true,
+        "mandante": "Leeds United",
+        "visitante": "Everton",
+        "gols_mandante": 3,
+        "gols_visitante": 1,
+        "penaltis": null
+      }
+    ]
+  },
+  "limites": {
+    "duracao_max_seg": 95
+  },
+  "telegram_msg": 401,
+  "mensagens": [
+    399,
+    400,
+    401
+  ],
+  "aprovada_em": "2027-01-02T13:44:42.459Z",
+  "producao_pedida": "2027-01-02T13:44:42.459Z"
+}
